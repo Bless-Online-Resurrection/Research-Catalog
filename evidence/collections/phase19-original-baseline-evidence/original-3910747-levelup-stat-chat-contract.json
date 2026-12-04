@@ -1,0 +1,285 @@
+{
+  "target": "Bless Online Steam 3910747",
+  "sources": {
+    "script": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\Script\\BLGame.u",
+      "sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e"
+    },
+    "core": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\Script\\Core.u",
+      "sha256": "e70bc51d8660af89e447ed7e0fbfe6377d3d015799685202923675a80b397072"
+    },
+    "native": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-native\\Bless.exe",
+      "sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284"
+    },
+    "pcparam_eng": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+    },
+    "system_message_eng": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\SystemMessageInfo.ENG",
+      "sha256": "9e7989cb0cf5700180b02db31da55c2d4ab84a819c502f2fbec5c27450a03180"
+    },
+    "system_message_enum": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\ClientContent\\ClientData\\SystemMessageEnum.xsd",
+      "sha256": "ead2caacd0119582bc444e30a855722b55bcdd79d033e9591d06710d11787f0e",
+      "line": 1250
+    }
+  },
+  "server_to_client_boundary": {
+    "symbol": "NETHandler.SC_UPDATE_LEVEL_REP",
+    "export": 28273,
+    "serialized_offset": 8073492,
+    "serialized_size": 66,
+    "typed_arguments": [
+      "int InSidRPC",
+      "const out PawnParam InprevPawnParam",
+      "const out PawnParam InpawnParam"
+    ],
+    "only_broadcast": "SC_BROADCAST_UPDATE_LEVEL_REP is distinct. It passes limited PawnParamData and this override does not build the eight-row chat delta."
+  },
+  "difference_and_storage": {
+    "symbol": "BLNetHandler.SC_UPDATE_LEVEL_REP",
+    "export": 28887,
+    "serialized_offset": 8118731,
+    "serialized_size": 1840,
+    "script_offset_inside_export": 48,
+    "storage_script_size": 1777,
+    "when": "After finding the pawn, store the incoming PawnParamData, PawnParam1st, PawnParam2nd and PawnParam3rd in Outer.PlayerRepInfo. If ChatManager exists, pass ModifiedParam to PrintLevelUPSystemMessage. The old snapshot used for subtraction is also an argument, rather than reconstructed from gear or a cached client base curve.",
+    "arithmetic": "Core.u Object.Subtract_IntInt export 191, native token 147 (0x93), signed int32 subtraction of new minus previous.",
+    "fields": [
+      {
+        "field": "Strength",
+        "label_en": "Strength",
+        "pcparam_eng_value_line": 14,
+        "extracted_tag": "<PC:Param1st.Strength/>",
+        "delta": "InpawnParam.PawnParam1st.Strength - InprevPawnParam.PawnParam1st.Strength",
+        "internal_formatter_ceparam_value": 9,
+        "total_pri_field_offset": "0x24c",
+        "subtract_bytecode": {
+          "file_offset": 8119430,
+          "size": 56,
+          "raw_hex": "9335bf160000c0160000000035ed160000ef160000000048d470000035bf160000c0160000000035ed160000ef160000000048d570000016"
+        }
+      },
+      {
+        "field": "Agility",
+        "label_en": "Agility",
+        "pcparam_eng_value_line": 25,
+        "extracted_tag": "<PC:Param1st.Agility/>",
+        "delta": "InpawnParam.PawnParam1st.Agility - InprevPawnParam.PawnParam1st.Agility",
+        "internal_formatter_ceparam_value": 10,
+        "total_pri_field_offset": "0x250",
+        "subtract_bytecode": {
+          "file_offset": 8119503,
+          "size": 56,
+          "raw_hex": "9335be160000c0160000000035ed160000ef160000000048d470000035be160000c0160000000035ed160000ef160000000048d570000016"
+        }
+      },
+      {
+        "field": "Intelligence",
+        "label_en": "Intelligence",
+        "pcparam_eng_value_line": 36,
+        "extracted_tag": "<PC:Param1st.Intelligence/>",
+        "delta": "InpawnParam.PawnParam1st.Intelligence - InprevPawnParam.PawnParam1st.Intelligence",
+        "internal_formatter_ceparam_value": 11,
+        "total_pri_field_offset": "0x254",
+        "subtract_bytecode": {
+          "file_offset": 8119576,
+          "size": 56,
+          "raw_hex": "9335bd160000c0160000000035ed160000ef160000000048d470000035bd160000c0160000000035ed160000ef160000000048d570000016"
+        }
+      },
+      {
+        "field": "Wisdom",
+        "label_en": "Wisdom",
+        "pcparam_eng_value_line": 47,
+        "extracted_tag": "<PC:Param1st.Wisdom/>",
+        "delta": "InpawnParam.PawnParam1st.Wisdom - InprevPawnParam.PawnParam1st.Wisdom",
+        "internal_formatter_ceparam_value": 12,
+        "total_pri_field_offset": "0x258",
+        "subtract_bytecode": {
+          "file_offset": 8119649,
+          "size": 56,
+          "raw_hex": "9335bc160000c0160000000035ed160000ef160000000048d470000035bc160000c0160000000035ed160000ef160000000048d570000016"
+        }
+      },
+      {
+        "field": "Stamina",
+        "label_en": "Vitality",
+        "pcparam_eng_value_line": 58,
+        "extracted_tag": "<PC:Param1st.Stamina/>",
+        "delta": "InpawnParam.PawnParam1st.Stamina - InprevPawnParam.PawnParam1st.Stamina",
+        "internal_formatter_ceparam_value": 8,
+        "total_pri_field_offset": "0x25c",
+        "subtract_bytecode": {
+          "file_offset": 8119722,
+          "size": 56,
+          "raw_hex": "9335bb160000c0160000000035ed160000ef160000000048d470000035bb160000c0160000000035ed160000ef160000000048d570000016"
+        }
+      },
+      {
+        "field": "Technique",
+        "label_en": "Frenzy",
+        "pcparam_eng_value_line": 61,
+        "extracted_tag": "<PC:Param1st.Technique/>",
+        "delta": "InpawnParam.PawnParam1st.Technique - InprevPawnParam.PawnParam1st.Technique",
+        "internal_formatter_ceparam_value": 13,
+        "total_pri_field_offset": "0x260",
+        "subtract_bytecode": {
+          "file_offset": 8119795,
+          "size": 56,
+          "raw_hex": "9335ba160000c0160000000035ed160000ef160000000048d470000035ba160000c0160000000035ed160000ef160000000048d570000016"
+        }
+      },
+      {
+        "field": "Balance",
+        "label_en": "Stability",
+        "pcparam_eng_value_line": 72,
+        "extracted_tag": "<PC:Param1st.Balance/>",
+        "delta": "InpawnParam.PawnParam1st.Balance - InprevPawnParam.PawnParam1st.Balance",
+        "internal_formatter_ceparam_value": 14,
+        "total_pri_field_offset": "0x264",
+        "subtract_bytecode": {
+          "file_offset": 8119868,
+          "size": 56,
+          "raw_hex": "9335b9160000c0160000000035ed160000ef160000000048d470000035b9160000c0160000000035ed160000ef160000000048d570000016"
+        }
+      },
+      {
+        "field": "Quickness",
+        "label_en": "Knowledge",
+        "pcparam_eng_value_line": 83,
+        "extracted_tag": "<PC:Param1st.Quickness/>",
+        "delta": "InpawnParam.PawnParam1st.Quickness - InprevPawnParam.PawnParam1st.Quickness",
+        "internal_formatter_ceparam_value": 15,
+        "total_pri_field_offset": "0x268",
+        "subtract_bytecode": {
+          "file_offset": 8119941,
+          "size": 56,
+          "raw_hex": "9335b8160000c0160000000035ed160000ef160000000048d470000035b8160000c0160000000035ed160000ef160000000048d570000016"
+        }
+      }
+    ],
+    "setter": {
+      "symbol": "PlayerRepInfo.SetParam1st",
+      "export": 20047,
+      "wrapper_rva": "0x2329bc0",
+      "leaf_rva": "0x25e4e50",
+      "meaning": "Copies eight int32 into the owning PlayerRepInfo at offsets 0x24c..0x268."
+    }
+  },
+  "chat": {
+    "symbol": "BLChatManager.PrintLevelUPSystemMessage",
+    "export": 13194,
+    "wrapper_rva": "0x2386bf0",
+    "leaf_rva": "0x1d495a0",
+    "generator": {
+      "symbol": "BLToolTipDataGenerator.GenerateLevelUpParamString",
+      "export": 22075,
+      "wrapper_rva": "0x23a62b0",
+      "virtual_slot": "0x348",
+      "leaf_rva": "0x21b3f80",
+      "meaning": "Makes eight 12-byte typed records, class 2, internal parameter id, signed amount."
+    },
+    "formatter": {
+      "rva": "0x21af850",
+      "zero_filter": "IDs 8..12 jump to 0x21afea0. IDs 13..15 jump to 0x21afd28. Both compare signed amount against zero and skip that row to 0x21b01f4 on equality. If generator yields no usable string, the caller skips printing the whole message."
+    },
+    "message": {
+      "id": 1259,
+      "key": "sysmsg_chat_levelup_stat_change",
+      "english_line": 1242,
+      "template": "Character Statistics changed by {0}",
+      "typed_param0": "content:status",
+      "native_print_rva": "0x29ef060"
+    },
+    "how_to_read": "If the entire chat row and labels are visible and there is no missing message/context, an omitted field has zero net change between the incoming snapshots. A cropped chat line or absent entire message is insufficient."
+  },
+  "same_values_in_character_info": {
+    "provider": {
+      "symbol": "GFxUI_CharInfo.UpdateDataProvider",
+      "export": 50875,
+      "serialized_offset": 10037380,
+      "serialized_size": 2634,
+      "behavior": "Get LP from Outer, build ParameterMappings provider, and assign localized Value with Outer.GetLP().GetTranslationContext()."
+    },
+    "locale": {
+      "symbol": "GFxUI_CharInfo.GetToolTipString",
+      "export": 50839,
+      "serialized_offset": 10035502,
+      "serialized_size": 105,
+      "behavior": "Returns ABLUtils.LocalizePCParam for the requested class/name/subsection."
+    },
+    "render_chain": "PCParam.ENG <PC:Param1st.X/> is evaluated against local PlayerRepInfo by TranslatorPCTag.Translate (0x2626730), PRI property evaluation (0x25f23f0), reflection lookup (0x2409d20) and integer %d formatting.",
+    "prior_formatter_evidence": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase5-original-stat-presentation\\formatter-native-contract.json",
+    "conclusion": "The newer snapshot in the level-update message is the same live PlayerRepInfo field family read by Character Info. Chat gives its eight net changes, not a separate client stat table."
+  },
+  "bounds_and_next_source": "The client code neither computes absolute unequipped bases nor proves which gear/status/adjustment contributions the server included. Client-visible snapshots or complete level-up lines can anchor the observed live curve under known conditions. The server producer of InprevPawnParam/InpawnParam, source tables, or observations with isolated modifiers are needed to recover the unmodified class growth.",
+  "native_slices": [
+    {
+      "role": "script wrapper invokes print function",
+      "rva_start": "0x2386c98",
+      "rva_end_exclusive": "0x2386ca3",
+      "file_offset": 37249176,
+      "raw_hex": "488bd7488bcee8fd289cff"
+    },
+    {
+      "role": "virtual generator and empty-result guard",
+      "rva_start": "0x1d495ef",
+      "rva_end_exclusive": "0x1d49607",
+      "file_offset": 30706159,
+      "raw_hex": "488b014c8d45e8488bd3ff904803000085c00f84d0000000"
+    },
+    {
+      "role": "chat name and print call",
+      "rva_start": "0x1d49651",
+      "rva_end_exclusive": "0x1d49671",
+      "file_offset": 30706257,
+      "raw_hex": "488d150801be02488bc8e8b48ef500904533c0488d55c8488d4dd8e8ef59ca00"
+    },
+    {
+      "role": "typed parameter ID dispatch",
+      "rva_start": "0x21afb62",
+      "rva_end_exclusive": "0x21afbaa",
+      "file_offset": 35319650,
+      "raw_hex": "83f8090f843503000083f80a0f842c03000083f80b0f842303000083f80c0f841a03000083f8080f841103000083f80d0f849001000083f80e0f848701000083f80f0f847e010000"
+    },
+    {
+      "role": "skip zero for IDs 13\u201315",
+      "rva_start": "0x21afd28",
+      "rva_end_exclusive": "0x21afd33",
+      "file_offset": 35320104,
+      "raw_hex": "837cbb08000f84c1040000"
+    },
+    {
+      "role": "skip zero for IDs 8\u201312",
+      "rva_start": "0x21afea0",
+      "rva_end_exclusive": "0x21afeab",
+      "file_offset": 35320480,
+      "raw_hex": "837cbb08000f8449030000"
+    },
+    {
+      "role": "advance to next row after skip",
+      "rva_start": "0x21b01f4",
+      "rva_end_exclusive": "0x21b0221",
+      "file_offset": 35321332,
+      "raw_hex": "4c8b64245833ff8b5d88ffc3895d88488b453048ffc048894530488b8d400100003b5908488bd90f8c2ff7ffff"
+    },
+    {
+      "role": "native SetParam1st wrapper tail",
+      "rva_start": "0x2329c6e",
+      "rva_end_exclusive": "0x2329c73",
+      "file_offset": 36868206,
+      "raw_hex": "e8ddb12b00"
+    },
+    {
+      "role": "copy into live PlayerRepInfo",
+      "rva_start": "0x25e4e50",
+      "rva_end_exclusive": "0x25e4e98",
+      "file_offset": 39731792,
+      "raw_hex": "8b0289814c0200008b42048981500200008b42088981540200008b420c8981580200008b421089815c0200008b42148981600200008b42188981640200008b421c898168020000c3"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "build": 3910747,
+  "installed_commit": "c8fc7b1a40ba2e788ee7586f9c07939d39707730",
+  "source_sha256": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase5-original-skill-growth\\preview-input-growth-contract.json": "27fc415250f64a043af44472037607d2f68411bbf35bdac9aea1acbc4170033c",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase3-original-damage-preview\\preview-contract.json": "ded8f1d5ae082ed5e35f80f2ad4c54d7ba6f2bfdebb1b812e512cafd8558181f",
+    "J:\\Relocated\\Artifacts\\Bless-Duel-186-In-Place-20261119\\release-c8fc7b1a\\installed-receipt.json": "26ae2ac69286ac76a8e4a4745073ebf6cc07ad1cb4ae4bbf17cfcd2a52f6a6fb"
+  },
+  "local_blob_sha256": {
+    "server/combat_parameters.py": "e09bee0f664cbd481032bf34de6a3cafe1879e92452430b12b20a773c324199d",
+    "server/skill_upgrades.py": "632c0b23a6c158884abb974539f33a5478ca3d1f1425c1f5d2874bd74f55114e",
+    "server/starter_campaign.py": "43e3804aa969a84aa6de362b2057e18c633ecc835d4594e504cee95d53b92600"
+  },
+  "direct_screen": {
+    "predicate": "hostile/all, zero base healingAmount, any positive N* or dealingAmount",
+    "records_by_class": {
+      "guardian": 173,
+      "berserker": 228,
+      "assassin": 143,
+      "mage": 213,
+      "ranger": 219,
+      "paladin": 52
+    },
+    "both_weapon_coefficients_in_screen": [
+      {
+        "cid": 1014150,
+        "code": "item_casting_test_killmobs",
+        "eligible": true,
+        "target": "self_area",
+        "heal": "0",
+        "coefficients": {
+          "N_sw": "1",
+          "N_sws": "1",
+          "N_sa": "1",
+          "N_sps": "1",
+          "N_lv": "1",
+          "dealingAmount": "25000"
+        }
+      },
+      {
+        "cid": 1014151,
+        "code": "item_casting_test_burnarea",
+        "eligible": true,
+        "target": "self_area",
+        "heal": "0",
+        "coefficients": {
+          "N_sw": "2",
+          "N_sws": "2",
+          "N_sa": "2",
+          "N_sps": "2",
+          "N_lv": "2",
+          "dealingAmount": "50000"
+        }
+      },
+      {
+        "cid": 1014152,
+        "code": "item_casting_test_beam",
+        "eligible": true,
+        "target": "self_area",
+        "heal": "0",
+        "coefficients": {
+          "N_sw": "3",
+          "N_sws": "3",
+          "N_sa": "3",
+          "N_sps": "3",
+          "N_lv": "3",
+          "dealingAmount": "100000"
+        }
+      },
+      {
+        "cid": 1014153,
+        "code": "item_casting_test_multishot",
+        "eligible": true,
+        "target": "self_area",
+        "heal": "0",
+        "coefficients": {
+          "N_sw": "1",
+          "N_sws": "1",
+          "N_sa": "1",
+          "N_sps": "1",
+          "N_lv": "3",
+          "dealingAmount": "12500"
+        }
+      }
+    ],
+    "both_weapon_coefficients_outside_screen": [
+      {
+        "cid": 722270,
+        "code": "CB1_paladin_skill_new030",
+        "eligible": false,
+        "target": "self",
+        "heal": "1",
+        "coefficients": {
+          "N_sw": "1.5",
+          "N_sws": "1.5",
+          "N_sa": "0.8",
+          "N_sps": "0.8",
+          "N_lv": "5",
+          "dealingAmount": "0"
+        }
+      }
+    ]
+  },
+  "growth": {
+    "counts": {
+      "nSw": 2365,
+      "nSws": 2365,
+      "nSa": 2365,
+      "nSps": 2365
+    },
+    "operation": "percent_inc",
+    "N_lv_rule": "no modifier in inspected growth rows"
+  },
+  "fire": {
+    "skill_cid": 401010,
+    "stance_alias": 401000,
+    "ranks": [
+      {
+        "cid": 401000,
+        "min_pc": 1,
+        "min_sp": 0,
+        "prerequisite_code": "nil",
+        "percent_per_field": 5
+      },
+      {
+        "cid": 401001,
+        "min_pc": 1,
+        "min_sp": 0,
+        "prerequisite_code": "Stance_A_StanceSkill_01_NormalShot_LeftNode_01",
+        "percent_per_field": 5
+      },
+      {
+        "cid": 401002,
+        "min_pc": 1,
+        "min_sp": 0,
+        "prerequisite_code": "Stance_A_StanceSkill_01_NormalShot_LeftNode_02",
+        "percent_per_field": 5
+      },
+      {
+        "cid": 401003,
+        "min_pc": 45,
+        "min_sp": 0,
+        "prerequisite_code": "Stance_A_StanceSkill_01_NormalShot_LeftNode_03",
+        "percent_per_field": 5
+      },
+      {
+        "cid": 401004,
+        "min_pc": 50,
+        "min_sp": 40,
+        "prerequisite_code": "Stance_A_StanceSkill_01_NormalShot_LeftNode_04",
+        "percent_per_field": 5
+      }
+    ],
+    "archived_inputs": {
+      "pc": 50,
+      "fp": 695,
+      "main_weapon": [
+        370,
+        769
+      ],
+      "target_armor": 2313
+    },
+    "rows": [
+      {
+        "rank": 0,
+        "local_base": 337.47,
+        "local_armor_result": 200,
+        "original_client_preview": 337,
+        "N_sw": 0.26,
+        "N_sa": 0.22,
+        "dealingAmount": 8,
+        "N_lv_unchanged": "0.57",
+        "alternative_compound_each_coefficient": 200,
+        "alternative_apply_sum_to_whole_hit": 200
+      },
+      {
+        "rank": 1,
+        "local_base": 352.51847806572914,
+        "local_armor_result": 209,
+        "original_client_preview": 352,
+        "N_sw": 0.27299997210502625,
+        "N_sa": 0.23099999129772186,
+        "dealingAmount": 8,
+        "N_lv_unchanged": "0.57",
+        "alternative_compound_each_coefficient": 209,
+        "alternative_apply_sum_to_whole_hit": 210
+      },
+      {
+        "rank": 2,
+        "local_base": 367.5669897198677,
+        "local_armor_result": 217,
+        "original_client_preview": 367,
+        "N_sw": 0.28599998354911804,
+        "N_sa": 0.24199999868869781,
+        "dealingAmount": 8,
+        "N_lv_unchanged": "0.57",
+        "alternative_compound_each_coefficient": 218,
+        "alternative_apply_sum_to_whole_hit": 220
+      },
+      {
+        "rank": 3,
+        "local_base": 383.61549101769924,
+        "local_armor_result": 227,
+        "original_client_preview": 383,
+        "N_sw": 0.29899999499320984,
+        "N_sa": 0.2529999911785126,
+        "dealingAmount": 9,
+        "N_lv_unchanged": "0.57",
+        "alternative_compound_each_coefficient": 228,
+        "alternative_apply_sum_to_whole_hit": 230
+      },
+      {
+        "rank": 4,
+        "local_base": 398.6639856994152,
+        "local_armor_result": 236,
+        "original_client_preview": 398,
+        "N_sw": 0.31199997663497925,
+        "N_sa": 0.2639999985694885,
+        "dealingAmount": 9,
+        "N_lv_unchanged": "0.57",
+        "alternative_compound_each_coefficient": 239,
+        "alternative_apply_sum_to_whole_hit": 240
+      },
+      {
+        "rank": 5,
+        "local_base": 414.7124973535538,
+        "local_armor_result": 245,
+        "original_client_preview": 414,
+        "N_sw": 0.32499998807907104,
+        "N_sa": 0.2750000059604645,
+        "dealingAmount": 10,
+        "N_lv_unchanged": "0.57",
+        "alternative_compound_each_coefficient": 250,
+        "alternative_apply_sum_to_whole_hit": 250
+      }
+    ]
+  },
+  "boundary": "Original client preview and typed growth only. The PvP values are a static counterfactual. Weapon/coefficient screening covers the base skill record in the six target classes."
+}

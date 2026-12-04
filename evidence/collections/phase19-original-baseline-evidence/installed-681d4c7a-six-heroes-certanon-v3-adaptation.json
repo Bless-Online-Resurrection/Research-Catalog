@@ -1,0 +1,374 @@
+{
+  "issues": [
+    88,
+    90,
+    975,
+    1013
+  ],
+  "target_steam_build": 3910747,
+  "donor_branch": "Bless Unleashed V3 server CL63683",
+  "installed_release": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "authority": {
+    "project_owner_decisions": "G:\\Мой диск\\Bless Online Resurrection\\OWNER-DECISIONS.md",
+    "line": 39,
+    "scope": "Authorized donor adaptation for missing Steam stats for the 1x1 Arena. Exact-source research remains a separate requirement for a true Steam equivalence claim."
+  },
+  "sources": {
+    "G:\\Мой диск\\Bless Online Resurrection\\OWNER-DECISIONS.md": "2bcaae196f3d6b80f67249d13d2f2581dda3fcea6818b854e32bc22da1423dd7",
+    "G:\\Мой диск\\Bless Online Resurrection\\PRIORITY-QUEUE-2026-11-19-20.md": "650564e84673c047430e59397b3a7ca8b0a697369b835191bb25f82bf06aa389",
+    "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\installed-receipt.json": "cc213cf883c1e6cb7ffe86d1796a4a3b081a4ee9d8c6aee84fc865cb8c54f8bc",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-critical-rating-floor-and-skill-order.json": "9d027c0f28e46bd7d67aef09c304ba4b66d88f703f67c444486d4c7b56a8aaa9",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-certanon-armor-level-bounds.json": "d1ead3d2bfb6f0f4c815059125b521dbe7ef6f63f2f94ed26244c7e8637cb4bf",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-1c0961b6-top-gear-mana-costs.json": "f66973932cd57b6f2191fd0c1ea3550a4849d72f3dbbc045c3039e35339f258f",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-assassin-weight-activation-controls.json": "cf7c1d71a1b991f644cbc7d817cc2ed492802a0d6f8c0a870d4b49dcdd39770e",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\donor-conversions\\formula-catalog.json": "2f61cc41019afd227df6e6248ae10b7e8f6360e31fdc0a773b44580833d09e43",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase4-donor-combat-resolution\\formula-catalog.json": "410795a175c784225254f007d1a51cbbc985a509f601714697e18465ad805f73"
+  },
+  "ready_controls": {
+    "crit_chance": {
+      "method": "Use mapped V3 base minimum 1% and post-global-status minimum 1%; apply source-confirmed typed Steam status deltas to the matching channel and the existing skill bonus afterwards. Floor/ordering is a V3 adaptation.",
+      "base_and_post_status_order": "p0 = max(0.05*R/item_lv, .01); pg = max(.01, Steam_global_status_transform(p0)); p_skill = clamp(pg + Steam_skill_crit_delta, 0, 1)",
+      "physical_wire_field": 48,
+      "spell_wire_field": 50,
+      "rating_wire_field": 34,
+      "class_share_by_channel": "Sharing the authorized donor base across the two named Steam output channels is the adaptation choice. Original channel-specific rating conversion is unobserved.",
+      "withstand_controls": "Massacre 1310280 and Pierce 1310330 with status 350170: physical panel 1%, conditional crit 11% for active Withstand. Existing release 10%; signed-until-skill variant 8%. Compare #88/975 evidence."
+    },
+    "crit_power": {
+      "method": "V3 neutral base 1.30 at PC50. Keep Steam raw type35 and critical multiplier type49 separate. A flat Steam +0.10 from 350170 can be added to the V3 base for the specified adapted 1.40 candidate. V3 raw P14 is not the same input scale as Steam +0.10.",
+      "limit": "The author-approved fallback is scoped to missing PC50 Arena inputs. Early Steam Mage and Paladin video bounds do not support asserting universal 1.30 as original behavior."
+    },
+    "armor": {
+      "method": "For the same-level ordinary accepted direct player hit, transfer V3 curve A/(A+3350), without adding any new penetration producer. Select Steam Armor for physical or SpellArmor for magical exactly once.",
+      "pvp_level_scope": "For plain level inputs the observed donor ordinary-level substitution yields min(attacker PCLevel,target PCLevel) in PvP. This table contains PC50 vs PC50 only.",
+      "release_delta": "All six already use physical armor. Direct magical PvP SpellArmor is applied only for Mage as caster. For damage-type scoped candidate share guard with Mage, then leave ongoing DoT and amplification paths untouched.",
+      "example": "All mitigation examples isolate A for 1000 incoming before Armor. No block, parry, Dodge, crit, PvP/reception modifier or temporary status."
+    },
+    "direct_haste": {
+      "method": "For affected prepare/fire use divisor 1+H for Steam direct Haste where source supplies H. V3 neutral speed is 1; for a known +5% or +10% and 700ms donor truncation yields 666ms or 636ms.",
+      "limit": "No rating conversion, cooldown or cast-gate rule is inferred from the donor. These timing controls are separate from the PC50 row."
+    },
+    "mana": {
+      "method": "Retain source-based Steam mana candidates and calculation order for MaxMP and per-tick amounts. Candidate signatures are kept separate from installed fixed caps and rates."
+    },
+    "assassin_weight": {
+      "method": "From Steam final 14 status definitions, level switch and mixed support from historical original Steam. 350170 contribution is explicit above and does not require a critical-rating curve to activate."
+    }
+  },
+  "still_open": [
+    {
+      "field": "Critical rating to original probability/multiplier and exact Steam lower clamp timing",
+      "why": "Second independently controlled Steam rating/chance point and source order are missing. V3 provides a documented candidate for the immediate Arena scope."
+    },
+    {
+      "field": "Passive Hit/SpellHit chance, Dodge/Parry/Block chance, BlockReduce, Spell/RC resist conversions",
+      "why": "The observed V3 active Guard/Evade and its result enum are semantically different. Preserve proved final Steam direct effects and raw fields. Conversions require source or a separate owner-selected reconstruction."
+    },
+    {
+      "field": "Raw rating to Haste and total timing scope",
+      "why": "The V3 effective speed divisor transfers for known direct Haste. It supplies no original rating curve or global timing contract."
+    },
+    {
+      "field": "Final Steam server equivalence across support skills, conditional PvE/PvP and levels",
+      "why": "Full artifact retains exact bounds and original cross-level resource controls. This PC50 adaptation does not settle independent original mechanics."
+    }
+  ],
+  "active_six": [
+    {
+      "hero": "Hierionguard",
+      "class": "guardian",
+      "pc": 50,
+      "saved_active_stance": 140004,
+      "release": {
+        "max_hp": 18486,
+        "fighting_power": 551,
+        "ability_power": 0,
+        "armor": 6338,
+        "spell_armor": 0,
+        "primary_resource": {
+          "label": "Bravery",
+          "capacity": 10,
+          "character_info_literal_or_cap": 5
+        },
+        "physical_crit_percent": 0.0,
+        "spell_crit_percent": 0.0,
+        "critical_multiplier": 1.3,
+        "incoming_direct_effects": {
+          "dodge_chance": 0,
+          "gap_miss_same_level": 0,
+          "block_chance_physical": 0.04,
+          "parry_chance_physical": 0,
+          "parry_amount": 0
+        }
+      },
+      "steam_reconstruction": {
+        "fighting_power": 551,
+        "ability_power": 0,
+        "critical_rating": 58,
+        "critical_power_flat": 0,
+        "physical_status_crit_delta_pp": 0.0,
+        "primary_resource_candidate_capacity": 10
+      },
+      "adapted_v3": {
+        "physical_crit_percent": 1.0,
+        "spell_crit_percent": 1.0,
+        "base_v3_critical_multiplier": 1.3,
+        "critical_multiplier_when_steam_flat_is_applied_to_v3_base": 1.3,
+        "physical_armor_reduction_percent": 65.4211,
+        "spell_armor_reduction_percent": 0.0,
+        "ordinary_1000_physical_hp_loss": 346,
+        "ordinary_1000_magical_hp_loss": 1000
+      }
+    },
+    {
+      "hero": "Rrr",
+      "class": "berserker",
+      "pc": 50,
+      "saved_active_stance": 200020,
+      "release": {
+        "max_hp": 12674,
+        "fighting_power": 708,
+        "ability_power": 0,
+        "armor": 5218,
+        "spell_armor": 0,
+        "primary_resource": {
+          "label": "Anger",
+          "capacity": 100,
+          "character_info_literal_or_cap": 100
+        },
+        "physical_crit_percent": 0.0,
+        "spell_crit_percent": 0.0,
+        "critical_multiplier": 1,
+        "incoming_direct_effects": {
+          "dodge_chance": 0,
+          "gap_miss_same_level": 0,
+          "block_chance_physical": 0,
+          "parry_chance_physical": 0.05,
+          "parry_amount": 848
+        }
+      },
+      "steam_reconstruction": {
+        "fighting_power": 708,
+        "ability_power": 0,
+        "critical_rating": 117,
+        "critical_power_flat": 0,
+        "physical_status_crit_delta_pp": 0.0,
+        "primary_resource_candidate_capacity": 100
+      },
+      "adapted_v3": {
+        "physical_crit_percent": 1.0,
+        "spell_crit_percent": 1.0,
+        "base_v3_critical_multiplier": 1.3,
+        "critical_multiplier_when_steam_flat_is_applied_to_v3_base": 1.3,
+        "physical_armor_reduction_percent": 60.901,
+        "spell_armor_reduction_percent": 0.0,
+        "ordinary_1000_physical_hp_loss": 391,
+        "ordinary_1000_magical_hp_loss": 1000
+      }
+    },
+    {
+      "hero": "Paladin",
+      "class": "paladin",
+      "pc": 50,
+      "saved_active_stance": 700010,
+      "release": {
+        "max_hp": 16125,
+        "fighting_power": 494,
+        "ability_power": 548,
+        "armor": 6338,
+        "spell_armor": 0,
+        "primary_resource": {
+          "label": "Mana",
+          "capacity": 5000,
+          "character_info_literal_or_cap": 5000
+        },
+        "physical_crit_percent": 0.0,
+        "spell_crit_percent": 0.0,
+        "critical_multiplier": 1,
+        "incoming_direct_effects": {
+          "dodge_chance": 0,
+          "gap_miss_same_level": 0,
+          "block_chance_physical": 0.05,
+          "parry_chance_physical": 0,
+          "parry_amount": 0
+        }
+      },
+      "steam_reconstruction": {
+        "fighting_power": 600,
+        "ability_power": 602,
+        "critical_rating": 58,
+        "critical_power_flat": 0,
+        "physical_status_crit_delta_pp": 0.0,
+        "primary_resource_candidate_capacity": 1876,
+        "mana_clock": {
+          "release_mp_per_sec": 5,
+          "steam_candidate_peace_combat": [
+            163,
+            81
+          ],
+          "steam_candidate_without_wisdom_transfer_cap": 434
+        }
+      },
+      "adapted_v3": {
+        "physical_crit_percent": 1.0,
+        "spell_crit_percent": 1.0,
+        "base_v3_critical_multiplier": 1.3,
+        "critical_multiplier_when_steam_flat_is_applied_to_v3_base": 1.3,
+        "physical_armor_reduction_percent": 65.4211,
+        "spell_armor_reduction_percent": 0.0,
+        "ordinary_1000_physical_hp_loss": 346,
+        "ordinary_1000_magical_hp_loss": 1000
+      }
+    },
+    {
+      "hero": "Bobby",
+      "class": "ranger",
+      "pc": 50,
+      "saved_active_stance": 400010,
+      "release": {
+        "max_hp": 10787,
+        "fighting_power": 695,
+        "ability_power": 0,
+        "armor": 3725,
+        "spell_armor": 0,
+        "primary_resource": {
+          "label": "Concentration",
+          "capacity": 100,
+          "character_info_literal_or_cap": 100
+        },
+        "physical_crit_percent": 2.0,
+        "spell_crit_percent": 0.0,
+        "critical_multiplier": 1,
+        "incoming_direct_effects": {
+          "dodge_chance": 0,
+          "gap_miss_same_level": 0,
+          "block_chance_physical": 0,
+          "parry_chance_physical": 0,
+          "parry_amount": 0
+        }
+      },
+      "steam_reconstruction": {
+        "fighting_power": 695,
+        "ability_power": 0,
+        "critical_rating": 69,
+        "critical_power_flat": 0,
+        "physical_status_crit_delta_pp": 2.0,
+        "primary_resource_candidate_capacity": 100
+      },
+      "adapted_v3": {
+        "physical_crit_percent": 3.0,
+        "spell_crit_percent": 1.0,
+        "base_v3_critical_multiplier": 1.3,
+        "critical_multiplier_when_steam_flat_is_applied_to_v3_base": 1.3,
+        "physical_armor_reduction_percent": 52.6502,
+        "spell_armor_reduction_percent": 0.0,
+        "ordinary_1000_physical_hp_loss": 473,
+        "ordinary_1000_magical_hp_loss": 1000
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "class": "mage",
+      "pc": 50,
+      "saved_active_stance": 502,
+      "release": {
+        "max_hp": 11063,
+        "fighting_power": 0,
+        "ability_power": 579,
+        "armor": 2313,
+        "spell_armor": 305,
+        "primary_resource": {
+          "label": "Mana",
+          "capacity": 5000,
+          "character_info_literal_or_cap": 5000
+        },
+        "physical_crit_percent": 0.0,
+        "spell_crit_percent": 0.0,
+        "critical_multiplier": 1,
+        "incoming_direct_effects": {
+          "dodge_chance": 0.06,
+          "gap_miss_same_level": 0,
+          "block_chance_physical": 0,
+          "parry_chance_physical": 0,
+          "parry_amount": 0
+        }
+      },
+      "steam_reconstruction": {
+        "fighting_power": 0,
+        "ability_power": 579,
+        "critical_rating": 119,
+        "critical_power_flat": 0,
+        "physical_status_crit_delta_pp": 0.0,
+        "primary_resource_candidate_capacity": 9156,
+        "mana_clock": {
+          "release_mp_per_sec": 34,
+          "steam_candidate_peace_combat_no_local_insight": [
+            182,
+            91
+          ],
+          "steam_candidate_with_local_insight": [
+            184,
+            92
+          ]
+        }
+      },
+      "adapted_v3": {
+        "physical_crit_percent": 1.0,
+        "spell_crit_percent": 1.0,
+        "base_v3_critical_multiplier": 1.3,
+        "critical_multiplier_when_steam_flat_is_applied_to_v3_base": 1.3,
+        "physical_armor_reduction_percent": 40.8441,
+        "spell_armor_reduction_percent": 8.3447,
+        "ordinary_1000_physical_hp_loss": 592,
+        "ordinary_1000_magical_hp_loss": 917
+      }
+    },
+    {
+      "hero": "atsasin",
+      "class": "assassin",
+      "pc": 50,
+      "saved_active_stance": 300020,
+      "release": {
+        "max_hp": 11725,
+        "fighting_power": 502,
+        "ability_power": 0,
+        "armor": 4283,
+        "spell_armor": 0,
+        "primary_resource": {
+          "label": "Malevolence",
+          "capacity": 100,
+          "character_info_literal_or_cap": 100
+        },
+        "physical_crit_percent": 0.0,
+        "spell_crit_percent": 0.0,
+        "critical_multiplier": 1,
+        "incoming_direct_effects": {
+          "dodge_chance": 0.1,
+          "gap_miss_same_level": 0,
+          "block_chance_physical": 0,
+          "parry_chance_physical": 0,
+          "parry_amount": 0
+        }
+      },
+      "steam_reconstruction": {
+        "fighting_power": 517,
+        "ability_power": 0,
+        "critical_rating": 92,
+        "critical_power_flat": 0.1,
+        "physical_status_crit_delta_pp": -3.0,
+        "primary_resource_candidate_capacity": 100
+      },
+      "adapted_v3": {
+        "physical_crit_percent": 1.0,
+        "spell_crit_percent": 1.0,
+        "base_v3_critical_multiplier": 1.3,
+        "critical_multiplier_when_steam_flat_is_applied_to_v3_base": 1.4,
+        "physical_armor_reduction_percent": 56.1116,
+        "spell_armor_reduction_percent": 0.0,
+        "ordinary_1000_physical_hp_loss": 439,
+        "ordinary_1000_magical_hp_loss": 1000
+      }
+    }
+  ]
+}

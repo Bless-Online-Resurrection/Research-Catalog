@@ -1,0 +1,53 @@
+Независимый source-review — per-arrow Venom
+Дата:2026-12-01
+HEAD080796d03facbdb8295a40cc36ff0398412ea07f
+BASEcd9281b45f1126df14ede5ed85b4b2eb213b7d7d
+TREEa8799a90115438ede1cb1812fae2f6f40f47a654
+Реплика:J:/Relocated/Workspaces/Bless-Ranger-Use-Buffs-20261201
+Объём:полный diff четырёх файлов +275/-21 и непосредственные launch/hit/periodic consumers. Старый план не использован как одобрение реализации.
+
+Результат:bounded static PASS. В указанной дельте и прочитанных непосредственных зависимостях незакрытых P1/P2 не найдено. Это source-результат, не runtime/игровая приёмка или разрешение merge/install.
+
+Первичные данные
+- PCSkillInfo.xml402255..259 (строки28949..28953) связывает B RIGHT с фактическим full firing402253/root402250;405155..159 (31221..31225) связывает E RIGHT с405150. Exact пустые growth children/attach nil/root/class/node IDs проверяются arrow_growth_supported до generic fallback.
+- Прямой Steam ENG PCSkillInfo.ENG14984..14988: B первая покупка заменяет slow на6% per-shot Venom, последующие+6п.п.;15664..15668 E2% затем+2п.п. Итого B6/12/18/24/30%, E2/4/6/8/10%.
+- Старые KOR fingerprints10/15/20/25/30 и5+1+1+1+1 отличаются от ENG; код явно отделяет их source guard от активной ENG arithmetic. Не выдаёт это за совпадающие оригинальные версии.
+- PCSkillInfo.xml:3561+ содержит7 launchMoment полного B и4329+11 launchMoment E. begin_arrow проверяет именно authored count/последовательный ordinal, не создаёт дополнительные выстрелы.
+- Переиспользован existing native Venom4102005/source-9400000, предел3слоя/10с/2с; новых AS, ёмкостей, чисел периодического урона или roll-on-miss не добавлено.
+
+Оплата и снимок
+- _ranks читает только action_wire1, проверяет непрерывность оплаченной ветви. B capture делается в серверном charge state до await; release передаёт reserved snapshot только full402253. Поддельный ordinary402253 или partial не получает этот owner. E capture происходит в обычном admitted attack.
+- arm следует после существующих launch и apply costs; сохраняются session/resource writer и порядок без второго списания. task/cid/active CID, cancelled/interrupted, upgrades/chain identity, life/world/warp generation/scope/round/visibility проверяются перед arm и каждым фактическим HP writer.
+- WeakKeyDictionary не имеет отдельного сильного Task поля в value; existing finally и skill_finished удаляют ledger. Это не самостоятельное доказательство отсутствия любого возможного удержания через общий caster graph; явные нормальные cleanup-пути прочитаны.
+
+Принятый контакт / однократность
+- NPC actual apply_skill_hits берёт current_arrow, фиксирует реальные recipients/status owners/life до HP, затем commit_hit_status вызывается после принятого HP и только с accepted chance для живой цели. Непопадание/уклонение/сопротивление/иммунный результат не создают новый Venom roll.
+- ArenaApplication хранит private snapshot. apply_hit_effects разрешает привязку только issued application до receipt; проверяет иной повторно подставленный arrow. После commit существующий receipt и commit_hit_effects фильтруют MISS/DODGE/RESIST/IMMUNE/dead. Повторная публикация возвращает уже сохранённый batch.
+- _claim_arrow проверяет exact current ordinal impact, исходные target/object/status owner/life, context и task ledger; targetSID заносится в claimed ДО RNG/stack. Неудачный roll и исключение после claim не дают второй попытки. После последующей отмены/смены profile принятый HP не интерпретируется как откат, но новая жизнь/выход из scope отвергаются.
+- B rank0 сохраняет прежний full-release target slow через общий postHP hook, включая legacy nonshared NPC. Paid B не применяет slow даже при неудачном proc; E rank0 не выдаёт ни slow, ни Venom. Partial B не охватывается новым hook и прежде тоже не имел full slow.
+- Новому Venom на legacy nonshared NPC намеренно не выдан ослабленный origin: он сохраняет прежний обязательный shared-NPC life proof либо issued arena receipt. Это граница existing origin, не полный охват всех возможных NPC owners.
+
+Периодический путь / остальные эффекты
+- VENOM_SKILLS включает обе новые firingCID и используется одновременно в HIT_CIDS и periodic_raw expected_skills. RangerOrigin сохраняет exact skill/source/target/owner/life/scope; periodic_raw дополнительно требует actual active state identity/source4102005/снимок. Настоящие существующие NPC/arena periodic readers вызывают этот helper; код не ограничился визуальным status carrier.
+- Snapshot FP/weapon/precision/PvP amplification и существующая formula/refresh/cleanse/immunity/stack cap сохраняются. AllDMG проверяется до нового random; debuff immunity проверяется существующим atomic periodic_admit перед применением. Наличие latter не означает отсутствия расхода RNG при одной только debuff immunity: никаких новых обещаний о RNG для этого случая в PASS нет.
+- Остальные poison/bottle ветви не переписаны. Базовое замедление перемещено в общий accepted postHP owner, так что его подавление и новая вероятность берутся из одного captured rank.
+- Новое время наложения использует существующую postHP фазу проекта. Это не доказательство retail ordering. Transport publication отделена от synchronous commit; claim/cached batch не слепо повторяют proc при ошибке отправки.
+
+Выполнено только чтение pinned Git/source/XML/ENG. Source/GitHub/live не менялись. Тесты/smoke/AST/import/компиляция/SQL/БД/сервер/игра не запускались. При переносе на другую базу и композиции требуется адресная сверка текущих callers, старый PASS не переносится автоматически.
+
+Адресная сверка композиции поверх установленной основы
+Дата:2026-12-01
+HEADaf83f97228163ab8777f759badf8fcfdfc27808b
+BASEfe5dcfbbe8c5e386dfe116db7ecf5322e2efc850
+TREE3afe7cfe37af7afc2a32d4382945529abee940ec
+Рабочая копия:J:/Relocated/Workspaces/Bless-Ranger-Penetrating-Right-20261130
+
+Результат:bounded source-composition PASS. Новых P1/P2 в адресно прочитанных стыках не найдено. Это отдельное заключение новой пары, не автоматический перенос прежнего PASS.
+- Дельта к fe5dcfbb снова ровно четыре файла +275/-21. ranger_poisons blob a6a1f2581a3ac32f898612a78e9daa04c96d2393 и arena_impacts blob296aa1103d409dbdc7c6e195090b71201161229b в точности равны проверенному080796d0.
+- Дополнительно прочитан реальный конечный Starter loop: Venom begin_arrow сохраняется перед hit_owner; C403070 отдельно записывает use.trap_arrow=index. Эти ветви имеют разные CIDs/ledgers и не делят ordinal/claimed set. Venom bind/preHP/postHP argument и finally/done cleanup подключены к конечным callers.
+- Изменения относительно080796d0 в Starter/SkillUpgrades — существующий Destiny и C-trap код. Новый poison guard сохраняет ranger_trap_cooldown_rank/paid403075..79; не меняет их matcher. postHP Destiny accepted_contact и trap damage/once claims остаются на своих местах и не подменяются новым RangerOrigin.
+- ranger_prudence.py, ranger_precise_aim_owner.py и ranger_destiny_buffs.py не изменены относительно fe5dcfbb. destiny_buff_spent/trap_owner/trap_spent_arrows не перезаписываются Venom ledger.
+- Poison snapshot в конечном ranger_poisons по-прежнему включает precise.damage_modifiers(cid) в same deal_amplification group до PvP amplification. Новая claim/stack логика не расходует Precise uses повторно по каждому poison tick.
+- Сохранены все границы предыдущего отзыва: новая Venom требует shared-NPC либо реального issued Arena receipt; legacy nonshared получает только прежний base slow без paidRIGHT. При одной debuff immunity возможен RNG до отказа periodic_admit; это явно не абсолютное noRNG при всех иммунностях. PostHP ordering остаётся адаптером проекта.
+
+Только pinned source/Git чтение и запись этого отзыва; source/live/GitHub не менялись. Ноль запусков игры/сервера/тестов/smoke/AST/import/compile/SQL/БД. Фактическую установленную основу и последующую установку этот отзыв не проверяет.

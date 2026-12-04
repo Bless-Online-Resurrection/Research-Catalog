@@ -1,0 +1,215 @@
+{
+  "reference_release": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "target_steam_build": 3910747,
+  "issues": [
+    1717,
+    944,
+    947,
+    975
+  ],
+  "archive_sources": {
+    "PCSkillInfo.xml": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    "AbnormalStatusInfo.xml": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    "bless.sqlite3": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\database-backups\\bless.sqlite3",
+      "sha256": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90"
+    },
+    "installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json",
+      "sha256": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163"
+    },
+    "installed-01a14466-unsupported-control-before-hp-commit.json": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-01a14466-unsupported-control-before-hp-commit.json",
+      "sha256": "6fc6d148a47e187a891fcf47fad478295645becf7d3272ece9024db1f91ac091"
+    }
+  },
+  "pr_1765": {
+    "head": "456526a337e08e32074a8c763d148907b39ae550",
+    "state_at_read": "OPEN",
+    "approved_review": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/pull/1765#pullrequestreview-5992779653",
+    "installed_arena_impacts_blob_matches_diff_base": "6ec850fd958209d48b9ad5a58dab9abed8664292"
+  },
+  "saved_inputs": {
+    "MagePedik": {
+      "current_stance": 502,
+      "secondary_stance": 504,
+      "saved_deck_aliases": [
+        504,
+        502,
+        541001,
+        542001,
+        543001,
+        521001,
+        522001,
+        523001,
+        50001,
+        50007,
+        50008,
+        50006
+      ]
+    },
+    "Paladin": {
+      "current_stance": 700010,
+      "secondary_stance": 700020,
+      "saved_deck_aliases": [
+        700010,
+        700020,
+        721001,
+        722001,
+        723001,
+        711001,
+        712001,
+        713001,
+        701108,
+        701101,
+        701104,
+        701107
+      ]
+    }
+  },
+  "planned_flame_needs_saved_slot": true,
+  "regular_burn_origins_per_stance": {
+    "501": {
+      "541080": {
+        "skills": [
+          541080
+        ],
+        "keys": []
+      },
+      "541130": {
+        "skills": [
+          541120,
+          541091,
+          541130
+        ],
+        "keys": [
+          "Y",
+          "Y"
+        ]
+      }
+    },
+    "502": {},
+    "504": {
+      "541131": {
+        "skills": [
+          541390,
+          541052,
+          541131
+        ],
+        "keys": [
+          "R",
+          "R"
+        ]
+      }
+    }
+  },
+  "insight_paths": {
+    "751260": {
+      "skills": [
+        751250,
+        751260
+      ],
+      "keys": [
+        "R"
+      ]
+    }
+  },
+  "statuses": {
+    "420010": {
+      "duration": 12,
+      "period": 2,
+      "direct_parameters": []
+    },
+    "7521032": {
+      "duration": 60,
+      "period": 0,
+      "direct_parameters": [
+        {
+          "param_type": "deal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "20",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7521038": {
+      "duration": 6,
+      "period": 0,
+      "direct_parameters": [
+        {
+          "param_type": "receive_magical_deal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "40",
+          "modifyHPorMP": "true"
+        }
+      ]
+    }
+  },
+  "mixed_upstream_release_failure": {
+    "skill": 541390,
+    "profile": [
+      "push",
+      0,
+      6,
+      15
+    ],
+    "before_chain_applied": true,
+    "issue": 944
+  },
+  "selected_nonstance_no_regular_burn": [
+    550010,
+    550070,
+    550080,
+    550060
+  ],
+  "excluded_reactive_armor_burn": 550071,
+  "controls": {
+    "flame_if_added_to_saved_deck": {
+      "base_weapon_and_power_amount": 324.1431,
+      "chain_multiplier": 1.0,
+      "cases": {
+        "burn_cast_before_brand": {
+          "raw_before_target": 340.350255,
+          "periodic_raw_per_tick": 6.8070051,
+          "installed_round_per_tick": 7,
+          "pr1765_round_with_rank_zero_insight": 4,
+          "pr1765_round_without_current_insight": 7
+        },
+        "burn_cast_after_brand_landed": {
+          "raw_before_target": 275.521635,
+          "periodic_raw_per_tick": 5.5104327,
+          "installed_round_per_tick": 6,
+          "pr1765_round_with_rank_zero_insight": 3,
+          "pr1765_round_without_current_insight": 6
+        }
+      }
+    },
+    "mixed_after_upstream_admission_repair_two_landed_chain_steps": {
+      "base_weapon_and_power_amount": 888.5372,
+      "chain_multiplier": 1.5,
+      "cases": {
+        "burn_cast_before_brand": {
+          "raw_before_target": 1332.8058,
+          "periodic_raw_per_tick": 26.656116,
+          "installed_round_per_tick": 27,
+          "pr1765_round_with_rank_zero_insight": 16,
+          "pr1765_round_without_current_insight": 27
+        },
+        "burn_cast_after_brand_landed": {
+          "raw_before_target": 1066.24464,
+          "periodic_raw_per_tick": 21.3248928,
+          "installed_round_per_tick": 21,
+          "pr1765_round_with_rank_zero_insight": 13,
+          "pr1765_round_without_current_insight": 21
+        }
+      }
+    }
+  },
+  "scope": "Static landed hit and periodic tick after admission. Rank zero Armor of Insight is sampled at tick. Paladin SpellArmor is zero. Outgoing Flame and Brand percentages add in the same group; attached Burn retains the earlier outgoing source amount. No provisional coefficient is asserted as original Steam."
+}

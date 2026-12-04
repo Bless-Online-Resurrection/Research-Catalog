@@ -1,0 +1,676 @@
+{
+  "scope": "Steam 3910747 player charge movement, tooltips and native paths, no runtime measurement",
+  "sources": [
+    {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml",
+      "sha256": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f"
+    }
+  ],
+  "native_exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+  "charge_rows": [
+    {
+      "cid": 12450,
+      "cls": "berserker",
+      "code": "Berserker_skill_new001A_charging",
+      "name": "Trick Attack",
+      "name_line": 18,
+      "description_line": 2308,
+      "description_caster_slow_percent": 75,
+      "description_caster_speed_factor": 0.25,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 12453,
+      "cls": "berserker",
+      "code": "Berserker_skill_new001A_charging_2",
+      "name": "Trick Attack",
+      "name_line": 21,
+      "description_line": 2311,
+      "description_caster_slow_percent": 75,
+      "description_caster_speed_factor": 0.25,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 12490,
+      "cls": "berserker",
+      "code": "Berserker_skill_new005_charging",
+      "name": "Skull Crusher",
+      "name_line": 23,
+      "description_line": 2313,
+      "description_caster_slow_percent": 75,
+      "description_caster_speed_factor": 0.25,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 12494,
+      "cls": "berserker",
+      "code": "Berserker_skill_new005_charging_2",
+      "name": "Skull Crusher",
+      "name_line": 27,
+      "description_line": 2317,
+      "description_caster_slow_percent": 75,
+      "description_caster_speed_factor": 0.25,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 12500,
+      "cls": "berserker",
+      "code": "Berserker_skill_new006_charging",
+      "name": "Skull Cleaver",
+      "name_line": 28,
+      "description_line": 2318,
+      "description_caster_slow_percent": 75,
+      "description_caster_speed_factor": 0.25,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 12504,
+      "cls": "berserker",
+      "code": "Berserker_skill_new006_charging_2",
+      "name": "Skull Cleaver",
+      "name_line": 32,
+      "description_line": 2322,
+      "description_caster_slow_percent": 75,
+      "description_caster_speed_factor": 0.25,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 12570,
+      "cls": "berserker",
+      "code": "Berserker_skill_new013_charging",
+      "name": "Decapitate",
+      "name_line": 41,
+      "description_line": 2331,
+      "description_caster_slow_percent": 75,
+      "description_caster_speed_factor": 0.25,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 12575,
+      "cls": "berserker",
+      "code": "Berserker_skill_new013_charging_2",
+      "name": "Decapitate",
+      "name_line": 46,
+      "description_line": 2336,
+      "description_caster_slow_percent": 75,
+      "description_caster_speed_factor": 0.25,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210050,
+      "cls": "berserker",
+      "code": "berserker_stance_01_startskill01_finish01_realdata",
+      "name": "Trick Attack",
+      "name_line": 156,
+      "description_line": 2446,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210080,
+      "cls": "berserker",
+      "code": "berserker_stance_01_startskill02_realdata",
+      "name": "Skull Crusher",
+      "name_line": 161,
+      "description_line": 2451,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210130,
+      "cls": "berserker",
+      "code": "berserker_stance_01_startskill02_finish02_realdata",
+      "name": "Skull Crusher",
+      "name_line": 169,
+      "description_line": 2459,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210140,
+      "cls": "berserker",
+      "code": "berserker_stance_01_startskill02_finish03_realdata",
+      "name": "Skull Cleaver",
+      "name_line": 173,
+      "description_line": 2463,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210280,
+      "cls": "berserker",
+      "code": "berserker_stance_02_startskill01_finish03_realdata",
+      "name": "Decapitate",
+      "name_line": 191,
+      "description_line": 2481,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210340,
+      "cls": "berserker",
+      "code": "berserker_stance_02_startskill02_finish02_realdata",
+      "name": "Skull Crusher",
+      "name_line": 201,
+      "description_line": 2491,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210490,
+      "cls": "berserker",
+      "code": "berserker_stance_03_startskill01_finish03_realdata",
+      "name": "Skull Crusher",
+      "name_line": 219,
+      "description_line": 2509,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210500,
+      "cls": "berserker",
+      "code": "berserker_stance_03_startskill02_realdata",
+      "name": "Decapitate",
+      "name_line": 223,
+      "description_line": 2513,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210550,
+      "cls": "berserker",
+      "code": "berserker_stance_03_startskill02_finish02_realdata",
+      "name": "Skull Crusher",
+      "name_line": 232,
+      "description_line": 2522,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210700,
+      "cls": "berserker",
+      "code": "berserker_stance_04_startskill01_finish03_realdata",
+      "name": "Decapitate",
+      "name_line": 250,
+      "description_line": 2540,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210710,
+      "cls": "berserker",
+      "code": "berserker_stance_04_startskill02_realdata",
+      "name": "Trick Attack",
+      "name_line": 255,
+      "description_line": 2545,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210750,
+      "cls": "berserker",
+      "code": "berserker_stance_04_startskill02_finish01_realdata",
+      "name": "Trick Attack",
+      "name_line": 261,
+      "description_line": 2551,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 210770,
+      "cls": "berserker",
+      "code": "berserker_stance_04_startskill02_finish03_realdata",
+      "name": "Skull Cleaver",
+      "name_line": 265,
+      "description_line": 2555,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 211040,
+      "cls": "berserker",
+      "code": "berserker_stance_05_startskill01_finish02_realdata",
+      "name": "Decapitate",
+      "name_line": 295,
+      "description_line": 2585,
+      "description_caster_slow_percent": 25,
+      "description_caster_speed_factor": 0.75,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_unable"
+    },
+    {
+      "cid": 401050,
+      "cls": "ranger",
+      "code": "Stance_A_StanceSkill_01_QTESkill_04_TakeAimShooting_charging_Activate",
+      "name": "Focused Shot",
+      "name_line": 491,
+      "description_line": 2781,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 401110,
+      "cls": "ranger",
+      "code": "Stance_A_StanceSkill_02_TakeAimShooting_charging_Activate",
+      "name": "Focused Shot",
+      "name_line": 496,
+      "description_line": 2786,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 401160,
+      "cls": "ranger",
+      "code": "Stance_A_StanceSkill_02_QTESkill_05_Sniping_charging_Activate",
+      "name": "Snipe",
+      "name_line": 503,
+      "description_line": 2793,
+      "description_caster_slow_percent": 50,
+      "description_caster_speed_factor": 0.5,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 402010,
+      "cls": "ranger",
+      "code": "Stance_B_StanceSkill_01_Sniping_charging_Activate",
+      "name": "Snipe",
+      "name_line": 520,
+      "description_line": 2810,
+      "description_caster_slow_percent": 50,
+      "description_caster_speed_factor": 0.5,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 402050,
+      "cls": "ranger",
+      "code": "Stance_B_StanceSkill_01_QTESkill_04_TakeAimShooting_charging_Activate",
+      "name": "Focused Shot",
+      "name_line": 528,
+      "description_line": 2818,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 402110,
+      "cls": "ranger",
+      "code": "Stance_B_StanceSkill_02_TakeAimShooting_charging_Activate",
+      "name": "Focused Shot",
+      "name_line": 533,
+      "description_line": 2823,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 402150,
+      "cls": "ranger",
+      "code": "Stance_B_StanceSkill_02_QTESkill_04_TakeAimShooting_charging_Activate",
+      "name": "Focused Shot",
+      "name_line": 539,
+      "description_line": 2829,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 402160,
+      "cls": "ranger",
+      "code": "Stance_B_StanceSkill_02_QTESkill_05_Sniping_charging_Activate",
+      "name": "Snipe",
+      "name_line": 542,
+      "description_line": 2832,
+      "description_caster_slow_percent": 50,
+      "description_caster_speed_factor": 0.5,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 402250,
+      "cls": "ranger",
+      "code": "Stance_B_StanceSkill_03_QTESkill_04_Fusillade2_charging_Activate",
+      "name": "Focused Fire",
+      "name_line": 552,
+      "description_line": 2842,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 403050,
+      "cls": "ranger",
+      "code": "Stance_C_StanceSkill_01_QTESkill_04_TakeAimShooting_charging_Activate",
+      "name": "Focused Shot",
+      "name_line": 563,
+      "description_line": 2853,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 404050,
+      "cls": "ranger",
+      "code": "Stance_D_StanceSkill_01_QTESkill_04_Fusillade2_charging_Activate",
+      "name": "Focused Fire",
+      "name_line": 595,
+      "description_line": 2885,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 404110,
+      "cls": "ranger",
+      "code": "Stance_D_StanceSkill_02_Sniping_charging_Activate",
+      "name": "Snipe",
+      "name_line": 601,
+      "description_line": 2891,
+      "description_caster_slow_percent": 50,
+      "description_caster_speed_factor": 0.5,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 404260,
+      "cls": "ranger",
+      "code": "Stance_D_StanceSkill_03_QTESkill_05_TakeAimShooting_charging_Activate",
+      "name": "Focused Shot",
+      "name_line": 617,
+      "description_line": 2907,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 422070,
+      "cls": "ranger",
+      "code": "Ra_Sniping_charging",
+      "name": "Snipe",
+      "name_line": 693,
+      "description_line": 2983,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": 0,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": true,
+      "mobility_type": "movecast_unable_movefiring_able"
+    },
+    {
+      "cid": 422075,
+      "cls": "ranger",
+      "code": "Ra_Sniping_charging_1",
+      "name": "Snipe",
+      "name_line": 698,
+      "description_line": 2988,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": 0,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": true,
+      "mobility_type": "movecast_unable_movefiring_able"
+    },
+    {
+      "cid": 422110,
+      "cls": "ranger",
+      "code": "Ra_Fusillade2_charging",
+      "name": "Focused Fire",
+      "name_line": 706,
+      "description_line": 2996,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_unable_movefiring_able"
+    },
+    {
+      "cid": 422360,
+      "cls": "ranger",
+      "code": "Ra_TakeAimShooting_charging",
+      "name": "Focused Shot",
+      "name_line": 741,
+      "description_line": 3031,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 422363,
+      "cls": "ranger",
+      "code": "Ra_TakeAimShooting_charging_1",
+      "name": "Focused Shot",
+      "name_line": 744,
+      "description_line": 3034,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": true,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_able_movefiring_able"
+    },
+    {
+      "cid": 422380,
+      "cls": "ranger",
+      "code": "Ra_ElbowCharge",
+      "name": "[Temporary] kneeling",
+      "name_line": 748,
+      "description_line": 3038,
+      "description_caster_slow_percent": null,
+      "description_caster_speed_factor": null,
+      "description_explicitly_allows_moving": false,
+      "description_explicitly_immobilizes": false,
+      "mobility_type": "movecast_unable_movefiring_able"
+    }
+  ],
+  "native_rvas": {
+    "mobility": {
+      "parser": "0x27b4512–0x27b4531",
+      "mapping": "0x2773250–0x27732b8",
+      "script_wrapper": "0x2386a90"
+    },
+    "charge_start": {
+      "wire": 533,
+      "wrapper": "0x1e2a210",
+      "native_handler": "0x2892bb0",
+      "script_dispatch": "0x2189130"
+    },
+    "charge_progress": {
+      "wire": 91,
+      "wrapper": "0x1e22c20",
+      "native_handler": "0x2892d90",
+      "script_dispatch": "0x2159400"
+    },
+    "parameter_update": {
+      "wire": 661,
+      "wrapper": "0x1ec1ba0",
+      "param_type_mapper": "0x24e2290",
+      "script_dispatch": "0x2161060",
+      "native_first_pass": "0x2800e20 immediate return",
+      "script_paths": [
+        "NETHandler.SC_UPDATE_PARAM_REP",
+        "BLNetHandler.SC_UPDATE_PARAM_REP"
+      ]
+    }
+  },
+  "movement_statuses": [
+    {
+      "skill_cid": 401050,
+      "node_cids": [
+        401045,
+        401046,
+        401047,
+        401048,
+        401049
+      ],
+      "status_cids": [
+        4001045,
+        4001046,
+        4001047,
+        4001048,
+        4001049
+      ],
+      "percent": [
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "seconds": 1,
+      "description_activation": "used while fully charged",
+      "growth_line": 27722,
+      "eng_line": 14624,
+      "status_line": 20834
+    },
+    {
+      "skill_cid": 402050,
+      "node_cids": [
+        402050,
+        402051,
+        402052,
+        402053,
+        402054
+      ],
+      "status_cids": [
+        4002050,
+        4002051,
+        4002052,
+        4002053,
+        4002054
+      ],
+      "percent": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "seconds": 2,
+      "description_activation": "ENG and Neowiz mention full charge; Korean growth comment says begin charge and differs by rank",
+      "growth_line": 28524,
+      "eng_line": 14839,
+      "status_line": 20977
+    },
+    {
+      "skill_cid": 402250,
+      "release_cid": 402253,
+      "status_cid": 4002250,
+      "target": "hit enemy",
+      "percent_per_hit": -5,
+      "seconds": 3,
+      "right_node_1_cid": 402255,
+      "right_node_1_eng_line": 14984,
+      "meaning": "removes target slow and adds full-charge Venom chance, as cross-checked against base tooltip and target status",
+      "status_line": 21152
+    }
+  ],
+  "authority_boundary": "Listed Snipe and stance Berserker penalties are explicit final-client tooltip values. Charge payloads do not carry a speed scalar. Server arithmetic, scaling order and whether full-charge hold can change the value remain unobserved.",
+  "local": {
+    "commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+    "scope": "Both classes set _ranger_charge_state; one third for every ground movement speed after modifiers until release/cancel, including current full charge hold.",
+    "effective_speeds_line": 5025,
+    "sync_line": 5095,
+    "state_set_line": 7449,
+    "calculated_comparison_at_6_3_m_s": {
+      "current": 2.1,
+      "stance_Snipe_if_tooltip_applied_as_scale": 3.15,
+      "stance_Berserker_if_tooltip_applied_as_scale": 4.725
+    }
+  },
+  "official": {
+    "patch_2018": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1530162478",
+    "patch_2019": "https://steamcommunity.com/games/681660/announcements/detail/1805287806314771237"
+  }
+}

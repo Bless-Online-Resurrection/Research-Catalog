@@ -1,0 +1,133 @@
+{
+  "steam_client": {
+    "build": 3910747,
+    "executable_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "native_paths": [
+      {
+        "opcode": 212,
+        "reader_rva": "0x1F46550",
+        "damage_entry_read_rva": "0x1BFB408",
+        "display_call_rva": "0x1BFB41C",
+        "display_rva": "0x1F037C0"
+      },
+      {
+        "opcode": 362,
+        "reader_rva": "0x1E271D0",
+        "consumer_rva": "0x287C230",
+        "signed_value_saved_rva": "0x287C244",
+        "display_call_rva": "0x287C2D2",
+        "display_rva": "0x1F037C0"
+      }
+    ]
+  },
+  "archive": {
+    "title": "Bless Online Castra Assassin PVP 2019 04 03 13 00",
+    "channel": "Menthol",
+    "date": "2019-04-03",
+    "platform": "Steam NA/EU",
+    "exact_region_and_build": null,
+    "actor": "sMuggle",
+    "class": "Assassin",
+    "video_id": "UXkTZcyhLes",
+    "fps": 30,
+    "width": 1280,
+    "height": 720,
+    "sha256": "288dba0554ad0432ce43b330d4c0534f3ae575c1b435e548ea3fc28a0ae5160a",
+    "proof_image": "castra-pvp-death-popup-hp-evidence.png",
+    "video_frames": "zero-based",
+    "proof_image_sha256": "9954b4d2a41695752c34cd4e573c22c022a8efbe903bde0aa8c592dc69390fd8"
+  },
+  "observed": [
+    {
+      "url": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=1001s",
+      "before": {
+        "frame": 30044,
+        "sec": 1001.466667,
+        "hp": 376,
+        "max_hp": 27850
+      },
+      "after": {
+        "frame": 30045,
+        "sec": 1001.5,
+        "hp": 1,
+        "max_hp": 27850
+      },
+      "red_popup_signed_text": "2084",
+      "hp_delta_magnitude": 375,
+      "excess_of_popup": 1709
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=778s",
+      "before": {
+        "frame": 23368,
+        "sec": 778.933333,
+        "hp": 1,
+        "max_hp": 27850
+      },
+      "after": {
+        "frame": 23369,
+        "sec": 778.966667,
+        "hp": 0,
+        "max_hp": 19600
+      },
+      "red_popup_signed_text": "−242",
+      "hp_delta_magnitude": 1,
+      "excess_of_popup": 241
+    }
+  ],
+  "same_video": {
+    "sampled_lethal_transitions_with_hud_one_before_zero": 17,
+    "coarse_gray_zero_second_anchors": [
+      52,
+      87,
+      162,
+      247,
+      306,
+      381,
+      631,
+      714,
+      780,
+      854,
+      1004,
+      1138,
+      1195,
+      1279,
+      1465,
+      1677,
+      1760
+    ],
+    "extra_2084_later_event": {
+      "last_hud_one_frame": 30099,
+      "first_hud_zero_frame": 30100,
+      "overlapping_red_1727_first_frame": 30089,
+      "individual_causal_attribution": null
+    }
+  },
+  "local": {
+    "commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+    "rounding_and_first_hp_cap": "server/starter_campaign.py:1805",
+    "second_hp_cap": "server/arena_impacts.py:1219",
+    "published_skill_amount": "server/arena_impacts.py:1277",
+    "scoring_uses_hp_loss": "server/arena_impacts.py:1291",
+    "counterfactual_ordinary_public_arena_no_shield": [
+      {
+        "pre_cap": 2084,
+        "hp_before": 376,
+        "applied_and_published": 376,
+        "hp_after": 0
+      },
+      {
+        "pre_cap": 242,
+        "hp_before": 1,
+        "applied_and_published": 1,
+        "hp_after": 0
+      }
+    ]
+  },
+  "open": [
+    "original packets and chances for both archive scenes",
+    "specific skills and causal relationship for overlapping later numbers",
+    "reason for HUD HP=1 and maximum HP changing",
+    "original amount selected relative to shields and mode-specific rules"
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "source_scope": "Bless Unleashed V3 CL63683 NPC direct shooting, main damage on admitted positive-hit path; Steam 3910747 uses a distinct SpellArmor field.",
+  "server_executable_sha256": "553d835063b8c9ea1dc38b6a04879a67194c5d400bdc49ce9db39e55bb11a609",
+  "named_anchors": {
+    "FNPCSkillAction::OnInitialize": "0xca5870",
+    "FSkillAction::SwitchPrepareToFiring": "0xde2af0",
+    "FSkillAction::SetupSuitableFiringHandler": "0xde1730",
+    "FSkillAction::GenerateSkillResult": "0xdde370"
+  },
+  "addressed_calls": [
+    {
+      "at": "0xca47c8",
+      "target": "0xddced0",
+      "kind": "call"
+    },
+    {
+      "at": "0xca58b3",
+      "target": "0xde05a0",
+      "kind": "call"
+    },
+    {
+      "at": "0xde16b3",
+      "target": "0xde2af0",
+      "kind": "call"
+    },
+    {
+      "at": "0xde2ccf",
+      "target": "0xde1730",
+      "kind": "call"
+    },
+    {
+      "at": "0xde1be6",
+      "target": "0xe00300",
+      "kind": "call"
+    },
+    {
+      "at": "0xe00a54",
+      "target": "0xe00a60",
+      "kind": "jmp"
+    },
+    {
+      "at": "0xe00b57",
+      "target": "0xdde370",
+      "kind": "call"
+    },
+    {
+      "at": "0xdde7b8",
+      "target": "0xe1f910",
+      "kind": "call"
+    },
+    {
+      "at": "0xe1f98b",
+      "target": "0xe06960",
+      "kind": "call"
+    },
+    {
+      "at": "0xe1fb37",
+      "target": "0xe060f0",
+      "kind": "call"
+    },
+    {
+      "at": "0xe0615d",
+      "target": "0xe06320",
+      "kind": "call"
+    },
+    {
+      "at": "0xe0649a",
+      "target": "0xe067a0",
+      "kind": "call"
+    },
+    {
+      "at": "0xe06864",
+      "target": "0xe18d50",
+      "kind": "call"
+    },
+    {
+      "at": "0xe06874",
+      "target": "0xe1bf80",
+      "kind": "call"
+    },
+    {
+      "at": "0xe1d421",
+      "target": "0x217ae0",
+      "kind": "call"
+    }
+  ],
+  "vtable_slots": {
+    "npc_initialization": {
+      "storage_rva": "0x1d352b0",
+      "implementation_rva": "0xca5870"
+    },
+    "npc_shared_prepare_to_fire_entry": {
+      "storage_rva": "0x1d352d8",
+      "implementation_rva": "0xde1530"
+    },
+    "npc_generate_result_eligibility": {
+      "storage_rva": "0x1d353b0",
+      "implementation_rva": "0x128090",
+      "stub_bytes": "b001c3",
+      "result": true
+    },
+    "shooting_handler_base": {
+      "storage_rva": "0x1dc2638",
+      "implementation_rva": "0xe00a60"
+    },
+    "shooting_handler_extension": {
+      "storage_rva": "0x1dc26a8",
+      "implementation_rva": "0xe00a20"
+    },
+    "result_worker_virtual": {
+      "storage_rva": "0x1dcb3d8",
+      "implementation_rva": "0xe1fae0"
+    },
+    "npc_action_root": "0x1d35238"
+  },
+  "evidence_windows": [
+    {
+      "start_rva": "0xca47c2",
+      "size": 22,
+      "sha256": "5f56d0f6b7b4ae12012d9b56b94b6758db8c0c4a4cdaf3b72f12894ad194c5bf",
+      "branch_addresses": [
+        "0xca47c8"
+      ]
+    },
+    {
+      "start_rva": "0xca58b0",
+      "size": 39,
+      "sha256": "ea9e50fa108e101c8ed942299c830051ba65c31e8e86fb62e00c63e01349c292",
+      "branch_addresses": [
+        "0xca58b3",
+        "0xca58d2"
+      ]
+    },
+    {
+      "start_rva": "0xde1bcd",
+      "size": 37,
+      "sha256": "5feec525233f00f30417743cf1410ac55532a5456737dc0bcb811c4c15d08671",
+      "branch_addresses": [
+        "0xde1bdb",
+        "0xde1be6"
+      ]
+    },
+    {
+      "start_rva": "0xe0031c",
+      "size": 34,
+      "sha256": "cd9410d230a75216af8d2b223c1d1b469a2b04ef26a45c774ff5c3a089919c8c",
+      "branch_addresses": [
+        "0xe00321",
+        "0xe0032a",
+        "0xe00333"
+      ]
+    },
+    {
+      "start_rva": "0xe00513",
+      "size": 122,
+      "sha256": "4ffd90b99aecca87a160ede8e33277ca2a7847c2a316831ea0cfaf16615e258b",
+      "branch_addresses": [
+        "0xe00516",
+        "0xe0051b",
+        "0xe00523",
+        "0xe00528",
+        "0xe00531",
+        "0xe00536",
+        "0xe0053f",
+        "0xe0054a",
+        "0xe00552",
+        "0xe00568",
+        "0xe00571",
+        "0xe00579",
+        "0xe00581",
+        "0xe00589"
+      ]
+    },
+    {
+      "start_rva": "0xe00a20",
+      "size": 57,
+      "sha256": "c53b284c561b7d190ce9daa6e41072c5d7d28d671c77d454ef55ec414b77cf99",
+      "branch_addresses": [
+        "0xe00a30",
+        "0xe00a47",
+        "0xe00a54"
+      ]
+    },
+    {
+      "start_rva": "0xe00b49",
+      "size": 22,
+      "sha256": "ebb59c120b1b189e412728838cbc642b4445592da08d90c9ea3807709f030628",
+      "branch_addresses": [
+        "0xe00b57"
+      ]
+    },
+    {
+      "start_rva": "0xdde3d5",
+      "size": 50,
+      "sha256": "e2d9fbe0ee0f2e52ed73c499c87f13dbea8bff01ed5a8b8cb17cdfc4eb74d525",
+      "branch_addresses": [
+        "0xdde3d9",
+        "0xdde3e6",
+        "0xdde3fc",
+        "0xdde401"
+      ]
+    },
+    {
+      "start_rva": "0xdde7a7",
+      "size": 28,
+      "sha256": "414efd475601f8996bc3717604a1c8407599852ce276e2e1abf0930f4dd2be1f",
+      "branch_addresses": [
+        "0xdde7b8"
+      ]
+    },
+    {
+      "start_rva": "0xe1fb30",
+      "size": 16,
+      "sha256": "c5b03a6bf2f3cc28bad4e3b586392d6a078bd47978da2dcf5ec72b8afafa7889",
+      "branch_addresses": [
+        "0xe1fb37"
+      ]
+    },
+    {
+      "start_rva": "0xe0614d",
+      "size": 35,
+      "sha256": "ead4f6516e4007b4d3abb1a403180244604bf7c1bb027a84b34594f7911ac050",
+      "branch_addresses": [
+        "0xe0614d",
+        "0xe06154",
+        "0xe0615d"
+      ]
+    },
+    {
+      "start_rva": "0xe0648e",
+      "size": 17,
+      "sha256": "3af9651fe7759d6865a234ab5e2af4819b0c44c5b9c1fc3c239a4401de202c95",
+      "branch_addresses": [
+        "0xe0649a"
+      ]
+    },
+    {
+      "start_rva": "0xe06864",
+      "size": 21,
+      "sha256": "17c294950b1b3dff777c5830fe9d77b5ed704f0ee150fc4daea9fa4110fb270b",
+      "branch_addresses": [
+        "0xe06864",
+        "0xe06874"
+      ]
+    },
+    {
+      "start_rva": "0xe1d40d",
+      "size": 28,
+      "sha256": "426c9b839b82e566893038833744a2751debb210233b0122ed2e5191b576312c",
+      "branch_addresses": [
+        "0xe1d40d",
+        "0xe1d421"
+      ]
+    },
+    {
+      "start_rva": "0x217e7b",
+      "size": 48,
+      "sha256": "fa87ea3e3659b7e08e2481f3f60ae531139d04d6bceacb5fceff8b07d5c97a92",
+      "branch_addresses": []
+    }
+  ],
+  "example_npc_skill": {
+    "cid": 9001506,
+    "name": "DGSS_Normal_WaterBoss_Swipe",
+    "skill_info": {
+      "firing_type": "shooting",
+      "damage_type": "magical",
+      "judge_type": "spell",
+      "is_projectile": "false"
+    },
+    "positive_launch": [
+      {
+        "launch_moment": "2.18",
+        "dealing_amount": "1",
+        "N_da": "0.75",
+        "apply_target": "hostile"
+      }
+    ]
+  },
+  "authored_matching_npc_skill_count": 462,
+  "donor_archive": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-July/Bl_Server_July.zip",
+  "member_sha256": {
+    "Server/Content/ServerData/NPCSkillInfo.xml": "41f331fa1b7aa6637a55b7a097270b7fa0133d932d855dfb658aa5adc31622c0",
+    "Server/Content/ServerData/SkillHitInfo.xml": "238f3b5bed04bc3d1866957f6b547d71dc0cb2a9cde761eb480116e9c9245ee0",
+    "Server/Schema/TypeEnum.xsd": "4acb237b94d51486ba3c1aad1af10969959d1c626042bd903205cceaf5d45814"
+  },
+  "donor_npc_vs_pc_main_damage": {
+    "formula": "incoming * (1 - (1 - penetration) * Armor / (Armor + 100 + 65*EffectiveNpcLevel))",
+    "input_level_route": "853030 seeds AttackModule+24 from NPC/base slot70 C95730; C68FA0 may overwrite via C94D60 and 8535A0; 8534F0 reads the final value.",
+    "target_armor_id": 8,
+    "no_pvp_armor_collection_for_npc_attacker": true,
+    "typed_result": "Main positive result enters217AE0; armor helper does not select by damage type.",
+    "boundaries": [
+      "admitted direct positive main result",
+      "active damage semantics may change damage before armor",
+      "periodic, projectile and trap channels require their own evidence"
+    ],
+    "level_override": {
+      "trigger": "Selected PC target through C68FA0; C94D60 returns a positive value only above the NPC ordinary level.",
+      "source": {
+        "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/unleashed-boss-port/damage-complete/npc-producer/function-c68fa0.asm",
+        "sha256": "34c2bb88061ac8d0be578e676c5fcb202e63cc41afde46ef01e1bba96393820a"
+      },
+      "effect_on_formula": "If set, replace ordinary NPC level with the larger returned value."
+    }
+  },
+  "steam_tooltips": {
+    "ENG": {
+      "source": {
+        "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+        "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+      },
+      "description_lines": {
+        "Guardian": 202,
+        "berserker": 203,
+        "Assassin": 204,
+        "paladin": 205,
+        "ranger": 206,
+        "Mage": 207
+      }
+    },
+    "KOR": {
+      "source": {
+        "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/KOR/PCParam.KOR",
+        "sha256": "653abc6668d4122a7d9b93800c76a9ad5ae94237f464c6fbc3370ed14384de83"
+      },
+      "description_lines": {
+        "Guardian": 202,
+        "berserker": 203,
+        "Assassin": 204,
+        "paladin": 205,
+        "ranger": 206,
+        "Mage": 207
+      }
+    }
+  },
+  "adaptation_example": {
+    "target": "MagePedik",
+    "spell_armor": 10,
+    "penetration": 0,
+    "assumed_donor_math_only": true,
+    "mitigation_by_attacker_level": {
+      "1": 0.05714285714285714,
+      "5": 0.022988505747126436,
+      "10": 0.013157894736842105,
+      "12": 0.011235955056179775,
+      "50": 0.002976190476190476
+    },
+    "steam_npc_specific_bonus_or_denominator": null,
+    "npc_level_mode": "ordinary, without conditional override"
+  },
+  "related_previous_native": [
+    "../formula-catalog.json#donor.armor_mitigation",
+    "../unleashed/native/armor-level-input/function-217ae0.asm",
+    "../unleashed/native/spell-armor-callers/function-e1bf80.asm"
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "purpose": "Forecast each original food separately; rejected food-to-rating conversion is not used",
+  "owner_direction": "Retain the 50% dodge ceiling. Best food is expensive and hard to obtain, per owner; do not automatically weaken it by treating its +45pp as +45% rating.",
+  "formula": "Dodge_final_percent=min(50,Dodge_before_food_percent+food_bonus_percentage_points)",
+  "assumptions": [
+    "Each food is evaluated independently; no food coexistence/stacking rule is selected.",
+    "Dodge before food includes any already-calculated character dodge but is a scenario input, not a verified actual class build.",
+    "Food effects retain authored direct chance increments; this is a forecast, not a runtime test.",
+    "Cost and rarity premise is supplied by owner, not inferred from grade or minimum level."
+  ],
+  "base_dodge_percent_scenarios": [
+    0,
+    10,
+    25,
+    40
+  ],
+  "item_count": 19,
+  "nonstarter_count": 18,
+  "rows": [
+    {
+      "item_cid": 9910206,
+      "name": "Saffron Pancake",
+      "grade": "uncommon",
+      "status_cid": 640028,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 5.0,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 5.0,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 15.0,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 30.0,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 45.0,
+          "clipped_percentage_points": 0.0
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9910221,
+      "name": "Saffron Chocolate Cake",
+      "grade": "uncommon",
+      "status_cid": 640043,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 7.0,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 7.0,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 17.0,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 32.0,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 47.0,
+          "clipped_percentage_points": 0.0
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9910233,
+      "name": "Saffron Pudding",
+      "grade": "uncommon",
+      "status_cid": 640055,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 9.5,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 9.5,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 19.5,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 34.5,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 49.5,
+          "clipped_percentage_points": 0.0
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9910242,
+      "name": "Fluffy Saffron Pancake",
+      "grade": "rare",
+      "status_cid": 640064,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 15.9,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 15.9,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 25.9,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 40.9,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 5.9
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9910257,
+      "name": "Sweet Saffron Chocolate Cake",
+      "grade": "rare",
+      "status_cid": 640079,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 19.8,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 19.8,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 29.8,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 44.8,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 9.8
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9910269,
+      "name": "Sweet Saffron Pudding",
+      "grade": "rare",
+      "status_cid": 640091,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 24.1,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 24.1,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 34.1,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 49.1,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 14.1
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9910278,
+      "name": "Fluffy Special Saffron Pancake",
+      "grade": "epic",
+      "status_cid": 640100,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 19.8,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 19.8,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 29.8,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 44.8,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 9.8
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9910293,
+      "name": "Sweet Special Saffron Chocolate Cake",
+      "grade": "epic",
+      "status_cid": 640115,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 24.1,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 24.1,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 34.1,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 49.1,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 14.1
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9910305,
+      "name": "Sweet Special Saffron Pudding",
+      "grade": "epic",
+      "status_cid": 640127,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 28.8,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 28.8,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 38.8,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 3.8
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 18.8
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9911061,
+      "name": "Tasty Light Mushroom Pie",
+      "grade": "rare",
+      "status_cid": 640143,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 3.6,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 3.6,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 13.6,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 28.6,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 43.6,
+          "clipped_percentage_points": 0.0
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9911062,
+      "name": "Tasty Light Monster Leg",
+      "grade": "rare",
+      "status_cid": 640144,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 15.9,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 15.9,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 25.9,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 40.9,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 5.9
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9911063,
+      "name": "Tasty Light Meat Pie",
+      "grade": "rare",
+      "status_cid": 640145,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 3.6,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 3.6,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 13.6,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 28.6,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 43.6,
+          "clipped_percentage_points": 0.0
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9911085,
+      "name": "Great Light Mushroom Pie",
+      "grade": "epic",
+      "status_cid": 640167,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 7.0,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 7.0,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 17.0,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 32.0,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 47.0,
+          "clipped_percentage_points": 0.0
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9911086,
+      "name": "Excellent Light Monster Leg",
+      "grade": "epic",
+      "status_cid": 640168,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 24.1,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 24.1,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 34.1,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 49.1,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 14.1
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9911087,
+      "name": "Excellent Light Meat Pie",
+      "grade": "epic",
+      "status_cid": 640169,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 5.0,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 5.0,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 15.0,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 30.0,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 45.0,
+          "clipped_percentage_points": 0.0
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9911109,
+      "name": "Succulent Light Mushroom Pie",
+      "grade": "legendary",
+      "status_cid": 640191,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 15.9,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 15.9,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 25.9,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 40.9,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 5.9
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9911110,
+      "name": "Succulent Light Monster Leg",
+      "grade": "legendary",
+      "status_cid": 640192,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 45.0,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 45.0,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 5.0
+        },
+        "25": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 20.0
+        },
+        "40": {
+          "dodge_percent": 50.0,
+          "clipped_percentage_points": 35.0
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 9911111,
+      "name": "Succulent Light Meat Pie",
+      "grade": "legendary",
+      "status_cid": 640193,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 9.5,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 9.5,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 19.5,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 34.5,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 49.5,
+          "clipped_percentage_points": 0.0
+        }
+      },
+      "starter_duplicate": false
+    },
+    {
+      "item_cid": 50000039,
+      "name": "Tasty Light Meat Pie",
+      "grade": "rare",
+      "status_cid": 640145,
+      "duration_seconds": 1800,
+      "food_bonus_percentage_points": 3.6,
+      "forecasts": {
+        "0": {
+          "dodge_percent": 3.6,
+          "clipped_percentage_points": 0.0
+        },
+        "10": {
+          "dodge_percent": 13.6,
+          "clipped_percentage_points": 0.0
+        },
+        "25": {
+          "dodge_percent": 28.6,
+          "clipped_percentage_points": 0.0
+        },
+        "40": {
+          "dodge_percent": 43.6,
+          "clipped_percentage_points": 0.0
+        }
+      },
+      "starter_duplicate": true
+    }
+  ],
+  "implementation_changed": false,
+  "game_or_tests_launched": false,
+  "remaining_progression_boundary": "Rating progression and total investment calibration must account for food acquisition cost; normalized one-third rating with best food is not an owner-approved definition of one-third investment.",
+  "status": "provisionally_approved_by_owner_after_review",
+  "owner_decision": {
+    "date": "2026-11-23",
+    "source": "codex://threads/01a1f057-a1b7-7822-943d-ade350b5ca44",
+    "quote": "Хорошо, пока так фиксируем",
+    "cap_percent": 50,
+    "food_bonus_semantics": "original direct percentage points, not rating multiplier",
+    "single_food_forecasts_do_not_select_food_stacking_policy": true,
+    "final_dodge_rating_conversion_not_selected": true,
+    "implementation_observed": false
+  }
+}

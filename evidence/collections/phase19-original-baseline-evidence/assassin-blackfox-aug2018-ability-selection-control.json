@@ -1,0 +1,252 @@
+{
+  "source": {
+    "title": "Стрим Bless Online. Первый день патча. Ассасин в игре.",
+    "uploader": "Фыр Play",
+    "date": "2018-08-08",
+    "url": "https://www.youtube.com/watch?v=4PB9DK91Wk0&t=5806s",
+    "resolution": [
+      1280,
+      720
+    ],
+    "timestamp_note": "Offsets use elapsed video packet slice time after preroll, so source seconds are approximate."
+  },
+  "character": {
+    "name": "BlackFox",
+    "class": "Assassin",
+    "level": 14,
+    "gear_score": 2884,
+    "preset": "1 Tactic",
+    "other_two_presets_locked": true
+  },
+  "pending": {
+    "Agility": [
+      0,
+      80
+    ],
+    "Vitality": [
+      0,
+      50
+    ],
+    "Frenzy": [
+      0,
+      20
+    ],
+    "value_order": [
+      "current",
+      "pending_increment"
+    ],
+    "health_bar_state": "full"
+  },
+  "saved": {
+    "Agility": 80,
+    "Vitality": 50,
+    "Frenzy": 20,
+    "toast": "1 Tactic Tactics have been saved.",
+    "health_bar_state": "72.44 percent of the previous full width, then slowly regrows",
+    "health_bar_fill_px_before_after": [
+      225,
+      163
+    ]
+  },
+  "activation_evidence": "The displayed pending numbers become saved numbers after Change/OK. The local health bar was full before save and becomes partly empty during the save confirmation with unchanged level, gear score and Malevolence bar. No combat impact is visible at that moment. This is evidence of immediate application, alongside the saved values.",
+  "persistence_control": {
+    "later_measurement_seconds_approx": 6544.3,
+    "unchanged_level": 14,
+    "unchanged_gear_score": 2884,
+    "screened_tactic_visits_approx": [
+      [
+        5811,
+        5814
+      ],
+      [
+        5898,
+        5950
+      ],
+      [
+        6125,
+        6131
+      ],
+      [
+        6204,
+        6212
+      ]
+    ],
+    "screening_result": "Sampled revisits show the Chain Skill or Non-Chain Skill tabs, no further Ability edits or reset in those frames. The six gear states still do not show the Ability tab simultaneously. A short unseen change cannot be excluded."
+  },
+  "preceding_growth_log": {
+    "from_level": 13,
+    "to_level": 14,
+    "Strength": 1,
+    "Agility": 2,
+    "Vitality": 3,
+    "Frenzy": 1,
+    "reading": "The uncovered chat frame at 5742 includes Vitality +3 in the first line after Agility +2. The Tactic overlay at 5806 and 5808 partially covers this first line. Frenzy +1 is on the second line.",
+    "frame": "level_14_growth"
+  },
+  "blackfox_candidate": {
+    "at_level14_before_armor_swap": {
+      "Maximum Health": 4400,
+      "Fighting Power": 137
+    },
+    "vitality_if_25_hp_per_point_and_matched_tarasos_and_armor": 88,
+    "vitality_math": "4400/25 - 50 - 21 - 17",
+    "agility_growth_candidate": "A(L)=A(1)+2*(L-1) on levels 1–14",
+    "agility1_if_exact_weights_0_75_AGI_and_0_25_STR_and_no_extra_bonus": 14,
+    "agility1_in_conditional_ferryn_strength_weight_range": [
+      8,
+      21
+    ],
+    "limits": "The exact Strength coefficient, all passive effects and the 3910747 server-side transfer are unverified.",
+    "affine_vitality_model_with_level14_delta": {
+      "family": "D[n] = floor(a*n + b) with n = L - 1; common for these 2018 Assassin records within the model.",
+      "D0_to_D11": [
+        0,
+        2,
+        4,
+        7,
+        9,
+        11,
+        14,
+        16,
+        18,
+        20,
+        23,
+        25
+      ],
+      "observed_D13_minus_D12": 3,
+      "D12_D13_pairs_compatible_with_all_floor_constraints": [
+        [
+          27,
+          30
+        ]
+      ],
+      "vitality1_if_known_gear_ability_persists_and_intrinsic_vitality14_88": 58,
+      "rows_1_5_10_12": [
+        58,
+        67,
+        78,
+        83
+      ],
+      "max_health_rows_1_5_10_12": [
+        1450,
+        1675,
+        1950,
+        2075
+      ],
+      "intrinsic_vitality_45_compatible_with_extended_family": [
+        158,
+        159,
+        160
+      ],
+      "vindice_required_belt_vitality_excluding_runes_and_other_terms": [
+        31,
+        32,
+        33
+      ],
+      "conditional_frenzy_candidate_1": [
+        10,
+        11
+      ],
+      "calculation": "For each pair i < k, (D[k]-D[i]-1)/(k-i) < a < (D[k]-D[i]+1)/(k-i). Intersect the open intervals to test exact floor feasibility. Conditioning on the extra logged +3 Vitality eliminates the old model with D13 = 29.",
+      "boundary": "The footage supplies a new independent increment. A model with different growth beyond Lv12 or extra stats could give a different start. The canonical belt can take a Vitality rune."
+    }
+  },
+  "observed_armor_factor_check": {
+    "inputs": "From the linked six state gear control, first five states have cumulative Agility (0,3,9,10,23) and displayed Fighting Power (137,139,144,145,154). The seventh piece gives cumulative +31 Agility and 165 displayed Fighting Power.",
+    "model": "If first five states are floor(x + a * total_Agility_change), their feasible envelope for x+31*a has endpoints 160 and 2095/13, using [display, display+1) in each state.",
+    "implied_multiplier_open_interval_exact": [
+      "429/419",
+      "83/80"
+    ],
+    "implied_multiplier_open_interval_approx": [
+      1.0238663484486874,
+      1.0375
+    ],
+    "canonical_3910747_multiplier": 1.03,
+    "limits": "An extra effect or nonlinear behavior could produce the step. Both material branches of the final client reference status 350070 at seven Light pieces."
+  },
+  "sources": {
+    "gear_snapshot": {
+      "file": "assassin-level14-aug2018-blackfox-vitality-hp-20261119.json",
+      "sha256": "126fd6b8d0484aecf06fb1dbbae4aebd9a5c6c825d7d2f8fa7cf46b2af3d9072"
+    },
+    "gear_stat_control": {
+      "file": "assassin-blackfox-level14-equipment-fighting-power-agi-boundary.json",
+      "sha256": "ed93cde4900cd30f9a4a2a8ce9d0147c0427619fb57d08e848a2f7ef6e09b5cb"
+    },
+    "patch_and_light_armour": {
+      "file": "steam-official-class-progression-patch-boundaries-2018-2019.json",
+      "sha256": "89c87658255688587bc3b6aee04483a7b471b1e3875eb419b85acf3695442ce1"
+    },
+    "original_worn_bonuses": {
+      "file": "../phase6-original-equipment-bridge/original-worn-bonus-cooked-status.json",
+      "sha256": "3e3ce7a068fe7c2318e8cbae961c4767b3570fe8a14066ea9e614d6b5af8d483"
+    },
+    "vindice_belt_and_dagger_effects": {
+      "file": "assassin-vindice-icon-aliases-belt-pool-control-20261119.json",
+      "sha256": "d194683d824cb073b5ebba1fcd9508295add79aa1e1a8b6602253d287e6a1695"
+    }
+  },
+  "frames": {
+    "pending": {
+      "file": "assassin-blackfox-aug2018-ability-selection-pending.png",
+      "sha256": "7940070e6a318f606e2638da875d8fbe86078d9a132e5278342667d8be960d98",
+      "source_seconds_approx": 5806.0,
+      "orange_health_bar_row_x_bounds": [
+        [
+          613,
+          549,
+          773
+        ],
+        [
+          614,
+          549,
+          773
+        ],
+        [
+          615,
+          549,
+          773
+        ],
+        [
+          616,
+          549,
+          773
+        ]
+      ]
+    },
+    "saved": {
+      "file": "assassin-blackfox-aug2018-ability-selection-saved.png",
+      "sha256": "1d04638407e37e281ff02ff72ca00c9f73bd35a8be85549f8311ce903ff2cb41",
+      "source_seconds_approx": 5808.0,
+      "orange_health_bar_row_x_bounds": [
+        [
+          613,
+          549,
+          711
+        ],
+        [
+          614,
+          549,
+          711
+        ],
+        [
+          615,
+          549,
+          711
+        ],
+        [
+          616,
+          549,
+          711
+        ]
+      ]
+    },
+    "level_14_growth": {
+      "file": "assassin-blackfox-aug2018-level13-14-growth.png",
+      "sha256": "597b71df5be14e43d2aa75b32fac9488c82320ca7ef3e24a99982e9cfbc3f7b5",
+      "source_seconds_approx": 5742,
+      "url": "https://www.youtube.com/watch?v=4PB9DK91Wk0&t=5742s"
+    }
+  }
+}

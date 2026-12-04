@@ -1,0 +1,301 @@
+{
+  "title": "Bless Online Steam 3910747 — Paladin MaxMP, Intelligence and Tactic",
+  "source_links": {
+    "PCParam.ENG": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e",
+      "lines": [
+        41,
+        52
+      ]
+    },
+    "PCSkillInfo.ENG": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f",
+      "lines": [
+        6450,
+        6451,
+        6486,
+        6487,
+        3483
+      ]
+    },
+    "PCSkillInfo XML": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+      "lines": [
+        23577,
+        23578
+      ]
+    },
+    "AbnormalStatusInfo XML": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+      "lines": [
+        24414,
+        24416,
+        24424,
+        24425,
+        24427,
+        24428,
+        25500
+      ]
+    }
+  },
+  "attribute_tooltips": {
+    "Intelligence": "Ability Power and maximum Mana.",
+    "Wisdom": "Ability Power and Mana Recovery amount."
+  },
+  "tactics": [
+    {
+      "label": "Interruption Tactic",
+      "stance_id": 700020,
+      "icon_enabled": 2473,
+      "declared_wisdom_to_int_fraction_in_description": 0.2,
+      "links": {
+        "stance_passive_abnormal": {
+          "name": "paladin_stance_01_passive_abnormal",
+          "id": 7520010,
+          "declared_modifiers": []
+        },
+        "stance_change_complete": {
+          "name": "paladin_stance_01_stance_change_complete",
+          "id": 7520011,
+          "declared_modifiers": []
+        }
+      },
+      "xml_line": 23577,
+      "tooltip_line": 6486
+    },
+    {
+      "label": "Healing Tactic",
+      "stance_id": 700030,
+      "icon_enabled": 2475,
+      "declared_wisdom_to_int_fraction_in_description": 0.4,
+      "links": {
+        "stance_passive_abnormal": {
+          "name": "paladin_stance_03_passive_abnormal",
+          "id": 7520030,
+          "declared_modifiers": [
+            {
+              "type": "ParamChangeInfo",
+              "param_type": "strength",
+              "param_change_type": "percent_dec",
+              "value": "20",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        "stance_change_complete": {
+          "name": "paladin_stance_03_stance_change_complete",
+          "id": 7520031,
+          "declared_modifiers": [
+            {
+              "type": "ParamChangeInfo",
+              "param_type": "run_forward_speed",
+              "param_change_type": "percent_inc",
+              "value": "20",
+              "modifyHPorMP": "true"
+            },
+            {
+              "type": "ParamChangeInfo",
+              "param_type": "run_backward_speed",
+              "param_change_type": "percent_inc",
+              "value": "20",
+              "modifyHPorMP": "true"
+            },
+            {
+              "type": "ParamChangeInfo",
+              "param_type": "walk_forward_speed",
+              "param_change_type": "percent_inc",
+              "value": "20",
+              "modifyHPorMP": "true"
+            },
+            {
+              "type": "ParamChangeInfo",
+              "param_type": "walk_backward_speed",
+              "param_change_type": "percent_inc",
+              "value": "20",
+              "modifyHPorMP": "true"
+            },
+            {
+              "type": "ParamChangeInfo",
+              "param_type": "full_run_forward_speed",
+              "param_change_type": "percent_inc",
+              "value": "20",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      },
+      "xml_line": 23578,
+      "tooltip_line": 6487
+    }
+  ],
+  "equipment_and_level_checks": [
+    {
+      "level_transition": [
+        5,
+        6
+      ],
+      "source": "paladin-level5-6-august-growth.json",
+      "gear_score": 209,
+      "intelligence_delta": 0,
+      "wisdom_delta": 2,
+      "maximum_mana": [
+        126,
+        126
+      ]
+    },
+    {
+      "level_transition": [
+        9,
+        10
+      ],
+      "source": "paladin-level9-10-august-growth.json",
+      "gear_score": 741,
+      "intelligence_delta": 1,
+      "wisdom_delta": 2,
+      "maximum_mana": [
+        322,
+        336
+      ]
+    },
+    {
+      "level_transition": [
+        11,
+        12
+      ],
+      "source": "paladin-level11-12-august-growth.json",
+      "gear_score": 1018,
+      "intelligence_delta": 0,
+      "wisdom_delta": 2,
+      "maximum_mana": [
+        420,
+        420
+      ]
+    }
+  ],
+  "maxmp_values": {
+    "Paladin": [
+      126,
+      322,
+      336,
+      392,
+      420
+    ],
+    "Mage": [
+      336,
+      448,
+      2786
+    ]
+  },
+  "limits": "Video snapshots measure the equipped live states. A local ratio of 14 MaxMP per additional effective Intelligence fits available controlled deltas and divides all these exact maxima. Unverified inputs include the absolute Intelligence shown in the same states, cap/order of effects, and the source of the +56 within Lv10. The official tooltips establish the direction of these links, not the 14 multiplier or its universality. The extracted status rows cannot reproduce tooltip-only Wisdom to Intelligence transfers.",
+  "maxmp_common_divisor": 14,
+  "pinned_sources": {
+    "Mage level 5 exact HUD": "mage-level5-character-info.json",
+    "Mage level 8 exact character info": "mage-level8-final-steam-growth.json",
+    "Mage level 13 exact character info": "mage-level12-13-final-steam-observation.json",
+    "complete log zero semantics": "original-3910747-levelup-stat-chat-contract.json"
+  },
+  "same_level_10": {
+    "observed_maxmp": [
+      336,
+      392
+    ],
+    "gear_score": 741,
+    "level": 10,
+    "ordinary_gear_or_stance_change_proven": false,
+    "interpretation": "A video crossfade superimposes the earlier Tactic window and the later auto-run scene. The +56 difference is a comparison of two snapshots separated by an unknown in-game interval. It corresponds to +4 effective Intelligence only if the coefficient is 14 and there is no other change in the mana equation.",
+    "Endure_control": "The newly learned skill Endure declares immunity and caster healing. Its normal immunity and heal-over-time abnormal rows 7540050 and 7540051 do not provide a named MaxMP modifier.",
+    "crossfade_evidence": "paladin-mana-fixed-level-video-edit-controls.json"
+  },
+  "late_final_controlled_rounding_comparison": {
+    "source": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+    "effective_wisdom": [
+      130,
+      132,
+      134,
+      138
+    ],
+    "intelligence_before_the_candidate_transfer": [
+      15,
+      16,
+      16,
+      16
+    ],
+    "observed_max_mana": [
+      574,
+      588,
+      588,
+      602
+    ],
+    "alternatives": {
+      "floor": {
+        "wisdom_to_int": [
+          26,
+          26,
+          26,
+          27
+        ],
+        "predicted_max_mana": [
+          574,
+          588,
+          588,
+          602
+        ]
+      },
+      "nearest": {
+        "wisdom_to_int": [
+          26,
+          26,
+          27,
+          28
+        ],
+        "predicted_max_mana": [
+          574,
+          588,
+          602,
+          616
+        ]
+      },
+      "ceil": {
+        "wisdom_to_int": [
+          26,
+          27,
+          27,
+          28
+        ],
+        "predicted_max_mana": [
+          574,
+          602,
+          602,
+          616
+        ]
+      }
+    },
+    "limits": "The level-18 panel anchors Intelligence at 41. The remaining unmodified increments come from the displayed level/item changes. This compares rounding under the 20% transfer hypothesis. The active/equipped tactic rule is not determined by these frames."
+  },
+  "current_mp_on_increased_maximum": {
+    "source": "paladin-level13-final-armor-steps.jpg",
+    "second_gear_change_seconds": 1759,
+    "last_displayed_balance_before_equipping": [
+      462,
+      462
+    ],
+    "displayed_balance_after_equipping": [
+      462,
+      476
+    ],
+    "meaning": "The increase in MaxMP does not necessarily fill the missing mana instantly."
+  },
+  "installed_925ee55e_entry": {
+    "mana_store_caps_saved_current_before_the_tactic_projection": true,
+    "configured_refill_on_world_entry_names": [
+      "Paladin",
+      "MagePedik"
+    ],
+    "normal_cap_change_in_session": "min(previous_current_mp,new_max_mp)",
+    "boundary": "Administrative login override stays a separate owner policy. Current cap formulas evaluate without a Wisdom-to-Intelligence tactic transfer."
+  }
+}

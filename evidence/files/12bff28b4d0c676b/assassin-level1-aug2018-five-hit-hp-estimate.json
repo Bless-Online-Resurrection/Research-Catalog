@@ -1,0 +1,111 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=kzalScDz8cw&t=144s",
+    "upload_date": "2018-08-12",
+    "scope": "Steam Early Access release window",
+    "video_sha256": "1273ba9552cc1762e4be8c48d5f4ee8df06943067dd29b55d6c6f765ccb15b96"
+  },
+  "character": {
+    "class": "Assassin",
+    "level": 1,
+    "gear_score": 183
+  },
+  "evidence": [
+    {
+      "seconds": 144,
+      "damage_popup": null,
+      "bright_edge_x": 780
+    },
+    {
+      "seconds": 145.65,
+      "damage_popup": 43,
+      "bright_edge_x": 778
+    },
+    {
+      "seconds": 147.85,
+      "damage_popup": 43,
+      "bright_edge_x": 773
+    },
+    {
+      "seconds": 149.1,
+      "damage_popup": 43,
+      "bright_edge_x": 765
+    },
+    {
+      "seconds": 150.95,
+      "damage_popup": 43,
+      "bright_edge_x": 757
+    },
+    {
+      "seconds": 152.3,
+      "damage_popup": 43,
+      "bright_edge_x": 748
+    },
+    {
+      "seconds": 152.55,
+      "damage_popup": null,
+      "bright_edge_x": 743
+    }
+  ],
+  "full_width_approx_px": 240,
+  "damage_sum": 215,
+  "endpoint_difference_px": 37,
+  "estimate_no_other_change": 1394.5945945945946,
+  "display_sensitivity_for_delta_plus_minus_two": [
+    1323.076923076923,
+    1474.2857142857142
+  ],
+  "starter_item_options_3910747": {
+    "11131001": {
+      "item_name": "WP_1h_dagger_common_10",
+      "curve": "997",
+      "gear_score": 74,
+      "options": [
+        "main_weapon_min_damage",
+        "main_weapon_max_damage",
+        "main_weapon_attack_period"
+      ]
+    },
+    "21410013": {
+      "item_name": "AR_light_upper_common_10",
+      "curve": "345",
+      "gear_score": 14,
+      "options": [
+        "armor"
+      ]
+    },
+    "21410014": {
+      "item_name": "AR_light_lower_common_10",
+      "curve": "346",
+      "gear_score": 13,
+      "options": [
+        "armor"
+      ]
+    },
+    "21410017": {
+      "item_name": "AR_light_boots_common_10",
+      "curve": "350",
+      "gear_score": 8,
+      "options": [
+        "armor"
+      ]
+    }
+  },
+  "starter_item_counts_3910747": {
+    "11131001": 2,
+    "21410013": 1,
+    "21410014": 1,
+    "21410017": 1
+  },
+  "starting_armor_status_3910747": {
+    "id": 350030,
+    "options": {
+      "dodge_chance_inc": 0.012
+    }
+  },
+  "prior_two_hit_measurement": "assassin-level1-historical-hp-estimate.json",
+  "limits": "Five signed incoming damage popups of 43. Short-term edge movement shows rendering uncertainty; the estimator assumes the observed red losses account for the net health change. The 3910747 starter items match 183 by score and have no direct primary or MaxHP options, but their exact IDs and all other effects are unobserved here. This sequence does not identify the Vitality coefficient or a base stat.",
+  "image_sha256": {
+    "assassin-level1-aug2018-five-hit-hp-estimate.png": "62cb2dc344a49f672bf0fe3fd484632fd5bba45827f3c7241db365c62d329a07"
+  }
+}

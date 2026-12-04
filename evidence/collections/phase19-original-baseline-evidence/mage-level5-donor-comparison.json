@@ -1,0 +1,62 @@
+{
+  "scenario": "Mage level 5. Observed Online 2018 equipment versus Unleashed donor state.",
+  "sources": {
+    "online_character_info": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\mage-level5-character-info.json",
+      "sha256": "dea02e051a55c51425f3968f272f6dabd88f1dc820905379daffe119175ec3fa"
+    },
+    "v3_event_reconciliation": {
+      "path": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\Unleashed-v3-MediaFire\\live-measurements\\stat-growth\\v3-premium-event-reconciliation.json",
+      "sha256": "115d7c42982fed3b01504c0ebc4565e407e2b37bdca0d4142cfce8e84da7c85f"
+    },
+    "july_intrinsic_resources": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase3-donor-bases\\base-resource-inputs.json",
+      "sha256": "7411fc4844f17a929626adc8261faa51786b17316b3c5ed36ced2691f78cbce5"
+    },
+    "july_primary_inputs": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\unleashed\\class-level-base-stats.json",
+      "sha256": "8b8825fffb37e5057393e6aff6cfbfff1e8d174ab5808985a89cfc92f11c826c"
+    }
+  },
+  "observed_online": {
+    "maximum_health": 1541,
+    "maximum_mana": 336,
+    "fighting_power": 0,
+    "ability_power": 26,
+    "physical_defense": 91,
+    "magical_defense": 10
+  },
+  "v3_observed_with_event": {
+    "max_hp": 3140.0,
+    "attack": 296.0,
+    "armor": 188.0,
+    "armor_percent": 30.67,
+    "crit_chance_percent": 2.5,
+    "crit_damage_percent": 260.0
+  },
+  "v3_estimated_same_gear_without_event": {
+    "max_hp": 640,
+    "attack": 148,
+    "armor": 94,
+    "armor_percent": 18.11,
+    "crit_chance_percent": 1.0,
+    "crit_damage_percent": 130.0
+  },
+  "july_intrinsic_given_same_level": {
+    "stamina": 128,
+    "intelligence": 120,
+    "max_hp": 640,
+    "max_cost": 1680.0
+  },
+  "comparison": {
+    "hp_online_minus_v3_after_event_removal": 901,
+    "effective_hp_online_to_v3_event_corrected_ratio": 2.4078125,
+    "armor_online_minus_v3_after_event_removal": -3
+  },
+  "inference": "Removing the recorded Unleashed v3 event alone is insufficient to reproduce the observed Online level-5 condition. Exact June 2019 naked values and relationships remain undetermined.",
+  "limits": [
+    "Archetype and level match; actual inventory, hidden states and titles may differ.",
+    "July MaxCost and displayed Online Maximum Mana are distinct quantities until an equivalent resource binding is established.",
+    "No cross-game attack-versus-ability power identification."
+  ]
+}

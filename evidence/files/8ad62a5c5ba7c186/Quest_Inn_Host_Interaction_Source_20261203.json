@@ -1,0 +1,361 @@
+{
+  "client_records": {
+    "BlessOnline_Quest_Client_Reference_20261202.csv": [
+      {
+        "quest_id": "20550",
+        "quest_code": "L10N101",
+        "name_en": "A Request from the Inn Host",
+        "name_rus_file": "Страж пивоварни",
+        "quest_type": "episode",
+        "location": "L10_Hieracon",
+        "level_min": "25",
+        "level_recommended": "27",
+        "level_max": "60",
+        "acceptable_races": "habichts sylvanElf lupus fedayin mascu_H",
+        "repeatable": "false",
+        "reward_experience_client": "970",
+        "reward_money_client": "490",
+        "apply_build_STEAM": "true",
+        "apply_build_RUS": "true",
+        "apply_build_KOR": "true",
+        "apply_build_JPN": "true",
+        "summary_en": "<font color='#8ff21a'><npcName:L10_Henri></font> laments that the <font color='#8ff21a'><npcName:L10_DrunkenS></font> comes to his Inn every day and causes trouble. <font color='#8ff21a'><npcName:L10_Henri></font> asks you to defeat the <font color='#8ff21a'><npcName:L10_DrunkenS></font> at the Inn in the  Commoners' District, saying that he can't confront him on his own.",
+        "reward_nodes_json": "[]",
+        "condition_nodes_json": "[{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"L10S401\",\"objective_index\":\"-1\"},\"children\":[]}]",
+        "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L10_DrunkenS\",\"summary\":\"$*questInfo-L10N101-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+        "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L10_Henri\"},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L10_Henri\"},\"children\":[]}]}]",
+        "all_attributes_json": "{\"quest_id\":\"20550\",\"name\":\"L10N101\",\"local_name\":\"$*questInfo-L10N101-local_name\",\"level_min\":\"25\",\"level_recommended\":\"27\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"episode\",\"location_type\":\"L10_Hieracon\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"acceptable_race_list\":\"habichts sylvanElf lupus fedayin mascu_H\",\"text_objective_summary\":\"$*questInfo-L10N101-text_objective_summary\",\"reward_money\":\"490\",\"reward_experience\":\"970\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"true\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+        "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L10_Henri\"},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L10_Henri\"},\"children\":[]}]},{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"L10S401\",\"objective_index\":\"-1\"},\"children\":[]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L10_DrunkenS\",\"summary\":\"$*questInfo-L10N101-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+      }
+    ],
+    "BlessOnline_Quest_Objectives_20261202.csv": [
+      {
+        "quest_id": "20550",
+        "quest_code": "L10N101",
+        "quest_name_en": "A Request from the Inn Host",
+        "quest_name_rus_file": "Страж пивоварни",
+        "quest_type": "episode",
+        "location": "L10_Hieracon",
+        "steam_flag": "true",
+        "objective_path": "essencial_objective/talkSelection[1]",
+        "objective_type": "talkSelection",
+        "count": "",
+        "attributes_json": "{\"npc\":\"L10_DrunkenS\",\"summary\":\"$*questInfo-L10N101-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+        "resolved_references_json": "[{\"field\":\"npc\",\"code\":\"L10_DrunkenS\",\"target\":\"npc\",\"matches\":[{\"id\":\"200007\",\"code\":\"L10_DrunkenS\"}]}]"
+      }
+    ],
+    "BlessOnline_Quest_Dialogue_Links_20261202.csv": [
+      {
+        "dialog_id": "205363",
+        "dialog_code": "Henri_N101_QA1",
+        "npc_code": "L10_Henri",
+        "npc_candidates_json": "[{\"id\":\"201025\",\"code\":\"L10_Henri\",\"steam\":\"true\"}]",
+        "quest_code": "L10N101",
+        "quest_id": "20550",
+        "quest_matches_json": "[{\"id\":\"20550\",\"code\":\"L10N101\",\"name_en\":\"A Request from the Inn Host\",\"steam\":\"true\"}]",
+        "link_function": "questAdd",
+        "link_attributes_json": "{\"quest\":\"L10N101\"}",
+        "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L10_Henri\",\"key\":\"$*dialogInfo-Henri_N101_QA1-text-L10_Henri\",\"english\":\"Oh, my heavens!\",\"rus_file\":\"Ой-ой... беда какая...\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L10_Henri\",\"key\":\"$*dialogInfo-Henri_N101_QA1-text-L10_Henri-0\",\"english\":\"One of the palace guards has been coming to the inn every day to drink.\",\"rus_file\":\"Каждую неделю в мою пивоварню заявляется один пьянчуга\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L10_Henri\",\"key\":\"$*dialogInfo-Henri_N101_QA1-text-L10_Henri-1\",\"english\":\"He falls all over the place and acts violently out of drunkenness, so I can't drive him out...\",\"rus_file\":\"из дворцовой охраны и учиняет тут погром. Выгнать его непросто.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-Henri_N101_QA1-selection_text-L10_Henri\",\"english\":\"I'll help you get him out.\",\"rus_file\":\"Я попробую разобраться с ним.\"}]",
+        "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"205363\",\"code_name\":\"Henri_N101_QA1\",\"npc_codename\":\"L10_Henri\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L10_Henri\",\"text\":\"$*dialogInfo-Henri_N101_QA1-text-L10_Henri\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L10_Henri\",\"text\":\"$*dialogInfo-Henri_N101_QA1-text-L10_Henri-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L10_Henri\",\"text\":\"$*dialogInfo-Henri_N101_QA1-text-L10_Henri-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-Henri_N101_QA1-selection_text-L10_Henri\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"questAdd\",\"attributes\":{\"quest\":\"L10N101\"},\"children\":[]}]}]}]}"
+      },
+      {
+        "dialog_id": "205373",
+        "dialog_code": "Henri_N101_QC",
+        "npc_code": "L10_Henri",
+        "npc_candidates_json": "[{\"id\":\"201025\",\"code\":\"L10_Henri\",\"steam\":\"true\"}]",
+        "quest_code": "L10N101",
+        "quest_id": "20550",
+        "quest_matches_json": "[{\"id\":\"20550\",\"code\":\"L10N101\",\"name_en\":\"A Request from the Inn Host\",\"steam\":\"true\"}]",
+        "link_function": "questReward",
+        "link_attributes_json": "{\"quest\":\"L10N101\"}",
+        "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L10_Henri\",\"key\":\"$*dialogInfo-Henri_N101_QC-text-L10_Henri\",\"english\":\"Oh... you were totally wrecked...\",\"rus_file\":\"Ого, я ранен...\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L10_Henri\",\"key\":\"$*dialogInfo-Henri_N101_QC-text-L10_Henri-0\",\"english\":\"I'm sorry for asking you to do a pointless and difficult job like that.\",\"rus_file\":\"Только посмотрите... Вот что я натворил, мне действительно жаль...\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L10_Henri\",\"key\":\"$*dialogInfo-Henri_N101_QC-text-L10_Henri-1\",\"english\":\"I'm sorry that I'm unable to pay you more, but this should help you with your medical expenses...\",\"rus_file\":\"Вот, денег здесь немного, но возьмите в качестве компенсации.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-Henri_N101_QC-selection_text-L10_Henri\",\"english\":\"I'm sorry I couldn't get him out.\",\"rus_file\":\"Приношу прощения... \"}]",
+        "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"205373\",\"code_name\":\"Henri_N101_QC\",\"npc_codename\":\"L10_Henri\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L10_Henri\",\"text\":\"$*dialogInfo-Henri_N101_QC-text-L10_Henri\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L10_Henri\",\"text\":\"$*dialogInfo-Henri_N101_QC-text-L10_Henri-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L10_Henri\",\"text\":\"$*dialogInfo-Henri_N101_QC-text-L10_Henri-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-Henri_N101_QC-selection_text-L10_Henri\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"questReward\",\"attributes\":{\"quest\":\"L10N101\"},\"children\":[]}]}]}]}"
+      },
+      {
+        "dialog_id": "205799",
+        "dialog_code": "DrunkenS_N101_QP1",
+        "npc_code": "L10_DrunkenS",
+        "npc_candidates_json": "[{\"id\":\"200007\",\"code\":\"L10_DrunkenS\",\"steam\":\"true\"}]",
+        "quest_code": "L10N101",
+        "quest_id": "20550",
+        "quest_matches_json": "[{\"id\":\"20550\",\"code\":\"L10N101\",\"name_en\":\"A Request from the Inn Host\",\"steam\":\"true\"}]",
+        "link_function": "talkSelection",
+        "link_attributes_json": "{\"quest\":\"L10N101\"}",
+        "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L10_DrunkenS\",\"key\":\"$*dialogInfo-DrunkenS_N101_QP1-text-L10_DrunkenS\",\"english\":\"What? How dare you!\",\"rus_file\":\"Чего? Ты чего?!\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L10_DrunkenS\",\"key\":\"$*dialogInfo-DrunkenS_N101_QP1-text-L10_DrunkenS-0\",\"english\":\"Perhaps you'll learn your place when you feel the cut of my blade...\",\"rus_file\":\"Где же мой нож?.. В мире есть ублюдки...\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L10_DrunkenS\",\"key\":\"$*dialogInfo-DrunkenS_N101_QP1-text-L10_DrunkenS-1\",\"english\":\"I'll teach you... not to mess with me!\",\"rus_file\":\"Мысль быстро проскочила. Как стрела!\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-DrunkenS_N101_QP1-selection_text-L10_DrunkenS\",\"english\":\"Fine, I'll fight you.\",\"rus_file\":\"А ну, давайте!\"}]",
+        "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"205799\",\"code_name\":\"DrunkenS_N101_QP1\",\"npc_codename\":\"L10_DrunkenS\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L10_DrunkenS\",\"text\":\"$*dialogInfo-DrunkenS_N101_QP1-text-L10_DrunkenS\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L10_DrunkenS\",\"text\":\"$*dialogInfo-DrunkenS_N101_QP1-text-L10_DrunkenS-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L10_DrunkenS\",\"text\":\"$*dialogInfo-DrunkenS_N101_QP1-text-L10_DrunkenS-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-DrunkenS_N101_QP1-selection_text-L10_DrunkenS\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"L10N101\"},\"children\":[]},{\"tag\":\"levelTriggerAfterTalkEnd\",\"attributes\":{},\"children\":[]}]}]}]}"
+      }
+    ]
+  },
+  "npcinfo": [
+    {
+      "tag": "npcInfo",
+      "attributes": {
+        "npc_id": "200007",
+        "code_name": "L10_DrunkenS",
+        "local_name": "$*npcInfo-L10_DrunkenS-local_name",
+        "npc_category": "civilian",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Elite",
+        "npc_production_category": "Lego_C",
+        "faction": "Hieron_NPC",
+        "lego_npc_race": "habichts",
+        "lego_npc_gender": "male",
+        "collision_cylinder_radius": "4",
+        "collision_cylinder_height": "20",
+        "show_condition_phase": "all",
+        "audible_range": "20",
+        "require_lumena_add_looting": "0",
+        "aggressive_type": "aggressive",
+        "level": "60",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "nil",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true"
+      },
+      "children": [
+        {
+          "tag": "npcMovePhysicsInfo",
+          "attributes": {
+            "base_run_forward_speed": "6.3",
+            "run_forward_speed": "7",
+            "base_run_backward_speed": "0",
+            "base_walk_forward_speed": "1.575",
+            "walk_forward_speed": "1.575",
+            "max_step_height": "10"
+          },
+          "children": []
+        },
+        {
+          "tag": "paramInfo",
+          "attributes": {
+            "weapon_attackperiod": "2"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "npcInfo",
+      "attributes": {
+        "npc_id": "201025",
+        "code_name": "L10_Henri",
+        "local_name": "$*npcInfo-L10_Henri-local_name",
+        "npc_category": "civilian",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Normal",
+        "npc_production_category": "Lego_NC",
+        "faction": "L10_Event_01",
+        "lego_npc_race": "habichts",
+        "lego_npc_gender": "male",
+        "collision_cylinder_radius": "4",
+        "collision_cylinder_height": "19.5",
+        "show_condition_phase": "all",
+        "audible_range": "6",
+        "require_lumena_add_looting": "0",
+        "aggressive_type": "defensive",
+        "level": "1",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "nil",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true"
+      },
+      "children": [
+        {
+          "tag": "npcMovePhysicsInfo",
+          "attributes": {
+            "base_run_forward_speed": "6.3",
+            "run_forward_speed": "7",
+            "base_run_backward_speed": "0",
+            "base_walk_forward_speed": "1.575",
+            "walk_forward_speed": "1.575",
+            "max_step_height": "10"
+          },
+          "children": []
+        },
+        {
+          "tag": "paramInfo",
+          "attributes": {
+            "weapon_attackperiod": "2"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "ancestors": [
+        {
+          "tag": "FLevelInfoDB",
+          "attributes": {
+            "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+            "version": "1"
+          }
+        },
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "12290001",
+            "name": "L10_field_01",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "L10_Hieracon_Castle",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "true"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "LV_L10_LD_34"
+          }
+        }
+      ],
+      "element": {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "L10_DrunkenS",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "children": []
+      }
+    },
+    {
+      "ancestors": [
+        {
+          "tag": "FLevelInfoDB",
+          "attributes": {
+            "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+            "version": "1"
+          }
+        },
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "12290001",
+            "name": "L10_field_01",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "L10_Hieracon_Castle",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "true"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "LV_L10_LD_56"
+          }
+        }
+      ],
+      "element": {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "L10_Henri",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "children": []
+      }
+    },
+    {
+      "ancestors": [
+        {
+          "tag": "FLevelInfoDB",
+          "attributes": {
+            "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+            "version": "1"
+          }
+        },
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "12290009",
+            "name": "L10_field_IN6",
+            "worldMap_type": "instantField",
+            "instant_field_code_name": "Bless_Field_L10_IN6",
+            "volume_field_code_name": "L10_Hieracon_Castle",
+            "instant_field_stage_index": "1",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "LV_L10_LD_34"
+          }
+        }
+      ],
+      "element": {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "L10_DrunkenS",
+          "spawnNpcType": "L10_DrunkenS",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "children": []
+      }
+    }
+  ],
+  "sources_sha256": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+    "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Client_Reference_20261202.csv": "d8cabbd068914b1c0568db52353fbb084d57f58d0336b4009a77ce823d4e84b6",
+    "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Objectives_20261202.csv": "f45ed785dae68a8454c9f6fa345cb10be8df9b37c982ea80995065e7d8bc0d9e",
+    "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Dialogue_Links_20261202.csv": "38f18eca9eb0ed114355ed467e88f52592d0738ee9ff3ffef5f54e2d4a8cad1b"
+  },
+  "key_fact": "Выбор в диалоге DrunkenS_N101_QP1/205799 содержит одновременно talkSelection L10N101 и levelTriggerAfterTalkEnd.",
+  "limits": "Клиент не показывает серверную семантику levelTriggerAfterTalkEnd; по записи нельзя заключить, что бой/победа обязательны, цель — kill или как выбирается область. Позиции случайные без вычисленных координат. Видео и клиент могут отличаться по сборке."
+}

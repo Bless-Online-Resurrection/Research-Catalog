@@ -1,0 +1,115 @@
+{
+  "source": {
+    "video": "https://www.youtube.com/watch?v=lXdahIvVIHY&t=402s",
+    "uploader": "Lyneaor",
+    "upload_date": "2019-08-27",
+    "public_client_release_window": "steam-3910747-public-release-window.json"
+  },
+  "character": {
+    "class": "Paladin",
+    "race": "Mascu",
+    "level": 5
+  },
+  "before": {
+    "video_seconds_approx": 411,
+    "gear_score": 155,
+    "hp": [
+      1900,
+      1900
+    ],
+    "mana": [
+      126,
+      126
+    ],
+    "equipped_boots": "Crude Treads of the Novice",
+    "item_id": 21510017
+  },
+  "after": {
+    "video_seconds_approx": 413,
+    "gear_score": 209,
+    "hp": [
+      1900,
+      2050
+    ],
+    "mana": [
+      126,
+      126
+    ],
+    "equipped_boots": "Novice's Footwraps of Faithfulness",
+    "item_id": 21520047
+  },
+  "settled_hud": {
+    "video_seconds_approx": 415,
+    "hp": [
+      1920,
+      2050
+    ],
+    "mana": [
+      126,
+      126
+    ],
+    "red_bar_expected_shortfall_px": 15.2,
+    "red_bar_observed_shortfall_px_approx": 15,
+    "notes": "The current/max text changes before the red bar tween finishes. Only the settled frame is used for a pixel comparison."
+  },
+  "change": {
+    "max_hp": 150,
+    "max_mana": 0,
+    "gear_score": 54,
+    "physical_defense": 21,
+    "strength": 2,
+    "wisdom": 2,
+    "vitality": 6
+  },
+  "canonical_items": {
+    "item_extract": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+    "old": {
+      "id": 21510017,
+      "name": "AR_medium_boots_common_10",
+      "source_lines": [
+        42165,
+        42169,
+        88445,
+        88446
+      ],
+      "displayed_armor": 33,
+      "weight": "medium",
+      "gear_score": 8,
+      "item_set": null,
+      "curve_id": 532,
+      "curve_level": 6
+    },
+    "new": {
+      "id": 21520047,
+      "name": "AR_medium_boots_uncommon_13",
+      "source_lines": [
+        42611,
+        42617,
+        88400,
+        88404
+      ],
+      "displayed_armor": 54,
+      "weight": "medium",
+      "gear_score": 62,
+      "item_set": null,
+      "curve_id": 518,
+      "curve_level": 10
+    },
+    "name_locators": [
+      "https://github.com/kirimba/rus_bless/blob/ab7360913a2195ef431cbb413ec646690ecd7348/ENG/ItemInfo.ENG#L8668",
+      "https://github.com/kirimba/rus_bless/blob/ab7360913a2195ef431cbb413ec646690ecd7348/ENG/ItemInfo.ENG#L8724"
+    ],
+    "weight_rule": "Original PCInfo.xml lines 4063\u20134065,4070\u20134072 and AbnormalStatusInfo.xml lines 23907\u201323917. Both items are medium and have no named set. Early Paladin medium count gives block/magic resistance, not a max HP effect."
+  },
+  "constraint": {
+    "max_hp_difference_for_this_input_change": 150,
+    "ratio_hp_per_displayed_vitality_if_other_changed_fields_have_no_hp_effect": 25,
+    "notes": "This is a fixed-level one-item observation. The visible joint change also includes Strength +2, Wisdom +2 and armor +21. The quotient is a local candidate, conditional on those other components not affecting max HP, and does not establish an intercept, level dependence, global rounding policy or the same coefficient for other classes."
+  },
+  "image_sha256": {
+    "paladin-level5-august-boots-tooltip.png": "65a5bd6a742de46a5325629471e69b4af65388ca324bf12e0cc7a234c6928523",
+    "paladin-level5-august-boots-before.png": "c050788e85b2d1528007d7c9abf565b08f4463c3e95b2e61f714b1a94a7e1c7b",
+    "paladin-level5-august-boots-after.png": "4aa655ac91817f678ce043a912c10b6d81a921fc65cbb7e3875be7ec10586fb5",
+    "paladin-level5-august-boots-settled.png": "b95ba113d0a7237bc33ecf99ac5a7813272793365220fa1c286f362b1e98d37d"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=7z331gr5vno&t=483s",
+    "uploader": "Lyneaor",
+    "upload_date": "2019-08-26",
+    "public_client_release_window": "steam-3910747-public-release-window.json"
+  },
+  "character": {
+    "class": "Paladin",
+    "race": "Mascu",
+    "level": 1,
+    "gear_score": 148
+  },
+  "context": "Airship Under Attack quest, Huge Beetle. Actual HUD Level 1 during combat, following another tutorial scene that displayed Level 4.",
+  "health_measurement": {
+    "video_seconds_approx": [
+      483,
+      491
+    ],
+    "incoming_hits": [
+      28,
+      28,
+      28
+    ],
+    "total_damage": 84,
+    "settled_bar_end_x_local": [
+      239,
+      235,
+      231,
+      226
+    ],
+    "assumed_full_bar_pixels": 239,
+    "bar_loss_pixels": 13,
+    "effective_hp_estimate_rounded": 1544,
+    "pixel_error_range": [
+      1428,
+      1680
+    ],
+    "formula": "84 * 239 / 13. Range uses bar width 238\u2013240 and decrease 12\u201314. No settled refill visible between these three hits."
+  },
+  "comparison": {
+    "same_character_level3_gear155_nominal_hp_range": [
+      1155,
+      1195
+    ],
+    "same_character_level3_observation": "paladin-level3-august-hp-observation.json",
+    "older_level1_other_character_gear148_estimate_hp": 589,
+    "older_observation": "paladin-level1-early-access-observation.json",
+    "interpretation": "The level 1 airship estimate exceeds the later level 3 estimate. The scenes, gear and possible modifiers differ. No slope or class base can be inferred from these states; early access and final Steam are not pooled."
+  },
+  "image_sha256": {
+    "paladin-level1-august-hp-frames.jpg": "df10869602d07d69f9f99d6305a9664def0e550e62a51e3af6bb353b46a0e352",
+    "paladin-level1-august-combat.png": "e8b2694a3f397ccf7fc04b17de20b8a61cf194574f70e00fc9d8433b5993d98a",
+    "paladin-level1-august-hud.png": "41948c6d4857030b3fd70197b9e7b9108df8de44d8d724daecc5ba0b8b6396e4"
+  }
+}

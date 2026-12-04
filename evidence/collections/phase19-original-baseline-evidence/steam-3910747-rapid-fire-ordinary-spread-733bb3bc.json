@@ -1,0 +1,174 @@
+{
+  "issues": [
+    948,
+    1013,
+    975
+  ],
+  "steam_build": 3910747,
+  "source_xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+  "source_xml_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+  "installed_sha": "733bb3bc80bd70d3388a54dd1760f89b82e87eaf",
+  "installed_receipt": "J:/Relocated/Artifacts/Bless-Trap-948-Native-20261119/release-733bb3bc/installed-receipt.json",
+  "final_client_variants": [
+    {
+      "skill_cid": 401070,
+      "code_name": "Stance_A_StanceSkill_01_QTESkill_06_Fusillade_Activate",
+      "launch_moments_s": [
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.8,
+        2.0,
+        2.2,
+        2.4
+      ],
+      "firing_time_s": 2.632,
+      "affected_by_haste": true,
+      "coefficients": {
+        "N_sw": "0.15",
+        "N_sws": "0",
+        "N_sa": "0.12",
+        "N_sps": "0",
+        "N_lv": "0.32",
+        "dealingAmount": "3"
+      }
+    },
+    {
+      "skill_cid": 403070,
+      "code_name": "Stance_C_StanceSkill_01_QTESkill_06_Fusillade_Activate",
+      "launch_moments_s": [
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.8,
+        2.0,
+        2.2,
+        2.4
+      ],
+      "firing_time_s": 2.632,
+      "affected_by_haste": true,
+      "coefficients": {
+        "N_sw": "0.15",
+        "N_sws": "0",
+        "N_sa": "0.12",
+        "N_sps": "0",
+        "N_lv": "0.32",
+        "dealingAmount": "3"
+      }
+    },
+    {
+      "skill_cid": 404180,
+      "code_name": "Stance_D_StanceSkill_02_Fusillade_Activate",
+      "launch_moments_s": [
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.8,
+        2.0,
+        2.2,
+        2.4
+      ],
+      "firing_time_s": 2.632,
+      "affected_by_haste": true,
+      "coefficients": {
+        "N_sw": "0.15",
+        "N_sws": "0",
+        "N_sa": "0.12",
+        "N_sps": "0",
+        "N_lv": "0.32",
+        "dealingAmount": "3"
+      }
+    },
+    {
+      "skill_cid": 405150,
+      "code_name": "Stance_E_StanceSkill_02_QTESkill_04_Fusillade_Activate",
+      "launch_moments_s": [
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.8,
+        2.0,
+        2.2,
+        2.4
+      ],
+      "firing_time_s": 2.632,
+      "affected_by_haste": true,
+      "coefficients": {
+        "N_sw": "0.15",
+        "N_sws": "0",
+        "N_sa": "0.12",
+        "N_sps": "0",
+        "N_lv": "0.32",
+        "dealingAmount": "3"
+      }
+    }
+  ],
+  "user_frames": [
+    {
+      "file": "rapid-fire-cutedimsum-000.png",
+      "sha256": "f896a43e8a5b41789c881d50737c7476274b4e3152ed0c8a0c28d2d27c888fa1",
+      "channel_readout": "0.0/2.5",
+      "white_combat_numbers": [
+        438,
+        446
+      ],
+      "build": null,
+      "attribution": "Overlapping combat floats visible while Rapid Fire is shown, individual arrow attribution unavailable from still frames."
+    },
+    {
+      "file": "rapid-fire-cutedimsum-130.png",
+      "sha256": "efc17bf0f2b730af7e72fc331036a0a795b310a2640298392497fde331e42eea",
+      "channel_readout": "1.3/2.5",
+      "white_combat_numbers": [
+        402,
+        499
+      ],
+      "build": null,
+      "attribution": "Overlapping combat floats visible while Rapid Fire is shown, individual arrow attribution unavailable from still frames."
+    }
+  ],
+  "installed_static": {
+    "schedule_index_loop": "server/starter_campaign.py:8187",
+    "damage_mean_policy": "server/starter_campaign.py:8921",
+    "same_path_for_arena": "server/arena_impacts.py:262",
+    "roll_per_ordinary_arrow": false
+  },
+  "example": {
+    "provenance": "Bobby saved-stat projection, DEMO-2026-11-21-HERO-STATS.md, source 20 Nov; not a captured runtime result.",
+    "player_level": 50,
+    "fighting_power": 135,
+    "weapon_physical": [
+      29,
+      60
+    ],
+    "neutral_common_multiplier": 1,
+    "release_raw": "41.875",
+    "release_rounded": 42,
+    "roll_raw_interval": [
+      "39.55",
+      "44.20"
+    ],
+    "roll_rounded_interval": [
+      40,
+      44
+    ]
+  },
+  "unresolved": "Exact Steam runtime distribution, whether weapon or outgoing roll and frame-to-arrow attribution.",
+  "proposed_scope": "Four Rapid Fire CIDs; vary raw weapon value separately for each accepted arrow, preserve existing modifiers and outcomes."
+}

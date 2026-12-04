@@ -1,0 +1,367 @@
+{
+  "target": "Bless Online Steam 3910747 reconstruction. Aari video is Early Access dated 2018-06-02.",
+  "source": {
+    "uploader": "Aari",
+    "title": "Bless Online - Berserker PvP & PvE Builds/Guide",
+    "url": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=304s",
+    "seek_s": 304,
+    "observation_method": "Paused original video at displayed 5:04 via Chrome. Full Parry tooltip and class, level, Gear Score are simultaneously visible.",
+    "panel": {
+      "level": 45,
+      "gear_score": 6703,
+      "parry_rating": 589,
+      "parry_chance_displayed_percent": 54.63,
+      "physical_damage_reduction_on_parry_tooltip": 555,
+      "current_anger": 16,
+      "weapon_damage_min_max": [
+        279,
+        465
+      ]
+    }
+  },
+  "tooltip_fraction_final_formatter_comparison": {
+    "fraction_min": 0.54625004529953,
+    "fraction_max": 0.5463499426841736,
+    "n": 1677,
+    "scope": "Observed tooltip during Enraged Warrior."
+  },
+  "limits": "The historical panel gives a same-state rating/chance pair after Enraged Warrior. The recording predates armor-weight bonuses and is not output of the final Steam server. Exact native rating conversion, contributions of other effects and transfer to PC50 remain open.",
+  "sources": [
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-original-primary-growth-july-lv45-reconciliation.json",
+      "sha256": "d4df6ee320673fd599f56c555a17629bfd27f1efa7fdcac0075276c028e6133d"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-aari-june2018-expanded-info-and-tactic.png",
+      "sha256": "75b995c28f373bf7d29e1902ba60486654d9e45c761180d8f1e800de154a18a2"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase5-original-stat-presentation/formatter-native-contract.json",
+      "sha256": "7b3ecde8f0ab1b8dfe93cd11fbaee5d567d0792c5e7e1b519a2d30ab109e9313"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-2018-06-21-dodge-and-blood-frenzy-patch-boundaries.json",
+      "sha256": "e2e26c1cfeb1751e520001dce412b9343ea71b0315c2ae5b81d9c7c3ef605cbe"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase6-original-equipment-bridge/equipment-source-index.json",
+      "sha256": "384c46b04d1dc40b90637220ce58e1b990875126a25f89870a7007573f40f68e"
+    },
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+      "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+    },
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemDropTableInfo.xml",
+      "sha256": "6ed48b6f94cd8f747405b332b238ef818704fc587111085a4b0e6591a3c056fd"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-weapons-and-accessories.png",
+      "sha256": "7d481c4c560e7f08efccf6d2ca24560fb19326bdd0bbc73b5e989825a0565a45"
+    }
+  ],
+  "weapon_curve_match": {
+    "considered_axes": 8,
+    "considered_axe_states": 93,
+    "grade_and_role": "Rare two-handed axes wearable by Berserker at PC45 that fit within his total Gear Score.",
+    "matching_axes": [
+      {
+        "cid": 11143005,
+        "name": "WP_2h_axe_rare_50",
+        "curve": 926,
+        "evolution": 0,
+        "stage": 7,
+        "level": 55.400001525878906,
+        "stats": {
+          "main_weapon_min_damage": 279.1717529296875,
+          "main_weapon_max_damage": 465.2862548828125,
+          "parry_amount": 555.0660400390625,
+          "strength": 141.31919860839844,
+          "parry_rating": null
+        },
+        "minimum_level": 45
+      },
+      {
+        "cid": 50101104,
+        "name": "ST_WP_2h_axe_rare_50",
+        "curve": 926,
+        "evolution": 0,
+        "stage": 7,
+        "level": 55.400001525878906,
+        "stats": {
+          "main_weapon_min_damage": 279.1717529296875,
+          "main_weapon_max_damage": 465.2862548828125,
+          "parry_amount": 555.0660400390625,
+          "strength": 141.31919860839844,
+          "parry_rating": null
+        },
+        "minimum_level": 1
+      }
+    ],
+    "assumptions": "The tooltip amount and displayed weapon damage are wholly from the item before truncation. Other permanent or temporary overlays could change the result. Identical final item curves do not independently prove which item was equipped.",
+    "event_copy": {
+      "event_started": "2018-09-05",
+      "tables": [
+        52034,
+        52070
+      ],
+      "official_source": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1536336112"
+    }
+  },
+  "active_buff_context": {
+    "video": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=295s",
+    "historical_ability": "Enraged Warrior",
+    "observations": [
+      {
+        "time_s": 295.642,
+        "slot": 8,
+        "tooltip": "Selected variant slowly consumes Anger, resists Crowd Control and increases Parry Rate by 50%."
+      },
+      {
+        "time_s": 297.692,
+        "slot": 8,
+        "cooldown_s": 28,
+        "current_anger": 50
+      },
+      {
+        "time_s": 300.642,
+        "slot": 8,
+        "cooldown_s": 25,
+        "current_anger": 34,
+        "parry_rating": 589
+      },
+      {
+        "time_s": 304,
+        "current_anger": 16,
+        "parry_rating": 589,
+        "parry_chance_percent": 54.63,
+        "parry_amount": 555
+      },
+      {
+        "time_s": 305.642,
+        "current_anger": 4,
+        "parry_chance_percent": 54.63
+      },
+      {
+        "time_s": [
+          306.559,
+          307.692
+        ],
+        "current_anger": 0,
+        "parry_chance_percent": 54.63,
+        "tooltip_reopened": false
+      },
+      {
+        "time_s": 307.438546,
+        "parry_rating": 589,
+        "current_anger": 0,
+        "parry_chance_percent": 54.63,
+        "tooltip_reopened": false
+      },
+      {
+        "time_s": 308.618732,
+        "parry_rating": 589,
+        "current_anger": 0,
+        "tooltip_visible": false
+      },
+      {
+        "time_s": 309.208825,
+        "parry_rating": 589,
+        "current_anger": 0,
+        "parry_chance_percent": 14.63,
+        "parry_amount": 555,
+        "tooltip_reopened": true,
+        "slot_8_cooldown_s": 17,
+        "slot_9_cooldown_s": 35
+      }
+    ],
+    "final_client_veteran_family": {
+      "source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "rows": [
+        {
+          "cid": 261053,
+          "stat": "parry_chance",
+          "operation": "inc",
+          "value": 0.3
+        },
+        {
+          "cid": 261056,
+          "stat": "parry_chance",
+          "operation": "inc",
+          "value": 0.4
+        },
+        {
+          "cid": 261057,
+          "stat": "parry_chance",
+          "operation": "inc",
+          "value": 0.5
+        }
+      ]
+    },
+    "historical_patch_context": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1528354981",
+    "supersedes": "The observed post-effect tooltip is 14.63 percent. The previous 4.63 percent residual and K near 489 no longer fit the measured sequence."
+  },
+  "same_gear_parry_tooltip_pair": {
+    "sources": {
+      "buffed": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=304s",
+      "after_reopen": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=309s",
+      "advertised": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=295s"
+    },
+    "level": 45,
+    "gear_score": 6703,
+    "strength": 433,
+    "parry_rating": 589,
+    "parry_amount": 555,
+    "buffed_percent": 54.63,
+    "after_reopen_percent": 14.63,
+    "displayed_difference_percentage_points": 40.0,
+    "difference_percentage_points_using_final_client_formatter": [
+      39.990004897117615,
+      40.00999331474304
+    ],
+    "scope": "Same visible gear, stance set and rating. Slot 8 Enraged Warrior is on cooldown; slot 9 is also on cooldown both before and after. Other persistent or separate timed modifiers cannot be isolated from these frames. Tooltip advertises 50 percent, but the pair measures a 40 point drop. That matches the numerical increment in final CID 261056 without identifying the historical CID. Aari narrates the 40-point gain explicitly.",
+    "after_reopen_fraction_bounds_using_final_client_formatter": [
+      0.14625000953674316,
+      0.14634999632835388
+    ],
+    "candidate_if_remaining_chance_comes_entirely_from_rating": {
+      "saturation": "R/(R+K)",
+      "K_nominal": 3436.9740259740256,
+      "K_bounds": [
+        3435.5986660533113,
+        3438.350164732963
+      ],
+      "comparison_at_rating_688_percent": {
+        "saturation": 16.678892901332713,
+        "linear_through_zero": 17.089032258064517
+      },
+      "arena_curve_comparison_at_rating_589_percent": {
+        "denominator_constant_3025": 16.297731045932483,
+        "denominator_constant_3350": 14.953033764914952
+      }
+    }
+  },
+  "direct_veteran_and_whirlwind_controls": {
+    "veteran": {
+      "base_skill": {
+        "skill_id": 220040,
+        "status_cid": 261053,
+        "parry_chance_inc": 0.3,
+        "client_description": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:2617"
+      },
+      "fighting_power_branch": {
+        "skill_id": 220041,
+        "status_cids": [
+          261054,
+          261055
+        ],
+        "fighting_power_percent": [
+          15,
+          25
+        ],
+        "direct_parry_chance_inc": 0,
+        "status_descriptions": [
+          "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/AbnormalStatusInfo.ENG:13922",
+          "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/AbnormalStatusInfo.ENG:13923"
+        ]
+      },
+      "parry_branch": {
+        "skill_id": 220042,
+        "status_cids": [
+          261056,
+          261057
+        ],
+        "parry_chance_inc": [
+          0.4,
+          0.5
+        ],
+        "status_descriptions": [
+          "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/AbnormalStatusInfo.ENG:13924",
+          "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/AbnormalStatusInfo.ENG:13925"
+        ],
+        "source_discrepancy": {
+          "growth_cids": [
+            220421,
+            220425
+          ],
+          "growth_text_percent": [
+            50,
+            80
+          ],
+          "growth_source": [
+            "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:48863",
+            "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:48873"
+          ],
+          "status_numeric_source": [
+            "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:1764",
+            "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:1767"
+          ]
+        }
+      },
+      "local_implementation_selection": "The inspected server snapshot already selects the base 261053 or one variant with replace_source. Mid ranks 1-4 use 261056, rank 5 uses 261057. This is a static observation.",
+      "local_implementation_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/server/starter_campaign.py:5944",
+      "historical": [
+        {
+          "video": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=302s",
+          "time_s": [
+            295,
+            313
+          ],
+          "author_explanation": "Aari explicitly says that the tooltip promises 50 percent, but the skill adds 40 points. He points out the change from 54 to 14 percent.",
+          "scope": "Author explanation and numeric panels independently show the same difference within this recording."
+        },
+        {
+          "video": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=941s",
+          "time_s": 941.705379,
+          "observation": "Unenhanced Enraged Warrior tooltip shows 30 percent Parry Rate, slow Anger consumption and 40 second cooldown in this recording."
+        },
+        {
+          "video": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=964s",
+          "time_s": 964.361471,
+          "observation": "Skilled Veteran Enhancement Stage 1, upper branch, replaces the Parry Rate increase with Fighting Power +15%, Position Control resistance and cooldown +20 seconds in this recording."
+        }
+      ]
+    },
+    "whirlwind": {
+      "historical_video": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=527s",
+      "historical_time_s": 527.652881,
+      "historical_name": "Spinning Attack",
+      "final_name": "Whirlwind",
+      "description_parameters": {
+        "parry_chance_increase_percent": 100,
+        "movement_speed_decrease_percent": 50,
+        "scope": "While spinning",
+        "fighting_power_per_hit_percent": 1,
+        "fighting_power_limit_percent": 10,
+        "fighting_power_duration_s": 3,
+        "radius_m": 3.8
+      },
+      "final_skill_records": [
+        {
+          "tactic": "Gale Tactic",
+          "stance_skill_cid": 213006,
+          "skill_id": 210200,
+          "base_firing_time_s": 1.4589,
+          "source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:898",
+          "timing_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:902",
+          "description": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:2472"
+        },
+        {
+          "tactic": "Rampage Tactic",
+          "stance_skill_cid": 243007,
+          "skill_id": 210970,
+          "base_firing_time_s": 1.4589,
+          "source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:1645",
+          "timing_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:1649",
+          "description": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:2578"
+        }
+      ],
+      "scope": "Historical tooltip and final descriptions agree on the timed modifier. The final data supplies an authored firing time. It does not identify the exact authority for activating and removing the modifier or establish the dodge/block/parry ordering during it.",
+      "unrelated_status_check": {
+        "status_cid": 213330,
+        "display_name": "Detection",
+        "source": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/AbnormalStatusInfo.ENG:73"
+      }
+    }
+  }
+}

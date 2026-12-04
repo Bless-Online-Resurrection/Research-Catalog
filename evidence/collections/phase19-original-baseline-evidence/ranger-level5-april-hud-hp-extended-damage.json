@@ -1,0 +1,112 @@
+{
+  "scope": "Equipped level-5 Pantera Ranger, April 2019 Steam recording, Gear Score 163",
+  "source": "https://www.youtube.com/watch?v=j-qZUO5JpPk&t=1424s",
+  "sources": [
+    {
+      "file": "ranger-level5-april-hud-hp.json",
+      "sha256": "a33f71b2147315ffe22ac65e34319d659ff4556857db78bb221542f506084425"
+    },
+    {
+      "file": "ranger-level5-april-hud-hp-extended-damage.png",
+      "sha256": "302cefb053b7d74c9fa521f4380dd268a3723eabb4433ce1c0924fc7aba7d121"
+    }
+  ],
+  "hud_stable_windows_seconds": [
+    [
+      1426.6,
+      1427.7
+    ],
+    [
+      1429,
+      1429.8
+    ],
+    [
+      1431,
+      1432
+    ],
+    [
+      1433.3,
+      1434.2
+    ],
+    [
+      1435.5,
+      1436.3
+    ],
+    [
+      1437.8,
+      1438.6
+    ],
+    [
+      1439.7,
+      1440.65
+    ],
+    [
+      1441.3,
+      1441.75
+    ]
+  ],
+  "hud_bar_right_edges_px": [
+    766,
+    749,
+    732,
+    716,
+    699,
+    683,
+    649,
+    633
+  ],
+  "cumulative_displayed_damage": [
+    0,
+    106,
+    212,
+    318,
+    424,
+    530,
+    741,
+    847
+  ],
+  "additional_hits_after_previous_sample": [
+    211,
+    106
+  ],
+  "full_bar_widths_compared_px": [
+    238,
+    239.5,
+    241
+  ],
+  "method": "1280×720 HLS at 15 fps. Use stable rightmost x where median red at rows 647–649 is at least 90 together with the preceding six pixels. The first plateau follows an earlier hit. Fit an intercept to absorb that unknown hit. Visible recovery starts after the final plateau.",
+  "nominal_hp_estimate_from_endpoint_loss": 1525,
+  "rms_residuals_pixels": {
+    "1495": [
+      0.6972,
+      0.9553,
+      1.223
+    ],
+    "1518": [
+      0.318,
+      0.3865,
+      0.5912
+    ]
+  },
+  "interpretation": {
+    "preferred_if_maximum_hp_equals_23_times_vitality_without_gear_or_other_hp_modifiers": {
+      "maximum_hp": 1518,
+      "vitality_1_5_10_12": [
+        57,
+        66,
+        77,
+        82
+      ]
+    },
+    "alternative": {
+      "maximum_hp": 1495,
+      "vitality_1_5_10_12": [
+        56,
+        65,
+        76,
+        81
+      ]
+    },
+    "limits": "1518 HP fits better at all three widths. Compression, damage-label rounding and unknown modifiers still preclude an exact baseline declaration. The L12 increment remains modeled. The recording predates 3910747."
+  }
+}

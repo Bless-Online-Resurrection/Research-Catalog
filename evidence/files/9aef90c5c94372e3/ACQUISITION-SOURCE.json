@@ -1,0 +1,246 @@
+{
+  "profile": "Steam3910747 concrete non-free acquisition inputs: owned inventory item use, never a free UID grant",
+  "cases": [
+    {
+      "item_cid": 97480,
+      "item_name": "Quest_reward_Mount",
+      "item_category": "Mount_Get",
+      "full_item_xml": "<bl:itemInfo xmlns:bl=\"http://bless-comm/BLGame\" bl:item_id=\"97480\" bl:name=\"Quest_reward_Mount\" bl:name_k=\"$*itemInfo-Quest_reward_Mount-name_k\" bl:description_k=\"$*itemInfo-Quest_reward_Mount-description_k\" bl:item_category=\"Mount_Get\" bl:tablet_material_category=\"nil\" bl:icon_index=\"330003\" bl:grade=\"rare\" bl:onuse_skill=\"nil\" bl:enable_sale=\"false\" bl:buy_price=\"100\" bl:sell_price=\"0\" bl:cinis_bonus_modifier=\"0\" bl:gold_bonus_modifier=\"0\" bl:destroyable=\"true\" bl:bondingType=\"OnGet\" bl:stackable=\"1\" bl:max_holding_count=\"0\" bl:equip_category=\"none\" bl:usable_realm=\"none\" bl:usable_minlv=\"1\" bl:usable_maxlv=\"0\" bl:legend_optpool=\"nil\" bl:max_potential_lv=\"0\" bl:item_set_name=\"nil\" bl:exchange_auto_fill=\"false\" bl:socketset_link=\"nil\" bl:rune_link=\"nil\" bl:rune_type=\"nil\" bl:rune_level=\"0\" bl:exchange_limit_price_preset=\"nil\" bl:repair_cost=\"0\" bl:desynthesizable=\"false\" bl:desynthesis_slot_min=\"0\" bl:desynthesis_great_success_chance=\"0\" bl:max_equip_evolution=\"0\" bl:gear_score=\"0\">\n    <bl:onUseEffect>\n      <bl:addv2mount bl:MountCid=\"Quest_Reward_Normal_Horse\" bl:Level=\"10\" bl:Grade=\"rare\" bl:RareSkillCId=\"Mount_Speed_Uncommon\" bl:EpicSkillCId=\"nil\" bl:LegendarySkillCId=\"nil\" bl:grade_up_count=\"5\" bl:max_additional_grade_up_count=\"1\" />\n    </bl:onUseEffect>\n  </bl:itemInfo>",
+      "full_inline_onUseEffect_xml": "<bl:onUseEffect xmlns:bl=\"http://bless-comm/BLGame\">\n      <bl:addv2mount bl:MountCid=\"Quest_Reward_Normal_Horse\" bl:Level=\"10\" bl:Grade=\"rare\" bl:RareSkillCId=\"Mount_Speed_Uncommon\" bl:EpicSkillCId=\"nil\" bl:LegendarySkillCId=\"nil\" bl:grade_up_count=\"5\" bl:max_additional_grade_up_count=\"1\" />\n    </bl:onUseEffect>",
+      "effect_attributes": {
+        "MountCid": "Quest_Reward_Normal_Horse",
+        "Level": "10",
+        "Grade": "rare",
+        "RareSkillCId": "Mount_Speed_Uncommon",
+        "EpicSkillCId": "nil",
+        "LegendarySkillCId": "nil",
+        "grade_up_count": "5",
+        "max_additional_grade_up_count": "1"
+      },
+      "companion_template_attributes": {
+        "mount_id": "900556",
+        "code_name": "Quest_Reward_Normal_Horse",
+        "local_name": "$*V2MountInfo-Quest_Reward_Normal_Horse-local_name",
+        "mount_type": "ground",
+        "usable_rank": "nil",
+        "usable_limit_rank": "nil",
+        "max_grade": "epic",
+        "look_code_name": "Mount_Whorse_A01_02",
+        "legendary_look_code_name": "Mount_Whorse_A01_02",
+        "legendary_look_code_name_RB": "Whorse_A06",
+        "legendary_look_code_name_RUS": "Mount_Whorse_A01_02",
+        "legendary_look_code_name_CHN": "Mount_Whorse_A01_02",
+        "legendary_look_code_name_JPN": "Whorse_A06",
+        "legendary_look_code_name_ENG": "Mount_Whorse_A01_02",
+        "legendary_look_code_name_STEAM": "Mount_Whorse_A01_02",
+        "rare_skill_pool": "ungulataA_r",
+        "epic_skill_pool": "ungulataA_e",
+        "legendary_skill_pool": "legendaryskillpool_ground",
+        "collectionbook_default_show": "false",
+        "foster_available": "true",
+        "foster_ingredient_available": "false",
+        "grade_up_count_code_name": "grade_up_count_weak",
+        "extraction_available": "false"
+      },
+      "full_companion_definition_xml": "<bl:V2MountInfo xmlns:bl=\"http://bless-comm/BLGame\" bl:mount_id=\"900556\" bl:code_name=\"Quest_Reward_Normal_Horse\" bl:local_name=\"$*V2MountInfo-Quest_Reward_Normal_Horse-local_name\" bl:mount_type=\"ground\" bl:usable_rank=\"nil\" bl:usable_limit_rank=\"nil\" bl:max_grade=\"epic\" bl:look_code_name=\"Mount_Whorse_A01_02\" bl:legendary_look_code_name=\"Mount_Whorse_A01_02\" bl:legendary_look_code_name_RB=\"Whorse_A06\" bl:legendary_look_code_name_RUS=\"Mount_Whorse_A01_02\" bl:legendary_look_code_name_CHN=\"Mount_Whorse_A01_02\" bl:legendary_look_code_name_JPN=\"Whorse_A06\" bl:legendary_look_code_name_ENG=\"Mount_Whorse_A01_02\" bl:legendary_look_code_name_STEAM=\"Mount_Whorse_A01_02\" bl:rare_skill_pool=\"ungulataA_r\" bl:epic_skill_pool=\"ungulataA_e\" bl:legendary_skill_pool=\"legendaryskillpool_ground\" bl:collectionbook_default_show=\"false\" bl:foster_available=\"true\" bl:foster_ingredient_available=\"false\" bl:grade_up_count_code_name=\"grade_up_count_weak\" bl:extraction_available=\"false\" />",
+      "resolved_fixed_skills": [
+        {
+          "item_effect_field": "RareSkillCId",
+          "code_name": "Mount_Speed_Uncommon",
+          "attributes": {
+            "id": "100010",
+            "code_name": "Mount_Speed_Uncommon",
+            "local_name": "$*V2MountSkillInfo-Mount_Speed_Uncommon-local_name",
+            "description": "$*V2MountSkillInfo-Mount_Speed_Uncommon-description",
+            "active": "false",
+            "group": "Mount_Speed_Group",
+            "skill_grade": "uncommon",
+            "icon_index": "230289",
+            "interface_type": "none",
+            "key_binding": "",
+            "apply_moment": "0",
+            "action_term": "0",
+            "initial_consume": "0",
+            "periodic_consume": "0",
+            "cool_time": "0",
+            "passive_abnormal_status": "Mount_skill_speed_u"
+          },
+          "full_xml": "<bl:V2MountSkillInfo xmlns:bl=\"http://bless-comm/BLGame\" bl:id=\"100010\" bl:code_name=\"Mount_Speed_Uncommon\" bl:local_name=\"$*V2MountSkillInfo-Mount_Speed_Uncommon-local_name\" bl:description=\"$*V2MountSkillInfo-Mount_Speed_Uncommon-description\" bl:active=\"false\" bl:group=\"Mount_Speed_Group\" bl:skill_grade=\"uncommon\" bl:icon_index=\"230289\" bl:interface_type=\"none\" bl:key_binding=\"\" bl:apply_moment=\"0\" bl:action_term=\"0\" bl:initial_consume=\"0\" bl:periodic_consume=\"0\" bl:cool_time=\"0\" bl:passive_abnormal_status=\"Mount_skill_speed_u\">\n    <bl:passive_param_change bl:param=\"run_forward_speed_mount\" bl:param_change_type=\"percent_inc\" bl:amount=\"10\" />\n    <bl:passive_param_change bl:param=\"run_backward_speed_mount\" bl:param_change_type=\"percent_inc\" bl:amount=\"10\" />\n    <bl:passive_param_change bl:param=\"flying_forward_speed_mount\" bl:param_change_type=\"percent_inc\" bl:amount=\"10\" />\n    <bl:passive_param_change bl:param=\"flying_backward_speed_mount\" bl:param_change_type=\"percent_inc\" bl:amount=\"10\" />\n  </bl:V2MountSkillInfo>"
+        }
+      ],
+      "explicit_apply_build_STEAM_in_item": null,
+      "explicit_apply_build_STEAM_in_definition": null,
+      "steam_source_scope": "Entry in independently pinned actual Steam3910747 ClientData. No per-row apply_build_STEAM attribute exists on these ItemInfo/V2 rows; absence is not invented true/false or a server/shop admission proof."
+    },
+    {
+      "item_cid": 52300251,
+      "item_name": "STEAM_Sales_Pet_FairyDragon_A02_AutoLooting",
+      "item_category": "Pet_Get",
+      "full_item_xml": "<bl:itemInfo xmlns:bl=\"http://bless-comm/BLGame\" bl:item_id=\"52300251\" bl:name=\"STEAM_Sales_Pet_FairyDragon_A02_AutoLooting\" bl:name_k=\"$*itemInfo-STEAM_Sales_Pet_FairyDragon_A02_AutoLooting-name_k\" bl:description_k=\"$*itemInfo-STEAM_Sales_Pet_FairyDragon_A02_AutoLooting-description_k\" bl:item_category=\"Pet_Get\" bl:tablet_material_category=\"nil\" bl:icon_index=\"340252\" bl:grade=\"rare\" bl:onuse_skill=\"nil\" bl:enable_sale=\"false\" bl:buy_price=\"-1\" bl:sell_price=\"0\" bl:cinis_bonus_modifier=\"0\" bl:gold_bonus_modifier=\"0\" bl:destroyable=\"true\" bl:bondingType=\"OnGet\" bl:stackable=\"1\" bl:max_holding_count=\"0\" bl:equip_category=\"none\" bl:usable_realm=\"none\" bl:usable_minlv=\"1\" bl:usable_maxlv=\"0\" bl:legend_optpool=\"nil\" bl:max_potential_lv=\"0\" bl:item_set_name=\"nil\" bl:exchange_auto_fill=\"false\" bl:socketset_link=\"nil\" bl:rune_link=\"nil\" bl:rune_type=\"nil\" bl:rune_level=\"0\" bl:exchange_limit_price_preset=\"nil\" bl:repair_cost=\"0\" bl:desynthesizable=\"false\" bl:desynthesis_slot_min=\"0\" bl:desynthesis_great_success_chance=\"0\" bl:max_equip_evolution=\"0\" bl:gear_score=\"0\">\n    <bl:onUseEffect>\n      <bl:addv2pet bl:PetCid=\"pet_FairyDragon_A02_auto\" bl:Level=\"10\" bl:Grade=\"rare\" bl:RareSkillCId=\"autolooting_standard\" bl:EpicSkillCId=\"nil\" bl:LegendarySkillCId=\"nil\" bl:grade_up_count=\"10\" bl:max_additional_grade_up_count=\"2\" />\n    </bl:onUseEffect>\n  </bl:itemInfo>",
+      "full_inline_onUseEffect_xml": "<bl:onUseEffect xmlns:bl=\"http://bless-comm/BLGame\">\n      <bl:addv2pet bl:PetCid=\"pet_FairyDragon_A02_auto\" bl:Level=\"10\" bl:Grade=\"rare\" bl:RareSkillCId=\"autolooting_standard\" bl:EpicSkillCId=\"nil\" bl:LegendarySkillCId=\"nil\" bl:grade_up_count=\"10\" bl:max_additional_grade_up_count=\"2\" />\n    </bl:onUseEffect>",
+      "effect_attributes": {
+        "PetCid": "pet_FairyDragon_A02_auto",
+        "Level": "10",
+        "Grade": "rare",
+        "RareSkillCId": "autolooting_standard",
+        "EpicSkillCId": "nil",
+        "LegendarySkillCId": "nil",
+        "grade_up_count": "10",
+        "max_additional_grade_up_count": "2"
+      },
+      "companion_template_attributes": {
+        "pet_id": "100808",
+        "code_name": "pet_FairyDragon_A02_auto",
+        "local_name": "$*V2PetInfo-pet_FairyDragon_A02_auto-local_name",
+        "look_code_name": "FairyDragon_A02",
+        "legendary_look_code_name": "FairyDragon_A02",
+        "legendary_look_code_name_RB": "FairyDragon_A02",
+        "legendary_look_code_name_RUS": "FairyDragon_A02",
+        "legendary_look_code_name_CHN": "FairyDragon_A02",
+        "legendary_look_code_name_JPN": "FairyDragon_A02",
+        "legendary_look_code_name_ENG": "FairyDragon_A02",
+        "legendary_look_code_name_STEAM": "FairyDragon_A02",
+        "rare_skill_pool": "Autolooting_Pet_Skill_pool",
+        "epic_skill_pool": "skill_same_e",
+        "legendary_skill_pool": "legendary_skill_pool",
+        "collectionbook_default_show": "true",
+        "foster_available": "true",
+        "foster_ingredient_available": "true",
+        "usable_rank": "nil",
+        "usable_limit_rank": "nil",
+        "grade_up_count_code_name": "grade_up_count_elite",
+        "extraction_available": "true"
+      },
+      "full_companion_definition_xml": "<bl:V2PetInfo xmlns:bl=\"http://bless-comm/BLGame\" bl:pet_id=\"100808\" bl:code_name=\"pet_FairyDragon_A02_auto\" bl:local_name=\"$*V2PetInfo-pet_FairyDragon_A02_auto-local_name\" bl:look_code_name=\"FairyDragon_A02\" bl:legendary_look_code_name=\"FairyDragon_A02\" bl:legendary_look_code_name_RB=\"FairyDragon_A02\" bl:legendary_look_code_name_RUS=\"FairyDragon_A02\" bl:legendary_look_code_name_CHN=\"FairyDragon_A02\" bl:legendary_look_code_name_JPN=\"FairyDragon_A02\" bl:legendary_look_code_name_ENG=\"FairyDragon_A02\" bl:legendary_look_code_name_STEAM=\"FairyDragon_A02\" bl:rare_skill_pool=\"Autolooting_Pet_Skill_pool\" bl:epic_skill_pool=\"skill_same_e\" bl:legendary_skill_pool=\"legendary_skill_pool\" bl:collectionbook_default_show=\"true\" bl:foster_available=\"true\" bl:foster_ingredient_available=\"true\" bl:usable_rank=\"nil\" bl:usable_limit_rank=\"nil\" bl:grade_up_count_code_name=\"grade_up_count_elite\" bl:extraction_available=\"true\">\n  </bl:V2PetInfo>",
+      "resolved_fixed_skills": [
+        {
+          "item_effect_field": "RareSkillCId",
+          "code_name": "autolooting_standard",
+          "attributes": {
+            "pet_skill_id": "641",
+            "code_name": "autolooting_standard",
+            "local_name": "$*V2PetSkillInfo-autolooting_standard-local_name",
+            "description": "$*V2PetSkillInfo-autolooting_standard-description",
+            "group": "Pet_Autolooting",
+            "skill_grade": "rare",
+            "icon_index": "230342",
+            "periodic_consume": "0",
+            "min_cool_time": "0",
+            "max_cool_time": "0"
+          },
+          "full_xml": "<bl:V2PetSkillInfo xmlns:bl=\"http://bless-comm/BLGame\" bl:pet_skill_id=\"641\" bl:code_name=\"autolooting_standard\" bl:local_name=\"$*V2PetSkillInfo-autolooting_standard-local_name\" bl:description=\"$*V2PetSkillInfo-autolooting_standard-description\" bl:group=\"Pet_Autolooting\" bl:skill_grade=\"rare\" bl:icon_index=\"230342\" bl:periodic_consume=\"0\" bl:min_cool_time=\"0\" bl:max_cool_time=\"0\">\n    <bl:param_change bl:param=\"autolooting_delay\" bl:param_change_type=\"inc\" bl:amount=\"1.0\" />\n    <bl:param_change bl:param=\"autolooting_distance\" bl:param_change_type=\"inc\" bl:amount=\"30.0\" />\n  </bl:V2PetSkillInfo>"
+        }
+      ],
+      "explicit_apply_build_STEAM_in_item": null,
+      "explicit_apply_build_STEAM_in_definition": null,
+      "steam_source_scope": "Entry in independently pinned actual Steam3910747 ClientData. No per-row apply_build_STEAM attribute exists on these ItemInfo/V2 rows; absence is not invented true/false or a server/shop admission proof."
+    },
+    {
+      "item_cid": 50102033,
+      "item_name": "ST_Event_Pet_H08_RangerDog",
+      "item_category": "Pet_Get",
+      "full_item_xml": "<bl:itemInfo xmlns:bl=\"http://bless-comm/BLGame\" bl:item_id=\"50102033\" bl:name=\"ST_Event_Pet_H08_RangerDog\" bl:name_k=\"$*itemInfo-ST_Event_Pet_H08_RangerDog-name_k\" bl:description_k=\"$*itemInfo-ST_Event_Pet_H08_RangerDog-description_k\" bl:item_category=\"Pet_Get\" bl:tablet_material_category=\"nil\" bl:icon_index=\"340002\" bl:grade=\"rare\" bl:onuse_skill=\"nil\" bl:enable_sale=\"false\" bl:buy_price=\"0\" bl:sell_price=\"0\" bl:cinis_bonus_modifier=\"0\" bl:gold_bonus_modifier=\"0\" bl:destroyable=\"true\" bl:bondingType=\"OnGet\" bl:stackable=\"1\" bl:max_holding_count=\"0\" bl:equip_category=\"none\" bl:usable_realm=\"none\" bl:usable_minlv=\"1\" bl:usable_maxlv=\"0\" bl:legend_optpool=\"nil\" bl:max_potential_lv=\"0\" bl:item_set_name=\"nil\" bl:exchange_auto_fill=\"false\" bl:socketset_link=\"nil\" bl:rune_link=\"nil\" bl:rune_type=\"nil\" bl:rune_level=\"0\" bl:exchange_limit_price_preset=\"nil\" bl:repair_cost=\"0\" bl:desynthesizable=\"false\" bl:desynthesis_slot_min=\"0\" bl:desynthesis_great_success_chance=\"0\" bl:max_equip_evolution=\"0\" bl:gear_score=\"0\">\n    <bl:onUseEffect>\n      <bl:addv2pet bl:PetCid=\"H08_RangerDog\" bl:Level=\"10\" bl:Grade=\"rare\" bl:RareSkillCId=\"nil\" bl:EpicSkillCId=\"nil\" bl:LegendarySkillCId=\"nil\" bl:grade_up_count=\"-1\" bl:max_additional_grade_up_count=\"-1\" />\n    </bl:onUseEffect>\n  </bl:itemInfo>",
+      "full_inline_onUseEffect_xml": "<bl:onUseEffect xmlns:bl=\"http://bless-comm/BLGame\">\n      <bl:addv2pet bl:PetCid=\"H08_RangerDog\" bl:Level=\"10\" bl:Grade=\"rare\" bl:RareSkillCId=\"nil\" bl:EpicSkillCId=\"nil\" bl:LegendarySkillCId=\"nil\" bl:grade_up_count=\"-1\" bl:max_additional_grade_up_count=\"-1\" />\n    </bl:onUseEffect>",
+      "effect_attributes": {
+        "PetCid": "H08_RangerDog",
+        "Level": "10",
+        "Grade": "rare",
+        "RareSkillCId": "nil",
+        "EpicSkillCId": "nil",
+        "LegendarySkillCId": "nil",
+        "grade_up_count": "-1",
+        "max_additional_grade_up_count": "-1"
+      },
+      "companion_template_attributes": {
+        "pet_id": "100124",
+        "code_name": "H08_RangerDog",
+        "local_name": "$*V2PetInfo-H08_RangerDog-local_name",
+        "look_code_name": "H08_RangerDog",
+        "legendary_look_code_name": "H08_RangerDog",
+        "legendary_look_code_name_RB": "FennecFox_A01",
+        "legendary_look_code_name_RUS": "H08_RangerDog",
+        "legendary_look_code_name_CHN": "H08_RangerDog",
+        "legendary_look_code_name_JPN": "FennecFox_A01",
+        "legendary_look_code_name_ENG": "H08_RangerDog",
+        "legendary_look_code_name_STEAM": "H08_RangerDog",
+        "rare_skill_pool": "skill_same_r",
+        "epic_skill_pool": "skill_same_e",
+        "legendary_skill_pool": "legendary_skill_pool",
+        "collectionbook_default_show": "true",
+        "foster_available": "true",
+        "foster_ingredient_available": "true",
+        "usable_rank": "nil",
+        "usable_limit_rank": "nil",
+        "grade_up_count_code_name": "grade_up_count_weak",
+        "extraction_available": "true"
+      },
+      "full_companion_definition_xml": "<bl:V2PetInfo xmlns:bl=\"http://bless-comm/BLGame\" bl:pet_id=\"100124\" bl:code_name=\"H08_RangerDog\" bl:local_name=\"$*V2PetInfo-H08_RangerDog-local_name\" bl:look_code_name=\"H08_RangerDog\" bl:legendary_look_code_name=\"H08_RangerDog\" bl:legendary_look_code_name_RB=\"FennecFox_A01\" bl:legendary_look_code_name_RUS=\"H08_RangerDog\" bl:legendary_look_code_name_CHN=\"H08_RangerDog\" bl:legendary_look_code_name_JPN=\"FennecFox_A01\" bl:legendary_look_code_name_ENG=\"H08_RangerDog\" bl:legendary_look_code_name_STEAM=\"H08_RangerDog\" bl:rare_skill_pool=\"skill_same_r\" bl:epic_skill_pool=\"skill_same_e\" bl:legendary_skill_pool=\"legendary_skill_pool\" bl:collectionbook_default_show=\"true\" bl:foster_available=\"true\" bl:foster_ingredient_available=\"true\" bl:usable_rank=\"nil\" bl:usable_limit_rank=\"nil\" bl:grade_up_count_code_name=\"grade_up_count_weak\" bl:extraction_available=\"true\">\n  </bl:V2PetInfo>",
+      "resolved_fixed_skills": [],
+      "explicit_apply_build_STEAM_in_item": null,
+      "explicit_apply_build_STEAM_in_definition": null,
+      "steam_source_scope": "Entry in independently pinned actual Steam3910747 ClientData. No per-row apply_build_STEAM attribute exists on these ItemInfo/V2 rows; absence is not invented true/false or a server/shop admission proof."
+    }
+  ],
+  "mount_item_origin": {
+    "quest_id": 33041,
+    "quest_code": "M07S041",
+    "quest_flags": {
+      "apply_build_STEAM": "true",
+      "filter_out": "false"
+    },
+    "reward_fix_xml": [
+      "<bl:reward_fix xmlns:bl=\"http://bless-comm/BLGame\" bl:item=\"Quest_reward_Mount\" bl:count=\"1\" bl:pcclass=\"none\" />"
+    ],
+    "previous_full_source_url": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7341173453",
+    "boundary": "Quest reward supplies inventory token97480; inline addv2mount executes only on a separate accepted use, not on quest completion/entry."
+  },
+  "direct_script_enum": {
+    "path": "J:\\Relocated\\Temp\\blgame-unrealscript\\Exported-BLGame\\Classes\\ABLDef.uc",
+    "sha256": "efb0fdb2b36d4c1ea95615d92668fd88b04b2d2ed5c716e1f76125c7d303bbfa",
+    "line_start": 1375,
+    "line_end": 1397,
+    "text": "enum EItemUseEffectType\n{\n    EItemUseEffect_T_None,          // 0\n    EItemUseEffect_T_UseSkill,      // 1\n    EItemUseEffect_T_Interact,      // 2\n    EItemUseEffect_T_QuestStart,    // 3\n    EItemUseEffect_T_AcquireMount,  // 4\n    EItemUseEffect_T_AcquirePet,    // 5\n    EItemUseEffect_T_AcquireFellow, // 6\n    EItemUseEffect_T_RPProductNPC,  // 7\n    EItemUseEffect_T_RPProductProp, // 8\n    EItemUseEffect_T_RPProductTrap, // 9\n    EItemUseEffect_T_RpairTool,     // 10\n    EItemUseEffect_T_RrepairMaxTool,// 11\n    EItemUseEffect_T_InvenExpansionSlot,// 12\n    EItemUseEffect_T_GetDropTable,  // 13\n    EItemUseEffect_T_AcquireV2Mount,// 14\n    EItemUseEffect_T_AcquireV2Pet,  // 15\n    EItemUseEffect_T_AcquireV2Fellow,// 16\n    EItemUseEffect_T_AddGemPiece,   // 17\n    EItemUseEffect_T_AddGem,        // 18\n    EItemUseEffect_T_MAX            // 19\n};",
+    "meaning": "Existing saved enum distinguishes AcquireV2Mount14 / AcquireV2Pet15 from legacy Mount4/Pet5 and Fellow16. This is enum context, not native item-consumption or RNG execution proof."
+  },
+  "provenance": {
+    "ItemInfo.xml": {
+      "xml_path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml",
+      "xml_sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+      "actual_source_blml": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\ClientContent\\ClientData\\ItemInfo.blml",
+      "source_blml_sha256": "03f6df54e2ba6f51f00fbf3ea7457aee6c511791903a8d51ae6ddced3a8ff4bf"
+    },
+    "V2PetInfo.xml": {
+      "xml_path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\V2PetInfo.xml",
+      "xml_sha256": "475a2da79f16d0aef56dad87fd401a545ec1f75b9c34f0cc176514cf1120779a",
+      "actual_source_blml": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\ClientContent\\ClientData\\V2PetInfo.blml",
+      "source_blml_sha256": "596deaad795cce41222f75baea38791975b89ca39152491d90a1df4a2a52058b"
+    },
+    "V2MountInfo.xml": {
+      "xml_path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\V2MountInfo.xml",
+      "xml_sha256": "9dd796e42d5085778a07bab15713dccf00f681c7f6e3cde1d7d85e5ebb2f1144",
+      "actual_source_blml": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\ClientContent\\ClientData\\V2MountInfo.blml",
+      "source_blml_sha256": "22276d7bd114371d7c3443e1f478330a5a74256dcff6027cd3ca26f3f7fbfbfc"
+    },
+    "QuestInfo.xml": {
+      "xml_path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml",
+      "xml_sha256": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851",
+      "actual_source_blml": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\ClientContent\\ClientData\\QuestInfo.blml",
+      "source_blml_sha256": "690b80c06ff33852a08ddc45a66beab03acb95f7c1e8513183d647d630f2791a"
+    }
+  },
+  "boundaries": [
+    "97480 -> template mount_id900556 / Quest_Reward_Normal_Horse, Level10, Grade rare, fixed RareSkillCId Mount_Speed_Uncommon100010, Epic/Legendary nil, literal grade_up_count5/max_additional1. Fixed skill grade is uncommon despite field name RareSkillCId; do not rename, upgrade or replace it by a random rare skill.",
+    "52300251 -> template pet_id100808 / pet_FairyDragon_A02_auto, Level10, Grade rare, fixed autolooting_standard641, Epic/Legendary nil, literal grade_up_count10/max_additional2. Full skill XML is included as explicit extra dependency; this handoff does not implement autolooting.",
+    "Alternative source case50102033 -> template pet_id100124 / H08_RangerDog, Level10, Grade rare, all three fixed skill IDs nil. Literal grade_up_count/max_additional are both-1; preserve sentinel. V2PetInfo still names skill pools: nil does not by itself establish empty initial slots, forbid a pool/RNG draw or specify the negative-count default law.",
+    "These are metadata examples for a future accepted use of an actually owned inventory item. No item, template, companion or pet choice is granted/selected for a player. Item CID and companion template CID are NOT an owned inventory instance SID or owned companion UID.",
+    "All three have onuse_skill=nil and a real inline onUseEffect; do not reject the input only for lacking a PCSkill onuse_skill. Pet_Get/Mount_Get differ from Pet_Costume_Slot, Fellow and taming an NPC.",
+    "The inline XML supplies template/initial Level/Grade and explicit skill overrides, not the transaction/UID issuance algorithm, replay receipt, initial EXP/fatigue, item remove amount/order, inventory revision guard or fatal/known-rollback policy. No one-item debit, zero cost, implicit full-fatigue or EXP0 default is assigned here.",
+    "Item97480 buy_price100, Item52300251 buy_price-1 and Item50102033 buy_price0 are literal fields, not an implemented shop, price choice or permission to acquire/hand out items. Source for actual retail/quest/event availability of the pet tokens is not reconstructed.",
+    "No source establishes new owner-side RNG/grade selection. Existing V2 definition pool references and provided fixed fields are retained without rolling. Acquisition does not enable summon/fatigue/XP/passive consumers or mark the Ranger5 nodes implemented.",
+    "Only inline ItemInfo and directly needed V2 templates/fixed skills plus saved enum were read. No map/taming/spawn scan, SC268/841 consumer review, protocol/schema/runtime source edit, SQL/DB, game/server/tests or publication."
+  ],
+  "runtime_changes": false,
+  "owned_item_or_UID_granted": false,
+  "tests_game_server_sql_db_ast_compile": false,
+  "published": false
+}

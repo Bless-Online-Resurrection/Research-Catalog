@@ -1,0 +1,292 @@
+{
+  "steam_build": 3910747,
+  "issues": [
+    1013,
+    975,
+    941
+  ],
+  "stage": "Historical Steam PvE video crosschecked to final-build catalogue. Historical numeric item roll and native mitigation are not observed.",
+  "weapon_catalogue": {
+    "observed_weapon_type": "two-hand axe",
+    "upper_bound_gear_score": 163,
+    "pc": 3,
+    "unique_candidate_cid": 11141001,
+    "metadata": {
+      "name": "WP_2h_axe_common_10",
+      "gear_score": "121",
+      "usable_minlv": "1",
+      "max_equip_evolution": "0"
+    },
+    "no_enhancement": true,
+    "starter_class_profiles": [
+      [
+        "amistad",
+        "male",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "amistad",
+        "female",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "habichts",
+        "male",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "habichts",
+        "female",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "iblis",
+        "male",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "iblis",
+        "female",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "fedayin",
+        "male",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "fedayin",
+        "female",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "pantera",
+        "male",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "pantera",
+        "female",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "lupus",
+        "male",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "lupus",
+        "female",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "siren",
+        "male",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "siren",
+        "female",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "mascu_U",
+        "male",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "mascu_U",
+        "female",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "mascu_H",
+        "male",
+        "WP_2h_axe_common_10"
+      ],
+      [
+        "mascu_H",
+        "female",
+        "WP_2h_axe_common_10"
+      ]
+    ],
+    "calculation": {
+      "type": 43,
+      "raw_float32": 50.167266845703125,
+      "item_stat_truncated": 50,
+      "definition": {
+        "stat_type": "parry_amount",
+        "axis": "0.544",
+        "slope": "8.27054545454545",
+        "period": "1",
+        "noise": "0"
+      }
+    }
+  },
+  "pure_amount_statuses": [
+    {
+      "status_cid": 213080,
+      "op": "percent_inc",
+      "value": 10.0
+    },
+    {
+      "status_cid": 213170,
+      "op": "percent_inc",
+      "value": 100.0
+    },
+    {
+      "status_cid": 213400,
+      "op": "percent_inc",
+      "value": 50.0
+    },
+    {
+      "status_cid": 222121,
+      "op": "inc",
+      "value": 300.0
+    },
+    {
+      "status_cid": 233030,
+      "op": "percent_inc",
+      "value": 5.0
+    },
+    {
+      "status_cid": 233031,
+      "op": "percent_inc",
+      "value": 10.0
+    },
+    {
+      "status_cid": 233032,
+      "op": "percent_inc",
+      "value": 15.0
+    },
+    {
+      "status_cid": 233033,
+      "op": "percent_inc",
+      "value": 20.0
+    },
+    {
+      "status_cid": 233034,
+      "op": "percent_inc",
+      "value": 25.0
+    },
+    {
+      "status_cid": 233035,
+      "op": "percent_inc",
+      "value": 30.0
+    },
+    {
+      "status_cid": 261008,
+      "op": "percent_inc",
+      "value": 10.0
+    },
+    {
+      "status_cid": 261009,
+      "op": "percent_inc",
+      "value": 20.0
+    },
+    {
+      "status_cid": 261010,
+      "op": "percent_inc",
+      "value": 20.0
+    },
+    {
+      "status_cid": 261011,
+      "op": "percent_inc",
+      "value": 20.0
+    },
+    {
+      "status_cid": 261012,
+      "op": "percent_inc",
+      "value": 30.0
+    },
+    {
+      "status_cid": 710003,
+      "op": "inc",
+      "value": 113.0
+    },
+    {
+      "status_cid": 710072,
+      "op": "inc",
+      "value": 56.0
+    }
+  ],
+  "source_observations": {
+    "ordinary_hps": [
+      64,
+      64,
+      64
+    ],
+    "parried_hp": 21,
+    "target_npc": 301056,
+    "attack_cid": 3000301,
+    "url": "https://www.youtube.com/watch?v=zbJgjzYgoXM&t=1616s"
+  },
+  "equal_ordinary_input_analysis": {
+    "effective_loss_difference_interval_open": [
+      42,
+      44
+    ],
+    "amount_50_after_all_remaining_mitigation_nominal_hp": 14,
+    "amount_50_after_all_remaining_mitigation_compatible_with_equal_hits": false,
+    "amount_50_before_shared_remaining_multiplier": {
+      "required_multipliers_open": [
+        0.84,
+        0.88
+      ],
+      "nearest_both": {
+        "unreduced_damage": [
+          73.29545454545455,
+          75.5952380952381
+        ],
+        "npc_fp_if_skill_expression_is_full_input": [
+          159.73193473193473,
+          165.62881562881563
+        ]
+      },
+      "truncate_both": {
+        "unreduced_damage": [
+          73.86363636363636,
+          76.19047619047619
+        ],
+        "npc_fp_if_skill_expression_is_full_input": [
+          161.1888111888112,
+          167.15506715506714
+        ]
+      }
+    },
+    "different_character_v3_armor_sensitivity_only": [
+      {
+        "level_input": 3,
+        "armor_from_different_hero": 168,
+        "multiplier": 0.6371490280777538,
+        "drop_difference_if_50_before_mitigation": 31.85745140388769,
+        "parry_hp_if_normal_true_is_64_and_before_armor": 32,
+        "amount_needed_before_mitigation_for_nominal_43": 67.48813559322033,
+        "armor_interval_for_observed_difference_if_amount_50": [
+          40.22727272727273,
+          56.19047619047619
+        ]
+      },
+      {
+        "level_input": 4,
+        "armor_from_different_hero": 168,
+        "multiplier": 0.6818181818181818,
+        "drop_difference_if_50_before_mitigation": 34.09090909090909,
+        "parry_hp_if_normal_true_is_64_and_before_armor": 30,
+        "amount_needed_before_mitigation_for_nominal_43": 63.06666666666667,
+        "armor_interval_for_observed_difference_if_amount_50": [
+          49.09090909090909,
+          68.57142857142857
+        ]
+      }
+    ]
+  },
+  "sources": {
+    "steam-3910747-berserker-parry-bagra-hp-control.json": "c75c97e6b97af57d83a8dca3033300ed880dd8f81ccdbd3cd48d8dadef76ad71",
+    "berserker-level4-early-access-character-info.json": "beb3f03f9d4e647a7f3607e23e5a1b5042bb8dd4ea643110e92bc962111a1479",
+    "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  },
+  "scope_boundary": "Requires equal true pre-parry input and historical item stat compatible with 3910747. Passive ParryChance still open."
+}

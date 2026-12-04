@@ -1,0 +1,187 @@
+{
+  "scope": "Actual Character Info tooltip path and display precision",
+  "original": {
+    "build": 3910747,
+    "exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "localization": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+    "lines": {
+      "hit": 184,
+      "physicalDefense": 195,
+      "magicalDefense": 201
+    },
+    "binding": {
+      "registration": "0x592EDB0",
+      "wrapper": "0xA9BFB0",
+      "wrapperVirtualCall": "0xA9C03D",
+      "classConstructor": "0x25EC5C0",
+      "vtable": "0x4D08DE0",
+      "vslot": "0x260",
+      "translate": "0x2626730",
+      "localPlayerOffset": "0x68",
+      "controllerPRIRead": "0x2626768",
+      "propertyResolutionCalls": [
+        "0x25F23F0",
+        "0x2409D20",
+        "0x244A970",
+        "0x242FBB0"
+      ],
+      "floatPropertyRead": "0x242FBF6",
+      "modifierParser": "0x242F550",
+      "numberConsumer": "0x24094C0",
+      "mult_literal_rva": "0x4BD0208",
+      "mult_name": "MULT",
+      "caseInsensitiveWordComparison": {
+        "call": "0x240951B",
+        "iat": "0x3517B50",
+        "name": "_wcsicmp"
+      },
+      "integerArgument": {
+        "call": "0x24095DD",
+        "iat": "0x3517948",
+        "name": "_wtoi"
+      },
+      "multiply": {
+        "instruction": "mulss xmm2, dword ptr [r14]",
+        "rva": "0x24095EA"
+      },
+      "display": {
+        "formatRva": "0x4BD01F8",
+        "format": "%2.2f",
+        "call": "0x24095F9",
+        "callee": "0x4A6680",
+        "floatToDouble": "0x4A6694",
+        "unscaledFallback": "0x242FE47",
+        "unscaledFormat": "%.2f"
+      }
+    }
+  },
+  "archive": {
+    "source": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=101s",
+    "level": 45,
+    "character": "ABLove",
+    "video_build_visible": false,
+    "known_hit_rating": 10,
+    "hit_pct_shown": 96.99,
+    "search_frames": 242,
+    "rate_fps": 2,
+    "search_windows": [
+      [
+        "rating-ablove-75.ts",
+        18,
+        25,
+        50
+      ],
+      [
+        "rating-ablove-extension-120.ts",
+        0,
+        40,
+        80
+      ],
+      [
+        "rating-aspen-block.mp4",
+        2,
+        38,
+        76
+      ],
+      [
+        "rating-paladin-shield-swap.mp4",
+        24,
+        18,
+        36
+      ]
+    ],
+    "defense_percentage_found": false,
+    "other_notes": "The frames are older Steam recordings. The rounding witness is for Hit, not for defense."
+  },
+  "inference": {
+    "model": "P=fl32(100*fl32(A/(A+K)))",
+    "display": "printf(%2.2f,P)",
+    "k_inverse": "A*(100/P-1)",
+    "percent_quantization_halfwidth_conservative": 0.00500385,
+    "examples": [
+      {
+        "kind": "Armor",
+        "rating": 2982,
+        "examples": [
+          {
+            "k": 3025,
+            "f32_pct": 49.64208221435547,
+            "shown": "49.64",
+            "k_compatible_from_shown": [
+              3024.6467292659895,
+              3025.8578247255496
+            ]
+          },
+          {
+            "k": 3350,
+            "f32_pct": 47.09412384033203,
+            "shown": "47.09",
+            "k_compatible_from_shown": [
+              3349.881847802418,
+              3351.2276602511724
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "Armor",
+        "rating": 2222,
+        "examples": [
+          {
+            "k": 3025,
+            "f32_pct": 42.3480110168457,
+            "shown": "42.35",
+            "k_compatible_from_shown": [
+              3024.1333916275867,
+              3025.373248373763
+            ]
+          },
+          {
+            "k": 3350,
+            "f32_pct": 39.877960205078125,
+            "shown": "39.88",
+            "k_compatible_from_shown": [
+              3349.0161351783345,
+              3350.41433112966
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "SpellArmor",
+        "rating": 418,
+        "examples": [
+          {
+            "k": 3025,
+            "f32_pct": 12.140575408935547,
+            "shown": "12.14",
+            "k_compatible_from_shown": [
+              3023.744483267496,
+              3026.5828810584335
+            ]
+          },
+          {
+            "k": 3350,
+            "f32_pct": 11.09341812133789,
+            "shown": "11.09",
+            "k_compatible_from_shown": [
+              3349.4615137695514,
+              3352.862834264494
+            ]
+          }
+        ]
+      }
+    ],
+    "retail_server_model_confirmed": false
+  },
+  "installed": {
+    "commit": "bb1d166c7d8ce51c439824b3907aee5a603e06c0",
+    "log": "G:/Мой диск/Bless Online Resurrection/BUILD-QA-LOG.md:509",
+    "registry": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/bb1d166c7d8ce51c439824b3907aee5a603e06c0/server/combat_parameters.py#L115",
+    "wireFields": [
+      51,
+      52
+    ],
+    "producesArmorFractions": false
+  }
+}

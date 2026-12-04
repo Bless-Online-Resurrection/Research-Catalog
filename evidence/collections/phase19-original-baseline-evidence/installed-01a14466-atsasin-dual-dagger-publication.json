@@ -1,0 +1,197 @@
+{
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "steam_build": 3910747,
+  "case": "atsasin PC50, saved active Withstand",
+  "issues": [
+    941,
+    975,
+    1013
+  ],
+  "archived_weapons": [
+    {
+      "cid": 11135008,
+      "slot": 0,
+      "durability": [
+        100,
+        100
+      ],
+      "weapon_damage": [
+        284,
+        591
+      ],
+      "agility": 133,
+      "attack_period": 1
+    },
+    {
+      "cid": 11135008,
+      "slot": 1,
+      "durability": [
+        100,
+        100
+      ],
+      "weapon_damage": [
+        284,
+        591
+      ],
+      "agility": 133,
+      "attack_period": 1
+    }
+  ],
+  "release": {
+    "weapon_damage_in_entry": [
+      284,
+      591
+    ],
+    "mean_physical_weapon_damage_for_skill": 437.5,
+    "strength": 58,
+    "agility": 651,
+    "fighting_power": 502,
+    "weapon_power": [
+      0,
+      0
+    ],
+    "existing_equip_operation_rejects_zero_current_durability_with_positive_max": true,
+    "aggregator_and_launch_slots_have_no_durability_filter": true
+  },
+  "historical_percent_model": {
+    "panel_range": "main + floor(offhand / 2), separately for each endpoint",
+    "only_proven_scope": "October 2018 original observation. Candidate for 3910747 panel.",
+    "variants": {
+      "both": {
+        "weapon_damage_candidate": [
+          426,
+          886
+        ],
+        "agility": 651,
+        "fighting_power_local_coefficients": 502,
+        "slot_requirement_passes_when_weapons_are_removed": true
+      },
+      "main_only": {
+        "weapon_damage_candidate": [
+          284,
+          591
+        ],
+        "agility": 518,
+        "fighting_power_local_coefficients": 403,
+        "slot_requirement_passes_when_weapons_are_removed": false
+      },
+      "offhand_only": {
+        "weapon_damage_candidate": [
+          142,
+          295
+        ],
+        "agility": 518,
+        "fighting_power_local_coefficients": 403,
+        "slot_requirement_passes_when_weapons_are_removed": false
+      },
+      "none": {
+        "weapon_damage_candidate": [
+          0,
+          0
+        ],
+        "agility": 385,
+        "fighting_power_local_coefficients": 303,
+        "slot_requirement_passes_when_weapons_are_removed": false
+      }
+    },
+    "combat_observed": false,
+    "old_peri_healthy_agility_and_fp": [
+      363,
+      291
+    ],
+    "old_peri_broken_main_agility_and_fp": [
+      297,
+      240
+    ]
+  },
+  "six_formula_sensitivity_rows": [
+    {
+      "stance_cid": 300010,
+      "skill_cid": 1320010,
+      "name": "Mutilate",
+      "required_slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "current_main_weapon_mean_raw": "330.7685",
+      "if_panel_mean_were_reused_as_combat_input_raw": "438.052",
+      "delta_if_panel_mean_were_reused": "107.2835"
+    },
+    {
+      "stance_cid": 300010,
+      "skill_cid": 1310080,
+      "name": "Strangulate",
+      "required_slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "current_main_weapon_mean_raw": "471.6010",
+      "if_panel_mean_were_reused_as_combat_input_raw": "624.988",
+      "delta_if_panel_mean_were_reused": "153.3870"
+    },
+    {
+      "stance_cid": 300010,
+      "skill_cid": 1310150,
+      "name": "Shadow Slash",
+      "required_slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "current_main_weapon_mean_raw": "236.3005",
+      "if_panel_mean_were_reused_as_combat_input_raw": "312.994",
+      "delta_if_panel_mean_were_reused": "76.6935"
+    },
+    {
+      "stance_cid": 300020,
+      "skill_cid": 1310220,
+      "name": "Ambush",
+      "required_slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "current_main_weapon_mean_raw": "711.8695",
+      "if_panel_mean_were_reused_as_combat_input_raw": "941.950",
+      "delta_if_panel_mean_were_reused": "230.0805"
+    },
+    {
+      "stance_cid": 300020,
+      "skill_cid": 1310290,
+      "name": "Hack",
+      "required_slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "current_main_weapon_mean_raw": "220.5505",
+      "if_panel_mean_were_reused_as_combat_input_raw": "289.378",
+      "delta_if_panel_mean_were_reused": "68.8275"
+    },
+    {
+      "stance_cid": 300020,
+      "skill_cid": 1310360,
+      "name": "Massacre",
+      "required_slots": [
+        "main_hand",
+        "off_hand"
+      ],
+      "current_main_weapon_mean_raw": "436.152",
+      "if_panel_mean_were_reused_as_combat_input_raw": "554.142",
+      "delta_if_panel_mean_were_reused": "117.990"
+    }
+  ],
+  "sources": {
+    "archive": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-681d4c7a/database-backups/bless.sqlite3",
+    "archive_sha256": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90",
+    "original_xml_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "input_sha256": {
+      "installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+      "steam-3910747-demo-root-skill-scaling.json": "49882be8d19fe5d3c7c92413e4a84db9bd10f4d27887190a96145d66bdd26ce9",
+      "assassin-peri-oct2018-level35-character-info-and-gear.json": "1cdae90e3da75cbbb65d46d1a6b3e3239bc220859ce7977039c9ac35b27f363b"
+    },
+    "source_member_sha256": {
+      "equipment_parameters.py": "b94b788471fbc0a6d7227d481feb18dd02f1169ab535a6105f8413c83fc98783",
+      "equipment_store.py": "0026f0a7d1d45b5d378c8a34e7f7ec651f72eb269eafd43735c590eb781eb68d",
+      "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+      "combat_parameters.py": "21126c829b6beaec9c87e8739af8000e84982b9b423f4d2f5b3e3e9fb9bf0660"
+    }
+  }
+}

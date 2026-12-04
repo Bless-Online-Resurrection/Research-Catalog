@@ -1,0 +1,176 @@
+{
+  "task": 1013,
+  "scope": "Existing primary files and saved native/progression records only; no execution of game/server/tests/import/AST/compile/DB",
+  "result": "No original native common Balance-to-CriticalRating/HasteRating numerical formula recovered in the addressed materials",
+  "positive_evidence": [
+    "PCParam.ENG:71-79 Balance=Stability, all six descriptions say increases Critical Hit rate and Acceleration",
+    "PCInfo.xml:3952 Guardian balance;3975 Berserker technique;3998 Assassin technique;4021 Ranger balance;4044 Mage technique;4062 Paladin quickness",
+    "player-param-property-map.json maps BALANCE to Param1st.Balance, CRITICAL_RATING/HASTE_RATING to separate Param2nd values, CriticalChance/SpellCriticalChance/Haste to separate Param3rd values; all selected delegates None",
+    "PCInfo.xml:4088-4096 has nine empty PChasteValue entries; this does not prove no native defaults"
+  ],
+  "exact_unknown_transition": "Writer/calculator deriving secondary ratings from effective Balance (and/or per-class concept), including coefficient, rounding with fractional primary bonuses, level dependence and caps. Existing localization and receive/property maps do not establish this calculator.",
+  "historical_candidate_source": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\class-concept-progression-1-50-steam-3910747.json",
+  "historical_candidates": [
+    {
+      "class": "guardian",
+      "field": "PawnParam1st.Balance",
+      "old_candidate_multipliers": {
+        "CriticalRating": [
+          3,
+          4
+        ],
+        "HasteRating": [
+          3,
+          4
+        ]
+      },
+      "evidence_status": "candidate_from_equipped_panels",
+      "notes": null,
+      "native_formula_proven": false
+    },
+    {
+      "class": "berserker",
+      "field": "PawnParam1st.Technique",
+      "old_candidate_multipliers": {
+        "CriticalRating": [
+          1,
+          1
+        ],
+        "HasteRating": [
+          1,
+          2
+        ]
+      },
+      "evidence_status": "controlled_historical_delta_and_second_character",
+      "notes": "У ABLove сохранён узел +20 Critical Hit и шлем с +62 Acceleration. У Aari узел +20 Critical Hit виден в панели Tactic. Нулевая сумма других прямых добавок Aari следует из совпадения с расчётом. У ABLove замена двух вещей даёт −6 Frenzy, −6 Critical Hit, −3 Acceleration.",
+      "native_formula_proven": false
+    },
+    {
+      "class": "assassin",
+      "field": "PawnParam1st.Technique",
+      "old_candidate_multipliers": {
+        "CriticalRating": [
+          1,
+          1
+        ],
+        "HasteRating": [
+          1,
+          2
+        ]
+      },
+      "evidence_status": "matched_same_level_historical_pair",
+      "notes": "Узел +20 Critical Hit показан. Совпадение набора узлов для второго состояния следует из нормализации в источнике.",
+      "native_formula_proven": false
+    },
+    {
+      "class": "ranger",
+      "field": "PawnParam1st.Balance",
+      "old_candidate_multipliers": {
+        "CriticalRating": [
+          3,
+          4
+        ],
+        "HasteRating": [
+          3,
+          4
+        ]
+      },
+      "evidence_status": "historical_points_and_final_window_equipment_plus_tactic_control",
+      "notes": "0,75×Stability повторяет остаток с +20 Crit на двух исторических панелях. Остаточные бонусы не изолированы. Коэффициент перенесён со Стража для реконструкции, обе подсказки Steam связывают рейтинги со Stability.",
+      "native_formula_proven": false
+    },
+    {
+      "class": "mage",
+      "field": "PawnParam1st.Technique",
+      "old_candidate_multipliers": {
+        "CriticalRating": [
+          1,
+          1
+        ],
+        "HasteRating": [
+          1,
+          2
+        ]
+      },
+      "evidence_status": "one_unchanged_historical_concept_pair",
+      "notes": "Два состояния с тем же Frenzy и теми же рейтингами. Оценка поддерживает коэффициенты Ассасина и Берсерка, а изменение Frenzy в этом опыте отсутствует.",
+      "native_formula_proven": false
+    },
+    {
+      "class": "paladin",
+      "field": "PawnParam1st.Quickness",
+      "old_candidate_multipliers": {
+        "CriticalRating": [
+          1,
+          2
+        ],
+        "HasteRating": [
+          1,
+          1
+        ]
+      },
+      "evidence_status": "late_steam_equipped_point_with_independent_historical_guide",
+      "notes": "Те же коэффициенты опубликованы игроком в 2018. Независимый финальный кадр даёт точно 19 и 39.",
+      "native_formula_proven": false
+    }
+  ],
+  "candidate_boundary": "Guardian 3/4 from equipped panels without isolated direct contributions. Ranger notes explicitly say coefficient transferred from Guardian for reconstruction. Neither is native proof or a decision to apply Balance to all classes.",
+  "approved_rating_to_percent": {
+    "critical": "100*max(0,Rc)/(max(0,Rc)+L*L+29*L+110), L1..50",
+    "haste": "50*max(0,Rh)/(max(0,Rh)+55*L+25), L1..50",
+    "haste_caps": "Rating contribution asymptote50%; accepted positive total cap100%",
+    "boundary": "Owner-approved project rules, not recovered original Balance conversion. They cannot supply missing Rc/Rh producer."
+  },
+  "ranger_nodes": [
+    {
+      "node_cid": 451020,
+      "growth_cid": 451020,
+      "native_field": "balance",
+      "value": 20,
+      "skill_lines": "PCSkillInfo.xml:25558-25560,54969",
+      "min_pc_level": 13,
+      "gem_cost": 72,
+      "attached_status": "nil"
+    },
+    {
+      "node_cid": 453030,
+      "growth_cid": 453030,
+      "native_field": "balance",
+      "value": 20,
+      "skill_lines": "PCSkillInfo.xml:25690-25692,55008",
+      "min_pc_level": 16,
+      "gem_cost": 106,
+      "attached_status": 4503030,
+      "independent_bonus": "AbnormalStatusInfo.xml:23003-23005 hp_regen percent_inc5; preserve separately"
+    }
+  ],
+  "unleashed_boundary": "Existing donor intrinsic map has no compatible Online Frenzy/Stability/Knowledge conversion. Critical raw-rating and attack-speed formulas are separate donor contracts; do not infer Balance coefficient from them.",
+  "decision_policy": "20 Stability = 1% was not accepted; no coefficient proposed as adopted; no new owner question sent",
+  "next_step": "Developer can use exact +20 source and preserve separate5% hp_regen. A common primary-to-rating rule still needs a deliberate project decision or a new source-bound calculator; no runtime change based only on this report.",
+  "source_hashes": [
+    {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml",
+      "sha256": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\class-concept-progression-1-50-steam-3910747.json",
+      "sha256": "1c996230f8a89ca5f13b37fb2bb2750b9a7a6798d7a9f9c5e3e39d53d4f44717"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\class-skills\\player-param-property-map.json",
+      "sha256": "c22139a30126de8f9edcd352dfee111acb821fdf98f94ff264efd213eabdcf20"
+    }
+  ]
+}

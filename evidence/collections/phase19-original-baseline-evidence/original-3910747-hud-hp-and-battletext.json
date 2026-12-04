@@ -1,0 +1,232 @@
+{
+  "scope": "Static client presentation in original Bless Online Steam build 3910747.",
+  "health": {
+    "event_chain": [
+      "PCView.onPawnParamsUpdate [GFX 0x452a1]",
+      "PCView.setPCInfo [GFX 0x43228]",
+      "PCView.setPawnInfo [GFX 0x43c13]",
+      "PCView.setHP [GFX 0x43f14]"
+    ],
+    "normalized_inputs": "Number on each input, then replace NaN with zero.",
+    "fill_fraction": "0 when HP == 0 or MaxHP == 0, else min(1,max(0,HP/MaxHP)).",
+    "width": "Math.round(HPBAR_INIT_WIDTH * fill_fraction). init reads full width from mcContainer.mcHPMask._width.",
+    "animation": "This is the target width. In the ordinary decrease, the red mask uses a zero-duration TweenMax update and a separate trailing damage mask is delayed/animated. In the other branch the red mask is tweened to the target. Pixel estimates should use settled red fill.",
+    "numeric_label": "txtHP.text = curHP + \" / \" + maxHP. UA_PCUI_ShowHPText only changes visibility. The label shows the two input numbers instead of deriving them from the fill.",
+    "source": {
+      "package": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\GameResource\\BLUIPC.upk",
+      "sha256": "0fa9f928ce391874a21c2b8c880291f7dbdaad619af7059d18d5eda3aa83c3fc",
+      "gfx_start_absolute": 38606,
+      "gfx_size": 413226,
+      "fragments": [
+        {
+          "role": "Show numeric HP text toggle",
+          "gfx_start": "0x4035e",
+          "gfx_end_exclusive": "0x403c0",
+          "package_start": "0x49a2c",
+          "bytes_hex": "9b0c00000100246254727565001b0096020008141c9605000701000000960200080d1c960200081752174f960200040296020008179b0c00000100246254727565001e00960200080d1c96020008184e96020008194e960200081a96020008141c4f"
+        },
+        {
+          "role": "Base width read during PCView.init",
+          "gfx_start": "0x41973",
+          "gfx_end_exclusive": "0x419a5",
+          "package_start": "0x4b041",
+          "bytes_hex": "4e4f96020008011c96020008034e96020008044e96020008bc960200080d1c96020008184e96020008ba4e96020008bd4e4f"
+        },
+        {
+          "role": "setPCInfo forwards HP and MaxHP to setPawnInfo",
+          "gfx_start": "0x43306",
+          "gfx_end_exclusive": "0x43348",
+          "package_start": "0x4c9d4",
+          "bytes_hex": "5217960300091d011c960300091f011c9603000920011c9603000921011c9603000922011c9603000923011c9605000706000000960200080d1c9603000924015217"
+        },
+        {
+          "role": "setPawnInfo forwards HP and MaxHP to setHP",
+          "gfx_start": "0x43c61",
+          "gfx_end_exclusive": "0x43c85",
+          "package_start": "0x4d32f",
+          "bytes_hex": "9603000921011c9603000922011c9605000702000000960200080d1c9603000942015217"
+        },
+        {
+          "role": "Normalize inputs and compute rounded width",
+          "gfx_start": "0x43f69",
+          "gfx_end_exclusive": "0x440dd",
+          "package_start": "0x4d637",
+          "bytes_hex": "960300094f019603000950011c4a3c9603000951019603000952011c4a3c9603000953014196030009540141960300094f01960300094f011c96050007010000009603000955013d9d02000c00960300094f011c9902000c009609000600000000000000001d9603000951019603000951011c96050007010000009603000955013d9d02000c009603000951011c9902000c009609000600000000000000001d960300095301960300094f011c960900060000000000000000494c9d02001500179603000951011c960900060000000000000000499d020052009605000701000000960900060000000000000000960300094f011c9603000951011c0d960500070200000096020008371c96030009560152960500070200000096020008371c960300095701529902000c009609000600000000000000001d96030009540196020008011c96020008034e96020008044e96020008bc4e9603000953011c0c960500070100000096020008371c9602000838521d"
+        },
+        {
+          "role": "Text receives the numeric HP inputs directly",
+          "gfx_start": "0x44136",
+          "gfx_end_exclusive": "0x44164",
+          "package_start": "0x4d804",
+          "bytes_hex": "960200080d1c96020008184e96020008194e9602000851960300094f011c960300095801479603000951011c474f"
+        },
+        {
+          "role": "Ordinary decrease applies width to the red mask, separately animates trailing damage mask",
+          "gfx_start": "0x442a3",
+          "gfx_end_exclusive": "0x44366",
+          "package_start": "0x4d971",
+          "bytes_hex": "96020008ba1c960300095b01960100024f96020008ba1c960300095b0196020008bd9603000954011c96050007010000004396090006000000000000000096020008ba1c960500070300000096020008401c96020008414e96020008424e9602000843524f96020008bd9603000954011c960300095d01960200080d1c960200083f4e960500070200000043960200080d1c960200083f4e960300094e011c960500070300000096020008401c96020008414e96020008424e96020008435217990200"
+        },
+        {
+          "role": "Other update branch tweens the red mask toward the same width",
+          "gfx_start": "0x443d9",
+          "gfx_end_exclusive": "0x44455",
+          "package_start": "0x4daa7",
+          "bytes_hex": "96020008bd9603000954011c9602000839960200080d1c960300095e014e960200083b9603000951011c960300094f011c960200080d1c960500070300000042960500070300000043960200080d1c960200083f4e96020008ba1c960500070300000096020008401c96020008414e96020008424e96020008435217"
+        },
+        {
+          "role": "Player update reads eventParams.MaxHP and eventParams.HP",
+          "gfx_start": "0x4533f",
+          "gfx_end_exclusive": "0x4535a",
+          "package_start": "0x4ea0d",
+          "bytes_hex": "9603000982011c960300098b014e9603000982011c96020008d94e"
+        }
+      ]
+    }
+  },
+  "battle_text": {
+    "raw_numeric_path": "UA_Draw_BattleMessage passes nDamage unchanged to setBattleMessageInfo. The token variant uses Number(sDamage).",
+    "magnitude_and_sign": "setBattleMessageInfo uses abs(nDamage). The signed minus branch writes \"-\" + nDamage, without scaling it. This formatter also has an ENERGY case and branches for ordinary damage, critical damage, healing and statuses. The minus sign alone does not establish HP damage.",
+    "block": "BLOCK takes a separate white-status frame for friendly targets, with a status combination presentation available. Do not automatically add a shield-icon amount to red numbers.",
+    "limits": "The UI accepts HP and battle amounts through separate inputs. These fragments do not prove the native battle amount equals the authoritative HP decrement under every condition, whether a block amount is applied or mitigated damage, or the absence of concurrent healing, other damage, or max-HP changes.",
+    "source": {
+      "package": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\GameResource\\BLUIBattleMessage.upk",
+      "sha256": "1e7a769022bee12c310b6b709ee718e46ff35938d9c4ef5861cdae167bee63b2",
+      "gfx_start_absolute": 1508,
+      "gfx_size": 218016,
+      "fragments": [
+        {
+          "role": "Numeric entry copies nDamage",
+          "gfx_start": "0x2e838",
+          "gfx_end_exclusive": "0x2e850",
+          "package_start": "0x2ee1c",
+          "bytes_hex": "960200080b1c96020008154e960200086b960200086b1c4f"
+        },
+        {
+          "role": "Token entry converts sDamage to Number",
+          "gfx_start": "0x2e732",
+          "gfx_end_exclusive": "0x2e74b",
+          "package_start": "0x2ed16",
+          "bytes_hex": "960200080b1c96020008154e960200086b960200086c1c4a4f"
+        },
+        {
+          "role": "Popup magnitude is abs of nDamage",
+          "gfx_start": "0x2e96c",
+          "gfx_end_exclusive": "0x2e998",
+          "package_start": "0x2ef50",
+          "bytes_hex": "960200086b960200080b1c96020008154e960200086b4e960500070100000096020008771c9602000878523c"
+        },
+        {
+          "role": "Signed minus branch chooses eligible display classes and writes the minus plus damage magnitude",
+          "gfx_start": "0x2ea98",
+          "gfx_end_exclusive": "0x2eae2",
+          "package_start": "0x2f07c",
+          "bytes_hex": "96020008791c96020008741c9605000702000000960200080b1c960200088052960200050149129d02002300960200080b1c96020008154e960200087c9602000881960200086b1c474f"
+        },
+        {
+          "role": "Status combination branch concatenates icon/action, sign and amount",
+          "gfx_start": "0x2ec51",
+          "gfx_end_exclusive": "0x2ec9b",
+          "package_start": "0x2f235",
+          "bytes_hex": "960200080b1c96020008154e960200087c960200080b1c96020008154e960200086a4e9605000701000000960200080b1c960200087d52960200088147960200086b1c474f9902004a00"
+        },
+        {
+          "role": "Block on a friendly target takes distinct white-status frame",
+          "gfx_start": "0x2f839",
+          "gfx_end_exclusive": "0x2f870",
+          "package_start": "0x2fe1d",
+          "bytes_hex": "96020008721c960200050149129d0200250096020008c5960200080b1c96020008844e1d96020008c3960500074b0000001d9902002e00"
+        },
+        {
+          "role": "Branch explicitly includes ENERGY and two damage display frames",
+          "gfx_start": "0x2f2d8",
+          "gfx_end_exclusive": "0x2f35d",
+          "package_start": "0x2f8bc",
+          "bytes_hex": "96020008741c96020008011c96020008194e960200081a4e96020008bd4e494c9d020014001796020008791c960200080b1c96020008be4e494c9d020014001796020008791c960200080b1c96020008bf4e49129d0200060096020005013e96020005003e4f9602000402960200087a9b21000003006941747461636b5479706500624672"
+        },
+        {
+          "role": "DamagePc/PcCritical unsigned number branch",
+          "gfx_start": "0x2eae7",
+          "gfx_end_exclusive": "0x2eb34",
+          "package_start": "0x2f0cb",
+          "bytes_hex": "96020008791c960200080b1c96020008824e494c9d020014001796020008791c960200080b1c96020008834e49129d02001900960200080b1c96020008154e960200087c960200086b1c4b4f99"
+        },
+        {
+          "role": "Friendly damage class selection for critical messages",
+          "gfx_start": "0x2f8a3",
+          "gfx_end_exclusive": "0x2f8fe",
+          "package_start": "0x2fe87",
+          "bytes_hex": "96020008721c960200050149129d02004e0096020008751c960200050149129d0200170096020008c5960200080b1c960200088c4e1d990200120096020008c5960200080b1c96020008834e1d96020008c396050007140000001d"
+        },
+        {
+          "role": "Friend/hostile enum and numbered damage animation frames",
+          "gfx_start": "0x303ce",
+          "gfx_end_exclusive": "0x3047d",
+          "package_start": "0x309b2",
+          "bytes_hex": "960200040296020008ef9609000600000000000000004f9602000402960200087396050007010000004f9602000402960200088296050007010000004f9602000402960200088396050007020000004f960200040296020008be96050007030000004f960200040296020008bf96050007040000004f9602000402960200088a96050007050000004f9602000402960200088b96050007060000004f9602000402960200088496050007070000004f"
+        }
+      ]
+    },
+    "unsigned_damage_branch": "A friendly-target damage message uses the unsigned DamagePc frame. For CRITICAL_HIT that is EDrawTextDamagePcCritical, frame 2. The unsigned damage frames use String(abs(nDamage)). DamageEnemy and DamageEnemyCritical, frames 3 and 4, receive the minus prefix. The target-type classification passed by native code must be established for a given clip before interpreting a sign or color as outgoing or incoming.",
+    "native_signatures": {
+      "package": "BLGame.u",
+      "BLUIManager.DrawBattleMessage export 37431": "(BLPawnBase Pawn, EBattleMessageType BattleMessageType, int Amount, EPartyMemberType InMemberType)",
+      "BLUIManager.AddBattleMessageBuffer export 37442": "(EBattleMessageTargetType TargetType, EBattleMessageType BattleMessageType, int Amount, float Scale, float PosX, float PosY)",
+      "BLUIPlayer.UA_Draw_BattleMessage export 40656": "(EBattleMessageTargetType PawnType, int AttackChanceType, int Damage, float CustomScale, int PosX, int PosY)",
+      "scope": "Typed native boundaries only. Their calling conditions, amount producer and TargetType assignment are unresolved."
+    }
+  },
+  "video_internal_checks": [
+    {
+      "observation": "paladin-level1-early-access-observation.json",
+      "edge_pixels": [
+        239,
+        229,
+        221,
+        211
+      ],
+      "displayed_damage_cumulative": [
+        0,
+        23,
+        46,
+        69
+      ],
+      "max_absolute_intermediate_residual_pixels": 0.666667
+    },
+    {
+      "observation": "paladin-level1-august-hp-observation.json",
+      "edge_pixels": [
+        239,
+        235,
+        231,
+        226
+      ],
+      "displayed_damage_cumulative": [
+        0,
+        28,
+        56,
+        84
+      ],
+      "max_absolute_intermediate_residual_pixels": 0.666667
+    },
+    {
+      "observation": "paladin-level3-august-hp-observation.json",
+      "edge_pixels": [
+        239,
+        235,
+        233,
+        231,
+        227
+      ],
+      "displayed_damage_cumulative": [
+        0,
+        22,
+        29,
+        37,
+        58
+      ],
+      "max_absolute_intermediate_residual_pixels": 0.551724
+    }
+  ],
+  "video_limits": "Residuals compare the intermediate rounded edges with a line fitted to its own start and end. They support stable proportionality over each interval. The earlier Early Access clip is only a visual consistency check. The 3910747 script does not establish the implementation used by that earlier build."
+}

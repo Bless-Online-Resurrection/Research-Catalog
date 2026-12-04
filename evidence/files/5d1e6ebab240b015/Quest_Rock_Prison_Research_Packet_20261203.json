@@ -1,0 +1,2120 @@
+{
+  "quest_name": "В каменную тюрьму",
+  "scope": "Клиентские записи этапов с общим названием; сортировка ID не доказывает точный порядок всех веток",
+  "quest_ids_in_scope": [
+    "21005",
+    "21006",
+    "21007",
+    "21008",
+    "21009",
+    "21010",
+    "21011",
+    "21012",
+    "21067",
+    "21095",
+    "21099"
+  ],
+  "sources": {
+    "BlessOnline_Quest_Client_Reference_20261202.csv": {
+      "sha256": "d8cabbd068914b1c0568db52353fbb084d57f58d0336b4009a77ce823d4e84b6",
+      "records": [
+        {
+          "quest_id": "21005",
+          "quest_code": "L09S005",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "11",
+          "level_recommended": "13",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "<font color='#8ff21a'><npcName:L09_Hans01></font> thinks that the Baron of Marta, <font color='#8ff21a'><npcName:L09_Gunther01></font>, has been abducted by the Emperor's underlings. <font color='#8ff21a'><npcName:L09_Hans01></font> stresses the need to find <font color='#8ff21a'><npcName:L09_Gunther01></font> quickly since the outlaws have taken over Marta city. He suggests that you gather information on your own. Go to the entrance of the Rockfox Outlaw's Hideout and speak to <font color='#8ff21a'><npcName:L09_Hans01></font> who is hiding there.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L09_Hans05\",\"summary\":\"$*questInfo-L09S005-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21005\",\"name\":\"L09S005\",\"local_name\":\"$*questInfo-L09S005-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S005-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L09_Hans05\",\"summary\":\"$*questInfo-L09S005-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21099",
+          "quest_code": "L09S005_1",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "11",
+          "level_recommended": "13",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "<font color='#8ff21a'><npcName:L09_Hans01></font>, who was hiding at the entrance to the Rockfox Outlaw's Hideout, said that we should find the keys to the shackles binding the Baron who was captured by the Rockfox Outlaws. <font color='#8ff21a'><npcName:L09_Hans01></font> said that someone with a position of authority would most likely have the key, and that we should split up to look for it. Go to where <font color='#8ff21a'><npcName:L09_Gunther01></font> is being held and find the one who has the key.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"enterTerritory\",\"attributes\":{\"territory\":\"L09_StoneFox_Ins04\",\"summary\":\"$*questInfo-L09S005_1-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21099\",\"name\":\"L09S005_1\",\"local_name\":\"$*questInfo-L09S005_1-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S005_1-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"enterTerritory\",\"attributes\":{\"territory\":\"L09_StoneFox_Ins04\",\"summary\":\"$*questInfo-L09S005_1-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21006",
+          "quest_code": "L09S006",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "11",
+          "level_recommended": "13",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "Go to the hill next to the Rockfox Outlaw's Hideout where <font color='#8ff21a'><npcName:L09_Gunther01></font> is being held and defeat the Outlaw Elder <font color='#ffd200'><npcName: L09_Outlaw_Elder_Key></font> to obtain the <font color='#01b6b8'><itemName:L09_Key></font>.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_Key\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S006-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21006\",\"name\":\"L09S006\",\"local_name\":\"$*questInfo-L09S006-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S006-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"additional_mapinfo\",\"attributes\":{},\"children\":[{\"tag\":\"TargetNPC\",\"attributes\":{\"npc_type\":\"L09_Outlaw_Elder_Key\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]}]},{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"drop_item_list\",\"attributes\":{\"npc\":\"L09_Outlaw_Elder_Key\",\"item\":\"L09_Key\",\"count\":\"1\",\"rate\":\"100\"},\"children\":[]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_Key\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S006-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]},{\"tag\":\"quest_failed\",\"attributes\":{},\"children\":[{\"tag\":\"Death\",\"attributes\":{},\"children\":[]},{\"tag\":\"logout\",\"attributes\":{},\"children\":[]},{\"tag\":\"levelOut\",\"attributes\":{\"territory_type\":\"L09_StoneFox_Ins04\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21007",
+          "quest_code": "L09S007",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "11",
+          "level_recommended": "13",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "You have defeated the outlaws in the Rockfox Outlaw's Hideout and found the <font color='#01b6b8'><itemName:L09_Key></font> to unlock the shackles binding the Baron of Marta. Now find the Baron of Marta, <font color='#8ff21a'><npcName:L09_Gunther01></font>, and free him with the <font color='#01b6b8'><itemName:L09_Key></font>.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"useitem\",\"attributes\":{\"item\":\"L09_Key\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S007-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21007\",\"name\":\"L09S007\",\"local_name\":\"$*questInfo-L09S007-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S007-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"useitem\",\"attributes\":{\"item\":\"L09_Key\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S007-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21008",
+          "quest_code": "L09S008",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "11",
+          "level_recommended": "13",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "You were able to defeat the outlaws and free the Baron of Marta, <font color='#8ff21a'><npcName:L09_Gunther01></font> with the help of <font color='#8ff21a'><npcName:L09_Hans01></font>. To understand what is going on in Marta City, speak to <font color='#8ff21a'><npcName:L09_Gunther01></font>, the Baron of Marta, near the Rockfox Outlaw's Hideout.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L09_Gunther01\",\"summary\":\"$*questInfo-L09S008-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21008\",\"name\":\"L09S008\",\"local_name\":\"$*questInfo-L09S008-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S008-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L09_Gunther01\",\"summary\":\"$*questInfo-L09S008-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21009",
+          "quest_code": "L09S009",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "11",
+          "level_recommended": "13",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "<font color='#8ff21a'><npcName:L09_Gunther01></font> explains that the Emperor talked <font color='#8ff21a'><npcName:L09_Balmont01></font> into taking over Marta city so he could get his hands on the '<font color='#01b6b8'><itemName:L09_Winter_Sceptre></font>'. To his disappointment, the '<font color='#01b6b8'><itemName:L09_Winter_Sceptre></font>' is only inherited by the successor of the Baron of Marta. As long as he keeps this secret, there's no way <font color='#8ff21a'><npcName:L09_Balmont01></font> and the Emperor can find out where it is.<br><br><font color='#8ff21a'><npcName:L09_Gunther01></font> appreciates your help and tells you to meet him in the Marta Manor so you can join forces to strike back at his brother. Return to Marta Manor and join <font color='#8ff21a'><npcName:L09_Gunther01></font> and <font color='#8ff21a'><npcName:L09_Hans01></font>.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"enterTerritory\",\"attributes\":{\"territory\":\"L09_Palace_npc_001_10\",\"summary\":\"$*questInfo-L09S009-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21009\",\"name\":\"L09S009\",\"local_name\":\"$*questInfo-L09S009-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S009-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"enterTerritory\",\"attributes\":{\"territory\":\"L09_Palace_npc_001_10\",\"summary\":\"$*questInfo-L09S009-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21010",
+          "quest_code": "L09S010",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "11",
+          "level_recommended": "13",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "<font color='#8ff21a'><npcName:L09_Balmont01></font> was perplexed to see his older brother <font color='#8ff21a'><npcName:L09_Gunther01></font>, whom he thought he had imprisoned. <font color='#8ff21a'><npcName:L09_Balmont01></font> and remnants of the Imperial Army made their last ditch attempt to fight against you and <font color='#8ff21a'><npcName:L09_Hans01>'</font> forces. To punish <font color='#8ff21a'><npcName:L09_Balmont01></font>, defeat the remnants of Balmont's forces in Marta Manor.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"factionKill\",\"attributes\":{\"count\":\"6\",\"summary\":\"$*questInfo-L09S010-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\",\"faction1\":\"L09_EmpireArmy\",\"faction2\":\"nil\",\"faction3\":\"nil\",\"faction4\":\"nil\",\"faction5\":\"nil\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21010\",\"name\":\"L09S010\",\"local_name\":\"$*questInfo-L09S010-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S010-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"factionKill\",\"attributes\":{\"count\":\"6\",\"summary\":\"$*questInfo-L09S010-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\",\"faction1\":\"L09_EmpireArmy\",\"faction2\":\"nil\",\"faction3\":\"nil\",\"faction4\":\"nil\",\"faction5\":\"nil\"},\"children\":[]}]},{\"tag\":\"quest_failed\",\"attributes\":{},\"children\":[{\"tag\":\"Death\",\"attributes\":{},\"children\":[]},{\"tag\":\"logout\",\"attributes\":{},\"children\":[]},{\"tag\":\"levelOut\",\"attributes\":{\"territory_type\":\"L09_Marta_Ins01\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21011",
+          "quest_code": "L09S011",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "11",
+          "level_recommended": "13",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "Things have settled down, and <font color='#8ff21a'><npcName:L09_Balmont01></font> has now been arrested. To discuss what you must do next, speak to <font color='#8ff21a'><npcName:L09_Gunther01></font> in Marta Manor.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L09_Gunther03\",\"summary\":\"$*questInfo-L09S011-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21011\",\"name\":\"L09S011\",\"local_name\":\"$*questInfo-L09S011-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S011-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L09_Gunther03\",\"summary\":\"$*questInfo-L09S011-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21095",
+          "quest_code": "L09S031",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "13",
+          "level_recommended": "15",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "<font color='#8ff21a'><npcName:L09_Gunther01></font> feels sorry for <font color='#8ff21a'><npcName:L09_Balmont01></font>. He had deserted his brother and homeland, and fell under the Emperor's control in his pursuit of the <font color='#01b6b8'><itemName:L09_Winter_Sceptre></font>. <font color='#8ff21a'><npcName:L09_Gunther01></font> asks you to bring him the <font color='#01b6b8'><itemName:L09_Box></font> hidden in the Marta Manor Underground Prison, along with the <font color='#01b6b8'><itemName:DG_UnderPrison_QuestStamp></font> stolen by <font color='#8ff21a'><npcName:L09_Balmont01></font>. Look for the <font color='#01b6b8'><itemName:L09_Box></font> in the Marta Manor First Basement.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_Box\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S031-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21095\",\"name\":\"L09S031\",\"local_name\":\"$*questInfo-L09S031-local_name\",\"level_min\":\"13\",\"level_recommended\":\"15\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S031-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"additional_mapinfo\",\"attributes\":{},\"children\":[{\"tag\":\"TargetPROP\",\"attributes\":{\"prop_type\":\"L09_Box\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]}]},{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_Box\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S031-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21067",
+          "quest_code": "L09S031_1",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_UnderPrison",
+          "level_min": "13",
+          "level_recommended": "15",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "0",
+          "reward_money_client": "0",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "<font color='#8ff21a'><npcName:L09_Gunther01></font> asks you to bring him the <font color='#01b6b8'><itemName:L09_Box></font> hidden in the Marta Manor Underground Prison and the <font color='#01b6b8'><itemName:DG_UnderPrison_QuestStamp></font> stolen by <font color='#8ff21a'><npcName:L09_Balmont01></font>. Look in the Underground Prison of Balmont for <font color='#01b6b8'><itemName:DG_UnderPrison_QuestStamp></font> and deliver it to <font color='#8ff21a'><npcName:L09_Gunther01></font>.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"DG_UnderPrison_QuestStamp\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S031_1-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21067\",\"name\":\"L09S031_1\",\"local_name\":\"$*questInfo-L09S031_1-local_name\",\"level_min\":\"13\",\"level_recommended\":\"15\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_UnderPrison\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S031_1-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"additional_mapinfo\",\"attributes\":{},\"children\":[{\"tag\":\"Territory\",\"attributes\":{\"territory_type\":\"L09_UnderPrison_DungeonQuest\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]},{\"tag\":\"TargetPROP\",\"attributes\":{\"prop_type\":\"L09_UnderPrison_QuestStamp\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]}]},{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"DG_UnderPrison_QuestStamp\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S031_1-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+        },
+        {
+          "quest_id": "21012",
+          "quest_code": "L09S012",
+          "name_en": "Into the Rocky Prison",
+          "name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_min": "13",
+          "level_recommended": "15",
+          "level_max": "60",
+          "acceptable_races": "",
+          "repeatable": "false",
+          "reward_experience_client": "7950",
+          "reward_money_client": "4222",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "You've collected everything <font color='#8ff21a'><npcName:L09_Gunther01></font> asked of you. Go back to Marta Manor to deliver the <font color='#01b6b8'><itemName:L09_Box></font>, and <font color='#01b6b8'><itemName:DG_UnderPrison_QuestStamp></font> to <font color='#8ff21a'><npcName:L09_Gunther01></font>.",
+          "reward_nodes_json": "[{\"tag\":\"reward_fix\",\"attributes\":{\"item\":\"ACC_ring_uncommon_D_10\",\"count\":\"1\",\"pcclass\":\"none\"},\"children\":[]},{\"tag\":\"reward_fix\",\"attributes\":{\"item\":\"ACC_ring_uncommon_D_11\",\"count\":\"1\",\"pcclass\":\"none\"},\"children\":[]},{\"tag\":\"reward_fix\",\"attributes\":{\"item\":\"BlueStone_30\",\"count\":\"1\",\"pcclass\":\"none\"},\"children\":[]}]",
+          "condition_nodes_json": "[]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L09_Gunther03\",\"summary\":\"$*questInfo-L09S012-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L09_Gunther03\"},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21012\",\"name\":\"L09S012\",\"local_name\":\"$*questInfo-L09S012-local_name\",\"level_min\":\"13\",\"level_recommended\":\"15\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L09S012-text_objective_summary\",\"reward_money\":\"4222\",\"reward_experience\":\"7950\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L09_Gunther03\"},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L09_Gunther03\",\"summary\":\"$*questInfo-L09S012-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]},{\"tag\":\"reward_fix\",\"attributes\":{\"item\":\"ACC_ring_uncommon_D_10\",\"count\":\"1\",\"pcclass\":\"none\"},\"children\":[]},{\"tag\":\"reward_fix\",\"attributes\":{\"item\":\"ACC_ring_uncommon_D_11\",\"count\":\"1\",\"pcclass\":\"none\"},\"children\":[]},{\"tag\":\"reward_fix\",\"attributes\":{\"item\":\"BlueStone_30\",\"count\":\"1\",\"pcclass\":\"none\"},\"children\":[]}]"
+        }
+      ]
+    },
+    "BlessOnline_Quests_Summary_Expanded_20261202.csv": {
+      "sha256": "fbe086c27774836d48989413cce7460722360490bad0a4c81244f876b9270586",
+      "records": [
+        {
+          "quest_id": "21005",
+          "code": "L09S005",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "13",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "<font color='#8ff21a'><npcName:L09_Hans01></font> thinks that the Baron of Marta, <font color='#8ff21a'><npcName:L09_Gunther01></font>, has been abducted by the Emperor's underlings. <font color='#8ff21a'><npcName:L09_Hans01></font> stresses the need to find <font color='#8ff21a'><npcName:L09_Gunther01></font> quickly since the outlaws have taken over Marta city. He suggests that you gather information on your own. Go to the entrance of the Rockfox Outlaw's Hideout and speak to <font color='#8ff21a'><npcName:L09_Hans01></font> who is hiding there.",
+          "objective_types": "talkSelection",
+          "prerequisites": "",
+          "linked_dialog_count": "1",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "",
+          "offer_types_raw": "",
+          "navigation_records": "2",
+          "navigation_coordinate_records": "1"
+        },
+        {
+          "quest_id": "21099",
+          "code": "L09S005_1",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "13",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "<font color='#8ff21a'><npcName:L09_Hans01></font>, who was hiding at the entrance to the Rockfox Outlaw's Hideout, said that we should find the keys to the shackles binding the Baron who was captured by the Rockfox Outlaws. <font color='#8ff21a'><npcName:L09_Hans01></font> said that someone with a position of authority would most likely have the key, and that we should split up to look for it. Go to where <font color='#8ff21a'><npcName:L09_Gunther01></font> is being held and find the one who has the key.",
+          "objective_types": "enterTerritory",
+          "prerequisites": "",
+          "linked_dialog_count": "0",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "",
+          "offer_types_raw": "",
+          "navigation_records": "2",
+          "navigation_coordinate_records": "1"
+        },
+        {
+          "quest_id": "21006",
+          "code": "L09S006",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "13",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "Go to the hill next to the Rockfox Outlaw's Hideout where <font color='#8ff21a'><npcName:L09_Gunther01></font> is being held and defeat the Outlaw Elder <font color='#ffd200'><npcName: L09_Outlaw_Elder_Key></font> to obtain the <font color='#01b6b8'><itemName:L09_Key></font>.",
+          "objective_types": "getitem",
+          "prerequisites": "",
+          "linked_dialog_count": "0",
+          "quest_drop_items": "Большой ключ ← Гейл (rate=100, count=1)",
+          "failure_conditions_raw": "Death | logout | levelOut",
+          "offer_types_raw": "",
+          "navigation_records": "2",
+          "navigation_coordinate_records": "1"
+        },
+        {
+          "quest_id": "21007",
+          "code": "L09S007",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "13",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "You have defeated the outlaws in the Rockfox Outlaw's Hideout and found the <font color='#01b6b8'><itemName:L09_Key></font> to unlock the shackles binding the Baron of Marta. Now find the Baron of Marta, <font color='#8ff21a'><npcName:L09_Gunther01></font>, and free him with the <font color='#01b6b8'><itemName:L09_Key></font>.",
+          "objective_types": "useitem",
+          "prerequisites": "",
+          "linked_dialog_count": "0",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "",
+          "offer_types_raw": "",
+          "navigation_records": "2",
+          "navigation_coordinate_records": "1"
+        },
+        {
+          "quest_id": "21008",
+          "code": "L09S008",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "13",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "You were able to defeat the outlaws and free the Baron of Marta, <font color='#8ff21a'><npcName:L09_Gunther01></font> with the help of <font color='#8ff21a'><npcName:L09_Hans01></font>. To understand what is going on in Marta City, speak to <font color='#8ff21a'><npcName:L09_Gunther01></font>, the Baron of Marta, near the Rockfox Outlaw's Hideout.",
+          "objective_types": "talkSelection",
+          "prerequisites": "",
+          "linked_dialog_count": "1",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "",
+          "offer_types_raw": "",
+          "navigation_records": "2",
+          "navigation_coordinate_records": "1"
+        },
+        {
+          "quest_id": "21009",
+          "code": "L09S009",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "13",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "<font color='#8ff21a'><npcName:L09_Gunther01></font> explains that the Emperor talked <font color='#8ff21a'><npcName:L09_Balmont01></font> into taking over Marta city so he could get his hands on the '<font color='#01b6b8'><itemName:L09_Winter_Sceptre></font>'. To his disappointment, the '<font color='#01b6b8'><itemName:L09_Winter_Sceptre></font>' is only inherited by the successor of the Baron of Marta. As long as he keeps this secret, there's no way <font color='#8ff21a'><npcName:L09_Balmont01></font> and the Emperor can find out where it is.<br><br><font color='#8ff21a'><npcName:L09_Gunther01></font> appreciates your help and tells you to meet him in the Marta Manor so you can join forces to strike back at his brother. Return to Marta Manor and join <font color='#8ff21a'><npcName:L09_Gunther01></font> and <font color='#8ff21a'><npcName:L09_Hans01></font>.",
+          "objective_types": "enterTerritory",
+          "prerequisites": "",
+          "linked_dialog_count": "0",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "",
+          "offer_types_raw": "",
+          "navigation_records": "2",
+          "navigation_coordinate_records": "1"
+        },
+        {
+          "quest_id": "21010",
+          "code": "L09S010",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "13",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "<font color='#8ff21a'><npcName:L09_Balmont01></font> was perplexed to see his older brother <font color='#8ff21a'><npcName:L09_Gunther01></font>, whom he thought he had imprisoned. <font color='#8ff21a'><npcName:L09_Balmont01></font> and remnants of the Imperial Army made their last ditch attempt to fight against you and <font color='#8ff21a'><npcName:L09_Hans01>'</font> forces. To punish <font color='#8ff21a'><npcName:L09_Balmont01></font>, defeat the remnants of Balmont's forces in Marta Manor.",
+          "objective_types": "factionKill",
+          "prerequisites": "",
+          "linked_dialog_count": "0",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "Death | logout | levelOut",
+          "offer_types_raw": "",
+          "navigation_records": "2",
+          "navigation_coordinate_records": "1"
+        },
+        {
+          "quest_id": "21011",
+          "code": "L09S011",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "13",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "Things have settled down, and <font color='#8ff21a'><npcName:L09_Balmont01></font> has now been arrested. To discuss what you must do next, speak to <font color='#8ff21a'><npcName:L09_Gunther01></font> in Marta Manor.",
+          "objective_types": "talkSelection",
+          "prerequisites": "",
+          "linked_dialog_count": "1",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "",
+          "offer_types_raw": "",
+          "navigation_records": "2",
+          "navigation_coordinate_records": "1"
+        },
+        {
+          "quest_id": "21095",
+          "code": "L09S031",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "15",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "<font color='#8ff21a'><npcName:L09_Gunther01></font> feels sorry for <font color='#8ff21a'><npcName:L09_Balmont01></font>. He had deserted his brother and homeland, and fell under the Emperor's control in his pursuit of the <font color='#01b6b8'><itemName:L09_Winter_Sceptre></font>. <font color='#8ff21a'><npcName:L09_Gunther01></font> asks you to bring him the <font color='#01b6b8'><itemName:L09_Box></font> hidden in the Marta Manor Underground Prison, along with the <font color='#01b6b8'><itemName:DG_UnderPrison_QuestStamp></font> stolen by <font color='#8ff21a'><npcName:L09_Balmont01></font>. Look for the <font color='#01b6b8'><itemName:L09_Box></font> in the Marta Manor First Basement.",
+          "objective_types": "getitem",
+          "prerequisites": "",
+          "linked_dialog_count": "0",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "",
+          "offer_types_raw": "",
+          "navigation_records": "2",
+          "navigation_coordinate_records": "1"
+        },
+        {
+          "quest_id": "21067",
+          "code": "L09S031_1",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_UnderPrison",
+          "level_recommended": "15",
+          "steam_flag": "true",
+          "reward_exp_client": "0",
+          "reward_money_client": "0",
+          "item_token_rewards": "",
+          "giver": "auto",
+          "rewarder": "auto",
+          "objective_summary_en": "<font color='#8ff21a'><npcName:L09_Gunther01></font> asks you to bring him the <font color='#01b6b8'><itemName:L09_Box></font> hidden in the Marta Manor Underground Prison and the <font color='#01b6b8'><itemName:DG_UnderPrison_QuestStamp></font> stolen by <font color='#8ff21a'><npcName:L09_Balmont01></font>. Look in the Underground Prison of Balmont for <font color='#01b6b8'><itemName:DG_UnderPrison_QuestStamp></font> and deliver it to <font color='#8ff21a'><npcName:L09_Gunther01></font>.",
+          "objective_types": "getitem",
+          "prerequisites": "",
+          "linked_dialog_count": "0",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "",
+          "offer_types_raw": "",
+          "navigation_records": "3",
+          "navigation_coordinate_records": "2"
+        },
+        {
+          "quest_id": "21012",
+          "code": "L09S012",
+          "name_rus_file": "В каменную тюрьму",
+          "name_english": "Into the Rocky Prison",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "level_recommended": "15",
+          "steam_flag": "true",
+          "reward_exp_client": "7950",
+          "reward_money_client": "4222",
+          "item_token_rewards": "reward_fix: Yuventas Sigil of the Apprentice ×1 | reward_fix: Yuventas Ring of the Novice ×1 | reward_fix: 30 Sapphires ×1",
+          "giver": "auto",
+          "rewarder": "Gunther Marta",
+          "objective_summary_en": "You've collected everything <font color='#8ff21a'><npcName:L09_Gunther01></font> asked of you. Go back to Marta Manor to deliver the <font color='#01b6b8'><itemName:L09_Box></font>, and <font color='#01b6b8'><itemName:DG_UnderPrison_QuestStamp></font> to <font color='#8ff21a'><npcName:L09_Gunther01></font>.",
+          "objective_types": "talkSelection",
+          "prerequisites": "",
+          "linked_dialog_count": "2",
+          "quest_drop_items": "",
+          "failure_conditions_raw": "",
+          "offer_types_raw": "",
+          "navigation_records": "3",
+          "navigation_coordinate_records": "2"
+        }
+      ]
+    },
+    "BlessOnline_Quest_Objectives_20261202.csv": {
+      "sha256": "f45ed785dae68a8454c9f6fa345cb10be8df9b37c982ea80995065e7d8bc0d9e",
+      "records": [
+        {
+          "quest_id": "21005",
+          "quest_code": "L09S005",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/talkSelection[1]",
+          "objective_type": "talkSelection",
+          "count": "",
+          "attributes_json": "{\"npc\":\"L09_Hans05\",\"summary\":\"$*questInfo-L09S005-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[{\"field\":\"npc\",\"code\":\"L09_Hans05\",\"target\":\"npc\",\"matches\":[{\"id\":\"211011\",\"code\":\"L09_Hans05\"}]}]"
+        },
+        {
+          "quest_id": "21099",
+          "quest_code": "L09S005_1",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/enterTerritory[1]",
+          "objective_type": "enterTerritory",
+          "count": "",
+          "attributes_json": "{\"territory\":\"L09_StoneFox_Ins04\",\"summary\":\"$*questInfo-L09S005_1-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[]"
+        },
+        {
+          "quest_id": "21006",
+          "quest_code": "L09S006",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/getitem[1]",
+          "objective_type": "getitem",
+          "count": "1",
+          "attributes_json": "{\"item\":\"L09_Key\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S006-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[{\"field\":\"item\",\"code\":\"L09_Key\",\"target\":\"item\",\"matches\":[{\"id\":\"50317\",\"code\":\"L09_Key\"}]}]"
+        },
+        {
+          "quest_id": "21007",
+          "quest_code": "L09S007",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/useitem[1]",
+          "objective_type": "useitem",
+          "count": "1",
+          "attributes_json": "{\"item\":\"L09_Key\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S007-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[{\"field\":\"item\",\"code\":\"L09_Key\",\"target\":\"item\",\"matches\":[{\"id\":\"50317\",\"code\":\"L09_Key\"}]}]"
+        },
+        {
+          "quest_id": "21008",
+          "quest_code": "L09S008",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/talkSelection[1]",
+          "objective_type": "talkSelection",
+          "count": "",
+          "attributes_json": "{\"npc\":\"L09_Gunther01\",\"summary\":\"$*questInfo-L09S008-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[{\"field\":\"npc\",\"code\":\"L09_Gunther01\",\"target\":\"npc\",\"matches\":[{\"id\":\"211021\",\"code\":\"L09_Gunther01\"}]}]"
+        },
+        {
+          "quest_id": "21009",
+          "quest_code": "L09S009",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/enterTerritory[1]",
+          "objective_type": "enterTerritory",
+          "count": "",
+          "attributes_json": "{\"territory\":\"L09_Palace_npc_001_10\",\"summary\":\"$*questInfo-L09S009-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[]"
+        },
+        {
+          "quest_id": "21010",
+          "quest_code": "L09S010",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/factionKill[1]",
+          "objective_type": "factionKill",
+          "count": "6",
+          "attributes_json": "{\"count\":\"6\",\"summary\":\"$*questInfo-L09S010-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\",\"faction1\":\"L09_EmpireArmy\",\"faction2\":\"nil\",\"faction3\":\"nil\",\"faction4\":\"nil\",\"faction5\":\"nil\"}",
+          "resolved_references_json": "[]"
+        },
+        {
+          "quest_id": "21011",
+          "quest_code": "L09S011",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/talkSelection[1]",
+          "objective_type": "talkSelection",
+          "count": "",
+          "attributes_json": "{\"npc\":\"L09_Gunther03\",\"summary\":\"$*questInfo-L09S011-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[{\"field\":\"npc\",\"code\":\"L09_Gunther03\",\"target\":\"npc\",\"matches\":[{\"id\":\"211023\",\"code\":\"L09_Gunther03\"}]}]"
+        },
+        {
+          "quest_id": "21095",
+          "quest_code": "L09S031",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/getitem[1]",
+          "objective_type": "getitem",
+          "count": "1",
+          "attributes_json": "{\"item\":\"L09_Box\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S031-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[{\"field\":\"item\",\"code\":\"L09_Box\",\"target\":\"item\",\"matches\":[{\"id\":\"50319\",\"code\":\"L09_Box\"}]}]"
+        },
+        {
+          "quest_id": "21067",
+          "quest_code": "L09S031_1",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_UnderPrison",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/getitem[1]",
+          "objective_type": "getitem",
+          "count": "1",
+          "attributes_json": "{\"item\":\"DG_UnderPrison_QuestStamp\",\"count\":\"1\",\"summary\":\"$*questInfo-L09S031_1-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[{\"field\":\"item\",\"code\":\"DG_UnderPrison_QuestStamp\",\"target\":\"item\",\"matches\":[{\"id\":\"900202\",\"code\":\"DG_UnderPrison_QuestStamp\"}]}]"
+        },
+        {
+          "quest_id": "21012",
+          "quest_code": "L09S012",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_name_rus_file": "В каменную тюрьму",
+          "quest_type": "story",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/talkSelection[1]",
+          "objective_type": "talkSelection",
+          "count": "",
+          "attributes_json": "{\"npc\":\"L09_Gunther03\",\"summary\":\"$*questInfo-L09S012-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+          "resolved_references_json": "[{\"field\":\"npc\",\"code\":\"L09_Gunther03\",\"target\":\"npc\",\"matches\":[{\"id\":\"211023\",\"code\":\"L09_Gunther03\"}]}]"
+        }
+      ]
+    },
+    "BlessOnline_Quest_Item_Drop_Named_20261202.csv": {
+      "sha256": "38678b47ba13bf0d77e5835e5d247d0471b462c3138cd85568027e84406f08a9",
+      "records": [
+        {
+          "quest_id": "21006",
+          "quest_code": "L09S006",
+          "quest_name_en": "Into the Rocky Prison",
+          "quest_steam_flag": "true",
+          "npc_code": "L09_Outlaw_Elder_Key",
+          "npc_id": "211037",
+          "npc_matches_json": "[{\"id\":\"211037\",\"code\":\"L09_Outlaw_Elder_Key\",\"steam_flag\":\"true\"}]",
+          "item_code": "L09_Key",
+          "item_id": "50317",
+          "item_matches_json": "[{\"id\":\"50317\",\"code\":\"L09_Key\",\"steam_flag\":\"\"}]",
+          "count_raw": "1",
+          "rate_raw": "100",
+          "source_attributes_json": "{\"npc\":\"L09_Outlaw_Elder_Key\",\"item\":\"L09_Key\",\"count\":\"1\",\"rate\":\"100\"}",
+          "npc_name_en": "Gayle",
+          "npc_name_rus_file": "Гейл",
+          "item_name_en": "Solid Key",
+          "item_name_rus_file": "Большой ключ"
+        }
+      ]
+    },
+    "BlessOnline_Quest_Dialogue_Links_20261202.csv": {
+      "sha256": "38f18eca9eb0ed114355ed467e88f52592d0738ee9ff3ffef5f54e2d4a8cad1b",
+      "records": [
+        {
+          "dialog_id": "210019",
+          "dialog_code": "L09_Hans05_S006_QP1",
+          "npc_code": "L09_Hans05",
+          "npc_candidates_json": "[{\"id\":\"211011\",\"code\":\"L09_Hans05\",\"steam\":\"true\"}]",
+          "quest_code": "L09S005",
+          "quest_id": "21005",
+          "quest_matches_json": "[{\"id\":\"21005\",\"code\":\"L09S005\",\"name_en\":\"Into the Rocky Prison\",\"steam\":\"true\"}]",
+          "link_function": "talkSelection",
+          "link_attributes_json": "{\"quest\":\"L09S005\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Hans05\",\"key\":\"$*dialogInfo-L09_Hans05_S006_QP1-text-L09_Hans05\",\"english\":\"I should have done it... but the count is securely chained.\",\"rus_file\":\"Так-то так... они заковали графа в кандалы, чтобы не сбежал.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Hans05\",\"key\":\"$*dialogInfo-L09_Hans05_S006_QP1-text-L09_Hans05-0\",\"english\":\"If we were to rescue him, we would have to cut those shackles.\",\"rus_file\":\"Если мы намерены спасти графа, прежде всего необходимо найти ключ от оков.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Hans05_S006_QP1-selection_text-L09_Hans05\",\"english\":\"Let's find the key.\",\"rus_file\":\"Тогда поищем ключ.\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"210019\",\"code_name\":\"L09_Hans05_S006_QP1\",\"npc_codename\":\"L09_Hans05\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Hans05\",\"text\":\"$*dialogInfo-L09_Hans05_S006_QP1-text-L09_Hans05\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Hans05\",\"text\":\"$*dialogInfo-L09_Hans05_S006_QP1-text-L09_Hans05-0\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Hans05_S006_QP1-selection_text-L09_Hans05\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"L09S005\"},\"children\":[]}]}]}]}"
+        },
+        {
+          "dialog_id": "210028",
+          "dialog_code": "L09_Gunther01_S008_QP5",
+          "npc_code": "L09_Gunther01",
+          "npc_candidates_json": "[{\"id\":\"211021\",\"code\":\"L09_Gunther01\",\"steam\":\"true\"}]",
+          "quest_code": "L09S008",
+          "quest_id": "21008",
+          "quest_matches_json": "[{\"id\":\"21008\",\"code\":\"L09S008\",\"name_en\":\"Into the Rocky Prison\",\"steam\":\"true\"}]",
+          "link_function": "talkSelection",
+          "link_attributes_json": "{\"quest\":\"L09S008\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther01\",\"key\":\"$*dialogInfo-L09_Gunther01_S008_QP5-text-L09_Gunther01\",\"english\":\"We must return to Marta to fix everything!\",\"rus_file\":\"Для начала вернемся в Мартос и тогда уже возьмемся за дело!\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther01\",\"key\":\"$*dialogInfo-L09_Gunther01_S008_QP5-text-L09_Gunther01-0\",\"english\":\"I can't wait to see Balmont's face when he sees me!\",\"rus_file\":\"Мне даже интересно посмотреть на лицо Бальмонта, когда он меня увидит.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther01\",\"key\":\"$*dialogInfo-L09_Gunther01_S008_QP5-text-L09_Gunther01-1\",\"english\":\"I'm going back to the castle. Meet me at the front gate.\",\"rus_file\":\"Я сейчас иду в замок, там и встретимся.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Gunther01_S008_QP5-selection_text-L09_Gunther01\",\"english\":\"All right.\",\"rus_file\":\"Хорошо.\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"210028\",\"code_name\":\"L09_Gunther01_S008_QP5\",\"npc_codename\":\"L09_Gunther01\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther01\",\"text\":\"$*dialogInfo-L09_Gunther01_S008_QP5-text-L09_Gunther01\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther01\",\"text\":\"$*dialogInfo-L09_Gunther01_S008_QP5-text-L09_Gunther01-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther01\",\"text\":\"$*dialogInfo-L09_Gunther01_S008_QP5-text-L09_Gunther01-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Gunther01_S008_QP5-selection_text-L09_Gunther01\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"L09S008\"},\"children\":[]},{\"tag\":\"levelTriggerAfterTalkEnd\",\"attributes\":{},\"children\":[]}]}]}]}"
+        },
+        {
+          "dialog_id": "210032",
+          "dialog_code": "L09_Gunther03_S011_QP",
+          "npc_code": "L09_Gunther03",
+          "npc_candidates_json": "[{\"id\":\"211023\",\"code\":\"L09_Gunther03\",\"steam\":\"true\"}]",
+          "quest_code": "L09S011",
+          "quest_id": "21011",
+          "quest_matches_json": "[{\"id\":\"21011\",\"code\":\"L09S011\",\"name_en\":\"Into the Rocky Prison\",\"steam\":\"true\"}]",
+          "link_function": "talkSelection",
+          "link_attributes_json": "{\"quest\":\"L09S011\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther03\",\"key\":\"$*dialogInfo-L09_Gunther03_S011_QP-text-L09_Gunther03\",\"english\":\"And now we've overcome the crisis, it's time for me to fulfill my duty.\",\"rus_file\":\"Слава Богу, кризис на землях Мартоса закончился.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther03\",\"key\":\"$*dialogInfo-L09_Gunther03_S011_QP-text-L09_Gunther03-0\",\"english\":\"Can you bring me the inlaid box from the basement of the castle?\",\"rus_file\":\"Вот и пришло время мне выполнить свое предназначение.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther03\",\"key\":\"$*dialogInfo-L09_Gunther03_S011_QP-text-L09_Gunther03-1\",\"english\":\"And my signet... Balmont stole it. It should be in the prison.\",\"rus_file\":\"Можешь для меня забрать из подземелья спрятанную шкатулку?\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Gunther03_S011_QP-selection_text-L09_Gunther03\",\"english\":\"All right.\",\"rus_file\":\"Хорошо.\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"210032\",\"code_name\":\"L09_Gunther03_S011_QP\",\"npc_codename\":\"L09_Gunther03\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther03\",\"text\":\"$*dialogInfo-L09_Gunther03_S011_QP-text-L09_Gunther03\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther03\",\"text\":\"$*dialogInfo-L09_Gunther03_S011_QP-text-L09_Gunther03-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther03\",\"text\":\"$*dialogInfo-L09_Gunther03_S011_QP-text-L09_Gunther03-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Gunther03_S011_QP-selection_text-L09_Gunther03\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"L09S011\"},\"children\":[]}]}]}]}"
+        },
+        {
+          "dialog_id": "210033",
+          "dialog_code": "L09_Gunther03_S012_QP",
+          "npc_code": "L09_Gunther03",
+          "npc_candidates_json": "[{\"id\":\"211023\",\"code\":\"L09_Gunther03\",\"steam\":\"true\"}]",
+          "quest_code": "L09S012",
+          "quest_id": "21012",
+          "quest_matches_json": "[{\"id\":\"21012\",\"code\":\"L09S012\",\"name_en\":\"Into the Rocky Prison\",\"steam\":\"true\"}]",
+          "link_function": "talkSelection",
+          "link_attributes_json": "{\"quest\":\"L09S012\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther03\",\"key\":\"$*dialogInfo-L09_Gunther03_S012_QP-text-L09_Gunther03\",\"english\":\"Aha, my box. Although it may look plain, it contains a valuable treasure.\",\"rus_file\":\"О, вот и шкатулка. Выглядит невзрачно, но внутри настоящее сокровище.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther03\",\"key\":\"$*dialogInfo-L09_Gunther03_S012_QP-text-L09_Gunther03-0\",\"english\":\"The signet bearing the Baron of Marta's Seal is the key to the box.\",\"rus_file\":\"Ключ от шкатулки - это печать на перстне лорда Мартоса.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther03\",\"key\":\"$*dialogInfo-L09_Gunther03_S012_QP-text-L09_Gunther03-1\",\"english\":\"So even if Balmont had found it, he couldn't have opened it.\",\"rus_file\":\"Даже если бы люди Бальмонта смогли ее отыскать, то ни за что бы не открыли.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Gunther03_S012_QP-selection_text-L09_Gunther03\",\"english\":\"What is that treasure?\",\"rus_file\":\"Что это за сокровища?\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"210033\",\"code_name\":\"L09_Gunther03_S012_QP\",\"npc_codename\":\"L09_Gunther03\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther03\",\"text\":\"$*dialogInfo-L09_Gunther03_S012_QP-text-L09_Gunther03\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther03\",\"text\":\"$*dialogInfo-L09_Gunther03_S012_QP-text-L09_Gunther03-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther03\",\"text\":\"$*dialogInfo-L09_Gunther03_S012_QP-text-L09_Gunther03-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Gunther03_S012_QP-selection_text-L09_Gunther03\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"L09S012\"},\"children\":[]}]}]}]}"
+        },
+        {
+          "dialog_id": "210034",
+          "dialog_code": "L09_Gunther03_S012_QC",
+          "npc_code": "L09_Gunther03",
+          "npc_candidates_json": "[{\"id\":\"211023\",\"code\":\"L09_Gunther03\",\"steam\":\"true\"}]",
+          "quest_code": "L09S012",
+          "quest_id": "21012",
+          "quest_matches_json": "[{\"id\":\"21012\",\"code\":\"L09S012\",\"name_en\":\"Into the Rocky Prison\",\"steam\":\"true\"}]",
+          "link_function": "questReward",
+          "link_attributes_json": "{\"quest\":\"L09S012\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther03\",\"key\":\"$*dialogInfo-L09_Gunther03_S012_QC-text-L09_Gunther03\",\"english\":\"The Sun Emperor gave it to me before he set off on his southern expedition.\",\"rus_file\":\"Эту вещь я получил от Его Величества, до того как он ушел в Южный поход.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther03\",\"key\":\"$*dialogInfo-L09_Gunther03_S012_QC-text-L09_Gunther03-0\",\"english\":\"It is the Scepter of the Winter Hawk, symbolizing the power and authority of the Habicht Imperial House.\",\"rus_file\":\"Это имперская драгоценность, символ силы и власти императора Валора.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gunther03\",\"key\":\"$*dialogInfo-L09_Gunther03_S012_QC-text-L09_Gunther03-1\",\"english\":\"Hartmann got Balmont involved to get this scepter!\",\"rus_file\":\"Люди Хартмана привели к власти Бальмонта, лишь чтобы заполучить его.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Gunther03_S012_QC-selection_text-L09_Gunther03\",\"english\":\"The scepter is in there.\",\"rus_file\":\"Эта вещь настолько важна?\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"210034\",\"code_name\":\"L09_Gunther03_S012_QC\",\"npc_codename\":\"L09_Gunther03\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther03\",\"text\":\"$*dialogInfo-L09_Gunther03_S012_QC-text-L09_Gunther03\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther03\",\"text\":\"$*dialogInfo-L09_Gunther03_S012_QC-text-L09_Gunther03-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gunther03\",\"text\":\"$*dialogInfo-L09_Gunther03_S012_QC-text-L09_Gunther03-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Gunther03_S012_QC-selection_text-L09_Gunther03\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"questReward\",\"attributes\":{\"quest\":\"L09S012\"},\"children\":[]}]}]}]}"
+        }
+      ]
+    }
+  },
+  "video_evidence": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Rock_Prison_Key_Transition_20261203.json",
+  "notable_stage_21006": {
+    "failure_conditions": [
+      "Death",
+      "logout",
+      {
+        "levelOut": "L09_StoneFox_Ins04"
+      }
+    ],
+    "key": "L09_Key (50317)",
+    "key_source_client": "L09_Outlaw_Elder_Key (211037), raw rate 100",
+    "limits": "Это записи клиента; способ обработки смерти/выхода/покидания области на сервере и единицы rate пока не подтверждены. На видео переход после смерти Громилы не доказывает выдачу ключа конкретным ID."
+  },
+  "failure_area_source": {
+    "failure_quest_id": 21006,
+    "condition": "levelOut",
+    "territory_type": "L09_StoneFox_Ins04",
+    "level_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+    "level_sha256": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2",
+    "levels": [
+      {
+        "level_id": "12280167",
+        "name": "L09_StoneFox_Ins04",
+        "worldMap_type": "instantField",
+        "instant_field_code_name": "Bless_Field_L09_IN18",
+        "volume_field_code_name": "L09_Marta",
+        "instant_field_stage_index": "1 2 3 4",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      {
+        "level_id": "12280235",
+        "name": "L09_StoneFox_Ins04_234",
+        "worldMap_type": "instantField",
+        "instant_field_code_name": "Bless_Field_L09_IN18",
+        "volume_field_code_name": "",
+        "instant_field_stage_index": "2 3 4",
+        "allspawn": "true",
+        "respawn": "false",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      }
+    ],
+    "world_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\WorldInfo.xml",
+    "world_sha256": "68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa",
+    "world": [
+      {
+        "instant_field_id": "21018",
+        "code_name": "Bless_Field_L09_IN18",
+        "name_k": "$*instantFieldInfo-Bless_Field_L09_IN18-name_k",
+        "description_k": "$*instantFieldInfo-Bless_Field_L09_IN18-description_k",
+        "worldMap_id": "Bless_P",
+        "volume": "L09_StoneFox_Ins04",
+        "stage_count": "4"
+      }
+    ],
+    "map_file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\CookedContent\\GameResource\\LV_L09_LD.umap",
+    "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+    "map_volume": {
+      "export": 2075,
+      "class": "BLNpcFactoryVolume",
+      "volume_name": "L09_StoneFox_Ins04",
+      "origin": [
+        29462.162109375,
+        -32279.20703125,
+        832.9401245117188
+      ]
+    },
+    "limits": "Здесь совпадают имена области и карты режима. Координата центра не задаёт границы; точные серверные условия levelOut, используемая версия видео и активный режим не доказаны."
+  },
+  "client_key_npc_source": {
+    "npc_id": 211037,
+    "level_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+    "level_sha256": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2",
+    "npc_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml",
+    "npc_sha256": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+    "level_record": {
+      "spawn": {
+        "objectType": "npc",
+        "name": "",
+        "spawnNpcType": "L09_Outlaw_Elder_Key",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "60",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      },
+      "territory": {
+        "territory": "L09_StoneFox_npc_001_08"
+      },
+      "level": {
+        "level_id": "12280233",
+        "name": "L09_StoneFox_Ins04_12",
+        "worldMap_type": "instantField",
+        "instant_field_code_name": "Bless_Field_L09_IN18",
+        "volume_field_code_name": "L09_Marta",
+        "instant_field_stage_index": "1 2",
+        "allspawn": "true",
+        "respawn": "false",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      }
+    },
+    "npc_record": {
+      "attributes": {
+        "npc_id": "211037",
+        "code_name": "L09_Outlaw_Elder_Key",
+        "local_name": "$*npcInfo-L09_Outlaw_Elder_Key-local_name",
+        "local_title": "$*npcInfo-L09_Outlaw_Elder_Key-local_title",
+        "description": "$*npcInfo-L09_Outlaw_Elder_Key-description",
+        "npc_category": "monster",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Normal",
+        "npc_production_category": "Lego_C",
+        "faction": "L09_Outlaw",
+        "lego_npc_race": "habichts",
+        "lego_npc_gender": "male",
+        "collision_cylinder_radius": "4",
+        "collision_cylinder_height": "20",
+        "show_condition_phase": "all",
+        "audible_range": "6",
+        "require_lumena_add_looting": "0",
+        "skill_list": "L09_Guardian_osw-shi_27_Lv13",
+        "aggressive_type": "aggressive",
+        "level": "13",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "nil",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true"
+      },
+      "hide_conditions": []
+    },
+    "map_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\CookedContent\\GameResource\\LV_L09_LD.umap",
+    "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+    "volume_export": 2127,
+    "volume_origin": [
+      29408.208984375,
+      -32181.82421875,
+      790.876708984375
+    ],
+    "actor_ref": 1142,
+    "actor_origin": [
+      29405.970703125,
+      -32180.44921875,
+      854.2169799804688
+    ],
+    "limits": "Объект фабрики и центр области не доказывают фактическую точку случайного спавна. Уровень задаёт respawn=false, несмотря на сырое respawn_time=60; семантика на сервере не доказана. Кадр Громилы не доказывает его идентичность с NPC 211037."
+  },
+  "gunther_release_source": {
+    "sources": {
+      "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+      "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+      "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2"
+    },
+    "key_item": {
+      "tag": "itemInfo",
+      "attributes": {
+        "item_id": "50317",
+        "name": "L09_Key",
+        "name_k": "$*itemInfo-L09_Key-name_k",
+        "description_k": "$*itemInfo-L09_Key-description_k",
+        "item_category": "Quest_use",
+        "tablet_material_category": "nil",
+        "icon_index": "250040",
+        "grade": "common",
+        "onuse_skill": "item_casting_Target_M_03",
+        "enable_sale": "false",
+        "buy_price": "20",
+        "sell_price": "0",
+        "cinis_bonus_modifier": "0",
+        "gold_bonus_modifier": "0",
+        "destroyable": "false",
+        "bondingType": "OnGet",
+        "stackable": "1",
+        "max_holding_count": "1",
+        "equip_category": "none",
+        "usable_realm": "none",
+        "usable_minlv": "1",
+        "usable_maxlv": "0",
+        "legend_optpool": "nil",
+        "description_FA": "$*itemInfo-L09_Key-description_FA",
+        "max_potential_lv": "0",
+        "item_set_name": "nil",
+        "exchange_auto_fill": "false",
+        "socketset_link": "nil",
+        "rune_link": "nil",
+        "rune_type": "nil",
+        "rune_level": "0",
+        "exchange_limit_price_preset": "nil",
+        "repair_cost": "0",
+        "desynthesizable": "false",
+        "desynthesis_slot_min": "0",
+        "desynthesis_great_success_chance": "0",
+        "max_equip_evolution": "0",
+        "gear_score": "0"
+      },
+      "children": [
+        {
+          "tag": "UsableTargetCheck",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "npc",
+              "attributes": {
+                "npc": "L09_Gunther000",
+                "distance": "0",
+                "npc_2": "nil",
+                "distance_2": "0",
+                "npc_3": "nil",
+                "distance_3": "0",
+                "npc_4": "nil",
+                "distance_4": "0"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "npc_infos": [
+      {
+        "tag": "npcInfo",
+        "attributes": {
+          "npc_id": "211021",
+          "code_name": "L09_Gunther01",
+          "local_name": "$*npcInfo-L09_Gunther01-local_name",
+          "local_title": "$*npcInfo-L09_Gunther01-local_title",
+          "npc_category": "civilian",
+          "merchant_category": "etc",
+          "hate_pvp": "false",
+          "npc_grade": "Normal",
+          "npc_production_category": "Lego_NC",
+          "faction": "General_NPC",
+          "lego_npc_race": "habichts",
+          "lego_npc_gender": "male",
+          "collision_cylinder_radius": "4",
+          "collision_cylinder_height": "20",
+          "show_condition_phase": "all",
+          "audible_range": "6",
+          "require_lumena_add_looting": "0",
+          "aggressive_type": "defensive",
+          "level": "13",
+          "validation_check": "true",
+          "hide_category": "0",
+          "taming_chance_in_HP": "nil",
+          "apply_build": "true",
+          "apply_build_RB": "true",
+          "apply_build_RUS": "true",
+          "apply_build_CHN": "true",
+          "apply_build_JPN": "true",
+          "apply_build_ENG": "true",
+          "apply_build_STEAM": "true",
+          "occupation_aggrolist": "false",
+          "mesh_loading": "default",
+          "attack_message": "true"
+        },
+        "children": [
+          {
+            "tag": "npcMovePhysicsInfo",
+            "attributes": {
+              "base_run_forward_speed": "6.3",
+              "run_forward_speed": "7",
+              "base_run_backward_speed": "0",
+              "base_walk_forward_speed": "1.575",
+              "walk_forward_speed": "1.575",
+              "max_step_height": "10"
+            },
+            "children": []
+          },
+          {
+            "tag": "hide_condition",
+            "attributes": {
+              "quest_condition_type": "notHavingNotResolved",
+              "quest_cid": "L09S008",
+              "objective_index": "-1"
+            },
+            "children": []
+          },
+          {
+            "tag": "hide_condition",
+            "attributes": {
+              "quest_condition_type": "resolved",
+              "quest_cid": "L09S009",
+              "objective_index": "-1"
+            },
+            "children": []
+          },
+          {
+            "tag": "paramInfo",
+            "attributes": {
+              "weapon_attackperiod": "2"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "npcInfo",
+        "attributes": {
+          "npc_id": "211031",
+          "code_name": "L09_Gunther000",
+          "local_name": "$*npcInfo-L09_Gunther000-local_name",
+          "local_title": "$*npcInfo-L09_Gunther000-local_title",
+          "npc_category": "civilian",
+          "merchant_category": "etc",
+          "hate_pvp": "false",
+          "npc_grade": "Normal",
+          "npc_production_category": "Lego_NC",
+          "faction": "General_NPC",
+          "lego_npc_race": "habichts",
+          "lego_npc_gender": "male",
+          "collision_cylinder_radius": "4",
+          "collision_cylinder_height": "20",
+          "show_condition_phase": "all",
+          "audible_range": "6",
+          "require_lumena_add_looting": "0",
+          "aggressive_type": "defensive",
+          "level": "13",
+          "validation_check": "true",
+          "hide_category": "0",
+          "taming_chance_in_HP": "nil",
+          "apply_build": "true",
+          "apply_build_RB": "true",
+          "apply_build_RUS": "true",
+          "apply_build_CHN": "true",
+          "apply_build_JPN": "true",
+          "apply_build_ENG": "true",
+          "apply_build_STEAM": "true",
+          "occupation_aggrolist": "false",
+          "mesh_loading": "default",
+          "attack_message": "true"
+        },
+        "children": [
+          {
+            "tag": "npcMovePhysicsInfo",
+            "attributes": {
+              "base_run_forward_speed": "6.3",
+              "run_forward_speed": "7",
+              "base_run_backward_speed": "0",
+              "base_walk_forward_speed": "1.575",
+              "walk_forward_speed": "1.575",
+              "max_step_height": "10"
+            },
+            "children": []
+          },
+          {
+            "tag": "hide_condition",
+            "attributes": {
+              "quest_condition_type": "resolved",
+              "quest_cid": "L09S007",
+              "objective_index": "-1"
+            },
+            "children": []
+          },
+          {
+            "tag": "paramInfo",
+            "attributes": {
+              "weapon_attackperiod": "2"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "placements": [
+      {
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "L09_Gunther000",
+          "except_from_allspawn": "false",
+          "pos_type": "fixed",
+          "pos": "Gunther",
+          "count": "1",
+          "respawn_time": "1",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "territory": {
+          "territory": "L09_StoneFox_npc_001_13"
+        },
+        "level": {
+          "level_id": "12280074",
+          "name": "L09_StoneFox_npc_001_13",
+          "worldMap_type": "field",
+          "field_code_name": "Bless_Field_Default",
+          "volume_field_code_name": "L09_Marta",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "true",
+          "hide_all_in_phase_field": "true"
+        }
+      },
+      {
+        "spawn": {
+          "objectType": "npc",
+          "name": "Gunther",
+          "spawnNpcType": "L09_Gunther000",
+          "except_from_allspawn": "false",
+          "pos_type": "fixed",
+          "pos": "Gunther",
+          "count": "1",
+          "respawn_time": "1",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "territory": {
+          "territory": "L09_StoneFox_npc_001_13"
+        },
+        "level": {
+          "level_id": "12280235",
+          "name": "L09_StoneFox_Ins04_234",
+          "worldMap_type": "instantField",
+          "instant_field_code_name": "Bless_Field_L09_IN18",
+          "volume_field_code_name": "",
+          "instant_field_stage_index": "2 3 4",
+          "allspawn": "true",
+          "respawn": "false",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "L09_Gunther01",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "territory": {
+          "territory": "L09_StoneFox_npc_001_13"
+        },
+        "level": {
+          "level_id": "12280235",
+          "name": "L09_StoneFox_Ins04_234",
+          "worldMap_type": "instantField",
+          "instant_field_code_name": "Bless_Field_L09_IN18",
+          "volume_field_code_name": "",
+          "instant_field_stage_index": "2 3 4",
+          "allspawn": "true",
+          "respawn": "false",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "L09_Gunther000",
+          "except_from_allspawn": "false",
+          "pos_type": "fixed",
+          "pos": "Gunther",
+          "count": "1",
+          "respawn_time": "1",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "territory": {
+          "territory": "L09_StoneFox_npc_001_13"
+        },
+        "level": {
+          "level_id": "12280237",
+          "name": "L09_StoneFox_Ins04_1",
+          "worldMap_type": "instantField",
+          "instant_field_code_name": "Bless_Field_L09_IN18",
+          "volume_field_code_name": "",
+          "instant_field_stage_index": "1",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      }
+    ],
+    "fixed_factory_actor": {
+      "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+      "volume_name": "L09_StoneFox_npc_001_13",
+      "volume_export": 2224,
+      "actor_export": 1227,
+      "actor_named": "Gunther",
+      "location": [
+        29384.556640625,
+        -32250.91796875,
+        841.3970336914062
+      ]
+    },
+    "limits": "Цель ключа и цель последующего разговора различаются по ID. Связь fixed pos=Gunther с именованным актором является сопоставлением исходных данных; серверный выбор точки/режима не доказан. hide_condition сохранены дословно."
+  },
+  "key_use_client_skill": {
+    "source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+    "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "skill": {
+      "tag": "pcSkillInfo",
+      "attributes": {
+        "skill_id": "1010203",
+        "code_name": "item_casting_Target_M_03",
+        "skill_group": "nil",
+        "skill_grade": "common",
+        "local_name": "$*pcSkillInfo-item_casting_Target_M_03-local_name",
+        "description": "$*pcSkillInfo-item_casting_Target_M_03-description",
+        "pc_level": "1",
+        "class_type": "none",
+        "need_install": "false",
+        "invokable_caster_RC_state": "none",
+        "invokable_target_RC_state": "none",
+        "invokable_water_state": "false",
+        "mobilityType": "movecast_unable_movefiring_unable",
+        "showQTEType": "null",
+        "coolTime": "4",
+        "applyGCD": "false",
+        "category_type": "active",
+        "auto_firable": "false",
+        "use_QTE": "false",
+        "is_normal_attack": "false",
+        "max_stack_count": "0",
+        "usable_back": "false",
+        "consume_acting_point": "0",
+        "affected_by_haste": "false",
+        "able_reset_cooltime": "true",
+        "second_icon_index": "0",
+        "dec_durability": "0",
+        "enable_autofiring": "true",
+        "stance_action_skill_check": "gauge",
+        "invokable_caster_cc_state": "false"
+      },
+      "children": [
+        {
+          "tag": "skillInfo",
+          "attributes": {
+            "icon_index": "360003",
+            "prepare_type": "casting",
+            "need_acquire": "false",
+            "firing_type": "shooting",
+            "rush_type": "none",
+            "targeting_type": "object",
+            "damage_type": "magical",
+            "distance_type": "long",
+            "is_projectile": "false",
+            "proj_velocity": "0",
+            "invokable_relationship_type": "all",
+            "invokable_distance_lower_limit": "0",
+            "invokable_distance_upper_limit": "4",
+            "invokable_height": "0",
+            "invokable_angle": "45",
+            "invoke_alive_condition": "alive",
+            "usable_in_combat": "true",
+            "prepare_time": "3",
+            "firing_time": "0.1",
+            "applyMoment": "0",
+            "applyingType": "object",
+            "N_sw": "0",
+            "N_sws": "0",
+            "N_sa": "0",
+            "N_sps": "0",
+            "N_lv": "0",
+            "shape_radius_min": "0",
+            "shape_radius_max": "0",
+            "dealingAmount": "0",
+            "healingAmount": "0",
+            "energyDealingAmount": "0",
+            "energyHealingAmount": "0"
+          },
+          "children": []
+        }
+      ]
+    },
+    "item_target": "L09_Gunther000 / NPC 211031 (из ItemInfo UsableTargetCheck)",
+    "limits": "Значения prepare_time, расстояния и времени отката записаны в исходных единицах. Серверная обработка навыка, фактический расход и длительность не подтверждены видео."
+  },
+  "story_list_order": {
+    "plot_code": "L09_S01_P02",
+    "races": [
+      "habichts",
+      "sylvanElf",
+      "fedayin",
+      "lupus",
+      "mascu_H"
+    ],
+    "order": [
+      [
+        1,
+        "21005"
+      ],
+      [
+        2,
+        "21099"
+      ],
+      [
+        3,
+        "21006"
+      ],
+      [
+        4,
+        "21007"
+      ],
+      [
+        5,
+        "21008"
+      ],
+      [
+        6,
+        "21009"
+      ],
+      [
+        7,
+        "21010"
+      ],
+      [
+        8,
+        "21011"
+      ],
+      [
+        9,
+        "21095"
+      ],
+      [
+        10,
+        "21067"
+      ],
+      [
+        11,
+        "21012"
+      ]
+    ],
+    "source": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Race_Story_Quest_References_20261202.csv",
+    "sha256": "69f0a9d53f70c3af49e0fd9ba995ec1bf43fc5968dd39fa0d7de5d739165e108",
+    "limits": "Это порядок в сюжетном списке клиента, не проверка реального исполнения на сервере."
+  },
+  "localized_objective_source": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Localized_Text_20261202.csv",
+    "sha256": "0058042cf65d8f954f1bdc406f655cfa5301ec45effaf99d79643dd50a9b6e32",
+    "description": "Тексты существенных целей для 11 этапов; известные имена раскрыты, неизвестные коды сохранены в квадратных скобках. Перевод клиента не является наблюдением на видео."
+  },
+  "item_localization": {
+    "source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\RUS\\ItemInfo.RUS",
+    "sha256": "01e1fe99a734b727a09846af798d80612e2046669da14cf44ce80f312cc71eb9",
+    "names": {
+      "L09_Box": "Роскошная шкатулка",
+      "DG_UnderPrison_QuestStamp": "Печать Мартосов"
+    },
+    "limits": "Названия из файла RUS клиента Steam, соответствие версии видео не установлено."
+  },
+  "box_and_stamp_source": {
+    "sources": {
+      "Quest_Prop_Interaction_Conditions_20261202.csv": {
+        "sha256": "6f029cf0ed1eb1c7d8e0280b83dd16a05da18707fc3ef6a3aeb103350153dff2",
+        "records": [
+          {
+            "prop_id": "21002",
+            "prop_code": "L09_Box",
+            "prop_category": "interact",
+            "interaction_type": "gather",
+            "interaction_method": "action",
+            "casting_time_raw": "2",
+            "steam_flag": "true",
+            "quest_links_json": "[{\"quest_id\":\"21095\",\"quest_code\":\"L09S031\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"}]",
+            "condition_nodes_json": "[{\"tag\":\"interactCondition\",\"attributes\":{},\"children\":[{\"tag\":\"quest\",\"attributes\":{\"quest_condition_type\":\"havingNotCompleted\",\"quest_cid\":\"L09S031\",\"objective_index\":\"-1\"},\"children\":[]}]}]",
+            "effect_nodes_json": "[{\"tag\":\"interact_effect\",\"attributes\":{},\"children\":[{\"tag\":\"loot\",\"attributes\":{},\"children\":[]}]}]",
+            "quest_condition_refs_json": "[{\"node\":\"quest\",\"code\":\"L09S031\",\"candidates\":[{\"id\":\"21095\",\"code\":\"L09S031\"}]}]",
+            "source_attributes_json": "{\"prop_id\":\"21002\",\"name\":\"L09_Box\",\"name_k\":\"$*propInfo-L09_Box-name_k\",\"title\":\"$*propInfo-L09_Box-title\",\"title_k\":\"$*propInfo-L09_Box-title_k\",\"prop_category\":\"interact\",\"duration\":\"0\",\"description_k\":\"$*propInfo-L09_Box-description_k\",\"interact_description\":\"$*propInfo-L09_Box-interact_description\",\"can_target\":\"true\",\"interact_type\":\"gather\",\"interact_by_type\":\"action\",\"interact_casting_time\":\"2\",\"gather_data\":\"nil\",\"need_acting_point\":\"0\",\"collision_cylinder_radius\":\"5\",\"collision_cylinder_height\":\"5\",\"icon_index\":\"360002\",\"apply_build\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}"
+          },
+          {
+            "prop_id": "21803",
+            "prop_code": "L09_UnderPrison_QuestStamp",
+            "prop_category": "interact",
+            "interaction_type": "gather",
+            "interaction_method": "action",
+            "casting_time_raw": "2",
+            "steam_flag": "true",
+            "quest_links_json": "[{\"quest_id\":\"21067\",\"quest_code\":\"L09S031_1\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"},{\"quest_id\":\"21803\",\"quest_code\":\"L09N083\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"}]",
+            "condition_nodes_json": "[{\"tag\":\"interactCondition\",\"attributes\":{},\"children\":[{\"tag\":\"quest\",\"attributes\":{\"quest_condition_type\":\"havingNotCompleted\",\"quest_cid\":\"L09S031_1\",\"objective_index\":\"-1\"},\"children\":[]}]}]",
+            "effect_nodes_json": "[{\"tag\":\"interact_effect\",\"attributes\":{},\"children\":[{\"tag\":\"loot\",\"attributes\":{},\"children\":[]}]}]",
+            "quest_condition_refs_json": "[{\"node\":\"quest\",\"code\":\"L09S031_1\",\"candidates\":[{\"id\":\"21067\",\"code\":\"L09S031_1\"}]}]",
+            "source_attributes_json": "{\"prop_id\":\"21803\",\"name\":\"L09_UnderPrison_QuestStamp\",\"name_k\":\"$*propInfo-L09_UnderPrison_QuestStamp-name_k\",\"title\":\"$*propInfo-L09_UnderPrison_QuestStamp-title\",\"title_k\":\"$*propInfo-L09_UnderPrison_QuestStamp-title_k\",\"prop_category\":\"interact\",\"duration\":\"0\",\"description_k\":\"$*propInfo-L09_UnderPrison_QuestStamp-description_k\",\"interact_description\":\"$*propInfo-L09_UnderPrison_QuestStamp-interact_description\",\"can_target\":\"true\",\"interact_type\":\"gather\",\"interact_by_type\":\"action\",\"interact_casting_time\":\"2\",\"gather_data\":\"nil\",\"need_acting_point\":\"0\",\"collision_cylinder_radius\":\"5\",\"collision_cylinder_height\":\"5\",\"icon_index\":\"360001\",\"apply_build\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}"
+          }
+        ]
+      },
+      "Quest_Prop_LevelInfo_References_20261202.csv": {
+        "sha256": "c25edf1448f5f28d355894304c26616f9915a3668592ed2075d6b1c22b027c10",
+        "records": [
+          {
+            "prop_id": "21002",
+            "prop_code": "L09_Box",
+            "steam_flag": "true",
+            "quest_links_json": "[{\"quest_id\":\"21095\",\"quest_code\":\"L09S031\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"}]",
+            "source_levelinfo_count": "1",
+            "levelinfo_references_json": "[[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"12280013\",\"name\":\"L09_Palace_prop_001_01\",\"worldMap_type\":\"instantField\",\"instant_field_code_name\":\"Bless_Field_L09_IN6\",\"volume_field_code_name\":\"L09_Marta\",\"instant_field_stage_index\":\"3\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"L09_Palace_prop_001_01\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"L09_Box\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}]]"
+          },
+          {
+            "prop_id": "21803",
+            "prop_code": "L09_UnderPrison_QuestStamp",
+            "steam_flag": "true",
+            "quest_links_json": "[{\"quest_id\":\"21067\",\"quest_code\":\"L09S031_1\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"},{\"quest_id\":\"21803\",\"quest_code\":\"L09N083\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"}]",
+            "source_levelinfo_count": "1",
+            "levelinfo_references_json": "[[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"20080043\",\"name\":\"DG_UnderPriosn_StampZone\",\"worldMap_type\":\"dungeon\",\"dungeon_code_name\":\"UnderPrison\",\"volume_field_code_name\":\"\",\"instant_field_stage_index\":\"0\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"DG_UnderPriosn_StampZone\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"DG_UnderPriosn_StampZone_0\",\"spawnPropType\":\"L09_UnderPrison_QuestStamp\",\"except_from_allspawn\":\"false\",\"pos_type\":\"fixed\",\"pos\":\"DG_UnderPriosn_StampZone_0\",\"count\":\"1\",\"respawn_time\":\"2\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}]]"
+          }
+        ]
+      }
+    },
+    "matched_map_volumes": [
+      {
+        "map_file": "LV_L09_LD.umap",
+        "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+        "volume_export": 1965,
+        "volume_name": "L09_Palace_prop_001_01",
+        "volume_location": [
+          36528.0,
+          -45296.0,
+          416.0
+        ],
+        "prop_references": [
+          {
+            "prop_id": "21002",
+            "prop_code": "L09_Box",
+            "steam_flag": "true",
+            "ancestors": [
+              {
+                "tag": "levelInfo",
+                "attributes": {
+                  "level_id": "12280013",
+                  "name": "L09_Palace_prop_001_01",
+                  "worldMap_type": "instantField",
+                  "instant_field_code_name": "Bless_Field_L09_IN6",
+                  "volume_field_code_name": "L09_Marta",
+                  "instant_field_stage_index": "3",
+                  "allspawn": "true",
+                  "respawn": "true",
+                  "hide_all_in_instance_field": "false",
+                  "hide_all_in_phase_field": "false"
+                }
+              },
+              {
+                "tag": "territorySpawnDataInfo",
+                "attributes": {
+                  "territory": "L09_Palace_prop_001_01"
+                }
+              },
+              {
+                "tag": "spawnDataInfo",
+                "attributes": {
+                  "objectType": "prop",
+                  "name": "",
+                  "spawnPropType": "L09_Box",
+                  "except_from_allspawn": "false",
+                  "pos_type": "random",
+                  "count": "1",
+                  "respawn_time": "30",
+                  "hide_in_instance_field_spawn": "false",
+                  "hide_in_phase_field_spawn": "false",
+                  "share_HP": "false",
+                  "HP_sharing_group_name": ""
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "map_volume_source": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Prop_Client_Factory_Volumes_20261202.json",
+    "map_volume_sha256": "1fb0073cca7b66d122eae8b1f28175b48ebdcc24859d1c7dca62be60dfc4af6c",
+    "observations": "Шкатулка: object 21002, item 50319, область L09_Palace_prop_001_01, instantField IN6 стадия 3, random. Печать: object 21803, item 900202, область DG_UnderPriosn_StampZone в подземелье UnderPrison, fixed имя DG_UnderPriosn_StampZone_0. Оба prop имеют casting_time=2, условие havingNotCompleted и эффект loot.",
+    "limits": "Карта объёма найдена только для шкатулки в существующей выборке; это не доказательство отсутствия печати на других картах. Единицы времени и серверное поведение не подтверждены. Значение области не является точным спавном."
+  },
+  "stamp_factory_map": {
+    "map": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\CookedContent\\GameResource\\DG_K11_UnderPrison_LD.umap",
+    "map_sha256": "51266f874ce8044528e1020fb7c49e80a1ae58a61969179144be91648d53b430",
+    "reader_sha256": "64f2a4053530e62af773d6e90b5fa27a27b1dabde230ee1622212ebf63d4348d",
+    "volume_export": 184,
+    "volume_name": "DG_UnderPriosn_StampZone",
+    "volume_origin": [
+      13101.4609375,
+      11627.48046875,
+      290.3436279296875
+    ],
+    "generated_actor_refs": [
+      124
+    ],
+    "actor_export": 124,
+    "actor_class": "BLNpcFactoryActor",
+    "actor_named": "DG_UnderPriosn_StampZone_0",
+    "actor_parent": 184,
+    "actor_location": [
+      13114.85546875,
+      11640.8759765625,
+      271.3115539550781
+    ],
+    "actor_rotation": [
+      0,
+      6720,
+      0
+    ],
+    "actor_sha256": "09974299c8885d3dfc041f6df8e6e7da78f04fd8c72e0e68141531d0b7ca93f0",
+    "limits": "Сопоставлено имя фиксированной позиции из LevelInfo, сохранены объект фабрики и его область. Активная инстанция, преобразование координат и точная серверная точка пока не доказаны."
+  },
+  "underprison_world_records": {
+    "world_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\WorldInfo.xml",
+    "world_sha256": "68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa",
+    "level_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+    "level_sha256": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2",
+    "world_records": [
+      {
+        "tag": "worldMapInfo",
+        "attributes": {
+          "worldMap_id": "1040",
+          "worldMap_code_name": "UnderPrison",
+          "worldMap_type": "dungeon",
+          "map_name": "DG_K11_UnderPrison_P",
+          "use_customwaypoint": "false",
+          "division_map_name": "K11=DG_K11_UnderPrison_P"
+        },
+        "children": []
+      },
+      {
+        "tag": "instantDungeonInfo",
+        "attributes": {
+          "dungeon_id": "14",
+          "instantDungeon_code_name": "UnderPrison",
+          "name_k": "$*instantDungeonInfo-UnderPrison-name_k",
+          "text_summary": "$*instantDungeonInfo-UnderPrison-text_summary",
+          "worldMap_id": "UnderPrison",
+          "enter_position_memorize": "false",
+          "required_party_type": "SoloOrParty",
+          "required_Lvl": "13",
+          "limited_player": "5",
+          "consume_acting_point": "0",
+          "limited_gear_score": "1655",
+          "apply_build": "true",
+          "apply_build_RB": "true",
+          "apply_build_RUS": "true",
+          "apply_build_CHN": "true",
+          "apply_build_JPN": "true",
+          "apply_build_ENG": "true",
+          "apply_build_STEAM": "true",
+          "random_dungeon_apply": "false",
+          "random_dungeon_complete": "L09_Underprison_Kingworm",
+          "random_dungeon_modify": "nil"
+        },
+        "children": [
+          {
+            "tag": "enterPos",
+            "attributes": {
+              "x": "14212",
+              "y": "9974",
+              "z": "418",
+              "rotation": "180"
+            },
+            "children": []
+          },
+          {
+            "tag": "exitPos",
+            "attributes": {
+              "field_code_name": "Bless_Field_Default",
+              "x": "35666",
+              "y": "-40871",
+              "z": "111",
+              "rotation": "0",
+              "realm_type": "union"
+            },
+            "children": []
+          },
+          {
+            "tag": "exitPos",
+            "attributes": {
+              "field_code_name": "Bless_Field_Default",
+              "x": "35666",
+              "y": "-40871",
+              "z": "111",
+              "rotation": "0",
+              "realm_type": "hieron"
+            },
+            "children": []
+          },
+          {
+            "tag": "rejectPos",
+            "attributes": {
+              "field_code_name": "Bless_Field_Default",
+              "x": "35666",
+              "y": "-40871",
+              "z": "111",
+              "rotation": "0",
+              "realm_type": "union"
+            },
+            "children": []
+          },
+          {
+            "tag": "rejectPos",
+            "attributes": {
+              "field_code_name": "Bless_Field_Default",
+              "x": "35666",
+              "y": "-40871",
+              "z": "111",
+              "rotation": "0",
+              "realm_type": "hieron"
+            },
+            "children": []
+          },
+          {
+            "tag": "location_send_default_position",
+            "attributes": {
+              "x": "35666",
+              "y": "-40871",
+              "realmType": "union"
+            },
+            "children": []
+          },
+          {
+            "tag": "location_send_default_position",
+            "attributes": {
+              "x": "35666",
+              "y": "-40871",
+              "realmType": "hieron"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "tag": "dungeonEntranceGroupInfo",
+        "attributes": {
+          "dungeon_entrance_id": "2",
+          "dungeon_entrance_code_name": "UnderPrison_entrance",
+          "description_k": "$*dungeonEntranceGroupInfo-UnderPrison_entrance-description_k",
+          "difficulty_dungeon_id_1": "UnderPrison",
+          "difficulty_dungeon_id_2": "nil",
+          "is_solo": "false",
+          "is_raid": "false",
+          "dungeon_image": "ClientContent/UI/dungeonImage/UI2_Dungeon_UnderPrison.png"
+        },
+        "children": []
+      }
+    ],
+    "quest_navigation_level": [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "12280270",
+          "name": "L09_UnderPrison_DungeonQuest",
+          "worldMap_type": "field",
+          "field_code_name": "Bless_Field_Default",
+          "volume_field_code_name": "L09_Marta",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "true",
+          "hide_all_in_phase_field": "true"
+        },
+        "children": [
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "L09_UnderPrison_DungeonQuest"
+            },
+            "children": [
+              {
+                "tag": "spawnDataInfo",
+                "attributes": {
+                  "objectType": "npc",
+                  "name": "O17_Hide_NPC_Balmont",
+                  "spawnNpcType": "O17_Hide_NPC_Balmont",
+                  "except_from_allspawn": "false",
+                  "pos_type": "random",
+                  "count": "1",
+                  "respawn_time": "30",
+                  "hide_in_instance_field_spawn": "false",
+                  "hide_in_phase_field_spawn": "false",
+                  "share_HP": "false",
+                  "HP_sharing_group_name": ""
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "limits": "Это клиент Steam; значения limited_gear_score и required_Lvl не доказаны для версии видео или текущего сервера. Не установлено, что поле навигации является фактической точкой входа. Серверная логика допуска не подтверждена."
+  },
+  "box_factory_map": {
+    "map": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\CookedContent\\GameResource\\LV_L09_LD.umap",
+    "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+    "reader_sha256": "64f2a4053530e62af773d6e90b5fa27a27b1dabde230ee1622212ebf63d4348d",
+    "volume_export": 1965,
+    "volume_name": "L09_Palace_prop_001_01",
+    "volume_origin": [
+      36528.0,
+      -45296.0,
+      416.0
+    ],
+    "actor_export": 517,
+    "actor_class": "BLNpcFactoryActor",
+    "actor_parent": 1965,
+    "actor_location": [
+      36547.44921875,
+      -45287.18359375,
+      596.56689453125
+    ],
+    "limits": "Фабричный объект связан с областью; LevelInfo задаёт random, поэтому это не доказанная фиксированная позиция шкатулки. Применять ограничения стадии и режима."
+  },
+  "underprison_navigation_area_map": {
+    "map": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\CookedContent\\GameResource\\LV_L09_LD.umap",
+    "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+    "reader_sha256": "64f2a4053530e62af773d6e90b5fa27a27b1dabde230ee1622212ebf63d4348d",
+    "volume_export": 2242,
+    "volume_name": "L09_UnderPrison_DungeonQuest",
+    "volume_origin": [
+      35614.48046875,
+      -40961.57421875,
+      104.68526458740234
+    ],
+    "actor_export": 1781,
+    "actor_location": [
+      35620.58984375,
+      -40955.4609375,
+      76.3781509399414
+    ],
+    "actor_parent": 2242,
+    "level_spawn": "O17_Hide_NPC_Balmont",
+    "limits": "Область связана с дополнительной навигацией 21067; ни координаты области, ни объекта фабрики не доказывают положение рабочего входа или способ перехода в подземелье. Сохранить условия мира."
+  },
+  "underprison_internal_teleport": {
+    "prop_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PropInfo.xml",
+    "prop_sha256": "cdf67c9730ed6fbeabf0aa83f305a6b4444d10ecc1480ceab7aca1b563581d35",
+    "prop": {
+      "tag": "propInfo",
+      "attributes": {
+        "prop_id": "21802",
+        "name": "L09_Teleport_to_UnderPrison_ENT",
+        "name_k": "$*propInfo-L09_Teleport_to_UnderPrison_ENT-name_k",
+        "title": "$*propInfo-L09_Teleport_to_UnderPrison_ENT-title",
+        "title_k": "$*propInfo-L09_Teleport_to_UnderPrison_ENT-title_k",
+        "prop_category": "interact",
+        "duration": "0",
+        "description_k": "$*propInfo-L09_Teleport_to_UnderPrison_ENT-description_k",
+        "interact_description": "$*propInfo-L09_Teleport_to_UnderPrison_ENT-interact_description",
+        "can_target": "true",
+        "interact_type": "gather",
+        "interact_by_type": "action",
+        "interact_casting_time": "2",
+        "gather_data": "nil",
+        "need_acting_point": "0",
+        "collision_cylinder_radius": "5",
+        "collision_cylinder_height": "15",
+        "icon_index": "360001",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "children": [
+        {
+          "tag": "interact_effect",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "teleportToDungeon",
+              "attributes": {
+                "instant_dungeon_code_name": "UnderPrison",
+                "x": "14207",
+                "y": "9972",
+                "z": "421",
+                "rotation": "0"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "level_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+    "level_sha256": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2",
+    "placement": {
+      "spawn": {
+        "objectType": "prop",
+        "name": "Area_003_BossKill_Teleport_prop",
+        "spawnPropType": "L09_Teleport_to_UnderPrison_ENT",
+        "except_from_allspawn": "true",
+        "pos_type": "fixed",
+        "pos": "Area_003_BossKill_Teleport_prop_01",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      },
+      "territory": {
+        "territory": "L09_UnderPrison_Area3_Boss_001"
+      },
+      "level": {
+        "level_id": "20080010",
+        "name": "L09_UnderPrison_Area3_Boss_001",
+        "worldMap_type": "dungeon",
+        "dungeon_code_name": "UnderPrison",
+        "volume_field_code_name": "",
+        "instant_field_stage_index": "0",
+        "allspawn": "true",
+        "respawn": "false",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      }
+    },
+    "map_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\CookedContent\\GameResource\\DG_K11_UnderPrison_LD.umap",
+    "map_sha256": "51266f874ce8044528e1020fb7c49e80a1ae58a61969179144be91648d53b430",
+    "factory_actor": {
+      "export": 72,
+      "name": "Area_003_BossKill_Teleport_prop_01",
+      "parent_volume_export": 137,
+      "origin": [
+        15698.7646484375,
+        13176.87890625,
+        918.2890625
+      ]
+    },
+    "limits": "Объект размещён в самом подземелье, с except_from_allspawn=true и условием allspawn/respawn уровня. Эта запись не является доказанным входом из открытого мира; реальный серверный переход, координатные системы и активация не проверены."
+  },
+  "underprison_field_marker": {
+    "npc_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml",
+    "npc_sha256": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+    "npc_record": {
+      "npc_id": "930017",
+      "code_name": "O17_Hide_NPC_Balmont",
+      "local_name": "$*npcInfo-O17_Hide_NPC_Balmont-local_name",
+      "local_title": "$*npcInfo-O17_Hide_NPC_Balmont-local_title",
+      "description": "$*npcInfo-O17_Hide_NPC_Balmont-description",
+      "npc_category": "dungeon_manager",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Elite",
+      "npc_production_category": "Mob_C",
+      "faction": "General_Mob",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "5",
+      "collision_cylinder_height": "14",
+      "show_condition_phase": "all",
+      "audible_range": "99",
+      "require_lumena_add_looting": "0",
+      "additional_skill_list": "FR_Kuatran_HideNPC_N_Summon_Poison_WhirlWind",
+      "aggressive_type": "defensive",
+      "level": "45",
+      "validation_check": "true",
+      "hide_category": "HideOnHeadTag",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    "npcmap_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCMapInfo.xml",
+    "npcmap_sha256": "db958c76ff1549eee2649a80336eea4c6e01d234e486eef13b983bd22699e245",
+    "map_record": {
+      "NPC_CID": "930017",
+      "NPCCategory": "11",
+      "LevelName": "L09_UnderPrison_DungeonQuest",
+      "LevelCodeName": "Bless_Field_Default",
+      "WorldMapCId": "1",
+      "AdditionalInfo": "0"
+    },
+    "map_location": {
+      "X": "35620.589844",
+      "Y": "-40955.460938",
+      "Z": "76.378151"
+    },
+    "limits": "Категория dungeon_manager указана клиентом; имя и координата совпадают с фабричным объектом области. Это не подтверждает наличие действующего входа, перехода или назначения ID 14 этому NPC.",
+    "comparison_with_client_exit": {
+      "exit_world": "Bless_Field_Default",
+      "exit_xyz": [
+        35666,
+        -40871,
+        111
+      ],
+      "marker_xyz": [
+        35620.589844,
+        -40955.460938,
+        76.378151
+      ],
+      "horizontal_distance_raw": 95.89438104385168,
+      "source_ref": "underprison_world_records and underprison_field_marker",
+      "limits": "Горизонтальное расстояние в исходных координатах; пространственная близость не доказывает функцию NPC как входа."
+    }
+  },
+  "underprison_transition_positions": {
+    "source_ref": "underprison_world_records",
+    "entries": [
+      {
+        "tag": "enterPos",
+        "attributes": {
+          "x": "14212",
+          "y": "9974",
+          "z": "418",
+          "rotation": "180"
+        },
+        "children": []
+      },
+      {
+        "tag": "exitPos",
+        "attributes": {
+          "field_code_name": "Bless_Field_Default",
+          "x": "35666",
+          "y": "-40871",
+          "z": "111",
+          "rotation": "0",
+          "realm_type": "union"
+        },
+        "children": []
+      },
+      {
+        "tag": "exitPos",
+        "attributes": {
+          "field_code_name": "Bless_Field_Default",
+          "x": "35666",
+          "y": "-40871",
+          "z": "111",
+          "rotation": "0",
+          "realm_type": "hieron"
+        },
+        "children": []
+      },
+      {
+        "tag": "rejectPos",
+        "attributes": {
+          "field_code_name": "Bless_Field_Default",
+          "x": "35666",
+          "y": "-40871",
+          "z": "111",
+          "rotation": "0",
+          "realm_type": "union"
+        },
+        "children": []
+      },
+      {
+        "tag": "rejectPos",
+        "attributes": {
+          "field_code_name": "Bless_Field_Default",
+          "x": "35666",
+          "y": "-40871",
+          "z": "111",
+          "rotation": "0",
+          "realm_type": "hieron"
+        },
+        "children": []
+      }
+    ],
+    "interpretation": "enterPos: позиция внутри подземелья; exitPos и rejectPos: позиции возврата/отказа в Bless_Field_Default для двух сторон. Это не доказанный объект входа из мира; фактическое использование на сервере и преобразование координат не проверены."
+  },
+  "entrance_search_scope": {
+    "source_ref": "underprison_field_marker.npcmap_source",
+    "query": "Записи NPCMapInfo с WorldMapCId=1 в радиусе 400 по XY от exitPos",
+    "result": "Единственная запись в этом диапазоне — NPC 930017 в L09_UnderPrison_DungeonQuest.",
+    "limits": "Это лишь выборка NPCMapInfo; другие типы объектов и способы входа не исключены."
+  }
+}

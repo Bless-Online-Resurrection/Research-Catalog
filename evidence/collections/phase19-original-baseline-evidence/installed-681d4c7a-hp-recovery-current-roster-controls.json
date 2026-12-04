@@ -1,0 +1,304 @@
+{
+  "release": {
+    "hp_regen_typedef_exists": true,
+    "hp_regen_player_timer_or_effect_consumer": false,
+    "life_write_owner": "LifeStore.save_health, CAS revision",
+    "source_ordinary_healing": "StarterCampaign.commit_received_healing",
+    "separate_round_restoration": "ArenaWorld.restore_round_health"
+  },
+  "active_node_and_equipment_inputs": "installed-1c0961b6-top-gear-stances-and-nodes.json",
+  "source_archive_member_hashes": {
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "life_store.py": "646cdad04bf00425f36deda605145f1d54e5f876b82ef7332c4ef91602ee7680",
+    "arena_world.py": "32298d45cf1d5edaa095419bb7acc705fac8c7f053ae2b030d58cb342d0f98b5",
+    "bless_protocol/world_entry_fields.json": "cd7fd31a01e9703c6a12b20b6311a58649b8b1f3e33679fadac3137065184f84"
+  },
+  "scope": "Candidate 1 Hz peace recovery measured at Steam. Exact coefficient and applying the formula to other classes are bounded separately. Entry HP are pre-install backup projections. No runtime ticks were exercised.",
+  "candidate_coefficient_floor_interval": [
+    "1/100",
+    "78/7750"
+  ],
+  "candidate_upper_endpoint_excluded": true,
+  "wire_id": 56,
+  "candidate_gates": {
+    "world": "alive, missing HP, in the current session, peace eligibility; recompute latest max and bound grant to missing HP.",
+    "arena": "exclude fighting independently of the character in_combat flag. Source exact activation timing outside fighting remains unresolved.",
+    "healing": "Keep separate from heal_amplification and receive_heal_amplification; original interaction with AllHeal immunity still open.",
+    "transfer": "Suspend when ineligible and only credit valid intervals, do not replay blocked ticks after world/phase change."
+  },
+  "paladin_shield_control": {
+    "ordinary_recovery_candidate": 161,
+    "fighting_candidate": 0,
+    "direct_cast_heal_remains_separate": true,
+    "hypothetical_if_self_applied_as_cast_with_outgoing_heal_modifier": 322,
+    "threshold_shield_connected_in_snapshot": false
+  },
+  "rows": [
+    {
+      "hero": "Hierionguard",
+      "stance": 140004,
+      "saved_active": true,
+      "current_formula_max_hp": 18486,
+      "candidate_unmodified_tick": 184,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        184,
+        186
+      ],
+      "food_plus400_if_floor_after_modifier": 924,
+      "food_plus400_if_base_floor_first": 920,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 739,
+      "no_queued_ticks_on_exit_candidate": true,
+      "preinstall_saved_hp_raw": [
+        8753,
+        14662
+      ],
+      "expected_deficit_after_world_entry_without_play": 5909,
+      "isolated_ticks_from_that_deficit_at_1hz_after_eligibility": 33,
+      "last_tick_from_that_deficit_ignoring_all_other_sources": 21
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140001,
+      "saved_active": false,
+      "current_formula_max_hp": 16879,
+      "candidate_unmodified_tick": 168,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        168,
+        169
+      ],
+      "food_plus400_if_floor_after_modifier": 843,
+      "food_plus400_if_base_floor_first": 840,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 675,
+      "no_queued_ticks_on_exit_candidate": true
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140002,
+      "saved_active": false,
+      "current_formula_max_hp": 16879,
+      "candidate_unmodified_tick": 168,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        168,
+        169
+      ],
+      "food_plus400_if_floor_after_modifier": 843,
+      "food_plus400_if_base_floor_first": 840,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 675,
+      "no_queued_ticks_on_exit_candidate": true
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200020,
+      "saved_active": true,
+      "current_formula_max_hp": 12674,
+      "candidate_unmodified_tick": 126,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        126,
+        127
+      ],
+      "food_plus400_if_floor_after_modifier": 633,
+      "food_plus400_if_base_floor_first": 630,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 506,
+      "no_queued_ticks_on_exit_candidate": true,
+      "preinstall_saved_hp_raw": [
+        4950,
+        4950
+      ],
+      "expected_deficit_after_world_entry_without_play": 0,
+      "isolated_ticks_from_that_deficit_at_1hz_after_eligibility": 0,
+      "last_tick_from_that_deficit_ignoring_all_other_sources": null
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200010,
+      "saved_active": false,
+      "current_formula_max_hp": 12674,
+      "candidate_unmodified_tick": 126,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        126,
+        127
+      ],
+      "food_plus400_if_floor_after_modifier": 633,
+      "food_plus400_if_base_floor_first": 630,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 506,
+      "no_queued_ticks_on_exit_candidate": true
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700010,
+      "saved_active": true,
+      "current_formula_max_hp": 16125,
+      "candidate_unmodified_tick": 161,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        161,
+        162
+      ],
+      "food_plus400_if_floor_after_modifier": 806,
+      "food_plus400_if_base_floor_first": 805,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 645,
+      "no_queued_ticks_on_exit_candidate": true,
+      "preinstall_saved_hp_raw": [
+        16125,
+        16125
+      ],
+      "expected_deficit_after_world_entry_without_play": 0,
+      "isolated_ticks_from_that_deficit_at_1hz_after_eligibility": 0,
+      "last_tick_from_that_deficit_ignoring_all_other_sources": null
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700020,
+      "saved_active": false,
+      "current_formula_max_hp": 16125,
+      "candidate_unmodified_tick": 161,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        161,
+        162
+      ],
+      "food_plus400_if_floor_after_modifier": 806,
+      "food_plus400_if_base_floor_first": 805,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 645,
+      "no_queued_ticks_on_exit_candidate": true
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400010,
+      "saved_active": true,
+      "current_formula_max_hp": 10787,
+      "candidate_unmodified_tick": 107,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        107,
+        108
+      ],
+      "food_plus400_if_floor_after_modifier": 539,
+      "food_plus400_if_base_floor_first": 535,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 431,
+      "no_queued_ticks_on_exit_candidate": true,
+      "preinstall_saved_hp_raw": [
+        10787,
+        10787
+      ],
+      "expected_deficit_after_world_entry_without_play": 0,
+      "isolated_ticks_from_that_deficit_at_1hz_after_eligibility": 0,
+      "last_tick_from_that_deficit_ignoring_all_other_sources": null
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "saved_active": false,
+      "current_formula_max_hp": 10787,
+      "candidate_unmodified_tick": 107,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        107,
+        108
+      ],
+      "food_plus400_if_floor_after_modifier": 539,
+      "food_plus400_if_base_floor_first": 535,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 431,
+      "no_queued_ticks_on_exit_candidate": true
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 502,
+      "saved_active": true,
+      "current_formula_max_hp": 11063,
+      "candidate_unmodified_tick": 110,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        110,
+        111
+      ],
+      "food_plus400_if_floor_after_modifier": 553,
+      "food_plus400_if_base_floor_first": 550,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 442,
+      "no_queued_ticks_on_exit_candidate": true,
+      "preinstall_saved_hp_raw": [
+        1764,
+        5000
+      ],
+      "expected_deficit_after_world_entry_without_play": 3236,
+      "isolated_ticks_from_that_deficit_at_1hz_after_eligibility": 30,
+      "last_tick_from_that_deficit_ignoring_all_other_sources": 46
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 501,
+      "saved_active": false,
+      "current_formula_max_hp": 11063,
+      "candidate_unmodified_tick": 110,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        110,
+        111
+      ],
+      "food_plus400_if_floor_after_modifier": 553,
+      "food_plus400_if_base_floor_first": 550,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 442,
+      "no_queued_ticks_on_exit_candidate": true
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 504,
+      "saved_active": false,
+      "current_formula_max_hp": 11063,
+      "candidate_unmodified_tick": 110,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        110,
+        111
+      ],
+      "food_plus400_if_floor_after_modifier": 553,
+      "food_plus400_if_base_floor_first": 550,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 442,
+      "no_queued_ticks_on_exit_candidate": true
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300020,
+      "saved_active": true,
+      "current_formula_max_hp": 11725,
+      "candidate_unmodified_tick": 117,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        117,
+        118
+      ],
+      "food_plus400_if_floor_after_modifier": 586,
+      "food_plus400_if_base_floor_first": 585,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 469,
+      "no_queued_ticks_on_exit_candidate": true,
+      "preinstall_saved_hp_raw": [
+        4250,
+        4250
+      ],
+      "expected_deficit_after_world_entry_without_play": 0,
+      "isolated_ticks_from_that_deficit_at_1hz_after_eligibility": 0,
+      "last_tick_from_that_deficit_ignoring_all_other_sources": null
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300010,
+      "saved_active": false,
+      "current_formula_max_hp": 11725,
+      "candidate_unmodified_tick": 117,
+      "compatible_linear_floor_tick_range_at_historical_upper_bound": [
+        117,
+        118
+      ],
+      "food_plus400_if_floor_after_modifier": 586,
+      "food_plus400_if_base_floor_first": 585,
+      "fighting_arena_hp_tick_candidate": 0,
+      "naive_add_food400_and_prohibit_minus100": 469,
+      "no_queued_ticks_on_exit_candidate": true
+    }
+  ]
+}

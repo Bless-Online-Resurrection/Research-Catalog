@@ -1,0 +1,1088 @@
+{
+  "source_build": 3910747,
+  "installed_reference": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "scope": "Conditional miss calculation for an admitted direct hit before dodge, block or parry;",
+  "direct_chance_candidate": "1-(1-level_gap_miss)*clamp((1+flat_hit_modifiers)*(1+percent_modifiers/100),0,1)",
+  "level_gap_is_target_minus_attacker_in_project": true,
+  "installed_direct_hit_has_no_new_accuracy_roll_when_level_chance_zero": true,
+  "levels": [
+    1,
+    5,
+    10,
+    12
+  ],
+  "miss_fractions_by_attacker_target": {
+    "1": {
+      "1": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "5": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "10": {
+        "neutral": 0.1,
+        "first_locate_iii_physical": 0.46,
+        "fourth_locate_iii_physical": 0.64,
+        "last_locate_iii_physical": 0.73
+      },
+      "12": {
+        "neutral": 0.25,
+        "first_locate_iii_physical": 0.55,
+        "fourth_locate_iii_physical": 0.7,
+        "last_locate_iii_physical": 0.775
+      }
+    },
+    "5": {
+      "1": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "5": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "10": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "12": {
+        "neutral": 0.1,
+        "first_locate_iii_physical": 0.46,
+        "fourth_locate_iii_physical": 0.64,
+        "last_locate_iii_physical": 0.73
+      }
+    },
+    "10": {
+      "1": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "5": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "10": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "12": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      }
+    },
+    "12": {
+      "1": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "5": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "10": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      },
+      "12": {
+        "neutral": 0.0,
+        "first_locate_iii_physical": 0.4,
+        "fourth_locate_iii_physical": 0.6,
+        "last_locate_iii_physical": 0.7
+      }
+    }
+  },
+  "locate": {
+    "acquire_pc_level": 3,
+    "base_installed": {
+      "skill": 440210,
+      "status": 4040230,
+      "amount": 5,
+      "field": "receive_deal_amplification",
+      "duration_sec": 5
+    },
+    "legacy_same_english_name": {
+      "status": 4321030,
+      "field": "hit_chance",
+      "percent_dec": 20,
+      "duration_sec": 10,
+      "source_links": "13 PC skill restrictions apply_abnormal_not_activate; this reference is not proof of a source applying the status"
+    },
+    "ranked_iii": {
+      "skill": 440240,
+      "nodes": [
+        440240,
+        440241,
+        440242,
+        440243,
+        440244
+      ],
+      "statuses": [
+        4040240,
+        4040241,
+        4040241,
+        4040243,
+        4040244
+      ],
+      "rank_three_status_is_inference": true,
+      "cumulative_gems": [
+        237,
+        564,
+        1029,
+        1680,
+        2610
+      ],
+      "last_two_pc_level_requirements": [
+        45,
+        50
+      ],
+      "last_sp_requirement": 40
+    }
+  },
+  "bobby_offline_16_01": {
+    "level": 50,
+    "sp_level": 20,
+    "nonstance_gems_available": 10000,
+    "selected_deck": 0,
+    "saved_tactic_ids": [
+      400050,
+      -1
+    ],
+    "selected_node_ids": [],
+    "entries_of_interest": [
+      4401200,
+      4401400
+    ]
+  },
+  "bobby_later_tester_observation": {
+    "test_thread": "01a1f057-aafe-7e93-bba8-ff3f7daad8c4",
+    "test_turn": "01a1f98f-68ba-71e1-82c4-a5c21b5af856",
+    "restored_tactics": [
+      400010,
+      400020
+    ]
+  },
+  "accepted_outcome_routes": [
+    {
+      "channel": "Arena direct",
+      "line": "server/arena_impacts.py:277",
+      "attacker_status_owner": "caster.statuses"
+    },
+    {
+      "channel": "NPC to player",
+      "line": "server/starter_campaign.py:1749",
+      "attacker_status_owner": "target_status_owner(npc sid)"
+    },
+    {
+      "channel": "Player to NPC direct",
+      "line": "server/starter_campaign.py:8547",
+      "attacker_status_owner": "casting session"
+    },
+    {
+      "channel": "Static Charge hostile PvP",
+      "line": "server/arena_impacts.py:698",
+      "roll_exists_for_level_gap": true,
+      "special_effect_only": true
+    },
+    {
+      "channel": "Static Charge hostile PvE",
+      "line": "server/starter_campaign.py:5533",
+      "roll_exists_for_level_gap": true,
+      "special_effect_only": true
+    },
+    {
+      "channel": "Static Charge friendly",
+      "line": "server/arena_impacts.py:691",
+      "roll_exists_for_level_gap": false,
+      "special_effect_only": true
+    }
+  ],
+  "rapid_fire": {
+    "skill_cids": [
+      403070,
+      404180,
+      405150
+    ],
+    "pull_request": 1754,
+    "state": "open",
+    "installed_925ee55e_uses_single_applyMoment": true,
+    "planned_launch_count": 11,
+    "first_s": 0.4,
+    "last_s": 2.4,
+    "frequency_s": 0.2,
+    "uses_per_impact_handler_in_PR": true
+  },
+  "installed_1c0961b6_and_steam_source_coverage": {
+    "installed_release": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+    "snapshot_sha256": "8120afe33e297c28568c214233fdb0998869a81cae2aaf62cddfbf5903c4720b",
+    "snapshot_path": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-1c0961b6/database-backups-final/bless.sqlite3",
+    "showcase": [
+      {
+        "name": "Hierionguard",
+        "level": 50,
+        "active_build": 0,
+        "equipped_item_stat_records": 9,
+        "equipped_accuracy_rows": [],
+        "selected_hit_nodes": [],
+        "enter_hit_rating": 0,
+        "enter_hit_chance": 0,
+        "enter_spell_hit_chance": 0,
+        "same_level_miss_due_to_accuracy_without_other_effects": 0,
+        "hit_tooltip_channels": [
+          "physical"
+        ]
+      },
+      {
+        "name": "Rrr",
+        "level": 50,
+        "active_build": 0,
+        "equipped_item_stat_records": 4,
+        "equipped_accuracy_rows": [],
+        "selected_hit_nodes": [],
+        "enter_hit_rating": 0,
+        "enter_hit_chance": 0,
+        "enter_spell_hit_chance": 0,
+        "same_level_miss_due_to_accuracy_without_other_effects": 0,
+        "hit_tooltip_channels": [
+          "physical"
+        ]
+      },
+      {
+        "name": "Bobby",
+        "level": 50,
+        "active_build": 0,
+        "equipped_item_stat_records": 4,
+        "equipped_accuracy_rows": [],
+        "selected_hit_nodes": [],
+        "enter_hit_rating": 0,
+        "enter_hit_chance": 0,
+        "enter_spell_hit_chance": 0,
+        "same_level_miss_due_to_accuracy_without_other_effects": 0,
+        "hit_tooltip_channels": [
+          "physical"
+        ]
+      },
+      {
+        "name": "Paladin",
+        "level": 50,
+        "active_build": 0,
+        "equipped_item_stat_records": 9,
+        "equipped_accuracy_rows": [],
+        "selected_hit_nodes": [],
+        "enter_hit_rating": 0,
+        "enter_hit_chance": 0,
+        "enter_spell_hit_chance": 0,
+        "same_level_miss_due_to_accuracy_without_other_effects": 0,
+        "hit_tooltip_channels": [
+          "physical",
+          "magical"
+        ]
+      },
+      {
+        "name": "MagePedik",
+        "level": 50,
+        "active_build": 0,
+        "equipped_item_stat_records": 4,
+        "equipped_accuracy_rows": [],
+        "selected_hit_nodes": [],
+        "enter_hit_rating": 0,
+        "enter_hit_chance": 0,
+        "enter_spell_hit_chance": 0,
+        "same_level_miss_due_to_accuracy_without_other_effects": 0,
+        "hit_tooltip_channels": [
+          "magical"
+        ]
+      },
+      {
+        "name": "atsasin",
+        "level": 50,
+        "active_build": 0,
+        "equipped_item_stat_records": 5,
+        "equipped_accuracy_rows": [],
+        "selected_hit_nodes": [],
+        "enter_hit_rating": 0,
+        "enter_hit_chance": 0,
+        "enter_spell_hit_chance": 0,
+        "same_level_miss_due_to_accuracy_without_other_effects": 0,
+        "hit_tooltip_channels": [
+          "physical"
+        ]
+      }
+    ],
+    "fields": {
+      "hit_rating": 29,
+      "hit_chance": 39,
+      "spell_hit_chance": 40
+    },
+    "runtime": {
+      "level_gap_miss_only": true,
+      "standalone_hit_chance_fields_registered_in_combat_calculation": false,
+      "physical_and_magical_tooltips": "PCParam.ENG:184-190",
+      "actual_probability_with_defenses": "separate, not computed here"
+    },
+    "original_rating_sources": {
+      "runes": [
+        {
+          "rune_cid": 1601,
+          "item_cid": 9950180,
+          "socket": "wolf_socket_01",
+          "rating": 35
+        },
+        {
+          "rune_cid": 1701,
+          "item_cid": 9950192,
+          "socket": "wolf_socket_01",
+          "rating": 62
+        },
+        {
+          "rune_cid": 1801,
+          "item_cid": 9950204,
+          "socket": "wolf_socket_01",
+          "rating": 91
+        },
+        {
+          "rune_cid": 2501,
+          "item_cid": 9950288,
+          "socket": "owl_socket_01",
+          "rating": 35
+        },
+        {
+          "rune_cid": 2601,
+          "item_cid": 9950300,
+          "socket": "owl_socket_01",
+          "rating": 62
+        },
+        {
+          "rune_cid": 2701,
+          "item_cid": 9950312,
+          "socket": "owl_socket_01",
+          "rating": 91
+        }
+      ],
+      "status_rating_rows": [
+        {
+          "cid": 710000,
+          "name": "item_Lgnd_opt_sword_1h",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 6.0
+        },
+        {
+          "cid": 710001,
+          "name": "item_Lgnd_opt_mace_1h",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 6.0
+        },
+        {
+          "cid": 710002,
+          "name": "item_Lgnd_opt_dagger",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 6.0
+        },
+        {
+          "cid": 710003,
+          "name": "item_Lgnd_opt_axe_2h",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 4.0
+        },
+        {
+          "cid": 710004,
+          "name": "item_Lgnd_opt_staff",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 4.0
+        },
+        {
+          "cid": 710005,
+          "name": "item_Lgnd_opt_bow",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 4.0
+        },
+        {
+          "cid": 710064,
+          "name": "item_Lgnd_opt_ring_balance",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 3.0
+        },
+        {
+          "cid": 710066,
+          "name": "item_Lgnd_opt_ring_critical",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 3.0
+        },
+        {
+          "cid": 710068,
+          "name": "item_Lgnd_opt_ring_quickness",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 3.0
+        },
+        {
+          "cid": 710069,
+          "name": "item_Lgnd_opt_sword_1h_RUS",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 6.0
+        },
+        {
+          "cid": 710070,
+          "name": "item_Lgnd_opt_mace_1h_RUS",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 6.0
+        },
+        {
+          "cid": 710071,
+          "name": "item_Lgnd_opt_dagger_RUS",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 6.0
+        },
+        {
+          "cid": 710072,
+          "name": "item_Lgnd_opt_axe_2h_RUS",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 4.0
+        },
+        {
+          "cid": 710073,
+          "name": "item_Lgnd_opt_staff_RUS",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 4.0
+        },
+        {
+          "cid": 710074,
+          "name": "item_Lgnd_opt_bow_RUS",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 4.0
+        },
+        {
+          "cid": 710118,
+          "name": "item_HitRating_opt_sword_1h",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 3.0
+        },
+        {
+          "cid": 710119,
+          "name": "item_HitRating_opt_mace_1h",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 6.0
+        },
+        {
+          "cid": 710120,
+          "name": "item_HitRating_opt_dagger",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 5.0
+        },
+        {
+          "cid": 710121,
+          "name": "item_HitRating_opt_axe_2h",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 9.0
+        },
+        {
+          "cid": 710122,
+          "name": "item_HitRating_opt_staff",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 9.0
+        },
+        {
+          "cid": 710123,
+          "name": "item_HitRating_opt_bow",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 16.0
+        },
+        {
+          "cid": 710124,
+          "name": "item_HitRating_opt_shield",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 3.0
+        },
+        {
+          "cid": 7500350,
+          "name": "item_Set_opt_AccessoryLv45_04_005",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 91.0
+        },
+        {
+          "cid": 7600860,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_001",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 10.0
+        },
+        {
+          "cid": 7600861,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_002",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 20.0
+        },
+        {
+          "cid": 7600862,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_003",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 30.0
+        },
+        {
+          "cid": 7600863,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_004",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 40.0
+        },
+        {
+          "cid": 7600864,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_005",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 60.0
+        },
+        {
+          "cid": 7600865,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_006",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 80.0
+        },
+        {
+          "cid": 7600866,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_007",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 100.0
+        },
+        {
+          "cid": 7600867,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_008",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 130.0
+        },
+        {
+          "cid": 7600868,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_009",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 160.0
+        },
+        {
+          "cid": 7600869,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_010",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 200.0
+        },
+        {
+          "cid": 7600870,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_011",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 240.0
+        },
+        {
+          "cid": 7600871,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_012",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 280.0
+        },
+        {
+          "cid": 7600872,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_013",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 320.0
+        },
+        {
+          "cid": 7600873,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_014",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 380.0
+        },
+        {
+          "cid": 7600874,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_015",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 440.0
+        },
+        {
+          "cid": 7600875,
+          "name": "item_opt_ACC_Bracelet_uncommon_H_20_016",
+          "duration_s": 0.0,
+          "operation": "inc",
+          "value": 500.0
+        }
+      ],
+      "direct_physical_rows": [
+        {
+          "cid": 4321030,
+          "name": "Ra_unable_Hiding",
+          "duration_s": 10.0,
+          "operation": "percent_dec",
+          "value": 20.0
+        },
+        {
+          "cid": 4040240,
+          "name": "NonStance_C_HidingAlert_Reinforce_Bottom_01",
+          "duration_s": 3.0,
+          "operation": "percent_dec",
+          "value": 40.0
+        },
+        {
+          "cid": 4040241,
+          "name": "NonStance_C_HidingAlert_Reinforce_Bottom_02",
+          "duration_s": 3.0,
+          "operation": "percent_dec",
+          "value": 50.0
+        },
+        {
+          "cid": 4040243,
+          "name": "NonStance_C_HidingAlert_Reinforce_Bottom_04",
+          "duration_s": 3.0,
+          "operation": "percent_dec",
+          "value": 60.0
+        },
+        {
+          "cid": 4040244,
+          "name": "NonStance_C_HidingAlert_Reinforce_Bottom_05",
+          "duration_s": 3.0,
+          "operation": "percent_dec",
+          "value": 70.0
+        },
+        {
+          "cid": 9301013,
+          "name": "Penalty_MeleeRange#1",
+          "duration_s": 300.0,
+          "operation": "percent_dec",
+          "value": 50.0
+        },
+        {
+          "cid": 999115,
+          "name": "DG_playtime_buff_guiscard",
+          "duration_s": 900.0,
+          "operation": "inc",
+          "value": 0.1
+        },
+        {
+          "cid": 999116,
+          "name": "DG_playtime_buff_sleeping",
+          "duration_s": 900.0,
+          "operation": "inc",
+          "value": 0.1
+        },
+        {
+          "cid": 999117,
+          "name": "DG_playtime_buff_deadmine",
+          "duration_s": 900.0,
+          "operation": "inc",
+          "value": 0.1
+        },
+        {
+          "cid": 999118,
+          "name": "DG_playtime_buff_kobold",
+          "duration_s": 900.0,
+          "operation": "inc",
+          "value": 0.1
+        },
+        {
+          "cid": 321393,
+          "name": "Assassin_stance_node_hit_chance_common_01",
+          "duration_s": 5.0,
+          "operation": "percent_inc",
+          "value": 5.0
+        },
+        {
+          "cid": 321394,
+          "name": "Assassin_stance_node_hit_chance_common_02",
+          "duration_s": 5.0,
+          "operation": "percent_inc",
+          "value": 10.0
+        },
+        {
+          "cid": 321395,
+          "name": "Assassin_stance_node_hit_chance_common_03",
+          "duration_s": 5.0,
+          "operation": "percent_inc",
+          "value": 15.0
+        },
+        {
+          "cid": 321396,
+          "name": "Assassin_stance_node_hit_chance_common_04",
+          "duration_s": 5.0,
+          "operation": "percent_inc",
+          "value": 20.0
+        },
+        {
+          "cid": 321397,
+          "name": "Assassin_stance_node_hit_chance_common_05",
+          "duration_s": 5.0,
+          "operation": "percent_inc",
+          "value": 25.0
+        },
+        {
+          "cid": 991015,
+          "name": "dungeon_reward_specialpotion_9",
+          "duration_s": 7.0,
+          "operation": "percent_dec",
+          "value": 30.0
+        }
+      ],
+      "direct_magical_rows": [
+        {
+          "cid": 9301014,
+          "name": "Penalty_Spell#1",
+          "duration_s": 300.0,
+          "operation": "percent_dec",
+          "value": 50.0
+        },
+        {
+          "cid": 999115,
+          "name": "DG_playtime_buff_guiscard",
+          "duration_s": 900.0,
+          "operation": "inc",
+          "value": 0.1
+        },
+        {
+          "cid": 999116,
+          "name": "DG_playtime_buff_sleeping",
+          "duration_s": 900.0,
+          "operation": "inc",
+          "value": 0.1
+        },
+        {
+          "cid": 999117,
+          "name": "DG_playtime_buff_deadmine",
+          "duration_s": 900.0,
+          "operation": "inc",
+          "value": 0.1
+        },
+        {
+          "cid": 999118,
+          "name": "DG_playtime_buff_kobold",
+          "duration_s": 900.0,
+          "operation": "inc",
+          "value": 0.1
+        },
+        {
+          "cid": 991015,
+          "name": "dungeon_reward_specialpotion_9",
+          "duration_s": 7.0,
+          "operation": "percent_dec",
+          "value": 30.0
+        }
+      ],
+      "random_dungeon_slot_ratings": [
+        {
+          "cid": 41,
+          "level": 45,
+          "per_slot": [
+            {
+              "class": "berserker",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "berserker",
+              "slot": "glove",
+              "rating": 35
+            },
+            {
+              "class": "assassin",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "assassin",
+              "slot": "glove",
+              "rating": 35
+            },
+            {
+              "class": "ranger",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "ranger",
+              "slot": "glove",
+              "rating": 35
+            },
+            {
+              "class": "mage",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "mage",
+              "slot": "glove",
+              "rating": 35
+            }
+          ]
+        },
+        {
+          "cid": 51,
+          "level": 45,
+          "per_slot": [
+            {
+              "class": "berserker",
+              "slot": "shoulder",
+              "rating": 62
+            },
+            {
+              "class": "berserker",
+              "slot": "glove",
+              "rating": 62
+            },
+            {
+              "class": "assassin",
+              "slot": "shoulder",
+              "rating": 62
+            },
+            {
+              "class": "assassin",
+              "slot": "glove",
+              "rating": 62
+            },
+            {
+              "class": "ranger",
+              "slot": "shoulder",
+              "rating": 62
+            },
+            {
+              "class": "ranger",
+              "slot": "glove",
+              "rating": 62
+            },
+            {
+              "class": "mage",
+              "slot": "shoulder",
+              "rating": 62
+            },
+            {
+              "class": "mage",
+              "slot": "glove",
+              "rating": 62
+            }
+          ]
+        },
+        {
+          "cid": 61,
+          "level": 45,
+          "per_slot": [
+            {
+              "class": "berserker",
+              "slot": "shoulder",
+              "rating": 62
+            },
+            {
+              "class": "berserker",
+              "slot": "glove",
+              "rating": 62
+            },
+            {
+              "class": "assassin",
+              "slot": "shoulder",
+              "rating": 62
+            },
+            {
+              "class": "assassin",
+              "slot": "glove",
+              "rating": 62
+            },
+            {
+              "class": "ranger",
+              "slot": "shoulder",
+              "rating": 62
+            },
+            {
+              "class": "ranger",
+              "slot": "glove",
+              "rating": 62
+            },
+            {
+              "class": "mage",
+              "slot": "shoulder",
+              "rating": 62
+            },
+            {
+              "class": "mage",
+              "slot": "glove",
+              "rating": 62
+            }
+          ]
+        },
+        {
+          "cid": 71,
+          "level": 45,
+          "per_slot": [
+            {
+              "class": "berserker",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "berserker",
+              "slot": "glove",
+              "rating": 35
+            },
+            {
+              "class": "assassin",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "assassin",
+              "slot": "glove",
+              "rating": 35
+            },
+            {
+              "class": "ranger",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "ranger",
+              "slot": "glove",
+              "rating": 35
+            },
+            {
+              "class": "mage",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "mage",
+              "slot": "glove",
+              "rating": 35
+            }
+          ]
+        },
+        {
+          "cid": 81,
+          "level": 45,
+          "per_slot": [
+            {
+              "class": "berserker",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "berserker",
+              "slot": "glove",
+              "rating": 35
+            },
+            {
+              "class": "assassin",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "assassin",
+              "slot": "glove",
+              "rating": 35
+            },
+            {
+              "class": "ranger",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "ranger",
+              "slot": "glove",
+              "rating": 35
+            },
+            {
+              "class": "mage",
+              "slot": "shoulder",
+              "rating": 35
+            },
+            {
+              "class": "mage",
+              "slot": "glove",
+              "rating": 35
+            }
+          ]
+        }
+      ]
+    },
+    "curve": {
+      "physical_anchors_historical": [
+        [
+          10,
+          96.99
+        ],
+        [
+          134,
+          100.0
+        ],
+        [
+          196,
+          100.0
+        ]
+      ],
+      "all_three_reference_level": 45,
+      "r72_physical_undetermined": true,
+      "r0_and_magic_channel_undetermined": true,
+      "no_mapped_v3_curve": true
+    },
+    "static_controls": {
+      "fighter_with_both_hit_nodes": {
+        "equipped_rating_increment": 0,
+        "node_rating_increment": 30,
+        "expected_published_rating_increment": 30,
+        "chance_increment": "requires independent curve"
+      },
+      "two_rare_compatible_runes_and_both_nodes": {
+        "gear_rating_increment": 124,
+        "node_rating_increment": 30,
+        "expected_total_rating_increment": 154,
+        "chance_increment": "requires independent curve"
+      }
+    }
+  }
+}

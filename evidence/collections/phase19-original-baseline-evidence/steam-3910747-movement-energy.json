@@ -1,0 +1,1868 @@
+{
+  "steam_build": 3910747,
+  "release_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "donor_server_cl": 63683,
+  "authority": {
+    "backup_sha256": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98",
+    "source_zip_sha256": "f73d7ede920a5c9c22f81b58f9dfd2a53f2f2c979dbcc88cae053510c1d2f288",
+    "xml_sha256": {
+      "PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+      "VoluntaryActionInfo.xml": "3cd754158601a3d1b59fb98fb11c4340fe68103d2c77509e2c2e577592f3247a",
+      "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    "v3_neutral_profile_sha256": "35f047a880b63b85b47f4a948bd0c647045a75085bb2fb24a4dae720d88b9d96"
+  },
+  "steam_active_defense_costs": {
+    "guardian": {
+      "hero": "Hierionguard",
+      "cid": 7,
+      "code": "Voluntary_Guardian_test1",
+      "action_type": "hold",
+      "action_term_s": 0.0,
+      "initial_energy": 30,
+      "periodic_energy_each_charge": 10
+    },
+    "berserker": {
+      "hero": "Rrr",
+      "cid": 2,
+      "code": "Voluntary_Berserker_instant",
+      "action_type": "instant",
+      "action_term_s": 0.68,
+      "initial_energy": 20,
+      "periodic_energy_each_charge": 0
+    },
+    "assassin": {
+      "hero": "atsasin",
+      "cid": 13,
+      "code": "VA_assassin",
+      "action_type": "instant",
+      "action_term_s": 0.6,
+      "initial_energy": 25,
+      "periodic_energy_each_charge": 0
+    },
+    "ranger": {
+      "hero": "Bobby",
+      "cid": 5,
+      "code": "Voluntary_Ranger_instant",
+      "action_type": "instant",
+      "action_term_s": 0.9,
+      "initial_energy": 30,
+      "periodic_energy_each_charge": 0
+    },
+    "mage": {
+      "hero": "MagePedik",
+      "cid": 14,
+      "code": "VA_Mage",
+      "action_type": "instant",
+      "action_term_s": 0.5,
+      "initial_energy": 35,
+      "periodic_energy_each_charge": 0
+    },
+    "paladin": {
+      "hero": "Paladin",
+      "cid": 6,
+      "code": "Voluntary_Paladin_Hold",
+      "action_type": "hold",
+      "action_term_s": 0.0,
+      "initial_energy": 30,
+      "periodic_energy_each_charge": 10
+    }
+  },
+  "movement_and_class_fields": {
+    "movement_initial": [
+      "PawnParamData.Energy",
+      "PawnParamData.MaxEnergy"
+    ],
+    "movement_wire": {
+      "energy": 67,
+      "max_energy": 68,
+      "sprint_cost": 69,
+      "energy_regen": 70
+    },
+    "assassin_class_ui": "SkillResources.0.Count/MaxCount",
+    "installed_assassin_flair": {
+      "container": 14,
+      "element": 17,
+      "value": "same self.energy"
+    }
+  },
+  "installed_energy_in_16_01_backup": {
+    "atsasin": {
+      "class": "assassin",
+      "level": 50,
+      "saved_energy": 100,
+      "equipped_count": 5,
+      "direct_fields": []
+    },
+    "Hierionguard": {
+      "class": "guardian",
+      "level": 50,
+      "saved_energy": 100,
+      "equipped_count": 9,
+      "direct_fields": []
+    },
+    "Bobby": {
+      "class": "ranger",
+      "level": 50,
+      "saved_energy": 100,
+      "equipped_count": 4,
+      "direct_fields": []
+    },
+    "MagePedik": {
+      "class": "mage",
+      "level": 50,
+      "saved_energy": 100,
+      "equipped_count": 4,
+      "direct_fields": []
+    },
+    "Rrr": {
+      "class": "berserker",
+      "level": 50,
+      "saved_energy": 100,
+      "equipped_count": 4,
+      "direct_fields": []
+    },
+    "Paladin": {
+      "class": "paladin",
+      "level": 50,
+      "saved_energy": 100,
+      "equipped_count": 8,
+      "direct_fields": []
+    }
+  },
+  "raw_item_count": 34,
+  "steam_direct_abnormal_modifiers": [
+    {
+      "status_cid": 320040,
+      "status_code": "Assassin_Activeskill_06",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 320041,
+      "status_code": "Assassin_Activeskill_06_1",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 640014,
+      "status_code": "Food_effect_Special_14",
+      "duration_s": "14400",
+      "parameter": "max_energy",
+      "operation": "percent_inc",
+      "raw_value": "40"
+    },
+    {
+      "status_cid": 640015,
+      "status_code": "Food_effect_Special_15",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "percent_inc",
+      "raw_value": "40"
+    },
+    {
+      "status_cid": 640016,
+      "status_code": "Food_effect_Special_16",
+      "duration_s": "300",
+      "parameter": "max_energy",
+      "operation": "percent_inc",
+      "raw_value": "40"
+    },
+    {
+      "status_cid": 640020,
+      "status_code": "Food_effect_CTshop_food_runner",
+      "duration_s": "3600",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 640212,
+      "status_code": "Mob_Kill_Buff_PC",
+      "duration_s": "180",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 640212,
+      "status_code": "Mob_Kill_Buff_PC",
+      "duration_s": "180",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "85"
+    },
+    {
+      "status_cid": 640026,
+      "status_code": "food_effect_eggmuffin_mint",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 640029,
+      "status_code": "food_effect_pancake_mint",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640035,
+      "status_code": "food_effect_cheesesalad_mint",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 640041,
+      "status_code": "food_effect_steak_mint",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "8.5"
+    },
+    {
+      "status_cid": 640044,
+      "status_code": "food_effect_chocolatecake_mint",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "12.7"
+    },
+    {
+      "status_cid": 640053,
+      "status_code": "food_effect_sherbet_mint",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "14.5"
+    },
+    {
+      "status_cid": 640056,
+      "status_code": "food_effect_fruitspudding_mint",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "15.8"
+    },
+    {
+      "status_cid": 640062,
+      "status_code": "food_effect_eggmuffin_mint_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "35.9"
+    },
+    {
+      "status_cid": 640065,
+      "status_code": "food_effect_pancake_mint_lv2",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "22.8"
+    },
+    {
+      "status_cid": 640071,
+      "status_code": "food_effect_cheesesalad_mint_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "35.9"
+    },
+    {
+      "status_cid": 640074,
+      "status_code": "food_effect_meatloaf_mint_lv2",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "7.8"
+    },
+    {
+      "status_cid": 640077,
+      "status_code": "food_effect_steak_mint_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "52.1"
+    },
+    {
+      "status_cid": 640080,
+      "status_code": "food_effect_chocolatecake_mint_lv2",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "26.8"
+    },
+    {
+      "status_cid": 640089,
+      "status_code": "food_effect_sherbet_mint_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "72.4"
+    },
+    {
+      "status_cid": 640092,
+      "status_code": "food_effect_fruitspudding_mint_lv2",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "30.9"
+    },
+    {
+      "status_cid": 640098,
+      "status_code": "food_effect_eggmuffin_mint_lv3",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "52.1"
+    },
+    {
+      "status_cid": 640101,
+      "status_code": "food_effect_pancake_mint_lv3",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "26.8"
+    },
+    {
+      "status_cid": 640107,
+      "status_code": "food_effect_cheesesalad_mint_lv3",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "52.1"
+    },
+    {
+      "status_cid": 640110,
+      "status_code": "food_effect_meatloaf_mint_lv3",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640113,
+      "status_code": "food_effect_steak_mint_lv3",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "72.4"
+    },
+    {
+      "status_cid": 640116,
+      "status_code": "food_effect_chocolatecake_mint_lv3",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "30.9"
+    },
+    {
+      "status_cid": 640125,
+      "status_code": "food_effect_sherbet_mint_lv3",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "97.2"
+    },
+    {
+      "status_cid": 640128,
+      "status_code": "food_effect_fruitspudding_mint_lv3",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "35.3"
+    },
+    {
+      "status_cid": 640150,
+      "status_code": "food_effect_roastedturtle_mint_common",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "7.8"
+    },
+    {
+      "status_cid": 640151,
+      "status_code": "food_effect_mushroomstew_mint_uncommon",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "35.9"
+    },
+    {
+      "status_cid": 640151,
+      "status_code": "food_effect_mushroomstew_mint_uncommon",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "7.8"
+    },
+    {
+      "status_cid": 640152,
+      "status_code": "food_effect_roastedturtle_mint_uncommon",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "3.4"
+    },
+    {
+      "status_cid": 640152,
+      "status_code": "food_effect_roastedturtle_mint_uncommon",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "22.8"
+    },
+    {
+      "status_cid": 640153,
+      "status_code": "food_effect_meatloaf_mint_uncommon",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "35.9"
+    },
+    {
+      "status_cid": 640153,
+      "status_code": "food_effect_meatloaf_mint_uncommon",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "7.8"
+    },
+    {
+      "status_cid": 640154,
+      "status_code": "food_effect_ricepuddin_mint_uncommon",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "3.4"
+    },
+    {
+      "status_cid": 640155,
+      "status_code": "food_effect_ricepuddin_mint_rare",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "3.4"
+    },
+    {
+      "status_cid": 640156,
+      "status_code": "food_effect_ricepuddin_mint_epic",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "3.4"
+    },
+    {
+      "status_cid": 640156,
+      "status_code": "food_effect_ricepuddin_mint_epic",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "7.8"
+    },
+    {
+      "status_cid": 640174,
+      "status_code": "food_effect_roastedturtle_mint_common_lv2",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640175,
+      "status_code": "food_effect_mushroomstew_mint_uncommon_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "72.4"
+    },
+    {
+      "status_cid": 640175,
+      "status_code": "food_effect_mushroomstew_mint_uncommon_lv2",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "12.7"
+    },
+    {
+      "status_cid": 640176,
+      "status_code": "food_effect_roastedturtle_mint_uncommon_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "8.5"
+    },
+    {
+      "status_cid": 640176,
+      "status_code": "food_effect_roastedturtle_mint_uncommon_lv2",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "30.9"
+    },
+    {
+      "status_cid": 640177,
+      "status_code": "food_effect_meatloaf_mint_uncommon_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "72.4"
+    },
+    {
+      "status_cid": 640177,
+      "status_code": "food_effect_meatloaf_mint_uncommon_lv2",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "12.7"
+    },
+    {
+      "status_cid": 640178,
+      "status_code": "food_effect_ricepuddin_mint_uncommon_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 640179,
+      "status_code": "food_effect_ricepuddin_mint_rare_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 640180,
+      "status_code": "food_effect_ricepuddin_mint_epic_lv2",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 640180,
+      "status_code": "food_effect_ricepuddin_mint_epic_lv2",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "7.8"
+    },
+    {
+      "status_cid": 640197,
+      "status_code": "food_effect_meatloaf_mint_common_lv3",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "inc",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640198,
+      "status_code": "food_effect_roastedturtle_mint_common_lv3",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "inc",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640198,
+      "status_code": "food_effect_roastedturtle_mint_common_lv3",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640199,
+      "status_code": "food_effect_mushroomstew_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "202"
+    },
+    {
+      "status_cid": 640199,
+      "status_code": "food_effect_mushroomstew_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "inc",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640199,
+      "status_code": "food_effect_mushroomstew_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "15.8"
+    },
+    {
+      "status_cid": 640200,
+      "status_code": "food_effect_roastedturtle_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "14.5"
+    },
+    {
+      "status_cid": 640200,
+      "status_code": "food_effect_roastedturtle_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "inc",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640200,
+      "status_code": "food_effect_roastedturtle_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "49.6"
+    },
+    {
+      "status_cid": 640201,
+      "status_code": "food_effect_meatloaf_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "202"
+    },
+    {
+      "status_cid": 640201,
+      "status_code": "food_effect_meatloaf_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "inc",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640201,
+      "status_code": "food_effect_meatloaf_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "15.8"
+    },
+    {
+      "status_cid": 640202,
+      "status_code": "food_effect_ricepuddin_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 640202,
+      "status_code": "food_effect_ricepuddin_mint_uncommon_lv3",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "inc",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 640203,
+      "status_code": "food_effect_ricepuddin_mint_rare_lv3",
+      "duration_s": "1800",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 640203,
+      "status_code": "food_effect_ricepuddin_mint_rare_lv3",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "inc",
+      "raw_value": "15"
+    },
+    {
+      "status_cid": 640204,
+      "status_code": "food_effect_ricepuddin_mint_epic_lv3",
+      "duration_s": "1800",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "15.8"
+    },
+    {
+      "status_cid": 650007,
+      "status_code": "Event_effect_NewYear_03",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "percent_inc",
+      "raw_value": "40"
+    },
+    {
+      "status_cid": 650010,
+      "status_code": "Event_effect_IAmWithTheReturned",
+      "duration_s": "0",
+      "parameter": "max_energy",
+      "operation": "inc",
+      "raw_value": "20"
+    },
+    {
+      "status_cid": 650011,
+      "status_code": "Event_effect_IAmWithTheNew",
+      "duration_s": "0",
+      "parameter": "max_energy",
+      "operation": "inc",
+      "raw_value": "20"
+    },
+    {
+      "status_cid": 700126,
+      "status_code": "item_Lgnd_opt_126",
+      "duration_s": "0",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "2"
+    },
+    {
+      "status_cid": 700127,
+      "status_code": "item_Lgnd_opt_127",
+      "duration_s": "0",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "4"
+    },
+    {
+      "status_cid": 700128,
+      "status_code": "item_Lgnd_opt_128",
+      "duration_s": "0",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "6"
+    },
+    {
+      "status_cid": 700129,
+      "status_code": "item_Lgnd_opt_129",
+      "duration_s": "0",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "8"
+    },
+    {
+      "status_cid": 700130,
+      "status_code": "item_Lgnd_opt_130",
+      "duration_s": "0",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 720103,
+      "status_code": "item_Set_opt_111",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720120,
+      "status_code": "item_Set_opt_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720203,
+      "status_code": "item_Set_opt_PvP_epic_T1_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720220,
+      "status_code": "item_Set_opt_PvE_epic_T1_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720303,
+      "status_code": "item_Set_opt_PvP_legend_T1_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720320,
+      "status_code": "item_Set_opt_PvE_legend_T1_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720335,
+      "status_code": "item_Set_opt_PvP_epic_T2_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720352,
+      "status_code": "item_Set_opt_PvE_epic_T2_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720403,
+      "status_code": "item_Set_opt_PvP_legend_T2_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720420,
+      "status_code": "item_Set_opt_PvE_legend_T2_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720435,
+      "status_code": "item_Set_opt_PvP_epic_45LV_T1_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720448,
+      "status_code": "item_Set_opt_PvE_epic_45LV_T1_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720455,
+      "status_code": "item_Set_opt_PvP_epic_45LV_T2_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720468,
+      "status_code": "item_Set_opt_PvE_epic_45LV_T2_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720475,
+      "status_code": "item_Set_opt_PvP_legend_45LV_T2_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720488,
+      "status_code": "item_Set_opt_PvE_legend_45LV_T2_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720495,
+      "status_code": "item_Set_opt_PvP_epic_T3_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720508,
+      "status_code": "item_Set_opt_PvE_epic_T3_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720515,
+      "status_code": "item_Set_opt_PvP_legend_T3_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720528,
+      "status_code": "item_Set_opt_PvE_legend_T3_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720535,
+      "status_code": "item_Set_opt_PvP_legend_T4_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 720548,
+      "status_code": "item_Set_opt_PvE_legend_T4_151",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 730001,
+      "status_code": "item_Set_opt_Quest_0011_A",
+      "duration_s": "0",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "50"
+    },
+    {
+      "status_cid": 730021,
+      "status_code": "item_Set_opt_Quest_0021_A",
+      "duration_s": "0",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "50"
+    },
+    {
+      "status_cid": 730032,
+      "status_code": "item_Set_opt_PvE_0022_A",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "50"
+    },
+    {
+      "status_cid": 730042,
+      "status_code": "item_Set_opt_PvP_0012_A",
+      "duration_s": "0",
+      "parameter": "max_energy",
+      "operation": "percent_inc",
+      "raw_value": "30"
+    },
+    {
+      "status_cid": 999981,
+      "status_code": "DG_Colosseum_buff_guardian",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "800"
+    },
+    {
+      "status_cid": 999982,
+      "status_code": "DG_Colosseum_buff_berserker",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 999983,
+      "status_code": "DG_Colosseum_buff_paladin",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "800"
+    },
+    {
+      "status_cid": 999984,
+      "status_code": "DG_Colosseum_buff_ranger",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "600"
+    },
+    {
+      "status_cid": 999985,
+      "status_code": "DG_Colosseum_buff_assassin",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 999986,
+      "status_code": "DG_Colosseum_buff_mage",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "600"
+    },
+    {
+      "status_cid": 999987,
+      "status_code": "DG_Colosseum_buff_mystic",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 999991,
+      "status_code": "DG_MonsterAreana02_buff_guardian",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 999992,
+      "status_code": "DG_MonsterAreana02_buff_berserker",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "150"
+    },
+    {
+      "status_cid": 999993,
+      "status_code": "DG_MonsterAreana02_buff_paladin",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 999994,
+      "status_code": "DG_MonsterAreana02_buff_ranger",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 999995,
+      "status_code": "DG_MonsterAreana02_buff_assassin",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "150"
+    },
+    {
+      "status_cid": 999996,
+      "status_code": "DG_MonsterAreana02_buff_mage",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 999998,
+      "status_code": "DG_MonsterAreana02_buff_mystic",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 2000793,
+      "status_code": "Sleepingscale_Kuatran_Bless",
+      "duration_s": "180",
+      "parameter": "energy_regen",
+      "operation": "inc",
+      "raw_value": "2"
+    },
+    {
+      "status_cid": 2000803,
+      "status_code": "Event_Xmas_food_samgyetang",
+      "duration_s": "1800",
+      "parameter": "max_energy",
+      "operation": "percent_inc",
+      "raw_value": "40"
+    },
+    {
+      "status_cid": 4120100,
+      "status_code": "Ra_Keyskill1#1",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "50"
+    },
+    {
+      "status_cid": 4300020,
+      "status_code": "J10_KoboldHideOut_Dikirook_StrangeJewel",
+      "duration_s": "30",
+      "parameter": "energy_regen",
+      "operation": "inc",
+      "raw_value": "2"
+    },
+    {
+      "status_cid": 7900061,
+      "status_code": "sales_costume_opt_06_1",
+      "duration_s": "0",
+      "parameter": "sprint_cost",
+      "operation": "percent_dec",
+      "raw_value": "30"
+    },
+    {
+      "status_cid": 7900121,
+      "status_code": "sales_costume_opt_12_1",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 9999811,
+      "status_code": "DG_Colosseum_buff_guardian_peace",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 9999821,
+      "status_code": "DG_Colosseum_buff_berserker_peace",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 9999831,
+      "status_code": "DG_Colosseum_buff_paladin_peace",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 9999841,
+      "status_code": "DG_Colosseum_buff_ranger_peace",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 9999851,
+      "status_code": "DG_Colosseum_buff_assassin_peace",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 9999861,
+      "status_code": "DG_Colosseum_buff_mage_peace",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 9999871,
+      "status_code": "DG_Colosseum_buff_mystic_peace",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 9999992,
+      "status_code": "DG_MonsterAreana02_buff_berserker_peace",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "250"
+    },
+    {
+      "status_cid": 9999995,
+      "status_code": "DG_MonsterAreana02_buff_assassin_peace",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "400"
+    },
+    {
+      "status_cid": 99399395,
+      "status_code": "DG_C1_OptimizationBuff_A",
+      "duration_s": "0",
+      "parameter": "energy",
+      "operation": "percent_inc",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 99399396,
+      "status_code": "DG_C1_StatBuff_Long",
+      "duration_s": "600",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "10"
+    },
+    {
+      "status_cid": 99399397,
+      "status_code": "DG_C1_StatBuff_Short",
+      "duration_s": "600",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1"
+    },
+    {
+      "status_cid": 99399398,
+      "status_code": "DG_C1_StatBuff",
+      "duration_s": "600",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "5"
+    },
+    {
+      "status_cid": 999115,
+      "status_code": "DG_playtime_buff_guiscard",
+      "duration_s": "900",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 999116,
+      "status_code": "DG_playtime_buff_sleeping",
+      "duration_s": "900",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 999117,
+      "status_code": "DG_playtime_buff_deadmine",
+      "duration_s": "900",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 999118,
+      "status_code": "DG_playtime_buff_kobold",
+      "duration_s": "900",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 80100080,
+      "status_code": "item_PvE_accessory_45_set_01_3piece",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1"
+    },
+    {
+      "status_cid": 80100090,
+      "status_code": "item_PvE_accessory_45_set_02_3piece",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1"
+    },
+    {
+      "status_cid": 80100100,
+      "status_code": "item_PvE_accessory_45_set_03_3piece",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1"
+    },
+    {
+      "status_cid": 80100110,
+      "status_code": "item_PvE_accessory_45_set_04_3piece",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1"
+    },
+    {
+      "status_cid": 80100110,
+      "status_code": "item_PvE_accessory_45_set_04_3piece",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1"
+    },
+    {
+      "status_cid": 80100120,
+      "status_code": "item_PvE_accessory_45_set_05_3piece",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1"
+    },
+    {
+      "status_cid": 80100130,
+      "status_code": "item_PvE_accessory_45_set_06_3piece",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1"
+    },
+    {
+      "status_cid": 80100140,
+      "status_code": "item_PvE_accessory_45_set_07_3piece",
+      "duration_s": "0",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1"
+    },
+    {
+      "status_cid": 902402,
+      "status_code": "DG_SpermaWar_SpeedPearl",
+      "duration_s": "300",
+      "parameter": "energy_regen",
+      "operation": "percent_inc",
+      "raw_value": "1000"
+    },
+    {
+      "status_cid": 321105,
+      "status_code": "Assassin_Activeskill_Hide_A",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321116,
+      "status_code": "Assassin_NonStance_04_Node01_Upgrade_01",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321117,
+      "status_code": "Assassin_NonStance_04_Node01_Upgrade_02",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321118,
+      "status_code": "Assassin_NonStance_04_Node01_Upgrade_03",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321119,
+      "status_code": "Assassin_NonStance_04_Node01_Upgrade_04",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321120,
+      "status_code": "Assassin_NonStance_04_Node01_Upgrade_05",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321121,
+      "status_code": "Assassin_NonStance_04_Node02_Upgrade_01",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321122,
+      "status_code": "Assassin_NonStance_04_Node02_Upgrade_02",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321123,
+      "status_code": "Assassin_NonStance_04_Node02_Upgrade_03",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321124,
+      "status_code": "Assassin_NonStance_04_Node02_Upgrade_04",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321125,
+      "status_code": "Assassin_NonStance_04_Node02_Upgrade_05",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321126,
+      "status_code": "Assassin_NonStance_04_Node03_Upgrade_01",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321127,
+      "status_code": "Assassin_NonStance_04_Node03_Upgrade_02",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321128,
+      "status_code": "Assassin_NonStance_04_Node03_Upgrade_03",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321129,
+      "status_code": "Assassin_NonStance_04_Node03_Upgrade_04",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    },
+    {
+      "status_cid": 321130,
+      "status_code": "Assassin_NonStance_04_Node03_Upgrade_05",
+      "duration_s": "20",
+      "parameter": "energy_regen",
+      "operation": "percent_dec",
+      "raw_value": "100"
+    }
+  ],
+  "steam_modifier_counts": {
+    "energy_regen": 115,
+    "max_energy": 15,
+    "sprint_cost": 35,
+    "energy": 1
+  },
+  "v3_neutral_24_rows": [
+    {
+      "class": "assassin",
+      "level": 1,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "assassin",
+      "level": 5,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "assassin",
+      "level": 10,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "assassin",
+      "level": 12,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "berserker",
+      "level": 1,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "berserker",
+      "level": 5,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "berserker",
+      "level": 10,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "berserker",
+      "level": 12,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "guardian",
+      "level": 1,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "guardian",
+      "level": 5,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "guardian",
+      "level": 10,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "guardian",
+      "level": 12,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "mage",
+      "level": 1,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "mage",
+      "level": 5,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "mage",
+      "level": 10,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "mage",
+      "level": 12,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "paladin",
+      "level": 1,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "paladin",
+      "level": 5,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "paladin",
+      "level": 10,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "paladin",
+      "level": 12,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "ranger",
+      "level": 1,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "ranger",
+      "level": 5,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "ranger",
+      "level": 10,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    },
+    {
+      "class": "ranger",
+      "level": 12,
+      "max_energy": 100,
+      "base_regen_world_input": 15,
+      "base_regen_instances_input": 15,
+      "period_input_s": 1
+    }
+  ],
+  "installed_code_anchors": {
+    "server/energy_store.py": [
+      15,
+      31,
+      41,
+      63
+    ],
+    "server/starter_campaign.py": [
+      1207,
+      2997,
+      4226,
+      4302,
+      4694,
+      4798
+    ],
+    "server/auth_session.py": [
+      751
+    ]
+  },
+  "source_boundary": "V3 provides a reconstruction of sprint cost (5/25/40 Energy per second) and a neutral recovery input of 15 per second. Its combat recovery multiplier of 1 does not implement the faster Peace recovery described by Steam. Original sprint cost, debit interval, and distinct Steam recovery rates remain unresolved.",
+  "steam_sprint_protocol": {
+    "anchors": {
+      "bless_exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+      "blgame_u_sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e"
+    },
+    "packets": [
+      {
+        "packet": "CS_SPRINT_START_REQ",
+        "opcode": 610,
+        "bytes_after_opcode": 0,
+        "writer_rva": "0x1db6220",
+        "opcode_write_rva": "0x1db627f",
+        "ue_exports": [
+          18534,
+          18537,
+          18360
+        ]
+      },
+      {
+        "packet": "SC_SPRINT_START_ACK",
+        "opcode": 610,
+        "bytes_after_opcode": 4,
+        "payload": "boolean",
+        "reader_rva": "0x1dc4f20",
+        "bool_read_rva": "0x1dc4f39",
+        "callback_rva": "0x287bc10",
+        "client_speed_type_on_success": 3,
+        "ue_exports": [
+          18536,
+          18540
+        ]
+      },
+      {
+        "packet": "CS_SPRINT_END_REP",
+        "opcode": 490,
+        "bytes_after_opcode": 0,
+        "writer_rva": "0x1db4080",
+        "opcode_write_rva": "0x1db40df",
+        "local_callback_call_rva": "0x2274b9e",
+        "waits_for_ack": false,
+        "ue_exports": [
+          18552,
+          18557,
+          18362,
+          18550,
+          18542,
+          31026
+        ]
+      },
+      {
+        "packet": "SC_SPRINT_END_REP",
+        "opcode": 124,
+        "bytes_after_opcode": 0,
+        "reader_rva": "0x1d882f0",
+        "callback_rva": "0x287bc70",
+        "callback": "StopSprint(true)",
+        "client_speed_type_after_stop": 2,
+        "ue_exports": [
+          18550,
+          18542,
+          31026
+        ]
+      }
+    ],
+    "param_update": {
+      "packet": "SC_UPDATE_PARAM_REP",
+      "opcode": 661,
+      "value_format": "float32",
+      "reader_rva": "0x1ec1ba0",
+      "enum_converter_rva": "0x24d2eb0",
+      "jump_table_rva": "0x24d3050",
+      "enum_export": 186,
+      "fields": [
+        {
+          "wire_type": 67,
+          "enum_ordinal": 63,
+          "name": "Energy",
+          "case_rva": "0x24d2f91"
+        },
+        {
+          "wire_type": 68,
+          "enum_ordinal": 64,
+          "name": "MaxEnergy",
+          "case_rva": "0x24d2f94"
+        },
+        {
+          "wire_type": 69,
+          "enum_ordinal": 65,
+          "name": "SprintCost",
+          "case_rva": "0x24d2f97"
+        },
+        {
+          "wire_type": 70,
+          "enum_ordinal": 66,
+          "name": "EnergyRegen",
+          "case_rva": "0x24d2f9a"
+        }
+      ]
+    },
+    "known_behavior": "Original client help says sprint ends when Energy is exhausted. Server opcode 124 can end sprint on the client; the original server's exact send condition has not been established.",
+    "original_unresolved": [
+      "base SprintCost",
+      "sprint debit interval",
+      "out-of-combat Energy recovery",
+      "in-combat Energy recovery"
+    ]
+  },
+  "v3_sprint_and_energy_constants": {
+    "authority": {
+      "server_changelist": 63683,
+      "client_changelist": 64408,
+      "game_table_sha256": "ae1b16cbf5efd6df7890b1145958c12424f06bbcaaadba4c73448e66a739979d",
+      "world_table_sha256": "a90496608da7913a2ebbdd70dc4ca605146a89d509d393a14a10075e2516da22",
+      "game_table_line": 10549,
+      "element": "pcCommonConstantValue",
+      "tables_identical_for_these_attributes": true
+    },
+    "attributes": {
+      "sprint_cost_per_sec": 5,
+      "combat_sprint_cost_per_sec": 40,
+      "sprint_cost_per_sec_in_Instants": 25,
+      "combat_sprint_cost_per_sec_in_Instants": 40,
+      "energy_regen": 15,
+      "energy_regen_in_Instants": 15,
+      "combat_energy_regen_ratio": 1,
+      "combat_energy_regen_ratio_in_Instants": 1,
+      "energy_regen_period": 1,
+      "energy_max_min": 30,
+      "energy_max_normal": 100,
+      "energy_max_max": 200
+    },
+    "adaptation": {
+      "classification": "Approved V3-based reconstruction. This is configuration evidence, not an original Steam server or a live sprint measurement.",
+      "peace_world_cost_per_second": 5,
+      "peace_instance_cost_per_second": 25,
+      "combat_cost_per_second_all_maps": 40,
+      "peace_recovery_input_per_period": 15,
+      "recovery_period_s": 1,
+      "steam_compatible_combat_recovery": null,
+      "source_cost_modifier_stacking_and_tick_quantization": null,
+      "source_disables_sprint_at_zero": "Steam client guide",
+      "steam_server_explicit_stop_condition": null,
+      "normal_sprint_debits": "Require one full debit to start, charge it immediately, then check and charge on a 1000 ms schedule. At a later check with 1 <= balance < cost, charge the remaining balance and schedule the next check after the proportional time. End the server-backed sprint on a voluntary stop."
+    },
+    "native_sprint_handler": {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/unleashed-donor-native/BLServer.exe.bin",
+      "sha256": "553d835063b8c9ea1dc38b6a04879a67194c5d400bdc49ce9db39e55bb11a609",
+      "sprint_cost_getter_rva": "0xe37d20",
+      "accept_start_rva": "0xe37f40",
+      "start_checks_energy_at_rva": "0xe37f7e",
+      "initial_energy_debit_rva": "0xe37ff1",
+      "initial_due_time_rva": "0xe38000",
+      "tick_handler_rva": "0xe38050",
+      "game_tick_caller_rva": "0x2dce8e",
+      "periodic_energy_debit_rva": "0xe3816d",
+      "periodic_stop_at_energy_below": 1,
+      "periodic_stop_branch_rva": "0xe380ed",
+      "clock": "KERNEL32.GetTickCount64",
+      "clock_iat_rva": "0x19bb8d0",
+      "energy_param_id": 27,
+      "regular_debit_interval_ms": 1000,
+      "partial_balance_path_rva": "0xe38140",
+      "partial_balance_next_delay_ms": "truncate(1000 * remaining_energy / selected_sprint_cost)",
+      "scope": "Normal path. A separate flag at player->[0x1c70]+0xc bypasses debits; its name and use have not been established. Exact Steam server cadence remains unresolved."
+    },
+    "native_regen_handler": {
+      "function": "FPCParamRegenHandler::RegenEnergy",
+      "function_rva": "0xd032f0",
+      "sprint_flag_gate_rva": "0xd0334c",
+      "reset_and_clear_post_sprint_marker_rva": "0xd0335c",
+      "schedule_restart_rva": "0xd0339d",
+      "cap_check_rva": "0xd0338f",
+      "period_seconds_to_ms_rva": "0xd03540",
+      "whole_period_division_rva": "0xd03565",
+      "peace_multiplier": 1,
+      "select_combat_multiplier_rva": "0xd03580",
+      "regen_param_id": 29,
+      "regen_param_read_rva": "0xd035a1",
+      "energy_param_id": 27,
+      "apply_energy_delta_rva": "0xd0375e",
+      "formula": "whole_elapsed_periods * effective_EnergyRegen_P29 * (combat ? configured_combat_multiplier : 1)",
+      "sprint_gate": "No recovery while sprint is active. On completion the old timer is discarded and a new interval starts, without catching up the time spent sprinting."
+    }
+  }
+}

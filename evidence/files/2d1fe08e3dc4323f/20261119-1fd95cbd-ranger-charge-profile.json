@@ -1,0 +1,91 @@
+{
+  "build": "1fd95cbd4dc04d5517e66c734e1706b3769610e1",
+  "character": "Bobby",
+  "shortcut": "Bless — Лучник",
+  "client_pid": 34180,
+  "native_nomovie": true,
+  "entry": [
+    {
+      "utc": "2026-11-19T14:15:02.653591+03:00",
+      "kind": "character_selected",
+      "character_id": 1310,
+      "map_id": 1
+    },
+    {
+      "utc": "2026-11-19T14:15:28.274212+03:00",
+      "kind": "world_enter_ack_sent",
+      "character_id": 1310,
+      "map_id": 1
+    }
+  ],
+  "events": [
+    {
+      "utc": "2026-11-19T14:16:24.745492+03:00",
+      "kind": "ranger_charge_started",
+      "character_id": 1310,
+      "skill_cid": 402010,
+      "target_sid": 200931,
+      "damage": null,
+      "current_stance": null,
+      "candidate_stance": null,
+      "hold_ms": null
+    },
+    {
+      "utc": "2026-11-19T14:16:24.760244+03:00",
+      "kind": "ranger_charge_released",
+      "character_id": 1310,
+      "skill_cid": 402011,
+      "target_sid": 200931,
+      "damage": null,
+      "current_stance": null,
+      "candidate_stance": null,
+      "hold_ms": null
+    },
+    {
+      "utc": "2026-11-19T14:16:25.085299+03:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1310,
+      "skill_cid": 402011,
+      "target_sid": 200931,
+      "damage": 33,
+      "current_stance": null,
+      "candidate_stance": null,
+      "hold_ms": null
+    },
+    {
+      "utc": "2026-11-19T14:16:26.712216+03:00",
+      "kind": "stance_swapped",
+      "character_id": 1310,
+      "skill_cid": null,
+      "target_sid": null,
+      "damage": null,
+      "current_stance": 400010,
+      "candidate_stance": 400020,
+      "hold_ms": null
+    },
+    {
+      "utc": "2026-11-19T14:16:27.970083+03:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1310,
+      "skill_cid": 401010,
+      "target_sid": 200931,
+      "damage": 70,
+      "current_stance": null,
+      "candidate_stance": null,
+      "hold_ms": null
+    },
+    {
+      "utc": "2026-11-19T14:16:32.980082+03:00",
+      "kind": "starter_chain_expired",
+      "character_id": 1310,
+      "skill_cid": null,
+      "target_sid": null,
+      "damage": null,
+      "current_stance": null,
+      "candidate_stance": null,
+      "hold_ms": null
+    }
+  ],
+  "visual_check_utc": "2026-11-19T11:16:31.391Z",
+  "visual_check": "Different 1CHAIN continuation panel was visible after the prior chain would have expired. Later the panel cleared."
+}

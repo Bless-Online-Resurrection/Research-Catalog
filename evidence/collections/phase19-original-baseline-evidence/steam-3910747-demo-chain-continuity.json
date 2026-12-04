@@ -1,0 +1,866 @@
+{
+  "original_build": 3910747,
+  "source": {
+    "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+    "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+  },
+  "official_patches": {
+    "retains_bonus_on_dodge_resist_immune": "https://steamcommunity.com/games/681660/announcements/detail/1652139417430110904",
+    "qte_connection_on_miss_and_non_chain": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1554707563&feed=steam_community_announcements",
+    "archived_gids": [
+      "2431262152937870794",
+      "2508976515638934490"
+    ]
+  },
+  "client_744": {
+    "handler_rva": "0x1d13020",
+    "vtable_rva": "0x490ef20",
+    "input_tick_slot": "0x360",
+    "input_tick_consumer_rva": "0x1d12fc0",
+    "state_tick_and_count_slot": "0x308",
+    "state_tick_and_count_consumer_rva": "0x1d12cc0",
+    "break_slot": "0x318",
+    "break_consumer_rva": "0x1d12da0",
+    "state_timer_field": "0xe0",
+    "input_timer_field": "0xe4",
+    "tick_update_rva": "0x1d17430",
+    "clear_rva": "0x1d12f20",
+    "natural_reset_guard_rva": "0x1d2f340",
+    "natural_reset_blocks_when_either_timer_is_positive": true,
+    "source_disassembly": "steam-3910747-chain-deadlines-client.asm"
+  },
+  "stance_count": 12,
+  "starter_slots": 36,
+  "stances": [
+    {
+      "class": "guardian",
+      "stance_cid": 140001,
+      "source_name": "Guardian_Stance_01",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 141001,
+          "alias": 100001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 2.0
+        },
+        {
+          "slot": 2,
+          "cid": 141009,
+          "alias": 100009,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 2.0
+        },
+        {
+          "slot": 3,
+          "cid": 141017,
+          "alias": 100017,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 2.0
+        }
+      ],
+      "reachable_graph_records": 23,
+      "continuable_records_by_qte_seconds": {
+        "2": 14
+      }
+    },
+    {
+      "class": "guardian",
+      "stance_cid": 140002,
+      "source_name": "Guardian_Stance_02",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 141024,
+          "alias": 100024,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 2.0
+        },
+        {
+          "slot": 2,
+          "cid": 141032,
+          "alias": 100032,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 2.0
+        },
+        {
+          "slot": 3,
+          "cid": 141039,
+          "alias": 100039,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 2.0
+        }
+      ],
+      "reachable_graph_records": 22,
+      "continuable_records_by_qte_seconds": {
+        "2": 13
+      }
+    },
+    {
+      "class": "berserker",
+      "stance_cid": 200010,
+      "source_name": "berserker_stance_01",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 210010,
+          "alias": 211001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 2,
+          "cid": 210080,
+          "alias": 212001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 3,
+          "cid": 210150,
+          "alias": 213001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        }
+      ],
+      "reachable_graph_records": 21,
+      "continuable_records_by_qte_seconds": {
+        "5": 12
+      }
+    },
+    {
+      "class": "berserker",
+      "stance_cid": 200020,
+      "source_name": "berserker_stance_02",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 210220,
+          "alias": 221001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 2,
+          "cid": 210290,
+          "alias": 222001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 3,
+          "cid": 210860,
+          "alias": 223001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        }
+      ],
+      "reachable_graph_records": 21,
+      "continuable_records_by_qte_seconds": {
+        "5": 12
+      }
+    },
+    {
+      "class": "paladin",
+      "stance_cid": 700010,
+      "source_name": "paladin_stance_02",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 751150,
+          "alias": 721001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 2,
+          "cid": 751200,
+          "alias": 722001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 3,
+          "cid": 751250,
+          "alias": 723001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        }
+      ],
+      "reachable_graph_records": 14,
+      "continuable_records_by_qte_seconds": {
+        "5": 7
+      }
+    },
+    {
+      "class": "paladin",
+      "stance_cid": 700020,
+      "source_name": "paladin_stance_01",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 751010,
+          "alias": 711001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 2,
+          "cid": 751060,
+          "alias": 712001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 3,
+          "cid": 751110,
+          "alias": 713001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        }
+      ],
+      "reachable_graph_records": 14,
+      "continuable_records_by_qte_seconds": {
+        "5": 7
+      }
+    },
+    {
+      "class": "ranger",
+      "stance_cid": 400010,
+      "source_name": "Ranger_Best_Sniper_Stance_A",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 401010,
+          "alias": 401000,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 2,
+          "cid": 401110,
+          "alias": 401110,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 3,
+          "cid": 401210,
+          "alias": 401210,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        }
+      ],
+      "reachable_graph_records": 21,
+      "continuable_records_by_qte_seconds": {
+        "5": 12
+      }
+    },
+    {
+      "class": "ranger",
+      "stance_cid": 400020,
+      "source_name": "Ranger_Long_Charge_Stance_B",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 402010,
+          "alias": 402010,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 2,
+          "cid": 402110,
+          "alias": 402110,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 3,
+          "cid": 402210,
+          "alias": 402210,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        }
+      ],
+      "reachable_graph_records": 21,
+      "continuable_records_by_qte_seconds": {
+        "5": 12
+      }
+    },
+    {
+      "class": "mage",
+      "stance_cid": 501,
+      "source_name": "mage_stance_01",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 541010,
+          "alias": 511001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 10.0
+        },
+        {
+          "slot": 2,
+          "cid": 541080,
+          "alias": 512001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 10.0
+        },
+        {
+          "slot": 3,
+          "cid": 541120,
+          "alias": 513001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 10.0
+        }
+      ],
+      "reachable_graph_records": 21,
+      "continuable_records_by_qte_seconds": {
+        "10": 12
+      }
+    },
+    {
+      "class": "mage",
+      "stance_cid": 504,
+      "source_name": "mage_stance_04",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 541360,
+          "alias": 541001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 10.0
+        },
+        {
+          "slot": 2,
+          "cid": 541370,
+          "alias": 542001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 10.0
+        },
+        {
+          "slot": 3,
+          "cid": 541390,
+          "alias": 543001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 10.0
+        }
+      ],
+      "reachable_graph_records": 21,
+      "continuable_records_by_qte_seconds": {
+        "10": 12
+      }
+    },
+    {
+      "class": "assassin",
+      "stance_cid": 300010,
+      "source_name": "Assassin_stance_01",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 1320010,
+          "alias": 311001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 2,
+          "cid": 1310080,
+          "alias": 312001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 3,
+          "cid": 1310150,
+          "alias": 313001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        }
+      ],
+      "reachable_graph_records": 21,
+      "continuable_records_by_qte_seconds": {
+        "5": 12
+      }
+    },
+    {
+      "class": "assassin",
+      "stance_cid": 300020,
+      "source_name": "Assassin_stance_02",
+      "chain_state_seconds": 2.5,
+      "root_slots": [
+        {
+          "slot": 1,
+          "cid": 1310220,
+          "alias": 321001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 2,
+          "cid": 1310290,
+          "alias": 322001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        },
+        {
+          "slot": 3,
+          "cid": 1310360,
+          "alias": 323001,
+          "bonuses_percent": [
+            0,
+            20,
+            50,
+            50,
+            50,
+            80,
+            80,
+            80
+          ],
+          "qte_seconds": 5.0
+        }
+      ],
+      "reachable_graph_records": 21,
+      "continuable_records_by_qte_seconds": {
+        "5": 12
+      }
+    }
+  ],
+  "installed_static": {
+    "head": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "all_true_miss": {
+      "attacker_skill_cid": 210150,
+      "launch_count": 3,
+      "target_count": 1,
+      "raw_outcomes": [
+        "MISS",
+        "MISS",
+        "MISS"
+      ],
+      "hit_records": 3,
+      "unique_missed_targets": 1,
+      "bonus_after_local": 20,
+      "bonus_after_original_2018_rule_percent": 0,
+      "bonus_after_original_final_3910747": null,
+      "graph_followup_stays_available": true,
+      "within_bonus_window": true
+    },
+    "mixed_impact_arena": {
+      "attacker_skill_cid": 210150,
+      "target_count": 1,
+      "incoming_damage_count": 1,
+      "raw_outcomes": [
+        "HIT",
+        "DODGE",
+        "HIT"
+      ],
+      "bonus_after_local": 20,
+      "bonus_without_false_reset": 50
+    },
+    "qte_at_3_seconds": {
+      "stance_cid": 504,
+      "last_alias": 541001,
+      "bonus": 0,
+      "resolve_with_pending_qte": "available",
+      "resolve_immediately_after_remaining_call": "unavailable"
+    }
+  },
+  "differentiate_dodge_index": {
+    "first_action": "HIT",
+    "second_action": "DODGE",
+    "read_bonus_on_action": 3,
+    "reset": 0,
+    "hold_index": 20,
+    "advance_index": 50,
+    "actual_steam_advancement": null
+  },
+  "final_rule_and_01a14466_controls": {
+    "steam_sources": {
+      "historical_2018_miss_break": "2431262152937870794",
+      "producer_intends_chain_count_continues_to_increase": "2530366080599564740",
+      "released_connect_despite_miss_and_nonchain": "2508976515638934490",
+      "evidence_archive_sha256": "4f56a3fbfe5fd0896e6c67f87fd36fe54ccead6d1c20435d0c1c284213a6c45c"
+    },
+    "differentiate_qte_and_damage_bonus": {
+      "qte_after_miss_and_nonchain_confirmed_in_release_note": true,
+      "late_steam_damage_count_policy_on_true_miss": null,
+      "historical_2018_true_miss_resets_bonus_percent": 0,
+      "late_steam_damage_count_policy_on_target_defense": null
+    },
+    "paladin_protection_on_mage": {
+      "release_sha": "01a14466af87349da9d157a6a654eddca5f2487e",
+      "stance": 700010,
+      "skills": [
+        751150,
+        751170,
+        751190
+      ],
+      "aliases": [
+        721001,
+        721102,
+        721112
+      ],
+      "second_input": "T",
+      "third_input": "T",
+      "picked_case": "Strike hits, Verdict is dodged, next Conviction lands, all in chain window.",
+      "chain_bonus_after_averted_verdict": {
+        "live_code_static_reset": 0,
+        "keep_damage_ordinal": 20,
+        "advance_damage_ordinal": 50
+      },
+      "hp_loss_on_ordinary_conviction": {
+        "live_code_static_reset": 468,
+        "keep_damage_ordinal": 562,
+        "advance_damage_ordinal": 702
+      },
+      "fields": {
+        "attack_pc": 50,
+        "target_pc": 50,
+        "mean_physical_weapon": 438,
+        "fighting_power": 494,
+        "physical_armor_target": 2313,
+        "base_pre_armor": 791.08
+      },
+      "qualifications": "Static accepted route with no temporary modifiers. In 01a14466 a level-gap MISS is impossible at equal level. The second action can be DODGE; the next action then has 0 percent in 01a14466."
+    },
+    "auditor_delivery": {
+      "submitted": true,
+      "developer_forwarding_confirmed": false,
+      "thread": "01a1f057-b51b-7af0-9888-7217c8249937"
+    }
+  },
+  "open": [
+    "whether real MISS still resets the final 3910747 damage ordinal",
+    "exact original index on DODGE/RESIST/IMMUNE",
+    "original treatment of mixed true misses across impacts/targets",
+    "original rules after eighth action",
+    "exact original server QTE timer publication/early explicit cancellation"
+  ]
+}

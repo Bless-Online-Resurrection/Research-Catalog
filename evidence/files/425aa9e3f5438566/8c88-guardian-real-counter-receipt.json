@@ -1,0 +1,147 @@
+{
+  "sha": "8c88b888bb172bb9555f5cfa9775c4674c2d533c",
+  "runtime": "J:/Relocated/Workspaces/BlessOnlineResurrection/runtime/20261118-014706-03cdf716",
+  "result": "NPC_REPLY_REAL_STANDFAST_BLOCK_RELEASE_COUNTER_APPLIED_STATUS_EXPIRE_PASS_NARROW",
+  "events": [
+    {
+      "utc": "2026-11-18T02:02:15.035109+00:00",
+      "kind": "combat_status_applied",
+      "target_sid": 300004,
+      "status_cid": 1420446,
+      "duration": 5
+    },
+    {
+      "utc": "2026-11-18T02:02:15.234607+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 4,
+      "skill_cid": 141067,
+      "target_sid": 300004,
+      "damage": 128
+    },
+    {
+      "utc": "2026-11-18T02:02:16.833159+00:00",
+      "kind": "combat_status_applied",
+      "target_sid": 4,
+      "status_cid": 9000291,
+      "duration": 0
+    },
+    {
+      "utc": "2026-11-18T02:02:16.835717+00:00",
+      "kind": "voluntary_action_started",
+      "character_id": 4,
+      "energy": 70
+    },
+    {
+      "utc": "2026-11-18T02:02:17.500862+00:00",
+      "kind": "guardian_block",
+      "character_id": 4,
+      "npc_sid": 300004,
+      "block_source": "standfast",
+      "block_chance": 0.02
+    },
+    {
+      "utc": "2026-11-18T02:02:17.508316+00:00",
+      "kind": "npc_skill_applied",
+      "character_id": 4,
+      "skill_cid": 2200041,
+      "npc_sid": 300004,
+      "damage": 0,
+      "hp": 813
+    },
+    {
+      "utc": "2026-11-18T02:02:20.036739+00:00",
+      "kind": "combat_status_expired",
+      "target_sid": 300004,
+      "status_cid": 1420446
+    },
+    {
+      "utc": "2026-11-18T02:02:21.492706+00:00",
+      "kind": "guardian_block",
+      "character_id": 4,
+      "npc_sid": 300004,
+      "block_source": "standfast",
+      "block_chance": 0.02
+    },
+    {
+      "utc": "2026-11-18T02:02:21.497094+00:00",
+      "kind": "npc_skill_applied",
+      "character_id": 4,
+      "skill_cid": 2200041,
+      "npc_sid": 300004,
+      "damage": 0,
+      "hp": 813
+    },
+    {
+      "utc": "2026-11-18T02:02:21.834579+00:00",
+      "kind": "voluntary_action_ended",
+      "character_id": 4,
+      "energy": 30
+    },
+    {
+      "utc": "2026-11-18T02:02:22.072054+00:00",
+      "kind": "combat_status_applied",
+      "target_sid": 4,
+      "status_cid": 1430500,
+      "duration": 3
+    },
+    {
+      "utc": "2026-11-18T02:02:22.444448+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 4,
+      "skill_cid": 160005,
+      "target_sid": 300004,
+      "damage": 94
+    },
+    {
+      "utc": "2026-11-18T02:02:25.085474+00:00",
+      "kind": "combat_status_expired",
+      "target_sid": 4,
+      "status_cid": 1430500
+    },
+    {
+      "utc": "2026-11-18T02:02:33.365951+00:00",
+      "kind": "npc_skill_applied",
+      "character_id": 4,
+      "skill_cid": 2200041,
+      "npc_sid": 300004,
+      "damage": 813,
+      "hp": 0
+    },
+    {
+      "utc": "2026-11-18T02:02:33.372795+00:00",
+      "kind": "player_death_committed",
+      "character_id": 4
+    },
+    {
+      "utc": "2026-11-18T02:03:48.691661+00:00",
+      "kind": "player_revived",
+      "character_id": 4,
+      "hp": 10000
+    },
+    {
+      "utc": "2026-11-18T02:05:17.118819+00:00",
+      "kind": "combat_status_applied",
+      "target_sid": 4,
+      "status_cid": 1410010,
+      "duration": 0
+    },
+    {
+      "utc": "2026-11-18T02:05:17.120937+00:00",
+      "kind": "combat_status_applied",
+      "target_sid": 4,
+      "status_cid": 1400170,
+      "duration": 0
+    }
+  ],
+  "limits": "Numeric1Bravery/+5%notmeasured; onecombatattempt",
+  "death_after_retreat": "2026-11-18T02:02:33.365951Z npc damage813/hp0; delayed exit caused death",
+  "normal_resurrection": "UI OK, 05:03:49MSK, no grants/DB/manual healing",
+  "source_correction": "1420446 is armor percent_dec10 for5s, NOT stun; attack during it is NOT stun bug",
+  "panel_restored": "Leap160002slot4 and othercommons unchanged SaveOK05:05:17MSK",
+  "evidence": [
+    "8c88-guardian-real-block-counter.jpg",
+    "8c88-guardian-after-counter-retreat.jpg",
+    "8c88-guardian-death-ui.jpg",
+    "8c88-guardian-final-original-panel-save.jpg"
+  ]
+}

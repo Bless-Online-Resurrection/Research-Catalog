@@ -1,0 +1,325 @@
+{
+  "scope": "Published Steam changes relevant to transferring original character stats across June–September 2018, spring 2019 and the final client build 3910747. Public release notes are not a server-stat history.",
+  "feed": {
+    "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=681660&count=300&maxlength=0&feeds=steam_community_announcements",
+    "reported_count": 328,
+    "fetched_count": 300,
+    "first_utc": "2018-05-21T06:54:55Z",
+    "last_utc": "2019-08-06T08:42:58Z",
+    "inspection": "Searched full announcement bodies for character/primary/base stats, health and mana, level and growth, armor and class changes. Read relevant patch notes and skill tables in context."
+  },
+  "local_sources": [
+    {
+      "file": "original-2018-06-01-class-hp-patch-boundary.json",
+      "sha256": "4c3a769919c5ff7131b3ea017a1a5087f2ecc099eb199f2c5d5c5e6e6a5f4d44"
+    },
+    {
+      "file": "steam-3910747-public-release-window.json",
+      "sha256": "b859da50a96008195a2b880688e37e91df204fd74265c5ea0dd39a1e1692e5b2"
+    },
+    {
+      "file": "assassin-blackfox-level14-equipment-fighting-power-agi-boundary.json",
+      "sha256": "ed93cde4900cd30f9a4a2a8ce9d0147c0427619fb57d08e848a2f7ef6e09b5cb"
+    }
+  ],
+  "boundaries": [
+    {
+      "title": "Bless Online v1.0.0.4 Patch Note",
+      "gid": "2396358622000662030",
+      "published_utc": "2018-06-01T11:50:24Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1527854858",
+      "excerpt": "all class’ HP was increased.",
+      "scope": "1 June 2018, player HP increased for the five classes then available. The official notes give no amount, affected levels or formula. Assassin was introduced later."
+    },
+    {
+      "title": "Bless Online v1.2.0.0 Patch Note",
+      "gid": "2499943313629497118",
+      "published_utc": "2018-06-21T09:19:38Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1530162478",
+      "excerpt": "Different classes get different effects depending on the number of equipped armor pieces they have and their level (under / over level 30).",
+      "scope": "21 June 2018, class-appropriate material introduced armor-dependent bonuses. Ranger/Berserker/Guardian list Fighting Power, Paladin lists hybrid Fighting Power and Ability Power, Mage lists Ability Power. Berserker and Guardian also list Health Points, Paladin Wisdom, Mage mana regeneration. No numeric class base or armor level split is published.",
+      "direct_community_url": "https://steamcommunity.com/games/681660/announcements/detail/1684791781097199072"
+    },
+    {
+      "title": "[Update Preview] The Assassin, Siege of Castra, and Dominion Contract/Capital War",
+      "gid": "2451533424631429195",
+      "published_utc": "2018-08-01T16:11:13Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1533809555",
+      "excerpt": "an Assassin above level 30 who is wearing all Light armor will get bonuses to Dodge Rate, Fighting Power, Critical Hit Damage, and Critical Hit Rate.",
+      "scope": "1 August 2018 preview uses an example of all Light above 30. It identifies the high-level bundle without specifying which components exist at levels below 30."
+    },
+    {
+      "title": "Bless Online v.2.0.0.0 Patch Note",
+      "gid": "2454911758736110543",
+      "published_utc": "2018-08-08T08:24:04Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1533809555",
+      "excerpt": "can differ according to the number of equipped pieces and player level (under / over Level 30).",
+      "scope": "8 August 2018 Assassin launch. Recommended Light or Medium. Attack Effect lists Fighting Power, Critical Hit rate and Critical Hit damage. The wording describes different effects by piece count and character level, with no explicit minimum Fighting Power activation level or exact behavior at level 30. A separate named-set Critical Hit table publishes three rows changing +30/+35/+50 to +1/+5/+10.",
+      "direct_community_url": "https://steamcommunity.com/games/681660/announcements/detail/1701684721080051872"
+    },
+    {
+      "title": "Bless Online v.2.0.0.1 Patch Note",
+      "gid": "2454911758743343435",
+      "published_utc": "2018-08-10T08:26:06Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1533889567",
+      "excerpt": "Increases Fighting Power proportionally to the amount of [Mark of Death] consumed for 5 seconds.",
+      "scope": "10 August 2018 tooltip correction for Assassinate → Bloodshed. Separately, Withstand → Ankle Attack tooltips were corrected to show Frenzy for five seconds. Each can affect a displayed value conditionally."
+    },
+    {
+      "title": "Bless Online v.2.1.0.0 Patch Note",
+      "gid": "2447032995761390110",
+      "published_utc": "2018-09-05T08:00:30Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1536134431",
+      "excerpt": "Player level and equipment stats will be automatically scaled to the appropriate level for the dungeon upon entrance.",
+      "scope": "5 September 2018 v2.1.0.0 dungeon-specific scaling. The raw level and stat baseline should be sourced outside this scaled mode."
+    },
+    {
+      "title": "Bless Online v.3.0.0.0 Patch Note",
+      "gid": "2423394805992398777",
+      "published_utc": "2018-11-07T08:01:00Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1541664109",
+      "excerpt": "Added new areas and quests in addition to the level 50 cap increase.",
+      "scope": "7 November 2018 expansion raised the cap from 45 to 50. This establishes an upper-level data boundary. Published changes also cover item and named-set options, without a character base-growth table."
+    },
+    {
+      "title": "[Producer’s Letter] The Upcoming Balance Update",
+      "gid": "2530366080599564740",
+      "published_utc": "2019-03-08T17:01:23Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1552064484",
+      "excerpt": "We will be making modifications to skill progression and growth to make skill growth more rewarding.",
+      "scope": "8 March 2019 preview for all six classes. It explicitly proposes increasing Mage mana recovery with all robes and reducing it with non-robes, plus skill/chain effects. The notes do not quantify the recovery coefficient or describe a change to maximum Mana.",
+      "direct_community_url": "https://steamcommunity.com/games/681660/announcements/detail/1794027541528582071"
+    },
+    {
+      "title": "March 27th Maintenance Cancellation/Patch Rollback Compensation",
+      "gid": "2465065785297368709",
+      "published_utc": "2019-03-28T09:11:18Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1554707563&feed=steam_community_announcements",
+      "excerpt": "Maintenance cancellation and Patch rollback was due to server instability and patch performance issues.",
+      "scope": "28 March 2019 report identifies the rollback of the 27 March planned release. Treat published 27 March skill tables as design material and anchor the completed release at 3 April."
+    },
+    {
+      "title": "Bless Online v3.5.0.0 Patch Notes",
+      "gid": "2508976515638934490",
+      "published_utc": "2019-04-03T08:00:42Z",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1554707563&feed=steam_community_announcements",
+      "excerpt": "Adjustments in Skill Growth.",
+      "scope": "3 April 2019 v3.5.0.0 introduced new tactics for all six classes and changed skill growth and chain/dodge rules. The implemented main note links Guardian, Ranger, Paladin, Berserker and Mage tables; the feed has separate Assassin skill tables published on 27 March. No start, natural level gain, or maximum resource base formula is given."
+    },
+    {
+      "title": "Bless Online 3.5.2.1 patch note",
+      "gid": "2408777766633072030",
+      "published_utc": "2019-06-12T08:45:37Z",
+      "url": "https://steamcommunity.com/app/681660/allnews/",
+      "excerpt": "Fixed where Skill Tooltips texts were not showing correctly.",
+      "scope": "12 June 2019 v3.5.2.1 documents skill tooltip text and dungeon drops only. SteamDB independently dates 3910747, and the local release-window index records the final 681661 manifest. The July 4 and August 7 maintenance notes specify server stabilization."
+    }
+  ],
+  "spring_skill_examples": {
+    "Guardian": {
+      "url": "https://steamcommunity.com/games/681660/announcements/detail/1805287806314660271",
+      "scope": "March 27 changes include a temporary skill branch of +40% maximum and current HP for 3 seconds. This is conditional and cannot serve as a base HP observation."
+    },
+    "all_six_mar27_skill_table_gids": {
+      "Paladin Skill Balance Patch Key Points (2)": "2465065785294133051",
+      "Paladin Skill Balance Patch Key Points (1)": "2465065785294099836",
+      "Ranger Skill Balance Patch Key Points (5)": "2465065785294059658",
+      "Ranger Skill Balance Patch Key Points (4)": "2465065785294029023",
+      "Ranger Skill Balance Patch Key Points (3)": "2465065785293968197",
+      "Ranger Skill Balance Patch Key Points (2)": "2465065785293832356",
+      "Ranger Skill Balance Patch Key Points (1)": "2465065785293792285",
+      "Assassin Skill Balance Patch Key Points (2)": "2465065785293777244",
+      "Assassin Skill Balance Patch Key Points (1)": "2465065785293758012",
+      "Berserker Skill Balance Patch Key Points (2)": "2465065785293736627",
+      "Berserker Skill Balance Patch Key Points (1)": "2465065785293588266",
+      "Mage Skill Balance Patch Key Points (2)": "2465065785293587755",
+      "Mage Skill Balance Patch Key Points (1)": "2465065785293586717",
+      "Guardian Skill Balance Patch Key Points (2)": "2465065785293585764",
+      "Guardian Skill Balance Patch Key Points (1)": "2465065785293584943"
+    }
+  },
+  "assassin_light_boundary": {
+    "below_30": "BlackFox at level 14 went from six equipment pieces and 154 Fighting Power to seven Light pieces and 165 Fighting Power with +8 AGI on the added piece. The first five states establish an effective equipment-AGI slope near 0.75. Adding the candidate 3910747 seven-piece +3% Attack Power option 350070 accounts for the remaining jump within display rounding.",
+    "at_and_above_30": "The August patch and preview support a difference in effects by level and piece count, with the complete Light bundle listed above 30. They neither specify the exact Lv30 behavior nor require an FP gate at that level.",
+    "inference_limit": "This supports applying the candidate below-30 armor FP bonus in the BlackFox evidence fit. The source does not record a second separate equip trial controlling the added item AGI, or establish the coefficients or all secondary effects in the final client solely from the patch notes.",
+    "client_material_branches": {
+      "source": {
+        "file": "../phase6-original-equipment-bridge/original-worn-bonus-cooked-status.json",
+        "sha256": "3e3ce7a068fe7c2318e8cbae961c4767b3570fe8a14066ea9e614d6b5af8d483"
+      },
+      "condition_count": 119,
+      "matched_default_count": 42,
+      "advanced_only_count": 35,
+      "classes": {
+        "assassin": {
+          "same_in_default_and_advanced": {
+            "light": {
+              "1": 350010,
+              "2": 350020,
+              "3": 350030,
+              "4": 350040,
+              "5": 350050,
+              "6": 350060,
+              "7": 350070
+            }
+          },
+          "advanced_only": {
+            "medium": {
+              "1": 350110,
+              "2": 350120,
+              "3": 350130,
+              "4": 350140,
+              "5": 350150,
+              "6": 350160,
+              "7": 350170
+            }
+          }
+        },
+        "berserker": {
+          "same_in_default_and_advanced": {
+            "medium": {
+              "1": 213290,
+              "2": 213291,
+              "3": 213292,
+              "4": 213293,
+              "5": 213294,
+              "6": 213295,
+              "7": 213296
+            }
+          },
+          "advanced_only": {
+            "heavy": {
+              "1": 213320,
+              "2": 213321,
+              "3": 213322,
+              "4": 213323,
+              "5": 213324,
+              "6": 213325,
+              "7": 213326
+            }
+          }
+        },
+        "guardian": {
+          "same_in_default_and_advanced": {
+            "medium": {
+              "1": 1400150,
+              "2": 1400160,
+              "3": 1400170,
+              "4": 1400180,
+              "5": 1400190,
+              "6": 1400200,
+              "7": 1400210
+            }
+          },
+          "advanced_only": {
+            "heavy": {
+              "1": 1400010,
+              "2": 1400020,
+              "3": 1400030,
+              "4": 1400040,
+              "5": 1400050,
+              "6": 1400060,
+              "7": 1400070
+            }
+          }
+        },
+        "mage": {
+          "same_in_default_and_advanced": {
+            "robe": {
+              "1": 440010,
+              "2": 440011,
+              "3": 440012,
+              "4": 440013,
+              "5": 440014,
+              "6": 440015,
+              "7": 440016
+            }
+          },
+          "advanced_only": {}
+        },
+        "paladin": {
+          "same_in_default_and_advanced": {
+            "medium": {
+              "1": 7420080,
+              "2": 7420090,
+              "3": 7420100,
+              "4": 7420110,
+              "5": 7420120,
+              "6": 7420130,
+              "7": 7420140
+            }
+          },
+          "advanced_only": {
+            "heavy": {
+              "1": 7420010,
+              "2": 7420020,
+              "3": 7420030,
+              "4": 7420040,
+              "5": 7420050,
+              "6": 7420060,
+              "7": 7420070
+            }
+          }
+        },
+        "ranger": {
+          "same_in_default_and_advanced": {
+            "light": {
+              "1": 413110,
+              "2": 413111,
+              "3": 413112,
+              "4": 413113,
+              "5": 413114,
+              "6": 413115,
+              "7": 413116
+            }
+          },
+          "advanced_only": {
+            "medium": {
+              "1": 413120,
+              "2": 413121,
+              "3": 413122,
+              "4": 413123,
+              "5": 413124,
+              "6": 413125,
+              "7": 413126
+            }
+          }
+        }
+      },
+      "shared_assassin_light_seven_status_attributes": [
+        {
+          "param_type": "dodge_chance",
+          "param_change_type": "inc",
+          "value": "0.03",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "attack_power",
+          "param_change_type": "percent_inc",
+          "value": "3",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "critical_power",
+          "param_change_type": "inc",
+          "value": "0.1",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "critical_chance",
+          "param_change_type": "inc",
+          "value": "0.02",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "member_scope": "PCInfo conditions come from the matching source class records and AbnormalStatusInfo parameters are confirmed in the final-client CookedInfo. Across all six class records, advanced adds the second material when available and references identical statuses for the shared material. No separate Lv30 threshold on the +3% Attack Power or on the three other Assassin Light status 350070 fields is encoded in these records."
+    }
+  },
+  "target_build": {
+    "build_id": 3910747,
+    "published_utc": "2019-06-12T08:12:19Z",
+    "version": "3.5.2.1",
+    "steamdb": "https://steamdb.info/patchnotes/3910747/"
+  },
+  "conclusion": "Official notes establish one early direct player HP change and multiple observed-stat modifiers. The reviewed notes do not give a six-class innate stat table, level 1/5/10/12 increments, or a statement of equivalence across the dates. Use final-window evidence as independent measurements and label transfers from older recordings as hypotheses where still uncorroborated."
+}

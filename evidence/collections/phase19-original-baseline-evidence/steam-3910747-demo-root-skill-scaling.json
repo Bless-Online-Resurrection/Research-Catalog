@@ -1,0 +1,3452 @@
+{
+  "pc_build": 3910747,
+  "published_server": "eab67277d40d9e7c451508085bb5d41863a20663",
+  "snapshot": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\database-backups\\20261120-093054-5d12d420.sqlite3",
+  "ordinary_level": 50,
+  "records_source": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online\\ability_records.json",
+  "locale_source": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCSkillInfo.ENG",
+  "baseline_source": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-core-progression-1-50.json",
+  "server_raw_scope": "Single evaluation of coefficient terms before amplification/mitigation, scheduling, targeting, thresholds, random outcomes and HP clamp. Activation rows are labeled separately.",
+  "steam_tooltip_scope": "Original CT tags and calculation. Compare with the explicit source token for each skill. No retail server balance inferred.",
+  "heroes": {
+    "guardian": {
+      "name": "Hierionguard",
+      "level": 50,
+      "server_weapon_means": [
+        34.0,
+        0.0
+      ],
+      "steam_preview_weapon_inputs": [
+        34,
+        0
+      ],
+      "powers_attack_spell": {
+        "published_defaults": [
+          100,
+          100
+        ],
+        "reconstructed_base": [
+          135,
+          0
+        ]
+      },
+      "tactics": [
+        {
+          "cid": 140001,
+          "name": "Gladiatorial Tactic",
+          "root_skills": [
+            {
+              "slot": 100001,
+              "cid": 141001,
+              "name": "Draw Sword",
+              "xml_line": 11714,
+              "symbol": "Guardian_Stance_01_Skill_01_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.32",
+              "coefficients": {
+                "N_sw": "0.13",
+                "N_sws": "0",
+                "N_sa": "0.1",
+                "N_sps": "0",
+                "N_lv": "0.39"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 34.92,
+                  "client_tooltip": {
+                    "CT_damage": 34
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 38.42,
+                  "client_tooltip": {
+                    "CT_damage": 38
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {}
+              }
+            },
+            {
+              "slot": 100009,
+              "cid": 141009,
+              "name": "Shield Attack",
+              "xml_line": 11765,
+              "symbol": "Guardian_Stance_01_Skill_02_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.14",
+              "coefficients": {
+                "N_sw": "0.34",
+                "N_sws": "0",
+                "N_sa": "0.26",
+                "N_sps": "0",
+                "N_lv": "0.98"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 87.56,
+                  "client_tooltip": {
+                    "CT_damage": 87
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 96.66,
+                  "client_tooltip": {
+                    "CT_damage": 96
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {}
+              }
+            },
+            {
+              "slot": 100017,
+              "cid": 141017,
+              "name": "Shout",
+              "xml_line": 11816,
+              "symbol": "Guardian_Stance_01_Skill_03_realdata",
+              "kind": "effect_only",
+              "damage_type": "physical",
+              "receiver": "all",
+              "applying_type": "self",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.34",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0",
+                "N_sa": "0",
+                "N_sps": "0",
+                "N_lv": "0"
+              },
+              "dealing_amount": 0,
+              "healing_amount": 0,
+              "numbers": {},
+              "tooltip_tags": [],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {}
+              }
+            }
+          ]
+        },
+        {
+          "cid": 140002,
+          "name": "Charge Tactic",
+          "root_skills": [
+            {
+              "slot": 100024,
+              "cid": 141024,
+              "name": "Charge",
+              "xml_line": 11862,
+              "symbol": "Guardian_Stance_02_Skill_01_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.030417",
+              "coefficients": {
+                "N_sw": "0.36",
+                "N_sws": "0",
+                "N_sa": "0.28",
+                "N_sps": "0",
+                "N_lv": "0.98"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 90.24,
+                  "client_tooltip": {
+                    "CT_damage": 90
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 100.04,
+                  "client_tooltip": {
+                    "CT_damage": 100
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {}
+              }
+            },
+            {
+              "slot": 100032,
+              "cid": 141032,
+              "name": "Draw Sword",
+              "xml_line": 11914,
+              "symbol": "Guardian_Stance_02_Skill_02_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.32",
+              "coefficients": {
+                "N_sw": "0.13",
+                "N_sws": "0",
+                "N_sa": "0.1",
+                "N_sps": "0",
+                "N_lv": "0.39"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 34.92,
+                  "client_tooltip": {
+                    "CT_damage": 34
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 38.42,
+                  "client_tooltip": {
+                    "CT_damage": 38
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {}
+              }
+            },
+            {
+              "slot": 100039,
+              "cid": 141039,
+              "name": "Breach",
+              "xml_line": 11961,
+              "symbol": "Guardian_Stance_02_Skill_03_realdata",
+              "kind": "effect_only",
+              "damage_type": "physical",
+              "receiver": "all",
+              "applying_type": "self",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.35",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0",
+                "N_sa": "0",
+                "N_sps": "0",
+                "N_lv": "0"
+              },
+              "dealing_amount": 0,
+              "healing_amount": 0,
+              "numbers": {},
+              "tooltip_tags": [],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {}
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "berserker": {
+      "name": "Rrr",
+      "level": 50,
+      "server_weapon_means": [
+        44.5,
+        0.0
+      ],
+      "steam_preview_weapon_inputs": [
+        44,
+        0
+      ],
+      "powers_attack_spell": {
+        "published_defaults": [
+          100,
+          100
+        ],
+        "reconstructed_base": [
+          135,
+          0
+        ]
+      },
+      "tactics": [
+        {
+          "cid": 200010,
+          "name": "Gale Tactic",
+          "root_skills": [
+            {
+              "slot": 211001,
+              "cid": 210010,
+              "name": "Rapid Slash",
+              "xml_line": 687,
+              "symbol": "berserker_stance_01_startskill01_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "all",
+              "applying_type": "self_area",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.23",
+              "coefficients": {
+                "N_sw": "0.24",
+                "N_sws": "0",
+                "N_sa": "0.19",
+                "N_sps": "0",
+                "N_lv": "0.1"
+              },
+              "dealing_amount": 8,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 42.68,
+                  "client_tooltip": {
+                    "CT_damage": 42
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 49.33,
+                  "client_tooltip": {
+                    "CT_damage": 49
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fight": [
+                    {
+                      "operation": "gain",
+                      "count": 5,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 212001,
+              "cid": 210080,
+              "name": "Skull Crusher",
+              "xml_line": 750,
+              "symbol": "berserker_stance_01_startskill02_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "all",
+              "applying_type": "self_area",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.25",
+              "coefficients": {
+                "N_sw": "0.17",
+                "N_sws": "0",
+                "N_sa": "0.12",
+                "N_sps": "0",
+                "N_lv": "0.18"
+              },
+              "dealing_amount": 8,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 36.565,
+                  "client_tooltip": {
+                    "CT_damage": 36
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 40.765,
+                  "client_tooltip": {
+                    "CT_damage": 40
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fight": [
+                    {
+                      "operation": "gain",
+                      "count": 5,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 213001,
+              "cid": 210150,
+              "name": "Whirlwind",
+              "xml_line": 863,
+              "symbol": "berserker_stance_01_startskill03_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "all",
+              "applying_type": "self_area",
+              "firing_type": "multi_hit",
+              "launch_moments_s": [
+                "0.57",
+                "0.8356",
+                "1.1712"
+              ],
+              "apply_moment_s": "0",
+              "coefficients": {
+                "N_sw": "0.2",
+                "N_sws": "0",
+                "N_sa": "0.15",
+                "N_sps": "0",
+                "N_lv": "0.08"
+              },
+              "dealing_amount": 5,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 32.9,
+                  "client_tooltip": {
+                    "CT_damage": 32
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 38.15,
+                  "client_tooltip": {
+                    "CT_damage": 38
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fight": [
+                    {
+                      "operation": "gain",
+                      "count": 1,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "cid": 200020,
+          "name": "Anger Tactic",
+          "root_skills": [
+            {
+              "slot": 221001,
+              "cid": 210220,
+              "name": "Brutal Smite",
+              "xml_line": 916,
+              "symbol": "berserker_stance_02_startskill01_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.33",
+              "coefficients": {
+                "N_sw": "0.56",
+                "N_sws": "0",
+                "N_sa": "0.44",
+                "N_sps": "0",
+                "N_lv": "0.23"
+              },
+              "dealing_amount": 8,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 88.42,
+                  "client_tooltip": {
+                    "CT_damage": 88
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 103.82,
+                  "client_tooltip": {
+                    "CT_damage": 103
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fight": [
+                    {
+                      "operation": "gain",
+                      "count": 5,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 222001,
+              "cid": 210290,
+              "name": "Pull In",
+              "xml_line": 993,
+              "symbol": "berserker_stance_02_startskill02_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "all",
+              "applying_type": "self_area",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.405",
+              "coefficients": {
+                "N_sw": "0.44",
+                "N_sws": "0",
+                "N_sa": "0.36",
+                "N_sps": "0",
+                "N_lv": "0.18"
+              },
+              "dealing_amount": 8,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 72.58,
+                  "client_tooltip": {
+                    "CT_damage": 72
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 85.18,
+                  "client_tooltip": {
+                    "CT_damage": 84
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fight": [
+                    {
+                      "operation": "gain",
+                      "count": 10,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 223001,
+              "cid": 210860,
+              "name": "Furious Cry",
+              "xml_line": 1568,
+              "symbol": "berserker_stance_02_startskill03_realdata_change",
+              "kind": "effect_only",
+              "damage_type": "physical",
+              "receiver": "all",
+              "applying_type": "self",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.8",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0",
+                "N_sa": "0",
+                "N_sps": "0",
+                "N_lv": "0"
+              },
+              "dealing_amount": 0,
+              "healing_amount": 0,
+              "numbers": {},
+              "tooltip_tags": [],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fight": [
+                    {
+                      "operation": "gain",
+                      "count": 3,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "paladin": {
+      "name": "Paladin",
+      "level": 50,
+      "server_weapon_means": [
+        34.0,
+        23.5
+      ],
+      "steam_preview_weapon_inputs": [
+        34,
+        23
+      ],
+      "powers_attack_spell": {
+        "published_defaults": [
+          100,
+          100
+        ],
+        "reconstructed_base": [
+          74,
+          127
+        ]
+      },
+      "tactics": [
+        {
+          "cid": 700010,
+          "name": "Protection Tactic",
+          "root_skills": [
+            {
+              "slot": 721001,
+              "cid": 751150,
+              "name": "Strike",
+              "xml_line": 8022,
+              "symbol": "paladin_stance_02_startskill01_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.25",
+              "coefficients": {
+                "N_sw": "0.2",
+                "N_sws": "0",
+                "N_sa": "0.16",
+                "N_sps": "0",
+                "N_lv": "0.41"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 44.3,
+                  "client_tooltip": {
+                    "CT_damage": 44
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 40.14,
+                  "client_tooltip": {
+                    "CT_damage": 40
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {},
+                "mana_source_rows": [],
+                "project_rounding": "ceil(total)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 0
+                  },
+                  "steam_candidate": {
+                    "max_mana": 434,
+                    "charged_mana": 0
+                  }
+                }
+              }
+            },
+            {
+              "slot": 722001,
+              "cid": 751200,
+              "name": "Retribution",
+              "xml_line": 8051,
+              "symbol": "paladin_stance_02_startskill02_realdata",
+              "kind": "heal",
+              "damage_type": "magical",
+              "receiver": "friendly",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.3",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "9.31",
+                "N_sa": "0",
+                "N_sps": "2.97",
+                "N_lv": "0"
+              },
+              "dealing_amount": 0,
+              "healing_amount": 2,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 517.785,
+                  "client_tooltip": {
+                    "CT_damage": 511
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 597.975,
+                  "client_tooltip": {
+                    "CT_damage": 591
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {},
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "0",
+                    "percent": "0.01"
+                  }
+                ],
+                "project_rounding": "ceil(total)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 50
+                  },
+                  "steam_candidate": {
+                    "max_mana": 434,
+                    "charged_mana": 5
+                  }
+                }
+              }
+            },
+            {
+              "slot": 723001,
+              "cid": 751250,
+              "name": "Brand",
+              "xml_line": 8087,
+              "symbol": "paladin_stance_02_startskill03_realdata",
+              "kind": "effect_only",
+              "damage_type": "magical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.33",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0",
+                "N_sa": "0",
+                "N_sps": "0",
+                "N_lv": "0"
+              },
+              "dealing_amount": 0,
+              "healing_amount": 0,
+              "numbers": {},
+              "tooltip_tags": [],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {},
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "4",
+                    "percent": "0.03"
+                  }
+                ],
+                "project_rounding": "ceil(total)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 154
+                  },
+                  "steam_candidate": {
+                    "max_mana": 434,
+                    "charged_mana": 18
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "cid": 700020,
+          "name": "Interruption Tactic",
+          "root_skills": [
+            {
+              "slot": 711001,
+              "cid": 751010,
+              "name": "Verdict",
+              "xml_line": 7932,
+              "symbol": "paladin_stance_01_startskill01_realdata",
+              "kind": "damage",
+              "damage_type": "magical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.25",
+              "coefficients": {
+                "N_sw": "0.73",
+                "N_sws": "0",
+                "N_sa": "0.44",
+                "N_sps": "0",
+                "N_lv": "0.99"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 119.32,
+                  "client_tooltip": {
+                    "CT_damage": 119
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 107.88,
+                  "client_tooltip": {
+                    "CT_damage": 107
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {},
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "10",
+                    "percent": "0.05"
+                  }
+                ],
+                "project_rounding": "ceil(total)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 260
+                  },
+                  "steam_candidate": {
+                    "max_mana": 742,
+                    "charged_mana": 48
+                  }
+                }
+              }
+            },
+            {
+              "slot": 712001,
+              "cid": 751060,
+              "name": "Punishment Chain",
+              "xml_line": 7968,
+              "symbol": "paladin_stance_01_startskill02_realdata",
+              "kind": "effect_only",
+              "damage_type": "magical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.69",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0",
+                "N_sa": "0",
+                "N_sps": "0",
+                "N_lv": "0"
+              },
+              "dealing_amount": 0,
+              "healing_amount": 0,
+              "numbers": {},
+              "tooltip_tags": [],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {},
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "0",
+                    "percent": "0.06"
+                  }
+                ],
+                "project_rounding": "ceil(total)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 300
+                  },
+                  "steam_candidate": {
+                    "max_mana": 742,
+                    "charged_mana": 45
+                  }
+                }
+              }
+            },
+            {
+              "slot": 713001,
+              "cid": 751110,
+              "name": "Brand",
+              "xml_line": 8003,
+              "symbol": "paladin_stance_01_startskill03_realdata",
+              "kind": "effect_only",
+              "damage_type": "magical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.33",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0",
+                "N_sa": "0",
+                "N_sps": "0",
+                "N_lv": "0"
+              },
+              "dealing_amount": 0,
+              "healing_amount": 0,
+              "numbers": {},
+              "tooltip_tags": [],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {},
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "4",
+                    "percent": "0.03"
+                  }
+                ],
+                "project_rounding": "ceil(total)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 154
+                  },
+                  "steam_candidate": {
+                    "max_mana": 742,
+                    "charged_mana": 27
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "ranger": {
+      "name": "Bobby",
+      "level": 50,
+      "server_weapon_means": [
+        44.5,
+        0.0
+      ],
+      "steam_preview_weapon_inputs": [
+        44,
+        0
+      ],
+      "powers_attack_spell": {
+        "published_defaults": [
+          100,
+          100
+        ],
+        "reconstructed_base": [
+          135,
+          0
+        ]
+      },
+      "tactics": [
+        {
+          "cid": 400010,
+          "name": "Ranged Tactic",
+          "root_skills": [
+            {
+              "slot": 401000,
+              "cid": 401010,
+              "name": "Fire",
+              "xml_line": 2879,
+              "symbol": "Stance_A_StanceSkill_01_NormalShot_Activate",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.3",
+              "coefficients": {
+                "N_sw": "0.26",
+                "N_sws": "0",
+                "N_sa": "0.22",
+                "N_sps": "0",
+                "N_lv": "0.57"
+              },
+              "dealing_amount": 8,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 70.07,
+                  "client_tooltip": {
+                    "CT_damage": 69
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 77.77,
+                  "client_tooltip": {
+                    "CT_damage": 77
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "rangerfocus": [
+                    {
+                      "operation": "minimum",
+                      "count": 10,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 10,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 401110,
+              "cid": 401110,
+              "name": "Focused Shot",
+              "xml_line": 2969,
+              "symbol": "Stance_A_StanceSkill_02_TakeAimShooting_charging_Activate",
+              "kind": "charge_activation",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.01",
+              "coefficients": {
+                "N_sw": "0.19",
+                "N_sws": "0",
+                "N_sa": "0.16",
+                "N_sps": "0",
+                "N_lv": "0.41"
+              },
+              "dealing_amount": 8,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 52.955,
+                  "client_tooltip": {
+                    "CT_damage": 52
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 58.555,
+                  "client_tooltip": {
+                    "CT_damage": 58
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "releases": [
+                {
+                  "slot": 401110,
+                  "cid": 401111,
+                  "name": "[Temp] Focused Shot",
+                  "xml_line": 2979,
+                  "symbol": "Stance_A_StanceSkill_02_TakeAimShooting_firing0_Activate",
+                  "kind": "damage",
+                  "damage_type": "physical",
+                  "receiver": "hostile",
+                  "applying_type": "object",
+                  "firing_type": "shooting",
+                  "launch_moments_s": [],
+                  "apply_moment_s": "0.01",
+                  "coefficients": {
+                    "N_sw": "0.19",
+                    "N_sws": "0",
+                    "N_sa": "0.16",
+                    "N_sps": "0",
+                    "N_lv": "0.41"
+                  },
+                  "dealing_amount": 8,
+                  "healing_amount": 0,
+                  "numbers": {
+                    "published_defaults": {
+                      "server_raw_before_modifiers": 52.955,
+                      "client_tooltip": {}
+                    },
+                    "reconstructed_base": {
+                      "server_raw_before_modifiers": 58.555,
+                      "client_tooltip": {}
+                    }
+                  },
+                  "tooltip_tags": [],
+                  "release": {
+                    "stage": 0,
+                    "seconds": "0",
+                    "skill": "stance_a_stanceskill_02_takeaimshooting_firing0_activate",
+                    "charge_line": 14805
+                  },
+                  "resources": {
+                    "class_resource_source_rows": {
+                      "rangerfocus": [
+                        {
+                          "operation": "minimum",
+                          "count": 15,
+                          "operator_type": "greaterEqual"
+                        },
+                        {
+                          "operation": "consume",
+                          "count": 15,
+                          "probability_percent": 100
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "slot": 401110,
+                  "cid": 401112,
+                  "name": "[Temp] Focused Shot",
+                  "xml_line": 2989,
+                  "symbol": "Stance_A_StanceSkill_02_TakeAimShooting_firing1_Activate",
+                  "kind": "damage",
+                  "damage_type": "physical",
+                  "receiver": "hostile",
+                  "applying_type": "object",
+                  "firing_type": "shooting",
+                  "launch_moments_s": [],
+                  "apply_moment_s": "0.01",
+                  "coefficients": {
+                    "N_sw": "0.94",
+                    "N_sws": "0",
+                    "N_sa": "0.76",
+                    "N_sps": "0",
+                    "N_lv": "2.02"
+                  },
+                  "dealing_amount": 15,
+                  "healing_amount": 0,
+                  "numbers": {
+                    "published_defaults": {
+                      "server_raw_before_modifiers": 233.83,
+                      "client_tooltip": {}
+                    },
+                    "reconstructed_base": {
+                      "server_raw_before_modifiers": 260.43,
+                      "client_tooltip": {}
+                    }
+                  },
+                  "tooltip_tags": [],
+                  "release": {
+                    "stage": 1,
+                    "seconds": "1.3",
+                    "skill": "stance_a_stanceskill_02_takeaimshooting_firing1_activate",
+                    "charge_line": 14805
+                  },
+                  "resources": {
+                    "class_resource_source_rows": {
+                      "rangerfocus": [
+                        {
+                          "operation": "minimum",
+                          "count": 15,
+                          "operator_type": "greaterEqual"
+                        },
+                        {
+                          "operation": "consume",
+                          "count": 15,
+                          "probability_percent": 100
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "resources": {
+                "class_resource_source_rows": {
+                  "rangerfocus": [
+                    {
+                      "operation": "minimum",
+                      "count": 15,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 15,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 401210,
+              "cid": 401210,
+              "name": "Binding Arrow",
+              "xml_line": 3099,
+              "symbol": "Stance_A_StanceSkill_03_RestraintArrow_Activate",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.37",
+              "coefficients": {
+                "N_sw": "0.11",
+                "N_sws": "0",
+                "N_sa": "0.16",
+                "N_sps": "0",
+                "N_lv": "0.24"
+              },
+              "dealing_amount": 8,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 40.895,
+                  "client_tooltip": {
+                    "CT_damage": 40
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 46.495,
+                  "client_tooltip": {
+                    "CT_damage": 46
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "rangerfocus": [
+                    {
+                      "operation": "minimum",
+                      "count": 15,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 15,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "cid": 400020,
+          "name": "Snipe Tactic",
+          "root_skills": [
+            {
+              "slot": 402010,
+              "cid": 402010,
+              "name": "Snipe",
+              "xml_line": 3209,
+              "symbol": "Stance_B_StanceSkill_01_Sniping_charging_Activate",
+              "kind": "charge_activation",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.06",
+              "coefficients": {
+                "N_sw": "0.11",
+                "N_sws": "0",
+                "N_sa": "0.09",
+                "N_sps": "0",
+                "N_lv": "0.23"
+              },
+              "dealing_amount": 5,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 30.395,
+                  "client_tooltip": {
+                    "CT_damage": 30
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 33.545,
+                  "client_tooltip": {
+                    "CT_damage": 33
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "releases": [
+                {
+                  "slot": 402010,
+                  "cid": 402011,
+                  "name": "[Temp] Snipe",
+                  "xml_line": 3219,
+                  "symbol": "Stance_B_StanceSkill_01_Sniping_firing0_Activate",
+                  "kind": "damage",
+                  "damage_type": "physical",
+                  "receiver": "hostile",
+                  "applying_type": "object",
+                  "firing_type": "shooting",
+                  "launch_moments_s": [],
+                  "apply_moment_s": "0.06",
+                  "coefficients": {
+                    "N_sw": "0.11",
+                    "N_sws": "0",
+                    "N_sa": "0.09",
+                    "N_sps": "0",
+                    "N_lv": "0.23"
+                  },
+                  "dealing_amount": 5,
+                  "healing_amount": 0,
+                  "numbers": {
+                    "published_defaults": {
+                      "server_raw_before_modifiers": 30.395,
+                      "client_tooltip": {}
+                    },
+                    "reconstructed_base": {
+                      "server_raw_before_modifiers": 33.545,
+                      "client_tooltip": {}
+                    }
+                  },
+                  "tooltip_tags": [],
+                  "release": {
+                    "stage": 0,
+                    "seconds": "0",
+                    "skill": "stance_b_stanceskill_01_sniping_firing0_activate",
+                    "charge_line": 14815
+                  },
+                  "resources": {
+                    "class_resource_source_rows": {
+                      "rangerfocus": [
+                        {
+                          "operation": "minimum",
+                          "count": 15,
+                          "operator_type": "greaterEqual"
+                        },
+                        {
+                          "operation": "consume",
+                          "count": 15,
+                          "probability_percent": 100
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "slot": 402010,
+                  "cid": 402012,
+                  "name": "[Temp] Snipe",
+                  "xml_line": 3229,
+                  "symbol": "Stance_B_StanceSkill_01_Sniping_firing1_Activate",
+                  "kind": "damage",
+                  "damage_type": "physical",
+                  "receiver": "hostile",
+                  "applying_type": "object",
+                  "firing_type": "shooting",
+                  "launch_moments_s": [],
+                  "apply_moment_s": "0.06",
+                  "coefficients": {
+                    "N_sw": "0.58",
+                    "N_sws": "0",
+                    "N_sa": "0.47",
+                    "N_sps": "0",
+                    "N_lv": "1.24"
+                  },
+                  "dealing_amount": 8,
+                  "healing_amount": 0,
+                  "numbers": {
+                    "published_defaults": {
+                      "server_raw_before_modifiers": 142.81,
+                      "client_tooltip": {}
+                    },
+                    "reconstructed_base": {
+                      "server_raw_before_modifiers": 159.26,
+                      "client_tooltip": {}
+                    }
+                  },
+                  "tooltip_tags": [],
+                  "release": {
+                    "stage": 1,
+                    "seconds": "1.2",
+                    "skill": "stance_b_stanceskill_01_sniping_firing1_activate",
+                    "charge_line": 14815
+                  },
+                  "resources": {
+                    "class_resource_source_rows": {
+                      "rangerfocus": [
+                        {
+                          "operation": "minimum",
+                          "count": 15,
+                          "operator_type": "greaterEqual"
+                        },
+                        {
+                          "operation": "consume",
+                          "count": 15,
+                          "probability_percent": 100
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "slot": 402010,
+                  "cid": 402013,
+                  "name": "[Temp] Snipe",
+                  "xml_line": 3239,
+                  "symbol": "Stance_B_StanceSkill_01_Sniping_firing2_Activate",
+                  "kind": "damage",
+                  "damage_type": "physical",
+                  "receiver": "hostile",
+                  "applying_type": "object",
+                  "firing_type": "shooting",
+                  "launch_moments_s": [],
+                  "apply_moment_s": "0.06",
+                  "coefficients": {
+                    "N_sw": "1.12",
+                    "N_sws": "0",
+                    "N_sa": "0.91",
+                    "N_sps": "0",
+                    "N_lv": "2.42"
+                  },
+                  "dealing_amount": 12,
+                  "healing_amount": 0,
+                  "numbers": {
+                    "published_defaults": {
+                      "server_raw_before_modifiers": 273.84,
+                      "client_tooltip": {}
+                    },
+                    "reconstructed_base": {
+                      "server_raw_before_modifiers": 305.69,
+                      "client_tooltip": {}
+                    }
+                  },
+                  "tooltip_tags": [],
+                  "release": {
+                    "stage": 2,
+                    "seconds": "2.4",
+                    "skill": "stance_b_stanceskill_01_sniping_firing2_activate",
+                    "charge_line": 14815
+                  },
+                  "resources": {
+                    "class_resource_source_rows": {
+                      "rangerfocus": [
+                        {
+                          "operation": "minimum",
+                          "count": 15,
+                          "operator_type": "greaterEqual"
+                        },
+                        {
+                          "operation": "consume",
+                          "count": 15,
+                          "probability_percent": 100
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "slot": 402010,
+                  "cid": 402014,
+                  "name": "[Temp] Snipe",
+                  "xml_line": 3249,
+                  "symbol": "Stance_B_StanceSkill_01_Sniping_firing3_Activate",
+                  "kind": "damage",
+                  "damage_type": "physical",
+                  "receiver": "hostile",
+                  "applying_type": "object",
+                  "firing_type": "shooting",
+                  "launch_moments_s": [],
+                  "apply_moment_s": "0.06",
+                  "coefficients": {
+                    "N_sw": "2.05",
+                    "N_sws": "0",
+                    "N_sa": "1.67",
+                    "N_sps": "0",
+                    "N_lv": "4.45"
+                  },
+                  "dealing_amount": 15,
+                  "healing_amount": 0,
+                  "numbers": {
+                    "published_defaults": {
+                      "server_raw_before_modifiers": 495.725,
+                      "client_tooltip": {}
+                    },
+                    "reconstructed_base": {
+                      "server_raw_before_modifiers": 554.175,
+                      "client_tooltip": {}
+                    }
+                  },
+                  "tooltip_tags": [],
+                  "release": {
+                    "stage": 3,
+                    "seconds": "3.6",
+                    "skill": "stance_b_stanceskill_01_sniping_firing3_activate",
+                    "charge_line": 14815
+                  },
+                  "resources": {
+                    "class_resource_source_rows": {
+                      "rangerfocus": [
+                        {
+                          "operation": "minimum",
+                          "count": 15,
+                          "operator_type": "greaterEqual"
+                        },
+                        {
+                          "operation": "consume",
+                          "count": 15,
+                          "probability_percent": 100
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "resources": {
+                "class_resource_source_rows": {
+                  "rangerfocus": [
+                    {
+                      "operation": "minimum",
+                      "count": 15,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 15,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 402110,
+              "cid": 402110,
+              "name": "Focused Shot",
+              "xml_line": 3340,
+              "symbol": "Stance_B_StanceSkill_02_TakeAimShooting_charging_Activate",
+              "kind": "charge_activation",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.01",
+              "coefficients": {
+                "N_sw": "0.19",
+                "N_sws": "0",
+                "N_sa": "0.16",
+                "N_sps": "0",
+                "N_lv": "0.41"
+              },
+              "dealing_amount": 8,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 52.955,
+                  "client_tooltip": {
+                    "CT_damage": 52
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 58.555,
+                  "client_tooltip": {
+                    "CT_damage": 58
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "releases": [
+                {
+                  "slot": 402110,
+                  "cid": 402111,
+                  "name": "[Temp] Focused Shot",
+                  "xml_line": 3350,
+                  "symbol": "Stance_B_StanceSkill_02_TakeAimShooting_firing0_Activate",
+                  "kind": "damage",
+                  "damage_type": "physical",
+                  "receiver": "hostile",
+                  "applying_type": "object",
+                  "firing_type": "shooting",
+                  "launch_moments_s": [],
+                  "apply_moment_s": "0.01",
+                  "coefficients": {
+                    "N_sw": "0.19",
+                    "N_sws": "0",
+                    "N_sa": "0.16",
+                    "N_sps": "0",
+                    "N_lv": "0.41"
+                  },
+                  "dealing_amount": 8,
+                  "healing_amount": 0,
+                  "numbers": {
+                    "published_defaults": {
+                      "server_raw_before_modifiers": 52.955,
+                      "client_tooltip": {}
+                    },
+                    "reconstructed_base": {
+                      "server_raw_before_modifiers": 58.555,
+                      "client_tooltip": {}
+                    }
+                  },
+                  "tooltip_tags": [],
+                  "release": {
+                    "stage": 0,
+                    "seconds": "0",
+                    "skill": "stance_b_stanceskill_02_takeaimshooting_firing0_activate",
+                    "charge_line": 14825
+                  },
+                  "resources": {
+                    "class_resource_source_rows": {
+                      "rangerfocus": [
+                        {
+                          "operation": "minimum",
+                          "count": 15,
+                          "operator_type": "greaterEqual"
+                        },
+                        {
+                          "operation": "consume",
+                          "count": 15,
+                          "probability_percent": 100
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "slot": 402110,
+                  "cid": 402112,
+                  "name": "[Temp] Focused Shot",
+                  "xml_line": 3360,
+                  "symbol": "Stance_B_StanceSkill_02_TakeAimShooting_firing1_Activate",
+                  "kind": "damage",
+                  "damage_type": "physical",
+                  "receiver": "hostile",
+                  "applying_type": "object",
+                  "firing_type": "shooting",
+                  "launch_moments_s": [],
+                  "apply_moment_s": "0.01",
+                  "coefficients": {
+                    "N_sw": "0.94",
+                    "N_sws": "0",
+                    "N_sa": "0.76",
+                    "N_sps": "0",
+                    "N_lv": "2.02"
+                  },
+                  "dealing_amount": 15,
+                  "healing_amount": 0,
+                  "numbers": {
+                    "published_defaults": {
+                      "server_raw_before_modifiers": 233.83,
+                      "client_tooltip": {}
+                    },
+                    "reconstructed_base": {
+                      "server_raw_before_modifiers": 260.43,
+                      "client_tooltip": {}
+                    }
+                  },
+                  "tooltip_tags": [],
+                  "release": {
+                    "stage": 1,
+                    "seconds": "1",
+                    "skill": "stance_b_stanceskill_02_takeaimshooting_firing1_activate",
+                    "charge_line": 14825
+                  },
+                  "resources": {
+                    "class_resource_source_rows": {
+                      "rangerfocus": [
+                        {
+                          "operation": "minimum",
+                          "count": 15,
+                          "operator_type": "greaterEqual"
+                        },
+                        {
+                          "operation": "consume",
+                          "count": 15,
+                          "probability_percent": 100
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "resources": {
+                "class_resource_source_rows": {
+                  "rangerfocus": [
+                    {
+                      "operation": "minimum",
+                      "count": 15,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 15,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 402210,
+              "cid": 402210,
+              "name": "Poison Arrow",
+              "xml_line": 3491,
+              "symbol": "Stance_B_StanceSkill_03_PoisonArrow_Activate",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.5",
+              "coefficients": {
+                "N_sw": "0.34",
+                "N_sws": "0",
+                "N_sa": "0.28",
+                "N_sps": "0",
+                "N_lv": "0.73"
+              },
+              "dealing_amount": 8,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 87.63,
+                  "client_tooltip": {
+                    "CT_damage": 87
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 97.43,
+                  "client_tooltip": {
+                    "CT_damage": 97
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "rangerfocus": [
+                    {
+                      "operation": "minimum",
+                      "count": 10,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 10,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "mage": {
+      "name": "MagePedik",
+      "level": 50,
+      "server_weapon_means": [
+        34.0,
+        44.0
+      ],
+      "steam_preview_weapon_inputs": [
+        34,
+        44
+      ],
+      "powers_attack_spell": {
+        "published_defaults": [
+          100,
+          100
+        ],
+        "reconstructed_base": [
+          0,
+          122
+        ]
+      },
+      "tactics": [
+        {
+          "cid": 501,
+          "name": "Flame Tactic",
+          "root_skills": [
+            {
+              "slot": 511001,
+              "cid": 541010,
+              "name": "Magic Bolt",
+              "xml_line": 6098,
+              "symbol": "Ma_NormalAttack1_s1",
+              "kind": "damage",
+              "damage_type": "magical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.32",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0.1908",
+                "N_sa": "0",
+                "N_sps": "0.1299",
+                "N_lv": "0.6043"
+              },
+              "dealing_amount": 9,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 60.6002,
+                  "client_tooltip": {
+                    "CT_damage": 60
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 63.458,
+                  "client_tooltip": {
+                    "CT_damage": 63
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {},
+                "mana_source_rows": [],
+                "project_rounding": "floor(total+0.5)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 0
+                  },
+                  "steam_candidate": {
+                    "max_mana": 1596,
+                    "charged_mana": 0
+                  }
+                }
+              }
+            },
+            {
+              "slot": 512001,
+              "cid": 541080,
+              "name": "Kindle",
+              "xml_line": 6308,
+              "symbol": "Ma_Ignite_s1",
+              "kind": "damage",
+              "damage_type": "magical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.35",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0.3355",
+                "N_sa": "0",
+                "N_sps": "0.2284",
+                "N_lv": "0"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 38.602,
+                  "client_tooltip": {
+                    "CT_damage": 38
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 43.6268,
+                  "client_tooltip": {
+                    "CT_damage": 43
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fire": [
+                    {
+                      "operation": "gain",
+                      "count": 100,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                },
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "50",
+                    "percent": "0.05"
+                  }
+                ],
+                "project_rounding": "floor(total+0.5)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 300
+                  },
+                  "steam_candidate": {
+                    "max_mana": 1596,
+                    "charged_mana": 130
+                  }
+                }
+              }
+            },
+            {
+              "slot": 513001,
+              "cid": 541120,
+              "name": "Fiery Eruption",
+              "xml_line": 6428,
+              "symbol": "Ma_FireChoice_s1",
+              "kind": "damage",
+              "damage_type": "magical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.35",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0.3467",
+                "N_sa": "0",
+                "N_sps": "0.2359",
+                "N_lv": "0"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 39.8448,
+                  "client_tooltip": {
+                    "CT_damage": 39
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 45.0346,
+                  "client_tooltip": {
+                    "CT_damage": 45
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fire": [
+                    {
+                      "operation": "gain",
+                      "count": 40,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                },
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "50",
+                    "percent": "0.02"
+                  }
+                ],
+                "project_rounding": "floor(total+0.5)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 150
+                  },
+                  "steam_candidate": {
+                    "max_mana": 1596,
+                    "charged_mana": 82
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "cid": 504,
+          "name": "Mixed Elements Tactic A",
+          "root_skills": [
+            {
+              "slot": 541001,
+              "cid": 541360,
+              "name": "Ice Flame",
+              "xml_line": 7258,
+              "symbol": "Ma_FireIce_s4",
+              "kind": "damage",
+              "damage_type": "magical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "multi_strike",
+              "launch_moments_s": [
+                "0.4",
+                "0.6"
+              ],
+              "apply_moment_s": "0.01",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0.5136",
+                "N_sa": "0",
+                "N_sps": "0.3498",
+                "N_lv": "0"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 58.5784,
+                  "client_tooltip": {
+                    "CT_damage": 58
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 66.274,
+                  "client_tooltip": {
+                    "CT_damage": 66
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fire": [
+                    {
+                      "operation": "gain",
+                      "count": 40,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ],
+                  "ice": [
+                    {
+                      "operation": "gain",
+                      "count": 40,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                },
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "50",
+                    "percent": "0.04"
+                  }
+                ],
+                "project_rounding": "floor(total+0.5)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 250
+                  },
+                  "steam_candidate": {
+                    "max_mana": 1596,
+                    "charged_mana": 114
+                  }
+                }
+              }
+            },
+            {
+              "slot": 542001,
+              "cid": 541370,
+              "name": "Static Charge",
+              "xml_line": 7280,
+              "symbol": "Ma_LightningFire_s4",
+              "kind": "effect_only",
+              "damage_type": "magical",
+              "receiver": "all",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.25",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0",
+                "N_sa": "0",
+                "N_sps": "0",
+                "N_lv": "0"
+              },
+              "dealing_amount": 0,
+              "healing_amount": 0,
+              "numbers": {},
+              "tooltip_tags": [],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "fire": [
+                    {
+                      "operation": "gain",
+                      "count": 70,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ],
+                  "air": [
+                    {
+                      "operation": "gain",
+                      "count": 70,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                },
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "75",
+                    "percent": "0.05"
+                  }
+                ],
+                "project_rounding": "floor(total+0.5)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 325
+                  },
+                  "steam_candidate": {
+                    "max_mana": 1596,
+                    "charged_mana": 155
+                  }
+                }
+              }
+            },
+            {
+              "slot": 543001,
+              "cid": 541390,
+              "name": "Chilling Wind",
+              "xml_line": 7318,
+              "symbol": "Ma_FrostWind_s4",
+              "kind": "damage",
+              "damage_type": "magical",
+              "receiver": "all",
+              "applying_type": "self_area",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.420167",
+              "coefficients": {
+                "N_sw": "0",
+                "N_sws": "0.3355",
+                "N_sa": "0",
+                "N_sps": "0.2284",
+                "N_lv": "0"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 38.602,
+                  "client_tooltip": {
+                    "CT_damage": 38
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 43.6268,
+                  "client_tooltip": {
+                    "CT_damage": 43
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "ice": [
+                    {
+                      "operation": "gain",
+                      "count": 50,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ],
+                  "air": [
+                    {
+                      "operation": "gain",
+                      "count": 50,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                },
+                "mana_source_rows": [
+                  {
+                    "param_type": "cost",
+                    "value": "50",
+                    "percent": "0.02"
+                  }
+                ],
+                "project_rounding": "floor(total+0.5)",
+                "mana_at_caps": {
+                  "published": {
+                    "max_mana": 5000,
+                    "charged_mana": 150
+                  },
+                  "steam_candidate": {
+                    "max_mana": 1596,
+                    "charged_mana": 82
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "assassin": {
+      "name": "atsasin",
+      "level": 50,
+      "server_weapon_means": [
+        34.0,
+        0.0
+      ],
+      "steam_preview_weapon_inputs": [
+        34,
+        0
+      ],
+      "powers_attack_spell": {
+        "published_defaults": [
+          100,
+          100
+        ],
+        "reconstructed_base": [
+          98,
+          0
+        ]
+      },
+      "tactics": [
+        {
+          "cid": 300010,
+          "name": "Assassinate Tactic",
+          "root_skills": [
+            {
+              "slot": 311001,
+              "cid": 1320010,
+              "name": "Mutilate",
+              "xml_line": 12844,
+              "symbol": "Assassin_stance_01_startskill01_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.19",
+              "coefficients": {
+                "N_sw": "0.491",
+                "N_sws": "0",
+                "N_sa": "0.203",
+                "N_sps": "0",
+                "N_lv": "0.261"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 51.044,
+                  "client_tooltip": {
+                    "CT_damage": 51
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 50.638,
+                  "client_tooltip": {
+                    "CT_damage": 50
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "energy": [
+                    {
+                      "operation": "minimum",
+                      "count": 19,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 19,
+                      "probability_percent": 100
+                    }
+                  ],
+                  "markOfDeath": [
+                    {
+                      "operation": "gain",
+                      "count": 1,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 312001,
+              "cid": 1310080,
+              "name": "Strangulate",
+              "xml_line": 12917,
+              "symbol": "Assassin_stance_01_startskill02_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.7828",
+              "coefficients": {
+                "N_sw": "0.702",
+                "N_sws": "0",
+                "N_sa": "0.288",
+                "N_sps": "0",
+                "N_lv": "0.378"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 72.568,
+                  "client_tooltip": {
+                    "CT_damage": 72
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 71.992,
+                  "client_tooltip": {
+                    "CT_damage": 71
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "energy": [
+                    {
+                      "operation": "minimum",
+                      "count": 23,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 23,
+                      "probability_percent": 100
+                    }
+                  ],
+                  "markOfDeath": [
+                    {
+                      "operation": "gain",
+                      "count": 1,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 313001,
+              "cid": 1310150,
+              "name": "Shadow Slash",
+              "xml_line": 12987,
+              "symbol": "Assassin_stance_01_startskill03_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "multi_strike",
+              "launch_moments_s": [
+                "0.04",
+                "0.135"
+              ],
+              "apply_moment_s": "0.33",
+              "coefficients": {
+                "N_sw": "0.351",
+                "N_sws": "0",
+                "N_sa": "0.144",
+                "N_sps": "0",
+                "N_lv": "0.189"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 36.784,
+                  "client_tooltip": {
+                    "CT_damage": 36
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 36.496,
+                  "client_tooltip": {
+                    "CT_damage": 36
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "energy": [
+                    {
+                      "operation": "minimum",
+                      "count": 26,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 26,
+                      "probability_percent": 100
+                    }
+                  ],
+                  "markOfDeath": [
+                    {
+                      "operation": "gain",
+                      "count": 1,
+                      "on_launch": false,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "cid": 300020,
+          "name": "Withstand Tactic",
+          "root_skills": [
+            {
+              "slot": 321001,
+              "cid": 1310220,
+              "name": "Ambush",
+              "xml_line": 13061,
+              "symbol": "Assassin_stance_02_startskill01_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.5845",
+              "coefficients": {
+                "N_sw": "1.053",
+                "N_sws": "0",
+                "N_sa": "0.441",
+                "N_sps": "0",
+                "N_lv": "0.576"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 109.702,
+                  "client_tooltip": {
+                    "CT_damage": 109
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 108.82,
+                  "client_tooltip": {
+                    "CT_damage": 108
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "energy": [
+                    {
+                      "operation": "minimum",
+                      "count": 19,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 19,
+                      "probability_percent": 100
+                    }
+                  ],
+                  "markOfDeath": [
+                    {
+                      "operation": "gain",
+                      "count": 1,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 322001,
+              "cid": 1310290,
+              "name": "Hack",
+              "xml_line": 13135,
+              "symbol": "Assassin_stance_02_startskill02_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "multi_strike",
+              "launch_moments_s": [
+                "0.12",
+                "0.36"
+              ],
+              "apply_moment_s": "0.2",
+              "coefficients": {
+                "N_sw": "0.315",
+                "N_sws": "0",
+                "N_sa": "0.144",
+                "N_sps": "0",
+                "N_lv": "0.189"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 35.56,
+                  "client_tooltip": {
+                    "CT_damage": 35
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 35.272,
+                  "client_tooltip": {
+                    "CT_damage": 35
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "energy": [
+                    {
+                      "operation": "minimum",
+                      "count": 26,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 26,
+                      "probability_percent": 100
+                    }
+                  ],
+                  "markOfDeath": [
+                    {
+                      "operation": "gain",
+                      "count": 1,
+                      "on_launch": false,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "slot": 323001,
+              "cid": 1310360,
+              "name": "Massacre",
+              "xml_line": 13208,
+              "symbol": "Assassin_stance_02_startskill03_realdata",
+              "kind": "damage",
+              "damage_type": "physical",
+              "receiver": "hostile",
+              "applying_type": "object",
+              "firing_type": "shooting",
+              "launch_moments_s": [],
+              "apply_moment_s": "0.5",
+              "coefficients": {
+                "N_sw": "0.54",
+                "N_sws": "0",
+                "N_sa": "0.351",
+                "N_sps": "0",
+                "N_lv": "0.454"
+              },
+              "dealing_amount": 1,
+              "healing_amount": 0,
+              "numbers": {
+                "published_defaults": {
+                  "server_raw_before_modifiers": 77.16,
+                  "client_tooltip": {
+                    "CT_damage": 77
+                  }
+                },
+                "reconstructed_base": {
+                  "server_raw_before_modifiers": 76.458,
+                  "client_tooltip": {
+                    "CT_damage": 76
+                  }
+                }
+              },
+              "tooltip_tags": [
+                "CT_damage"
+              ],
+              "release": null,
+              "resources": {
+                "class_resource_source_rows": {
+                  "energy": [
+                    {
+                      "operation": "minimum",
+                      "count": 23,
+                      "operator_type": "greaterEqual"
+                    },
+                    {
+                      "operation": "consume",
+                      "count": 23,
+                      "probability_percent": 100
+                    }
+                  ],
+                  "markOfDeath": [
+                    {
+                      "operation": "gain",
+                      "count": 1,
+                      "on_launch": true,
+                      "probability_percent": 100
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "source_resource_scope": "XML conditions, gain, spend and local base mana calculation from published snapshot. Source charging and release records are listed independently. Per-target flags, temporary costs, refund and status ownership use the published boundary for the specific skill.",
+  "weapon_roll_925ee55e_projection": {
+    "snapshot": "2026-11-20 16:01 MSK",
+    "adaptation": "W = Wmin+(Wmax-Wmin)*U, raw = current midpoint raw + Steam weapon coefficient*(W-current midpoint). V3 CL63683 only for draw. Steam distribution and timing remain open.",
+    "single_active_weapon_coefficient_in_each_entry": true,
+    "raw_range_inclusion": "Bounds are nominal and before protection, crit, charge multipliers, specific hit weights, final rounding and HP cap.",
+    "direct_or_heal_roots": [
+      {
+        "class": "guardian",
+        "hero": "Hierionguard",
+        "stance": 140001,
+        "phase": "root",
+        "cid": 141001,
+        "skill": "Draw Sword",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.13",
+        "weapon_range": [
+          25,
+          43
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "65.35",
+          "66.52",
+          "67.69"
+        ]
+      },
+      {
+        "class": "guardian",
+        "hero": "Hierionguard",
+        "stance": 140001,
+        "phase": "root",
+        "cid": 141009,
+        "skill": "Shield Attack",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.34",
+        "weapon_range": [
+          25,
+          43
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "166.66",
+          "169.72",
+          "172.78"
+        ]
+      },
+      {
+        "class": "guardian",
+        "hero": "Hierionguard",
+        "stance": 140002,
+        "phase": "root",
+        "cid": 141024,
+        "skill": "Charge",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.36",
+        "weapon_range": [
+          25,
+          43
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "175.48",
+          "178.72",
+          "181.96"
+        ]
+      },
+      {
+        "class": "guardian",
+        "hero": "Hierionguard",
+        "stance": 140002,
+        "phase": "root",
+        "cid": 141032,
+        "skill": "Draw Sword",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.13",
+        "weapon_range": [
+          25,
+          43
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "65.35",
+          "66.52",
+          "67.69"
+        ]
+      },
+      {
+        "class": "berserker",
+        "hero": "Rrr",
+        "stance": 200010,
+        "phase": "root",
+        "cid": 210010,
+        "skill": "Rapid Slash",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.24",
+        "weapon_range": [
+          33,
+          56
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "46.57",
+          "49.330",
+          "52.09"
+        ]
+      },
+      {
+        "class": "berserker",
+        "hero": "Rrr",
+        "stance": 200010,
+        "phase": "root",
+        "cid": 210080,
+        "skill": "Skull Crusher",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.17",
+        "weapon_range": [
+          33,
+          56
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "38.81",
+          "40.765",
+          "42.72"
+        ]
+      },
+      {
+        "class": "berserker",
+        "hero": "Rrr",
+        "stance": 200010,
+        "phase": "root",
+        "cid": 210150,
+        "skill": "Whirlwind",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.2",
+        "weapon_range": [
+          33,
+          56
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "35.85",
+          "38.15",
+          "40.45"
+        ]
+      },
+      {
+        "class": "berserker",
+        "hero": "Rrr",
+        "stance": 200020,
+        "phase": "root",
+        "cid": 210220,
+        "skill": "Brutal Smite",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.56",
+        "weapon_range": [
+          33,
+          56
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "97.38",
+          "103.820",
+          "110.26"
+        ]
+      },
+      {
+        "class": "berserker",
+        "hero": "Rrr",
+        "stance": 200020,
+        "phase": "root",
+        "cid": 210290,
+        "skill": "Pull In",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.44",
+        "weapon_range": [
+          33,
+          56
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "80.12",
+          "85.180",
+          "90.24"
+        ]
+      },
+      {
+        "class": "paladin",
+        "hero": "Paladin",
+        "stance": 700010,
+        "phase": "root",
+        "cid": 751150,
+        "skill": "Strike",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.2",
+        "weapon_range": [
+          29,
+          39
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "39.14",
+          "40.14",
+          "41.14"
+        ]
+      },
+      {
+        "class": "paladin",
+        "hero": "Paladin",
+        "stance": 700010,
+        "phase": "root",
+        "cid": 751200,
+        "skill": "Retribution",
+        "kind": "heal",
+        "damage_type": "magical",
+        "weapon_coefficient": "N_sws",
+        "multiplier": "9.31",
+        "weapon_range": [
+          21,
+          26
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "574.70",
+          "597.975",
+          "621.25"
+        ]
+      },
+      {
+        "class": "paladin",
+        "hero": "Paladin",
+        "stance": 700020,
+        "phase": "root",
+        "cid": 751010,
+        "skill": "Verdict",
+        "kind": "damage",
+        "damage_type": "magical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.73",
+        "weapon_range": [
+          29,
+          39
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "104.23",
+          "107.88",
+          "111.53"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400010,
+        "phase": "root",
+        "cid": 401010,
+        "skill": "Fire",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.26",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "73.74",
+          "77.770",
+          "81.80"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400010,
+        "phase": "root",
+        "cid": 401210,
+        "skill": "Binding Arrow",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.11",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "44.79",
+          "46.495",
+          "48.20"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400020,
+        "phase": "root",
+        "cid": 402210,
+        "skill": "Poison Arrow",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.34",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "92.16",
+          "97.430",
+          "102.70"
+        ]
+      },
+      {
+        "class": "mage",
+        "hero": "MagePedik",
+        "stance": 501,
+        "phase": "root",
+        "cid": 541010,
+        "skill": "Magic Bolt",
+        "kind": "damage",
+        "damage_type": "magical",
+        "weapon_coefficient": "N_sws",
+        "multiplier": "0.1908",
+        "weapon_range": [
+          35,
+          53
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "61.7408",
+          "63.4580",
+          "65.1752"
+        ]
+      },
+      {
+        "class": "mage",
+        "hero": "MagePedik",
+        "stance": 501,
+        "phase": "root",
+        "cid": 541080,
+        "skill": "Kindle",
+        "kind": "damage",
+        "damage_type": "magical",
+        "weapon_coefficient": "N_sws",
+        "multiplier": "0.3355",
+        "weapon_range": [
+          35,
+          53
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "40.6073",
+          "43.6268",
+          "46.6463"
+        ]
+      },
+      {
+        "class": "mage",
+        "hero": "MagePedik",
+        "stance": 501,
+        "phase": "root",
+        "cid": 541120,
+        "skill": "Fiery Eruption",
+        "kind": "damage",
+        "damage_type": "magical",
+        "weapon_coefficient": "N_sws",
+        "multiplier": "0.3467",
+        "weapon_range": [
+          35,
+          53
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "41.9143",
+          "45.0346",
+          "48.1549"
+        ]
+      },
+      {
+        "class": "mage",
+        "hero": "MagePedik",
+        "stance": 504,
+        "phase": "root",
+        "cid": 541360,
+        "skill": "Ice Flame",
+        "kind": "damage",
+        "damage_type": "magical",
+        "weapon_coefficient": "N_sws",
+        "multiplier": "0.5136",
+        "weapon_range": [
+          35,
+          53
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "61.6516",
+          "66.2740",
+          "70.8964"
+        ]
+      },
+      {
+        "class": "mage",
+        "hero": "MagePedik",
+        "stance": 504,
+        "phase": "root",
+        "cid": 541390,
+        "skill": "Chilling Wind",
+        "kind": "damage",
+        "damage_type": "magical",
+        "weapon_coefficient": "N_sws",
+        "multiplier": "0.3355",
+        "weapon_range": [
+          35,
+          53
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "40.6073",
+          "43.6268",
+          "46.6463"
+        ]
+      },
+      {
+        "class": "assassin",
+        "hero": "atsasin",
+        "stance": 300010,
+        "phase": "root",
+        "cid": 1320010,
+        "skill": "Mutilate",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.491",
+        "weapon_range": [
+          22,
+          46
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "44.746",
+          "50.638",
+          "56.530"
+        ]
+      },
+      {
+        "class": "assassin",
+        "hero": "atsasin",
+        "stance": 300010,
+        "phase": "root",
+        "cid": 1310080,
+        "skill": "Strangulate",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.702",
+        "weapon_range": [
+          22,
+          46
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "63.568",
+          "71.992",
+          "80.416"
+        ]
+      },
+      {
+        "class": "assassin",
+        "hero": "atsasin",
+        "stance": 300010,
+        "phase": "root",
+        "cid": 1310150,
+        "skill": "Shadow Slash",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.351",
+        "weapon_range": [
+          22,
+          46
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "32.284",
+          "36.496",
+          "40.708"
+        ]
+      },
+      {
+        "class": "assassin",
+        "hero": "atsasin",
+        "stance": 300020,
+        "phase": "root",
+        "cid": 1310220,
+        "skill": "Ambush",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "1.053",
+        "weapon_range": [
+          22,
+          46
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "96.184",
+          "108.820",
+          "121.456"
+        ]
+      },
+      {
+        "class": "assassin",
+        "hero": "atsasin",
+        "stance": 300020,
+        "phase": "root",
+        "cid": 1310290,
+        "skill": "Hack",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.315",
+        "weapon_range": [
+          22,
+          46
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "31.492",
+          "35.272",
+          "39.052"
+        ]
+      },
+      {
+        "class": "assassin",
+        "hero": "atsasin",
+        "stance": 300020,
+        "phase": "root",
+        "cid": 1310360,
+        "skill": "Massacre",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.54",
+        "weapon_range": [
+          22,
+          46
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "69.978",
+          "76.458",
+          "82.938"
+        ]
+      }
+    ],
+    "charge_releases": [
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400010,
+        "phase": "charge_release",
+        "cid": 401111,
+        "skill": "Focused Shot",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.19",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "55.61",
+          "58.555",
+          "61.50"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400010,
+        "phase": "charge_release",
+        "cid": 401112,
+        "skill": "Focused Shot",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.94",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "245.86",
+          "260.430",
+          "275.00"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400020,
+        "phase": "charge_release",
+        "cid": 402011,
+        "skill": "Snipe",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.11",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "31.84",
+          "33.545",
+          "35.25"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400020,
+        "phase": "charge_release",
+        "cid": 402012,
+        "skill": "Snipe",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.58",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "150.27",
+          "159.260",
+          "168.25"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400020,
+        "phase": "charge_release",
+        "cid": 402013,
+        "skill": "Snipe",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "1.12",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "288.33",
+          "305.690",
+          "323.05"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400020,
+        "phase": "charge_release",
+        "cid": 402014,
+        "skill": "Snipe",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "2.05",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "522.40",
+          "554.175",
+          "585.95"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400020,
+        "phase": "charge_release",
+        "cid": 402111,
+        "skill": "Focused Shot",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.19",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "55.61",
+          "58.555",
+          "61.50"
+        ]
+      },
+      {
+        "class": "ranger",
+        "hero": "Bobby",
+        "stance": 400020,
+        "phase": "charge_release",
+        "cid": 402112,
+        "skill": "Focused Shot",
+        "kind": "damage",
+        "damage_type": "physical",
+        "weapon_coefficient": "N_sw",
+        "multiplier": "0.94",
+        "weapon_range": [
+          29,
+          60
+        ],
+        "min_currentmean_max_before_modifiers": [
+          "245.86",
+          "260.430",
+          "275.00"
+        ]
+      }
+    ],
+    "late_steam_witnesses": {
+      "paladin_strike_normal_range": [
+        44,
+        49
+      ],
+      "paladin_weapon_range": [
+        101,
+        136
+      ],
+      "coefficient": "0.20",
+      "mage_magic_bolt_normal_range": [
+        25,
+        27
+      ],
+      "mage_same_item_reference_range": [
+        35,
+        53
+      ],
+      "coefficient_mage": "0.1908",
+      "scope": "Identified casts, not isolation of target mitigation or RNG."
+    }
+  }
+}

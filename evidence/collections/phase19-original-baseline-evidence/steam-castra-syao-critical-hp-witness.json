@@ -1,0 +1,109 @@
+{
+  "issues": [
+    1013,
+    975
+  ],
+  "target_build": 3910747,
+  "source": {
+    "public_url": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=429s",
+    "creator": "Menthol",
+    "title": "Bless Online Castra Assassin PVP 2019 04 03 13 00",
+    "upload_date": "2019-04-03",
+    "region": null,
+    "build_status": "Original Steam earlier than 3910747; exact deployed revision not visible.",
+    "local_video": "J:/Relocated/Temp/Assassin-Video-Source-20261117/UXkTZcyhLes.720p.mp4",
+    "sha256": "288dba0554ad0432ce43b330d4c0534f3ae575c1b435e548ea3fc28a0ae5160a",
+    "fps": 30
+  },
+  "selected_target": {
+    "name": "Syao",
+    "level": null,
+    "armor": null,
+    "spellarmor": null,
+    "gear": null,
+    "displayed_battlefield_level": 50,
+    "underlying_player_level": null
+  },
+  "attacker": {
+    "pov_class": "assassin",
+    "exact_cid": null,
+    "observed_chain": "3CHAIN! FINISH",
+    "all_effects_known": false
+  },
+  "impact_frames": [
+    {
+      "time": 429.233333,
+      "frame": 12877,
+      "hp": 43145,
+      "maxhp": 44475,
+      "new_float": null,
+      "picture": "castra-syao-429233-before.png",
+      "sha256": "81275ddd947ba9c79bcde03331779d160a37f341130d0f86fcd6cd8c026f9d91"
+    },
+    {
+      "time": 429.266667,
+      "frame": 12878,
+      "hp": 40489,
+      "maxhp": 44475,
+      "new_float": {
+        "amount": 2656,
+        "color": "yellow",
+        "critical_backplate": true
+      },
+      "picture": "castra-syao-429267-critical.png",
+      "sha256": "8f5536f2485c099fa1058d917e77982165347e1d2afadbbd5267453110864fbc"
+    }
+  ],
+  "adjacent": [
+    {
+      "time": 429.1,
+      "hp": 43145,
+      "maxhp": 44475,
+      "white_float": 1330,
+      "comparable": false
+    },
+    {
+      "time": 429.5,
+      "hp": 39125,
+      "maxhp": 44475,
+      "white_float": 1353,
+      "net_hp_loss_since_last_value": 1364,
+      "comparable": false
+    }
+  ],
+  "second_window": {
+    "public_url": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=906s",
+    "states": [
+      {
+        "time": 906.133,
+        "hp": 33968,
+        "maxhp": 53085
+      },
+      {
+        "time": 906.167,
+        "hp": 32423,
+        "maxhp": 53085
+      },
+      {
+        "time": 906.367,
+        "hp": 30650,
+        "maxhp": 43950
+      },
+      {
+        "time": 906.633,
+        "hp": 29019,
+        "maxhp": 43950
+      }
+    ],
+    "limits": "Multiple players and Toughness label. The loss of MaxHP makes the delta across the boundary a mixed quantity.",
+    "image": "castra-syao-906-hp-and-maxhp.jpg",
+    "image_sha256": "cc365a81131a36282e55bcee07d2086385d40e42171984e69ed55aeb0a2aaab2"
+  },
+  "limitation": "Verifies one critical display-to-HP observation during PvP, not the source skill coefficient, critical multiplier or physical/magical defense conversion.",
+  "battlefield_level_context": {
+    "scope": "Display during Castra. The nominal PvP level was normalized to 50 by the announced Steam rule. Persistent PC level and actual getter used in the original Armor formula are unproven.",
+    "battlefield": "Castra Grandis",
+    "original_patch": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1541664109",
+    "clarification": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2423394806001475320"
+  }
+}

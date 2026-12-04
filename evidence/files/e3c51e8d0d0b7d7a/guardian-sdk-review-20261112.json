@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-12",
+  "scope": "Статическое сопоставление публичного SDK с текущими исходниками Guardian и уже извлечёнными данными Steam3910747. Без изменения игрового кода, запуска игры, сервера и тестов.",
+  "sdk": {
+    "repository": "https://github.com/phat34/bless-online-sdk/tree/8f587cbb0e0f269b9050021a2a81dba15f8e5a1e/UE3/SDK",
+    "revision": "8f587cbb0e0f269b9050021a2a81dba15f8e5a1e",
+    "local_directory": "../analysis/sdk-guardian-review",
+    "files_sha256": {
+      "UE3_BLGame_classes.hpp": "73d6d62c677eabbd1a1e83bf857ced9b0c06e5ef47666c47c39a1249cc9b38dc",
+      "UE3_BLGame_functions.cpp": "ff876b331ede8e75be4dc9928daac6134a07b1663fd97694c5fdd9ccb8fda2ee",
+      "UE3_BLGame_parameters.hpp": "fe30c80879053480479e59b2b38ef031379496a495a70694ad3a45a45984f360",
+      "ue3_blgame_structs.hpp": "74e58228a369bdabf04d3698cd5a5d6984a170e7fc9d82dd4a2c650fdafb4762"
+    },
+    "reading": "Адресно прочитаны объявления структур/классов и выбранные обёртки по боевым параметрам, ресурсам, условиям применения, цепочкам, восстановлению зарядов и контролю. Это не построчный аудит всего SDK."
+  },
+  "findings": [
+    {
+      "id": "block-reduction",
+      "priority": 1,
+      "sdk_evidence": "ue3_blgame_structs.hpp:15659 FPawnParam2nd содержит BlockRating/BlockReduceRating; :15685 FPawnParam3rd содержит отдельные BlockChance/BlockReduce.",
+      "client_evidence": "analysis/class-skills/player-param-property-map.json: CEParam_T_BLOCK_REDUCE -> Param3rd.BlockReduce, свойство5859; CEParam_T_BLOCK_CHANCE -> BlockChance5860.",
+      "implementation": "server/combat_parameters.py:CHARACTER_PARAMETER_FIELDS не содержит block_reduce. server/starter_campaign.py:commit_incoming_hit сообщает BLOCK и открывает Counter, но для обычного случайного блока оставляет прежний урон. AllDMG отдельно обнуляет урон.",
+      "conclusion": "Подтверждён пробел реализации величины блока. SDK помогает правильно разделить шанс и снижение урона; не доказывает коэффициент снижения или преобразование рейтинга.",
+      "next_step": "Восстановить исходный BlockReduce и его единицу/формулу, затем использовать в расчёте входящего удара и передаче параметров. Не назначать произвольные проценты."
+    },
+    {
+      "id": "armor-reduction",
+      "priority": 1,
+      "sdk_evidence": "ue3_blgame_structs.hpp:15659 FPawnParam2nd.Armor/SpellArmor и :15685 FPawnParam3rd.ArmorReduce/SpellArmorReduce — разные поля.",
+      "client_evidence": "analysis/class-skills/player-param-property-map.json: CEParam_T_ARMOR_REDUCE -> ArmorReduce5853; CEParam_T_SPELL_ARMOR_REDUCE -> SpellArmorReduce5852.",
+      "implementation": "server/combat_parameters.py учитывает armor/spell_armor, но не armor_reduce/spell_armor_reduce. В прочитанном commit_incoming_hit нет применения этих защит; apply_skill_hits учитывает receive_deal_amplification цели, но не её броню.",
+      "conclusion": "Повышение Armor само по себе ещё не обеспечивает снижение урона. Полезно для Counter и защитных улучшений; последствия Armor Break требуют отдельного расчёта защиты NPC.",
+      "next_step": "Восстановить преобразование защиты в конечное снижение и порядок его применения. Не подменять Armor готовым процентом."
+    },
+    {
+      "id": "critical-resolution",
+      "priority": 1,
+      "sdk_evidence": "ue3_blgame_structs.hpp:15659 CriticalRating/CriticalPower; :15685 CriticalChance/SpellCriticalChance/CriticalModifier.",
+      "client_evidence": "analysis/class-skills/player-param-property-map.json подтверждает отдельные CriticalChance5856, SpellCriticalChance5854 и CriticalModifier5855 в выбранном клиенте.",
+      "implementation": "server/equipment_parameters.py собирает critical_rating/critical_power; server/combat_parameters.py сохраняет их отдельными параметрами, но не преобразует в шанс и множитель. CriticalModifier имеет нейтральную базу1. В apply_skill_hits этот множитель используется при критическом результате.",
+      "conclusion": "Критический исход может запускать связанные эффекты, сохраняя обычную величину урона. Рейтинги предметов не превращаются автоматически в шанс/силу крита. Это уже обозначенная реконструкция, SDK уточняет необходимые звенья.",
+      "next_step": "Восстановить исходные кривые/базы и связь рейтингов с конечными параметрами; не назначать150% по предположению."
+    },
+    {
+      "id": "resource-capacity",
+      "priority": 2,
+      "sdk_evidence": "ue3_blgame_structs.hpp:13758 FClassResourceInfo разделяет COUNT и MaxCount; :13887 FCombatFlairData разделяет storageCountMax и elementData.piledCount; enum ECECombatElementType содержит VALOR15. UE3_BLGame_classes.hpp:23476 SC_UPDATE_COMBAT_FLAIR_DATA_REP.",
+      "implementation": "server/skill_resources.py различает условие, расход, получение при запуске и применении. starter_campaign.py использует valor_capacity10; party_view.py передаёт capacity отдельно от количества.",
+      "client_evidence": "evidence/guardian-bravery-flash-boost2.md подтверждает10 через исходный PCView и десять элементов шкалы.",
+      "conclusion": "Основная модель ресурса согласуется с SDK. Сам SDK не задаёт предел10 или5 и не доказывает естественный спад/сохранение ресурса. Старое утверждение о текущем пределе5 уже устарело.",
+      "next_step": "Сохранять предел10 по независимому источнику точного клиента. Не выводить предел из поля MaxCount без конкретной записи."
+    },
+    {
+      "id": "riot-control",
+      "priority": 2,
+      "sdk_evidence": "ue3_blgame_structs.hpp:13704 FRCApplyInfo содержит Type/Duration/Distance/Velocity; :14838 FRiotControlStateData содержит StateType/Duration/ToLocation/ToRotation; UE3_BLGame_classes.hpp:9012 и :9023 передают RiotControl и RiotControlInfo отдельно; :35388 UBSM_RC_Hitup содержит HitUpCurveData, HeightFromLand, FlightTime.",
+      "implementation": "server/combat_control.py использует отдельные параметры движения и последовательность фаз. Переходы250/300/500мс явно реконструированы. server/bless_protocol/riot_control.py сохраняет восстановленный wire-порядок и отдельное преобразование enum.",
+      "conclusion": "SDK подтверждает устройство двух блоков и направление исследования фаз; не даёт оснований менять уже восстановленную передачу скорости/высоты или объявлять длительности фаз оригинальными.",
+      "next_step": "Уточнять переходы через OnUpdateState/SpecialMoveStarted/GetOffset выбранного клиента и исходные кривые. Не копировать в пакет расположение полей в памяти."
+    },
+    {
+      "id": "counter-and-cooldown-model",
+      "priority": 2,
+      "sdk_evidence": "UE3_BLGame_classes.hpp:32429 ActionMappingManager имеет отдельные SkillCoolDownList, SkillStackChargeTimeList, SkillStackCountList и GlobalSkillCoolDown; :32516..32527 разделяет UpdateHitResult/UpdateTakeHitResult и историю исходов. ue3_blgame_structs.hpp:13773..13789 разделяет InvokableHitInfo и InvokableTakeHitInfo.",
+      "implementation": "starter_campaign.py:hit_result_condition использует именно входящий block и его время для Counter; skill_recovery.py отдельно учитывает количество зарядов и восстановление.",
+      "conclusion": "Выбранное направление Counter и разделение зарядов/таймера согласуются с SDK. Наличие одного таймера зарядки в клиенте не доказывает конкретный серверный алгоритм последовательной регенерации.",
+      "next_step": "Не объединять исходящие и входящие реакции и не заменять количество зарядов одним флагом готовности. Для точных правил зарядки нужен исходный обработчик/подтверждённое поведение."
+    },
+    {
+      "id": "chain-and-protocol-boundaries",
+      "priority": 2,
+      "sdk_evidence": "UE3_BLGame_classes.hpp:11224 NotifyQTESkillChain и :23405 SC_NOTI_CHAIN_INFO_REP имеют отдельные ChainState/QTEInput времена. :16449..16452 содержит явные конвертеры сетевых значений и внутренних enum. SDK BLOCK4/CRITICAL6, тогда как подтверждённые сетевые значения реализации BLOCK3/CRITICAL5.",
+      "implementation": "server/skill_chain.py разделяет qte_deadline и chain_deadline. Бонус0/20/50/50/50/80 взят из исторических заметок и отмечен как реконструкция. server/bless_protocol/attack_chance.py корректно использует сетевые значения, не ordinal SDK.",
+      "conclusion": "SDK поддерживает разделение окон цепочки, но не подтверждает таблицу бонуса и поведение при смешанных AoE-исходах. Замена сетевых значений на числа из enum SDK сломала бы протокол.",
+      "next_step": "Сохранить восстановленные wire-конвертеры; уточнять исторический бонус отдельно."
+    }
+  ],
+  "additional_limits": [
+    "Все141 записи рассмотренного каталога Guardian имеют invokable_target_RC_state=none; отсутствие общего обработчика таких условий само по себе не доказывает ошибку данного класса.",
+    "Все141 записи каталога имеют affected_by_haste=true; в рассмотренных серверных модулях нет реализации Haste. SDK даёт поле Haste и отдельные таймеры, но не формулу ускорения; это дополнительное направление после базовых защит/крита.",
+    "functions.cpp содержит вызовы FindObject/ProcessEvent в рассмотренных функциях; эти обёртки не раскрывают серверные боевые формулы.",
+    "В ходе чтения рабочий starter_campaign.py менялся вне этой задачи; выводы относятся к прочитанным телам функций, а ссылки по именам надёжнее смещающихся номеров строк."
+  ],
+  "result": "Найдены конкретные незавершённые звенья и адресные ориентиры для исправления. Самого SDK недостаточно для безопасной замены боевых чисел; готового числового исправления без дополнительных данных выбранного клиента не установлено."
+}

@@ -1,0 +1,182 @@
+{
+  "original_steam_build": 3910747,
+  "installed_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "release_receipt": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/installed-receipt.json",
+  "inspected_source_archive_sha256": "f73d7ede920a5c9c22f81b58f9dfd2a53f2f2c979dbcc88cae053510c1d2f288",
+  "effective_skill_cids": [
+    541360,
+    541361
+  ],
+  "source_launch_times_s": [
+    0.4,
+    0.6
+  ],
+  "source_direct_damage_total": "one CT_damage for both launches",
+  "verified_distribution": null,
+  "same_target_mixed_elements_bonus_example": {
+    "resource_acquired_at_launch_each_fire_and_ice": 40,
+    "base_mixed_elements_bonus_percent": 5,
+    "bonus_each_on_any_accepted_hit_expected_for_reconstruction": 2,
+    "both_hits_miss_extra_each": 0,
+    "both_hits_land_extra_each": 2,
+    "one_hit_mixed_case_current_static_result_extra_each": 0,
+    "scope": "Non-capped gauges, one common target, one hit and one MISS. The recorded loss of the cast-end resource bonus follows from the same target remaining in all_missed despite one successful hit. No live test."
+  },
+  "fiery_curse_same_caster_same_target": {
+    "status_cid": 410012,
+    "source_token": -410012,
+    "replacement_restarts_counter": true,
+    "only_on_positive_critical_when_active": true,
+    "duration_s": 7,
+    "period_s": 1,
+    "double_critical_firing_relative_example_s": {
+      "first_application": 0.4,
+      "second_application": 0.6,
+      "active_next_tick": 1.6,
+      "active_deadline": 7.6
+    },
+    "distribution_boundary": "Preserve the full pre-defense raw for the periodic snapshot; split only the direct amount if authorized."
+  },
+  "installed_source_lines": {
+    "server/starter_campaign.py": {
+      "once_mana": [
+        7208
+      ],
+      "once_base_launch_resource": [
+        7254
+      ],
+      "repeat_impact": [
+        7611
+      ],
+      "misses_union": [
+        7650
+      ],
+      "landed_exception": [
+        7652
+      ],
+      "subtract_landed": [
+        7653
+      ],
+      "mixed_bonus_gate": [
+        7655
+      ],
+      "mixed_bonus_formula": [
+        7660
+      ],
+      "npc_curse_commit": [
+        8146
+      ]
+    },
+    "server/arena_impacts.py": {
+      "snapshot": [
+        250
+      ],
+      "pvp_curse_commit": [
+        453
+      ]
+    },
+    "server/combat_status.py": {
+      "replacement_target_source": [
+        273,
+        375,
+        464
+      ],
+      "clear_previous_tick_counter": [
+        281,
+        520,
+        643
+      ],
+      "new_tick_counter": [
+        286
+      ]
+    },
+    "server/mage_stance_runtime.py": {
+      "base_bonus": [
+        112
+      ],
+      "rank_bonus": [
+        115,
+        158,
+        182
+      ]
+    }
+  },
+  "historical_video": {
+    "url": "https://www.youtube.com/watch?v=fJhIiENODO0&t=1517s",
+    "checked_clip_window_s": [
+      1512,
+      1529
+    ],
+    "saved_hud_frame_s": 1525,
+    "status": "No readable per-impact pair in saved frame. New clip not acquired."
+  },
+  "final_window_recording": {
+    "url": "https://www.youtube.com/watch?v=fJhIiENODO0",
+    "executable_hash_visible": false,
+    "fact_sheet": "mage-ice-flame-jony-quest-and-target.png",
+    "image_sha256": "b09cd583212544900ea8e5b446e4cf498b25c3cd528d281fa8870c38cb1a8df4",
+    "observations": [
+      {
+        "video_second": 1423,
+        "level": 4,
+        "context": "Knowledge Academy combat guide",
+        "selected_npc": "Training Scarecrow",
+        "npc_hp": [
+          203,
+          203
+        ],
+        "mp": [
+          308,
+          308
+        ],
+        "lesser_demon_objective": "0/1",
+        "source_frame_sha256": "21422909e897741a120590fcac26055efa7cf51babe749a3ba4a768f1adc8e6c"
+      },
+      {
+        "video_second": 1525,
+        "level": 4,
+        "context": "Knowledge Academy combat guide",
+        "selected_npc": "Training Scarecrow",
+        "npc_hp": [
+          203,
+          203
+        ],
+        "mp": [
+          267,
+          308
+        ],
+        "lesser_demon_objective": "Complete",
+        "source_frame_sha256": "2cec34dc23f4295aa0419c86c21911c78feecfc2ecfca1cf98d46a08681845aa"
+      },
+      {
+        "video_second": 1780,
+        "level": 1,
+        "context": "ordinary progression after tutorial",
+        "quotation_HP_MP": [
+          1311,
+          224
+        ]
+      }
+    ],
+    "target_at_cast": null,
+    "damage_pair": null
+  },
+  "original_result_path": {
+    "binary_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "blgame_u_sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e",
+    "result_opcode": 212,
+    "result_event_export": 26845,
+    "result_reader_rva": "0x1f46550",
+    "apply_infos_reader_rva": "0x1f44430",
+    "hp_records_reader_rva": "0x1e6ac10",
+    "native_dispatch_rva": "0x28859e0",
+    "find_by_stage_and_target_export": 8063,
+    "collect_by_stage_export": 8088,
+    "add_damage_queue_copy_rva": "0x1be79d7",
+    "predicted_target_event_export": 27866,
+    "predicted_targets_are_empty_damage_export": 8032,
+    "dummy_simulated_hp_loss_export": 16517,
+    "dummy_constant_hp_loss": 100,
+    "scope": "Observed packet and presented-result paths consume already supplied amounts. This does not yield the original server's per-stage damage weights."
+  }
+}

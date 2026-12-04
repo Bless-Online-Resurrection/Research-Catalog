@@ -1,0 +1,132 @@
+{
+  "steam_build": 3910747,
+  "installed_commit": "611068db91d377535c112219fd63014a3326520e",
+  "installed_receipt": "J:/Relocated/Artifacts/Bless-Skull-Cleaver-20261122/release-611068db/installed-receipt.json",
+  "source_matrix": "steam-3910747-charge-movement-pcskill-eng-1777.json",
+  "localization": {
+    "languages": [
+      "ENG",
+      "GER",
+      "KOR"
+    ],
+    "stance_snipe": {
+      "cids": [
+        401160,
+        402010,
+        402160,
+        404110
+      ],
+      "description_lines": [
+        2793,
+        2810,
+        2832,
+        2891
+      ],
+      "movement_penalty_percent": 50
+    },
+    "stance_berserker": {
+      "cids": [
+        210050,
+        210080,
+        210130,
+        210140,
+        210280,
+        210340,
+        210490,
+        210500,
+        210550,
+        210700,
+        210710,
+        210750,
+        210770,
+        211040
+      ],
+      "movement_penalty_percent": 25,
+      "example_description_line": 2446
+    },
+    "older_berserker": {
+      "cids": [
+        12450,
+        12453,
+        12490,
+        12494,
+        12500,
+        12504,
+        12570,
+        12575
+      ],
+      "movement_penalty_percent": 75,
+      "example_description_line": 2308
+    },
+    "focused_shot_401050": {
+      "description_line": 2781,
+      "allows_movement": true,
+      "attacker_movement_numeric_penalty": null
+    },
+    "focused_fire_402250": {
+      "description_line": 2842,
+      "allows_movement": true,
+      "attacker_movement_numeric_penalty": null,
+      "full_charge_target_slow_percent_per_hit": 5
+    }
+  },
+  "native": {
+    "exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "start": {
+      "opcode": 533,
+      "handler": "0x2892bb0",
+      "threshold_input_read": "0x2892c7d",
+      "scale_operation": "0x2892c86",
+      "scale_literal_rva": "0x418fd38",
+      "scale_literal_le": "6f12833a",
+      "scale_literal_f32": 0.0010000000474974513,
+      "output_write": "0x2892ce0",
+      "interpretation": "Threshold conversion, milliseconds to seconds."
+    },
+    "progress": {
+      "opcode": 91,
+      "handler": "0x2892d90",
+      "charge_section_store": "0x2892e78",
+      "remaining_time_offset": "0xa6c",
+      "time_delta": "0x2892e96–0x2892ea3",
+      "end_of_array_zero_store": "0x2892ead"
+    },
+    "effective_movement_param": {
+      "opcode": 661,
+      "wire_format": [
+        "Value f32",
+        "Type i32",
+        "PawnSID u32"
+      ],
+      "path": [
+        "0x2161060",
+        "NETHandler.SC_UPDATE_PARAM_REP",
+        "BLNetHandler.SC_UPDATE_PARAM_REP",
+        "UpdateParam (exports 20161 and 19954)",
+        "SetSingleParamData",
+        "MovePhysicsData.RunForwardSpeed / RunBackwardSpeed / FullRunForwardSpeed"
+      ],
+      "repinfo_exports": [
+        20161,
+        19954
+      ],
+      "setter_rva": "0x23292b0"
+    }
+  },
+  "installed": {
+    "scale_after_statuses": {
+      "stance_snipe": 0.5,
+      "stance_berserker": 0.75,
+      "focused_shot_and_focused_fire": 1
+    },
+    "same_scale_while_held": true,
+    "hold_deadline_seconds_after_final_stage": 5,
+    "speed_line": 5028,
+    "deadline_line": 7449
+  },
+  "open": [
+    "Observed effective multiplier with active buffs or slows in retail",
+    "Separate retail behavior during full-charge hold, including timeout",
+    "Exact retail numeric speed for base Focused Shot and Focused Fire"
+  ]
+}

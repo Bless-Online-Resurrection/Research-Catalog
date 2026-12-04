@@ -1,0 +1,141 @@
+{
+  "issues": [
+    947,
+    975,
+    1013
+  ],
+  "steam_build_for_statuses": 3910747,
+  "server_release": "4dfa85e32f81f5ac0b4b44b3b63628f60d37b1fa",
+  "release_receipt": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\arena-1783-certanon-v7\\installed-receipt.json",
+  "hero": "Paladin",
+  "level": 50,
+  "status": {
+    "active_tactic": 700010,
+    "available_other_saved_tactic": 700020,
+    "rank": 0,
+    "trigger_marker": 7520020,
+    "buff": 7520161,
+    "cooldown": 7520167,
+    "active_seconds": 4,
+    "cooldown_seconds": 90,
+    "heal_multiplier": 2,
+    "block_chance_add_pp": 100,
+    "spell_resist_chance_add_pp": 100,
+    "source_raw_chances_current_gear_pp": {
+      "block": 5,
+      "spell_resist": 3
+    },
+    "raw_before_chance_clamp_pp": {
+      "block": 105,
+      "spell_resist": 103
+    },
+    "overlap_scope": "Early first-hand footage/guide supports retaining Protection across a tactic switch while in the set. Final Steam execution in 700020 has no direct observation."
+  },
+  "installed_snapshot": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json",
+    "sha256": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+    "max_hp": 16125,
+    "weapon_cid": 11115008,
+    "damage_physical": [
+      372,
+      504
+    ],
+    "damage_magical": [
+      276,
+      337
+    ],
+    "installed_runtime": "Class exists with threshold and cooldown. No combat caller in code at this release. Old helper doubles direct block parameter and modifies resist_rating, while game status adds directly to both chance fields."
+  },
+  "threshold": {
+    "basis": "local owner-selected committed nonlethal loss after mitigation",
+    "lowest_loss": 6450,
+    "previous_value_does_not_trigger": 6449,
+    "HP_from_full_after_trigger": 9675,
+    "would_not_trigger_on_lethal": true,
+    "scope": "Protection applies to later hits; the triggering HP loss is kept."
+  },
+  "donor_adaptation": {
+    "build": "Bless Unleashed V3 CL63683",
+    "status": 801092,
+    "source": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-protective-shield-donor-v3.json",
+    "source_sha256": "6cf761fdd909c223250a7759bb7393b5a94555f801c648bcdb34401b07c7e861",
+    "authority": "OWNER-DECISIONS.md:39, Arena 1x1 gaps only",
+    "base_hp_ratio_pct": 30,
+    "base_hp_component": 4837,
+    "extra_power_in_control": 0,
+    "power_channel_assumption": "For self protection use Fighting Power and one physical weapon roll at proc creation, as in the already documented Steam adaptation. Spell channel equivalence is unproved.",
+    "protect_ratio": 1,
+    "cost_ratio": 0,
+    "n_da": 1,
+    "pvp_coefficient": 1,
+    "remaining_pool_at_depletion": 0,
+    "active_status_at_depletion": "End while cooldown keeps its earlier deadline, following donor pool expiration with original timing",
+    "controls_next_two_after_mitigation": [
+      3000,
+      3000
+    ],
+    "current_power": {
+      "fighting_power": 494,
+      "ability_power": 548,
+      "capacity_min_mid_max": [
+        5703,
+        5769,
+        5835
+      ],
+      "subsequent_losses_at_midpoint": [
+        0,
+        231
+      ],
+      "balance_after_each_at_midpoint": [
+        2769,
+        0
+      ],
+      "retribution_751200_raw_heal": "4483.075",
+      "retribution_during_active_shield_before_target_modifiers": "8966.150"
+    },
+    "with_wisdom_transfer": {
+      "fighting_power": 600,
+      "ability_power": 602,
+      "capacity_min_mid_max": [
+        5809,
+        5875,
+        5941
+      ],
+      "subsequent_losses_at_midpoint": [
+        0,
+        125
+      ],
+      "balance_after_each_at_midpoint": [
+        2875,
+        0
+      ],
+      "retribution_751200_raw_heal": "4643.455",
+      "retribution_during_active_shield_before_target_modifiers": "9286.910"
+    },
+    "overkill_order_control": {
+      "HP_before": 1000,
+      "damage_after_mitigation_before_pool": 7000,
+      "pool_before": 5769,
+      "expected_uncapped_loss": 1231,
+      "expected_committed_loss": 1000,
+      "expected_hp_after": 0,
+      "wrong_HP_if_capped_before_pool": 1000
+    },
+    "lifecycle_boundary": "Apply per-hit planning and commit pool consumption once with the accepted arena impact, including fully absorbed hits. Replay must not consume a second time. Keep periodic damage and reflection eligibility open."
+  },
+  "source_paths": {
+    "threshold": "server/paladin_threshold_shield.py:29",
+    "arena_before_cap": "server/arena_impacts.py:1169",
+    "arena_after_hp_save": "server/arena_impacts.py:1273",
+    "arena_replay": "server/arena_impacts.py:1092",
+    "npc_before_cap": "server/starter_campaign.py:1751",
+    "npc_after_hp_save": "server/starter_campaign.py:1769",
+    "retribution_heal": "server/starter_campaign.py:8382"
+  },
+  "remaining_original_questions": [
+    "Steam pool size and rank arithmetic",
+    "Origin of expiration on pool depletion in Steam",
+    "Protection on reflection/periodic hits",
+    "Final cross-tactic runtime witness"
+  ]
+}

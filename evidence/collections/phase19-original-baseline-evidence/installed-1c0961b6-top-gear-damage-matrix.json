@@ -1,0 +1,2048 @@
+{
+  "release": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+  "input_stances": "installed-1c0961b6-top-gear-stances-and-nodes.json",
+  "scope": "Three root slots per modeled stance and 8 Ranger charge releases. Midpoint is installed weapon policy. Bounds isolate weapon roll. Damage is per impact input; multi-hit schedules, no chain bonus, no target position condition, no temporary buffs, no critical, dodge, block, parry, caps or rounding on raw. Defensive projection applies direct ordinary hit armor gates and static receive amplification only. Healing raw is before receive-healing bonuses.",
+  "root_or_charge_rows": 50,
+  "weapon_damage_or_heal_rows": 39,
+  "attacker_stance_count": 14,
+  "defender_active_stance_count": 6,
+  "rows": [
+    {
+      "hero": "Hierionguard",
+      "stance": 140004,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 100088,
+      "cid": 141067,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Destroy",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.63",
+        "N_sws": "0",
+        "N_sa": "0.49",
+        "N_sps": "0",
+        "N_lv": "1.26"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        328,
+        547
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 0.95,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        513.5985,
+        579.13425,
+        644.67
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Rrr": 226,
+        "Paladin": 200,
+        "Bobby": 274,
+        "MagePedik": 343,
+        "atsasin": 254
+      }
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140004,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 100095,
+      "cid": 141074,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Draw Sword",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.13",
+        "N_sws": "0",
+        "N_sa": "0.1",
+        "N_sps": "0",
+        "N_lv": "0.39"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        328,
+        547
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 0.95,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        112.328,
+        125.85125,
+        139.3745
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Rrr": 49,
+        "Paladin": 44,
+        "Bobby": 60,
+        "MagePedik": 74,
+        "atsasin": 55
+      }
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140004,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 100102,
+      "cid": 141081,
+      "phase": "root",
+      "kind": "effect_only",
+      "name": "Encouraging Cheer",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0",
+        "N_sa": "0",
+        "N_sps": "0",
+        "N_lv": "0"
+      },
+      "dealing_amount": 0.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140001,
+      "active_stance": false,
+      "stance_in_deck": false,
+      "qte": 100001,
+      "cid": 141001,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Draw Sword",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.13",
+        "N_sws": "0",
+        "N_sa": "0.1",
+        "N_sps": "0",
+        "N_lv": "0.39"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        328,
+        547
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        118.24,
+        132.475,
+        146.71
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Rrr": 52,
+        "Paladin": 46,
+        "Bobby": 63,
+        "MagePedik": 78,
+        "atsasin": 58
+      }
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140001,
+      "active_stance": false,
+      "stance_in_deck": false,
+      "qte": 100009,
+      "cid": 141009,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Shield Attack",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.34",
+        "N_sws": "0",
+        "N_sa": "0.26",
+        "N_sps": "0",
+        "N_lv": "0.98"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        328,
+        547
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        304.78,
+        342.01,
+        379.24
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Rrr": 134,
+        "Paladin": 118,
+        "Bobby": 162,
+        "MagePedik": 202,
+        "atsasin": 150
+      }
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140001,
+      "active_stance": false,
+      "stance_in_deck": false,
+      "qte": 100017,
+      "cid": 141017,
+      "phase": "root",
+      "kind": "effect_only",
+      "name": "Shout",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0",
+        "N_sa": "0",
+        "N_sps": "0",
+        "N_lv": "0"
+      },
+      "dealing_amount": 0.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140002,
+      "active_stance": false,
+      "stance_in_deck": false,
+      "qte": 100024,
+      "cid": 141024,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Charge",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.36",
+        "N_sws": "0",
+        "N_sa": "0.28",
+        "N_sps": "0",
+        "N_lv": "0.98"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        328,
+        547
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        322.36,
+        361.78,
+        401.2
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Rrr": 141,
+        "Paladin": 125,
+        "Bobby": 171,
+        "MagePedik": 214,
+        "atsasin": 159
+      }
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140002,
+      "active_stance": false,
+      "stance_in_deck": false,
+      "qte": 100032,
+      "cid": 141032,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Draw Sword",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.13",
+        "N_sws": "0",
+        "N_sa": "0.1",
+        "N_sps": "0",
+        "N_lv": "0.39"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        328,
+        547
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        118.24,
+        132.475,
+        146.71
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Rrr": 52,
+        "Paladin": 46,
+        "Bobby": 63,
+        "MagePedik": 78,
+        "atsasin": 58
+      }
+    },
+    {
+      "hero": "Hierionguard",
+      "stance": 140002,
+      "active_stance": false,
+      "stance_in_deck": false,
+      "qte": 100039,
+      "cid": 141039,
+      "phase": "root",
+      "kind": "effect_only",
+      "name": "Breach",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0",
+        "N_sa": "0",
+        "N_sps": "0",
+        "N_lv": "0"
+      },
+      "dealing_amount": 0.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200020,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 221001,
+      "cid": 210220,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Brutal Smite",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.56",
+        "N_sws": "0",
+        "N_sa": "0.44",
+        "N_sps": "0",
+        "N_lv": "0.23"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        427,
+        712
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        570.14,
+        649.94,
+        729.74
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 225,
+        "Paladin": 225,
+        "Bobby": 308,
+        "MagePedik": 384,
+        "atsasin": 285
+      }
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200020,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 222001,
+      "cid": 210290,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Pull In",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.44",
+        "N_sws": "0",
+        "N_sa": "0.36",
+        "N_sps": "0",
+        "N_lv": "0.18"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        427,
+        712
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        459.76,
+        522.46,
+        585.16
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 181,
+        "Paladin": 181,
+        "Bobby": 247,
+        "MagePedik": 309,
+        "atsasin": 229
+      }
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200020,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 223001,
+      "cid": 210860,
+      "phase": "root",
+      "kind": "effect_only",
+      "name": "Furious Cry",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0",
+        "N_sa": "0",
+        "N_sps": "0",
+        "N_lv": "0"
+      },
+      "dealing_amount": 0.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200010,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 211001,
+      "cid": 210010,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Rapid Slash",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.24",
+        "N_sws": "0",
+        "N_sa": "0.19",
+        "N_sps": "0",
+        "N_lv": "0.1"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        427,
+        712
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        250.0,
+        284.2,
+        318.4
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 98,
+        "Paladin": 98,
+        "Bobby": 135,
+        "MagePedik": 168,
+        "atsasin": 125
+      }
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200010,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 212001,
+      "cid": 210080,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Skull Crusher",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.17",
+        "N_sws": "0",
+        "N_sa": "0.12",
+        "N_sps": "0",
+        "N_lv": "0.18"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        427,
+        712
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        174.55,
+        198.775,
+        223.0
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 69,
+        "Paladin": 69,
+        "Bobby": 94,
+        "MagePedik": 118,
+        "atsasin": 87
+      }
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200010,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 213001,
+      "cid": 210150,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Whirlwind",
+      "damage_type": "physical",
+      "firing_type": "multi_hit",
+      "source_coefficients": {
+        "N_sw": "0.2",
+        "N_sws": "0",
+        "N_sa": "0.15",
+        "N_sps": "0",
+        "N_lv": "0.08"
+      },
+      "dealing_amount": 5.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        427,
+        712
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        200.6,
+        229.1,
+        257.6
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 79,
+        "Paladin": 79,
+        "Bobby": 108,
+        "MagePedik": 136,
+        "atsasin": 101
+      }
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700010,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 721001,
+      "cid": 751150,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Strike",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.2",
+        "N_sws": "0",
+        "N_sa": "0.16",
+        "N_sps": "0",
+        "N_lv": "0.41"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        276,
+        337
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        174.94,
+        188.14,
+        201.34
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 65,
+        "Rrr": 74,
+        "Bobby": 89,
+        "MagePedik": 111,
+        "atsasin": 83
+      }
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700010,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 722001,
+      "cid": 751200,
+      "phase": "root",
+      "kind": "heal",
+      "name": "Retribution",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "9.31",
+        "N_sa": "0",
+        "N_sps": "2.97",
+        "N_lv": "0"
+      },
+      "dealing_amount": 0.0,
+      "healing_amount": 2.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        276,
+        337
+      ],
+      "rank_zero_applied_damage_multiplier": 1,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        4199.12,
+        4483.075,
+        4767.03
+      ]
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700010,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 723001,
+      "cid": 751250,
+      "phase": "root",
+      "kind": "effect_only",
+      "name": "Brand",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0",
+        "N_sa": "0",
+        "N_sps": "0",
+        "N_lv": "0"
+      },
+      "dealing_amount": 0.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 711001,
+      "cid": 751010,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Verdict",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.73",
+        "N_sws": "0",
+        "N_sa": "0.44",
+        "N_sps": "0",
+        "N_lv": "0.99"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        276,
+        337
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        539.42,
+        587.6,
+        635.78
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 588,
+        "Rrr": 588,
+        "Bobby": 588,
+        "MagePedik": 588,
+        "atsasin": 588
+      }
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 712001,
+      "cid": 751060,
+      "phase": "root",
+      "kind": "effect_only",
+      "name": "Punishment Chain",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0",
+        "N_sa": "0",
+        "N_sps": "0",
+        "N_lv": "0"
+      },
+      "dealing_amount": 0.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 713001,
+      "cid": 751110,
+      "phase": "root",
+      "kind": "effect_only",
+      "name": "Brand",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0",
+        "N_sa": "0",
+        "N_sps": "0",
+        "N_lv": "0"
+      },
+      "dealing_amount": 0.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400010,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 401000,
+      "cid": 401010,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Fire",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.26",
+        "N_sws": "0",
+        "N_sa": "0.22",
+        "N_sps": "0",
+        "N_lv": "0.57"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        285.6,
+        337.47,
+        389.34
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 117,
+        "Rrr": 132,
+        "Paladin": 117,
+        "MagePedik": 200,
+        "atsasin": 148
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400010,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 401110,
+      "cid": 401110,
+      "phase": "root",
+      "kind": "charge_activation",
+      "name": "Focused Shot",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.19",
+        "N_sws": "0",
+        "N_sa": "0.16",
+        "N_sps": "0",
+        "N_lv": "0.41"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400010,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 401210,
+      "cid": 401210,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Binding Arrow",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.11",
+        "N_sws": "0",
+        "N_sa": "0.16",
+        "N_sps": "0",
+        "N_lv": "0.24"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        171.9,
+        193.845,
+        215.79
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 67,
+        "Rrr": 76,
+        "Paladin": 67,
+        "MagePedik": 115,
+        "atsasin": 85
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400010,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": null,
+      "cid": 401111,
+      "phase": "charge_release",
+      "kind": "damage",
+      "name": "[Temp] Focused Shot",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.19",
+        "N_sws": "0",
+        "N_sa": "0.16",
+        "N_sps": "0",
+        "N_lv": "0.41"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        210.0,
+        247.905,
+        285.81
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 86,
+        "Rrr": 97,
+        "Paladin": 86,
+        "MagePedik": 147,
+        "atsasin": 109
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400010,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": null,
+      "cid": 401112,
+      "phase": "charge_release",
+      "kind": "damage",
+      "name": "[Temp] Focused Shot",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.94",
+        "N_sws": "0",
+        "N_sa": "0.76",
+        "N_sps": "0",
+        "N_lv": "2.02"
+      },
+      "dealing_amount": 15.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        992.0,
+        1179.53,
+        1367.06
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 408,
+        "Rrr": 461,
+        "Paladin": 408,
+        "MagePedik": 698,
+        "atsasin": 518
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 402010,
+      "cid": 402010,
+      "phase": "root",
+      "kind": "charge_activation",
+      "name": "Snipe",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.11",
+        "N_sws": "0",
+        "N_sa": "0.09",
+        "N_sps": "0",
+        "N_lv": "0.23"
+      },
+      "dealing_amount": 5.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 402110,
+      "cid": 402110,
+      "phase": "root",
+      "kind": "charge_activation",
+      "name": "Focused Shot",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.19",
+        "N_sws": "0",
+        "N_sa": "0.16",
+        "N_sps": "0",
+        "N_lv": "0.41"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 402210,
+      "cid": 402210,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Poison Arrow",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.34",
+        "N_sws": "0",
+        "N_sa": "0.28",
+        "N_sps": "0",
+        "N_lv": "0.73"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        364.9,
+        432.73,
+        500.56
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 150,
+        "Rrr": 169,
+        "Paladin": 150,
+        "MagePedik": 256,
+        "atsasin": 190
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": null,
+      "cid": 402011,
+      "phase": "charge_release",
+      "kind": "damage",
+      "name": "[Temp] Snipe",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.11",
+        "N_sws": "0",
+        "N_sa": "0.09",
+        "N_sps": "0",
+        "N_lv": "0.23"
+      },
+      "dealing_amount": 5.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.1,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        131.725,
+        155.8645,
+        180.004
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 54,
+        "Rrr": 61,
+        "Paladin": 54,
+        "MagePedik": 92,
+        "atsasin": 68
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": null,
+      "cid": 402012,
+      "phase": "charge_release",
+      "kind": "damage",
+      "name": "[Temp] Snipe",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.58",
+        "N_sws": "0",
+        "N_sa": "0.47",
+        "N_sps": "0",
+        "N_lv": "1.24"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.1,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        672.375,
+        799.656,
+        926.937
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 277,
+        "Rrr": 313,
+        "Paladin": 277,
+        "MagePedik": 473,
+        "atsasin": 351
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": null,
+      "cid": 402013,
+      "phase": "charge_release",
+      "kind": "damage",
+      "name": "[Temp] Snipe",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "1.12",
+        "N_sws": "0",
+        "N_sa": "0.91",
+        "N_sps": "0",
+        "N_lv": "2.42"
+      },
+      "dealing_amount": 12.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.1,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        1297.835,
+        1543.619,
+        1789.403
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 534,
+        "Rrr": 604,
+        "Paladin": 534,
+        "MagePedik": 913,
+        "atsasin": 677
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": null,
+      "cid": 402014,
+      "phase": "charge_release",
+      "kind": "damage",
+      "name": "[Temp] Snipe",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "2.05",
+        "N_sws": "0",
+        "N_sa": "1.67",
+        "N_sps": "0",
+        "N_lv": "4.45"
+      },
+      "dealing_amount": 15.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.1,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        2372.315,
+        2822.1875,
+        3272.06
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 976,
+        "Rrr": 1103,
+        "Paladin": 976,
+        "MagePedik": 1669,
+        "atsasin": 1239
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": null,
+      "cid": 402111,
+      "phase": "charge_release",
+      "kind": "damage",
+      "name": "[Temp] Focused Shot",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.19",
+        "N_sws": "0",
+        "N_sa": "0.16",
+        "N_sps": "0",
+        "N_lv": "0.41"
+      },
+      "dealing_amount": 8.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.1,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        231.0,
+        272.6955,
+        314.391
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 94,
+        "Rrr": 107,
+        "Paladin": 94,
+        "MagePedik": 161,
+        "atsasin": 120
+      }
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400020,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": null,
+      "cid": 402112,
+      "phase": "charge_release",
+      "kind": "damage",
+      "name": "[Temp] Focused Shot",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.94",
+        "N_sws": "0",
+        "N_sa": "0.76",
+        "N_sps": "0",
+        "N_lv": "2.02"
+      },
+      "dealing_amount": 15.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        370,
+        769
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.1,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        1091.2,
+        1297.483,
+        1503.766
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 449,
+        "Rrr": 507,
+        "Paladin": 449,
+        "MagePedik": 768,
+        "atsasin": 569
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 502,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 521001,
+      "cid": 541011,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Magic Bolt",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.1908",
+        "N_sa": "0",
+        "N_sps": "0.1299",
+        "N_lv": "0.6043"
+      },
+      "dealing_amount": 9.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        455,
+        683
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        201.2411,
+        222.9923,
+        244.7435
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 223,
+        "Rrr": 223,
+        "Paladin": 223,
+        "Bobby": 223,
+        "atsasin": 223
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 502,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 522001,
+      "cid": 541180,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Biting Cold",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.6705",
+        "N_sa": "0",
+        "N_sps": "0.4563",
+        "N_lv": "0"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        455,
+        683
+      ],
+      "rank_zero_applied_damage_multiplier": 1.05,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        598.78896,
+        679.04781,
+        759.30666
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 679,
+        "Rrr": 679,
+        "Paladin": 679,
+        "Bobby": 679,
+        "atsasin": 679
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 502,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 523001,
+      "cid": 541210,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Frozen Ground",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.3133",
+        "N_sa": "0",
+        "N_sps": "0.2131",
+        "N_lv": "0"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        455,
+        683
+      ],
+      "rank_zero_applied_damage_multiplier": 1.05,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        280.28322,
+        317.78523,
+        355.28724
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 318,
+        "Rrr": 318,
+        "Paladin": 318,
+        "Bobby": 318,
+        "atsasin": 318
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 501,
+      "active_stance": false,
+      "stance_in_deck": false,
+      "qte": 511001,
+      "cid": 541010,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Magic Bolt",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.1908",
+        "N_sa": "0",
+        "N_sps": "0.1299",
+        "N_lv": "0.6043"
+      },
+      "dealing_amount": 9.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        455,
+        683
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        201.2411,
+        222.9923,
+        244.7435
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 223,
+        "Rrr": 223,
+        "Paladin": 223,
+        "Bobby": 223,
+        "atsasin": 223
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 501,
+      "active_stance": false,
+      "stance_in_deck": false,
+      "qte": 512001,
+      "cid": 541080,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Kindle",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.3355",
+        "N_sa": "0",
+        "N_sps": "0.2284",
+        "N_lv": "0"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        455,
+        683
+      ],
+      "rank_zero_applied_damage_multiplier": 1.05,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        300.1909,
+        340.35026,
+        380.5096
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 340,
+        "Rrr": 340,
+        "Paladin": 340,
+        "Bobby": 340,
+        "atsasin": 340
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 501,
+      "active_stance": false,
+      "stance_in_deck": false,
+      "qte": 513001,
+      "cid": 541120,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Fiery Eruption",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.3467",
+        "N_sa": "0",
+        "N_sps": "0.2359",
+        "N_lv": "0"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        455,
+        683
+      ],
+      "rank_zero_applied_damage_multiplier": 1.05,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        310.10133,
+        351.60132,
+        393.10131
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 352,
+        "Rrr": 352,
+        "Paladin": 352,
+        "Bobby": 352,
+        "atsasin": 352
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 504,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 541001,
+      "cid": 541360,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Ice Flame",
+      "damage_type": "magical",
+      "firing_type": "multi_strike",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.5136",
+        "N_sa": "0",
+        "N_sps": "0.3498",
+        "N_lv": "0"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        455,
+        683
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        437.2222,
+        495.7726,
+        554.323
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 496,
+        "Rrr": 496,
+        "Paladin": 496,
+        "Bobby": 496,
+        "atsasin": 496
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 504,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 542001,
+      "cid": 541370,
+      "phase": "root",
+      "kind": "effect_only",
+      "name": "Static Charge",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0",
+        "N_sa": "0",
+        "N_sps": "0",
+        "N_lv": "0"
+      },
+      "dealing_amount": 0.0,
+      "healing_amount": 0.0
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 504,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 543001,
+      "cid": 541390,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Chilling Wind",
+      "damage_type": "magical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.3355",
+        "N_sa": "0",
+        "N_sps": "0.2284",
+        "N_lv": "0"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        372,
+        504
+      ],
+      "weapon_range_spell": [
+        455,
+        683
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        285.8961,
+        324.1431,
+        362.3901
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 324,
+        "Rrr": 324,
+        "Paladin": 324,
+        "Bobby": 324,
+        "atsasin": 324
+      }
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300020,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 321001,
+      "cid": 1310220,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Ambush",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "1.053",
+        "N_sws": "0",
+        "N_sa": "0.441",
+        "N_sps": "0",
+        "N_lv": "0.576"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        284,
+        591
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        550.234,
+        711.8695,
+        873.505
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 246,
+        "Rrr": 278,
+        "Paladin": 246,
+        "Bobby": 337,
+        "MagePedik": 421
+      },
+      "half_offhand_candidate_unchanged_other_inputs": {
+        "phys_combined_range": [
+          426.0,
+          886.5
+        ],
+        "raw_mean": 942.21325,
+        "raw_mean_with_source_weight_bonus_candidate": 948.82825
+      },
+      "raw_with_source_weight_bonus_candidate": [
+        556.849,
+        718.4845,
+        880.12
+      ],
+      "ordinary_loss_after_enabling_steam_medium_status_350170": {
+        "Hierionguard": 248,
+        "Rrr": 281,
+        "Paladin": 248,
+        "Bobby": 340,
+        "MagePedik": 425
+      }
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300020,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 322001,
+      "cid": 1310290,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Hack",
+      "damage_type": "physical",
+      "firing_type": "multi_strike",
+      "source_coefficients": {
+        "N_sw": "0.315",
+        "N_sws": "0",
+        "N_sa": "0.144",
+        "N_sps": "0",
+        "N_lv": "0.189"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        284,
+        591
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        172.198,
+        220.5505,
+        268.903
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 76,
+        "Rrr": 86,
+        "Paladin": 76,
+        "Bobby": 104,
+        "MagePedik": 130
+      },
+      "half_offhand_candidate_unchanged_other_inputs": {
+        "phys_combined_range": [
+          426.0,
+          886.5
+        ],
+        "raw_mean": 289.45675,
+        "raw_mean_with_source_weight_bonus_candidate": 291.61675
+      },
+      "raw_with_source_weight_bonus_candidate": [
+        174.358,
+        222.7105,
+        271.063
+      ],
+      "ordinary_loss_after_enabling_steam_medium_status_350170": {
+        "Hierionguard": 77,
+        "Rrr": 87,
+        "Paladin": 77,
+        "Bobby": 105,
+        "MagePedik": 132
+      }
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300020,
+      "active_stance": true,
+      "stance_in_deck": true,
+      "qte": 323001,
+      "cid": 1310360,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Massacre",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.54",
+        "N_sws": "0",
+        "N_sa": "0.351",
+        "N_sps": "0",
+        "N_lv": "0.454"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        284,
+        591
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        353.262,
+        436.152,
+        519.042
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 151,
+        "Rrr": 171,
+        "Paladin": 151,
+        "Bobby": 207,
+        "MagePedik": 258
+      },
+      "half_offhand_candidate_unchanged_other_inputs": {
+        "phys_combined_range": [
+          426.0,
+          886.5
+        ],
+        "raw_mean": 554.277,
+        "raw_mean_with_source_weight_bonus_candidate": 559.542
+      },
+      "raw_with_source_weight_bonus_candidate": [
+        358.527,
+        441.417,
+        524.307
+      ],
+      "ordinary_loss_after_enabling_steam_medium_status_350170": {
+        "Hierionguard": 153,
+        "Rrr": 173,
+        "Paladin": 153,
+        "Bobby": 209,
+        "MagePedik": 261
+      }
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300010,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 311001,
+      "cid": 1320010,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Mutilate",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.491",
+        "N_sws": "0",
+        "N_sa": "0.203",
+        "N_sps": "0",
+        "N_lv": "0.261"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        284,
+        591
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        255.4,
+        330.7685,
+        406.137
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 114,
+        "Rrr": 129,
+        "Paladin": 114,
+        "Bobby": 157,
+        "MagePedik": 196
+      },
+      "half_offhand_candidate_unchanged_other_inputs": {
+        "phys_combined_range": [
+          426.0,
+          886.5
+        ],
+        "raw_mean": 438.17475,
+        "raw_mean_with_source_weight_bonus_candidate": 441.21975
+      },
+      "raw_with_source_weight_bonus_candidate": [
+        258.445,
+        333.8135,
+        409.182
+      ],
+      "ordinary_loss_after_enabling_steam_medium_status_350170": {
+        "Hierionguard": 115,
+        "Rrr": 131,
+        "Paladin": 115,
+        "Bobby": 158,
+        "MagePedik": 197
+      }
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300010,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 312001,
+      "cid": 1310080,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Strangulate",
+      "damage_type": "physical",
+      "firing_type": "shooting",
+      "source_coefficients": {
+        "N_sw": "0.702",
+        "N_sws": "0",
+        "N_sa": "0.288",
+        "N_sps": "0",
+        "N_lv": "0.378"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        284,
+        591
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        363.844,
+        471.601,
+        579.358
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 163,
+        "Rrr": 184,
+        "Paladin": 163,
+        "Bobby": 223,
+        "MagePedik": 279
+      },
+      "half_offhand_candidate_unchanged_other_inputs": {
+        "phys_combined_range": [
+          426.0,
+          886.5
+        ],
+        "raw_mean": 625.1635,
+        "raw_mean_with_source_weight_bonus_candidate": 629.4835
+      },
+      "raw_with_source_weight_bonus_candidate": [
+        368.164,
+        475.921,
+        583.678
+      ],
+      "ordinary_loss_after_enabling_steam_medium_status_350170": {
+        "Hierionguard": 165,
+        "Rrr": 186,
+        "Paladin": 165,
+        "Bobby": 225,
+        "MagePedik": 282
+      }
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300010,
+      "active_stance": false,
+      "stance_in_deck": true,
+      "qte": 313001,
+      "cid": 1310150,
+      "phase": "root",
+      "kind": "damage",
+      "name": "Shadow Slash",
+      "damage_type": "physical",
+      "firing_type": "multi_strike",
+      "source_coefficients": {
+        "N_sw": "0.351",
+        "N_sws": "0",
+        "N_sa": "0.144",
+        "N_sps": "0",
+        "N_lv": "0.189"
+      },
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "weapon_range_phys": [
+        284,
+        591
+      ],
+      "weapon_range_spell": [
+        0,
+        0
+      ],
+      "rank_zero_applied_damage_multiplier": 1.0,
+      "raw_floor_mean_ceiling_for_single_impact_before_target": [
+        182.422,
+        236.3005,
+        290.179
+      ],
+      "ordinary_loss_against_current_defenders": {
+        "Hierionguard": 82,
+        "Rrr": 92,
+        "Paladin": 82,
+        "Bobby": 112,
+        "MagePedik": 140
+      },
+      "half_offhand_candidate_unchanged_other_inputs": {
+        "phys_combined_range": [
+          426.0,
+          886.5
+        ],
+        "raw_mean": 313.08175,
+        "raw_mean_with_source_weight_bonus_candidate": 315.24175
+      },
+      "raw_with_source_weight_bonus_candidate": [
+        184.582,
+        238.4605,
+        292.339
+      ],
+      "ordinary_loss_after_enabling_steam_medium_status_350170": {
+        "Hierionguard": 82,
+        "Rrr": 93,
+        "Paladin": 82,
+        "Bobby": 113,
+        "MagePedik": 141
+      }
+    }
+  ],
+  "assassin_350170_correction": {
+    "reason": "Steam 350170 is authored for seven medium pieces. Installed class_armor_bonuses[assassin] is None and the saved atsasin has no selected parameter-growth statuses.",
+    "corrected_rows": 6,
+    "replacement": "installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json"
+  }
+}

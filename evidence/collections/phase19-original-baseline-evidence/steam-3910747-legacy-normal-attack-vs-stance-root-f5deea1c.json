@@ -1,0 +1,116 @@
+{
+  "steam_build": 3910747,
+  "issues": [
+    1013,
+    975,
+    193
+  ],
+  "verified_install": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "source": {
+    "exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "script_sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e",
+    "default_input_sha256": "3e2c07824e0a4daaaefa0550a05ca2e4300d945a12251ca0b01d18d2d5db11c8",
+    "pcinfo_xml_sha256": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f"
+  },
+  "request": {
+    "config_key": "T",
+    "config_action": "ToggleNormalAttack",
+    "script_export": 18201,
+    "opcode": 711,
+    "fields": [
+      "TargetSID"
+    ],
+    "rvas": [
+      "0x22F15D0",
+      "0x22742F0",
+      "0x1E63AE0",
+      "0x1E1F380"
+    ]
+  },
+  "cancel": {
+    "opcode": 541,
+    "rvas": [
+      "0x2274310",
+      "0x1DCFB40",
+      "0x1DB4910"
+    ],
+    "fields": []
+  },
+  "start": {
+    "opcode": 133,
+    "fields": [
+      "EquipType",
+      "AttackerSID",
+      "AttackPeriodMs",
+      "ApplyMomentMs",
+      "SequenceNumber",
+      "TargetSID"
+    ],
+    "rvas": [
+      "0x1E23750",
+      "0x288FCB0",
+      "0x21F6EB0"
+    ],
+    "script_exports": [
+      30876,
+      57209
+    ],
+    "guardian_animations": {
+      "class_enum": 1,
+      "equip_enum": 0,
+      "rows": [
+        {
+          "key": 100001,
+          "period_s": 0.6,
+          "apply_s": 0.27
+        },
+        {
+          "key": 100002,
+          "period_s": 0.6,
+          "apply_s": 0.49
+        },
+        {
+          "key": 100003,
+          "period_s": 0.6,
+          "apply_s": 0.251
+        }
+      ]
+    }
+  },
+  "apply": {
+    "opcode": 460,
+    "fields": [
+      "TargetSID",
+      "AttackerSID",
+      "Damage",
+      "ApplyMomentMs",
+      "AttackChance"
+    ],
+    "rvas": [
+      "0x1E28D00",
+      "0x2884A50",
+      "0x2879020"
+    ],
+    "script_export": 8021,
+    "presentation": {
+      "damage_kind": 0,
+      "result_key": -2,
+      "storage": "NormalAttackDamageList",
+      "ordinary_wire": 6,
+      "ordinary_script": 7
+    }
+  },
+  "installed_route": {
+    "opcode": 711,
+    "selection": "self.deck.stance_roots(self.chain.current_stance)[0]",
+    "guardian_examples": {
+      "Gladiatorial": 141001,
+      "Charge": 141024
+    }
+  },
+  "open": [
+    "effective T input routing in the final retail game",
+    "retail response to CS711 for Guardian in PvP",
+    "normal auto-attack damage formula"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "private_file_hash_mismatches": [
+    "ini/BLEngine.ini"
+  ],
+  "file_hash_mismatches": 0,
+  "runtime": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261117-193215-cd374e33",
+  "previous_pid": 42196,
+  "migrations": "none",
+  "main_sha": "8ca736761c54013d7c088946560d2524015d7de1",
+  "manifest": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-8ca73676\\release-manifest.json",
+  "pid": 41388,
+  "stderr_bytes": 0,
+  "ports": [
+    {
+      "LocalPort": 9994,
+      "OwningProcess": 41388
+    },
+    {
+      "LocalPort": 9993,
+      "OwningProcess": 41388
+    }
+  ],
+  "backup": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-8ca73676\\database-backups-after-close",
+  "previous_main": "3e0a0a663184ee37cf7650f791d8b3f9021d1578",
+  "started_utc": "2026-11-17T22:32:15.17495+03:00",
+  "release_id": "bless-20261117-return-8ca73676",
+  "verified_tracked_files": 172,
+  "admin_operations": "none",
+  "tree": "76a52902d5bab03c5f1bf0ae6862cd0b1a6c4cdb",
+  "ready": true,
+  "client_delivery": "not verified; QA physicalEscSTOP retained",
+  "utc": "2026-11-17T19:33:08.0659319Z",
+  "private_file_difference_explanation": "BLEngine.ini changed at 22:31:34+03:00 before server stop/start, following author closing client: only WinDrv.Accessibility section and its six StickyKeys/ToggleKeys/FilterKeys settings removed. Installer did not write client INI. Other private files match.",
+  "restart_fix_scope": "PR1632 skips character_list_delay after CS846 restart; initial character-list delay preserved. Gameplay unverified."
+}

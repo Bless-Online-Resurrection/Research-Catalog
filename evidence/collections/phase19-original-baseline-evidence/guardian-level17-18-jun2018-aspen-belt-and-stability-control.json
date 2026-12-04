@@ -1,0 +1,194 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ",
+    "publisher": "DoctorDDub",
+    "publication_date": "2018-06-02",
+    "scope": "Original English Steam Early Access, publication after 1.0.0.4. Exact capture date and executable hash are unavailable."
+  },
+  "column_order": [
+    "Strength",
+    "Agility",
+    "Intelligence",
+    "Wisdom",
+    "Vitality",
+    "Stability",
+    "Fighting Power",
+    "Maximum Health",
+    "Dodge",
+    "Critical Hit",
+    "Acceleration",
+    "Physical Defense"
+  ],
+  "same_level18_belt_swap": {
+    "time_seconds_approx": [
+      9930,
+      9950
+    ],
+    "gear_score_before_and_after": 2010,
+    "before": [
+      113,
+      28,
+      15,
+      15,
+      246,
+      61,
+      127,
+      6150,
+      7,
+      45,
+      45,
+      831
+    ],
+    "after": [
+      119,
+      22,
+      15,
+      15,
+      246,
+      61,
+      130,
+      6150,
+      6,
+      45,
+      45,
+      839
+    ],
+    "swap_log": {
+      "Strength": 6,
+      "Agility": -6
+    },
+    "comparison_tooltip_seconds_approx": 9972,
+    "before_item": {
+      "name": "Meticulous Girdle of the Traitor",
+      "weight": "Light Armor",
+      "gear_score": 130,
+      "Physical Defense": 69,
+      "Agility": 6,
+      "Vitality": 7,
+      "Stability": 2,
+      "pattern": "Old Tree Pattern"
+    },
+    "after_item": {
+      "name": "Stalwart Belt of the Traitor",
+      "weight": "Medium Armor",
+      "gear_score": 130,
+      "Physical Defense": 79,
+      "Strength": 6,
+      "Vitality": 7,
+      "Stability": 2,
+      "pattern": "Old Tree Pattern"
+    },
+    "derivative_fit": "Strength + floor(Agility/2) yields 127 and 130 independently. The real HP does not change when only Strength and Agility change. Wearing the medium belt also changes armor weight. Score alone does not distinguish the two configurations."
+  },
+  "same_level17_three_piece_activation": {
+    "gear_transition": [
+      2023,
+      2075
+    ],
+    "time_seconds_approx": [
+      2178,
+      2782,
+      2807
+    ],
+    "before_panel": [
+      111,
+      27,
+      15,
+      15,
+      248,
+      45,
+      124,
+      6200,
+      7,
+      33,
+      33,
+      760
+    ],
+    "after_panel": [
+      111,
+      27,
+      15,
+      15,
+      250,
+      59,
+      124,
+      6250,
+      7,
+      44,
+      44,
+      873
+    ],
+    "item_equipped": "Stalwart Sabatons of the Traitor",
+    "worn_honest_set_counts": [
+      2,
+      3
+    ],
+    "tooltip_effect_at_3_pieces": {
+      "Stability": 14,
+      "Physical Defense": 228
+    },
+    "same_level_net_measured": {
+      "Stability": 14,
+      "Critical Hit": 11,
+      "Acceleration": 11,
+      "Vitality": 2,
+      "HP": 50,
+      "Physical Defense": 113
+    },
+    "derivative_fit": "Floor(3 * Stability / 4) matches 33 at Stability 45, 44 at 59 and 45 at 61. The set supplies no direct Critical Hit or Acceleration in the shown tooltip. The snapshot alone cannot establish the conversion for arbitrary levels or all effects.",
+    "stability_calibration_limit": "The known equipment changes account for the shift from displayed Stability 45 to 59. Intrinsic Stability still requires prior item contributions and active Abilities."
+  },
+  "conditional_primary_candidates": {
+    "hypotheses": "No other equipped item or active effect adds Agility, Intelligence or Wisdom in the June belt-normalized Aspen frame. Historical growth pattern transfers from level 1 to 18. The FP control transfers between the referenced observations.",
+    "field_order": [
+      "Strength",
+      "Agility",
+      "Intelligence",
+      "Wisdom"
+    ],
+    "rows": {
+      "1": [
+        14,
+        9,
+        7,
+        7
+      ],
+      "5": [
+        22,
+        12,
+        9,
+        9
+      ],
+      "10": [
+        32,
+        16,
+        11,
+        11
+      ],
+      "12": [
+        36,
+        17,
+        12,
+        12
+      ]
+    },
+    "proven_agility_item_contribution": 6,
+    "limit": "The earlier 28 Agility is explained by a 6-point belt. The normalized Agility 22 is an observed equipped total; other gear and statuses are not all isolated."
+  },
+  "references": [
+    {
+      "file": "guardian-level17-18-jun2018-aspen-expanded-info.json",
+      "sha256": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718"
+    },
+    {
+      "file": "guardian-level5-11-april-growth-followup.json",
+      "sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b"
+    }
+  ],
+  "image_sha256": {
+    "guardian-level18-jun2018-aspen-after-belt-swap.png": "23082cc297ae356b6d7be14eeeb5d9535ad870761509224d6bcc526c3cc43e4e",
+    "guardian-level18-jun2018-aspen-belt-tooltip-comparison.png": "4e19956c79b5e66daa3b29de95951abf4fbfc21e8037ea970ca807c9b9f1da04",
+    "guardian-level17-jun2018-aspen-stalwart-two-pieces.png": "88dbcdecabb7f079a8fd71389bd29f6da41e46820b23157be67e912df37717ee",
+    "guardian-level17-jun2018-aspen-stalwart-three-pieces.png": "5aa031fbf8f2eaabd3c82da855f81123dd8abc40b7303d5e4766cb00ff33246d"
+  }
+}

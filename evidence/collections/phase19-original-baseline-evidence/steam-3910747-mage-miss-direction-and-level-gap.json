@@ -1,0 +1,100 @@
+{
+  "target": "Steam 3910747 data. Recorded final shutdown window; executable build ID is not visible in the recording.",
+  "observation": {
+    "character": "Masterbaiter",
+    "class": "Mage",
+    "pc": 7,
+    "target_pc": 8,
+    "target_quest_npcs": [
+      {
+        "code": "G09_RedMask01",
+        "cid": 141254,
+        "level": 8
+      },
+      {
+        "code": "G09_RedMask02",
+        "cid": 141262,
+        "level": 8
+      }
+    ],
+    "one_level_gap_table_value": 0,
+    "frame_seconds": 817.7,
+    "video": "https://www.youtube.com/watch?v=gMZBkrylj9s&t=817s",
+    "read": "Red MISS above and right of the left quest enemy, distinct from the two incoming damage values and the later successful violet attack on the right enemy.",
+    "verified": "The red status has a hostile recipient. The level-gap-only check assigns zero probability at +1.",
+    "open": "MISS versus MISS_DOT, exact action and effective active rating or chance. This is not a numeric SpellHitChance point."
+  },
+  "ui": {
+    "source_container": {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/CookedContent/GameResource/BLUIBattleMessage.upk",
+      "sha256": "1e7a769022bee12c310b6b709ee718e46ff35938d9c4ef5861cdae167bee63b2"
+    },
+    "asset_offset": 1508,
+    "asset_bytes": 218016,
+    "asset_sha256": "e93d9a3c0c90b952a9d3e34b5fc4563efa5d86aaad7e3fe6804d724d282fcf70",
+    "decompiler": "JPEXS FFDec 26.4.0",
+    "script_class": "bless.ui.BattleMessageView",
+    "class_source_sha256": "82a293aacc0b81ed7b45f21761d0623a7807c073b4dfeb55963288985c733367",
+    "hostile": {
+      "asset_path": [
+        40,
+        4,
+        3,
+        2
+      ],
+      "frame": 1,
+      "glyph": "#ffd8d8",
+      "glow": "#dc0101",
+      "offset": [
+        100,
+        -70
+      ]
+    },
+    "friendly": {
+      "asset_path": [
+        40,
+        26,
+        12,
+        11
+      ],
+      "frame": 7,
+      "glyph": "#f7f7f7",
+      "offset": [
+        -60,
+        70
+      ]
+    },
+    "independent_axis_jitter_px": [
+      -50,
+      50
+    ],
+    "damage_suffix": "Parry and Block retain EStatusCombination. With positive nDamage, the script appends a hyphen and the amount. Miss, periodic miss, Dodge and Resist use the status word.",
+    "english_direct_and_dot_miss_same_label": true
+  },
+  "sources": [
+    {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/GameStringInfo.ENG",
+      "sha256": "02388594b5c3cb7c30e917e1ef20dd201c4b5853c66be8f1e5c14e5fc3637614"
+    },
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCInfo.xml",
+      "sha256": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f"
+    },
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/NPCInfo.xml",
+      "sha256": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161"
+    },
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/QuestInfo.xml",
+      "sha256": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-mage-magic-bolt-critical-control.json",
+      "sha256": "f1fb4543e781abfaadeb4230883e7d1758cd1ca44db03146b298453bc8bc7ccd"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-final-steam-magic-bolt-critical-49.png",
+      "sha256": "0627a5c71c8a662edfa1908521e5f799a47bb780b71efc20c3e0fa20b4aee75b"
+    }
+  ]
+}

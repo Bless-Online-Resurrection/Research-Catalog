@@ -1,0 +1,245 @@
+{
+  "scope": "Player damage. Authored final Steam 3910747 records and static f5deea1c comparison. No original front/rear same-skill matched pair.",
+  "sources": {
+    "extracted_xml_sha256": {
+      "PCSkillInfo": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+      "ItemInfo": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+      "AbnormalStatusInfo": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+      "PartyInfo": "94fa04e25824bf72ea50c96856f753a1ee2e1c17f1f41dfc6abcbab6d15b8d6a"
+    },
+    "original_class_patch": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1533880904"
+  },
+  "assassinate": {
+    "stance_cid": 300010,
+    "stance_line": 23588,
+    "base_status": 1350010,
+    "base_status_line": 41992,
+    "rank_status_cids": [
+      1350011,
+      1350012,
+      1350013,
+      1350014,
+      1350015
+    ],
+    "node_cids": [
+      311001,
+      311002,
+      311003,
+      311004,
+      311005
+    ],
+    "growth_cids": [
+      310001,
+      310002,
+      310003,
+      310004,
+      310005
+    ],
+    "node_growth_first_line": 25436,
+    "rear_percent_by_rank": [
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ],
+    "incoming_general_percent_by_rank": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "korean_growth_comments_conflict_with_statuses": true,
+    "rank_eligibility": [
+      {
+        "pc": 0,
+        "sp": 0,
+        "gem": 10
+      },
+      {
+        "pc": 0,
+        "sp": 0,
+        "gem": 20
+      },
+      {
+        "pc": 0,
+        "sp": 0,
+        "gem": 30
+      },
+      {
+        "pc": 45,
+        "sp": 0,
+        "gem": 50
+      },
+      {
+        "pc": 50,
+        "sp": 40,
+        "gem": 70
+      }
+    ],
+    "steam_ui_sp_cap": 20
+  },
+  "bracelet": {
+    "name": "Bracelet of Trust",
+    "item_cid": 70000070,
+    "item_line": 63335,
+    "effect_cid": 10120,
+    "effect_line": 79345,
+    "upgrade_status_cids": [
+      7601520,
+      7601521,
+      7601522,
+      7601523,
+      7601524,
+      7601525,
+      7601526,
+      7601527,
+      7601528,
+      7601529,
+      7601530,
+      7601531,
+      7601532,
+      7601533,
+      7601534,
+      7601535
+    ],
+    "rear_incoming_reduction_pct": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12,
+      15,
+      18,
+      22,
+      26,
+      30,
+      35,
+      40,
+      50
+    ]
+  },
+  "other_authored_sources": {
+    "rear_reduction_legend": {
+      "option": 1054,
+      "status": 700055,
+      "pct": 5
+    },
+    "rear_legend": {
+      "option": 1160,
+      "status": 700161,
+      "pct": 2
+    },
+    "assassin_passive": {
+      "skill": 340060,
+      "status": 340060,
+      "pct": 5,
+      "active_grant_in_original_match_unverified": true
+    },
+    "assassin_party": {
+      "party": 505,
+      "status": 120001010,
+      "required_assassins": 5,
+      "rear_pct": 50,
+      "forward_speed_pct": 10
+    }
+  },
+  "installed": {
+    "commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+    "impact_entry": "server/arena_impacts.py:298",
+    "stance_replacement": "server/skill_upgrades.py:720",
+    "rear_gate": "server/starter_campaign.py:9028",
+    "general_incoming": "server/starter_campaign.py:1773",
+    "rear_incoming_read": false,
+    "position": "Target yaw and attacker-target XY vector at impact; rear dot < 0."
+  },
+  "control": {
+    "skill_cid": 1320010,
+    "weapon_item_cid": 11131001,
+    "same_weapon_each_hand": "22–46",
+    "level": 50,
+    "fp": 900,
+    "target_armor": 128,
+    "weapon_extent_under_compared_models": [
+      22,
+      69
+    ],
+    "weapon_midpoint_f5": 34,
+    "physical_armor_multiplier": "3350/3478",
+    "base_formula": "0.491W + 0.203*900 + 0.261*50 + 1",
+    "rounding_range": "floor and nearest at the final stage",
+    "ordinary_hp": {
+      "front": {
+        "ratio": "1",
+        "range": [
+          199,
+          222
+        ],
+        "midpoint": 206
+      },
+      "rear_installed": {
+        "ratio": "1.2",
+        "range": [
+          239,
+          267
+        ],
+        "midpoint": 247
+      },
+      "rear_separate": {
+        "ratio": ".60",
+        "range": [
+          119,
+          133
+        ],
+        "midpoint": 123
+      },
+      "rear_additive": {
+        "ratio": ".70",
+        "range": [
+          139,
+          155
+        ],
+        "midpoint": 144
+      }
+    },
+    "bracelet_0_midpoint": {
+      "separate": 242,
+      "additive": 243
+    }
+  },
+  "anchor_archives": [
+    {
+      "id": "UXkTZcyhLes",
+      "date": "2019-04-03",
+      "interval": [
+        426,
+        428
+      ],
+      "qualification": "Assassinate confirmed. Target facing per hit and gear unknown. Other attack sources overlap.",
+      "original_exact_build": null
+    },
+    {
+      "id": "D6U29oy0kYM",
+      "date": "2018-08-24",
+      "author": "Kropotkin",
+      "interval": [
+        748,
+        790
+      ],
+      "qualification": "Early Steam-era footage. Mixed steps and floaters with different outcomes. No matched rear/front pair.",
+      "original_exact_build": null
+    }
+  ],
+  "open": [
+    "original angle and impact-versus-start position",
+    "base global multiplier without any rear bonus status",
+    "offensive and defensive rear modifier aggregation",
+    "paired original player hits with fixed gear"
+  ]
+}

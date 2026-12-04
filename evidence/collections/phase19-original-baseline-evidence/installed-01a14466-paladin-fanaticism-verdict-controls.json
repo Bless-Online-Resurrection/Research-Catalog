@@ -1,0 +1,340 @@
+{
+  "issue_ids": [
+    947,
+    975,
+    1013,
+    90
+  ],
+  "installed_release": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "steam_build": "3910747",
+  "scope": "Pre-commit arithmetic for one candidate PC50 Verdict. In 01a14466 arena, the original pushDown profile blocks a successful HP commit as detailed below.",
+  "source_hashes": {
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+    "installed-01a14466-primary-stat-differentials-and-paladin-order.json": "62eb6cb1b17e1e03bcb54e4699318de6d322849f5fc77736ec3b1bacbd426852"
+  },
+  "current_paladin": {
+    "active_stance_in_backup": 700010,
+    "saved_alternate_stance": 700020,
+    "nodes": [],
+    "fighting_power": 494,
+    "ability_power": 548,
+    "max_mp": 5000
+  },
+  "activation": {
+    "stance": 700020,
+    "brand": 751110,
+    "brand_acquisition_level": 19,
+    "brand_status": 7541012,
+    "brand_seconds": 10,
+    "qte_after_brand_key": "Y",
+    "qte_window_seconds": 5,
+    "fanaticism": 751140,
+    "fanaticism_acquisition_level": 25,
+    "fanaticism_duration_seconds": 5,
+    "fanaticism_rank_modifiers": {
+      "7541024": 0.45,
+      "7541025": 0.5,
+      "7541026": 0.55,
+      "7541027": 0.6,
+      "7541028": 0.65,
+      "7521063": 0.4,
+      "7541006": 0.4,
+      "7541007": 0.45,
+      "7541008": 0.5,
+      "7541009": 0.55,
+      "7541010": 0.6,
+      "7541011": 0.65
+    },
+    "other_fanaticism": {
+      "skill": 751430,
+      "stance": 700030,
+      "pc_level": 44,
+      "present_in_saved_deck": false
+    }
+  },
+  "verdict": {
+    "cid": 751010,
+    "damage_type": "magical",
+    "physical_weapon": [
+      372,
+      438,
+      504
+    ],
+    "coefficients": {
+      "N_sw": 0.73,
+      "N_sws": 0.0,
+      "N_sa": 0.44,
+      "N_sps": 0.0,
+      "N_lv": 0.99,
+      "dealingAmount": 1.0
+    },
+    "mage_defender_dodge": 0.06,
+    "mage_defender_spellarmor": 305
+  },
+  "mana_order": {
+    "skill_cids": [
+      751110,
+      751140,
+      751010
+    ],
+    "by_cap": {
+      "5000": {
+        "raw": [
+          154.0,
+          0.0,
+          260.0
+        ],
+        "spent_by_current_round_up_order": [
+          154,
+          0,
+          260
+        ],
+        "spent_total": 414,
+        "full_bar_remaining": 4586,
+        "if_truncated": [
+          154,
+          0,
+          260
+        ]
+      },
+      "1876": {
+        "raw": [
+          60.28,
+          0.0,
+          103.8
+        ],
+        "spent_by_current_round_up_order": [
+          61,
+          0,
+          104
+        ],
+        "spent_total": 165,
+        "full_bar_remaining": 1711,
+        "if_truncated": [
+          60,
+          0,
+          103
+        ]
+      },
+      "434": {
+        "raw": [
+          17.02,
+          0.0,
+          31.7
+        ],
+        "spent_by_current_round_up_order": [
+          18,
+          0,
+          32
+        ],
+        "spent_total": 50,
+        "full_bar_remaining": 384,
+        "if_truncated": [
+          17,
+          0,
+          31
+        ]
+      }
+    }
+  },
+  "cases": {
+    "installed": [
+      {
+        "brand_active": true,
+        "fanaticism_active": true,
+        "mean_raw_before_defense": 587.6,
+        "regular_rounded_by_weapon": [
+          593,
+          646,
+          699
+        ],
+        "critical_rounded_by_weapon": [
+          593,
+          646,
+          699
+        ],
+        "conditional_magic_crit": 0.4,
+        "unconditional_dodge": 0.06,
+        "unconditional_critical_on_this_verdict": 0.376,
+        "unconditional_ordinary_on_this_verdict": 0.564,
+        "expectation_at_mean_weapon_after_round": 607.24
+      },
+      {
+        "brand_active": true,
+        "fanaticism_active": false,
+        "mean_raw_before_defense": 587.6,
+        "regular_rounded_by_weapon": [
+          593,
+          646,
+          699
+        ],
+        "critical_rounded_by_weapon": [
+          593,
+          646,
+          699
+        ],
+        "conditional_magic_crit": 0.0,
+        "unconditional_dodge": 0.06,
+        "unconditional_critical_on_this_verdict": 0.0,
+        "unconditional_ordinary_on_this_verdict": 0.94,
+        "expectation_at_mean_weapon_after_round": 607.24
+      },
+      {
+        "brand_active": false,
+        "fanaticism_active": false,
+        "mean_raw_before_defense": 587.6,
+        "regular_rounded_by_weapon": [
+          539,
+          588,
+          636
+        ],
+        "critical_rounded_by_weapon": [
+          539,
+          588,
+          636
+        ],
+        "conditional_magic_crit": 0.0,
+        "unconditional_dodge": 0.06,
+        "unconditional_critical_on_this_verdict": 0.0,
+        "unconditional_ordinary_on_this_verdict": 0.94,
+        "expectation_at_mean_weapon_after_round": 552.72
+      }
+    ],
+    "v3_arena_defense_and_critical": [
+      {
+        "brand_active": true,
+        "fanaticism_active": true,
+        "mean_raw_before_defense": 587.6,
+        "regular_rounded_by_weapon": [
+          544,
+          592,
+          641
+        ],
+        "critical_rounded_by_weapon": [
+          707,
+          770,
+          833
+        ],
+        "conditional_magic_crit": 0.41,
+        "unconditional_dodge": 0.06,
+        "unconditional_critical_on_this_verdict": 0.3854,
+        "unconditional_ordinary_on_this_verdict": 0.5546,
+        "expectation_at_mean_weapon_after_round": 625.0812
+      },
+      {
+        "brand_active": true,
+        "fanaticism_active": false,
+        "mean_raw_before_defense": 587.6,
+        "regular_rounded_by_weapon": [
+          544,
+          592,
+          641
+        ],
+        "critical_rounded_by_weapon": [
+          707,
+          770,
+          833
+        ],
+        "conditional_magic_crit": 0.01,
+        "unconditional_dodge": 0.06,
+        "unconditional_critical_on_this_verdict": 0.0094,
+        "unconditional_ordinary_on_this_verdict": 0.9306,
+        "expectation_at_mean_weapon_after_round": 558.1532
+      },
+      {
+        "brand_active": false,
+        "fanaticism_active": false,
+        "mean_raw_before_defense": 587.6,
+        "regular_rounded_by_weapon": [
+          494,
+          539,
+          583
+        ],
+        "critical_rounded_by_weapon": [
+          643,
+          700,
+          758
+        ],
+        "conditional_magic_crit": 0.01,
+        "unconditional_dodge": 0.06,
+        "unconditional_critical_on_this_verdict": 0.0094,
+        "unconditional_ordinary_on_this_verdict": 0.9306,
+        "expectation_at_mean_weapon_after_round": 508.1734
+      }
+    ],
+    "v3_arena_plus_steam_paladin_wisdom_candidate": [
+      {
+        "brand_active": true,
+        "fanaticism_active": true,
+        "mean_raw_before_defense": 634.68,
+        "regular_rounded_by_weapon": [
+          591,
+          640,
+          688
+        ],
+        "critical_rounded_by_weapon": [
+          769,
+          832,
+          895
+        ],
+        "conditional_magic_crit": 0.41,
+        "unconditional_dodge": 0.06,
+        "unconditional_critical_on_this_verdict": 0.3854,
+        "unconditional_ordinary_on_this_verdict": 0.5546,
+        "expectation_at_mean_weapon_after_round": 675.5968
+      },
+      {
+        "brand_active": true,
+        "fanaticism_active": false,
+        "mean_raw_before_defense": 634.68,
+        "regular_rounded_by_weapon": [
+          591,
+          640,
+          688
+        ],
+        "critical_rounded_by_weapon": [
+          769,
+          832,
+          895
+        ],
+        "conditional_magic_crit": 0.01,
+        "unconditional_dodge": 0.06,
+        "unconditional_critical_on_this_verdict": 0.0094,
+        "unconditional_ordinary_on_this_verdict": 0.9306,
+        "expectation_at_mean_weapon_after_round": 603.4048
+      },
+      {
+        "brand_active": false,
+        "fanaticism_active": false,
+        "mean_raw_before_defense": 634.68,
+        "regular_rounded_by_weapon": [
+          538,
+          582,
+          626
+        ],
+        "critical_rounded_by_weapon": [
+          699,
+          756,
+          814
+        ],
+        "conditional_magic_crit": 0.01,
+        "unconditional_dodge": 0.06,
+        "unconditional_critical_on_this_verdict": 0.0094,
+        "unconditional_ordinary_on_this_verdict": 0.9306,
+        "expectation_at_mean_weapon_after_round": 548.7156
+      }
+    ]
+  },
+  "installed_arena_admission": {
+    "accepted_hit_committed": false,
+    "exception": "ValueError: Unreviewed riot control profile",
+    "ref": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\STEAM-3910747-SPELL-AND-CONTROL-RESISTANCE.md",
+    "line": 270,
+    "artifact": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-01a14466-unsupported-control-before-hp-commit.json",
+    "issue": 1716,
+    "old_numbers_cover_arithmetic_only": true,
+    "status": "static source comparison, not a playtest"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "quest_ids": [
+    "33001",
+    "33002"
+  ],
+  "quest_raw_xml": [
+    "<ns0:questInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:quest_id=\"33001\" ns0:name=\"M07S001\" ns0:local_name=\"$*questInfo-M07S001-local_name\" ns0:level_min=\"1\" ns0:level_recommended=\"1\" ns0:level_max=\"60\" ns0:recommended_PC_number=\"1\" ns0:quest_type=\"story\" ns0:location_type=\"M07_El_Gradis\" ns0:time_limit=\"0\" ns0:sequential_Objective=\"false\" ns0:selective_count=\"0\" ns0:acceptable_race_list=\"sylvanElf\" ns0:text_objective_summary=\"$*questInfo-M07S001-text_objective_summary\" ns0:reward_money=\"0\" ns0:reward_experience=\"0\" ns0:repeatable=\"false\" ns0:repeatcount=\"0\" ns0:max_repeatcount=\"0\" ns0:abandon_possible=\"true\" ns0:minimum_diameter=\"0\" ns0:merge_volume_distance=\"0\" ns0:filter_out=\"false\" ns0:apply_build=\"true\" ns0:apply_build_KOR=\"true\" ns0:apply_build_RB=\"true\" ns0:apply_build_RUS=\"true\" ns0:apply_build_CHN=\"true\" ns0:apply_build_JPN=\"true\" ns0:apply_build_ENG=\"true\" ns0:apply_build_STEAM=\"true\">\n    <ns0:quest_giver>\n      <ns0:auto />\n    </ns0:quest_giver>\n    <ns0:quest_rewarder>\n      <ns0:auto />\n    </ns0:quest_rewarder>\n    <ns0:offer_list>\n      <ns0:item ns0:item=\"Return_Item\" ns0:count=\"1\" ns0:pcclass=\"none\" />\n    </ns0:offer_list>\n    <ns0:essencial_objective>\n      <ns0:talkSelection ns0:npc=\"M07_tanara_if\" ns0:summary=\"$*questInfo-M07S001-summary\" ns0:navi=\"navi_on\" ns0:path=\"path_on\" />\n    </ns0:essencial_objective>\n  </ns0:questInfo>\n  ",
+    "<ns0:questInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:quest_id=\"33002\" ns0:name=\"M07S002\" ns0:local_name=\"$*questInfo-M07S002-local_name\" ns0:level_min=\"1\" ns0:level_recommended=\"1\" ns0:level_max=\"60\" ns0:recommended_PC_number=\"1\" ns0:quest_type=\"story\" ns0:location_type=\"M07_El_Gradis\" ns0:time_limit=\"0\" ns0:sequential_Objective=\"false\" ns0:selective_count=\"0\" ns0:acceptable_race_list=\"sylvanElf\" ns0:text_objective_summary=\"$*questInfo-M07S002-text_objective_summary\" ns0:reward_money=\"0\" ns0:reward_experience=\"0\" ns0:repeatable=\"false\" ns0:repeatcount=\"0\" ns0:max_repeatcount=\"0\" ns0:abandon_possible=\"true\" ns0:minimum_diameter=\"80\" ns0:merge_volume_distance=\"0\" ns0:filter_out=\"false\" ns0:apply_build=\"true\" ns0:apply_build_KOR=\"true\" ns0:apply_build_RB=\"true\" ns0:apply_build_RUS=\"true\" ns0:apply_build_CHN=\"true\" ns0:apply_build_JPN=\"true\" ns0:apply_build_ENG=\"true\" ns0:apply_build_STEAM=\"true\">\n    <ns0:additional_mapinfo>\n      <ns0:TargetPROP ns0:prop_type=\"M07_orc_body\" ns0:obj_index=\"0\" ns0:area_type=\"Normal\" />\n    </ns0:additional_mapinfo>\n    <ns0:quest_giver>\n      <ns0:auto />\n    </ns0:quest_giver>\n    <ns0:quest_rewarder>\n      <ns0:auto />\n    </ns0:quest_rewarder>\n    <ns0:essencial_objective>\n      <ns0:interact ns0:prop=\"M07_orc_body\" ns0:count=\"3\" ns0:summary=\"$*questInfo-M07S002-summary\" ns0:navi=\"navi_on\" ns0:path=\"path_on\" />\n    </ns0:essencial_objective>\n  </ns0:questInfo>\n  "
+  ],
+  "cinematic_raw_xml": [
+    "<ns0:CinematicInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:cinematic_id=\"406\" ns0:code_name=\"CIN406_M07_PATROL\" ns0:cinematic_name=\"CIN406_M07_PATROL\" ns0:time=\"73\" ns0:can_repeat=\"false\" ns0:hide=\"true\" ns0:can_skip=\"true\">\n    <ns0:condition>\n      <ns0:firstConnect ns0:race_type=\"sylvanElf\" />\n    </ns0:condition>\n  </ns0:CinematicInfo>\n  "
+  ],
+  "sources": {
+    "QuestInfo.xml": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml",
+      "sha256": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851"
+    },
+    "CinematicInfo.xml": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\CinematicInfo.xml",
+      "sha256": "917dd4b00bfb6e48412f445e46694495bf82c7a1d9786a780639d19733138651"
+    }
+  },
+  "video_clip": "J:\\Relocated\\Temp\\bless-mob-edit-20261128\\zellidon-sylvan-origin-0to10m.mp4",
+  "video_sha256": "bcdfd630da41ec3209e289d073e9d9b9673d3d70cd704fa234fb68406758d51a",
+  "video_screenshot": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\zellidon-sylvan-first-quest-105-153.jpg",
+  "observation": "вступительная сцена с орками; далее игровой персонаж рядом с Танарой и разговор. Версия записи неизвестна; ID на видео не отображён",
+  "client_facts": "CIN406_M07_PATROL firstConnect race sylvanElf; M07S001 sylvanElf, выдача и сдача auto, выдаётся Return_Item ×1, talkSelection M07_tanara_if 331001; M07S002 interact M07_orc_body ×3",
+  "limits": "firstConnect — исходное условие клиента, не доказательство конкретной доставки видео и порядка серверных операций; исходная координата появления и версия видеозаписи не установлены",
+  "related_placement": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Sylvan_Tanara_Map_Volumes_20261203.json"
+}

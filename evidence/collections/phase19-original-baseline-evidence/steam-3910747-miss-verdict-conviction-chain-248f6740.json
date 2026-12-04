@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "source": {
+    "video": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=793s",
+    "author": "Lyneaor",
+    "published": "2019-08-30",
+    "scope": "Late Western Steam footage; exact build and region are not visible.",
+    "clip": "J:/Relocated/Temp/Bless-Final-Source-3910747-20261120/paladin-mp-ch5-780.ts",
+    "clip_sha256": "d3d4867444b013536dcc1128e9f3a25dec34ee603c2bee8f9d1e67da4f482fde",
+    "clip_presentation_start_s": 775.216667
+  },
+  "observations": [
+    {
+      "clip_s": 17.95,
+      "skill": "Strike",
+      "cid": 751150,
+      "result": "MISS",
+      "hp": [
+        743,
+        743
+      ]
+    },
+    {
+      "clip_s": 18.4,
+      "skill": "Verdict",
+      "cid": 751170,
+      "damage": 196,
+      "hp": [
+        743,
+        547
+      ]
+    },
+    {
+      "clip_s": 19.82,
+      "skill": "Conviction",
+      "cid": 751190,
+      "damage": 282,
+      "hp": [
+        547,
+        265
+      ]
+    },
+    {
+      "clip_s": 20.4,
+      "skill": "Strike",
+      "cid": 751150,
+      "damage": 47,
+      "hp": [
+        265,
+        218
+      ]
+    },
+    {
+      "clip_s": 21.1,
+      "skill": "Rapid Strike",
+      "cid": 751160,
+      "damage": 65,
+      "hp": [
+        218,
+        153
+      ]
+    },
+    {
+      "clip_s": 21.9,
+      "skill": "R finisher",
+      "cid": 751180,
+      "damage": 103,
+      "hp": [
+        153,
+        50
+      ]
+    }
+  ],
+  "steam_data": {
+    "table": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+    "damage_start_line": 8022,
+    "chain_bonus_line": 23576,
+    "verdict_to_conviction_line": 24464,
+    "chain_bonus_first_three_percent": [
+      0,
+      20,
+      50
+    ]
+  },
+  "inferred_player": {
+    "pc_level": 20,
+    "gear_score": 2393,
+    "weapon_damage": [
+      101,
+      136
+    ],
+    "fighting_power": 152,
+    "gear_evidence": "paladin-level18-20-final-steam-growth-and-gear-control.json"
+  },
+  "calculation": {
+    "s": [
+      53.72,
+      60.72
+    ],
+    "v": [
+      161.41000000000003,
+      186.96
+    ],
+    "c": [
+      216.67,
+      251.32
+    ],
+    "q": [
+      0.7658102766798419,
+      0.8935219657483247
+    ],
+    "models": [
+      {
+        "m": 1,
+        "lower": 165.92811264822134,
+        "upper": 224.55994043186894,
+        "displayFloorOrRound": [
+          165,
+          225
+        ]
+      },
+      {
+        "m": 1.2,
+        "lower": 199.1137351778656,
+        "upper": 269.4719285182427,
+        "displayFloorOrRound": [
+          199,
+          269
+        ]
+      },
+      {
+        "m": 1.5,
+        "lower": 248.892168972332,
+        "upper": 336.83991064780344,
+        "displayFloorOrRound": [
+          248,
+          337
+        ]
+      }
+    ],
+    "extraIfTwenty": 0.04463571232779828,
+    "means": {
+      "verdict": 174.185,
+      "convictionAtQ081": [
+        227.44314,
+        284.30392500000005
+      ]
+    },
+    "display_raw_bound_used_for_47": "[46.5,48) allows nearest rounding and floor",
+    "physical_bases": {
+      "Strike": "0.20*W + 0.16*FP + 0.41*PC + 1",
+      "Conviction": "0.99*W + 0.59*FP + 1.30*PC + 1",
+      "Rapid Strike": "0.24*W + 0.17*FP + 0.41*PC + 1",
+      "R finisher": "0.39*W + 0.24*FP + 6"
+    },
+    "holdout": {
+      "common_physical_multiplier": 0.81,
+      "Rapid Strike +20%": [
+        57.62016,
+        65.78496
+      ],
+      "R finisher +50%": [
+        99.47205,
+        116.0568
+      ]
+    }
+  },
+  "installed": {
+    "commit": "248f6740350015f806242c3de6f23f147793e1b5",
+    "receipt": "J:/Relocated/Artifacts/Bless-Ranger-Rain-Binding-20261122/release-248f6740/installed-receipt.json",
+    "chain_lines": [
+      102,
+      121
+    ],
+    "arena_caller_line": 8472,
+    "pve_caller_line": 8343,
+    "bonus_after_root_miss_percent": {
+      "Verdict": 0,
+      "Conviction": 20
+    }
+  },
+  "unresolved": [
+    "Exact archived build and region",
+    "Additional source factors specific to Conviction",
+    "PvP transfer",
+    "DODGE and RESIST transitions",
+    "Verdict magical multiplier",
+    "Retail rounding"
+  ],
+  "proof_image": {
+    "name": "paladin-chain-two-sequences.jpg",
+    "sha256": "44b7be2551bc3a3d9922ef1ee8284f738bdd98d09b46a5b6452a11cfa552d4b2"
+  },
+  "report": {
+    "name": "STEAM-3910747-PVP-ORDINARY-HIT.md",
+    "line": 632
+  }
+}

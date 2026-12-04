@@ -1,0 +1,57 @@
+{
+  "scope": "Confirmed version boundary for player HP in original Bless Online Steam Early Access.",
+  "app_id": 681660,
+  "version": "1.0.0.4",
+  "date": "2018-06-01",
+  "announcements": [
+    {
+      "title": "Bless Online v1.0.0.4 Patch Note",
+      "gid": "2396358622000662030",
+      "published_utc": "2018-06-01T11:50:24Z",
+      "url": "https://store.steampowered.com/news/app/681660/view/2396358622000662030"
+    },
+    {
+      "title": "[Notice] Game Balance Adjustments",
+      "gid": "2396358622000705230",
+      "published_utc": "2018-06-01T12:07:37Z",
+      "url": "https://store.steampowered.com/news/app/681660/view/2396358622000705230"
+    }
+  ],
+  "steam_api_verification": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=681660&count=20&enddate=1528050000&feeds=steam_community_announcements&maxlength=0",
+  "direct_statement": "all class’ HP was increased",
+  "explicit_available_class_list": [
+    "Paladin",
+    "Guardian",
+    "Berserker",
+    "Ranger",
+    "Mage"
+  ],
+  "limits": "The announcements do not publish the amount, function, affected Vitality values, race offsets or exact pre/post build equivalence. The patch predates the introduction of Assassin.",
+  "consequences_for_current_samples": [
+    {
+      "source": "ranger-level3-early-access-character-info.json",
+      "period": "pre-patch",
+      "control": "Chippy: Level 3, 506 max HP. Post-patch HP/Vitality evidence cannot independently identify the earlier intrinsic Vitality."
+    },
+    {
+      "source": "guardian-level5-6-may2018-equipment-control.json",
+      "period": "pre-patch",
+      "control": "Aspen: Level 5, 900 max HP before the footwear swap. Keep separate from April 2019 Mascu."
+    },
+    {
+      "source": "berserker-level1-early-access-hp-observation.json",
+      "period": "pre-patch",
+      "control": "Bumpy: Level 1, nominal ~527 max HP. This is not an anchor for the June 22 Level 4 panel."
+    },
+    {
+      "source": "berserker-level10-may2018-character-info.json",
+      "period": "pre-patch",
+      "control": "LastiJerb: Level 10, 2975 equipped max HP. The class change is a separate factor from the proposed gear correction."
+    },
+    {
+      "source": "berserker-level4-early-access-character-info.json",
+      "period": "published after patch",
+      "control": "Bumpy: Level 4, 1750 equipped max HP. Publication dates bound the potential versions, and cannot establish the exact capture build."
+    }
+  ]
+}

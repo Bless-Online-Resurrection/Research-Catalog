@@ -1,0 +1,148 @@
+{
+  "source": {
+    "title": "GhostViz - Playing Bless Online Guardian Class",
+    "uploader": "GhostViz",
+    "upload_date": "2019-04-14",
+    "scope": "Original English Steam recording dated before final build 3910747. Exact executable unavailable."
+  },
+  "character": {
+    "name": "Chardilan",
+    "class": "Guardian",
+    "race": "Mascu"
+  },
+  "adjacent_sources": [
+    "guardian-level1-3-april-growth.json",
+    "guardian-level3-5-and9-10-april-growth.json",
+    "guardian-level12-13-april-growth.json"
+  ],
+  "observations": [
+    {
+      "from": 5,
+      "to": 6,
+      "before_seconds": 2042.2,
+      "after_seconds": 2085.1,
+      "gear_score_before_and_after": 600,
+      "experience_printed": 4460,
+      "quest_completion_visible": "Zeeto's Dealings",
+      "source_url": "https://www.youtube.com/watch?v=3Fs18y_FCW0&t=2085s",
+      "log": {
+        "Strength": 2,
+        "Agility": 1,
+        "Vitality": 3,
+        "Stability": 1
+      },
+      "frame_file": "guardian-april-level5-6-growth-frames.png",
+      "frame_sha256": "bbeb81cfdf9b3e8805da1939a95f7abefde2a4d95e65e7b16220eebfd23cd96e"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "before_seconds": 2771.2,
+      "after_seconds": 2771.6,
+      "gear_score_before_and_after": 600,
+      "experience_printed": 2600,
+      "quest_completion_visible": "Infiltrate the Enemy Camp",
+      "source_url": "https://www.youtube.com/watch?v=3Fs18y_FCW0&t=2771s",
+      "log": {
+        "Strength": 2,
+        "Intelligence": 1,
+        "Wisdom": 1,
+        "Vitality": 3
+      },
+      "frame_file": "guardian-april-level6-7-growth-frames.png",
+      "frame_sha256": "af7fea5fd624de74e111d60a84e4cd62bc8c0cbefad22b1788f181735b3228a9"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "before_seconds": 3662.2,
+      "after_seconds": 3666.5,
+      "gear_score_before_and_after": 948,
+      "experience_printed": 4750,
+      "quest_completion_visible": "Clue to the Mask",
+      "source_url": "https://www.youtube.com/watch?v=3Fs18y_FCW0&t=3666s",
+      "log": {
+        "Strength": 2,
+        "Agility": 1,
+        "Vitality": 3,
+        "Stability": 1
+      },
+      "frame_file": "guardian-april-level7-8-growth-frames.png",
+      "frame_sha256": "7113959a779bf636a5bb9b5a44c23e303a0a9219a5a3f1b74e990f42b4ea347e"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "before_seconds": 4007.2,
+      "after_seconds": 4012.3,
+      "gear_score_before_and_after": 948,
+      "experience_printed": 7160,
+      "quest_completion_visible": null,
+      "source_url": "https://www.youtube.com/watch?v=3Fs18y_FCW0&t=4012s",
+      "log": {
+        "Strength": 2,
+        "Agility": 1,
+        "Intelligence": 1,
+        "Wisdom": 1,
+        "Vitality": 3,
+        "Stability": 1
+      },
+      "frame_file": "guardian-april-level8-9-growth-frames.png",
+      "frame_sha256": "d54030e909cf4075316d2aee7061aac75a3b4feed8e486d1662bc5e10693d7ad"
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "before_seconds": 5540.8,
+      "after_seconds": 5541.6,
+      "gear_score_before_and_after": 948,
+      "experience_printed": 49,
+      "quest_completion_visible": null,
+      "source_url": "https://www.youtube.com/watch?v=3Fs18y_FCW0&t=5541s",
+      "log": {
+        "Strength": 2,
+        "Intelligence": 1,
+        "Wisdom": 1,
+        "Vitality": 3
+      },
+      "frame_file": "guardian-april-level10-11-growth-frames.png",
+      "frame_sha256": "002a9a967b02af4e2d4485d7643bdddd514f26e02eb1a9c5ecfcaa97dbab6f76"
+    }
+  ],
+  "sum_of_printed_deltas": {
+    "1_to_5": {
+      "Strength": 8,
+      "Agility": 3,
+      "Intelligence": 2,
+      "Wisdom": 2,
+      "Vitality": 13,
+      "Stability": 3
+    },
+    "1_to_10": {
+      "Strength": 18,
+      "Agility": 7,
+      "Intelligence": 4,
+      "Wisdom": 4,
+      "Vitality": 28,
+      "Stability": 7
+    },
+    "1_to_11": {
+      "Strength": 20,
+      "Agility": 7,
+      "Intelligence": 5,
+      "Wisdom": 5,
+      "Vitality": 31,
+      "Stability": 7
+    }
+  },
+  "historical_candidate_for_cumulative_printed_deltas": {
+    "Strength": "2 * (level - 1)",
+    "Agility": "(level - 1) - floor((level + 1) / 4)",
+    "Intelligence": "floor((level - 1) / 2)",
+    "Wisdom": "floor((level - 1) / 2)",
+    "Vitality": "3 * (level - 1) + 1 for level >= 2, otherwise 0",
+    "Stability": "(level - 1) - floor((level + 1) / 4)",
+    "limits": "One arithmetic pattern consistent with the observed printed deltas for levels 1 through 13. It assumes unprinted attributes have no net change in historical recordings from the same character. It predicts level 11 to 12 +2 Strength, +1 Agility, +3 Vitality and +1 Stability, which the Faction chat hides. The separate level 3 to 4 and 4 to 5 deltas remain unobserved. No general or final client growth rule is proven."
+  },
+  "limits": "Historical equipped snapshot changes at constant displayed Gear Score per event. Absolute level 1 values, full right Info values and agreement with 3910747 remain unverified."
+}

@@ -1,0 +1,773 @@
+{
+  "quest_records": [
+    {
+      "tag": "questInfo",
+      "attributes": {
+        "quest_id": "51554",
+        "name": "N08N113_S",
+        "local_name": "$*questInfo-N08N113_S-local_name",
+        "level_min": "42",
+        "level_recommended": "43",
+        "level_max": "60",
+        "recommended_PC_number": "1",
+        "quest_type": "episode",
+        "location_type": "N08_Herden_Forest",
+        "time_limit": "0",
+        "sequential_Objective": "false",
+        "selective_count": "0",
+        "text_objective_summary": "$*questInfo-N08N113_S-text_objective_summary",
+        "reward_money": "1785",
+        "reward_experience": "2840",
+        "repeatable": "false",
+        "repeatcount": "0",
+        "max_repeatcount": "0",
+        "abandon_possible": "true",
+        "minimum_diameter": "0",
+        "merge_volume_distance": "0",
+        "filter_out": "true",
+        "apply_build": "true",
+        "apply_build_KOR": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "children": [
+        {
+          "tag": "additional_mapinfo",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "TargetNPC",
+              "attributes": {
+                "npc_type": "N08_Ant",
+                "obj_index": "0",
+                "area_type": "Normal"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_giver",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "NPC",
+              "attributes": {
+                "npc_type": "N08_Narcelia"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_rewarder",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "NPC",
+              "attributes": {
+                "npc_type": "N08_Narcelia"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "accept_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "N08N111_S",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "essencial_objective",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "getitem",
+              "attributes": {
+                "item": "N08_ant",
+                "count": "10",
+                "summary": "$*questInfo-N08N113_S-summary",
+                "navi": "navi_on",
+                "path": "path_on"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "questInfo",
+      "attributes": {
+        "quest_id": "52554",
+        "name": "M08N103_S",
+        "local_name": "$*questInfo-M08N103_S-local_name",
+        "level_min": "42",
+        "level_recommended": "43",
+        "level_max": "60",
+        "recommended_PC_number": "1",
+        "quest_type": "episode",
+        "location_type": "M08_Hunterbug_Forest",
+        "time_limit": "0",
+        "sequential_Objective": "false",
+        "selective_count": "0",
+        "text_objective_summary": "$*questInfo-M08N103_S-text_objective_summary",
+        "reward_money": "3159",
+        "reward_experience": "5030",
+        "repeatable": "false",
+        "repeatcount": "0",
+        "max_repeatcount": "0",
+        "abandon_possible": "true",
+        "minimum_diameter": "0",
+        "merge_volume_distance": "0",
+        "filter_out": "true",
+        "apply_build": "true",
+        "apply_build_KOR": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "children": [
+        {
+          "tag": "additional_mapinfo",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "TargetNPC",
+              "attributes": {
+                "npc_type": "M08_HunterBugB",
+                "obj_index": "0",
+                "area_type": "Normal"
+              },
+              "children": []
+            },
+            {
+              "tag": "TargetNPC",
+              "attributes": {
+                "npc_type": "M08_HunterBugG",
+                "obj_index": "1",
+                "area_type": "Normal"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_giver",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "NPC",
+              "attributes": {
+                "npc_type": "M08_Lamaria_01"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_rewarder",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "NPC",
+              "attributes": {
+                "npc_type": "M08_Lamaria_01"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "accept_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "M08N101_S",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "essencial_objective",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "getitem",
+              "attributes": {
+                "item": "M08_blossom",
+                "count": "10",
+                "summary": "$*questInfo-M08N103_S-summary",
+                "navi": "navi_on",
+                "path": "path_on"
+              },
+              "children": []
+            },
+            {
+              "tag": "getitem",
+              "attributes": {
+                "item": "M08_leaf",
+                "count": "10",
+                "summary": "$*questInfo-M08N103_S-summary-0",
+                "navi": "navi_on",
+                "path": "path_on"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "npc_records": [
+    {
+      "tag": "npcInfo",
+      "attributes": {
+        "npc_id": "510006",
+        "code_name": "N08_Ant",
+        "local_name": "$*npcInfo-N08_Ant-local_name",
+        "npc_category": "monster",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Normal",
+        "npc_production_category": "Mob_C",
+        "faction": "General_Mob",
+        "lego_npc_race": "none",
+        "lego_npc_gender": "none",
+        "collision_cylinder_radius": "4.9",
+        "collision_cylinder_height": "9",
+        "show_condition_phase": "all",
+        "audible_range": "6",
+        "require_lumena_add_looting": "0",
+        "skill_list": "N08_Ant_A03_SK_01_Lv00",
+        "aggressive_type": "aggressive",
+        "level": "43",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "taming_skilled_2960_A",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true",
+        "taming_type": "Huge"
+      },
+      "children": [
+        {
+          "tag": "npcMovePhysicsInfo",
+          "attributes": {
+            "base_run_forward_speed": "4.04",
+            "run_forward_speed": "7",
+            "base_run_backward_speed": "0",
+            "base_walk_forward_speed": "1.57",
+            "walk_forward_speed": "1.57",
+            "max_step_height": "10"
+          },
+          "children": []
+        },
+        {
+          "tag": "taming_result",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "mount",
+              "attributes": {
+                "mountEnum": "N08_Ant"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "paramInfo",
+          "attributes": {
+            "weapon_attackperiod": "2"
+          },
+          "children": []
+        },
+        {
+          "tag": "taming_mpf_drop_table",
+          "attributes": {
+            "rate": "100",
+            "table": "mount_taming_N08_Ant"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "npcInfo",
+      "attributes": {
+        "npc_id": "520003",
+        "code_name": "M08_HunterBugB",
+        "local_name": "$*npcInfo-M08_HunterBugB-local_name",
+        "npc_category": "monster",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Normal",
+        "npc_production_category": "Mob_C",
+        "faction": "General_Mob",
+        "lego_npc_race": "none",
+        "lego_npc_gender": "none",
+        "collision_cylinder_radius": "12",
+        "collision_cylinder_height": "22",
+        "show_condition_phase": "all",
+        "audible_range": "6",
+        "require_lumena_add_looting": "0",
+        "skill_list": "N08_HunterBug_A01_SK_Firing_01",
+        "aggressive_type": "aggressive",
+        "level": "43",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "taming_skilled_2960_A",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true",
+        "taming_type": "Huge"
+      },
+      "children": [
+        {
+          "tag": "npcMovePhysicsInfo",
+          "attributes": {
+            "base_run_forward_speed": "6.5",
+            "run_forward_speed": "7",
+            "base_run_backward_speed": "0",
+            "base_walk_forward_speed": "1.2",
+            "walk_forward_speed": "1.2",
+            "max_step_height": "10"
+          },
+          "children": []
+        },
+        {
+          "tag": "taming_result",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "mount",
+              "attributes": {
+                "mountEnum": "M08_HunterBugB"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "paramInfo",
+          "attributes": {
+            "weapon_attackperiod": "2"
+          },
+          "children": []
+        },
+        {
+          "tag": "taming_mpf_drop_table",
+          "attributes": {
+            "rate": "100",
+            "table": "mount_taming_M08_HunterBugB"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "npcInfo",
+      "attributes": {
+        "npc_id": "520004",
+        "code_name": "M08_HunterBugG",
+        "local_name": "$*npcInfo-M08_HunterBugG-local_name",
+        "npc_category": "monster",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Normal",
+        "npc_production_category": "Mob_C",
+        "faction": "General_Mob",
+        "lego_npc_race": "none",
+        "lego_npc_gender": "none",
+        "collision_cylinder_radius": "12",
+        "collision_cylinder_height": "23",
+        "show_condition_phase": "all",
+        "audible_range": "6",
+        "require_lumena_add_looting": "0",
+        "skill_list": "N08_HunterBug_C01_SK_Firing_01",
+        "aggressive_type": "aggressive",
+        "level": "43",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "taming_skilled_2960_A",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true",
+        "taming_type": "Huge"
+      },
+      "children": [
+        {
+          "tag": "npcMovePhysicsInfo",
+          "attributes": {
+            "base_run_forward_speed": "6.5",
+            "run_forward_speed": "7",
+            "base_run_backward_speed": "0",
+            "base_walk_forward_speed": "1.2",
+            "walk_forward_speed": "1.2",
+            "max_step_height": "10"
+          },
+          "children": []
+        },
+        {
+          "tag": "taming_result",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "pet",
+              "attributes": {
+                "petEnum": "M08_HunterBugG"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "paramInfo",
+          "attributes": {
+            "weapon_attackperiod": "2"
+          },
+          "children": []
+        },
+        {
+          "tag": "taming_mpf_drop_table",
+          "attributes": {
+            "rate": "100",
+            "table": "Pet_taming_M08_HunterBugG"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "npc_skill_records": [
+    {
+      "tag": "npcSkillInfo",
+      "attributes": {
+        "skill_id": "5100061",
+        "code_name": "N08_Ant_A03_SK_01_Lv00",
+        "local_name": "$*npcSkillInfo-N08_Ant_A03_SK_01_Lv00-local_name",
+        "description": "$*npcSkillInfo-N08_Ant_A03_SK_01_Lv00-description"
+      },
+      "children": [
+        {
+          "tag": "skillInfo",
+          "attributes": {
+            "prepare_type": "instant",
+            "firing_type": "shooting",
+            "rush_type": "none",
+            "targeting_type": "non_target",
+            "damage_type": "physical",
+            "distance_type": "short",
+            "is_projectile": "false",
+            "proj_velocity": "0",
+            "invokable_relationship_type": "hostile",
+            "invokable_distance_lower_limit": "0",
+            "invokable_distance_upper_limit": "4",
+            "invokable_height": "0",
+            "invokable_angle": "45",
+            "invoke_alive_condition": "alive",
+            "usable_in_combat": "true",
+            "prepare_time": "0",
+            "firing_time": "1.5",
+            "applyMoment": "1.24",
+            "applyingType": "self_area",
+            "N_sw": "0",
+            "N_sws": "0",
+            "N_sa": "1.6",
+            "N_sps": "0",
+            "N_lv": "0",
+            "applyingAreaShape": "CircularArcCylinder",
+            "shape_radius_min": "1",
+            "shape_radius_max": "4",
+            "dealingAmount": "471",
+            "healingAmount": "0",
+            "energyDealingAmount": "0",
+            "energyHealingAmount": "0"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "npcSkillInfo",
+      "attributes": {
+        "skill_id": "5200031",
+        "code_name": "N08_HunterBug_A01_SK_Firing_01",
+        "local_name": "$*npcSkillInfo-N08_HunterBug_A01_SK_Firing_01-local_name",
+        "description": "$*npcSkillInfo-N08_HunterBug_A01_SK_Firing_01-description"
+      },
+      "children": [
+        {
+          "tag": "skillInfo",
+          "attributes": {
+            "prepare_type": "instant",
+            "firing_type": "shooting",
+            "rush_type": "none",
+            "targeting_type": "non_target",
+            "damage_type": "magical",
+            "distance_type": "long",
+            "is_projectile": "true",
+            "proj_velocity": "40",
+            "invokable_relationship_type": "hostile",
+            "invokable_distance_lower_limit": "0",
+            "invokable_distance_upper_limit": "20",
+            "invokable_height": "0",
+            "invokable_angle": "180",
+            "invoke_alive_condition": "alive",
+            "usable_in_combat": "true",
+            "prepare_time": "0.5",
+            "firing_time": "1.8333",
+            "applyMoment": "0.6111",
+            "applyingType": "self_area",
+            "N_sw": "0",
+            "N_sws": "0",
+            "N_sa": "0",
+            "N_sps": "0.6",
+            "N_lv": "0",
+            "applyingAreaShape": "CircularCylinder",
+            "shape_radius_min": "0",
+            "shape_radius_max": "5",
+            "dealingAmount": "810",
+            "healingAmount": "0",
+            "energyDealingAmount": "0",
+            "energyHealingAmount": "0"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "npcSkillInfo",
+      "attributes": {
+        "skill_id": "5200041",
+        "code_name": "N08_HunterBug_C01_SK_Firing_01",
+        "local_name": "$*npcSkillInfo-N08_HunterBug_C01_SK_Firing_01-local_name",
+        "description": "$*npcSkillInfo-N08_HunterBug_C01_SK_Firing_01-description"
+      },
+      "children": [
+        {
+          "tag": "skillInfo",
+          "attributes": {
+            "prepare_type": "instant",
+            "firing_type": "shooting",
+            "rush_type": "none",
+            "targeting_type": "non_target",
+            "damage_type": "physical",
+            "distance_type": "short",
+            "is_projectile": "false",
+            "proj_velocity": "0",
+            "invokable_relationship_type": "hostile",
+            "invokable_distance_lower_limit": "0",
+            "invokable_distance_upper_limit": "5",
+            "invokable_height": "0",
+            "invokable_angle": "0",
+            "invoke_alive_condition": "alive",
+            "usable_in_combat": "true",
+            "prepare_time": "0",
+            "firing_time": "1.8",
+            "applyMoment": "0.9608",
+            "applyingType": "self_area",
+            "N_sw": "0",
+            "N_sws": "0",
+            "N_sa": "1.7",
+            "N_sps": "0",
+            "N_lv": "0",
+            "applyingAreaShape": "CircularArcCylinder",
+            "shape_radius_min": "1",
+            "shape_radius_max": "5",
+            "dealingAmount": "526",
+            "healingAmount": "0",
+            "energyDealingAmount": "0",
+            "energyHealingAmount": "0"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "levelinfo_placements": [
+    {
+      "ancestors": [
+        {
+          "tag": "FLevelInfoDB",
+          "attributes": {
+            "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+            "version": "1"
+          }
+        },
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "12470010",
+            "name": "M08_field_01",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "M08_Saltus_South",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "true"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "LV_M08_LD_02"
+          }
+        }
+      ],
+      "element": {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "M08_HunterBugB",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "10",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "children": []
+      }
+    },
+    {
+      "ancestors": [
+        {
+          "tag": "FLevelInfoDB",
+          "attributes": {
+            "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+            "version": "1"
+          }
+        },
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "12470010",
+            "name": "M08_field_01",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "M08_Saltus_South",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "true"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "LV_M08_LD_02"
+          }
+        }
+      ],
+      "element": {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "M08_HunterBugG",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "10",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "children": []
+      }
+    },
+    {
+      "ancestors": [
+        {
+          "tag": "FLevelInfoDB",
+          "attributes": {
+            "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+            "version": "1"
+          }
+        },
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "12670000",
+            "name": "N08_field_01",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "N08_Saltus_North",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "LV_N08_LD_Ant"
+          }
+        }
+      ],
+      "element": {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "N08_Ant",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "30",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "children": []
+      }
+    }
+  ],
+  "sources_sha256": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCSkillInfo.xml": "d9affb3accf6ccd19c897f8a08bf3f28000d945e74848ddbcdaf378e627751be",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2"
+  },
+  "limits": "TargetNPC — клиентские ориентиры целей. Совпадение индекса и цели не доказывает серверную таблицу дропа или шанс; умения и размещения не подтверждают работу на сервере."
+}

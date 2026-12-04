@@ -1,0 +1,1270 @@
+{
+  "issues": [
+    87,
+    975,
+    1013
+  ],
+  "target_build": 3910747,
+  "source_records": {
+    "PCSkillInfo.xml": {
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml"
+    },
+    "AbnormalStatusInfo.xml": {
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml"
+    },
+    "steam-3910747-shared-rating-publication.json": {
+      "sha256": "2b8e4cf4a594322a724e03cdc5407d62d8e1274bb12ce6ed419866fdb450e912",
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-shared-rating-publication.json"
+    },
+    "steam-3910747-parameter-node-inherited-combat-effects.json": {
+      "sha256": "a66fb8c5e26044ff65243fa5ee7f133d04c78f2eb0f33adab29f281beb0e6110",
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-parameter-node-inherited-combat-effects.json"
+    }
+  },
+  "class_nodes": {
+    "guardian": [
+      {
+        "node": 103022,
+        "line": 57832,
+        "growth_cid": 100022,
+        "growth_line": 26052,
+        "raw_hit_rating_added": 10,
+        "pc_min": 16,
+        "sp_min": 0,
+        "node_beryls": 106,
+        "prerequisite_branch": [
+          {
+            "cid": 103020,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 57830
+          },
+          {
+            "cid": 103021,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 57831
+          },
+          {
+            "cid": 103022,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 57832
+          }
+        ],
+        "total_beryls_from_root": 215,
+        "attached_status": null
+      },
+      {
+        "node": 103050,
+        "line": 57860,
+        "growth_cid": 100050,
+        "growth_line": 26144,
+        "raw_hit_rating_added": 20,
+        "pc_min": 45,
+        "sp_min": 0,
+        "node_beryls": 455,
+        "prerequisite_branch": [
+          {
+            "cid": 103039,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 57849
+          },
+          {
+            "cid": 103040,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 57850
+          },
+          {
+            "cid": 103041,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 57851
+          },
+          {
+            "cid": 103042,
+            "pc": 20,
+            "sp": 0,
+            "beryls": 140,
+            "choice": false,
+            "line": 57852
+          },
+          {
+            "cid": 103043,
+            "pc": 23,
+            "sp": 0,
+            "beryls": 175,
+            "choice": false,
+            "line": 57853
+          },
+          {
+            "cid": 103044,
+            "pc": 26,
+            "sp": 0,
+            "beryls": 210,
+            "choice": false,
+            "line": 57854
+          },
+          {
+            "cid": 103045,
+            "pc": 30,
+            "sp": 0,
+            "beryls": 0,
+            "choice": true,
+            "line": 57855
+          },
+          {
+            "cid": 103048,
+            "pc": 34,
+            "sp": 0,
+            "beryls": 385,
+            "choice": false,
+            "line": 57858
+          },
+          {
+            "cid": 103049,
+            "pc": 40,
+            "sp": 0,
+            "beryls": 420,
+            "choice": false,
+            "line": 57859
+          },
+          {
+            "cid": 103050,
+            "pc": 45,
+            "sp": 0,
+            "beryls": 455,
+            "choice": false,
+            "line": 57860
+          }
+        ],
+        "total_beryls_from_root": 2000,
+        "attached_status": {
+          "cid": 1440041,
+          "line": 39199,
+          "duration_s": 0,
+          "modifiers": [
+            {
+              "field": "smith_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "handiwork_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "smelt_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "cook_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "alchemy_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "pve_exp_coefficient",
+              "operation": "percent_inc",
+              "value": 5.0
+            },
+            {
+              "field": "deal_amplification",
+              "operation": "percent_inc",
+              "value": 3.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "operation": "percent_dec",
+              "value": 10.0
+            },
+            {
+              "field": "hp_regen",
+              "operation": "percent_inc",
+              "value": 10.0
+            }
+          ],
+          "known_inherited_combat_effects": [
+            {
+              "field": "deal_amplification",
+              "already_purchased_at_node": 103043,
+              "value": 3.0
+            },
+            {
+              "field": "hp_regen",
+              "already_purchased_at_node": 103049,
+              "value": 10.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "already_purchased_at_node": 103044,
+              "value": 10.0
+            }
+          ]
+        }
+      }
+    ],
+    "berserker": [
+      {
+        "node": 242030,
+        "line": 60104,
+        "growth_cid": 220030,
+        "growth_line": 26298,
+        "raw_hit_rating_added": 10,
+        "pc_min": 16,
+        "sp_min": 0,
+        "node_beryls": 106,
+        "prerequisite_branch": [
+          {
+            "cid": 242010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 60102
+          },
+          {
+            "cid": 242020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 60103
+          },
+          {
+            "cid": 242030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 60104
+          }
+        ],
+        "total_beryls_from_root": 215,
+        "attached_status": null
+      },
+      {
+        "node": 243100,
+        "line": 60132,
+        "growth_cid": 230100,
+        "growth_line": 26389,
+        "raw_hit_rating_added": 20,
+        "pc_min": 45,
+        "sp_min": 0,
+        "node_beryls": 455,
+        "prerequisite_branch": [
+          {
+            "cid": 243010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 60121
+          },
+          {
+            "cid": 243020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 60122
+          },
+          {
+            "cid": 243030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 60123
+          },
+          {
+            "cid": 243040,
+            "pc": 20,
+            "sp": 0,
+            "beryls": 140,
+            "choice": false,
+            "line": 60124
+          },
+          {
+            "cid": 243050,
+            "pc": 23,
+            "sp": 0,
+            "beryls": 175,
+            "choice": false,
+            "line": 60125
+          },
+          {
+            "cid": 243060,
+            "pc": 26,
+            "sp": 0,
+            "beryls": 210,
+            "choice": false,
+            "line": 60126
+          },
+          {
+            "cid": 243070,
+            "pc": 30,
+            "sp": 0,
+            "beryls": 0,
+            "choice": true,
+            "line": 60127
+          },
+          {
+            "cid": 243080,
+            "pc": 34,
+            "sp": 0,
+            "beryls": 385,
+            "choice": false,
+            "line": 60130
+          },
+          {
+            "cid": 243090,
+            "pc": 40,
+            "sp": 0,
+            "beryls": 420,
+            "choice": false,
+            "line": 60131
+          },
+          {
+            "cid": 243100,
+            "pc": 45,
+            "sp": 0,
+            "beryls": 455,
+            "choice": false,
+            "line": 60132
+          }
+        ],
+        "total_beryls_from_root": 2000,
+        "attached_status": {
+          "cid": 223090,
+          "line": 625,
+          "duration_s": 0,
+          "modifiers": [
+            {
+              "field": "hp_regen",
+              "operation": "percent_inc",
+              "value": 10.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "operation": "percent_dec",
+              "value": 3.0
+            },
+            {
+              "field": "deal_amplification",
+              "operation": "percent_inc",
+              "value": 3.0
+            },
+            {
+              "field": "pve_exp_coefficient",
+              "operation": "percent_inc",
+              "value": 5.0
+            },
+            {
+              "field": "smith_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "handiwork_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "smelt_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "cook_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "alchemy_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            }
+          ],
+          "known_inherited_combat_effects": [
+            {
+              "field": "deal_amplification",
+              "already_purchased_at_node": 243050,
+              "value": 3.0
+            },
+            {
+              "field": "hp_regen",
+              "already_purchased_at_node": 243090,
+              "value": 10.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "already_purchased_at_node": 243060,
+              "value": 3.0
+            }
+          ]
+        }
+      }
+    ],
+    "ranger": [
+      {
+        "node": 451030,
+        "line": 54970,
+        "growth_cid": 451030,
+        "growth_line": 25562,
+        "raw_hit_rating_added": 10,
+        "pc_min": 16,
+        "sp_min": 0,
+        "node_beryls": 106,
+        "prerequisite_branch": [
+          {
+            "cid": 451010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 54968
+          },
+          {
+            "cid": 451020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 54969
+          },
+          {
+            "cid": 451030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 54970
+          }
+        ],
+        "total_beryls_from_root": 215,
+        "attached_status": null
+      },
+      {
+        "node": 452100,
+        "line": 54998,
+        "growth_cid": 452100,
+        "growth_line": 25654,
+        "raw_hit_rating_added": 20,
+        "pc_min": 45,
+        "sp_min": 0,
+        "node_beryls": 455,
+        "prerequisite_branch": [
+          {
+            "cid": 452010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 54987
+          },
+          {
+            "cid": 452020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 54988
+          },
+          {
+            "cid": 452030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 54989
+          },
+          {
+            "cid": 452040,
+            "pc": 20,
+            "sp": 0,
+            "beryls": 140,
+            "choice": false,
+            "line": 54990
+          },
+          {
+            "cid": 452050,
+            "pc": 23,
+            "sp": 0,
+            "beryls": 175,
+            "choice": false,
+            "line": 54991
+          },
+          {
+            "cid": 452060,
+            "pc": 26,
+            "sp": 0,
+            "beryls": 210,
+            "choice": false,
+            "line": 54992
+          },
+          {
+            "cid": 452070,
+            "pc": 30,
+            "sp": 0,
+            "beryls": 0,
+            "choice": true,
+            "line": 54993
+          },
+          {
+            "cid": 452080,
+            "pc": 34,
+            "sp": 0,
+            "beryls": 385,
+            "choice": false,
+            "line": 54996
+          },
+          {
+            "cid": 452090,
+            "pc": 40,
+            "sp": 0,
+            "beryls": 420,
+            "choice": false,
+            "line": 54997
+          },
+          {
+            "cid": 452100,
+            "pc": 45,
+            "sp": 0,
+            "beryls": 455,
+            "choice": false,
+            "line": 54998
+          }
+        ],
+        "total_beryls_from_root": 2000,
+        "attached_status": {
+          "cid": 4502100,
+          "line": 22926,
+          "duration_s": 0,
+          "modifiers": [
+            {
+              "field": "hp_regen",
+              "operation": "percent_inc",
+              "value": 10.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "operation": "percent_dec",
+              "value": 3.0
+            },
+            {
+              "field": "deal_amplification",
+              "operation": "percent_inc",
+              "value": 3.0
+            },
+            {
+              "field": "pve_exp_coefficient",
+              "operation": "percent_inc",
+              "value": 5.0
+            },
+            {
+              "field": "smith_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "handiwork_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "smelt_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "cook_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "alchemy_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            }
+          ],
+          "known_inherited_combat_effects": [
+            {
+              "field": "deal_amplification",
+              "already_purchased_at_node": 452050,
+              "value": 3.0
+            },
+            {
+              "field": "hp_regen",
+              "already_purchased_at_node": 452090,
+              "value": 10.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "already_purchased_at_node": 452060,
+              "value": 3.0
+            }
+          ]
+        }
+      }
+    ],
+    "paladin": [
+      {
+        "node": 742030,
+        "line": 58798,
+        "growth_cid": 720030,
+        "growth_line": 26545,
+        "raw_hit_rating_added": 10,
+        "pc_min": 16,
+        "sp_min": 0,
+        "node_beryls": 106,
+        "prerequisite_branch": [
+          {
+            "cid": 742010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 58796
+          },
+          {
+            "cid": 742020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 58797
+          },
+          {
+            "cid": 742030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 58798
+          }
+        ],
+        "total_beryls_from_root": 215,
+        "attached_status": null
+      },
+      {
+        "node": 743100,
+        "line": 58826,
+        "growth_cid": 730100,
+        "growth_line": 26637,
+        "raw_hit_rating_added": 20,
+        "pc_min": 45,
+        "sp_min": 0,
+        "node_beryls": 455,
+        "prerequisite_branch": [
+          {
+            "cid": 743010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 58815
+          },
+          {
+            "cid": 743020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 58816
+          },
+          {
+            "cid": 743030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 58817
+          },
+          {
+            "cid": 743040,
+            "pc": 20,
+            "sp": 0,
+            "beryls": 140,
+            "choice": false,
+            "line": 58818
+          },
+          {
+            "cid": 743050,
+            "pc": 23,
+            "sp": 0,
+            "beryls": 175,
+            "choice": false,
+            "line": 58819
+          },
+          {
+            "cid": 743060,
+            "pc": 26,
+            "sp": 0,
+            "beryls": 210,
+            "choice": false,
+            "line": 58820
+          },
+          {
+            "cid": 743070,
+            "pc": 30,
+            "sp": 0,
+            "beryls": 0,
+            "choice": true,
+            "line": 58821
+          },
+          {
+            "cid": 743080,
+            "pc": 34,
+            "sp": 0,
+            "beryls": 385,
+            "choice": false,
+            "line": 58824
+          },
+          {
+            "cid": 743090,
+            "pc": 40,
+            "sp": 0,
+            "beryls": 420,
+            "choice": false,
+            "line": 58825
+          },
+          {
+            "cid": 743100,
+            "pc": 45,
+            "sp": 0,
+            "beryls": 455,
+            "choice": false,
+            "line": 58826
+          }
+        ],
+        "total_beryls_from_root": 2000,
+        "attached_status": {
+          "cid": 7512090,
+          "line": 24238,
+          "duration_s": 0,
+          "modifiers": [
+            {
+              "field": "smith_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "handiwork_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "smelt_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "cook_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "alchemy_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "pve_exp_coefficient",
+              "operation": "percent_inc",
+              "value": 5.0
+            },
+            {
+              "field": "deal_amplification",
+              "operation": "percent_inc",
+              "value": 3.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "operation": "percent_dec",
+              "value": 10.0
+            },
+            {
+              "field": "hp_regen",
+              "operation": "percent_inc",
+              "value": 10.0
+            }
+          ],
+          "known_inherited_combat_effects": [
+            {
+              "field": "deal_amplification",
+              "already_purchased_at_node": 743050,
+              "value": 3.0
+            },
+            {
+              "field": "hp_regen",
+              "already_purchased_at_node": 743090,
+              "value": 10.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "already_purchased_at_node": 743060,
+              "value": 10.0
+            }
+          ]
+        }
+      }
+    ],
+    "mage": [
+      {
+        "node": 542030,
+        "line": 56496,
+        "growth_cid": 520030,
+        "growth_line": 25807,
+        "raw_hit_rating_added": 10,
+        "pc_min": 16,
+        "sp_min": 0,
+        "node_beryls": 106,
+        "prerequisite_branch": [
+          {
+            "cid": 542010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 56494
+          },
+          {
+            "cid": 542020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 56495
+          },
+          {
+            "cid": 542030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 56496
+          }
+        ],
+        "total_beryls_from_root": 215,
+        "attached_status": null
+      },
+      {
+        "node": 543100,
+        "line": 56524,
+        "growth_cid": 530100,
+        "growth_line": 25898,
+        "raw_hit_rating_added": 20,
+        "pc_min": 45,
+        "sp_min": 0,
+        "node_beryls": 455,
+        "prerequisite_branch": [
+          {
+            "cid": 543010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 56513
+          },
+          {
+            "cid": 543020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 56514
+          },
+          {
+            "cid": 543030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 56515
+          },
+          {
+            "cid": 543040,
+            "pc": 20,
+            "sp": 0,
+            "beryls": 140,
+            "choice": false,
+            "line": 56516
+          },
+          {
+            "cid": 543050,
+            "pc": 23,
+            "sp": 0,
+            "beryls": 175,
+            "choice": false,
+            "line": 56517
+          },
+          {
+            "cid": 543060,
+            "pc": 26,
+            "sp": 0,
+            "beryls": 210,
+            "choice": false,
+            "line": 56518
+          },
+          {
+            "cid": 543070,
+            "pc": 30,
+            "sp": 0,
+            "beryls": 0,
+            "choice": true,
+            "line": 56519
+          },
+          {
+            "cid": 543080,
+            "pc": 34,
+            "sp": 0,
+            "beryls": 385,
+            "choice": false,
+            "line": 56522
+          },
+          {
+            "cid": 543090,
+            "pc": 40,
+            "sp": 0,
+            "beryls": 420,
+            "choice": false,
+            "line": 56523
+          },
+          {
+            "cid": 543100,
+            "pc": 45,
+            "sp": 0,
+            "beryls": 455,
+            "choice": false,
+            "line": 56524
+          }
+        ],
+        "total_beryls_from_root": 2000,
+        "attached_status": {
+          "cid": 473090,
+          "line": 3222,
+          "duration_s": 0,
+          "modifiers": [
+            {
+              "field": "smith_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "handiwork_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "smelt_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "cook_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "alchemy_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "pve_exp_coefficient",
+              "operation": "percent_inc",
+              "value": 5.0
+            },
+            {
+              "field": "deal_amplification",
+              "operation": "percent_inc",
+              "value": 3.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "operation": "percent_dec",
+              "value": 3.0
+            },
+            {
+              "field": "hp_regen",
+              "operation": "percent_inc",
+              "value": 10.0
+            }
+          ],
+          "known_inherited_combat_effects": [
+            {
+              "field": "deal_amplification",
+              "already_purchased_at_node": 543050,
+              "value": 3.0
+            },
+            {
+              "field": "hp_regen",
+              "already_purchased_at_node": 543090,
+              "value": 10.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "already_purchased_at_node": 543060,
+              "value": 3.0
+            }
+          ]
+        }
+      }
+    ],
+    "assassin": [
+      {
+        "node": 342030,
+        "line": 61340,
+        "growth_cid": 320030,
+        "growth_line": 26794,
+        "raw_hit_rating_added": 10,
+        "pc_min": 16,
+        "sp_min": 0,
+        "node_beryls": 106,
+        "prerequisite_branch": [
+          {
+            "cid": 342010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 61338
+          },
+          {
+            "cid": 342020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 61339
+          },
+          {
+            "cid": 342030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 61340
+          }
+        ],
+        "total_beryls_from_root": 215,
+        "attached_status": null
+      },
+      {
+        "node": 343100,
+        "line": 61368,
+        "growth_cid": 330100,
+        "growth_line": 26886,
+        "raw_hit_rating_added": 20,
+        "pc_min": 45,
+        "sp_min": 0,
+        "node_beryls": 455,
+        "prerequisite_branch": [
+          {
+            "cid": 343010,
+            "pc": 10,
+            "sp": 0,
+            "beryls": 37,
+            "choice": false,
+            "line": 61357
+          },
+          {
+            "cid": 343020,
+            "pc": 13,
+            "sp": 0,
+            "beryls": 72,
+            "choice": false,
+            "line": 61358
+          },
+          {
+            "cid": 343030,
+            "pc": 16,
+            "sp": 0,
+            "beryls": 106,
+            "choice": false,
+            "line": 61359
+          },
+          {
+            "cid": 343040,
+            "pc": 20,
+            "sp": 0,
+            "beryls": 140,
+            "choice": false,
+            "line": 61360
+          },
+          {
+            "cid": 343050,
+            "pc": 23,
+            "sp": 0,
+            "beryls": 175,
+            "choice": false,
+            "line": 61361
+          },
+          {
+            "cid": 343060,
+            "pc": 26,
+            "sp": 0,
+            "beryls": 210,
+            "choice": false,
+            "line": 61362
+          },
+          {
+            "cid": 343070,
+            "pc": 30,
+            "sp": 0,
+            "beryls": 0,
+            "choice": true,
+            "line": 61363
+          },
+          {
+            "cid": 343080,
+            "pc": 34,
+            "sp": 0,
+            "beryls": 385,
+            "choice": false,
+            "line": 61366
+          },
+          {
+            "cid": 343090,
+            "pc": 40,
+            "sp": 0,
+            "beryls": 420,
+            "choice": false,
+            "line": 61367
+          },
+          {
+            "cid": 343100,
+            "pc": 45,
+            "sp": 0,
+            "beryls": 455,
+            "choice": false,
+            "line": 61368
+          }
+        ],
+        "total_beryls_from_root": 2000,
+        "attached_status": {
+          "cid": 321051,
+          "line": 42539,
+          "duration_s": 0,
+          "modifiers": [
+            {
+              "field": "hp_regen",
+              "operation": "percent_inc",
+              "value": 10.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "operation": "percent_dec",
+              "value": 3.0
+            },
+            {
+              "field": "deal_amplification",
+              "operation": "percent_inc",
+              "value": 3.0
+            },
+            {
+              "field": "pve_exp_coefficient",
+              "operation": "percent_inc",
+              "value": 5.0
+            },
+            {
+              "field": "smith_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "handiwork_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "smelt_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "cook_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            },
+            {
+              "field": "alchemy_time_modifier",
+              "operation": "percent_dec",
+              "value": 4.0
+            }
+          ],
+          "known_inherited_combat_effects": [
+            {
+              "field": "deal_amplification",
+              "already_purchased_at_node": 343050,
+              "value": 3.0
+            },
+            {
+              "field": "hp_regen",
+              "already_purchased_at_node": 343090,
+              "value": 10.0
+            },
+            {
+              "field": "receive_deal_amplification",
+              "already_purchased_at_node": 343060,
+              "value": 3.0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "historical_direct_control": {
+    "character": "LogicFlow",
+    "class": "Mage",
+    "pc": 45,
+    "gear_score": 10183,
+    "published": "2018-07-01",
+    "video_url": "https://www.youtube.com/watch?v=34nLfpaF-Gw&t=254s",
+    "observed_exact_player_time_s": 254.416665,
+    "ability_hit_total_from_panel": 10,
+    "hovered_hit_node": {
+      "learnable_pc": 16,
+      "required_beryls": 106,
+      "raw_hit_rating": 10,
+      "matched_final_node": 542030
+    },
+    "additional_displayed_bonuses": {
+      "Intelligence": 80,
+      "Vitality": 100,
+      "Frenzy": 40,
+      "Ability Power": 50,
+      "Dodge": 40,
+      "Critical Hit": 20,
+      "Acceleration": 40
+    },
+    "scope": "The tooltip is for a purchased Ability node and the summary is for the displayed Ability tree. The right Character Info Hit tooltip with magic accuracy percentage is not visible."
+  },
+  "old_sentence_correction": "Six +10 nodes have attach_abnormal=nil. All six +20 nodes have an attached status. The +20 itself is exclusively a direct raw HitRating row. The attached statuses contain separate effects, including repeated battle effects whose origin is earlier in the dependency chain.",
+  "level_1_5_10_12_contribution_from_these_nodes": 0,
+  "points_for_both_disjoint_prerequisite_paths_per_class": 2215,
+  "runtime_boundary": "This verifies source gates and costs, not exact publication or application on installed server and not rating-to-chance conversion."
+}

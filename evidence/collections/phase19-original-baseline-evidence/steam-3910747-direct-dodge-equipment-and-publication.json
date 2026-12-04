@@ -1,0 +1,425 @@
+{
+  "steam_build": 3910747,
+  "installed_reference": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "source_sha256": {
+    "PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+  },
+  "assassin_armor_rules": {
+    "default": [
+      {
+        "weight": "light",
+        "piece_count": 1,
+        "operator": "equalTo",
+        "status_cid": 350010,
+        "status_name": "assassin_light_armor_bonus_01",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.004"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 2,
+        "operator": "equalTo",
+        "status_cid": 350020,
+        "status_name": "assassin_light_armor_bonus_02",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.008"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 3,
+        "operator": "equalTo",
+        "status_cid": 350030,
+        "status_name": "assassin_light_armor_bonus_03",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.012"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 4,
+        "operator": "equalTo",
+        "status_cid": 350040,
+        "status_name": "assassin_light_armor_bonus_04",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.016"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 5,
+        "operator": "equalTo",
+        "status_cid": 350050,
+        "status_name": "assassin_light_armor_bonus_05",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.020"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 6,
+        "operator": "equalTo",
+        "status_cid": 350060,
+        "status_name": "assassin_light_armor_bonus_06",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.024"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 7,
+        "operator": "equalTo",
+        "status_cid": 350070,
+        "status_name": "assassin_light_armor_bonus_07",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.03"
+          },
+          {
+            "param_type": "attack_power",
+            "param_change_type": "percent_inc",
+            "value": "3"
+          },
+          {
+            "param_type": "critical_power",
+            "param_change_type": "inc",
+            "value": "0.1"
+          },
+          {
+            "param_type": "critical_chance",
+            "param_change_type": "inc",
+            "value": "0.02"
+          }
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "weight": "light",
+        "piece_count": 1,
+        "operator": "equalTo",
+        "status_cid": 350010,
+        "status_name": "assassin_light_armor_bonus_01",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.004"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 2,
+        "operator": "equalTo",
+        "status_cid": 350020,
+        "status_name": "assassin_light_armor_bonus_02",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.008"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 3,
+        "operator": "equalTo",
+        "status_cid": 350030,
+        "status_name": "assassin_light_armor_bonus_03",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.012"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 4,
+        "operator": "equalTo",
+        "status_cid": 350040,
+        "status_name": "assassin_light_armor_bonus_04",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.016"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 5,
+        "operator": "equalTo",
+        "status_cid": 350050,
+        "status_name": "assassin_light_armor_bonus_05",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.020"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 6,
+        "operator": "equalTo",
+        "status_cid": 350060,
+        "status_name": "assassin_light_armor_bonus_06",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.024"
+          }
+        ]
+      },
+      {
+        "weight": "light",
+        "piece_count": 7,
+        "operator": "equalTo",
+        "status_cid": 350070,
+        "status_name": "assassin_light_armor_bonus_07",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.03"
+          },
+          {
+            "param_type": "attack_power",
+            "param_change_type": "percent_inc",
+            "value": "3"
+          },
+          {
+            "param_type": "critical_power",
+            "param_change_type": "inc",
+            "value": "0.1"
+          },
+          {
+            "param_type": "critical_chance",
+            "param_change_type": "inc",
+            "value": "0.02"
+          }
+        ]
+      },
+      {
+        "weight": "medium",
+        "piece_count": 1,
+        "operator": "equalTo",
+        "status_cid": 350110,
+        "status_name": "assassin_medium_armor_bonus_01",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.004"
+          }
+        ]
+      },
+      {
+        "weight": "medium",
+        "piece_count": 2,
+        "operator": "equalTo",
+        "status_cid": 350120,
+        "status_name": "assassin_medium_armor_bonus_02",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.008"
+          }
+        ]
+      },
+      {
+        "weight": "medium",
+        "piece_count": 3,
+        "operator": "equalTo",
+        "status_cid": 350130,
+        "status_name": "assassin_medium_armor_bonus_03",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.012"
+          }
+        ]
+      },
+      {
+        "weight": "medium",
+        "piece_count": 4,
+        "operator": "equalTo",
+        "status_cid": 350140,
+        "status_name": "assassin_medium_armor_bonus_04",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.016"
+          }
+        ]
+      },
+      {
+        "weight": "medium",
+        "piece_count": 5,
+        "operator": "equalTo",
+        "status_cid": 350150,
+        "status_name": "assassin_medium_armor_bonus_05",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.020"
+          }
+        ]
+      },
+      {
+        "weight": "medium",
+        "piece_count": 6,
+        "operator": "equalTo",
+        "status_cid": 350160,
+        "status_name": "assassin_medium_armor_bonus_06",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.024"
+          }
+        ]
+      },
+      {
+        "weight": "medium",
+        "piece_count": 7,
+        "operator": "equalTo",
+        "status_cid": 350170,
+        "status_name": "assassin_medium_armor_bonus_07",
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.03"
+          },
+          {
+            "param_type": "attack_power",
+            "param_change_type": "percent_inc",
+            "value": "3"
+          },
+          {
+            "param_type": "critical_power",
+            "param_change_type": "inc",
+            "value": "0.1"
+          },
+          {
+            "param_type": "critical_chance",
+            "param_change_type": "inc",
+            "value": "0.02"
+          }
+        ]
+      }
+    ]
+  },
+  "assassin_issue": 941,
+  "assassin_current": {
+    "character": "atsasin",
+    "level": 50,
+    "equipped_light": {
+      "3": 21410013,
+      "5": 21410014,
+      "6": 21410017
+    },
+    "saved_tactic": 300020,
+    "exact_source_status_for_gear": 350030,
+    "exact_status_for_withstand": 1350050,
+    "installed_direct_dodge_in_fraction": {
+      "300010": 0,
+      "300020": 0.1
+    },
+    "with_original_armor_direct_dodge_in_fraction": {
+      "300010": 0.012,
+      "300020": 0.112
+    }
+  },
+  "ranger_current": {
+    "character": "Bobby",
+    "level": 50,
+    "light_count": 3,
+    "source_status": 413112,
+    "installed_direct_dodge_roll_uses_bonus": false,
+    "direct_dodge_from_status_in_fraction": 0.012,
+    "issue": 1648,
+    "pull_request": 1649,
+    "head": "e45990b1abae32b5d6e9c22500ee03b6f4e0dafb",
+    "displayed_base": "72ed1e9aa821b89e2cecf0d1f12ae08f6522963d",
+    "state": "open",
+    "alternate_pr_1758": {
+      "head": "019a68274ee0b1768f8c8c571318ddfa9e9cce11",
+      "state": "open",
+      "stance_cid": 400050,
+      "stance_unlock_level": 46,
+      "shellfire_unlock_level": 46,
+      "vengeful_arrow_unlock_level": 48,
+      "vengeful_arrow_duration_sec": 5,
+      "current_first_two_tactics_have_vengeful_arrow": false,
+      "without_vengeful_arrow_own_dodge_consumer": false,
+      "direct_percent_if_combined_and_active": [
+        11.2,
+        13.7,
+        16.2,
+        18.7,
+        21.2,
+        23.7
+      ],
+      "direct_percent_before_or_after_window_if_combined": 1.2
+    }
+  },
+  "publication": {
+    "dodge_chance": {
+      "field": "PawnParam3rd.DodgeChance",
+      "parameter_type": 41
+    },
+    "spell_resist_chance": {
+      "field": "PawnParam3rd.SpellResistChance",
+      "parameter_type": 46
+    },
+    "both_fields_already_in_world_entry_and_level_update_schema": true,
+    "both_fields_missing_from_reference_character_parameter_map": true,
+    "current_player_spell_resist_roll_exists": false
+  },
+  "limits": [
+    "Flat contributions only. Chance from rating is open.",
+    "Light is identical in both modes. The native switch for medium is not proved by this file; the current ArmorBonuses uses level 30."
+  ]
+}

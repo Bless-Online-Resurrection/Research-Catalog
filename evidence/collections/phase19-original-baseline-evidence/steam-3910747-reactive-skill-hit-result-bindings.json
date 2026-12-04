@@ -1,0 +1,438 @@
+{
+  "steam_build": 3910747,
+  "installed_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "offline_snapshot_msk": "2026-11-20 16:01",
+  "explicit_invokable_hit_result_by_class": {
+    "berserker": 2,
+    "guardian": 7,
+    "mage": 3,
+    "mystic": 3,
+    "paladin": 2,
+    "ranger": 3
+  },
+  "authored_explicit_rules": [
+    {
+      "skill_cid": 11751,
+      "class": "guardian",
+      "code_name": "guardian_skill_new022",
+      "name": "Shield Counter",
+      "source_line": 36,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "block",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 12541,
+      "class": "berserker",
+      "code_name": "Berserker_skill_new010",
+      "name": "Counterattack",
+      "source_line": 179,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "parry",
+          "duration_seconds": 4.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 12641,
+      "class": "berserker",
+      "code_name": "Berserker_skill_new020",
+      "name": "Bloodlust",
+      "source_line": 246,
+      "conditions": [
+        {
+          "event": "kill",
+          "outcome": null,
+          "duration_seconds": 4.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 122280,
+      "class": "guardian",
+      "code_name": "guardian_skill_3th_10",
+      "name": "Counter",
+      "source_line": 2369,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "block",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 122281,
+      "class": "guardian",
+      "code_name": "guardian_skill_3th_10_1",
+      "name": "[Temporary] counterattack",
+      "source_line": 2376,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "block",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 122282,
+      "class": "guardian",
+      "code_name": "guardian_skill_3th_10_2",
+      "name": "Killshot",
+      "source_line": 2383,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "block",
+          "duration_seconds": 4.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 422450,
+      "class": "ranger",
+      "code_name": "Ra_GetSlow",
+      "name": "Vengeful Arrow",
+      "source_line": 5243,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "dodge",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 422460,
+      "class": "ranger",
+      "code_name": "Ra_AfterResist",
+      "name": "Spell Barrier",
+      "source_line": 5256,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "dodge",
+          "duration_seconds": 5.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 422470,
+      "class": "ranger",
+      "code_name": "Ra_CriticalOn",
+      "name": "Penetrating Shot",
+      "source_line": 5263,
+      "conditions": [
+        {
+          "event": "hit",
+          "outcome": "critical_hit",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 522220,
+      "class": "mage",
+      "code_name": "Ma_FireQTE_01",
+      "name": "Incandescence",
+      "source_line": 5704,
+      "conditions": [
+        {
+          "event": "hit",
+          "outcome": "critical_hit",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 522230,
+      "class": "mage",
+      "code_name": "Ma_IceQTE_01",
+      "name": "Biting Cold",
+      "source_line": 5717,
+      "conditions": [
+        {
+          "event": "hit",
+          "outcome": "critical_hit",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 522240,
+      "class": "mage",
+      "code_name": "Ma_AirQTE_01",
+      "name": "Thunderbolt",
+      "source_line": 5730,
+      "conditions": [
+        {
+          "event": "hit",
+          "outcome": "critical_hit",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 722270,
+      "class": "paladin",
+      "code_name": "CB1_paladin_skill_new030",
+      "name": "Magic Absorption",
+      "source_line": 7790,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "resist",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 722280,
+      "class": "paladin",
+      "code_name": "CB1_paladin_skill_new031",
+      "name": "Flash of Penitence",
+      "source_line": 7797,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "resist",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 830010,
+      "class": "mystic",
+      "code_name": "mystic_resist_QTE",
+      "name": "Regeneration",
+      "source_line": 8887,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "resist",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 830020,
+      "class": "mystic",
+      "code_name": "mystic_critical_QTE",
+      "name": "Swift Regeneration",
+      "source_line": 8894,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "critical_hit",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 830030,
+      "class": "mystic",
+      "code_name": "mystic_DoT_QTE",
+      "name": "Hidden Claw",
+      "source_line": 8901,
+      "conditions": [
+        {
+          "event": "hit",
+          "outcome": "resist",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 160005,
+      "class": "guardian",
+      "code_name": "Guardian_NonStance_Skill_basic05",
+      "name": "Counter",
+      "source_line": 12467,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "block",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 160021,
+      "class": "guardian",
+      "code_name": "Guardian_NonStance_Skill_basic05_1st_change",
+      "name": "Counter: Enhancement Ⅰ",
+      "source_line": 12603,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "block",
+          "duration_seconds": 3.0
+        }
+      ]
+    },
+    {
+      "skill_cid": 160022,
+      "class": "guardian",
+      "code_name": "Guardian_NonStance_Skill_basic05_2nd_change",
+      "name": "Counter: Enhancement Ⅱ",
+      "source_line": 12616,
+      "conditions": [
+        {
+          "event": "takehit",
+          "outcome": "block",
+          "duration_seconds": 3.0
+        }
+      ]
+    }
+  ],
+  "active_guardian_nonstance_counter": {
+    "slot_cid": 130005,
+    "variants": [
+      {
+        "skill_cid": 160005,
+        "name": "Counter",
+        "cooldown_seconds": 9.0,
+        "conditions": [
+          {
+            "event": "takehit",
+            "outcome": "block",
+            "duration_seconds": 3.0
+          }
+        ],
+        "source_costs": [
+          {
+            "element_type": "valor",
+            "count": "1",
+            "rate": "100"
+          }
+        ]
+      },
+      {
+        "skill_cid": 160021,
+        "name": "Counter: Enhancement Ⅰ",
+        "cooldown_seconds": 9.0,
+        "conditions": [
+          {
+            "event": "takehit",
+            "outcome": "block",
+            "duration_seconds": 3.0
+          }
+        ],
+        "source_costs": [
+          {
+            "element_type": "valor",
+            "count": "1",
+            "rate": "100"
+          }
+        ]
+      },
+      {
+        "skill_cid": 160022,
+        "name": "Counter: Enhancement Ⅱ",
+        "cooldown_seconds": 9.0,
+        "conditions": [
+          {
+            "event": "takehit",
+            "outcome": "block",
+            "duration_seconds": 3.0
+          }
+        ],
+        "source_costs": [
+          {
+            "element_type": "valor",
+            "count": "1",
+            "rate": "100"
+          }
+        ]
+      },
+      {
+        "skill_cid": 160023,
+        "name": "Counter: Enhancement Ⅲ",
+        "cooldown_seconds": 15.0,
+        "conditions": [],
+        "source_costs": [
+          {
+            "element_type": "valor",
+            "count": "2",
+            "rate": "100"
+          }
+        ]
+      }
+    ]
+  },
+  "installed_generic_request_gate": {
+    "supported_event": "takehit",
+    "supported_outcome": "block",
+    "unsupported_error": "unsupported_hit_result_condition",
+    "window_uses_skill_input_time": true,
+    "authoritative_block_is_written_in_pve_and_arena": true,
+    "saved_matching_decks": {
+      "Bobby": {
+        "deck": 0,
+        "matching_learned_skill_cids": [],
+        "matching_selected_bar_skill_cids": []
+      },
+      "Hierionguard": {
+        "deck": 0,
+        "matching_learned_skill_cids": [
+          160005
+        ],
+        "matching_selected_bar_skill_cids": []
+      },
+      "MagePedik": {
+        "deck": 0,
+        "matching_learned_skill_cids": [
+          522220,
+          522230,
+          522240
+        ],
+        "matching_selected_bar_skill_cids": []
+      },
+      "Paladin": {
+        "deck": 0,
+        "matching_learned_skill_cids": [],
+        "matching_selected_bar_skill_cids": []
+      },
+      "Rrr": {
+        "deck": 0,
+        "matching_learned_skill_cids": [],
+        "matching_selected_bar_skill_cids": []
+      },
+      "atsasin": {
+        "deck": 0,
+        "matching_learned_skill_cids": [],
+        "matching_selected_bar_skill_cids": []
+      }
+    }
+  },
+  "ranger_422450_scope_conflict": "ENG mentions enemy dodging the caster attack; XML says takehit/dodge. KOR identifies the enemy while the attacker is implicit. No direction inferred.",
+  "provenance": [
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/KOR/PCSkillInfo.KOR",
+      "sha256": "3cd89f61f8a304e411d20299704c305887fbe4bf055cef9f2c01e13c087a66ca"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/server-source.zip",
+      "sha256": "f73d7ede920a5c9c22f81b58f9dfd2a53f2f2c979dbcc88cae053510c1d2f288"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/database-backups/bless.sqlite3",
+      "sha256": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "issues": [
+    87,
+    975,
+    1013
+  ],
+  "target_build": 3910747,
+  "original_art": {
+    "package": "BLUIBattleMessage.upk",
+    "package_sha256": "1e7a769022bee12c310b6b709ee718e46ff35938d9c4ef5861cdae167bee63b2",
+    "embedded_gfx_offset": 1508,
+    "embedded_gfx_length": 218016,
+    "gfx_sha256": "e93d9a3c0c90b952a9d3e34b5fc4563efa5d86aaad7e3fe6804d724d282fcf70",
+    "decompiler": "JPEXS 26.5.0",
+    "reader": "bless/ui/BattleMessageView.as",
+    "local_export_sha256": "c0786bfabac2ce62d3840aa5dce654a6337cb1188d3e23341b68b1ea87165222",
+    "line_ranges": {
+      "select_status_render_mode": [
+        287,
+        331
+      ],
+      "build_localized_status_string": [
+        194,
+        206
+      ],
+      "status_word_for_attack_type": [
+        446,
+        465
+      ]
+    },
+    "friendly_frame": 7,
+    "other_frame": 1
+  },
+  "modes": [
+    {
+      "message_type": "RESIST",
+      "battle_message_id": 4,
+      "display_mode": "EStatusString",
+      "eng": "Resist",
+      "renders_number": false
+    },
+    {
+      "message_type": "RESIST_DOT",
+      "battle_message_id": 15,
+      "display_mode": "EStatusString",
+      "eng": "Resist",
+      "renders_number": false
+    },
+    {
+      "message_type": "RCRESIST",
+      "battle_message_id": 13,
+      "display_mode": "EStatusString",
+      "eng": "Toughness",
+      "renders_number": false
+    },
+    {
+      "message_type": "BLOCK",
+      "battle_message_id": 3,
+      "display_mode": "EStatusCombination",
+      "renders_number": true
+    },
+    {
+      "message_type": "PARRY",
+      "battle_message_id": 2,
+      "display_mode": "EStatusCombination",
+      "renders_number": true
+    }
+  ],
+  "observed_control": {
+    "source": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=906s",
+    "source_title": "Bless Online Castra Assassin PVP 2019 04 03 13 00",
+    "creator": "Menthol",
+    "upload_date": "2019-04-03",
+    "version": "Steam earlier than 3910747.",
+    "video_sha256": "288dba0554ad0432ce43b330d4c0534f3ae575c1b435e548ea3fc28a0ae5160a",
+    "frames": [
+      906.133,
+      906.333,
+      906.533
+    ],
+    "source_sheet": "steam-castra-assassin-rc-resist-popup.png",
+    "source_sheet_sha256": "55e733232deeabd2419a2c9e608db2736fcbf041254f28a4b25adec5bef139e6",
+    "confirmed": "A distinct Toughness popup and later simultaneous 1CHAIN text.",
+    "limit": "Multiple players act on screen, so the printed chain or any HP change cannot be attributed to the Toughness event."
+  },
+  "conclusion": "The client supports a status-only label even if a server-provided amount is nonzero. A Resist popup without damage digits does not establish zero HP loss. This static branch does not settle the source-server outcome or effect application."
+}

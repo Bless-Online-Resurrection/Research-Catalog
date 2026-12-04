@@ -1,0 +1,305 @@
+{
+  "requested_build": "Steam Bless Online 3910747",
+  "exact_rows_for_requested_build": {
+    "1": {
+      "Strength": null,
+      "Agility": null,
+      "Intelligence": null,
+      "Vitality": null,
+      "Wisdom": null,
+      "Stability": null,
+      "Maximum Health": null
+    },
+    "5": {
+      "Strength": null,
+      "Agility": null,
+      "Intelligence": null,
+      "Vitality": null,
+      "Wisdom": null,
+      "Stability": null,
+      "Maximum Health": null
+    },
+    "10": {
+      "Strength": null,
+      "Agility": null,
+      "Intelligence": null,
+      "Vitality": null,
+      "Wisdom": null,
+      "Stability": null,
+      "Maximum Health": null
+    },
+    "12": {
+      "Strength": null,
+      "Agility": null,
+      "Intelligence": null,
+      "Vitality": null,
+      "Wisdom": null,
+      "Stability": null,
+      "Maximum Health": null
+    }
+  },
+  "before_hp_adjustment": {
+    "source": "ranger-level3-early-access-character-info.json",
+    "published": "2018-05-29",
+    "race": "Mascu",
+    "level": 3,
+    "health_observed": 506,
+    "patch_announcement": "https://steamcommunity.com/games/681660/announcements/detail/2396358622000662030",
+    "boundary_note": "The June 1 v1.0.0.4 announcement reports that Ranger HP increased and gives no numerical amount. The 506 value stays historical and is excluded from the post-adjustment inverse."
+  },
+  "april_health_evidence": {
+    "source": "ranger-level5-april-hud-hp.json",
+    "video": "https://www.youtube.com/watch?v=j-qZUO5JpPk&t=1427s",
+    "published": "2019-04-15",
+    "race": "Pantera",
+    "level": 5,
+    "gear_score": 163,
+    "equipped_max_hp_pixel_interval": [
+      1490,
+      1539
+    ],
+    "gear_candidate": {
+      "before_chest_upgrade": 156,
+      "after_chest_upgrade": 163,
+      "change_source": "ranger-level1-3-april-growth.json",
+      "observed_chest": "Lionsgale Chestguard",
+      "pieces": [
+        {
+          "id": 11211001,
+          "slot": "Bow",
+          "score": 121
+        },
+        {
+          "id": 460033,
+          "slot": "Chest",
+          "score": 21
+        },
+        {
+          "id": 21410014,
+          "slot": "Legs",
+          "score": 13
+        },
+        {
+          "id": 21410017,
+          "slot": "Boots",
+          "score": 8
+        }
+      ],
+      "gear_stats_source": "ranger-level3-early-access-equipment-reconciliation.json",
+      "first_armor_piece_set_effect": {
+        "stat": "dodge_chance",
+        "value": 0.012
+      },
+      "direct_item_max_hp_or_vitality_contribution_under_this_matching": 0,
+      "limits": "Only chest swap and resulting Gear Score/Physical Defense are logged in this video. Other three IDs are assigned by starting data and score reconciliation. Effects visible by the action bar and possible independent HP modifiers are not identified."
+    }
+  },
+  "conditional_inference": {
+    "coefficient_sources": [
+      "ranger-level45-june2018-steam-info-hp-conversion.json",
+      "ranger-level50-june-character-info.json"
+    ],
+    "conditions": [
+      "Maximum Health in the April fight is exactly 23 times displayed integer Vitality, without any independent HP contribution.",
+      "The matched starter gear is in use and no active status or other source adds Vitality.",
+      "The level-10 candidate assumes the observed June 2018 and April 2019 level increments are interchangeable for this Pantera profile."
+    ],
+    "vitality_L5_values": [
+      65,
+      66
+    ],
+    "vitality_cumulative_delta_L1_to_L5": 9,
+    "vitality_cumulative_delta_L1_to_L10": 20,
+    "vitality_candidates_by_level": {
+      "1": [
+        56,
+        57
+      ],
+      "5": [
+        65,
+        66
+      ],
+      "10": [
+        76,
+        77
+      ],
+      "12": null
+    },
+    "intrinsic_hp_candidates_by_level": {
+      "1": [
+        1288,
+        1311
+      ],
+      "5": [
+        1495,
+        1518
+      ],
+      "10": [
+        1748,
+        1771
+      ],
+      "12": null
+    },
+    "limits": "The new analysis describes historical candidates. These values do not confirm a final-build intrinsic row or an exact level-5 point."
+  },
+  "level_50_control": {
+    "filename": "ranger-level50-june-equipment-reconciliation.json",
+    "uploader": "VariLend",
+    "published": "2019-06-26",
+    "ability_panel_link": "https://www.youtube.com/watch?v=yWIsZlbkhpg&t=213s",
+    "historical_recording_scope": "Published during the public 3910747 window. Capture date and executable hash are unknown.",
+    "residual_after_equipment_and_abilities": {
+      "Strength": 46,
+      "Agility": 112,
+      "Intelligence": 31,
+      "Vitality": 170,
+      "Wisdom": 31,
+      "Stability": 60
+    },
+    "gear_score_difference_unexplained": 1189
+  },
+  "model_based_reconstruction": {
+    "status": "Conditional fit. Source code for these growth laws and any unmeasured modifier has not been established.",
+    "conditions": [
+      "The same six primary growth laws apply across the dated sources and their differing races.",
+      "Subtracting the listed level-50 equipment, patterns, active sets and Tactic 1 effects isolates the six level-50 base values.",
+      "Unprinted increments are assumed zero for these six fields at observed transitions.",
+      "Each cumulative growth rule below continues through every unobserved level."
+    ],
+    "growth_model_laws_from_level_1": {
+      "Strength": "(L−1)−floor((L+1)/4)",
+      "Agility": "2*(L−1)",
+      "Intelligence": "floor((L−1)/2)",
+      "Vitality": "floor(a*(L−1)+b), with 0≤b<1 and only the feasible (a,b) pairs",
+      "Wisdom": "floor((L−1)/2)",
+      "Stability": "L−1"
+    },
+    "vitality_feasibility": {
+      "observed_cumulative_D0_through_D10": [
+        0,
+        2,
+        4,
+        7,
+        9,
+        11,
+        14,
+        16,
+        18,
+        20,
+        23
+      ],
+      "model_duration_interpretation": "D(n) is the cumulative delta from level 1 to level n+1.",
+      "admissible_by_vitality_1": {
+        "56": {
+          "delta_1_to_50": 114,
+          "slope_open_interval": [
+            "93/40",
+            "7/3"
+          ],
+          "restricting_level_index_pairs": {
+            "lower": [
+              9,
+              49
+            ],
+            "upper": [
+              0,
+              9
+            ]
+          },
+          "delta_1_to_12_implied_by_model": 25
+        },
+        "57": {
+          "delta_1_to_50": 113,
+          "slope_open_interval": [
+            "23/10",
+            "100/43"
+          ],
+          "restricting_level_index_pairs": {
+            "lower": [
+              9,
+              49
+            ],
+            "upper": [
+              6,
+              49
+            ]
+          },
+          "delta_1_to_12_implied_by_model": 25
+        }
+      },
+      "phase_constraint": "For each observed pair (n,D(n)), D(n)-a*n ≤ b < D(n)+1-a*n. Intersect all these b intervals using n=0–10 and 49. For n=11 only D(11)=25 still yields a nonempty intersection.",
+      "limits": "Level 11→12 is visible but its system delta is hidden in available direct footage. The model yields L12 Vitality 81–82 only under these assumptions."
+    },
+    "level_45_secondary_agreement": {
+      "source": "ranger-level45-june2018-steam-info-hp-conversion.json",
+      "model_implied_invariant_primary_totals": {
+        "Strength": 42,
+        "Intelligence": 29,
+        "Wisdom": 29
+      },
+      "support": "Both equipped L45 characters display these three numbers. Their full independent modifiers were not removed."
+    },
+    "candidate_rows": {
+      "1": {
+        "Strength": 9,
+        "Agility": 14,
+        "Intelligence": 7,
+        "Vitality": [
+          56,
+          57
+        ],
+        "Wisdom": 7,
+        "Stability": 11,
+        "Maximum Health": [
+          1288,
+          1311
+        ]
+      },
+      "5": {
+        "Strength": 12,
+        "Agility": 22,
+        "Intelligence": 9,
+        "Vitality": [
+          65,
+          66
+        ],
+        "Wisdom": 9,
+        "Stability": 15,
+        "Maximum Health": [
+          1495,
+          1518
+        ]
+      },
+      "10": {
+        "Strength": 16,
+        "Agility": 32,
+        "Intelligence": 11,
+        "Vitality": [
+          76,
+          77
+        ],
+        "Wisdom": 11,
+        "Stability": 20,
+        "Maximum Health": [
+          1748,
+          1771
+        ]
+      },
+      "12": {
+        "Strength": 17,
+        "Agility": 36,
+        "Intelligence": 12,
+        "Vitality": [
+          81,
+          82
+        ],
+        "Wisdom": 12,
+        "Stability": 22,
+        "Maximum Health": [
+          1863,
+          1886
+        ]
+      }
+    }
+  }
+}

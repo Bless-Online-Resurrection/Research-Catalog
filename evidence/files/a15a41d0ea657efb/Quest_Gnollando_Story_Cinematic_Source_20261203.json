@@ -1,0 +1,22 @@
+{
+  "source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\CinematicInfo.xml",
+  "sha256": "917dd4b00bfb6e48412f445e46694495bf82c7a1d9786a780639d19733138651",
+  "scope": "Прямые quest_type ссылки на 25 этапов F08_S01 в CinematicInfo.xml",
+  "records": [
+    {
+      "quest_code": "F08S008",
+      "condition": "getQuest",
+      "cinematic_id": "221",
+      "code": "CIN221_F08_Restriction",
+      "xml": "<ns0:CinematicInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:cinematic_id=\"221\" ns0:code_name=\"CIN221_F08_Restriction\" ns0:cinematic_name=\"CIN221_F08_Restriction\" ns0:time=\"36\" ns0:can_repeat=\"false\" ns0:hide=\"true\" ns0:can_skip=\"true\">\n    <ns0:condition>\n      <ns0:getQuest ns0:quest_type=\"F08S008\" />\n    </ns0:condition>\n  </ns0:CinematicInfo>\n  "
+    },
+    {
+      "quest_code": "F08S010",
+      "condition": "completeQuest",
+      "cinematic_id": "222",
+      "code": "CIN222_F08_Consecration",
+      "xml": "<ns0:CinematicInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:cinematic_id=\"222\" ns0:code_name=\"CIN222_F08_Consecration\" ns0:cinematic_name=\"CIN222_F08_Consecration\" ns0:time=\"45\" ns0:can_repeat=\"false\" ns0:hide=\"true\" ns0:can_skip=\"true\">\n    <ns0:condition>\n      <ns0:completeQuest ns0:quest_type=\"F08S010\" />\n    </ns0:condition>\n  </ns0:CinematicInfo>\n  "
+    }
+  ],
+  "limits": "getQuest и completeQuest — разные клиентские условия. Пустое значение не исключает иные способы запуска; фактическая доставка события и воспроизведение не подтверждены."
+}

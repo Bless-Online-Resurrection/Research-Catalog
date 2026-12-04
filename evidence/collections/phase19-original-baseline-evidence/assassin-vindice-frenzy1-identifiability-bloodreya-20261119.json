@@ -1,0 +1,2800 @@
+{
+  "scope": "Conditional identifiability for a historical Assassin. Canonical 3910747 gear-stat and score inputs are applied to the observed Aug 2018 state. No exact native game-server formula or starting value is asserted.",
+  "sources": [
+    {
+      "file": "assassin-bloodreya-oct2018-level1-level5-hp-and-fp.json",
+      "sha256": "eeec4f20c1d80b7b3b7acd9c0783a74fec9bdd3aaa416e9aac599e23c9dad090"
+    },
+    {
+      "file": "assassin-ferryn-level21-fighting-power-primary-calibration.json",
+      "sha256": "e93882499fe0aaa8bc0d6056b8d9e4d30df61e3900302d503414b61e43973c02"
+    },
+    {
+      "file": "assassin-vindice-weapon-damage-gear-score-witnesses-20261119.json",
+      "sha256": "235b1672adf5a3c08d795e4cdf6c261761a840dc96931eab5342ecbfa9d33bd9"
+    },
+    {
+      "file": "assassin-vindice-icon-aliases-belt-pool-control-20261119.json",
+      "sha256": "d194683d824cb073b5ebba1fcd9508295add79aa1e1a8b6602253d287e6a1695"
+    },
+    {
+      "file": "assassin-blackfox-aug2018-ability-selection-control.json",
+      "sha256": "a2e343117bde557512b1db631cb4aac9f244f53a046dd051a50b830eb4ff3563"
+    },
+    {
+      "file": "assassin-level21-sep2018-ferryn-vitality-hp-20261119-sequence.png",
+      "sha256": "eb5ac97c572dc982e2d56c0f6b00f86d58e2419964af34e18cf1da509963dc1d"
+    },
+    {
+      "file": "original-observed-primary-growth-index.json",
+      "sha256": "7ec06ab54fb289c021de1c851cfad221a4786bd57d426049d7519e337234f899"
+    }
+  ],
+  "level45_input": {
+    "prior_remainders_before_2_weapons_belt_and_belt_runes_Agi_Vit_Frenzy": [
+      385,
+      191,
+      65
+    ],
+    "model_agility_start": [
+      13,
+      14
+    ],
+    "strict_Agi45": [
+      101,
+      102
+    ],
+    "strict_Agi_condition": "+2 all 44 steps",
+    "affine_alt_Agi45": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "affine_alt_Agi_condition": "If D(n)=floor(a*n+b), 0<=b<1, and all first 20 deltas are +2, D44 can be 86 through 90.",
+    "model_Vitality_start_58_and_D44_100_to_102": "Requires a shared cross-character growth shape and the observed gear/Ability interpretation. BloodReya directly exposes HP1450 at Lv1, not native Vitality.",
+    "modeled_Vitality45": [
+      158,
+      159,
+      160
+    ],
+    "primary_rune_cases": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        198,
+        0
+      ],
+      [
+        198,
+        6
+      ],
+      [
+        273,
+        0
+      ],
+      [
+        273,
+        11
+      ],
+      [
+        519,
+        0
+      ],
+      [
+        519,
+        14
+      ]
+    ]
+  },
+  "conditions": {
+    "candidate_item_rules": "Both hands use normal purple L45 aliases 11134003 or 11134005. Their displayed per-item AGI, and displayed belt AGI/VIT/Frenzy from 21540145, are compared as full additive integer terms. RuneInfo records from the rune socket pool give the allowed score-plus-VIT pairs; empty sockets are admitted. Unknown active effects assumed zero.",
+    "weapon_damage_mode_no_rule": "Do not use the 431-897 endpoints to exclude a pair.",
+    "weapon_damage_mode_half_offhand_card_truncate": "For each endpoint, floor(floor(mainhand endpoint)+0.5*floor(offhand endpoint)), requiring agreement with 431-897. The 0.5 weight and intermediate rounding are hypotheses.",
+    "gear_score_mode": "Use 6840 after six known armor cards and two rings. Add in two weapons + belt + necklace + belt runes and active set modeled bonuses. NoGS mode leaves this equation unused. sum uses all eligible rows; highest uses only the highest eligible threshold; base_plus_highest keeps qualifying base and highest positive threshold of Tarasos. Run optional aggregate dagger extra score 0/146/292 as sensitivity only."
+  },
+  "fr_growth": {
+    "constant": "Subtract 44 if every transition is +1.",
+    "affine_bound": [
+      41,
+      47
+    ],
+    "proof": "With D(n)=floor(a*n+b), D(0)=0 gives 0<=b<1. From early D(11)=11, let c=a-1. Then -b/11 <= c < (1-b)/11. At n=44, 44c+b lies in [-3b,4-3b), so floor(44a+b) is 41..47. The other first eleven +1 constraints fit both endpoints. The observed separate +1 from Lv13 to 14 still fits each endpoint.",
+    "bound_witnesses": [
+      {
+        "a": "91/100",
+        "b": "99/100",
+        "D44": 41,
+        "D12": 11,
+        "D13": 12
+      },
+      {
+        "a": "109/100",
+        "b": "1/100",
+        "D44": 47,
+        "D12": 13,
+        "D13": 14
+      }
+    ],
+    "direct_swap_control": "Ferryn Lv21 at 1886.5 to 1887.0 loses 2 Frenzy while Fighting Power 237 and HP6575 stay fixed. This control does not expose absolute Frenzy."
+  },
+  "combinations_strict_Agi45_101_or_102": {
+    "no_weapon_damage_rule/no_gs": {
+      "count": 1087,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          54
+        ],
+        [
+          101,
+          158,
+          56
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          101,
+          159,
+          55
+        ],
+        [
+          101,
+          160,
+          55
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          58
+        ],
+        [
+          102,
+          159,
+          55
+        ],
+        [
+          102,
+          159,
+          57
+        ],
+        [
+          102,
+          159,
+          58
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/sum/0": {
+      "count": 3,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          160,
+          55
+        ],
+        [
+          102,
+          159,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "no_weapon_damage_rule/sum/sum/146": {
+      "count": 16,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          102,
+          159,
+          58
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/sum/292": {
+      "count": 15,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "no_weapon_damage_rule/sum/highest/0": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "no_weapon_damage_rule/sum/highest/146": {
+      "count": 24,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "no_weapon_damage_rule/sum/highest/292": {
+      "count": 37,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          54
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          101,
+          160,
+          55
+        ],
+        [
+          102,
+          159,
+          57
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/base_plus_highest/0": {
+      "count": 4,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          101,
+          160,
+          55
+        ],
+        [
+          102,
+          159,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/base_plus_highest/146": {
+      "count": 8,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          58
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/base_plus_highest/292": {
+      "count": 15,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "no_weapon_damage_rule/highest/sum/0": {
+      "count": 25,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          101,
+          159,
+          55
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/sum/146": {
+      "count": 23,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/sum/292": {
+      "count": 24,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          58
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/highest/0": {
+      "count": 12,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "no_weapon_damage_rule/highest/highest/146": {
+      "count": 1,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "no_weapon_damage_rule/highest/highest/292": {
+      "count": 13,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          102,
+          159,
+          57
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/base_plus_highest/0": {
+      "count": 36,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          159,
+          55
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "no_weapon_damage_rule/highest/base_plus_highest/146": {
+      "count": 24,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          58
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/base_plus_highest/292": {
+      "count": 24,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          58
+        ],
+        [
+          102,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "half_offhand_card_truncate/no_gs": {
+      "count": 30,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          159,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "half_offhand_card_truncate/sum/sum/0": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/sum/sum/146": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/sum/sum/292": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/sum/highest/0": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/sum/highest/146": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/sum/highest/292": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/sum/base_plus_highest/0": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/sum/base_plus_highest/146": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/sum/base_plus_highest/292": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/highest/sum/0": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/highest/sum/146": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/highest/sum/292": {
+      "count": 2,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          102,
+          158,
+          54
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "half_offhand_card_truncate/highest/highest/0": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/highest/highest/146": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/highest/highest/292": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/highest/base_plus_highest/0": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/highest/base_plus_highest/146": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/highest/base_plus_highest/292": {
+      "count": 2,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          102,
+          158,
+          54
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  },
+  "combinations_affine_Agi45_99_through_104": {
+    "no_weapon_damage_rule/no_gs": {
+      "count": 3391,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          158,
+          54
+        ],
+        [
+          99,
+          158,
+          56
+        ],
+        [
+          99,
+          158,
+          58
+        ],
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          100,
+          158,
+          54
+        ],
+        [
+          100,
+          158,
+          58
+        ],
+        [
+          100,
+          159,
+          55
+        ],
+        [
+          100,
+          159,
+          57
+        ],
+        [
+          100,
+          159,
+          58
+        ],
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          101,
+          158,
+          54
+        ],
+        [
+          101,
+          158,
+          56
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          101,
+          159,
+          55
+        ],
+        [
+          101,
+          160,
+          55
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          58
+        ],
+        [
+          102,
+          159,
+          55
+        ],
+        [
+          102,
+          159,
+          57
+        ],
+        [
+          102,
+          159,
+          58
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          103,
+          158,
+          54
+        ],
+        [
+          103,
+          158,
+          56
+        ],
+        [
+          103,
+          158,
+          58
+        ],
+        [
+          103,
+          159,
+          55
+        ],
+        [
+          103,
+          160,
+          55
+        ],
+        [
+          104,
+          158,
+          54
+        ],
+        [
+          104,
+          158,
+          58
+        ],
+        [
+          104,
+          159,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ],
+        [
+          104,
+          159,
+          58
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/sum/0": {
+      "count": 36,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          101,
+          160,
+          55
+        ],
+        [
+          102,
+          159,
+          55
+        ],
+        [
+          104,
+          158,
+          54
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "no_weapon_damage_rule/sum/sum/146": {
+      "count": 85,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          100,
+          158,
+          54
+        ],
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          102,
+          159,
+          58
+        ],
+        [
+          103,
+          160,
+          55
+        ],
+        [
+          104,
+          158,
+          58
+        ],
+        [
+          104,
+          159,
+          57
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/sum/292": {
+      "count": 43,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ],
+        [
+          104,
+          159,
+          58
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/highest/0": {
+      "count": 4,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "no_weapon_damage_rule/sum/highest/146": {
+      "count": 69,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          158,
+          58
+        ],
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          100,
+          159,
+          55
+        ],
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          101,
+          160,
+          55
+        ],
+        [
+          103,
+          159,
+          55
+        ],
+        [
+          104,
+          159,
+          58
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/highest/292": {
+      "count": 79,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          101,
+          158,
+          54
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          101,
+          160,
+          55
+        ],
+        [
+          102,
+          159,
+          57
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          103,
+          159,
+          55
+        ],
+        [
+          104,
+          159,
+          55
+        ],
+        [
+          104,
+          159,
+          58
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/base_plus_highest/0": {
+      "count": 51,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          101,
+          160,
+          55
+        ],
+        [
+          102,
+          159,
+          55
+        ],
+        [
+          104,
+          158,
+          54
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/base_plus_highest/146": {
+      "count": 74,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          158,
+          58
+        ],
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          100,
+          159,
+          55
+        ],
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          104,
+          158,
+          58
+        ],
+        [
+          104,
+          159,
+          57
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/sum/base_plus_highest/292": {
+      "count": 43,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ],
+        [
+          104,
+          159,
+          58
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/sum/0": {
+      "count": 47,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          100,
+          159,
+          57
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          101,
+          159,
+          55
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/sum/146": {
+      "count": 70,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          158,
+          58
+        ],
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          100,
+          159,
+          55
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/sum/292": {
+      "count": 61,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          158,
+          58
+        ],
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          100,
+          159,
+          55
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          58
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          103,
+          158,
+          54
+        ],
+        [
+          103,
+          160,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/highest/0": {
+      "count": 16,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          100,
+          159,
+          57
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          103,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "no_weapon_damage_rule/highest/highest/146": {
+      "count": 27,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ],
+        [
+          104,
+          159,
+          58
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/highest/292": {
+      "count": 49,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          100,
+          158,
+          58
+        ],
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          102,
+          159,
+          57
+        ],
+        [
+          103,
+          158,
+          58
+        ],
+        [
+          104,
+          159,
+          58
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/base_plus_highest/0": {
+      "count": 60,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          100,
+          159,
+          57
+        ],
+        [
+          101,
+          159,
+          55
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          103,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "no_weapon_damage_rule/highest/base_plus_highest/146": {
+      "count": 39,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          100,
+          159,
+          55
+        ],
+        [
+          101,
+          158,
+          58
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          58
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "no_weapon_damage_rule/highest/base_plus_highest/292": {
+      "count": 84,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          158,
+          54
+        ],
+        [
+          99,
+          158,
+          58
+        ],
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          100,
+          159,
+          55
+        ],
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          58
+        ],
+        [
+          102,
+          160,
+          55
+        ],
+        [
+          103,
+          158,
+          54
+        ],
+        [
+          103,
+          158,
+          58
+        ],
+        [
+          103,
+          160,
+          55
+        ],
+        [
+          104,
+          159,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "half_offhand_card_truncate/no_gs": {
+      "count": 197,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          158,
+          56
+        ],
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          100,
+          159,
+          57
+        ],
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          101,
+          158,
+          54
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          102,
+          159,
+          55
+        ],
+        [
+          103,
+          158,
+          56
+        ],
+        [
+          103,
+          158,
+          58
+        ],
+        [
+          103,
+          159,
+          55
+        ],
+        [
+          103,
+          160,
+          55
+        ],
+        [
+          104,
+          158,
+          58
+        ],
+        [
+          104,
+          159,
+          57
+        ],
+        [
+          104,
+          159,
+          58
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "half_offhand_card_truncate/sum/sum/0": {
+      "count": 4,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "half_offhand_card_truncate/sum/sum/146": {
+      "count": 5,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          103,
+          160,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "half_offhand_card_truncate/sum/sum/292": {
+      "count": 1,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          104,
+          159,
+          58
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "half_offhand_card_truncate/sum/highest/0": {
+      "count": 1,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "half_offhand_card_truncate/sum/highest/146": {
+      "count": 2,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          104,
+          159,
+          58
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "half_offhand_card_truncate/sum/highest/292": {
+      "count": 5,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          103,
+          159,
+          55
+        ],
+        [
+          104,
+          159,
+          58
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "half_offhand_card_truncate/sum/base_plus_highest/0": {
+      "count": 6,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "half_offhand_card_truncate/sum/base_plus_highest/146": {
+      "count": 1,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          159,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "half_offhand_card_truncate/sum/base_plus_highest/292": {
+      "count": 1,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          104,
+          159,
+          58
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "half_offhand_card_truncate/highest/sum/0": {
+      "count": 3,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          100,
+          159,
+          57
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "half_offhand_card_truncate/highest/sum/146": {
+      "count": 2,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          104,
+          159,
+          57
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "half_offhand_card_truncate/highest/sum/292": {
+      "count": 4,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          104,
+          159,
+          57
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "half_offhand_card_truncate/highest/highest/0": {
+      "count": 0,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [],
+      "Frenzy_1_if_D44_is_44": [],
+      "Frenzy_1_if_D44_is_in_41_through_47": []
+    },
+    "half_offhand_card_truncate/highest/highest/146": {
+      "count": 1,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          100,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "half_offhand_card_truncate/highest/highest/292": {
+      "count": 4,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          104,
+          160,
+          55
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "half_offhand_card_truncate/highest/base_plus_highest/0": {
+      "count": 3,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          160,
+          55
+        ],
+        [
+          100,
+          159,
+          57
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        11,
+        13
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "half_offhand_card_truncate/highest/base_plus_highest/146": {
+      "count": 1,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          104,
+          159,
+          57
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        13
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "half_offhand_card_truncate/highest/base_plus_highest/292": {
+      "count": 6,
+      "primary_remainders_Agi_Vit_Frenzy_L45": [
+        [
+          99,
+          159,
+          55
+        ],
+        [
+          100,
+          160,
+          55
+        ],
+        [
+          102,
+          158,
+          54
+        ],
+        [
+          103,
+          158,
+          58
+        ],
+        [
+          104,
+          159,
+          57
+        ]
+      ],
+      "Frenzy_1_if_D44_is_44": [
+        10,
+        11,
+        13,
+        14
+      ],
+      "Frenzy_1_if_D44_is_in_41_through_47": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  },
+  "narrow_both_filters_example": [
+    {
+      "main_hand": {
+        "id": 11134005,
+        "evo": 0,
+        "stage": 15,
+        "gs": 2356
+      },
+      "off_hand": {
+        "id": 11134005,
+        "evo": 0,
+        "stage": 13,
+        "gs": 2268
+      },
+      "belt": {
+        "id": 21540145,
+        "evo": 0,
+        "stage": 13,
+        "gs": 599
+      },
+      "belt_rune_GS_and_Vitality": [
+        [
+          273,
+          0
+        ]
+      ],
+      "necklace": {
+        "id": 31840000,
+        "stage": 9,
+        "gs": 718
+      },
+      "Agi_Vit_Frenzy_45_remainders": [
+        102,
+        158,
+        54
+      ],
+      "Frenzy_1_if_D44_44": 10
+    },
+    {
+      "main_hand": {
+        "id": 11134005,
+        "evo": 1,
+        "stage": 11,
+        "gs": 2356
+      },
+      "off_hand": {
+        "id": 11134005,
+        "evo": 0,
+        "stage": 13,
+        "gs": 2268
+      },
+      "belt": {
+        "id": 21540145,
+        "evo": 0,
+        "stage": 13,
+        "gs": 599
+      },
+      "belt_rune_GS_and_Vitality": [
+        [
+          273,
+          0
+        ]
+      ],
+      "necklace": {
+        "id": 31840000,
+        "stage": 9,
+        "gs": 718
+      },
+      "Agi_Vit_Frenzy_45_remainders": [
+        102,
+        158,
+        54
+      ],
+      "Frenzy_1_if_D44_44": 10
+    }
+  ],
+  "conclusion": "Strict equipment/primary assumptions but no unverified damage/GS filter allow F45 54..58. That gives F1 10..14 only under exactly +1 through 45, or 7..17 with the affine family. Under half-offhand and cumulative score for both sets there is no solution to the strict Agility/Vitality inputs. Other GS models admit different F1. Thus a unique F1 is unidentifiable from supplied history. The numeric bands themselves are conditional on growth, item identity, cross-character transfer and no unobserved effects."
+}

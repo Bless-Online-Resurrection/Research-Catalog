@@ -1,0 +1,257 @@
+{
+  "steam_build": 3910747,
+  "source": {
+    "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+    "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "stance_line": 23576,
+    "chain_state_seconds": 2.5,
+    "authored_factors": "0 0.2 0.5 0.5 0.5 0.8 0.8 0.8",
+    "edges": [
+      {
+        "alias": 721001,
+        "root_line": 24457,
+        "key": "T",
+        "to_alias": 721102,
+        "to_skill": 751170,
+        "qte_seconds": 5.0,
+        "condition": "None"
+      },
+      {
+        "alias": 722001,
+        "root_line": 24469,
+        "key": "R",
+        "to_alias": 722101,
+        "to_skill": 751210,
+        "qte_seconds": 5.0,
+        "condition": "None"
+      }
+    ],
+    "skills": {
+      "751010": {
+        "xml_line": 7932,
+        "coefficients": {
+          "N_sw": "0.73",
+          "N_sws": "0",
+          "N_sa": "0.44",
+          "N_sps": "0",
+          "N_lv": "0.99",
+          "dealingAmount": "1"
+        },
+        "damage_type": "magical",
+        "relation": "hostile",
+        "healingAmount": "0",
+        "control": [
+          "pushDown"
+        ]
+      },
+      "751150": {
+        "xml_line": 8022,
+        "coefficients": {
+          "N_sw": "0.2",
+          "N_sws": "0",
+          "N_sa": "0.16",
+          "N_sps": "0",
+          "N_lv": "0.41",
+          "dealingAmount": "1"
+        },
+        "damage_type": "physical",
+        "relation": "hostile",
+        "healingAmount": "0",
+        "control": []
+      },
+      "751170": {
+        "xml_line": 8030,
+        "coefficients": {
+          "N_sw": "0.73",
+          "N_sws": "0",
+          "N_sa": "0.44",
+          "N_sps": "0",
+          "N_lv": "0.99",
+          "dealingAmount": "1"
+        },
+        "damage_type": "magical",
+        "relation": "hostile",
+        "healingAmount": "0",
+        "control": []
+      },
+      "751200": {
+        "xml_line": 8051,
+        "coefficients": {
+          "N_sw": "0",
+          "N_sws": "9.31",
+          "N_sa": "0",
+          "N_sps": "2.97",
+          "N_lv": "0",
+          "dealingAmount": "0"
+        },
+        "damage_type": "magical",
+        "relation": "friendly",
+        "healingAmount": "2",
+        "control": []
+      },
+      "751210": {
+        "xml_line": 8058,
+        "coefficients": {
+          "N_sw": "0.73",
+          "N_sws": "0",
+          "N_sa": "0.44",
+          "N_sps": "0",
+          "N_lv": "0.99",
+          "dealingAmount": "1"
+        },
+        "damage_type": "magical",
+        "relation": "hostile",
+        "healingAmount": "0",
+        "control": [
+          "pushDown"
+        ]
+      },
+      "751530": {
+        "xml_line": 8262,
+        "coefficients": {
+          "N_sw": "0.73",
+          "N_sws": "0",
+          "N_sa": "0.44",
+          "N_sps": "0",
+          "N_lv": "0.99",
+          "dealingAmount": "1"
+        },
+        "damage_type": "magical",
+        "relation": "hostile",
+        "healingAmount": "0",
+        "control": [
+          "pushDown"
+        ]
+      }
+    }
+  },
+  "original_client": {
+    "wire_id": 744,
+    "native_callback": "0x2162100",
+    "pawn_ui_dispatch": "0x2882530",
+    "parameters": [
+      "InChainStateTick",
+      "InQTEInputTick"
+    ],
+    "scope": "Separate duration fields; no original timing or damage record for both paths."
+  },
+  "installed": {
+    "sha": "66af41ded2902d228c1d672ceea04941bcb2e164",
+    "skill_chain_select_line": 102,
+    "skill_chain_commit_line": 121,
+    "arena_heal_commit_line": 8234,
+    "arena_heal_zero_amount_line": 94,
+    "combo_expiry_task_line": 9775,
+    "arena_spell_armor_gate_line": 307,
+    "arena_admission": {
+      "rejected_verdict_cids": [
+        751010,
+        751210
+      ],
+      "reason": "unreviewed_verdict_pushdown",
+      "guard": "server/starter_campaign.py:7096",
+      "control_cids": "server/combat_control.py:93",
+      "strike_to_t_verdict_751170_on_pushdown_list": false
+    }
+  },
+  "control": {
+    "player_levels": [
+      50,
+      50
+    ],
+    "mace": 11111001,
+    "weapon_damage": [
+      29,
+      39
+    ],
+    "fighting_power": 494,
+    "example_spell_armor": 1400,
+    "assumed_curve_k": 3350,
+    "rounding_scope": "One conversion after all steps, allowing truncation and nearest integer",
+    "branches": [
+      {
+        "applies_spell_armor": false,
+        "chain_bonus_percent": 0,
+        "raw": [
+          289.03,
+          292.68,
+          296.33
+        ],
+        "one_final_conversion_band": [
+          289,
+          296
+        ],
+        "rounded_weapon_mean": 293
+      },
+      {
+        "applies_spell_armor": false,
+        "chain_bonus_percent": 20,
+        "raw": [
+          346.836,
+          351.216,
+          355.596
+        ],
+        "one_final_conversion_band": [
+          346,
+          356
+        ],
+        "rounded_weapon_mean": 351
+      },
+      {
+        "applies_spell_armor": true,
+        "chain_bonus_percent": 0,
+        "raw": [
+          203.8422105263158,
+          206.4164210526316,
+          208.99063157894736
+        ],
+        "one_final_conversion_band": [
+          203,
+          209
+        ],
+        "rounded_weapon_mean": 206
+      },
+      {
+        "applies_spell_armor": true,
+        "chain_bonus_percent": 20,
+        "raw": [
+          244.61065263157894,
+          247.69970526315788,
+          250.78875789473685
+        ],
+        "one_final_conversion_band": [
+          244,
+          251
+        ],
+        "rounded_weapon_mean": 248
+      }
+    ],
+    "measurements": [
+      "Verdict after landed Strike under 2.5 s",
+      "Verdict after missed Strike under 2.5 s",
+      "Verdict after accepted self-heal under 2.5 s",
+      "Same post-heal Verdict at 3.0 s if offered",
+      "Same comparisons at high known SpellArmor with sufficient target HP"
+    ],
+    "installed_route_scope": "The R path 751210 is rejected before launch on the installed arena. Its matrix entries are projections of the downstream arithmetic, not reachable arena outcomes. The T path 751170 is outside this rejection."
+  },
+  "public_archive": {
+    "url": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=776s",
+    "published": "2019-08-30",
+    "reinforces": "Early consecutive Strike then Verdict 751170. Other controls not present in these frames.",
+    "build_visible": false,
+    "verdicts": [
+      {
+        "display": 220,
+        "hp_before": 699,
+        "hp_after": 479
+      },
+      {
+        "display": 211,
+        "hp_before": 155,
+        "hp_after": 0,
+        "lethal": true
+      }
+    ]
+  }
+}

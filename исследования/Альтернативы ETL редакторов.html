@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Визуальные ETL-инструменты: сравнение возможностей, работа с API и Jupyter Notebook, интерфейсы NiFi и альтернативы.">
+<title>Альтернативы ETL редакторов</title>
+<style>
+:root{--paper:#f4f3ee;--white:#fffefa;--ink:#222e2b;--muted:#626e67;--line:#dcded5;--accent:#285c4a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 "Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #639b83;outline-offset:5px}
+.shell{width:min(1100px,calc(100% - 64px));margin:0 auto}.top{padding:24px 0;border-bottom:1px solid var(--line)}.back{text-decoration:none;font-size:14px}
+header{padding:40px 0 27px}.eyebrow{color:var(--accent);font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}h1{font:400 clamp(32px,4.4vw,49px)/1.18 Georgia,"Times New Roman",serif;letter-spacing:-.025em;margin:13px 0 17px;max-width:940px}
+.lead{color:var(--muted);font-size:17px;max-width:850px;margin:0 0 20px}.source{display:flex;flex-wrap:wrap;align-items:center;gap:14px;font-size:13px;color:var(--muted)}.source-button{display:inline-block;background:var(--accent);color:white;text-decoration:none;padding:8px 15px;border-radius:7px;font-weight:600}
+.notice{color:var(--muted);font-size:13px;border-left:3px solid #a5b59d;padding:12px 17px;margin:0 0 25px;background:#ebeee6}.notice p{margin:0}.notice p+p{margin-top:5px}
+.toc{margin:0 0 25px;padding:19px 24px;border:1px solid var(--line);border-radius:10px;background:var(--white);font-size:14px}.toc h2{font:600 13px/1.5 "Segoe UI",Arial,sans-serif;color:var(--muted);margin:0 0 9px}.toc ol{padding-left:23px;margin:0}.toc li+li{margin-top:5px}
+.section{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:35px 42px;margin:0 0 26px;scroll-margin-top:20px}.section-title{font:400 30px/1.3 Georgia,"Times New Roman",serif;letter-spacing:-.02em;margin:0 0 7px}.section-date{font-size:12px;color:var(--muted);margin:0 0 23px}
+.question{border:1px solid #e2e5db;border-radius:8px;background:#f6f7f0;padding:12px 17px;margin:0 0 28px;color:var(--muted);font-size:14px}.question summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:600}.question-content{padding-top:9px}.question-content>:first-child{margin-top:0}.question-content>:last-child{margin-bottom:0}
+.body{overflow-wrap:anywhere}.body>:first-child{margin-top:0}.body>:last-child{margin-bottom:0}.body p{margin:0 0 18px}.body h2,.body h3,.body h4,.body h5,.body h6{color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.35;letter-spacing:-.015em;margin:32px 0 15px}.body h2,.body h3{font-size:27px}.body h4{font-size:23px}.body h5,.body h6{font-size:20px}.body strong{font-weight:650}.body li{padding-left:3px}.body li+li{margin-top:7px}.body li p{margin:7px 0}.body ul,.body ol{padding-left:26px;margin:0 0 22px}.body hr{border:0;border-top:1px solid var(--line);margin:28px 0}.body blockquote{border-left:3px solid #a1b59c;margin:21px 0;padding:8px 19px;color:var(--muted);background:#f3f5ed}.body blockquote p:last-child{margin-bottom:0}
+.body code,.question code{font-family:Consolas,"Courier New",monospace;font-size:.9em;background:#ecefe5;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}.body pre{background:#edf0e8;padding:18px 20px;border-radius:8px;overflow-x:auto;line-height:1.6;white-space:pre}.body pre code{background:none;padding:0;overflow-wrap:normal}.table-wrap{overflow-x:auto;margin:20px 0 25px;border:1px solid var(--line);border-radius:8px}.body table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}.body th,.body td{text-align:left;vertical-align:top;padding:13px 16px;border-bottom:1px solid var(--line);min-width:125px}.body th{background:#edf1e8;color:var(--accent);font-weight:650}.body tbody tr:last-child td{border-bottom:0}.body tbody tr:nth-child(even){background:#f8f9f3}.cite{font:10px/1 "Segoe UI",Arial,sans-serif;color:#7b8476;white-space:nowrap;margin-left:3px}
+footer{padding:0 0 33px;color:var(--muted);font-size:12px}footer p{margin:0 0 8px}
+@media(max-width:700px){.shell{width:calc(100% - 30px)}header{padding:29px 0 22px}.lead{font-size:15px}.section{padding:24px 21px}.section-title{font-size:26px}.body h2,.body h3{font-size:24px}.body h4{font-size:21px}.body{font-size:15px}.notice{font-size:12px}.body th,.body td{padding:10px 12px}.toc{padding:17px 20px}}
+@media print{html{scroll-behavior:auto}body{background:white;font-size:11pt;line-height:1.5}.shell{width:100%;max-width:none}.top,.toc,.source-button{display:none}.section{padding:0;margin-bottom:28px;border:0;break-before:auto}.notice{background:none}header{padding:0 0 20px}.table-wrap{overflow:visible}.body table{font-size:9pt}.body a{text-decoration:underline}.body h2,.body h3,.body h4{break-after:avoid}.body pre{white-space:pre-wrap}footer{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="shell">
+<div class="top"><a class="back" href="../index.html">← Каталог исследований</a></div>
+<header>
+<div class="eyebrow">Исследование из переписки</div>
+<h1>Альтернативы ETL редакторов</h1>
+<p class="lead">Визуальные ETL-инструменты: сравнение возможностей, работа с API и Jupyter Notebook, интерфейсы NiFi и альтернативы.</p>
+<div class="source"><a class="source-button" href="https://chatgpt.com/c/6acf248e-c384-83ed-8db4-6d66213a95e9" target="_blank" rel="noopener noreferrer">Исходный чат ↗</a><span>14.10.2026</span></div>
+</header>
+<aside class="notice"><p>Текст содержательных ответов перенесён полностью. Даты, цены и выводы относятся к исходной переписке.</p><p>Номера источников сохранены; ссылки на них раскрываются в исходном чате. Иллюстрации чата не включены в эту текстовую копию.</p></aside>
+<nav class="toc" aria-label="Содержание"><h2>Содержание</h2><ol><li><a href="#section-1">Визуальные альтернативы DataBoring</a></li><li><a href="#section-2">API и Jupyter Notebook внутри ETL</a></li><li><a href="#section-3">Современный интерфейс: NiFi, Cloudera, Kestra и Mage</a></li><li><a href="#section-4">Карточки NiFi и Cloudera: отображение статистики</a></li></ol></nav>
+<main><section class="section" id="section-1" aria-labelledby="title-1"><h2 class="section-title" id="title-1">Визуальные альтернативы DataBoring</h2><p class="section-date">Исходный ответ · 14.10.2026</p><details class="question"><summary>Вопрос автора</summary><div class="question-content"><h2>а какие ест ьалтернативы databoring? etl с визуальным редактором потоков</h2>
+</div></details><div class="body"><p>Отвечу с позиции архитектора платформ данных и ETL/ELT-процессов.</p>
+<p><strong>TL;DR:</strong> Да — <strong>Apache Hop, Apache NiFi, Loginom, KNIME и EasyMorph</strong>. Для вашей связки <strong>PostgreSQL → ClickHouse со сложными SQL-витринами</strong> я бы прежде всего сравнивал <strong>Hop и NiFi</strong>. Hop — для классических ETL-преобразований, NiFi — для серверных потоков с полноценным редактором в браузере. Из коммерческих российских вариантов — Loginom.</p>
+<p>Здесь важно различать <strong>редактор, в котором действительно собирают поток из блоков</strong>, и интерфейс, который только показывает граф уже написанной программы.</p>
+<h3>1. Apache Hop — первый кандидат для классического ETL</h3>
+<p>Бесплатный open-source инструмент под лицензией Apache 2.0. Позволяет визуально собирать <strong>pipelines</strong> — чтение, преобразование и запись данных — и <strong>workflows</strong> — последовательности выполнения, проверки и обработку ошибок. <sup class="cite">[ист. 0]</sup></p>
+<p>Есть подключения к <strong>PostgreSQL и ClickHouse</strong>, а также отдельные действия для выполнения SQL. Поэтому необязательно превращать ваши сложные запросы в сотни визуальных блоков: можно сохранить SQL и визуально организовать порядок его выполнения. <sup class="cite">[ист. 1]</sup></p>
+<p>Для вас я представляю его применение так: загрузка изменившихся данных → подготовка промежуточных таблиц → выполнение SQL расчёта витрины → проверки → публикация результата.</p>
+<p><strong>Главная оговорка:</strong> основной вариант разработки — настольный редактор. <strong>Hop Web существует, но официально помечен как work in progress</strong>, то есть незавершённый. Для автоматического запуска есть <code>hop-run</code>, который можно вызывать из системного планировщика или оркестратора. <sup class="cite">[ист. 2]</sup></p>
+<p><strong>Мой вердикт:</strong> наиболее интересный вариант для замены DataBoring без платы за лицензии, когда настольный редактор допустим.</p>
+<h3>2. Apache NiFi — первый кандидат, когда нужен именно браузер</h3>
+<p>Open-source серверная платформа, в которой <strong>создание, редактирование, запуск и наблюдение за потоками происходят в веб-интерфейсе</strong>. Между блоками есть очереди; можно управлять накоплением данных и ограничивать поступление новых порций, когда следующий этап не успевает их обрабатывать. <sup class="cite">[ист. 3]</sup></p>
+<p>Для вашей инфраструктуры важно, что работа с PostgreSQL через JDBC предусмотрена процессорами NiFi, а у ClickHouse есть <strong>официальная инструкция подключения NiFi для чтения и записи данных</strong>. <sup class="cite">[ист. 4]</sup></p>
+<p>Я бы рассматривал NiFi прежде всего для регулярных загрузок, маршрутизации данных, отдельных веток обработки ошибок и наблюдения за тем, на каком участке поток задерживается.</p>
+<p><strong>Оговорка:</strong> для ваших сложных бизнес-расчётов с многочисленными <code>JOIN</code> я бы оставлял вычисления в ClickHouse, а NiFi использовал для управления загрузкой и выполнением этапов. Не стал бы переносить всю SQL-логику внутрь визуальных преобразований только ради отказа от кода.</p>
+<p><strong>Мой вердикт:</strong> самый интересный кандидат на замену <strong>браузерного</strong> редактора DataBoring для постоянно работающих серверных потоков.</p>
+<h3>3. Loginom — российский коммерческий вариант</h3>
+<p>Есть визуальное проектирование сценариев, а в серверной архитектуре <strong>Loginom Studio работает в браузере</strong>, при этом обработка выполняется на Loginom Server. Поддерживаются и PostgreSQL, и ClickHouse. <sup class="cite">[ист. 5]</sup></p>
+<p>Его я бы включил в сравнение, когда нужен коммерческий продукт для команды аналитиков, а не только инструмент, который инженеры самостоятельно разворачивают и обслуживают.</p>
+<p><strong>Важное ограничение по стоимости:</strong> бесплатная Community — настольная редакция <strong>для некоммерческого использования</strong>. Её нельзя считать бесплатной заменой промышленного ETL вашей компании; серверные возможности относятся к другим редакциям. <sup class="cite">[ист. 6]</sup></p>
+<p><strong>Мой вердикт:</strong> стоит рассматривать наряду с DataBoring, когда допустима платная лицензия и нужен российский поставщик.</p>
+<h3>4. KNIME — для визуальной обработки данных аналитиками</h3>
+<p><strong>KNIME Analytics Platform — бесплатный open-source настольный редактор</strong>. Поддерживает визуальные преобразования, фильтрацию, соединения, агрегирование, повторно используемые компоненты и сочетание блоков с кодом. Часть обработки можно выполнять непосредственно в базе данных. <sup class="cite">[ист. 7]</sup></p>
+<p>Для PostgreSQL есть специализированное подключение. Для других JDBC-совместимых СУБД предусмотрен универсальный DB Connector с собственным драйвером; это отдельный путь интеграции, а не гарантия поддержки всех особенностей конкретной СУБД. <sup class="cite">[ист. 8]</sup></p>
+<p><strong>Оговорка:</strong> бесплатный настольный редактор и корпоративная серверная платформа — разные предложения. Штатные возможности централизованного развёртывания, расписаний, управления доступом и совместной работы предлагаются в платных продуктах, включая Business Hub. <sup class="cite">[ист. 9]</sup></p>
+<p><strong>Мой вердикт:</strong> особенно интересен, когда сотрудники должны самостоятельно собирать преобразования данных. Для вашего центрального ETL я бы поставил его после Hop и NiFi.</p>
+<h3>5. EasyMorph — ещё один визуальный ETL для аналитиков</h3>
+<p>Визуальный инструмент с обработкой данных в памяти, условными ветвлениями, циклами и подпрограммами. Поддерживает PostgreSQL, распространённые файловые форматы и подключения через ODBC. <sup class="cite">[ист. 10]</sup></p>
+<p>Есть ограниченная бесплатная настольная версия; серверная платформа <strong>EasyMorph Hub</strong> — отдельный платный продукт, который разворачивается на своей инфраструктуре. <sup class="cite">[ист. 11]</sup></p>
+<p><strong>Мой вердикт:</strong> интересен для подготовки данных и автоматизации аналитических процессов. Для вашей связки с ClickHouse я бы начинал не с него, а с инструментов, у которых интеграция с ClickHouse прямо документирована.</p>
+<h3>Отдельно: n8n — возможен, но в другой роли</h3>
+<p>n8n тоже стоит учитывать, когда нужно <strong>визуально управлять последовательностью запросов и вызовов сервисов</strong>. У него есть узел PostgreSQL с выполнением SQL, а Community Edition можно самостоятельно развернуть бесплатно с учётом условий Sustainable Use License. Это не лицензия Apache/MIT. <sup class="cite">[ист. 12]</sup></p>
+<p>Для вас я бы рассматривал его как управляющий слой: запустить расчёт → проверить результат → выполнить следующий этап → отправить уведомление. Но <strong>не выбирал бы его первым для передачи миллионов строк между узлами</strong>: документация отдельно предупреждает о потреблении памяти при больших объёмах и рекомендует дробить обработку. <sup class="cite">[ист. 13]</sup></p>
+<h3>Что не стоит путать с такими альтернативами</h3>
+<p><strong>Airflow</strong> не является прямой заменой визуального редактора: его процессы определяются в Python, а графический интерфейс предназначен прежде всего для наблюдения и управления выполнением. <sup class="cite">[ист. 14]</sup></p>
+<p><strong>Talend Open Studio</strong>, который часто встречается в старых подборках бесплатных ETL, официально прекращён <strong>31 января 2024 года</strong> и больше не обновляется Qlik/Talend. Для нового внедрения я бы его не выбирал. <sup class="cite">[ист. 15]</sup></p>
+<h4>Что я бы выбрал в вашем случае</h4>
+<p><strong>Apache Hop — основной кандидат для переноса ETL-логики и SQL-цепочек. Apache NiFi — основной кандидат при обязательном браузерном редакторе и акценте на эксплуатацию потоков. Loginom — коммерческий вариант для сравнения с DataBoring.</strong></p>
+<p>При этом я бы сохранял ваши сложные вычисления в ClickHouse, а визуальному инструменту поручил зависимости между этапами, загрузку, проверки и обработку ошибок. <strong>Замена редактора сама по себе не решит задачу инкрементального пересчёта витрин:</strong> правила определения затронутых данных и партиций всё равно нужно заложить в логику процесса.</p>
+</div></section><section class="section" id="section-2" aria-labelledby="title-2"><h2 class="section-title" id="title-2">API и Jupyter Notebook внутри ETL</h2><p class="section-date">Исходный ответ · 14.10.2026</p><details class="question"><summary>Вопрос автора</summary><div class="question-content"><p>Еще надо чтобы можно было образаться изнутри ETL по api и использовать jupiter note</p>
+</div></details><div class="body"><p><strong>Тогда я бы пересмотрел список: прежде всего NiFi + Papermill, Elyra + JupyterLab и KNIME.</strong> Ещё есть Dataiku со встроенными ноутбуками, но при проверке обнаружилось важное ограничение именно для вашей версии ClickHouse.</p>
+<p>Здесь принципиальная разница: <strong>редактировать Jupyter Notebook внутри общей среды</strong> и <strong>запускать готовый <code>.ipynb</code> как шаг ETL</strong> — не одно и то же.</p>
+<h3>1. Elyra + JupyterLab — когда ноутбуки должны быть прямо в рабочей среде</h3>
+<p>Это расширение JupyterLab с <strong>визуальным редактором потоков</strong>. Ноутбуки <code>.ipynb</code> и скрипты перетаскиваются на схему, становятся узлами, а связи между ними задают зависимости выполнения. То есть вы работаете с настоящими Jupyter-ноутбуками, а не просто с текстовым полем для Python-кода. Проект открытый, лицензия Apache 2.0. <sup class="cite">[ист. 0]</sup></p>
+<p><strong>Обращение к API:</strong> пишется внутри ноутбука обычным Python, например через <code>requests</code>: GET/POST, заголовки авторизации, JSON, обработка ответов. Это программный вызов, а не готовый визуальный HTTP-блок. <sup class="cite">[ист. 1]</sup></p>
+<p>Для вас условный поток мог бы выглядеть так:</p>
+<p><code>Получить изменения из PostgreSQL → Запросить внешний API → Обработать данные → Загрузить в ClickHouse</code></p>
+<p>Каждый этап — отдельный ноутбук или скрипт.</p>
+<p><strong>Оговорка:</strong> в базовом варианте Elyra визуализирует зависимости между вашим кодом. Это не классический ETL, где всю обработку собирают из готовых блоков соединения, фильтрации и агрегирования. Запуск поддерживается локально в JupyterLab, через Airflow или Kubeflow Pipelines; собственного полноценного интерфейса мониторинга запусков у Elyra нет — используются консоль или интерфейс выбранной системы исполнения. <sup class="cite">[ист. 2]</sup></p>
+<p><strong>Я бы выбирал Elyra, когда основную логику удобно писать в ноутбуках, но последовательность их выполнения хочется собирать мышкой.</strong></p>
+<h3>2. Apache NiFi + Papermill — когда основа системы именно ETL</h3>
+<p>Для внешних API у NiFi есть готовый процессор <strong><code>InvokeHTTP</code></strong>: можно задавать метод запроса, адрес, заголовки, тело запроса и параметры авторизации. Это именно вызов внешнего сервиса из потока, а не API для управления самим NiFi. <sup class="cite">[ист. 3]</sup></p>
+<p><strong>Работу с Jupyter я бы организовал через связку:</strong></p>
+<p><code>ExecuteStreamCommand → Papermill → ваш notebook.ipynb</code></p>
+<p><code>ExecuteStreamCommand</code> запускает внешний процесс, а Papermill выполняет ноутбук, принимает параметры и сохраняет выполненный экземпляр с результатами ячеек. Таким образом, ноутбук можно включить в ETL как отдельный этап. Это составная интеграция, а не встроенный Jupyter-редактор NiFi. <sup class="cite">[ист. 4]</sup></p>
+<p>Практически я бы разделил работу так: <strong>ноутбуки редактируются и отлаживаются в JupyterLab, а NiFi запускает их в нужном месте потока</strong>. Понадобится настроить Python-окружение на исполнителе, библиотеки, передачу параметров и получение результатов.</p>
+<p>Для вашей инфраструктуры дополнительный плюс — интеграция NiFi с ClickHouse официально описана в документации ClickHouse. Это, однако, не заменяет проверки конкретной комбинации сервера и JDBC-драйвера. <sup class="cite">[ист. 5]</sup></p>
+<p><strong>Из вариантов для вашего действующего ETL я бы первым рассматривал эту связку — при условии, что отдельный интерфейс Jupyter вас устраивает.</strong></p>
+<h3>3. KNIME — готовые визуальные преобразования плюс использование кода из ноутбуков</h3>
+<p>Для API есть готовые узлы <strong>GET Request и POST Request</strong>, которые выполняют HTTP-запросы к внешним сервисам. <sup class="cite">[ист. 6]</sup></p>
+<p>С Jupyter предусмотрена официальная интеграция: внутри Python-узла можно загрузить <code>.ipynb</code> через:</p>
+<pre><code class="language-python">import knime.scripting.jupyter as knupyter
+
+notebook = knupyter.load_notebook(
+    &quot;/path/to/notebooks&quot;,
+    &quot;transform.ipynb&quot;,
+)
+</code></pre>
+<p>Ноутбук подключается <strong>как Python-модуль</strong>, после чего можно обращаться к определённым в нём функциям. Это не означает, что KNIME предоставляет встроенный интерактивный редактор Jupyter или автоматически воспроизводит весь привычный процесс работы с ячейками. <sup class="cite">[ист. 7]</sup></p>
+<p>Сам <strong>KNIME Analytics Platform — бесплатное настольное приложение</strong> с визуальными потоками. Централизованное развёртывание и командная эксплуатация относятся к отдельным предложениям KNIME, включая Business Hub. <sup class="cite">[ист. 8]</sup></p>
+<p><strong>Я бы выбирал KNIME, когда аналитикам нужны готовые ETL-блоки, а из существующих ноутбуков требуется переиспользовать отдельную логику.</strong></p>
+<h3>4. Dataiku — объединяет нужные возможности, но есть проблема с ClickHouse 26.7</h3>
+<p>У Dataiku есть визуальный Flow, встроенные Jupyter-ноутбуки и переход между ноутбуком и исполняемым шагом обработки — <em>code recipe</em>. Можно отлаживать код в ноутбуке, затем переносить его в поток для регулярного выполнения. <sup class="cite">[ист. 9]</sup></p>
+<p>Для внешних REST API предусмотрен плагин <strong>API Connect</strong> с настройками авторизации, HTTP-метода, параметров и тела запроса. <sup class="cite">[ист. 10]</sup></p>
+<p><strong>Но для вас есть существенная оговорка:</strong> вы ранее упоминали ClickHouse <strong>26.7</strong>, а в текущей документации <strong>Dataiku DSS 15</strong> прямо указано, что версии ClickHouse <strong>выше 26.6 пока не поддерживаются</strong> из-за несовместимого изменения в 26.7. Поэтому рекомендовать Dataiku как готовую замену для вашей текущей базы я бы сейчас не стал. Это ограничение официальной поддержки, а не доказательство, что любой запрос обязательно завершится ошибкой. <sup class="cite">[ист. 11]</sup></p>
+<h3>Что теперь с Apache Hop из предыдущего ответа?</h3>
+<p>Он остаётся технически возможным вариантом: <strong>REST Client</strong> для API и <strong>Shell</strong> для запуска внешних команд — в том числе можно построить связку с Papermill. Но это опять отдельный механизм исполнения ноутбука, а не единая среда работы с Jupyter. <sup class="cite">[ист. 12]</sup></p>
+<p><strong>Итог для ваших задач:</strong> я бы сравнивал <strong>NiFi + JupyterLab/Papermill</strong>, когда главное — обслуживать ETL, и <strong>Elyra + JupyterLab</strong>, когда главное — собирать поток непосредственно из ноутбуков. <strong>KNIME</strong> оставил бы третьим кандидатом — для сочетания готовых визуальных преобразований с Python-логикой.</p>
+</div></section><section class="section" id="section-3" aria-labelledby="title-3"><h2 class="section-title" id="title-3">Современный интерфейс: NiFi, Cloudera, Kestra и Mage</h2><p class="section-date">Исходный ответ · 14.10.2026</p><details class="question"><summary>Вопрос автора</summary><div class="question-content"><p>NiFi выглядит супер отстойно очень устаревше  и это отталкивет.
+Может есть какая-то внешка более современная или другая альтернатива сделанная на nifi?</p>
+</div></details><div class="body"><blockquote>
+<p>Иллюстрация интерфейса доступна в исходном чате.</p>
+</blockquote>
+<p><strong>Да — самый прямой ответ на «NiFi, но с другой внешкой» — Cloudera DataFlow Designer.</strong> На изображении выше — пример его интерфейса из публикации Cloudera. Это действительно продукт на базе NiFi с собственным редактором, а не просто похожий ETL. Но он входит в коммерческую платформу, а не устанавливается как бесплатная тема поверх вашего NiFi. <sup class="cite">[ист. 1]</sup></p>
+<p><strong>Готовой поддерживаемой бесплатной оболочки, которая радикально меняет интерфейс обычного NiFi, я не нашёл.</strong> Нашёл обновлённый интерфейс самого NiFi и коммерческие продукты на его основе. Для ваших требований я бы также добавил в рассмотрение <strong>Kestra и Mage</strong> — ниже объясню, где у них настоящий визуальный редактор и что происходит с ноутбуками.</p>
+<h3>1. Сначала оговорка: у NiFi 2.x интерфейс уже обновлён</h3>
+<p>В NiFi 2.0 фронтенд переписали на Angular, внедрили Material Design 3, светлую и тёмную темы, обновили типографику и элементы управления. Это штатный интерфейс, не стороннее расширение. <sup class="cite">[ист. 2]</sup></p>
+<p><strong>Но я бы не обещал, что это решит вашу претензию.</strong> На скриншотах обновлённого интерфейса остаются те же прямоугольные блоки со счётчиками, сетка и довольно плотное техническое оформление. Если отталкивает именно такой вид рабочего поля, а не только старые кнопки и цвета, переход на 2.x вряд ли даст желаемое ощущение. Это моя оценка по опубликованным изображениям. <sup class="cite">[ист. 3]</sup></p>
+<h3>2. Cloudera DataFlow Designer — действительно другая оболочка над NiFi</h3>
+<p>Здесь переработана не только внешность, но и организация работы: <strong>черновик потока → интерактивное тестирование → публикация версии в каталог → промышленный запуск</strong>. Настройки выбранного компонента открываются в боковой панели; есть просмотр данных между этапами и отдельные тестовые сессии. <sup class="cite">[ист. 4]</sup></p>
+<p>Это ближе всего к вашему запросу <strong>«оставить возможности NiFi, но работать через другой интерфейс»</strong>. Однако сам визуальный язык всё ещё узнаваемо NiFi: процессоры, соединения, очереди, группы процессов. Чуда в духе совершенно другого приложения здесь тоже нет. <sup class="cite">[ист. 5]</sup></p>
+<p><strong>Для Jupyter:</strong> в изученной документации Designer я не нашёл встроенного редактора <code>.ipynb</code>. Поэтому не считал бы покупку Cloudera автоматическим решением вашего требования к ноутбукам — механизм их запуска надо оценивать отдельно.</p>
+<p><strong>Мой вывод:</strong> имеет смысл, когда нужен именно движок NiFi и допустима коммерческая платформа. Только ради внешнего вида я бы такой переход не затевал.</p>
+<h3>3. Snowflake Openflow — ещё один продукт на NiFi, но не «скин»</h3>
+<p><strong>Openflow действительно построен на Apache NiFi.</strong> Это управляемый сервис интеграции, который работает внутри инфраструктуры Snowflake либо в собственной облачной среде заказчика по модели BYOC. При этом управление сервисом остаётся за Snowflake. <sup class="cite">[ист. 6]</sup></p>
+<p>Для вашей связки <strong>PostgreSQL → ClickHouse</strong> я бы не выбирал его только ради интерфейса: задача превращается из «найти удобный ETL» в «внедрить ещё одну облачную платформу». Возможность направлять данные в разные системы у продукта есть, но это не независимая оболочка, которую можно подключить к существующему локальному NiFi. <sup class="cite">[ист. 7]</sup></p>
+<h3>4. Kestra — я бы добавил её в ваш шорт-лист первой</h3>
+<p><strong>Это самостоятельный оркестратор, не продукт на NiFi.</strong> У него есть открытая версия под Apache 2.0 и возможность самостоятельного развёртывания. <sup class="cite">[ист. 8]</sup></p>
+<p>Что важно именно для вашего запроса: <strong>в актуальном интерфейсе есть настоящий No Code-редактор</strong>, а не только картинка графа. На рабочем поле добавляются блоки задач и триггеров, по выбору блока открывается форма настройки. Визуальное представление синхронизируется с YAML. Отдельный режим <em>Topology</em> уже предназначен для просмотра графа зависимостей — это разные режимы. <sup class="cite">[ист. 9]</sup></p>
+<p><strong>Вызовы API</strong> выполняются готовой задачей <code>HTTP Request</code>: задаются адрес, метод, заголовки, авторизация и тело запроса. <sup class="cite">[ист. 10]</sup></p>
+<p><strong>Jupyter Notebook я бы подключал через Papermill:</strong> Kestra запускает Python/Shell-задачу в подготовленном окружении или контейнере, а Papermill выполняет <code>.ipynb</code> с параметрами. Это предлагаемая связка из двух инструментов, <strong>не встроенный редактор Jupyter</strong>. Возможности запуска скриптов и выполнения ноутбуков у этих компонентов документированы. <sup class="cite">[ист. 11]</sup></p>
+<p>Для ваших процессов я вижу её применение так:</p>
+<p><strong>Запросить API → выполнить подготовительный SQL → запустить ноутбук → проверить результат → обновить витрину.</strong></p>
+<p><strong>Оговорка:</strong> Kestra управляет выполнением задач. Я бы не рассматривал её как полную замену всем механизмам NiFi по обработке непрерывного потока данных. Но для SQL-цепочек, API и периодически запускаемых ноутбуков это более подходящий кандидат на проверку.</p>
+<h3>5. Mage — когда главное «ноутбук + поток данных в одном интерфейсе»</h3>
+<p>Mage объединяет <strong>интерактивный notebook-редактор, блоки Python/SQL и управление зависимостями между ними</strong>. Есть самостоятельное развёртывание и отдельные коммерческие предложения. <sup class="cite">[ист. 12]</sup></p>
+<p>Для вашей инфраструктуры документированы подключения к <strong>PostgreSQL и ClickHouse</strong>, включая SQL-блоки. Вызовы внешнего API можно делать в Python-блоке — у Mage есть официальный ETL-пример с загрузкой данных из API. <sup class="cite">[ист. 13]</sup></p>
+<p><strong>Здесь важное различие:</strong> Mage использует собственный notebook-подобный интерфейс и Jupyter kernels, но его рабочая единица — блок кода в pipeline. Это не то же самое, что полноценный JupyterLab с произвольными <code>.ipynb</code>. Поэтому я бы рассматривал его прежде всего для <strong>интерактивной разработки ETL по блокам</strong>, а не обещал бесшовный перенос существующих ноутбуков. <sup class="cite">[ист. 14]</sup></p>
+<p>Для вашей команды есть и лицензионная оговорка: <strong>изолированный интерактивный Python kernel для каждого пользователя указан как функция Mage Pro</strong>. Это стоит учитывать, когда несколько аналитиков работают одновременно. <sup class="cite">[ист. 15]</sup></p>
+<h4>Что я бы выбрал для дальнейшего сравнения</h4>
+<p><strong>На базе NiFi — Cloudera DataFlow Designer. Но с учётом вашего неприятия интерфейса я бы не ограничивал поиск движком NiFi.</strong></p>
+<p>Для ваших требований мой приоритет — <strong>Kestra, когда нужны визуальные цепочки из API, SQL и запуска готовых <code>.ipynb</code>; Mage, когда важнее писать и отлаживать обработку интерактивными блоками в единой среде.</strong> При этом у Kestra ноутбуки останутся во внешнем Jupyter, а у Mage будет собственный формат работы — ни один из этих компромиссов не стоит скрывать за формулировкой «поддерживает Jupyter».</p>
+</div></section><section class="section" id="section-4" aria-labelledby="title-4"><h2 class="section-title" id="title-4">Карточки NiFi и Cloudera: отображение статистики</h2><p class="section-date">Исходный ответ · 14.10.2026</p><details class="question"><summary>Вопрос автора</summary><div class="question-content"><p>А можно как-то управлять отображением блоков ? вот это всё in read out tasks</p>
+<p>К вопросу в исходном чате приложен снимок интерфейса.</p>
+</div></details><div class="body"><p><strong>Убрать именно <code>IN / READ/WRITE / OUT / TASKS</code> одной галочкой — такой настройки в документации Cloudera Flow Designer я не нашёл.</strong> На вашем скриншоте эти показатели встроены в стандартную карточку процессора. Даже в примере <strong>до запуска тестовой сессии</strong> строки остаются на месте, просто вместо значений отображается <code>N/A</code>. То есть это не отдельно включённая панель отладки. <sup class="cite">[ист. 0]</sup></p>
+<p>Здесь надо разделить <strong>скрыть статистику</strong> и <strong>сделать сами блоки компактнее</strong>.</p>
+<h4>Скрыть статистику — технически возможно, но это кастомизация</h4>
+<p>Для собственного Apache NiFi можно изменить фронтенд либо сделать локальный CSS/JavaScript-патч в браузере. В проверенных исходниках NiFi 1.22 строки статистики рисуются отдельными SVG-элементами, поэтому технически их можно скрыть. <strong>Это не штатная настройка продукта</strong>, а изменение отображения на стороне браузера. <sup class="cite">[ист. 1]</sup></p>
+<p>Однако <strong>просто скрыть цифры — не значит получить маленькую аккуратную карточку</strong>. В той реализации размеры блока и координаты его элементов заданы в коде. Для полноценного компактного вида потребуется менять не только видимость строк, но и геометрию карточки, проверяя расположение соединений и элементов управления. Это вывод из устройства отрисовки, а не готовая функция NiFi. <sup class="cite">[ист. 2]</sup></p>
+<p><strong>Для Cloudera Designer с вашего скриншота такой патч нужно проверять отдельно:</strong> нельзя обещать, что CSS, написанный для обычного Apache NiFi, подойдёт к нему.</p>
+<h4>Что можно сделать штатно</h4>
+<p><strong>Спрятать подробности внутрь Process Groups.</strong> Например, на верхнем уровне оставить этапы «Получение данных», «Обогащение через API», «Загрузка в ClickHouse», а отдельные процессоры разместить внутри. Это поддерживается и в Cloudera Designer. Но так уменьшается количество блоков на экране, а не количество строк внутри карточки. <sup class="cite">[ист. 3]</sup></p>
+<p><strong>В обычном NiFi есть автоматическое упрощение при отдалении схемы.</strong> В проверенной версии 1.22 при достаточно мелком масштабе подробное содержимое карточек убирается. Но это обзорный режим масштабирования, а не независимый переключатель «компактные узлы при нормальном размере текста». Для Cloudera Designer такое же поведение я не подтвердил. <sup class="cite">[ист. 4]</sup></p>
+<p>И отдельно: <strong><code>Active Test Session</code> сверху справа — не переключатель отображения статистики.</strong> Он управляет тестовой средой исполнения потока; выключать его ради внешнего вида не стоит. <sup class="cite">[ист. 5]</sup></p>
+<p><strong>Итог: получить вид «иконка + название + статус», а метрики показывать только по клику, — разумное требование, но подтверждённой штатной настройки для этого я не нашёл.</strong> Поэтому моя предыдущая рекомендация Cloudera как более современного интерфейса именно проблему перегруженных карточек не решает.</p>
+</div></section></main>
+<footer><p>Источник: <a href="https://chatgpt.com/c/6acf248e-c384-83ed-8db4-6d66213a95e9" target="_blank" rel="noopener noreferrer">Альтернативы ETL редакторов</a>.</p><a href="../index.html">← Каталог исследований</a></footer>
+</div>
+<script src="../assets/reader-bridge.js"></script>
+</body>
+</html>

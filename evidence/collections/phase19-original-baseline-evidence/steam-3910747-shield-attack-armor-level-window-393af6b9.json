@@ -1,0 +1,176 @@
+{
+  "issue": 1013,
+  "scope": "A numerical discriminator with authored player skill and weapon. No original PvP hit values available for this proposed control.",
+  "steam_build": 3910747,
+  "armor": 2982,
+  "armor_source": {
+    "video": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=96s",
+    "defender_PC": 45,
+    "version": "Steam 1.2.0.1 era, 2018; exact binary and region not shown",
+    "actual_PvP_hits": false
+  },
+  "extra_archive_scanned_at_2fps": [
+    [
+      "jony-later-4240.ts",
+      16,
+      26
+    ],
+    [
+      "paladin-mp-ch5-600.ts",
+      0,
+      57
+    ],
+    [
+      "paladin-effect130-4500.ts",
+      0,
+      45
+    ],
+    [
+      "paladin-mp-ch5-700.ts",
+      0,
+      55
+    ]
+  ],
+  "additional_archive_limit": "Partial OCR scan, plus existing still OCR. No legible numeric defense fraction found. Chat lines and raw rating labels visible.",
+  "skill": {
+    "cid": 141009,
+    "name": "Shield Attack",
+    "table_line": 11765,
+    "damage_type": "physical",
+    "chain_bonus_percent": 0,
+    "enhanced": false,
+    "enhanced_darkness": false,
+    "expression": "0.34*W + 0.26*FP + 0.98*PC + 1"
+  },
+  "weapon": {
+    "cid": 11102001,
+    "name": "Longsword of the Trainee",
+    "item_level": 10,
+    "upgrade": 0,
+    "curve_id": 989,
+    "item_line": 39179,
+    "curve_line": 90820,
+    "damage_bounds": [
+      42,
+      70
+    ]
+  },
+  "damage_preview_bounds": [
+    {
+      "attacker_PC": 50,
+      "target_PC": 45,
+      "assumed_FP": 800,
+      "tooltip": 277,
+      "tooltip_implied_raw": [
+        272.24,
+        282.76
+      ],
+      "by_K": {
+        "3025": {
+          "unrounded_bounds": [
+            137.0943898784751,
+            142.3920426169469
+          ],
+          "nearest": [
+            137,
+            142
+          ],
+          "floor": [
+            137,
+            142
+          ],
+          "union_over_rounding": [
+            137,
+            142
+          ]
+        },
+        "3350": {
+          "unrounded_bounds": [
+            144.03095388502842,
+            149.59665192672142
+          ],
+          "nearest": [
+            144,
+            150
+          ],
+          "floor": [
+            144,
+            149
+          ],
+          "union_over_rounding": [
+            144,
+            150
+          ]
+        }
+      }
+    },
+    {
+      "attacker_PC": 45,
+      "target_PC": 50,
+      "assumed_FP": 800,
+      "tooltip": 272,
+      "tooltip_implied_raw": [
+        267.24,
+        277.76
+      ],
+      "by_K": {
+        "3025": {
+          "unrounded_bounds": [
+            134.57649409022807,
+            139.87414682869985
+          ],
+          "nearest": [
+            135,
+            140
+          ],
+          "floor": [
+            134,
+            139
+          ],
+          "union_over_rounding": [
+            134,
+            140
+          ]
+        },
+        "3350": {
+          "unrounded_bounds": [
+            141.38566013897662,
+            146.95135818066962
+          ],
+          "nearest": [
+            141,
+            147
+          ],
+          "floor": [
+            141,
+            146
+          ],
+          "union_over_rounding": [
+            141,
+            147
+          ]
+        }
+      }
+    }
+  ],
+  "prediction_K_order": {
+    "attacker": [
+      3350,
+      3025
+    ],
+    "target": [
+      3025,
+      3350
+    ],
+    "minimum": [
+      3025,
+      3025
+    ]
+  },
+  "limits": [
+    "Original curve and extra modifiers remain unresolved. Both directions use the same measured armor rating at different target progression levels.",
+    "Union ranges are for ordinary end rounding to nearest or truncation and no other net modifier.",
+    "If a common multiplier is unknown, use same-target armor sweeps with multiple ratings."
+  ],
+  "installed_commit": "393af6b9bb0e4ad6cf797eb8fb69e1a7180a9dcd"
+}

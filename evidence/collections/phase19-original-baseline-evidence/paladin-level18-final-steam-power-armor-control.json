@@ -1,0 +1,257 @@
+{
+  "scope": "Paladin Lyneaor, final Steam observation. Effective Level18 Character Info and matching equipment. No changes or live measurements.",
+  "observation": {
+    "source": "https://www.youtube.com/watch?v=FI503O7wcvs&t=4191s",
+    "level": 18,
+    "race": "Mascu",
+    "gear_score": 2023,
+    "primary": {
+      "Strength": 134,
+      "Agility": 15,
+      "Wisdom": 130,
+      "Intelligence": 41
+    },
+    "Fighting Power": 145,
+    "Ability Power": 155
+  },
+  "gear_at_level18": {
+    "Head": {
+      "item": "Prowler's Bandana of Faith",
+      "medium_localization_line": 8751,
+      "locale_key": "$*itemInfo-AR_medium_helmet_uncommon_21-name_k"
+    },
+    "Shoulder": {
+      "item": "Bloodbinder's Mantle of the Bachelor",
+      "medium_localization_line": 8752,
+      "locale_key": "$*itemInfo-AR_medium_shoulder_uncommon_21-name_k"
+    },
+    "Chest": {
+      "item": "Enduring Breastplate of the Traitor",
+      "medium_localization_line": 8795,
+      "locale_key": "$*itemInfo-AR_medium_upper_rare_11-name_k"
+    },
+    "Leg": {
+      "item": "Rockpiece Greaves of the Bachelor",
+      "medium_localization_line": 8754,
+      "locale_key": "$*itemInfo-AR_medium_lower_uncommon_21-name_k"
+    },
+    "Waist": {
+      "item": "Enduring Waistband of the Traitor",
+      "medium_localization_line": 8797,
+      "locale_key": "$*itemInfo-AR_medium_belt_rare_11-name_k"
+    },
+    "Hand": {
+      "item": "Crude Gauntlets of the Traitor",
+      "medium_localization_line": 8805,
+      "locale_key": "$*itemInfo-AR_medium_glove_rare_12-name_k"
+    },
+    "Foot": {
+      "item": "Bluffer's Sabatons of Enlightenment",
+      "medium_localization_line": 8757,
+      "locale_key": "$*itemInfo-AR_medium_boots_uncommon_21-name_k"
+    }
+  },
+  "matched_armor_status": {
+    "cid": 7420140,
+    "condition": "7 medium armor pieces",
+    "percent_attack_power": 3,
+    "percent_spell_power": 3
+  },
+  "candidate_no_other_modifier_rules": {
+    "Fighting Power": "floor((Strength + Agility/2) * M)",
+    "Ability Power": "floor((Wisdom + Intelligence/2) * M)",
+    "M": "1 with no multiplier, 1.03 for seven medium pieces in this state",
+    "Fighting Power_exact_in_this_case": "29149/200",
+    "Ability Power_exact_in_this_case": "31003/200"
+  },
+  "secondary_weight_intervals_with_floor_after_armor_and_fixed_unit_main_stat": {
+    "Agility": [
+      "698/1545",
+      "266/515"
+    ],
+    "Intelligence": [
+      "2110/4223",
+      "2210/4223"
+    ],
+    "interval_kind": "lower inclusive, upper exclusive"
+  },
+  "rounding_diagnostic": {
+    "Ability Power_if_truncated_before_and_after_armor": 154,
+    "Ability Power_if_truncated_after_armor": 155
+  },
+  "limits": "Only one fully matched panel. The one-half weights, rounding stage, potential hidden modifiers, and exact naked rows are still conditional. The older guide independently reports half Intelligence and unit Wisdom. The 3910747 client formatter prints an integer supplied by the producer.",
+  "references": [
+    {
+      "file": "paladin-level18-final-steam-stat-panel.json",
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-final-steam-stat-panel.json",
+      "sha256": "a13c586ad44b94955ff028059603edd1dcca178b2da87be4f582ea0c2edbc902"
+    },
+    {
+      "file": "paladin-final-conditional-intrinsic-level1-12.json",
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-final-conditional-intrinsic-level1-12.json",
+      "sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8"
+    },
+    {
+      "file": "paladin-level13-final-armor-wisdom-mana-control.json",
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level13-final-armor-wisdom-mana-control.json",
+      "sha256": "69635be372f3f6f9a5eb1fc28d04e32a401895b34f0a226f2ae4c7824f0e8ec2"
+    },
+    {
+      "file": "paladin-june2018-steam-curly-reported-conversions.json",
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-june2018-steam-curly-reported-conversions.json",
+      "sha256": "9879abb1504fae448c27cb3292995738a0f82bd91ca6680f2d4e3f16da752b6f"
+    },
+    {
+      "file": "conditional-class-modifiers.json",
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/class-schema/conditional-class-modifiers.json",
+      "sha256": "c06b7ce51718bb66bffb1a28b25be7411b71cbd0b0eefdf6989b86cc98b8317b"
+    },
+    {
+      "file": "ItemInfo.ENG",
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG",
+      "sha256": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b"
+    },
+    {
+      "file": "paladin-level6-7-may2018-mace-wisdom-control.json",
+      "sha256": "6758993b57556e7e66dbbf8d2dd3de3a17757a14f8a3f80d783ca9062618133f",
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level6-7-may2018-mace-wisdom-control.json"
+    }
+  ],
+  "historical_delta_control": {
+    "source": 25871,
+    "before_after_fighting_and_ability_power": [
+      [
+        28,
+        35
+      ],
+      [
+        50,
+        55
+      ]
+    ],
+    "measured_delta": [
+      22,
+      20
+    ],
+    "by_formula_if_tactic_adds_four_strength_and_intelligence_and_armor_factor_is_one": [
+      22,
+      20
+    ],
+    "scope": "Early Access May 2018. This compares the formula against a controlled weapon replacement; it does not isolate the passive."
+  },
+  "historical_early_absolute_cross_check": {
+    "observation": "Leonna, May 2018, all two snapshots on level 6 and all four on level 7.",
+    "conditions": [
+      "Use the final-window preferred progression increments and Agility 7 at creation.",
+      "Use one effective MP coefficient 14, half Intelligence in Ability Power, half Agility in Fighting Power, and integer effective main stats.",
+      "The observed build uses active Wisdom transfer floor(Wisdom/5) into Strength and Intelligence. Seven-piece armor multiplier is inactive.",
+      "Other early worn gear or statuses give no Strength, Agility, Intelligence, Wisdom or combat-power offsets. Only the identified boots and mace contribute the listed amount."
+    ],
+    "states": [
+      {
+        "level": 6,
+        "gear_score": 155,
+        "additive_item_wisdom_and_strength_each": 0,
+        "maximum_mana": 182,
+        "fighting_power": 23,
+        "ability_power": 30,
+        "effective_intelligence_from_mana": 13,
+        "effective_wisdom_from_ability_power": 24,
+        "wisdom_transfer": 4,
+        "inferred_intrinsic_at_creation": {
+          "Strength": 10,
+          "Agility_assumed": 7,
+          "Intelligence": 7,
+          "Wisdom": 14
+        }
+      },
+      {
+        "level": 6,
+        "gear_score": 209,
+        "additive_item_wisdom_and_strength_each": 2,
+        "maximum_mana": 196,
+        "fighting_power": 26,
+        "ability_power": 33,
+        "effective_intelligence_from_mana": 14,
+        "effective_wisdom_from_ability_power": 26,
+        "wisdom_transfer": 5,
+        "inferred_intrinsic_at_creation": {
+          "Strength": 10,
+          "Agility_assumed": 7,
+          "Intelligence": 7,
+          "Wisdom": 14
+        }
+      },
+      {
+        "level": 7,
+        "gear_score": 212,
+        "additive_item_wisdom_and_strength_each": 2,
+        "maximum_mana": 210,
+        "fighting_power": 28,
+        "ability_power": 35,
+        "effective_intelligence_from_mana": 15,
+        "effective_wisdom_from_ability_power": 28,
+        "wisdom_transfer": 5,
+        "inferred_intrinsic_at_creation": {
+          "Strength": 10,
+          "Agility_assumed": 7,
+          "Intelligence": 7,
+          "Wisdom": 14
+        }
+      },
+      {
+        "level": 7,
+        "gear_score": 420,
+        "additive_item_wisdom_and_strength_each": 20,
+        "maximum_mana": 266,
+        "fighting_power": 50,
+        "ability_power": 55,
+        "effective_intelligence_from_mana": 19,
+        "effective_wisdom_from_ability_power": 46,
+        "wisdom_transfer": 9,
+        "inferred_intrinsic_at_creation": {
+          "Strength": 10,
+          "Agility_assumed": 7,
+          "Intelligence": 7,
+          "Wisdom": 14
+        }
+      },
+      {
+        "level": 7,
+        "gear_score": 212,
+        "additive_item_wisdom_and_strength_each": 2,
+        "maximum_mana": 210,
+        "fighting_power": 28,
+        "ability_power": 35,
+        "effective_intelligence_from_mana": 15,
+        "effective_wisdom_from_ability_power": 28,
+        "wisdom_transfer": 5,
+        "inferred_intrinsic_at_creation": {
+          "Strength": 10,
+          "Agility_assumed": 7,
+          "Intelligence": 7,
+          "Wisdom": 14
+        }
+      },
+      {
+        "level": 7,
+        "gear_score": 420,
+        "additive_item_wisdom_and_strength_each": 20,
+        "maximum_mana": 266,
+        "fighting_power": 50,
+        "ability_power": 55,
+        "effective_intelligence_from_mana": 19,
+        "effective_wisdom_from_ability_power": 46,
+        "wisdom_transfer": 9,
+        "inferred_intrinsic_at_creation": {
+          "Strength": 10,
+          "Agility_assumed": 7,
+          "Intelligence": 7,
+          "Wisdom": 14
+        }
+      }
+    ],
+    "inference": "The six absolute mana and power triples reduce to the same starts under this model. With the proposed growth and unchanged residual gear, they imply Intelligence 7 and Wisdom 14. Fighting Power implies odd start Agility and couples Agility and Strength. Choosing Agility 7 as in the normalized final-window panel yields Strength 10.",
+    "limits": "Old panel has no expanded primary values and configuration is inferred. No transfer of the old health baseline is made. Assuming Agility 7 closes the Strength–Agility ambiguity conditionally."
+  }
+}

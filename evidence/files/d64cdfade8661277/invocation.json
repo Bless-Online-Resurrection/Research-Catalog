@@ -1,0 +1,84 @@
+{
+  "authorization": "Author explicitly authorized repeated local launches and fixes until the full client opens, without per-run confirmation",
+  "started_utc": "2026-11-11T16:57:38.043560+00:00",
+  "client_launches": 1,
+  "handler_launches": 1,
+  "manual_proxy_launches": 1,
+  "client_executable": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\Binaries\\Win64\\Bless.exe",
+  "client_arguments": [
+    "-DisableUIPackageUse"
+  ],
+  "client_working_directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\Binaries\\Win64",
+  "version_first_is_hypothesis": true,
+  "raw_protocol_payload_logging": false,
+  "status": "completed",
+  "client_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+  "appid_file_preexisting": true,
+  "appid_file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\Binaries\\Win64\\steam_appid.txt",
+  "pipe_before_proxy": {
+    "available": false,
+    "win32_error": 2
+  },
+  "proxy_sha256": "b346824f640f7a16c7cca1608af9afd7a5cfdbe0145ddf86f68d74f3e03a1128",
+  "proxy_started_utc": "2026-11-11T16:57:38.105922+00:00",
+  "proxy_pid": 46960,
+  "pipe_ready": {
+    "available": true,
+    "win32_error": 0
+  },
+  "pipe_ready_utc": "2026-11-11T16:57:38.313887+00:00",
+  "handler_command": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\server\\auth_session.py",
+    "--key-file",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-native\\local-original-auth-key.json",
+    "--result-file",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\evidence\\runtime-cycle-ui-disk-02\\result.json",
+    "--ready-file",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\evidence\\runtime-cycle-ui-disk-02\\ready.json",
+    "--connection-timeout",
+    "600",
+    "--world-version-delay",
+    "0.0",
+    "--character-list-delay",
+    "20.0"
+  ],
+  "handler_pid": 34280,
+  "client_started_utc": "2026-11-11T16:57:38.531578+00:00",
+  "client_pid": 17784,
+  "client_exit_code": 4294967295,
+  "client_exit_code_hex": "0xFFFFFFFF",
+  "client_exit_kind": "natural",
+  "client_exit_observed_utc": "2026-11-11T16:58:20.827736+00:00",
+  "operator_stop": {
+    "utc": "2026-11-11T16:58:33.4317154Z",
+    "reason": "Client windows disappeared after loading original menu resources; preserve natural exit details"
+  },
+  "handler_result": {
+    "scope": "local original auth and world-arrival observation",
+    "started_utc": "2026-11-11T16:57:38.482587+00:00",
+    "bind": "127.0.0.1:9993",
+    "world_bind": "127.0.0.1:9994",
+    "status": "listening",
+    "events": [],
+    "raw_payloads_saved": false
+  },
+  "handler_terminated_at_scope_end": true,
+  "handler_exit_code": 1,
+  "proxy_exit_kind": "natural",
+  "proxy_exit_code": 0,
+  "proxy_exit_code_hex": "0x00000000",
+  "tracked_child_cleanup": [
+    {
+      "pid": 28596,
+      "parent_pid": 17784,
+      "image": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\Binaries\\Win64\\AwesomiumProxy.exe",
+      "active_at_cleanup": true,
+      "terminate_request_accepted": true,
+      "wait_status": 0,
+      "exit_code": 1,
+      "confirmed_stopped": true
+    }
+  ],
+  "finished_utc": "2026-11-11T16:58:34.852535+00:00"
+}

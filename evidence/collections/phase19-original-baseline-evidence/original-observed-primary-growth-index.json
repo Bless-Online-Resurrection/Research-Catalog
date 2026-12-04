@@ -1,0 +1,1557 @@
+{
+  "format_version": 1,
+  "scope": "Observed server-snapshot deltas in original Bless Online Steam footage. All six classes have at least one legible historical or final-window transition. Exact client-binary hashes are not visible in videos.",
+  "field_order": [
+    "Strength",
+    "Agility",
+    "Intelligence",
+    "Wisdom",
+    "Stamina",
+    "Technique",
+    "Balance",
+    "Quickness"
+  ],
+  "field_aliases": {
+    "Vitality": "Stamina",
+    "Frenzy": "Technique",
+    "Stability": "Balance",
+    "Knowledge": "Quickness"
+  },
+  "null_meaning": "Not printed in this historical log or unreadable. In a fully legible final-window log unprinted fields are explicit net zeros under the corroborated client formatter.",
+  "client_semantics_reference": "original-3910747-levelup-stat-chat-contract.json",
+  "local_paladin_mana_evidence": "paladin-maxmp-intelligence-tactic-evidence.json",
+  "final_window_reference": "steam-3910747-public-release-window.json",
+  "rows": [
+    {
+      "class": "Guardian",
+      "from": 1,
+      "to": 2,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        null,
+        null,
+        4,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "guardian-level1-3-april-growth.json",
+      "evidence_sha256": "3067a8816980367e1c3b3048b222e6f0b3cb1810356d42d76b8571be5da1e06a",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Guardian",
+      "from": 2,
+      "to": 3,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        null,
+        1,
+        1,
+        3,
+        null,
+        null,
+        null
+      ],
+      "evidence_file": "guardian-level1-3-april-growth.json",
+      "evidence_sha256": "3067a8816980367e1c3b3048b222e6f0b3cb1810356d42d76b8571be5da1e06a",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Guardian",
+      "from": 3,
+      "to": 5,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        4,
+        2,
+        1,
+        1,
+        6,
+        null,
+        2,
+        null
+      ],
+      "evidence_file": "guardian-level3-5-and9-10-april-growth.json",
+      "evidence_sha256": "2b9d2ed1c2fee74504fc165ece09c2bdc474ed87627307d764b1236aa1c65a98",
+      "race_observed": "Mascu",
+      "aggregation": "Single visible combined log across two levels. Intermediate levels are not resolved."
+    },
+    {
+      "class": "Guardian",
+      "from": 5,
+      "to": 6,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        null,
+        null,
+        3,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "guardian-level5-11-april-growth-followup.json",
+      "evidence_sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Guardian",
+      "from": 6,
+      "to": 7,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        null,
+        1,
+        1,
+        3,
+        null,
+        null,
+        null
+      ],
+      "evidence_file": "guardian-level5-11-april-growth-followup.json",
+      "evidence_sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Guardian",
+      "from": 7,
+      "to": 8,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        null,
+        null,
+        3,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "guardian-level5-11-april-growth-followup.json",
+      "evidence_sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Guardian",
+      "from": 8,
+      "to": 9,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        1,
+        1,
+        3,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "guardian-level5-11-april-growth-followup.json",
+      "evidence_sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Guardian",
+      "from": 9,
+      "to": 10,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        null,
+        null,
+        3,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "guardian-level3-5-and9-10-april-growth.json",
+      "evidence_sha256": "2b9d2ed1c2fee74504fc165ece09c2bdc474ed87627307d764b1236aa1c65a98",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Guardian",
+      "from": 10,
+      "to": 11,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        null,
+        1,
+        1,
+        3,
+        null,
+        null,
+        null
+      ],
+      "evidence_file": "guardian-level5-11-april-growth-followup.json",
+      "evidence_sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Guardian",
+      "from": 12,
+      "to": 13,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        1,
+        1,
+        3,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "guardian-level12-13-april-growth.json",
+      "evidence_sha256": "7f45021ff0cd1634dfa51dd4cd320f6cef84d12b6ea9f899272bc2a3c2154644",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Berserker",
+      "from": 1,
+      "to": 2,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        null,
+        null,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-level1-2-early-access-growth.json",
+      "evidence_sha256": "57ccc902aedfce6a73ae5df0a59bd54f58420dc651662d7d0f4629c9e18f374e",
+      "race_observed": "Pantera"
+    },
+    {
+      "class": "Berserker",
+      "from": 1,
+      "to": 3,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        4,
+        1,
+        1,
+        1,
+        6,
+        3,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-level1-3-oct2018-growth.json",
+      "evidence_sha256": "91732dae5e645ffdbcda96bb4ac74bbca1e1bc68df33ccb445447f1d7ff2288c",
+      "race_observed": null,
+      "aggregation": "One legible combined log across 1 to 3. Same Gear Score 156 and Max HP 1525 to 1675."
+    },
+    {
+      "class": "Berserker",
+      "from": 3,
+      "to": 4,
+      "scope": "historical_steam",
+      "race_observed": "Pantera",
+      "deltas_in_field_order": [
+        2,
+        1,
+        null,
+        null,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-level3-4-early-access-growth.json",
+      "evidence_sha256": "3f4d30330814d3c9e5cf86a18cab60dbbc7fa81db8f5fab84220011707a5fe06"
+    },
+    {
+      "class": "Berserker",
+      "from": 3,
+      "to": 4,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        null,
+        null,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-late2018-early-base-vitality-reconciliation.json",
+      "evidence_sha256": "df41d195b10c7d39d98a6e3ffca9d6cb95994d07c639caafde534ae24491e5dd",
+      "race_observed": null,
+      "aggregation": "The October HUD shows constant GS163 and exact HP +75."
+    },
+    {
+      "class": "Berserker",
+      "from": 4,
+      "to": 5,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-level4-5-may2018-growth.json",
+      "evidence_sha256": "7d4f4f929c1b9f2fde0e66f3d97b7e3947d9ba82d4e718c092bab92a680a6879",
+      "race_observed": "Pantera"
+    },
+    {
+      "class": "Berserker",
+      "from": 4,
+      "to": 5,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-level4-5-april2019-growth-and-level5-panel.json",
+      "evidence_sha256": "b7dd6bc8df4c8e0a7ffa6baa0e5ce74aad0283e1d38b4d1b7ba7dcf32e29453b",
+      "race_observed": "Amistad",
+      "aggregation": "Same Gear Score 163. Confirms the older Pantera observation on an independent Amistad."
+    },
+    {
+      "class": "Berserker",
+      "from": 6,
+      "to": 7,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        null,
+        1,
+        1,
+        3,
+        2,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-level6-7-may2018-growth.json",
+      "evidence_sha256": "ff4607a28db422027504fe2a39205f7f8b42f30ea9f61cb8c1ff1c3e74b9de0a",
+      "race_observed": "Pantera",
+      "aggregation": "Same Gear Score 217, published before 1.0.0.4."
+    },
+    {
+      "class": "Berserker",
+      "from": 9,
+      "to": 10,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        null,
+        null,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-level9-10-may2018-growth.json",
+      "evidence_sha256": "3460f947c138c929aa6dc9084329480caf944b07ca4373881c9d3d80baf3edf3",
+      "race_observed": "Pantera",
+      "aggregation": "Level 10 HUD and log; preceding cinematic obscures prior Gear Score."
+    },
+    {
+      "class": "Berserker",
+      "from": 9,
+      "to": 10,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        1,
+        null,
+        null,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-level9-10-dec2018-himari-growth.json",
+      "evidence_sha256": "34eca404159d0d3117db45928d8f70edf9f390fc33092c057f744b38fcca0c0a",
+      "race_observed": "Mascu",
+      "aggregation": "Direct December control on the same Gear Score 689."
+    },
+    {
+      "class": "Berserker",
+      "from": 14,
+      "to": 15,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        2,
+        null,
+        1,
+        1,
+        2,
+        2,
+        null,
+        null
+      ],
+      "evidence_file": "berserker-level14-15-may2018-growth.json",
+      "evidence_sha256": "7ab610fa5628fc69bae1d5bb732048a353b9b9fd95d92eff0c0f6dd206781f8a",
+      "race_observed": "Pantera"
+    },
+    {
+      "class": "Assassin",
+      "from": 1,
+      "to": 2,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level1-2-aug2018-growth.json",
+      "evidence_sha256": "689578ebc8e6baa68d324a7323499b91a68558abb738b4d76fb7553a30d04fd9",
+      "corroborating_evidence_file": "assassin-level1-2-dec2018-independent-element-gaming.json",
+      "corroborating_evidence_sha256": "49d6c9551fe5fcd508f3726b3eeca1b1c143af5556f3c465bc1e57a34cd353d0"
+    },
+    {
+      "class": "Assassin",
+      "from": 2,
+      "to": 3,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level2-3-aug2018-growth.json",
+      "evidence_sha256": "291ceaf63b2cc7ecda0f6a6a0e37d9656055cd46ccb35a089ffd0fecc946df78"
+    },
+    {
+      "class": "Assassin",
+      "from": 3,
+      "to": 4,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level3-4-aug2018-growth.json",
+      "evidence_sha256": "419c64fce7a32ad0c1eccf26ea6410e238f214141595076e13569b8d86fd1af7"
+    },
+    {
+      "class": "Assassin",
+      "from": 4,
+      "to": 5,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level4-7-aug2018-growth.json",
+      "evidence_sha256": "36afea6f73aa1a3ff2405d7662aab004059966f608328c108e641265144b18f3"
+    },
+    {
+      "class": "Assassin",
+      "from": 5,
+      "to": 6,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level4-7-aug2018-growth.json",
+      "evidence_sha256": "36afea6f73aa1a3ff2405d7662aab004059966f608328c108e641265144b18f3"
+    },
+    {
+      "class": "Assassin",
+      "from": 6,
+      "to": 7,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        1,
+        1,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level6-7-aug2018-growth.json",
+      "evidence_sha256": "fc5f1f643c9cd12a8e77487c2f6bf20202ecf20c1dfd87161b5920aba5da1130",
+      "corroborating_evidence_file": "assassin-level4-7-aug2018-growth.json",
+      "corroborating_evidence_sha256": "36afea6f73aa1a3ff2405d7662aab004059966f608328c108e641265144b18f3"
+    },
+    {
+      "class": "Assassin",
+      "from": 7,
+      "to": 8,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level7-8-augsep2018-growth.json",
+      "evidence_sha256": "a7e60ee85bad2d5ec592a3e0d9977cb0b92b6efe05e7bd82841454b0c92f7310"
+    },
+    {
+      "class": "Assassin",
+      "from": 8,
+      "to": 9,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level8-9-augsep2018-growth.json",
+      "evidence_sha256": "2ac7ea2239e47eb196382f50ab2392153a1b2318ba62ac2e02478da6b31fa656",
+      "corroborating_evidence_file": "assassin-level8-9-aug2018-independent-norugg.json",
+      "corroborating_evidence_sha256": "1dc5f4cbc5b34c6b3ca5f4c5b9a74115504ed2272fa8692bb549f74eed9fc968"
+    },
+    {
+      "class": "Assassin",
+      "from": 9,
+      "to": 10,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level9-10-augsep2018-growth.json",
+      "evidence_sha256": "b5b28316f1024a65f7abd075cee076b53cc80894bb3b9c51dfaacb8ca3a1525b"
+    },
+    {
+      "class": "Assassin",
+      "from": 10,
+      "to": 11,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        null,
+        null,
+        null,
+        1,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level10-11-augsep2018-growth.json",
+      "evidence_sha256": "61e67748bce690c4db3ab7c701838078e56660c99078a0109534021ecfd716c5",
+      "coverage": "Only the suffix of the log is readable. The first line is hidden."
+    },
+    {
+      "class": "Assassin",
+      "from": 11,
+      "to": 12,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "assassin-level11-12-sep2018-growth-equipment.json",
+      "evidence_sha256": "3a8d27b1c0b2a07490cae3e543dcfd9e25173396a0ce6b52b9574b66d3e0a768"
+    },
+    {
+      "class": "Ranger",
+      "from": 1,
+      "to": 2,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level1-3-april-growth.json",
+      "evidence_sha256": "e07800a77ac3b66c25f9d35789b0ada44fad849a677d5d2c3f7501060d0a76c7",
+      "race_observed": "Pantera"
+    },
+    {
+      "class": "Ranger",
+      "from": 2,
+      "to": 3,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        null,
+        2,
+        1,
+        1,
+        2,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level1-3-april-growth.json",
+      "evidence_sha256": "e07800a77ac3b66c25f9d35789b0ada44fad849a677d5d2c3f7501060d0a76c7",
+      "race_observed": "Pantera"
+    },
+    {
+      "class": "Ranger",
+      "from": 3,
+      "to": 4,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        3,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level3-4-april-growth.json",
+      "evidence_sha256": "60ea472ea085895b2e7b98da43ad7c9ad39d29d440ffe11685ce9b332a1b70c6",
+      "race_observed": "Pantera"
+    },
+    {
+      "class": "Ranger",
+      "from": 4,
+      "to": 5,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level4-5-april-growth.json",
+      "evidence_sha256": "1814ec24bb9521bfe0f4ca530f6f21e81c4eeec761fbb7597f471172b0fc2cf6",
+      "race_observed": "Pantera"
+    },
+    {
+      "class": "Ranger",
+      "from": 5,
+      "to": 6,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level5-6-june2018-growth.json",
+      "evidence_sha256": "1a2bc8c750a0d36f9582975b2d227ec8db3ff719390a6e4dd00d1d7eaebee378"
+    },
+    {
+      "class": "Ranger",
+      "from": 6,
+      "to": 7,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        null,
+        2,
+        1,
+        1,
+        3,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level6-7-june2018-growth.json",
+      "evidence_sha256": "0e6da2081c51d802ed28c7fd375e9af3e23f980cb5bcc93ea950910b36cbde64"
+    },
+    {
+      "class": "Ranger",
+      "from": 7,
+      "to": 8,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level7-12-june2018-growth-timeline.json",
+      "evidence_sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66",
+      "race_observed": null,
+      "aggregation": "Same Gear Score 1023 before and after."
+    },
+    {
+      "class": "Ranger",
+      "from": 8,
+      "to": 9,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level7-12-june2018-growth-timeline.json",
+      "evidence_sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66",
+      "race_observed": null,
+      "aggregation": "Same Gear Score 1023 before and after."
+    },
+    {
+      "class": "Ranger",
+      "from": 9,
+      "to": 10,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level7-12-june2018-growth-timeline.json",
+      "evidence_sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66",
+      "race_observed": null,
+      "aggregation": "Same Gear Score 1023 before and after."
+    },
+    {
+      "class": "Ranger",
+      "from": 10,
+      "to": 11,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        null,
+        2,
+        1,
+        1,
+        3,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level7-12-june2018-growth-timeline.json",
+      "evidence_sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66",
+      "race_observed": null,
+      "aggregation": "Same Gear Score 1023 before and after."
+    },
+    {
+      "class": "Ranger",
+      "from": 9,
+      "to": 10,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        2,
+        null,
+        null,
+        2,
+        null,
+        1,
+        null
+      ],
+      "evidence_file": "ranger-level7-12-june2018-growth-timeline.json",
+      "evidence_sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66",
+      "race_observed": "Mascu",
+      "aggregation": "Independent Mascu control at Gear Score 1023."
+    },
+    {
+      "class": "Mage",
+      "from": 1,
+      "to": 2,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        null,
+        1,
+        2,
+        2,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "mage-level1-3-april-steam-growth.json",
+      "evidence_sha256": "616a18ee54ef06d7818123fe094883b3a07a1e16606f951a6498867588046a13",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Mage",
+      "from": 2,
+      "to": 3,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        null,
+        2,
+        1,
+        2,
+        2,
+        null,
+        null
+      ],
+      "evidence_file": "mage-level1-3-april-steam-growth.json",
+      "evidence_sha256": "616a18ee54ef06d7818123fe094883b3a07a1e16606f951a6498867588046a13",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Mage",
+      "from": 1,
+      "to": 3,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        1,
+        1,
+        4,
+        3,
+        5,
+        3,
+        null,
+        null
+      ],
+      "evidence_file": "mage-level1-3-dec2018-growth.json",
+      "evidence_sha256": "677530ac0faf2b780d002df7d7e0f751ece602671e0bc7243710a75ee7db98b3"
+    },
+    {
+      "class": "Mage",
+      "from": 3,
+      "to": 4,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        null,
+        1,
+        2,
+        1,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "mage-level4-dec2018-growth.json",
+      "evidence_sha256": "79aaaff43781d98827f31214274f5baace327b664a9c3bf1c486e6fb41e233a7"
+    },
+    {
+      "class": "Mage",
+      "from": 5,
+      "to": 6,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        null,
+        1,
+        2,
+        2,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "mage-level3-6-april-steam-growth-followup.json",
+      "evidence_sha256": "eaef9ac741f01e8a3ebc789c24299543544608db3e40169e46c07d2c9ab14123",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Mage",
+      "from": 6,
+      "to": 7,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "evidence_file": "mage-level7-final-steam-growth.json",
+      "evidence_sha256": "3cbca40bc1d81981ae4a25195d6f9f0527b0147bd575a190fa7614e0e4f6fdfe"
+    },
+    {
+      "class": "Mage",
+      "from": 7,
+      "to": 8,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        1,
+        0,
+        0
+      ],
+      "evidence_file": "mage-level8-final-steam-growth.json",
+      "evidence_sha256": "cd4ea0098221460841764e9a584f9f7ac1ac93803361d43de5d2a6d505ff5b0c",
+      "race_observed": "Aqua Elf per equipped robe restriction"
+    },
+    {
+      "class": "Mage",
+      "from": 11,
+      "to": 12,
+      "scope": "historical_steam",
+      "deltas_in_field_order": [
+        null,
+        1,
+        2,
+        1,
+        3,
+        1,
+        null,
+        null
+      ],
+      "evidence_file": "mage-level11-12-may2018-zueljin-growth.json",
+      "evidence_sha256": "77b7d4f7f41d828d2a868ab0530b9ff65e50f8bf07ab3c005ebac78f68a24cac",
+      "race_observed": "Amistad"
+    },
+    {
+      "class": "Mage",
+      "from": 11,
+      "to": 12,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        1,
+        0,
+        0
+      ],
+      "evidence_file": "mage-level11-12-final-steam-kukusik-growth.json",
+      "evidence_sha256": "3257587256f6d731ee23b02f3551a0be623f8d64c0d02778483d28c22daf1174",
+      "race_observed": null,
+      "aggregation": "Retained level-12 log at Gear Score 1301 before the documented Abilities purchases. The prior gear score is unavailable."
+    },
+    {
+      "class": "Mage",
+      "from": 12,
+      "to": 13,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        null,
+        null,
+        null,
+        1,
+        3,
+        2,
+        0,
+        0
+      ],
+      "evidence_file": "mage-level12-13-final-steam-log-detail.json",
+      "evidence_sha256": "c4ee2a79e88509e642106af54a4d0805e87fd6b861f0582a6297a828c0955198",
+      "fields_confirmed_nonzero_magnitude_unclear": [
+        "Strength",
+        "Agility",
+        "Intelligence"
+      ]
+    },
+    {
+      "class": "Mage",
+      "from": 1,
+      "to": 2,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        0,
+        1,
+        2,
+        2,
+        3,
+        1,
+        0,
+        0
+      ],
+      "evidence_file": "mage-level1-5-september2019-jony-resources-and-growth.json",
+      "evidence_sha256": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950",
+      "race_observed": "Aqua Elf",
+      "gear_score": 156,
+      "video_second_approx": 2465
+    },
+    {
+      "class": "Mage",
+      "from": 2,
+      "to": 3,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "evidence_file": "mage-level1-5-september2019-jony-resources-and-growth.json",
+      "evidence_sha256": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950",
+      "race_observed": "Aqua Elf",
+      "gear_score": 156,
+      "video_second_approx": 2777
+    },
+    {
+      "class": "Mage",
+      "from": 4,
+      "to": 5,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "evidence_file": "mage-level1-5-september2019-jony-resources-and-growth.json",
+      "evidence_sha256": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950",
+      "race_observed": "Aqua Elf",
+      "gear_score": 161,
+      "video_second_approx": 2921.5
+    },
+    {
+      "class": "Paladin",
+      "from": 1,
+      "to": 2,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        0,
+        2,
+        4,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-level1-2-august-growth.json",
+      "evidence_sha256": "fdc0ac3435072346e08d461871598831789510540d6f3652e6d428688d2b0218",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 2,
+      "to": 3,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "evidence_file": "paladin-level2-3-august-growth.json",
+      "evidence_sha256": "f42513bcb894ce93747fe04cc91b05396d110bf50171418592bbe51ba272fc3f",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 3,
+      "to": 4,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-amistad-level3-5-july-growth.json",
+      "evidence_sha256": "4b5db125d44dce1c579444764d4f9768f66552639710cd2379e9580dbfe027f3",
+      "race_observed": "Amistad"
+    },
+    {
+      "class": "Paladin",
+      "from": 4,
+      "to": 5,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "evidence_file": "paladin-amistad-level3-5-july-growth.json",
+      "evidence_sha256": "4b5db125d44dce1c579444764d4f9768f66552639710cd2379e9580dbfe027f3",
+      "race_observed": "Amistad"
+    },
+    {
+      "class": "Paladin",
+      "from": 5,
+      "to": 6,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-level5-6-august-growth.json",
+      "evidence_sha256": "e3a3cd8d09f8240fc4a951a40250eeecd0e4657e8a6efca91bfedf235a8a3271",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 5,
+      "to": 6,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-amistad-level5-6-july-growth.json",
+      "evidence_sha256": "2f19b7802eb28a726be1b12778406463a9f8c9687cb5e131a08e5a98059fc6ea",
+      "race_observed": "Amistad"
+    },
+    {
+      "class": "Paladin",
+      "from": 6,
+      "to": 7,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "evidence_file": "paladin-level6-9-august-growth.json",
+      "evidence_sha256": "6fcb02eaa3a7b5e9b97ca109cbc4622359f0b639e999f4bcc197bcd2b70d5cf9",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 7,
+      "to": 8,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-level6-9-august-growth.json",
+      "evidence_sha256": "6fcb02eaa3a7b5e9b97ca109cbc4622359f0b639e999f4bcc197bcd2b70d5cf9",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 8,
+      "to": 9,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "evidence_file": "paladin-level6-9-august-growth.json",
+      "evidence_sha256": "6fcb02eaa3a7b5e9b97ca109cbc4622359f0b639e999f4bcc197bcd2b70d5cf9",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 9,
+      "to": 10,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        2,
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-level9-10-august-growth.json",
+      "evidence_sha256": "8cb86cb9c13727f0c4636396f23cec979b3b3b6b5715291aa3796f0600607704",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 10,
+      "to": 11,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "evidence_file": "paladin-level10-11-august-growth.json",
+      "evidence_sha256": "643ab3d8a2abe393a99a032fe3221fc691b4a81f06ddddeee057236b2f1d1e51",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 11,
+      "to": 12,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-level11-12-august-growth.json",
+      "evidence_sha256": "b7e137da9bc3e2000f1811dc895f3cfc6458a6114c1ec7b88f72911b5854020d",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 12,
+      "to": 13,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        2,
+        1,
+        2,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "evidence_file": "paladin-level13-final-armor-wisdom-mana-control.json",
+      "evidence_sha256": "69635be372f3f6f9a5eb1fc28d04e32a401895b34f0a226f2ae4c7824f0e8ec2",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 13,
+      "to": 14,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-level13-final-armor-wisdom-mana-control.json",
+      "evidence_sha256": "69635be372f3f6f9a5eb1fc28d04e32a401895b34f0a226f2ae4c7824f0e8ec2",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 14,
+      "to": 15,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "evidence_file": "paladin-level13-final-armor-wisdom-mana-control.json",
+      "evidence_sha256": "69635be372f3f6f9a5eb1fc28d04e32a401895b34f0a226f2ae4c7824f0e8ec2",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 15,
+      "to": 16,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        2,
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-final-conditional-intrinsic-level1-12.json",
+      "evidence_sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 17,
+      "to": 18,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        2,
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-final-conditional-intrinsic-level1-12.json",
+      "evidence_sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 18,
+      "to": 19,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "evidence_file": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+      "evidence_sha256": "3c719929856dfc2cb07c126242d83d2d6ca657f79e3b1e9f7beda2fe3658b1ae",
+      "race_observed": "Mascu"
+    },
+    {
+      "class": "Paladin",
+      "from": 19,
+      "to": 20,
+      "scope": "final_steam_public_build_window",
+      "deltas_in_field_order": [
+        1,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "evidence_file": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+      "evidence_sha256": "3c719929856dfc2cb07c126242d83d2d6ca657f79e3b1e9f7beda2fe3658b1ae",
+      "race_observed": "Mascu"
+    }
+  ],
+  "remaining": "Absolute intrinsic starting rows and native level rules are unresolved. A comparable Gear Score and a level event strengthen the observations; those facts do not isolate all equipment or effect contributions. Rows from before the public final-client window cannot certify 3910747.",
+  "paladin_final_window_target_cumulative_observations": {
+    "from_level": 1,
+    "non_absolute": true,
+    "races_used": {
+      "3_to_4": "Amistad",
+      "4_to_5": "Amistad",
+      "other_rows": "Mascu"
+    },
+    "same_transition_cross_race_control": "paladin-amistad-level5-6-july-growth.json",
+    "target_levels": {
+      "5": [
+        4,
+        2,
+        2,
+        8,
+        13,
+        0,
+        0,
+        6
+      ],
+      "10": [
+        10,
+        4,
+        5,
+        18,
+        28,
+        0,
+        0,
+        13
+      ],
+      "12": [
+        12,
+        5,
+        6,
+        22,
+        34,
+        0,
+        0,
+        16
+      ]
+    },
+    "limits": "These sums join successive observed deltas across two characters. They are not absolute naked values or a directly observed trajectory of one character."
+  },
+  "historical_cumulative_printed_deltas": {
+    "interpretation": "Only printed values are summed. null means no usable printed value. These are historical level deltas with no absolute starting values.",
+    "Guardian": {
+      "race_observed": "Mascu",
+      "base_level": 1,
+      "levels": {
+        "5": [
+          8,
+          3,
+          2,
+          2,
+          13,
+          null,
+          3,
+          null
+        ],
+        "10": [
+          18,
+          7,
+          4,
+          4,
+          28,
+          null,
+          7,
+          null
+        ]
+      },
+      "missing_level_12": "Faction chat hides 11 to 12 in the same recording."
+    },
+    "Assassin": {
+      "base_level": 1,
+      "levels": {
+        "5": [
+          4,
+          8,
+          2,
+          2,
+          9,
+          4,
+          null,
+          null
+        ],
+        "10": [
+          9,
+          18,
+          4,
+          4,
+          20,
+          9,
+          null,
+          null
+        ],
+        "12": [
+          10,
+          20,
+          4,
+          5,
+          25,
+          11,
+          null,
+          null
+        ]
+      },
+      "partial_level_12_totals": "Only the suffix of 10 to 11 was visible. Strength, Agility and Intelligence sums omit the unreadable first line."
+    }
+  },
+  "paladin_conditional_intrinsic_model_reference": "paladin-final-conditional-intrinsic-level1-12.json"
+}

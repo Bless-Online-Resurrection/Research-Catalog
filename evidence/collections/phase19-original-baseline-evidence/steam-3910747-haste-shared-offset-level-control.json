@@ -1,0 +1,79 @@
+{
+  "issues": [
+    975,
+    1013
+  ],
+  "field": {
+    "name": "Acceleration",
+    "rating_wire_id": 38,
+    "derived_wire_id": 53
+  },
+  "release_scope": "Original English Steam Early Access. Aspen before armor-weight introduction. ABLove afterward. The final Steam 3910747 conversion is unverified.",
+  "observations": [
+    {
+      "character": "Aspen",
+      "class": "Guardian",
+      "level": 17,
+      "rating": 33,
+      "displayed_percent": 1.69,
+      "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2310s"
+    },
+    {
+      "character": "ABLove",
+      "class": "Berserker",
+      "level": 45,
+      "rating": 125,
+      "displayed_percent": 4.38,
+      "url": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=100s"
+    },
+    {
+      "character": "ABLove",
+      "class": "Berserker",
+      "level": 45,
+      "rating": 128,
+      "displayed_percent": 4.44,
+      "url": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=168s"
+    }
+  ],
+  "source_records": {
+    "steam-3910747-aspen-seven-direct-combat-tooltips.json": "0db63e78fa1aa9a52e0c2d3bbf5c185977d91a32fca9075ad6c13c3b83acaf2a",
+    "steam-defensive-rating-reconstruction.json": "4864dc0927a1262e69790ce802e84de76167dc53d051616dbbd3a0f12c27a609"
+  },
+  "assumptions": [
+    "Visible integer ratings are the inputs, with nearest rounding of percentages to two decimal places.",
+    "Displayed percentage = 100*R/(R+K(level)) + D, with positive K and a nonnegative additive amount D at each character's compared states.",
+    "Both Berserker snapshots have the same D. The checked removed items and set thresholds have no direct Haste modifier. Other active effects were not fully identified."
+  ],
+  "delta_125_to_128_percent_points": {
+    "expression": "300*K/((125+K)*(128+K))",
+    "allowed_nearest_rounding_interval": [
+      0.05,
+      0.07
+    ],
+    "conservative_k_ranges": [
+      [
+        2.785411260812907,
+        3.971462240472192
+      ],
+      [
+        4028.742823473813,
+        5744.214588739187
+      ]
+    ],
+    "small_range_excluded": "The 125 base alone exceeds 96%, so D would be negative."
+  },
+  "conservative_offset45_percent_points": [
+    1.3656658810556457,
+    2.2552431456531177
+  ],
+  "shared_D_implies_k17_at_least": 9987.219012162483,
+  "shared_D_and_nondecreasing_K_compatible": false,
+  "if_nondecreasing_K_minimum_extra_D45_over_D17_percent_points": 0.48312500104928136,
+  "extra_bound_reason": "If K17 <= K45, D45-D17 >= 4.375-1.695 - (base_percent(125,K45)-base_percent(33,K45)). The subtracted difference decreases over the allowed K45 interval, whose lower endpoint gives the conservative bound.",
+  "local_k_100_plus_65L_predicted_percent_in_observation_order": [
+    2.665589660743134,
+    3.9682539682539684,
+    4.059625753250872
+  ],
+  "limitations": "This rules out the specified common model under the stated assumptions. It cannot distinguish class, changing revision, flat modifiers, weight effects, or a different conversion family. It does not establish a native equation at either level."
+}

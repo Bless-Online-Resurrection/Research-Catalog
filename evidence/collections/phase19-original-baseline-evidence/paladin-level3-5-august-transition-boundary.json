@@ -1,0 +1,68 @@
+{
+  "source": {
+    "uploader": "Lyneaor",
+    "episode_1": {
+      "url": "https://www.youtube.com/watch?v=7z331gr5vno&t=1753s",
+      "upload_date": "2019-08-26"
+    },
+    "episode_2": {
+      "url": "https://www.youtube.com/watch?v=lXdahIvVIHY&t=11s",
+      "upload_date": "2019-08-27"
+    },
+    "public_client_release_window": "steam-3910747-public-release-window.json"
+  },
+  "character": {
+    "class": "Paladin",
+    "race": "Mascu"
+  },
+  "observations": [
+    {
+      "episode": 1,
+      "video_seconds_approx": 1753,
+      "level": 3,
+      "gear_score": 155,
+      "location": "Airship Wharf 3rd Floor",
+      "image": "paladin-level3-august-gs155-before-vivik.png"
+    },
+    {
+      "episode": 1,
+      "video_seconds_approx": 1769,
+      "quest": "Forbidden Experiments",
+      "quest_npc": "Vivik",
+      "quest_reward_exp_displayed": 4390,
+      "image": "paladin-august-vivik-forbidden-experiments-reward.png"
+    },
+    {
+      "episode": 2,
+      "video_seconds_approx": 11.375,
+      "banner": "You are now Level 5.",
+      "quest_banner": "Forbidden Experiments",
+      "foreground_ui": "world map",
+      "image": "paladin-level5-august-forbidden-experiments-banner.png"
+    },
+    {
+      "episode": 2,
+      "video_seconds_approx": 29.625,
+      "level": 5,
+      "gear_score": 155,
+      "location": "Plaza",
+      "image": "paladin-level5-august-gs155-first-hud.png"
+    }
+  ],
+  "level_up_log": {
+    "3_to_4": null,
+    "4_to_5": null
+  },
+  "limits": [
+    "The readable endpoint HUDs both show Gear Score 155. Exact equipment continuity and exact XP thresholds are not shown.",
+    "The second episode opens with a creator intro followed by the world map, with the Level 5 banner already in progress. The world map and flight loading hide the chat. When the HUD first returns around 29.625 s, later quest, skill and zone messages already occupy the visible log.",
+    "No readable isolated Level 4 stat vector or Level 5 stat vector was recovered. The XP reward and timing suggest the quest may cover both levels, but do not establish its award sequence or event count.",
+    "Additional requests for the last 12 seconds of episode 1 returned HTTP 403. The exact frames after 1770 s could not be inspected."
+  ],
+  "image_sha256": {
+    "paladin-level3-august-gs155-before-vivik.png": "8462c915501cd25ede3989798564073bd66249e05cd44ca274c3741066f81311",
+    "paladin-august-vivik-forbidden-experiments-reward.png": "5319113042577d2d369352cca4250c0c2b51e5d1e5ec7ef518b91af9ddd7e25b",
+    "paladin-level5-august-forbidden-experiments-banner.png": "b23dc9290b8acf473dd8b56529a7c32331845bfa00b76c99d9d86b422242f63e",
+    "paladin-level5-august-gs155-first-hud.png": "47a5cacd880a76e658e0f88dc775ff772afcdaaf1d87a7199bb8b21a35414798"
+  }
+}

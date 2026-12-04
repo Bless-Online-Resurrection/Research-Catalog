@@ -1,0 +1,15 @@
+# Heavy Arrow402170: независимое affected-source ревью
+
+SOURCE CLEAR / VISUAL ACTIVATION HOLD. HEAD5b51814665ea291f2d3357efe652da884eb72a88; BASE/parent72ed1e9aa821b89e2cecf0d1f12ae08f6522963d; TREE6ff032a18c7d7086bdb9d910525aa100fc167a82. Чистая рабочая копия. Три файла32+/1−. P1/P2 в рассмотренной дельте не обнаружены.
+
+Полностью прочитан diff/doc/source handoff Ranger; непосредственные authored_control/is_reviewed_push/reviewed_control, control_motion loader, CombatControl.apply_push, Campaign target control owner, NPCActor prototype wiring и Arena prepare/HP/receipt/target control ветки. Прежний общий motion owner целиком повторно не проверялся.
+
+Независимо прочитан точный raw источник, без исполнения native кода: PCSkill_PCSkillInfo.blinfo915248bytes, SHA25606f4df45cc3510ecbbca508364df1c3f2ddd13ad5ce8c564a03c857b7ec84004. По данным offsets header224891 действительноCID402170/FStringLength56; FString224899=Stance_B_StanceSkill_02_QTESkill_06_HeavyArrow_Activate сNUL. RCarray225150=count1/type2/duration0/distance100/velocity200. Это адресное чтение предоставленного record, не новый полный native-format audit. PCSkillInfo.xml402170 содержит единственныйpush(0,5,10); exact ENG description этой HeavyArrow variant указывает5m. Другие одноимённые HeavyArrow не включены.
+
+Registry теперь допускает exact402170 tuple(0,5,10); прежний generic(0,3,10) и другие CID не меняются. Motion JSON даёт exact402170 profile100/200 и provenance. Loader преобразует CID в int, существующий apply_push вычисляет100/200=0.5s, направление от caster, safe destination, прежние Push curve/payload/anchor/relocate. Новой физики/teleport/caster motion нет.
+
+Campaign получает profile через session.controls; shared NPCActor копирует те же push profiles, target_control_owner выбирает соответствующий owner. Прежние alive/missed target/position-control resistance/AllRC guards и исключение training_dummy сохраняются. Damage immunity не приравнивалась заново к position-control immunity. Arena принимает единственный reviewed PUSH, готовит control с prepare_only=True и validate_prepared перед принятием HP; использует прежний receipt/lifecycle без новых callbacks/writers.
+
+Точное5m согласуется с существующим20-unit масштабом. Flat-ground/terrain collision approximation и существующая curve остаются реконструкцией; исходные100/200 не доказывают полную native timing/terrain реализацию или отсутствие runtime регрессий. Исходники не заменяют игровую приёмку.
+
+Новая активируемая видимая реакция HeavyArrow требует отдельного точного авторского визуального согласования; в этом пакете оно не представлено. Поэтому SOURCE CLEAR не разрешает активацию, merge или установку. Общие файлы принадлежат General, классовой owner предоставил source input; роли сохранены. Никаких тестов, imports/compile приложения, CU, native execution/probes, игры, SQL/БД, сервера, merge/install не выполнялось.

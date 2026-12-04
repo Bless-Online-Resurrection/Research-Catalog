@@ -1,0 +1,543 @@
+{
+  "issues": [
+    87,
+    947,
+    975,
+    1013
+  ],
+  "steam_build": 3910747,
+  "sources": {
+    "PCSkillInfo.xml": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    "PCSkillInfo.ENG": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    "PCParam.ENG": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+    },
+    "installed-01a14466-paladin-protection-verdict-spellarmor-control.json": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/installed-01a14466-paladin-protection-verdict-spellarmor-control.json",
+      "sha256": "4ad987d6192fc69fc93c046691b065001434a6c3ae4ae8761d9950eeff5a2a5e"
+    }
+  },
+  "hit_panel": {
+    "shared_rating": 29,
+    "physical_chance": 39,
+    "magic_chance": 40,
+    "paladin_localization_line": 188
+  },
+  "proposed_channel_selector_scope": "Use authored damage_type as 39/40 discriminator for a reconstruction. Weapon/Fighting Power versus Weapon Power/Ability Power coefficients, AP or FP on an item, and short range are independent of this choice. No original server consumer or formula found by this asset analysis.",
+  "early_stance_routes": [
+    {
+      "stance_cid": 700010,
+      "stance_line": 23576,
+      "name": "Protection Tactic",
+      "skills": [
+        {
+          "key": "root",
+          "stance_skill_cid": 721001,
+          "stance_skill_line": 24457,
+          "class": "paladin",
+          "skill_cid": 751150,
+          "skill_code": "paladin_stance_02_startskill01_realdata",
+          "english_name": "Strike",
+          "english_line": 1136,
+          "skill_source_line": 8022,
+          "mechanics_line": 8023,
+          "authored_damage_type": "physical",
+          "distance_type": "short",
+          "max_m": 4.0,
+          "coefficients": {
+            "N_sw": 0.2,
+            "N_sws": 0.0,
+            "N_sa": 0.16,
+            "N_sps": 0.0,
+            "N_lv": 0.41
+          },
+          "power_inputs": "physical",
+          "selector_for_matching_accuracy_kind_reconstruction": 39
+        },
+        {
+          "key": "R",
+          "stance_skill_cid": 721101,
+          "stance_skill_line": 24461,
+          "class": "paladin",
+          "skill_cid": 751160,
+          "skill_code": "paladin_stance_02_startskill01_qte01_realdata",
+          "english_name": "Rapid Strike",
+          "english_line": 1137,
+          "skill_source_line": 8026,
+          "mechanics_line": 8027,
+          "authored_damage_type": "physical",
+          "distance_type": "short",
+          "max_m": 4.0,
+          "coefficients": {
+            "N_sw": 0.24,
+            "N_sws": 0.0,
+            "N_sa": 0.17,
+            "N_sps": 0.0,
+            "N_lv": 0.41
+          },
+          "power_inputs": "physical",
+          "selector_for_matching_accuracy_kind_reconstruction": 39
+        },
+        {
+          "key": "T",
+          "stance_skill_cid": 721102,
+          "stance_skill_line": 24464,
+          "class": "paladin",
+          "skill_cid": 751170,
+          "skill_code": "paladin_stance_02_startskill01_qte02_realdata",
+          "english_name": "Verdict",
+          "english_line": 1138,
+          "skill_source_line": 8030,
+          "mechanics_line": 8031,
+          "authored_damage_type": "magical",
+          "distance_type": "short",
+          "max_m": 4.0,
+          "coefficients": {
+            "N_sw": 0.73,
+            "N_sws": 0.0,
+            "N_sa": 0.44,
+            "N_sps": 0.0,
+            "N_lv": 0.99
+          },
+          "power_inputs": "physical",
+          "selector_for_matching_accuracy_kind_reconstruction": 40
+        }
+      ]
+    },
+    {
+      "stance_cid": 700020,
+      "stance_line": 23577,
+      "name": "Interruption Tactic",
+      "skills": [
+        {
+          "key": "root",
+          "stance_skill_cid": 711001,
+          "stance_skill_line": 24425,
+          "class": "paladin",
+          "skill_cid": 751010,
+          "skill_code": "paladin_stance_01_startskill01_realdata",
+          "english_name": "Verdict",
+          "english_line": 1122,
+          "skill_source_line": 7932,
+          "mechanics_line": 7933,
+          "authored_damage_type": "magical",
+          "distance_type": "short",
+          "max_m": 4.0,
+          "coefficients": {
+            "N_sw": 0.73,
+            "N_sws": 0.0,
+            "N_sa": 0.44,
+            "N_sps": 0.0,
+            "N_lv": 0.99
+          },
+          "power_inputs": "physical",
+          "selector_for_matching_accuracy_kind_reconstruction": 40
+        },
+        {
+          "key": "R",
+          "stance_skill_cid": 711101,
+          "stance_skill_line": 24429,
+          "class": "paladin",
+          "skill_cid": 751020,
+          "skill_code": "paladin_stance_01_startskill01_qte01_realdata",
+          "english_name": "Judgment",
+          "english_line": 1123,
+          "skill_source_line": 7940,
+          "mechanics_line": 7941,
+          "authored_damage_type": "magical",
+          "distance_type": "long",
+          "max_m": 25.0,
+          "coefficients": {
+            "N_sw": 0.0,
+            "N_sws": 0.9,
+            "N_sa": 0.0,
+            "N_sps": 0.49,
+            "N_lv": 0.0
+          },
+          "power_inputs": "magical",
+          "selector_for_matching_accuracy_kind_reconstruction": 40
+        },
+        {
+          "key": "T",
+          "stance_skill_cid": 711102,
+          "stance_skill_line": 24432,
+          "class": "paladin",
+          "skill_cid": 751030,
+          "skill_code": "paladin_stance_01_startskill01_qte02_realdata",
+          "english_name": "Conviction",
+          "english_line": 1124,
+          "skill_source_line": 7947,
+          "mechanics_line": 7948,
+          "authored_damage_type": "physical",
+          "distance_type": "short",
+          "max_m": 11.0,
+          "coefficients": {
+            "N_sw": 0.99,
+            "N_sws": 0.0,
+            "N_sa": 0.59,
+            "N_sps": 0.0,
+            "N_lv": 1.3
+          },
+          "power_inputs": "physical",
+          "selector_for_matching_accuracy_kind_reconstruction": 39
+        }
+      ]
+    }
+  ],
+  "protection_existing_control": {
+    "root": 751150,
+    "t_qte": 751170,
+    "qte_unlock_pc": 6,
+    "both_range_m": 4,
+    "source_reference": "installed-01a14466-paladin-protection-verdict-spellarmor-control.json",
+    "scope": "Unlock PC6 from the documented project control, not implied by the skill rows' pc_level=1."
+  },
+  "coverage": {
+    "filter": "Six named classes. Direct authored skillInfo rows with exact relationship=hostile and at least one nonzero WD/FP/WP/AP scaling coefficient. Rows may include archived and temporary skills. Relation=all, support, zero-power and LV-only rows are intentionally outside this count.",
+    "rows": [
+      {
+        "class": "assassin",
+        "damage_type": "physical",
+        "power_inputs": "physical",
+        "count": 132
+      },
+      {
+        "class": "berserker",
+        "damage_type": "physical",
+        "power_inputs": "physical",
+        "count": 31
+      },
+      {
+        "class": "guardian",
+        "damage_type": "physical",
+        "power_inputs": "physical",
+        "count": 147
+      },
+      {
+        "class": "mage",
+        "damage_type": "magical",
+        "power_inputs": "both",
+        "count": 3
+      },
+      {
+        "class": "mage",
+        "damage_type": "magical",
+        "power_inputs": "magical",
+        "count": 150
+      },
+      {
+        "class": "mage",
+        "damage_type": "magical",
+        "power_inputs": "physical",
+        "count": 5
+      },
+      {
+        "class": "paladin",
+        "damage_type": "magical",
+        "power_inputs": "magical",
+        "count": 8
+      },
+      {
+        "class": "paladin",
+        "damage_type": "magical",
+        "power_inputs": "physical",
+        "count": 5
+      },
+      {
+        "class": "paladin",
+        "damage_type": "physical",
+        "power_inputs": "physical",
+        "count": 24
+      },
+      {
+        "class": "ranger",
+        "damage_type": "physical",
+        "power_inputs": "physical",
+        "count": 204
+      }
+    ],
+    "magic_using_physical_coefficients": [
+      {
+        "class": "mage",
+        "skill_cid": 15011,
+        "skill_code": "SpearOfThunder",
+        "english_name": "Thunderbolt Spear",
+        "english_line": 96,
+        "skill_source_line": 433,
+        "mechanics_line": 437,
+        "authored_damage_type": "magical",
+        "distance_type": "long",
+        "max_m": 36.0,
+        "coefficients": {
+          "N_sw": 0.0,
+          "N_sws": 0.0,
+          "N_sa": 1.0,
+          "N_sps": 0.3,
+          "N_lv": 0.3
+        },
+        "power_inputs": "both",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "mage",
+        "skill_cid": 15051,
+        "skill_code": "ColdExplosion",
+        "english_name": "Frost Explosion",
+        "english_line": 97,
+        "skill_source_line": 443,
+        "mechanics_line": 447,
+        "authored_damage_type": "magical",
+        "distance_type": "long",
+        "max_m": 36.0,
+        "coefficients": {
+          "N_sw": 0.0,
+          "N_sws": 0.0,
+          "N_sa": 1.0,
+          "N_sps": 0.2,
+          "N_lv": 0.2
+        },
+        "power_inputs": "both",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "mage",
+        "skill_cid": 15101,
+        "skill_code": "BurningEarth",
+        "english_name": "Scorched Earth",
+        "english_line": 99,
+        "skill_source_line": 457,
+        "mechanics_line": 461,
+        "authored_damage_type": "magical",
+        "distance_type": "long",
+        "max_m": 36.0,
+        "coefficients": {
+          "N_sw": 0.0,
+          "N_sws": 0.0,
+          "N_sa": 1.0,
+          "N_sps": 0.2,
+          "N_lv": 0.2
+        },
+        "power_inputs": "both",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "mage",
+        "skill_cid": 15401,
+        "skill_code": "NormalAtk_Ma_A",
+        "english_name": "[Temporary] General Attack 1",
+        "english_line": 115,
+        "skill_source_line": 526,
+        "mechanics_line": 527,
+        "authored_damage_type": "magical",
+        "distance_type": "long",
+        "max_m": 23.0,
+        "coefficients": {
+          "N_sw": 0.7,
+          "N_sws": 0.0,
+          "N_sa": 0.16,
+          "N_sps": 0.0,
+          "N_lv": 0.0
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "mage",
+        "skill_cid": 15411,
+        "skill_code": "NormalAtk_Ma_B",
+        "english_name": "[Temporary] General Attack 2",
+        "english_line": 116,
+        "skill_source_line": 530,
+        "mechanics_line": 531,
+        "authored_damage_type": "magical",
+        "distance_type": "long",
+        "max_m": 23.0,
+        "coefficients": {
+          "N_sw": 0.7,
+          "N_sws": 0.0,
+          "N_sa": 0.16,
+          "N_sps": 0.0,
+          "N_lv": 0.0
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "mage",
+        "skill_cid": 15421,
+        "skill_code": "NormalAtk_Ma_C",
+        "english_name": "[Temporary] General Attack 3",
+        "english_line": 117,
+        "skill_source_line": 534,
+        "mechanics_line": 535,
+        "authored_damage_type": "magical",
+        "distance_type": "long",
+        "max_m": 23.0,
+        "coefficients": {
+          "N_sw": 0.7,
+          "N_sws": 0.0,
+          "N_sa": 0.16,
+          "N_sps": 0.0,
+          "N_lv": 0.0
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "mage",
+        "skill_cid": 15431,
+        "skill_code": "MageDealA",
+        "english_name": "[Temporary] Mage deala",
+        "english_line": 118,
+        "skill_source_line": 538,
+        "mechanics_line": 539,
+        "authored_damage_type": "magical",
+        "distance_type": "long",
+        "max_m": 23.0,
+        "coefficients": {
+          "N_sw": 0.7,
+          "N_sws": 0.0,
+          "N_sa": 0.16,
+          "N_sps": 0.0,
+          "N_lv": 0.0
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "mage",
+        "skill_cid": 15441,
+        "skill_code": "MageDealB",
+        "english_name": "[Temporary] Mage deal B",
+        "english_line": 119,
+        "skill_source_line": 542,
+        "mechanics_line": 543,
+        "authored_damage_type": "magical",
+        "distance_type": "long",
+        "max_m": 23.0,
+        "coefficients": {
+          "N_sw": 0.7,
+          "N_sws": 0.0,
+          "N_sa": 0.16,
+          "N_sps": 0.0,
+          "N_lv": 0.0
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "paladin",
+        "skill_cid": 722090,
+        "skill_code": "CB1_paladin_skill_new012",
+        "english_name": "Verdict",
+        "english_line": 1071,
+        "skill_source_line": 7697,
+        "mechanics_line": 7698,
+        "authored_damage_type": "magical",
+        "distance_type": "short",
+        "max_m": 4.0,
+        "coefficients": {
+          "N_sw": 1.1,
+          "N_sws": 0.0,
+          "N_sa": 0.67,
+          "N_sps": 0.0,
+          "N_lv": 1.5
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "paladin",
+        "skill_cid": 751010,
+        "skill_code": "paladin_stance_01_startskill01_realdata",
+        "english_name": "Verdict",
+        "english_line": 1122,
+        "skill_source_line": 7932,
+        "mechanics_line": 7933,
+        "authored_damage_type": "magical",
+        "distance_type": "short",
+        "max_m": 4.0,
+        "coefficients": {
+          "N_sw": 0.73,
+          "N_sws": 0.0,
+          "N_sa": 0.44,
+          "N_sps": 0.0,
+          "N_lv": 0.99
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "paladin",
+        "skill_cid": 751170,
+        "skill_code": "paladin_stance_02_startskill01_qte02_realdata",
+        "english_name": "Verdict",
+        "english_line": 1138,
+        "skill_source_line": 8030,
+        "mechanics_line": 8031,
+        "authored_damage_type": "magical",
+        "distance_type": "short",
+        "max_m": 4.0,
+        "coefficients": {
+          "N_sw": 0.73,
+          "N_sws": 0.0,
+          "N_sa": 0.44,
+          "N_sps": 0.0,
+          "N_lv": 0.99
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "paladin",
+        "skill_cid": 751210,
+        "skill_code": "paladin_stance_02_startskill02_qte01_realdata",
+        "english_name": "Verdict",
+        "english_line": 1142,
+        "skill_source_line": 8058,
+        "mechanics_line": 8059,
+        "authored_damage_type": "magical",
+        "distance_type": "short",
+        "max_m": 4.0,
+        "coefficients": {
+          "N_sw": 0.73,
+          "N_sws": 0.0,
+          "N_sa": 0.44,
+          "N_sps": 0.0,
+          "N_lv": 0.99
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      },
+      {
+        "class": "paladin",
+        "skill_cid": 751530,
+        "skill_code": "paladin_stance_04_startskill02_finish02_realdata",
+        "english_name": "Verdict",
+        "english_line": 1174,
+        "skill_source_line": 8262,
+        "mechanics_line": 8263,
+        "authored_damage_type": "magical",
+        "distance_type": "short",
+        "max_m": 4.0,
+        "coefficients": {
+          "N_sw": 0.73,
+          "N_sws": 0.0,
+          "N_sa": 0.44,
+          "N_sps": 0.0,
+          "N_lv": 0.99
+        },
+        "power_inputs": "physical",
+        "selector_for_matching_accuracy_kind_reconstruction": 40
+      }
+    ]
+  },
+  "open": "Neither baseline SpellHitChance nor rating-to-chance conversion, order with level gap or defenses, or the native treatment of mixed/direct special effects is established."
+}

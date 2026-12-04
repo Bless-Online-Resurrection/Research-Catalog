@@ -1,0 +1,163 @@
+{
+  "target": "Bless Online Steam 3910747, with 2018 observations as empirical controls",
+  "scope": "Assassin raw DodgeRating (30).",
+  "rows": [
+    {
+      "name": "PERI high_armor_a",
+      "pc": 35,
+      "effective_agility": 363,
+      "raw_rating_observed": 184,
+      "ability_flat": 40,
+      "item_set_flat": [
+        17
+      ],
+      "intrinsic_residual": 127,
+      "predicts_after_floor": 184
+    },
+    {
+      "name": "PERI high_armor_b_with_broken_mainhand",
+      "pc": 35,
+      "effective_agility": 297,
+      "raw_rating_observed": 160,
+      "ability_flat": 40,
+      "item_set_flat": [
+        17
+      ],
+      "intrinsic_residual": 103,
+      "predicts_after_floor": 160
+    },
+    {
+      "name": "PERI green_rings",
+      "pc": 35,
+      "effective_agility": 363,
+      "raw_rating_observed": 184,
+      "ability_flat": 40,
+      "item_set_flat": [
+        17
+      ],
+      "intrinsic_residual": 127,
+      "predicts_after_floor": 184
+    },
+    {
+      "name": "Vindice",
+      "pc": 45,
+      "effective_agility": 711,
+      "raw_rating_observed": 522,
+      "ability_flat": 200,
+      "item_set_flat": [
+        37,
+        37
+      ],
+      "intrinsic_residual": 248,
+      "predicts_after_floor": 522
+    }
+  ],
+  "model": {
+    "expression_without_percent_buffs": "floor(7 * effective_agility / 20) + flat_dodge_rating",
+    "shared_floor_coefficient": {
+      "lower_inclusive": "127/363",
+      "upper_exclusive": "104/297",
+      "lower_decimal": 0.349862258953168,
+      "upper_decimal": 0.3501683501683502,
+      "nonempty": true
+    },
+    "shared_round_half_up_coefficient": {
+      "lower_inclusive": "23/66",
+      "upper_exclusive": "23/66",
+      "lower_decimal": 0.3484848484848485,
+      "upper_decimal": 0.3484848484848485,
+      "nonempty": false
+    },
+    "vindice_single_floor_interval": {
+      "lower_inclusive": "248/711",
+      "upper_exclusive": "83/237",
+      "lower_decimal": 0.3488045007032349,
+      "upper_decimal": 0.350210970464135,
+      "nonempty": true
+    },
+    "additional_hidden_rating_needed_at_vindice": {
+      "with_both_set_effects": 0,
+      "with_only_one_set_effect": 37
+    },
+    "equipment_type_bonus_350170": {
+      "parameter": "dodge_chance",
+      "operation": "inc",
+      "fraction": 0.03
+    },
+    "bounds": "Conditional on the listed flat inputs exhausting raw rating and one shared through-zero coefficient. Exact low-level behavior, rounding at all breakpoints, and the chance conversion remain open."
+  },
+  "candidate_projections": {
+    "neutral": [
+      {
+        "pc": 1,
+        "effective_agility": 14,
+        "rating_from_agility": 4
+      },
+      {
+        "pc": 5,
+        "effective_agility": 22,
+        "rating_from_agility": 7
+      },
+      {
+        "pc": 10,
+        "effective_agility": 32,
+        "rating_from_agility": 11
+      },
+      {
+        "pc": 12,
+        "effective_agility": 36,
+        "rating_from_agility": 12
+      }
+    ],
+    "atsasin_saved_pc50": {
+      "stance": 300020,
+      "effective_agility": 651,
+      "rating_from_agility": 227
+    }
+  },
+  "sources": [
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-lv35-frenzy-gear-normalization-20261119.json",
+      "sha256": "05de094608ea673cd64012f99f249cdb70b668723dbc37ae3e1d8325f32094e8"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-character-info-20261119.json",
+      "sha256": "ff43719a0802abf17af8695748b6d6a0e478e20b4fe76203f003f1d766085f19"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-ability-gear-20261119.json",
+      "sha256": "eb631848cbafed347cc861f85464cf6bfb0c56c0fd34baba859ad9b8c73b5277"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-oct2018-level35-alternate-rings-info.jpg",
+      "sha256": "c889cb7f5bd6b9a8a0ea5b6cdfcaca249d36a612ce4090b43ae7ef9f373c81a9"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-character-info-20261119-panel-hud.png",
+      "sha256": "f1705ef6a6e4d9a1b57002abea7a5aad5a938a07c8d1ca5af9e0561da8eeff34"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-ability-gear-20261119-ability-761.png",
+      "sha256": "699f9f9178b23f8b792c0ceb0e5d6be5f078b7f9b8d3a9318442170a5103d14e"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-ability-gear-20261119-boots-32-5.png",
+      "sha256": "891058ae9834d2878a4cba9c4a3ddf6c7b1efad07b14ae05f0d40ccb98328045"
+    },
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+      "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+    },
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    }
+  ],
+  "video": [
+    "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=32s",
+    "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=197s",
+    "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=761s",
+    "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=6542s",
+    "https://www.youtube.com/watch?v=m4MsZf-gXdk&t=8695s"
+  ]
+}

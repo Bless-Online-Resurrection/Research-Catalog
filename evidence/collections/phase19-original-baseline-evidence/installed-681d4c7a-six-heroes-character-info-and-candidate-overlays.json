@@ -1,0 +1,2558 @@
+{
+  "release_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "steam_build": 3910747,
+  "sources": {
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "combat_parameters.py": "21126c829b6beaec9c87e8739af8000e84982b9b423f4d2f5b3e3e9fb9bf0660",
+    "equipment_parameters.py": "b94b788471fbc0a6d7227d481feb18dd02f1169ab535a6105f8413c83fc98783",
+    "armor_bonuses.py": "5d49a54ab45680848b5dc9d579e39e5ea7fbf8952336e6f594ef7ca262cddd87"
+  },
+  "scope": "Offline scalar projections on the archived current loadout at PC50 without temporary combat effects. Not a client capture. Each selected stance is from the preinstall snapshot.",
+  "input_artifacts": {
+    "installed-1c0961b6-top-gear-six-heroes-projection.json": "1dc412f863176c1cc0a8d48504e067dec3bd1cae5bb2b06155e1e92a1801e28d",
+    "installed-1c0961b6-top-gear-stances-and-nodes.json": "d8ec9b6826c40354423b3c8af1db5a3a7e600f4a368c00b2888e64a0cd3bd5f5",
+    "installed-1c0961b6-top-gear-rating-candidates.json": "43ec5b68cce569bfcba38b9a09689fe0018c432c7a2222b017042c7e68d7fe3e",
+    "installed-681d4c7a-neutral-progression-300-rows.json": "6952c36c9fb924e57232d8c5564fd3e4fb226935fd12b0f7349804c7078c557e",
+    "installed-681d4c7a-hp-recovery-current-roster-controls.json": "b00fd576fb12c34433fe1717ad8b83e239e7b429124b564e33ad203285d7f8e5",
+    "installed-681d4c7a-mana-clock-and-tooltip-controls.json": "23a38dec740a71e8496ed266bc641a0de50c7952062a61f17e7030e4ec09edc2"
+  },
+  "published_scalar_type_ids": {
+    "strength": 8,
+    "intelligence": 10,
+    "stamina": 7,
+    "agility": 9,
+    "wisdom": 11,
+    "technique": 12,
+    "balance": 13,
+    "quickness": 14,
+    "max_hp": 55,
+    "hp_regen": 56,
+    "max_cost": 58,
+    "cost_regen": 59,
+    "attack_power": 17,
+    "spell_power": 18,
+    "main_weapon_min_damage": 19,
+    "main_weapon_max_damage": 20,
+    "weapon_spell_damage_min": 24,
+    "weapon_spell_damage_max": 25,
+    "hit_rating": 29,
+    "hit_chance": 39,
+    "spell_hit_chance": 40,
+    "critical_rating": 34,
+    "spell_critical_chance": 50,
+    "critical_chance": 48,
+    "critical_power": 35,
+    "critical_modifier": 49,
+    "haste_rating": 38,
+    "haste": 53,
+    "armor": 15,
+    "armor_reduce": 51,
+    "spell_armor": 16,
+    "spell_armor_reduce": 52,
+    "dodge_rating": 30,
+    "dodge_chance": 41,
+    "parry_rating": 31,
+    "parry_chance": 42,
+    "parry_amount": 43,
+    "block_rating": 32,
+    "block_chance": 44,
+    "block_reduce_rating": 33,
+    "block_reduce": 45,
+    "resist_rating": 36,
+    "spell_resist_chance": 46,
+    "rc_resist_rating": 37,
+    "rc_resist_chance": 47,
+    "push_block_amount": 75
+  },
+  "neutral_levels_1_5_10_12": [
+    {
+      "class": "guardian",
+      "pc": 1,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        14,
+        9,
+        7,
+        7,
+        63
+      ],
+      "installed_hp_fp_ap_mp": [
+        1575,
+        18,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1575,
+        18,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Stability",
+        9,
+        6,
+        6
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "guardian",
+      "pc": 5,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        22,
+        12,
+        9,
+        9,
+        76
+      ],
+      "installed_hp_fp_ap_mp": [
+        1900,
+        28,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1900,
+        28,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Stability",
+        12,
+        9,
+        9
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "guardian",
+      "pc": 10,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        32,
+        16,
+        11,
+        11,
+        91
+      ],
+      "installed_hp_fp_ap_mp": [
+        2275,
+        40,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        2275,
+        40,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Stability",
+        16,
+        12,
+        12
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "guardian",
+      "pc": 12,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        36,
+        17,
+        12,
+        12,
+        97
+      ],
+      "installed_hp_fp_ap_mp": [
+        2425,
+        44,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        2425,
+        44,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Stability",
+        17,
+        12,
+        12
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "berserker",
+      "pc": 1,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        14,
+        9,
+        7,
+        7,
+        61
+      ],
+      "installed_hp_fp_ap_mp": [
+        1525,
+        18,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1525,
+        18,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Frenzy",
+        12,
+        12,
+        6
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "berserker",
+      "pc": 5,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        22,
+        12,
+        9,
+        9,
+        72
+      ],
+      "installed_hp_fp_ap_mp": [
+        1800,
+        28,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1800,
+        28,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Frenzy",
+        18,
+        18,
+        9
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "berserker",
+      "pc": 10,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        32,
+        16,
+        11,
+        11,
+        86
+      ],
+      "installed_hp_fp_ap_mp": [
+        2150,
+        40,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        2150,
+        40,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Frenzy",
+        25,
+        25,
+        12
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "berserker",
+      "pc": 12,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        36,
+        17,
+        12,
+        12,
+        92
+      ],
+      "installed_hp_fp_ap_mp": [
+        2300,
+        44,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        2300,
+        44,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Frenzy",
+        28,
+        28,
+        14
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "ranger",
+      "pc": 1,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        9,
+        14,
+        7,
+        7,
+        58
+      ],
+      "installed_hp_fp_ap_mp": [
+        1334,
+        18,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1334,
+        18,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Stability",
+        11,
+        8,
+        8
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "ranger",
+      "pc": 5,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        12,
+        22,
+        9,
+        9,
+        67
+      ],
+      "installed_hp_fp_ap_mp": [
+        1541,
+        28,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1541,
+        28,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Stability",
+        15,
+        11,
+        11
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "ranger",
+      "pc": 10,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        16,
+        32,
+        11,
+        11,
+        78
+      ],
+      "installed_hp_fp_ap_mp": [
+        1794,
+        40,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1794,
+        40,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Stability",
+        20,
+        15,
+        15
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "ranger",
+      "pc": 12,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        17,
+        36,
+        12,
+        12,
+        83
+      ],
+      "installed_hp_fp_ap_mp": [
+        1909,
+        44,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1909,
+        44,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Stability",
+        22,
+        16,
+        16
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "mage",
+      "pc": 1,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        7,
+        14,
+        16,
+        11,
+        57
+      ],
+      "installed_hp_fp_ap_mp": [
+        1311,
+        0,
+        17,
+        100
+      ],
+      "reference_hp_fp_ap_mp": [
+        1311,
+        0,
+        17,
+        224
+      ],
+      "mp_difference_installed_minus_candidate": -124,
+      "class_concept_ref": [
+        "Frenzy",
+        14,
+        14,
+        7
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "mage",
+      "pc": 5,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        9,
+        16,
+        24,
+        16,
+        67
+      ],
+      "installed_hp_fp_ap_mp": [
+        1541,
+        0,
+        26,
+        500
+      ],
+      "reference_hp_fp_ap_mp": [
+        1541,
+        0,
+        26,
+        336
+      ],
+      "mp_difference_installed_minus_candidate": 164,
+      "class_concept_ref": [
+        "Frenzy",
+        20,
+        20,
+        10
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "mage",
+      "pc": 10,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        11,
+        19,
+        34,
+        23,
+        80
+      ],
+      "installed_hp_fp_ap_mp": [
+        1840,
+        0,
+        37,
+        1000
+      ],
+      "reference_hp_fp_ap_mp": [
+        1840,
+        0,
+        37,
+        476
+      ],
+      "mp_difference_installed_minus_candidate": 524,
+      "class_concept_ref": [
+        "Frenzy",
+        27,
+        27,
+        13
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "mage",
+      "pc": 12,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        12,
+        20,
+        38,
+        25,
+        85
+      ],
+      "installed_hp_fp_ap_mp": [
+        1955,
+        0,
+        41,
+        1200
+      ],
+      "reference_hp_fp_ap_mp": [
+        1955,
+        0,
+        41,
+        532
+      ],
+      "mp_difference_installed_minus_candidate": 668,
+      "class_concept_ref": [
+        "Frenzy",
+        30,
+        30,
+        15
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "paladin",
+      "pc": 1,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        10,
+        7,
+        7,
+        14,
+        63
+      ],
+      "installed_hp_fp_ap_mp": [
+        1575,
+        13,
+        17,
+        100
+      ],
+      "reference_hp_fp_ap_mp": [
+        1575,
+        13,
+        17,
+        98
+      ],
+      "mp_difference_installed_minus_candidate": 2,
+      "class_concept_ref": [
+        "Knowledge",
+        12,
+        6,
+        12
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "paladin",
+      "pc": 5,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        14,
+        9,
+        9,
+        22,
+        76
+      ],
+      "installed_hp_fp_ap_mp": [
+        1900,
+        18,
+        26,
+        500
+      ],
+      "reference_hp_fp_ap_mp": [
+        1900,
+        18,
+        26,
+        126
+      ],
+      "mp_difference_installed_minus_candidate": 374,
+      "class_concept_ref": [
+        "Knowledge",
+        18,
+        9,
+        18
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "paladin",
+      "pc": 10,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        19,
+        11,
+        11,
+        32,
+        91
+      ],
+      "installed_hp_fp_ap_mp": [
+        2275,
+        24,
+        37,
+        1000
+      ],
+      "reference_hp_fp_ap_mp": [
+        2275,
+        24,
+        37,
+        154
+      ],
+      "mp_difference_installed_minus_candidate": 846,
+      "class_concept_ref": [
+        "Knowledge",
+        25,
+        12,
+        25
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "paladin",
+      "pc": 12,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        21,
+        12,
+        12,
+        36,
+        97
+      ],
+      "installed_hp_fp_ap_mp": [
+        2425,
+        27,
+        42,
+        1200
+      ],
+      "reference_hp_fp_ap_mp": [
+        2425,
+        27,
+        42,
+        168
+      ],
+      "mp_difference_installed_minus_candidate": 1032,
+      "class_concept_ref": [
+        "Knowledge",
+        28,
+        14,
+        28
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "assassin",
+      "pc": 1,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        9,
+        14,
+        7,
+        7,
+        58
+      ],
+      "installed_hp_fp_ap_mp": [
+        1450,
+        12,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1450,
+        12,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Frenzy",
+        11,
+        11,
+        5
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "assassin",
+      "pc": 5,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        13,
+        22,
+        9,
+        9,
+        67
+      ],
+      "installed_hp_fp_ap_mp": [
+        1675,
+        19,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1675,
+        19,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Frenzy",
+        15,
+        15,
+        7
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "assassin",
+      "pc": 10,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        18,
+        32,
+        11,
+        11,
+        78
+      ],
+      "installed_hp_fp_ap_mp": [
+        1950,
+        28,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        1950,
+        28,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Frenzy",
+        20,
+        20,
+        10
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "class": "assassin",
+      "pc": 12,
+      "primary_strength_agility_intelligence_wisdom_stamina": [
+        20,
+        36,
+        12,
+        12,
+        83
+      ],
+      "installed_hp_fp_ap_mp": [
+        2075,
+        32,
+        0,
+        null
+      ],
+      "reference_hp_fp_ap_mp": [
+        2075,
+        32,
+        0,
+        null
+      ],
+      "mp_difference_installed_minus_candidate": null,
+      "class_concept_ref": [
+        "Frenzy",
+        22,
+        22,
+        11
+      ],
+      "class_concept_and_ratings_installed": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "notes": {
+    "release_scalar_zeros": "Zero may be a serialization default. See publication matrix. PushBlockAmount has no established serialized field.",
+    "non_mana": "SC912 MaxMP fallback 100 for noncasters is a placeholder, not that class resource. The displayed capacities use class labels. Guard tooltip has literal 5.",
+    "critical_and_hit": "Conditional skill bonuses and chance conversion require their own stage. Active Anger Tactic may add crit if health is missing. These panel rows use no dynamic combat modifiers.",
+    "authority": "Steam observations and static source rules have individual scope; candidate overlays are local assumptions and are not asserted as a recovered exact curve.",
+    "pending": "Rating to roll conversion, complete original Armor and SpellArmor curves and hit-result channel gates remain open. Keep separate from raw-authoring implementation.",
+    "assassin_350170": "Excluded from installed calculation based on archived class_armor_bonuses=None and the empty chosen node set. Included only in candidate comparison."
+  },
+  "rows": [
+    {
+      "hero": "Hierionguard",
+      "class": "guardian",
+      "pc": 50,
+      "stance": 140004,
+      "saved": true,
+      "active": true,
+      "equipped_cids": [
+        11105008,
+        11225008,
+        21650191,
+        21650193,
+        21650195,
+        21650194,
+        21650197,
+        21650192,
+        21650196
+      ],
+      "passive_status_cids_in_release": [
+        1400070,
+        1410010
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 518,
+        "intelligence": 31,
+        "stamina": 643,
+        "agility": 46,
+        "wisdom": 31,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 18486,
+        "hp_regen": 0,
+        "max_cost": 100,
+        "cost_regen": 0,
+        "attack_power": 551,
+        "spell_power": 0,
+        "main_weapon_min_damage": 328,
+        "main_weapon_max_damage": 547,
+        "weapon_spell_damage_min": 0,
+        "weapon_spell_damage_max": 0,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1.3,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 6338,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 158,
+        "block_chance": 0.04,
+        "block_reduce_rating": 129,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0.04,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "balance": 78,
+        "critical_rating": 58,
+        "haste_rating": 58,
+        "rc_resist_rating": 2227,
+        "resist_rating": 0,
+        "dodge_rating": [
+          12
+        ],
+        "block_rating": 624
+      },
+      "conditional_controls": {
+        "projected_health_with_existing_deficit_and_no_gameplay": [
+          12577,
+          18486
+        ]
+      },
+      "primary_resource": {
+        "label": "Bravery",
+        "capacity": 10,
+        "character_info_literal_or_cap": 5
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 184,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": null,
+        "mp_candidates_peaceful_combat_per_second": []
+      },
+      "preinstall_archive_hp": [
+        8753,
+        14662
+      ],
+      "conditional_first_login_hp_before_play": [
+        12577,
+        18486
+      ],
+      "preinstall_archive_mp": null,
+      "conditional_first_login_mp_before_play": null
+    },
+    {
+      "hero": "Hierionguard",
+      "class": "guardian",
+      "pc": 50,
+      "stance": 140001,
+      "saved": false,
+      "active": false,
+      "equipped_cids": [
+        11105008,
+        11225008,
+        21650191,
+        21650193,
+        21650195,
+        21650194,
+        21650197,
+        21650192,
+        21650196
+      ],
+      "passive_status_cids_in_release": [
+        1400070,
+        1410002
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 518,
+        "intelligence": 31,
+        "stamina": 643,
+        "agility": 46,
+        "wisdom": 31,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 16879,
+        "hp_regen": 0,
+        "max_cost": 100,
+        "cost_regen": 0,
+        "attack_power": 551,
+        "spell_power": 0,
+        "main_weapon_min_damage": 328,
+        "main_weapon_max_damage": 547,
+        "weapon_spell_damage_min": 0,
+        "weapon_spell_damage_max": 0,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1.3,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 6338,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 158,
+        "block_chance": 0.04,
+        "block_reduce_rating": 129,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0.04,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "balance": 78,
+        "critical_rating": 58,
+        "haste_rating": 58,
+        "rc_resist_rating": 2227,
+        "resist_rating": 0,
+        "dodge_rating": [
+          12
+        ],
+        "block_rating": 624
+      },
+      "conditional_controls": {},
+      "primary_resource": {
+        "label": "Bravery",
+        "capacity": 10,
+        "character_info_literal_or_cap": 5
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 168,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": null,
+        "mp_candidates_peaceful_combat_per_second": []
+      }
+    },
+    {
+      "hero": "Hierionguard",
+      "class": "guardian",
+      "pc": 50,
+      "stance": 140002,
+      "saved": false,
+      "active": false,
+      "equipped_cids": [
+        11105008,
+        11225008,
+        21650191,
+        21650193,
+        21650195,
+        21650194,
+        21650197,
+        21650192,
+        21650196
+      ],
+      "passive_status_cids_in_release": [
+        1400070,
+        1410004
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 518,
+        "intelligence": 31,
+        "stamina": 643,
+        "agility": 46,
+        "wisdom": 31,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 16879,
+        "hp_regen": 0,
+        "max_cost": 100,
+        "cost_regen": 0,
+        "attack_power": 551,
+        "spell_power": 0,
+        "main_weapon_min_damage": 328,
+        "main_weapon_max_damage": 547,
+        "weapon_spell_damage_min": 0,
+        "weapon_spell_damage_max": 0,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1.3,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 5704,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 158,
+        "block_chance": 0.04,
+        "block_reduce_rating": 129,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0.04,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "balance": 78,
+        "critical_rating": 58,
+        "haste_rating": 58,
+        "rc_resist_rating": 2896,
+        "resist_rating": 0,
+        "dodge_rating": [
+          12
+        ],
+        "block_rating": 624
+      },
+      "conditional_controls": {},
+      "primary_resource": {
+        "label": "Bravery",
+        "capacity": 10,
+        "character_info_literal_or_cap": 5
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 168,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": null,
+        "mp_candidates_peaceful_combat_per_second": []
+      }
+    },
+    {
+      "hero": "Rrr",
+      "class": "berserker",
+      "pc": 50,
+      "stance": 200020,
+      "saved": true,
+      "active": true,
+      "equipped_cids": [
+        11145008,
+        21650201,
+        21650203,
+        21650205,
+        21650204,
+        21650207,
+        21650202,
+        21650206
+      ],
+      "passive_status_cids_in_release": [
+        213326,
+        233110
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 652,
+        "intelligence": 31,
+        "stamina": 497,
+        "agility": 46,
+        "wisdom": 31,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 12674,
+        "hp_regen": 0,
+        "max_cost": 100,
+        "cost_regen": 0,
+        "attack_power": 708,
+        "spell_power": 0,
+        "main_weapon_min_damage": 427,
+        "main_weapon_max_damage": 712,
+        "weapon_spell_damage_min": 0,
+        "weapon_spell_damage_max": 0,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 5218,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0.05,
+        "parry_amount": 848,
+        "block_rating": 0,
+        "block_chance": 0,
+        "block_reduce_rating": 0,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0.03,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0,
+        "parry_chance_physical": 0.05,
+        "parry_amount": 848
+      },
+      "candidate_overlays": {
+        "technique": 117,
+        "critical_rating": 117,
+        "haste_rating": 58,
+        "rc_resist_rating": 1553,
+        "resist_rating": 0,
+        "dodge_rating": [
+          12
+        ]
+      },
+      "conditional_controls": {
+        "critical_chance_if_half_health": 0.05
+      },
+      "primary_resource": {
+        "label": "Anger",
+        "capacity": 100,
+        "character_info_literal_or_cap": 100
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 126,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": null,
+        "mp_candidates_peaceful_combat_per_second": []
+      },
+      "preinstall_archive_hp": [
+        4950,
+        4950
+      ],
+      "conditional_first_login_hp_before_play": [
+        12674,
+        12674
+      ],
+      "preinstall_archive_mp": null,
+      "conditional_first_login_mp_before_play": null
+    },
+    {
+      "hero": "Rrr",
+      "class": "berserker",
+      "pc": 50,
+      "stance": 200010,
+      "saved": true,
+      "active": false,
+      "equipped_cids": [
+        11145008,
+        21650201,
+        21650203,
+        21650205,
+        21650204,
+        21650207,
+        21650202,
+        21650206
+      ],
+      "passive_status_cids_in_release": [
+        213326,
+        233036
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 652,
+        "intelligence": 31,
+        "stamina": 497,
+        "agility": 46,
+        "wisdom": 31,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 12674,
+        "hp_regen": 0,
+        "max_cost": 100,
+        "cost_regen": 0,
+        "attack_power": 708,
+        "spell_power": 0,
+        "main_weapon_min_damage": 427,
+        "main_weapon_max_damage": 712,
+        "weapon_spell_damage_min": 0,
+        "weapon_spell_damage_max": 0,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 5218,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0.05,
+        "parry_amount": 848,
+        "block_rating": 0,
+        "block_chance": 0,
+        "block_reduce_rating": 0,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0.03,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0,
+        "parry_chance_physical": 0.05,
+        "parry_amount": 848
+      },
+      "candidate_overlays": {
+        "technique": 117,
+        "critical_rating": 117,
+        "haste_rating": 58,
+        "rc_resist_rating": 1553,
+        "resist_rating": 0,
+        "dodge_rating": [
+          12
+        ]
+      },
+      "conditional_controls": {},
+      "primary_resource": {
+        "label": "Anger",
+        "capacity": 100,
+        "character_info_literal_or_cap": 100
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 126,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": null,
+        "mp_candidates_peaceful_combat_per_second": []
+      }
+    },
+    {
+      "hero": "Paladin",
+      "class": "paladin",
+      "pc": 50,
+      "stance": 700010,
+      "saved": true,
+      "active": true,
+      "equipped_cids": [
+        11115008,
+        11225008,
+        21650211,
+        21650213,
+        21650215,
+        21650214,
+        21650217,
+        21650212,
+        21650216
+      ],
+      "passive_status_cids_in_release": [
+        7420070,
+        7520020
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 465,
+        "intelligence": 31,
+        "stamina": 645,
+        "agility": 31,
+        "wisdom": 518,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 16125,
+        "hp_regen": 0,
+        "max_cost": 5000,
+        "cost_regen": 0,
+        "attack_power": 494,
+        "spell_power": 548,
+        "main_weapon_min_damage": 372,
+        "main_weapon_max_damage": 504,
+        "weapon_spell_damage_min": 276,
+        "weapon_spell_damage_max": 337,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 6338,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 158,
+        "block_chance": 0.05,
+        "block_reduce_rating": 129,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0.05,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "quickness": 117,
+        "critical_rating": 58,
+        "haste_rating": 117,
+        "rc_resist_rating": 2229,
+        "resist_rating": 183,
+        "dodge_rating": [
+          0
+        ],
+        "block_rating": 669,
+        "strength": 568,
+        "intelligence": 134,
+        "attack_power": 600,
+        "spell_power": 602,
+        "max_cost": 1876
+      },
+      "conditional_controls": {
+        "wisdom_conversion_candidate_both_saved_stances": {
+          "wisdom": 518,
+          "transfer_to_strength": 103,
+          "transfer_to_intelligence": 103,
+          "strength": 568,
+          "intelligence": 134,
+          "max_mana": 1876,
+          "fighting_power": 600,
+          "ability_power": 602
+        }
+      },
+      "primary_resource": {
+        "label": "Mana",
+        "capacity": 5000,
+        "character_info_literal_or_cap": 5000
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 161,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": 5,
+        "mp_candidates_peaceful_combat_per_second": [
+          {
+            "basis": "Seven heavy pieces and no timed modifier",
+            "ticks": [
+              163,
+              81
+            ]
+          }
+        ]
+      },
+      "preinstall_archive_hp": [
+        16125,
+        16125
+      ],
+      "conditional_first_login_hp_before_play": [
+        16125,
+        16125
+      ],
+      "preinstall_archive_mp": [
+        5000,
+        5000
+      ],
+      "conditional_first_login_mp_if_named_refill_enabled": [
+        5000,
+        5000
+      ]
+    },
+    {
+      "hero": "Paladin",
+      "class": "paladin",
+      "pc": 50,
+      "stance": 700020,
+      "saved": true,
+      "active": false,
+      "equipped_cids": [
+        11115008,
+        11225008,
+        21650211,
+        21650213,
+        21650215,
+        21650214,
+        21650217,
+        21650212,
+        21650216
+      ],
+      "passive_status_cids_in_release": [
+        7420070,
+        7520010
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 465,
+        "intelligence": 31,
+        "stamina": 645,
+        "agility": 31,
+        "wisdom": 518,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 16125,
+        "hp_regen": 0,
+        "max_cost": 5000,
+        "cost_regen": 0,
+        "attack_power": 494,
+        "spell_power": 548,
+        "main_weapon_min_damage": 372,
+        "main_weapon_max_damage": 504,
+        "weapon_spell_damage_min": 276,
+        "weapon_spell_damage_max": 337,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 6338,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 158,
+        "block_chance": 0.05,
+        "block_reduce_rating": 129,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0.05,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "quickness": 117,
+        "critical_rating": 58,
+        "haste_rating": 117,
+        "rc_resist_rating": 2229,
+        "resist_rating": 183,
+        "dodge_rating": [
+          0
+        ],
+        "block_rating": 669,
+        "strength": 568,
+        "intelligence": 134,
+        "attack_power": 600,
+        "spell_power": 602,
+        "max_cost": 1876
+      },
+      "conditional_controls": {
+        "wisdom_conversion_candidate_both_saved_stances": {
+          "wisdom": 518,
+          "transfer_to_strength": 103,
+          "transfer_to_intelligence": 103,
+          "strength": 568,
+          "intelligence": 134,
+          "max_mana": 1876,
+          "fighting_power": 600,
+          "ability_power": 602
+        }
+      },
+      "primary_resource": {
+        "label": "Mana",
+        "capacity": 5000,
+        "character_info_literal_or_cap": 5000
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 161,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": 5,
+        "mp_candidates_peaceful_combat_per_second": [
+          {
+            "basis": "Seven heavy pieces and no timed modifier",
+            "ticks": [
+              163,
+              81
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "hero": "Bobby",
+      "class": "ranger",
+      "pc": 50,
+      "stance": 400010,
+      "saved": true,
+      "active": true,
+      "equipped_cids": [
+        11215008,
+        21550131,
+        21550133,
+        21550135,
+        21550134,
+        21550137,
+        21550132,
+        21550136
+      ],
+      "passive_status_cids_in_release": [
+        413126,
+        4101110
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 46,
+        "intelligence": 31,
+        "stamina": 469,
+        "agility": 652,
+        "wisdom": 31,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 10787,
+        "hp_regen": 0,
+        "max_cost": 100,
+        "cost_regen": 0,
+        "attack_power": 695,
+        "spell_power": 0,
+        "main_weapon_min_damage": 370,
+        "main_weapon_max_damage": 769,
+        "weapon_spell_damage_min": 0,
+        "weapon_spell_damage_max": 0,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0.02,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 3725,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 0,
+        "block_chance": 0,
+        "block_reduce_rating": 0,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "balance": 92,
+        "critical_rating": 69,
+        "haste_rating": 69,
+        "rc_resist_rating": 1165,
+        "resist_rating": 17,
+        "dodge_rating": [
+          183,
+          184
+        ]
+      },
+      "conditional_controls": {
+        "chance_for_selected_three_actual_damage_cids": {
+          "401010": 0.18,
+          "401040": 0.18,
+          "401070": 0.18
+        }
+      },
+      "primary_resource": {
+        "label": "Concentration",
+        "capacity": 100,
+        "character_info_literal_or_cap": 100
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 107,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": null,
+        "mp_candidates_peaceful_combat_per_second": []
+      },
+      "preinstall_archive_hp": [
+        10787,
+        10787
+      ],
+      "conditional_first_login_hp_before_play": [
+        10787,
+        10787
+      ],
+      "preinstall_archive_mp": null,
+      "conditional_first_login_mp_before_play": null
+    },
+    {
+      "hero": "Bobby",
+      "class": "ranger",
+      "pc": 50,
+      "stance": 400020,
+      "saved": true,
+      "active": false,
+      "equipped_cids": [
+        11215008,
+        21550131,
+        21550133,
+        21550135,
+        21550134,
+        21550137,
+        21550132,
+        21550136
+      ],
+      "passive_status_cids_in_release": [
+        413126,
+        4101210
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 46,
+        "intelligence": 31,
+        "stamina": 469,
+        "agility": 652,
+        "wisdom": 31,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 10787,
+        "hp_regen": 0,
+        "max_cost": 100,
+        "cost_regen": 0,
+        "attack_power": 695,
+        "spell_power": 0,
+        "main_weapon_min_damage": 370,
+        "main_weapon_max_damage": 769,
+        "weapon_spell_damage_min": 0,
+        "weapon_spell_damage_max": 0,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0.02,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 3725,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 0,
+        "block_chance": 0,
+        "block_reduce_rating": 0,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "balance": 92,
+        "critical_rating": 69,
+        "haste_rating": 69,
+        "rc_resist_rating": 1165,
+        "resist_rating": 17,
+        "dodge_rating": [
+          183,
+          184
+        ]
+      },
+      "conditional_controls": {},
+      "primary_resource": {
+        "label": "Concentration",
+        "capacity": 100,
+        "character_info_literal_or_cap": 100
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 107,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": null,
+        "mp_candidates_peaceful_combat_per_second": []
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "class": "mage",
+      "pc": 50,
+      "stance": 502,
+      "saved": true,
+      "active": true,
+      "equipped_cids": [
+        11175008,
+        21350131,
+        21350133,
+        21350135,
+        21350134,
+        21350137,
+        21350132,
+        21350136
+      ],
+      "passive_status_cids_in_release": [
+        440016,
+        440026,
+        450020
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 31,
+        "intelligence": 654,
+        "stamina": 481,
+        "agility": 39,
+        "wisdom": 73,
+        "technique": 32,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 11063,
+        "hp_regen": 0,
+        "max_cost": 5000,
+        "cost_regen": 0,
+        "attack_power": 0,
+        "spell_power": 579,
+        "main_weapon_min_damage": 372,
+        "main_weapon_max_damage": 504,
+        "weapon_spell_damage_min": 455,
+        "weapon_spell_damage_max": 683,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 2313,
+        "armor_reduce": 0,
+        "spell_armor": 305,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 0,
+        "block_chance": 0,
+        "block_reduce_rating": 0,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0.06,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "technique": 119,
+        "critical_rating": 119,
+        "haste_rating": 59,
+        "rc_resist_rating": 578,
+        "resist_rating": 204,
+        "dodge_rating": [
+          5
+        ],
+        "max_cost": 9156
+      },
+      "conditional_controls": {
+        "ice_skill_damage_multiplier": 1.05
+      },
+      "primary_resource": {
+        "label": "Mana",
+        "capacity": 5000,
+        "character_info_literal_or_cap": 5000
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 110,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": 34,
+        "mp_candidates_peaceful_combat_per_second": [
+          {
+            "basis": "Steam PCInfo status 440016 only",
+            "ticks": [
+              182,
+              91
+            ]
+          },
+          {
+            "basis": "Installed aggregation of both robe statuses; candidate if kept",
+            "ticks": [
+              184,
+              92
+            ]
+          }
+        ]
+      },
+      "preinstall_archive_hp": [
+        1764,
+        5000
+      ],
+      "conditional_first_login_hp_before_play": [
+        7827,
+        11063
+      ],
+      "preinstall_archive_mp": [
+        3333,
+        5000
+      ],
+      "conditional_first_login_mp_if_named_refill_enabled": [
+        5000,
+        5000
+      ]
+    },
+    {
+      "hero": "MagePedik",
+      "class": "mage",
+      "pc": 50,
+      "stance": 501,
+      "saved": false,
+      "active": false,
+      "equipped_cids": [
+        11175008,
+        21350131,
+        21350133,
+        21350135,
+        21350134,
+        21350137,
+        21350132,
+        21350136
+      ],
+      "passive_status_cids_in_release": [
+        440016,
+        440026,
+        450010
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 31,
+        "intelligence": 654,
+        "stamina": 481,
+        "agility": 39,
+        "wisdom": 73,
+        "technique": 32,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 11063,
+        "hp_regen": 0,
+        "max_cost": 5000,
+        "cost_regen": 0,
+        "attack_power": 0,
+        "spell_power": 579,
+        "main_weapon_min_damage": 372,
+        "main_weapon_max_damage": 504,
+        "weapon_spell_damage_min": 455,
+        "weapon_spell_damage_max": 683,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 2313,
+        "armor_reduce": 0,
+        "spell_armor": 305,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 0,
+        "block_chance": 0,
+        "block_reduce_rating": 0,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0.06,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "technique": 119,
+        "critical_rating": 119,
+        "haste_rating": 59,
+        "rc_resist_rating": 578,
+        "resist_rating": 204,
+        "dodge_rating": [
+          5
+        ],
+        "max_cost": 9156
+      },
+      "conditional_controls": {},
+      "primary_resource": {
+        "label": "Mana",
+        "capacity": 5000,
+        "character_info_literal_or_cap": 5000
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 110,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": 34,
+        "mp_candidates_peaceful_combat_per_second": [
+          {
+            "basis": "Steam PCInfo status 440016 only",
+            "ticks": [
+              182,
+              91
+            ]
+          },
+          {
+            "basis": "Installed aggregation of both robe statuses; candidate if kept",
+            "ticks": [
+              184,
+              92
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "class": "mage",
+      "pc": 50,
+      "stance": 504,
+      "saved": true,
+      "active": false,
+      "equipped_cids": [
+        11175008,
+        21350131,
+        21350133,
+        21350135,
+        21350134,
+        21350137,
+        21350132,
+        21350136
+      ],
+      "passive_status_cids_in_release": [
+        440016,
+        440026,
+        450040
+      ],
+      "weight_status_candidates_not_enabled": [],
+      "installed_entry_scalar_projection": {
+        "strength": 31,
+        "intelligence": 654,
+        "stamina": 481,
+        "agility": 39,
+        "wisdom": 73,
+        "technique": 32,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 11063,
+        "hp_regen": 0,
+        "max_cost": 5000,
+        "cost_regen": 0,
+        "attack_power": 0,
+        "spell_power": 579,
+        "main_weapon_min_damage": 372,
+        "main_weapon_max_damage": 504,
+        "weapon_spell_damage_min": 455,
+        "weapon_spell_damage_max": 683,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 2313,
+        "armor_reduce": 0,
+        "spell_armor": 305,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 0,
+        "block_chance": 0,
+        "block_reduce_rating": 0,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0.06,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "technique": 119,
+        "critical_rating": 119,
+        "haste_rating": 59,
+        "rc_resist_rating": 578,
+        "resist_rating": 204,
+        "dodge_rating": [
+          5
+        ],
+        "max_cost": 9156
+      },
+      "conditional_controls": {},
+      "primary_resource": {
+        "label": "Mana",
+        "capacity": 5000,
+        "character_info_literal_or_cap": 5000
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 110,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": 34,
+        "mp_candidates_peaceful_combat_per_second": [
+          {
+            "basis": "Steam PCInfo status 440016 only",
+            "ticks": [
+              182,
+              91
+            ]
+          },
+          {
+            "basis": "Installed aggregation of both robe statuses; candidate if kept",
+            "ticks": [
+              184,
+              92
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "hero": "atsasin",
+      "class": "assassin",
+      "pc": 50,
+      "stance": 300020,
+      "saved": true,
+      "active": true,
+      "equipped_cids": [
+        11135008,
+        11135008,
+        21550141,
+        21550143,
+        21550145,
+        21550144,
+        21550147,
+        21550142,
+        21550146
+      ],
+      "passive_status_cids_in_release": [
+        1350050
+      ],
+      "weight_status_candidates_not_enabled": [
+        350170
+      ],
+      "installed_entry_scalar_projection": {
+        "strength": 58,
+        "intelligence": 31,
+        "stamina": 469,
+        "agility": 651,
+        "wisdom": 31,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 11725,
+        "hp_regen": 0,
+        "max_cost": 100,
+        "cost_regen": 0,
+        "attack_power": 502,
+        "spell_power": 0,
+        "main_weapon_min_damage": 284,
+        "main_weapon_max_damage": 591,
+        "weapon_spell_damage_min": 0,
+        "weapon_spell_damage_max": 0,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 4283,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 0,
+        "block_chance": 0,
+        "block_reduce_rating": 0,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0.1,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "technique": 92,
+        "critical_rating": 92,
+        "haste_rating": 46,
+        "rc_resist_rating": 1305,
+        "resist_rating": 17,
+        "dodge_rating": [
+          227
+        ],
+        "attack_power": 517,
+        "critical_power": 0.1,
+        "critical_chance": 0,
+        "dodge_chance": 0.13
+      },
+      "conditional_controls": {},
+      "primary_resource": {
+        "label": "Malevolence",
+        "capacity": 100,
+        "character_info_literal_or_cap": 100
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 117,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": null,
+        "mp_candidates_peaceful_combat_per_second": []
+      },
+      "preinstall_archive_hp": [
+        4250,
+        4250
+      ],
+      "conditional_first_login_hp_before_play": [
+        11725,
+        11725
+      ],
+      "preinstall_archive_mp": null,
+      "conditional_first_login_mp_before_play": null
+    },
+    {
+      "hero": "atsasin",
+      "class": "assassin",
+      "pc": 50,
+      "stance": 300010,
+      "saved": true,
+      "active": false,
+      "equipped_cids": [
+        11135008,
+        11135008,
+        21550141,
+        21550143,
+        21550145,
+        21550144,
+        21550147,
+        21550142,
+        21550146
+      ],
+      "passive_status_cids_in_release": [
+        1350010
+      ],
+      "weight_status_candidates_not_enabled": [
+        350170
+      ],
+      "installed_entry_scalar_projection": {
+        "strength": 58,
+        "intelligence": 31,
+        "stamina": 469,
+        "agility": 651,
+        "wisdom": 31,
+        "technique": 0,
+        "balance": 0,
+        "quickness": 0,
+        "max_hp": 11725,
+        "hp_regen": 0,
+        "max_cost": 100,
+        "cost_regen": 0,
+        "attack_power": 502,
+        "spell_power": 0,
+        "main_weapon_min_damage": 284,
+        "main_weapon_max_damage": 591,
+        "weapon_spell_damage_min": 0,
+        "weapon_spell_damage_max": 0,
+        "hit_rating": 0,
+        "hit_chance": 0,
+        "spell_hit_chance": 0,
+        "critical_rating": 0,
+        "spell_critical_chance": 0,
+        "critical_chance": 0,
+        "critical_power": 0,
+        "critical_modifier": 1,
+        "haste_rating": 0,
+        "haste": 0,
+        "armor": 3725,
+        "armor_reduce": 0,
+        "spell_armor": 0,
+        "spell_armor_reduce": 0,
+        "dodge_rating": 0,
+        "dodge_chance": 0,
+        "parry_rating": 0,
+        "parry_chance": 0,
+        "parry_amount": 0,
+        "block_rating": 0,
+        "block_chance": 0,
+        "block_reduce_rating": 0,
+        "block_reduce": 0,
+        "resist_rating": 0,
+        "spell_resist_chance": 0,
+        "rc_resist_rating": 0,
+        "rc_resist_chance": 0,
+        "push_block_amount": null
+      },
+      "installed_direct_outcome_inputs": {
+        "dodge_chance": 0,
+        "gap_miss_same_level": 0,
+        "block_chance_physical": 0,
+        "parry_chance_physical": 0,
+        "parry_amount": 0
+      },
+      "candidate_overlays": {
+        "technique": 92,
+        "critical_rating": 92,
+        "haste_rating": 46,
+        "rc_resist_rating": 1165,
+        "resist_rating": 17,
+        "dodge_rating": [
+          227
+        ],
+        "attack_power": 517,
+        "critical_power": 0.1,
+        "critical_chance": 0.02,
+        "dodge_chance": 0.03
+      },
+      "conditional_controls": {},
+      "primary_resource": {
+        "label": "Malevolence",
+        "capacity": 100,
+        "character_info_literal_or_cap": 100
+      },
+      "resource_recovery": {
+        "hp_release_periodic": null,
+        "hp_candidate_peaceful_per_second": 117,
+        "hp_candidate_arena_fighting_per_second": 0,
+        "mp_release_named_per_second": null,
+        "mp_candidates_peaceful_combat_per_second": []
+      }
+    }
+  ],
+  "reconciled_dependent_artifacts": [
+    "installed-1c0961b6-top-gear-six-heroes-projection.json",
+    "installed-1c0961b6-top-gear-stances-and-nodes.json",
+    "installed-681d4c7a-hit-and-dodge-separation-controls.json",
+    "installed-1c0961b6-top-gear-damage-matrix.json",
+    "installed-681d4c7a-top-gear-critical-result-controls.json",
+    "installed-681d4c7a-pvp-node-budget-and-pairwise-controls.json"
+  ],
+  "summary": {
+    "distinct_heroes": 6,
+    "saved_and_planned_stances": 14,
+    "active_stances": 6,
+    "types_per_stance": 46,
+    "early_class_level_rows": 24
+  }
+}

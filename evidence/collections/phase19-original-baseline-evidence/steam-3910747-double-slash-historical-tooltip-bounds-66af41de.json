@@ -1,0 +1,207 @@
+{
+  "steam_build": 3910747,
+  "source": {
+    "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+    "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "formula": {
+      "1320010": {
+        "N_sw": "0.491",
+        "N_sa": "0.203",
+        "N_lv": "0.261",
+        "dealingAmount": "1"
+      },
+      "1310030": {
+        "N_sw": "0.254",
+        "N_sa": "0.108",
+        "N_lv": "0.14",
+        "dealingAmount": "1"
+      }
+    },
+    "damage_growth_nodes": [
+      321011,
+      321012,
+      321013,
+      321014,
+      321015
+    ],
+    "growth_fields": [
+      "N_sw",
+      "N_sws",
+      "N_sa",
+      "N_sps",
+      "dealingAmount"
+    ],
+    "level_coefficient_modified": false,
+    "legal_rank_at_SP20": 4,
+    "preview_changes_for_double_slash": "No modifications to damage coefficients in its direct left or right nodes"
+  },
+  "historical_source": {
+    "video": "ObcI1luEnb0",
+    "date": "2018-09-22",
+    "sha256": "66ddb7b6f48bfaf6ed9439222f441d73b71a5012d5f4eff047d54ba85473321d",
+    "comparison_sheet": "assassin-steam-aeo-double-slash-per-hit-comparison.png",
+    "comparison_sha256": "27d9d919f931cc5e97fb0ae89eb4e6e86a71726768447545b7bd57954dec712a",
+    "tooltips": {
+      "Mutilate": 1208,
+      "Double Slash": 443,
+      "frames_s": [
+        32.3,
+        34.3
+      ]
+    },
+    "fractional_visible_ratio_lower_bound": 2.720720720720721,
+    "video_scope": "Historical Steam client; same-character skill book and consecutive casts on a single training target. Retail build and server region not visible.",
+    "disposition": "The archive supports separate outputs and the historical model only. Identical effective W/FP/PCLevel and recorded node effects cannot produce the pair from 3910747 preview. Cause is unresolved.",
+    "combat_columns": {
+      "both_critical": {
+        "frames_s": [
+          49.167,
+          49.367
+        ],
+        "amounts": [
+          2142,
+          2041
+        ]
+      },
+      "critical_then_ordinary": {
+        "frames_s": [
+          50.8,
+          51.1
+        ],
+        "amounts": [
+          2268,
+          1115
+        ]
+      }
+    },
+    "factor_if_constant_first_to_second_ratio_and_equal_crit_multiplier": {
+      "unrounded_candidate": 1.9381693484568716,
+      "rounding_range_around_candidate": [
+        1.9355290292475125,
+        1.9403944166882183
+      ],
+      "first_to_second_reference": 1.049485546300833,
+      "other_multipliers": [
+        {
+          "multiplier": 2.0,
+          "required_ratio": 1.0170403587443946,
+          "relative_shift_vs_reference": -0.03091532577156423
+        },
+        {
+          "multiplier": 1.3,
+          "required_ratio": 1.5646774749913763,
+          "relative_shift_vs_reference": 0.4908994988129781
+        }
+      ],
+      "scope": "One conditional historical estimate. Independent per-hit draws, changed buffs and different target conditions can break the assumed shared ratio."
+    }
+  },
+  "bounds": {
+    "level_and_power_scope": "Inputs Weapon Damage, Fighting Power and PCLevel used by both tooltips, all nonnegative and unchanged. Denominator is positive by the constant term.",
+    "rows": [
+      {
+        "rank": 0,
+        "ratios": {
+          "N_sw": 1.9330708661417322,
+          "N_sa": 1.8796296296296295,
+          "N_lv": 1.8642857142857143,
+          "dealingAmount": 1.0
+        },
+        "upper_base_ratio": 1.9330708661417322,
+        "visible_mutilate_max_if_double_displays_443": 858,
+        "min_ratio_multiplier_to_match_archive": 1.4074604135703932
+      },
+      {
+        "rank": 1,
+        "ratios": {
+          "N_sw": 2.0297244094488187,
+          "N_sa": 1.9736111111111112,
+          "N_lv": 1.8642857142857143,
+          "dealingAmount": 1.05
+        },
+        "upper_base_ratio": 2.0297244094488187,
+        "visible_mutilate_max_if_double_displays_443": 901,
+        "min_ratio_multiplier_to_match_archive": 1.3404384891146601
+      },
+      {
+        "rank": 2,
+        "ratios": {
+          "N_sw": 2.1263779527559055,
+          "N_sa": 2.0675925925925926,
+          "N_lv": 1.8642857142857143,
+          "dealingAmount": 1.1
+        },
+        "upper_base_ratio": 2.1263779527559055,
+        "visible_mutilate_max_if_double_displays_443": 944,
+        "min_ratio_multiplier_to_match_archive": 1.2795094668821756
+      },
+      {
+        "rank": 3,
+        "ratios": {
+          "N_sw": 2.223031496062992,
+          "N_sa": 2.161574074074074,
+          "N_lv": 1.8642857142857143,
+          "dealingAmount": 1.15
+        },
+        "upper_base_ratio": 2.223031496062992,
+        "visible_mutilate_max_if_double_displays_443": 987,
+        "min_ratio_multiplier_to_match_archive": 1.2238786204959942
+      },
+      {
+        "rank": 4,
+        "ratios": {
+          "N_sw": 2.3196850393700785,
+          "N_sa": 2.2555555555555555,
+          "N_lv": 1.8642857142857143,
+          "dealingAmount": 1.2
+        },
+        "upper_base_ratio": 2.3196850393700785,
+        "visible_mutilate_max_if_double_displays_443": 1029,
+        "min_ratio_multiplier_to_match_archive": 1.1728836779753278
+      },
+      {
+        "rank": 5,
+        "ratios": {
+          "N_sw": 2.4163385826771653,
+          "N_sa": 2.349537037037037,
+          "N_lv": 1.8642857142857143,
+          "dealingAmount": 1.25
+        },
+        "upper_base_ratio": 2.4163385826771653,
+        "visible_mutilate_max_if_double_displays_443": 1072,
+        "min_ratio_multiplier_to_match_archive": 1.1259683308563146
+      }
+    ]
+  },
+  "installed": {
+    "commit": "66af41ded2902d228c1d672ceea04941bcb2e164",
+    "normal_double_launch_count": 1,
+    "apply_s_before_acceleration": 0.2,
+    "source_durations_s": [
+      0.18,
+      0.457
+    ],
+    "launch_cost": 8,
+    "impacts_chain": [
+      "server/starter_campaign.py:7744",
+      "server/starter_campaign.py:8380",
+      "server/starter_campaign.py:8508",
+      "server/starter_campaign.py:9284"
+    ],
+    "missed_sid_set_outcomes_in_arena": [
+      "MISS",
+      "DODGE"
+    ],
+    "two_impact_reuse_control": {
+      "both_hits": 50,
+      "hit_and_miss_either_order": 20,
+      "both_miss": 20,
+      "policy_candidate_if_aggregating_full_cast": {
+        "both_hits": 50,
+        "hit_and_miss_either_order": 50,
+        "both_miss": 0
+      }
+    },
+    "affected_path_scope": "Projection of adding a second timestamp only. Current build executes one impact. Original Steam continuation behavior remains unverified."
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "issues": [
+    87,
+    975,
+    1013
+  ],
+  "steam_build": 3910747,
+  "modifier_data": [
+    {
+      "name": "Succulent Light Monster Leg",
+      "item_cid": 9911110,
+      "verified_item": {
+        "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+        "line": 18962
+      },
+      "apply": {
+        "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+        "line": 18964
+      },
+      "status_cid": 640192,
+      "status_definition": {
+        "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+        "line": 4851
+      },
+      "duration_seconds": 1800,
+      "tooltip": {
+        "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG",
+        "line": 15540
+      },
+      "changes": [
+        {
+          "param": "dodge_chance",
+          "op": "inc",
+          "value": 0.45,
+          "source": {
+            "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+            "line": 4852
+          }
+        },
+        {
+          "param": "block_chance",
+          "op": "inc",
+          "value": 0.45,
+          "source": {
+            "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+            "line": 4853
+          }
+        },
+        {
+          "param": "receive_deal_amplification",
+          "op": "percent_dec",
+          "value": 5.7,
+          "source": {
+            "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+            "line": 4854
+          }
+        }
+      ],
+      "remaining_damage_multiplier_with_no_other_amplification": 0.943
+    },
+    {
+      "name": "Succulent Light Meat Pie",
+      "item_cid": 9911111,
+      "verified_item": {
+        "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+        "line": 18967
+      },
+      "apply": {
+        "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+        "line": 18969
+      },
+      "status_cid": 640193,
+      "status_definition": {
+        "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+        "line": 4856
+      },
+      "duration_seconds": 1800,
+      "tooltip": {
+        "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG",
+        "line": 15541
+      },
+      "changes": [
+        {
+          "param": "dodge_chance",
+          "op": "inc",
+          "value": 0.095,
+          "source": {
+            "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+            "line": 4857
+          }
+        },
+        {
+          "param": "block_chance",
+          "op": "inc",
+          "value": 0.095,
+          "source": {
+            "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+            "line": 4858
+          }
+        },
+        {
+          "param": "receive_deal_amplification",
+          "op": "percent_dec",
+          "value": 20.0,
+          "source": {
+            "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+            "line": 4859
+          }
+        }
+      ],
+      "remaining_damage_multiplier_with_no_other_amplification": 0.8
+    }
+  ],
+  "class_action_gates_compared_to_local_source": [
+    {
+      "class": "guardian",
+      "block_tooltip": true,
+      "dodge_tooltip": true,
+      "direct_dodge_checked_in_local_code": false,
+      "direct_physical_block_checked_in_local_code_when_positive": true
+    },
+    {
+      "class": "berserker",
+      "block_tooltip": false,
+      "dodge_tooltip": true,
+      "direct_dodge_checked_in_local_code": false,
+      "direct_physical_block_checked_in_local_code_when_positive": true
+    },
+    {
+      "class": "assassin",
+      "block_tooltip": false,
+      "dodge_tooltip": true,
+      "direct_dodge_checked_in_local_code": true,
+      "direct_physical_block_checked_in_local_code_when_positive": true
+    },
+    {
+      "class": "ranger",
+      "block_tooltip": false,
+      "dodge_tooltip": true,
+      "direct_dodge_checked_in_local_code": false,
+      "direct_physical_block_checked_in_local_code_when_positive": true
+    },
+    {
+      "class": "mage",
+      "block_tooltip": false,
+      "dodge_tooltip": true,
+      "direct_dodge_checked_in_local_code": true,
+      "direct_physical_block_checked_in_local_code_when_positive": true
+    },
+    {
+      "class": "paladin",
+      "block_tooltip": true,
+      "dodge_tooltip": false,
+      "direct_dodge_checked_in_local_code": false,
+      "direct_physical_block_checked_in_local_code_when_positive": true
+    }
+  ],
+  "combat_source": {
+    "snapshot_description": "Local static source snapshot, without a live-server or installation assessment.",
+    "allow_direct_dodge_only_for_two_classes": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/server/starter_campaign.py",
+      "line": 1626
+    },
+    "read_direct_block_chance_without_class_gate": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/server/starter_campaign.py",
+      "line": 1635
+    },
+    "block_only_physical_in_local_policy": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/server/starter_campaign.py",
+      "line": 1636
+    },
+    "shared_resolver_route": [
+      {
+        "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/server/arena_impacts.py",
+        "line": 277
+      },
+      {
+        "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/server/starter_campaign.py",
+        "line": 1690
+      }
+    ],
+    "source_hashes": {
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/server/starter_campaign.py": "6d1359563b5a94fd7d0f531ba8674a907e7156cce2859d631b1c9356fb4ecf3d",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/server/arena_impacts.py": "9e37a8d98d50ab80482ea9ca83a9555eb1c0c29947ba899988ba64aa14b5ef7d"
+    }
+  },
+  "steam_character_info": {
+    "default_dodge": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "line": 212
+    },
+    "paladin_dodge_excluded": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "line": 213
+    },
+    "default_block_excluded": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "line": 226
+    },
+    "block_guardian": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "line": 227
+    },
+    "block_paladin": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "line": 228
+    }
+  },
+  "scope": "Direct effects provide controlled inputs for each channel and class. No use of these items in the arena or on a given character is asserted. The two food items add no raw ratings and grant no direct BlockReduce. Native passive conversions, precise roll order, and magic-block eligibility remain open."
+}

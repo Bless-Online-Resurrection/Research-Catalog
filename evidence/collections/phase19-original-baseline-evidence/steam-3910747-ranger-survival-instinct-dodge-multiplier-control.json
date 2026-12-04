@@ -1,0 +1,99 @@
+{
+  "target": "Steam 3910747",
+  "fields": {
+    "DodgeRating": 30,
+    "DodgeChance": 41
+  },
+  "skill": {
+    "cid": 432060,
+    "code": "Ra_DancingTapDance",
+    "pc_level": 6,
+    "category": "passive",
+    "installation": "true",
+    "incoming_single_hit_max_hp_fraction": 0.07
+  },
+  "statuses": [
+    {
+      "cid": 4320600,
+      "name": "Ra_DancingTapDance#1",
+      "seconds": 0,
+      "icon": "none",
+      "params": []
+    },
+    {
+      "cid": 4320601,
+      "name": "Ra_DodgeChanceUp#1",
+      "seconds": 4,
+      "icon": "self",
+      "params": [
+        {
+          "param_type": "dodge_rating",
+          "param_change_type": "percent_inc",
+          "value": "500"
+        }
+      ]
+    },
+    {
+      "cid": 4320602,
+      "name": "Ra_DodgeChanceUp#1_1",
+      "seconds": 5,
+      "icon": "self",
+      "params": []
+    }
+  ],
+  "effect_rule": "If active and no other percentage modifiers apply, raw DodgeRating becomes 6 * neutral DodgeRating.",
+  "bobby_conditional": {
+    "hp": 10787,
+    "first_integer_loss_if_applied_hp_loss_is_checked": 756,
+    "before": [
+      183,
+      184
+    ],
+    "during": [
+      1098,
+      1104
+    ],
+    "passive_selection_verified": false
+  },
+  "curve_discriminator": {
+    "base_historical_rating": 192,
+    "historical_tooltip_percent": 5.31,
+    "hypothetical_boosted_rating": 1152,
+    "central": {
+      "linear_percent": 31.86,
+      "saturation_percent": 25.175819834057684
+    },
+    "low": {
+      "linear_percent": 31.83000236749649,
+      "saturation_percent": 25.157085059212726
+    },
+    "high": {
+      "linear_percent": 31.88999891281128,
+      "saturation_percent": 25.194548007956953
+    },
+    "conditions": "The base screenshot is treated as pure rating chance for this comparison. Hold level and direct modifiers constant. The second chance was not observed."
+  },
+  "limits": "Exact damage stage, proc cooldown at runtime, and original rating-to-chance curve remain open.",
+  "sources": [
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-defence-item-inputs-and-tooltip-bounds.json",
+      "sha256": "b7a7f8c48db3bc58880e88c75580e9bc3de70d4e524e80162a00cc002b7aeb8a"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level45-june2018-steam-inferno-info.png",
+      "sha256": "fdd64414f7f70b3979bfae4410021e433ab153aa96b8de0f0d4011160e6e8114"
+    }
+  ]
+}

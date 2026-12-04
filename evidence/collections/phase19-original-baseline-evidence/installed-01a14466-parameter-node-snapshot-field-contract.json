@@ -1,0 +1,262 @@
+{
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "steam_build": 3910747,
+  "issues": [
+    1013,
+    975,
+    942,
+    947,
+    948
+  ],
+  "num_direct_change_rows": 190,
+  "nodes_with_direct_changes": 175,
+  "direct_changes_by_parameter": {
+    "agility": 6,
+    "armor": 18,
+    "attack_power": 9,
+    "balance": 4,
+    "block_rating": 5,
+    "block_reduce_rating": 1,
+    "critical_rating": 12,
+    "dodge_rating": 17,
+    "haste_rating": 12,
+    "hit_rating": 12,
+    "intelligence": 3,
+    "parry_rating": 3,
+    "quickness": 2,
+    "rc_resist_rating": 15,
+    "resist_rating": 12,
+    "spell_armor": 20,
+    "spell_power": 3,
+    "stamina": 18,
+    "strength": 9,
+    "technique": 6,
+    "wisdom": 3
+  },
+  "outside_mage_changes_on_mage_only_shared_fields": {
+    "dodge_rating": 14,
+    "haste_rating": 10,
+    "hit_rating": 10,
+    "resist_rating": 9,
+    "technique": 4
+  },
+  "missing_snapshot_field_rows": [
+    {
+      "param_type": "balance",
+      "value": "20",
+      "class": "guardian",
+      "node_cid": 103021,
+      "threshold_pc_sp": [
+        13,
+        0
+      ],
+      "attached_status": "nil",
+      "wire_type": 13,
+      "entry_and_level_field": "PawnParam1st.Balance",
+      "candidate_with_current_gear": {
+        "hero": "Hierionguard",
+        "old_new_class_stat": [
+          78,
+          98
+        ],
+        "old_new_critical_rating_contribution": [
+          58,
+          73
+        ],
+        "old_new_haste_rating_contribution": [
+          58,
+          73
+        ]
+      }
+    },
+    {
+      "param_type": "balance",
+      "value": "20",
+      "class": "guardian",
+      "node_cid": 103060,
+      "threshold_pc_sp": [
+        16,
+        0
+      ],
+      "attached_status": "guardian_parameter_page4_node03_paramgrowth",
+      "wire_type": 13,
+      "entry_and_level_field": "PawnParam1st.Balance",
+      "candidate_with_current_gear": {
+        "hero": "Hierionguard",
+        "old_new_class_stat": [
+          78,
+          98
+        ],
+        "old_new_critical_rating_contribution": [
+          58,
+          73
+        ],
+        "old_new_haste_rating_contribution": [
+          58,
+          73
+        ]
+      }
+    },
+    {
+      "param_type": "balance",
+      "value": "20",
+      "class": "ranger",
+      "node_cid": 451020,
+      "threshold_pc_sp": [
+        13,
+        0
+      ],
+      "attached_status": "nil",
+      "wire_type": 13,
+      "entry_and_level_field": "PawnParam1st.Balance",
+      "candidate_with_current_gear": {
+        "hero": "Bobby",
+        "old_new_class_stat": [
+          92,
+          112
+        ],
+        "old_new_critical_rating_contribution": [
+          69,
+          84
+        ],
+        "old_new_haste_rating_contribution": [
+          69,
+          84
+        ]
+      }
+    },
+    {
+      "param_type": "balance",
+      "value": "20",
+      "class": "ranger",
+      "node_cid": 453030,
+      "threshold_pc_sp": [
+        16,
+        0
+      ],
+      "attached_status": "Ranger_Parameter_Growth_Page3_Node_03",
+      "wire_type": 13,
+      "entry_and_level_field": "PawnParam1st.Balance",
+      "candidate_with_current_gear": {
+        "hero": "Bobby",
+        "old_new_class_stat": [
+          92,
+          112
+        ],
+        "old_new_critical_rating_contribution": [
+          69,
+          84
+        ],
+        "old_new_haste_rating_contribution": [
+          69,
+          84
+        ]
+      }
+    },
+    {
+      "param_type": "quickness",
+      "value": "20",
+      "class": "paladin",
+      "node_cid": 742020,
+      "threshold_pc_sp": [
+        13,
+        0
+      ],
+      "attached_status": "nil",
+      "wire_type": 14,
+      "entry_and_level_field": "PawnParam1st.Quickness",
+      "candidate_with_current_gear": {
+        "hero": "Paladin",
+        "old_new_class_stat": [
+          117,
+          137
+        ],
+        "old_new_critical_rating_contribution": [
+          58,
+          68
+        ],
+        "old_new_haste_rating_contribution": [
+          117,
+          137
+        ]
+      }
+    },
+    {
+      "param_type": "quickness",
+      "value": "40",
+      "class": "paladin",
+      "node_cid": 744030,
+      "threshold_pc_sp": [
+        16,
+        0
+      ],
+      "attached_status": "paladin_parameter_page4_node03_paramgrowth",
+      "wire_type": 14,
+      "entry_and_level_field": "PawnParam1st.Quickness",
+      "candidate_with_current_gear": {
+        "hero": "Paladin",
+        "old_new_class_stat": [
+          117,
+          157
+        ],
+        "old_new_critical_rating_contribution": [
+          58,
+          78
+        ],
+        "old_new_haste_rating_contribution": [
+          117,
+          157
+        ]
+      }
+    }
+  ],
+  "additional_status_effects": {
+    "Ranger_Parameter_Growth_Page3_Node_03": {
+      "cid": 4503030,
+      "effect_rows": [
+        {
+          "param_type": "hp_regen",
+          "param_change_type": "percent_inc",
+          "value": "5",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "paladin_parameter_page4_node03_paramgrowth": {
+      "cid": 7513020,
+      "effect_rows": [
+        {
+          "param_type": "hp_regen",
+          "param_change_type": "percent_inc",
+          "value": "5",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "guardian_parameter_page4_node03_paramgrowth": {
+      "cid": 1440048,
+      "effect_rows": [
+        {
+          "param_type": "hp_regen",
+          "param_change_type": "percent_inc",
+          "value": "5",
+          "modifyHPorMP": "true"
+        }
+      ]
+    }
+  },
+  "current_scope": "These six nodes are currently blocked by graph or effect support. This is a failure risk of a future partial implementation that passes them through the existing dynamic parameter accumulator.",
+  "conditional_failure": "SC329 accepts a dynamic wire ID. Entry skips names absent from CHARACTER_PARAMETER_FIELDS. level_parameters indexes the missing field before StarterStore.advance; this raises KeyError for balance/quickness before quest progress.",
+  "source_hashes": {
+    "combat_parameters.py": "21126c829b6beaec9c87e8739af8000e84982b9b423f4d2f5b3e3e9fb9bf0660",
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "bless_protocol/item_stat_types.json": "f1fda60c82b1dbf1f651086372611f949c37241facd33357e6007bb7700b1d46",
+    "bless_protocol/world_entry_fields.json": "cd7fd31a01e9703c6a12b20b6311a58649b8b1f3e33679fadac3137065184f84",
+    "bless_protocol/level_update_fields.json": "235e7941c83b9d574702763ed9ca2c06cabb6bfd9d016765d0dd6a528d2afe2f"
+  },
+  "table_hashes": {
+    "installed-681d4c7a-full-parameter-node-routing.json": "a5a46316f99710a0a11a7215b88c2fbeff79324bc529bb3fa3c859774b9daa43",
+    "installed-1c0961b6-top-gear-rating-candidates.json": "43ec5b68cce569bfcba38b9a09689fe0018c432c7a2222b017042c7e68d7fe3e",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  }
+}

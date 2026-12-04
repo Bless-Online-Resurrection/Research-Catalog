@@ -1,0 +1,99 @@
+{
+  "scope": {
+    "authored_steam_build": 3910747,
+    "release_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "hero": "Rrr",
+    "snapshot_max_hp": 4950
+  },
+  "stance_switch": {
+    "threshold_anger_for_additional_effect_at_switch": 20,
+    "threshold_checks_pre_debit": "implied by both tooltips and threshold case; no original server execution observed",
+    "original_entry_or_exit": null,
+    "Gale": {
+      "stance_cid": 200010,
+      "base_cid": 233030,
+      "base_anger_debit_max": 20,
+      "parry_amount_multiplier": 1.05,
+      "additional_cid": 250000
+    },
+    "Anger": {
+      "stance_cid": 200020,
+      "base_cid": 233120,
+      "base_anger_debit_max": 30,
+      "critical_chance_delta_fraction": 0.05,
+      "additional_cid": 250001
+    },
+    "duration_seconds": 5,
+    "release": {
+      "base_effect_used": "previous stance",
+      "berserker_switch_anger_debit_bound": false,
+      "additional_status_bound": false
+    }
+  },
+  "blood_leech": {
+    "status_cid": 250000,
+    "direct_skill_cid": 220063,
+    "heal_fraction_of_damage": 0.1,
+    "damage_reduction_fraction": "1/3",
+    "standalone_skill_tooltip_heal_cap_fraction_max_hp": 0.1,
+    "original_cap_scope": null,
+    "release_standalone_skill_cap_scope": "per cast, from maximum HP at first eligible impact",
+    "release_rrr_standalone_skill_heal_cap_hp": 495
+  },
+  "blood_frenzy": {
+    "status_cid": 250001,
+    "direct_skill_cid": 220061,
+    "healing_immunity": "AllHeal",
+    "movement_speed_multiplier": 1.3,
+    "missing_hp_cost_fraction": 0.025,
+    "rrr_raw_cost_by_current_hp": {
+      "4950": 0,
+      "2475": 61.875,
+      "1000": 98.75
+    },
+    "additional_damage_coefficient": null,
+    "cost_rounding": null,
+    "can_cost_kill_caster": null,
+    "cost_execution_phase": null,
+    "release_standalone_skill": "rejected before cost and recovery"
+  },
+  "gale_passive_boundary_at_50_anger": {
+    "ENG": false,
+    "KOR": true,
+    "release": false,
+    "original_runtime": null
+  },
+  "sources": [
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/KOR/PCSkillInfo.KOR",
+      "sha256": "3cd89f61f8a304e411d20299704c305887fbe4bf055cef9f2c01e13c087a66ca"
+    },
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/server-source.zip",
+      "sha256": "f73d7ede920a5c9c22f81b58f9dfd2a53f2f2c979dbcc88cae053510c1d2f288"
+    }
+  ],
+  "publisher_patch": {
+    "patch": "v1.4.0.0",
+    "date": "2018-07-19",
+    "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1532395699",
+    "supports": [
+      "Gale max Anger cost 20",
+      "Anger max Anger cost 30",
+      "Both additional effects require at least 20 Anger at switch",
+      "Duration 5 sec"
+    ]
+  }
+}

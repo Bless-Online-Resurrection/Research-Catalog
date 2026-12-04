@@ -1,0 +1,817 @@
+{
+  "comparison_scope": "Обычные уровни 1–6 после вводной сцены. Steam — реконструкция Bless Online 3910747. V3 CL63683 — расчёт без вещей, баффов, событий и нормализации мира.",
+  "owner_observations": {
+    "status": "original table not recovered",
+    "codex_project_scope_rollouts": 139,
+    "recovered_format_sample_thread": "01a1f057-a1b7-7822-943d-ade350b5ca44",
+    "recovered_format_sample_utc": "2026-11-19T22:37:17Z",
+    "scope": "Поиск по протоколам сообщений и индексированной истории. Приведённый пользователем поздний пример формата не использован как измерение.",
+    "local_recheck": {
+      "unique_user_texts": 774,
+      "project_rollouts": 139,
+      "legacy_and_current_ao_databases_contain_bless_project": false,
+      "app_chat_sample_checked": "Города Bless Online",
+      "outcome": "The prior format example is the only level-pair list recovered on this recheck."
+    }
+  },
+  "authorized_temporary_rule": {
+    "thread": "codex://threads/01a1dbe5-ac45-72f0-918c-35708b3efc29",
+    "utc": "2026-11-17T06:04:19Z",
+    "item_ordinal": 112732,
+    "rule": "100 × уровень для HP и MP Мага, временно",
+    "scope": "Решение проекта. Позднее по №1013 согласовали замену HP на формулу от Выносливости. Расчёт нового MaxMP имеет отдельное основание."
+  },
+  "v3_assassin_and_paladin_legacy": true,
+  "v3_nonmana_guardian_max_cost_level1": 480.6141662597656,
+  "sources": {
+    "steam-core-progression-1-50.json": "3df05a47aae8da0ade06c7741c30dbb88bf445aaba2e384b1d0ec02b62f1e5db",
+    "base-resource-inputs.json": "7411fc4844f17a929626adc8261faa51786b17316b3c5ed36ced2691f78cbce5",
+    "mage-level1-5-september2019-jony-resources-and-growth.json": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950"
+  },
+  "direct_final_mage_aqua_elf": [
+    {
+      "level": 1,
+      "second": 1780,
+      "hp": 1311,
+      "mp": 224
+    },
+    {
+      "level": 2,
+      "second": 2465,
+      "hp": 1380,
+      "mp": 252
+    },
+    {
+      "level": 3,
+      "second": 2777,
+      "hp": 1426,
+      "mp": 280
+    }
+  ],
+  "rows": {
+    "guardian": [
+      {
+        "level": 1,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1575,
+        "steam_mp": null,
+        "v3_hp": 485,
+        "v3_cost_intrinsic": 480.6141662597656,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1090
+      },
+      {
+        "level": 2,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1675,
+        "steam_mp": null,
+        "v3_hp": 575,
+        "v3_cost_intrinsic": 569.80029296875,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1100
+      },
+      {
+        "level": 3,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1750,
+        "steam_mp": null,
+        "v3_hp": 675,
+        "v3_cost_intrinsic": 668.89599609375,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1075
+      },
+      {
+        "level": 4,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1825,
+        "steam_mp": null,
+        "v3_hp": 790,
+        "v3_cost_intrinsic": 782.8560180664062,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1035
+      },
+      {
+        "level": 5,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1900,
+        "steam_mp": null,
+        "v3_hp": 915,
+        "v3_cost_intrinsic": 906.7256469726562,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 985
+      },
+      {
+        "level": 6,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1975,
+        "steam_mp": null,
+        "v3_hp": 1050,
+        "v3_cost_intrinsic": 1040.5048828125,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 925
+      }
+    ],
+    "berserker": [
+      {
+        "level": 1,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1525,
+        "steam_mp": null,
+        "v3_hp": 460,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1065
+      },
+      {
+        "level": 2,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1600,
+        "steam_mp": null,
+        "v3_hp": 545,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1055
+      },
+      {
+        "level": 3,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1675,
+        "steam_mp": null,
+        "v3_hp": 640,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1035
+      },
+      {
+        "level": 4,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1750,
+        "steam_mp": null,
+        "v3_hp": 750,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1000
+      },
+      {
+        "level": 5,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1800,
+        "steam_mp": null,
+        "v3_hp": 870,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 930
+      },
+      {
+        "level": 6,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1875,
+        "steam_mp": null,
+        "v3_hp": 1000,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 875
+      }
+    ],
+    "ranger": [
+      {
+        "level": 1,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1334,
+        "steam_mp": null,
+        "v3_hp": 365,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 969
+      },
+      {
+        "level": 2,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1380,
+        "steam_mp": null,
+        "v3_hp": 430,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 950
+      },
+      {
+        "level": 3,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1426,
+        "steam_mp": null,
+        "v3_hp": 505,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 921
+      },
+      {
+        "level": 4,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1495,
+        "steam_mp": null,
+        "v3_hp": 595,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 900
+      },
+      {
+        "level": 5,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1541,
+        "steam_mp": null,
+        "v3_hp": 685,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 856
+      },
+      {
+        "level": 6,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1587,
+        "steam_mp": null,
+        "v3_hp": 790,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 797
+      }
+    ],
+    "mage": [
+      {
+        "level": 1,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1311,
+        "steam_mp": 224,
+        "v3_hp": 340,
+        "v3_cost_intrinsic": 1106.0,
+        "v3_mana": 1106.0,
+        "steam_minus_v3_maxhp": 971
+      },
+      {
+        "level": 2,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1380,
+        "steam_mp": 252,
+        "v3_hp": 400,
+        "v3_cost_intrinsic": 1204.0,
+        "v3_mana": 1204.0,
+        "steam_minus_v3_maxhp": 980
+      },
+      {
+        "level": 3,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1426,
+        "steam_mp": 280,
+        "v3_hp": 475,
+        "v3_cost_intrinsic": 1330.0,
+        "v3_mana": 1330.0,
+        "steam_minus_v3_maxhp": 951
+      },
+      {
+        "level": 4,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1495,
+        "steam_mp": 308,
+        "v3_hp": 550,
+        "v3_cost_intrinsic": 1484.0,
+        "v3_mana": 1484.0,
+        "steam_minus_v3_maxhp": 945
+      },
+      {
+        "level": 5,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1541,
+        "steam_mp": 336,
+        "v3_hp": 640,
+        "v3_cost_intrinsic": 1680.0,
+        "v3_mana": 1680.0,
+        "steam_minus_v3_maxhp": 901
+      },
+      {
+        "level": 6,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1610,
+        "steam_mp": 364,
+        "v3_hp": 735,
+        "v3_cost_intrinsic": 1890.0,
+        "v3_mana": 1890.0,
+        "steam_minus_v3_maxhp": 875
+      }
+    ],
+    "paladin": [
+      {
+        "level": 1,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1575,
+        "steam_mp": 98,
+        "v3_hp": 115,
+        "v3_cost_intrinsic": 98.0,
+        "v3_mana": 98.0,
+        "steam_minus_v3_maxhp": 1460
+      },
+      {
+        "level": 2,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1675,
+        "steam_mp": 98,
+        "v3_hp": 135,
+        "v3_cost_intrinsic": 98.0,
+        "v3_mana": 98.0,
+        "steam_minus_v3_maxhp": 1540
+      },
+      {
+        "level": 3,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1750,
+        "steam_mp": 112,
+        "v3_hp": 150,
+        "v3_cost_intrinsic": 112.0,
+        "v3_mana": 112.0,
+        "steam_minus_v3_maxhp": 1600
+      },
+      {
+        "level": 4,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1825,
+        "steam_mp": 112,
+        "v3_hp": 165,
+        "v3_cost_intrinsic": 112.0,
+        "v3_mana": 112.0,
+        "steam_minus_v3_maxhp": 1660
+      },
+      {
+        "level": 5,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1900,
+        "steam_mp": 126,
+        "v3_hp": 180,
+        "v3_cost_intrinsic": 126.0,
+        "v3_mana": 126.0,
+        "steam_minus_v3_maxhp": 1720
+      },
+      {
+        "level": 6,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1975,
+        "steam_mp": 126,
+        "v3_hp": 195,
+        "v3_cost_intrinsic": 126.0,
+        "v3_mana": 126.0,
+        "steam_minus_v3_maxhp": 1780
+      }
+    ],
+    "assassin": [
+      {
+        "level": 1,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1450,
+        "steam_mp": null,
+        "v3_hp": 90,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1360
+      },
+      {
+        "level": 2,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1500,
+        "steam_mp": null,
+        "v3_hp": 100,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1400
+      },
+      {
+        "level": 3,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1550,
+        "steam_mp": null,
+        "v3_hp": 110,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1440
+      },
+      {
+        "level": 4,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1625,
+        "steam_mp": null,
+        "v3_hp": 125,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1500
+      },
+      {
+        "level": 5,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1675,
+        "steam_mp": null,
+        "v3_hp": 135,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1540
+      },
+      {
+        "level": 6,
+        "owner_hp": null,
+        "owner_mp": null,
+        "steam_hp": 1725,
+        "steam_mp": null,
+        "v3_hp": 145,
+        "v3_cost_intrinsic": 0.0,
+        "v3_mana": null,
+        "steam_minus_v3_maxhp": 1580
+      }
+    ]
+  },
+  "required_levels_comparison_and_event_crosscheck": {
+    "scope": "Twenty-four required class/level rows. Ordinary neutral class estimates, no equipment/effects. V3 CL63683 raw independently computed. Legacy Paladin/Assassin have no V3 live sample.",
+    "source_hashes": {
+      "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-core-progression-1-50.json": "3df05a47aae8da0ade06c7741c30dbb88bf445aaba2e384b1d0ec02b62f1e5db",
+      "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\Unleashed-v3-MediaFire\\live-measurements\\stat-growth\\v3-neutral-profile.csv": "35f047a880b63b85b47f4a948bd0c647045a75085bb2fb24a4dae720d88b9d96",
+      "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\Unleashed-v3-MediaFire\\live-measurements\\stat-growth\\v3-live-join.csv": "2dfbd2dc24dd1aa0d8a953f629b08210883ee18f1bdf51a3f8792585ae9cfb54",
+      "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\Unleashed-v3-MediaFire\\live-measurements\\stat-growth\\v3-premium-event-reconciliation.json": "115d7c42982fed3b01504c0ebc4565e407e2b37bdca0d4142cfce8e84da7c85f"
+    },
+    "required_levels": [
+      1,
+      5,
+      10,
+      12
+    ],
+    "six_class_rows": {
+      "guardian": [
+        {
+          "pc": 1,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1575,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 485,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 1090,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 2985
+        },
+        {
+          "pc": 5,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1900,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 915,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 985,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 3415
+        },
+        {
+          "pc": 10,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 2275,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 1730,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 545,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 4230
+        },
+        {
+          "pc": 12,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 2425,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 2140,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 285,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 4640
+        }
+      ],
+      "berserker": [
+        {
+          "pc": 1,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1525,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 460,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 1065,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 2960
+        },
+        {
+          "pc": 5,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1800,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 870,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 930,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 3370
+        },
+        {
+          "pc": 10,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 2150,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 1645,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 505,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 4145
+        },
+        {
+          "pc": 12,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 2300,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 2035,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 265,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 4535
+        }
+      ],
+      "ranger": [
+        {
+          "pc": 1,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1334,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 365,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 969,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 2865
+        },
+        {
+          "pc": 5,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1541,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 685,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 856,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 3185
+        },
+        {
+          "pc": 10,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1794,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 1300,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 494,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 3800
+        },
+        {
+          "pc": 12,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1909,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 1605,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 304,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 4105
+        }
+      ],
+      "mage": [
+        {
+          "pc": 1,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1311,
+          "steam_reconstruction_max_mana": 224,
+          "unleashed_v3_neutral_max_hp": 340,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": 1106,
+          "hp_difference_steam_minus_v3_neutral": 971,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 2840
+        },
+        {
+          "pc": 5,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1541,
+          "steam_reconstruction_max_mana": 336,
+          "unleashed_v3_neutral_max_hp": 640,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": 1680,
+          "hp_difference_steam_minus_v3_neutral": 901,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 3140
+        },
+        {
+          "pc": 10,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1840,
+          "steam_reconstruction_max_mana": 476,
+          "unleashed_v3_neutral_max_hp": 1210,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": 3080,
+          "hp_difference_steam_minus_v3_neutral": 630,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 3710
+        },
+        {
+          "pc": 12,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1955,
+          "steam_reconstruction_max_mana": 532,
+          "unleashed_v3_neutral_max_hp": 1500,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": 3850,
+          "hp_difference_steam_minus_v3_neutral": 455,
+          "v3_is_legacy_nonmeasured_class": false,
+          "v3_observed_max_hp_with_event": 4000
+        }
+      ],
+      "paladin": [
+        {
+          "pc": 1,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1575,
+          "steam_reconstruction_max_mana": 98,
+          "unleashed_v3_neutral_max_hp": 115,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": 98,
+          "hp_difference_steam_minus_v3_neutral": 1460,
+          "v3_is_legacy_nonmeasured_class": true,
+          "v3_observed_max_hp_with_event": null
+        },
+        {
+          "pc": 5,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1900,
+          "steam_reconstruction_max_mana": 126,
+          "unleashed_v3_neutral_max_hp": 180,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": 126,
+          "hp_difference_steam_minus_v3_neutral": 1720,
+          "v3_is_legacy_nonmeasured_class": true,
+          "v3_observed_max_hp_with_event": null
+        },
+        {
+          "pc": 10,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 2275,
+          "steam_reconstruction_max_mana": 154,
+          "unleashed_v3_neutral_max_hp": 255,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": 154,
+          "hp_difference_steam_minus_v3_neutral": 2020,
+          "v3_is_legacy_nonmeasured_class": true,
+          "v3_observed_max_hp_with_event": null
+        },
+        {
+          "pc": 12,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 2425,
+          "steam_reconstruction_max_mana": 168,
+          "unleashed_v3_neutral_max_hp": 285,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": 168,
+          "hp_difference_steam_minus_v3_neutral": 2140,
+          "v3_is_legacy_nonmeasured_class": true,
+          "v3_observed_max_hp_with_event": null
+        }
+      ],
+      "assassin": [
+        {
+          "pc": 1,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1450,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 90,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 1360,
+          "v3_is_legacy_nonmeasured_class": true,
+          "v3_observed_max_hp_with_event": null
+        },
+        {
+          "pc": 5,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1675,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 135,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 1540,
+          "v3_is_legacy_nonmeasured_class": true,
+          "v3_observed_max_hp_with_event": null
+        },
+        {
+          "pc": 10,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 1950,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 190,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 1760,
+          "v3_is_legacy_nonmeasured_class": true,
+          "v3_observed_max_hp_with_event": null
+        },
+        {
+          "pc": 12,
+          "owner_record_hp": null,
+          "owner_record_mp": null,
+          "steam_reconstruction_max_hp": 2075,
+          "steam_reconstruction_max_mana": null,
+          "unleashed_v3_neutral_max_hp": 215,
+          "unleashed_v3_neutral_mana_for_corresponding_xml_row": null,
+          "hp_difference_steam_minus_v3_neutral": 1860,
+          "v3_is_legacy_nonmeasured_class": true,
+          "v3_observed_max_hp_with_event": null
+        }
+      ]
+    },
+    "separate_v3_playable_priest_rows": [
+      {
+        "pc": 1,
+        "v3_neutral_max_hp": 410,
+        "v3_native_max_cost_P18": 1106,
+        "v3_observed_max_hp_with_event": 2910
+      },
+      {
+        "pc": 5,
+        "v3_neutral_max_hp": 775,
+        "v3_native_max_cost_P18": 1680,
+        "v3_observed_max_hp_with_event": 3275
+      },
+      {
+        "pc": 10,
+        "v3_neutral_max_hp": 1470,
+        "v3_native_max_cost_P18": 3080,
+        "v3_observed_max_hp_with_event": 3970
+      },
+      {
+        "pc": 12,
+        "v3_neutral_max_hp": 1820,
+        "v3_native_max_cost_P18": 3850,
+        "v3_observed_max_hp_with_event": 4320
+      }
+    ],
+    "event_703800": {
+      "verified_live_class_level_rows": 20,
+      "recorded_hp_bonus": 2500,
+      "source_stamina_bonus": 500,
+      "native_hp_per_stamina": 5,
+      "matches_by_hp": 20,
+      "changes_sign_of_steam_minus_v3_hp_for_16_like_class_live_pairs": true
+    },
+    "evidence_relationships": [
+      "Equal legacy Paladin MP endpoints rely on the same input family and are not independent confirmation.",
+      "Mage 14 per effective Intelligence uses different base Intelligence by game.",
+      "V3 Priest is a separate playable class, not a replacement datum for the legacy Paladin row."
+    ]
+  }
+}

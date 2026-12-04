@@ -1,0 +1,18 @@
+### №924 / M07N402: полный target NPC332011
+
+Адресный ответ на7368520340. В сохранённом исходном NPCInfo.xml Steam3910747 найден ровно один узел npc_id332011/code_nameM07_1_betrayer: rootposition1=9405, строка41429. Ниже полный узел со всеми32атрибутами и обоими дочерними элементами; namespace/свойства сохранены, сериализация нормализована, это не побайтная копия исходного текста.
+
+NPCInfo.xml SHA256 `7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161`; исходный BLML SHA256 `e9839687570345ec060ae62fbfc71d3781993a16d5948955ccf5b78fc6ec832b`. XML SHA совпал с extraction-manifest.
+
+```xml
+<bl:npcInfo xmlns:bl="http://bless-comm/BLGame" bl:npc_id="332011" bl:code_name="M07_1_betrayer" bl:local_name="$*npcInfo-M07_1_betrayer-local_name" bl:npc_category="mute" bl:merchant_category="etc" bl:hate_pvp="false" bl:npc_grade="Normal" bl:npc_production_category="Lego_C" bl:faction="General_NPC" bl:lego_npc_race="sylvanElf" bl:lego_npc_gender="male" bl:collision_cylinder_radius="4" bl:collision_cylinder_height="21" bl:show_condition_phase="all" bl:audible_range="6" bl:require_lumena_add_looting="0" bl:skill_list="M07_1_betrayer_Guardian_1_1" bl:aggressive_type="aggressive" bl:level="41" bl:validation_check="true" bl:hide_category="0" bl:taming_chance_in_HP="nil" bl:apply_build="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true" bl:occupation_aggrolist="false" bl:mesh_loading="default" bl:attack_message="true">
+    <bl:npcMovePhysicsInfo bl:base_run_forward_speed="6.3" bl:run_forward_speed="7" bl:base_run_backward_speed="0" bl:base_walk_forward_speed="1.575" bl:walk_forward_speed="1.575" bl:max_step_height="10" />
+    <bl:paramInfo bl:weapon_attackperiod="2" />
+  </bl:npcInfo>
+```
+
+Сохранены буквально: категория mute, уровень41, General_NPC, aggressive, skill_list=M07_1_betrayer_Guardian_1_1, Steam=true, npcMovePhysicsInfo и weapon_attackperiod2. Категория mute не назначается эффектом Silence; период2 не выдаётся за доказанную фактическую частоту удара. Наличие NPC/skill-кода не доказывает runtime admission, размещение или доступность задания.
+
+Это снимает только отсутствие полного определения targetNPC. Условия принятого dealDamage2/count3/hp_ratio80, оператор/шкала HP-порога, reset и порядок Death/logout остаются первичным источниковым остатком RE-03/04. Нельзя трактовать их как три убийства или готовое «довести до80%». Полные QuestInfo/giver333041/shared jairo_R не повторяются. NPC Steam=true не разрешает активировать filter_out=true у задания33402.
+
+Материал: J:/Relocated/Artifacts/Bless-Quest-924-Target332011-20261203/SOURCE.json и NPCInfo-332011.xml. Личная БД/SQL, код, API/схема, сервер/клиент не менялись; игра, тесты, проект, компиляция и EXE не запускались. Только чтение исходного XML как данных.

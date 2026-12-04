@@ -1,0 +1,154 @@
+{
+  "scope": "Original Steam Bless Online October and December 2018. Neither video exposes an executable hash or the final build 3910747.",
+  "october": {
+    "source": "https://www.youtube.com/watch?v=zbJgjzYgoXM",
+    "uploader": "Smoky X Seresuta",
+    "date": "2018-10-24",
+    "direct_hud": [
+      {
+        "seconds": 426,
+        "level": 1,
+        "gear_score": 156,
+        "max_hp": 1525,
+        "max_anger": 100
+      },
+      {
+        "seconds": 1171,
+        "level": 3,
+        "gear_score": 156,
+        "max_hp": 1675,
+        "max_anger": 100
+      },
+      {
+        "seconds": 1632,
+        "level": 3,
+        "gear_score": 163,
+        "max_hp": 1675,
+        "max_anger": 100
+      },
+      {
+        "seconds": 1644,
+        "level": 4,
+        "gear_score": 163,
+        "max_hp": 1750,
+        "max_anger": 100
+      }
+    ],
+    "level3_to_4_printed_increase": {
+      "Strength": 2,
+      "Agility": 1,
+      "Vitality": 3,
+      "Frenzy": 1
+    },
+    "local_health_slope": {
+      "hp_delta": 75,
+      "vitality_delta": 3,
+      "hp_per_vitality": 25
+    },
+    "level1_equipment_limit": "GS156 matches the same four-slot starter kit in original cooked data. The October clip does not show every item tooltip. No maximum-health gear effect follows from the same held score alone."
+  },
+  "december": {
+    "source": "https://www.youtube.com/watch?v=QrvxR8xJ0WM",
+    "uploader": "Szabolcs Lehi",
+    "date": "2018-12-29",
+    "character": "Himari",
+    "race": "Mascu",
+    "direct_panels": [
+      {
+        "seconds": 198.6,
+        "level": 7,
+        "gear_score": 689,
+        "max_hp": 2375,
+        "max_anger": 100,
+        "fighting_power": 82,
+        "physical_defense": 219,
+        "magical_defense": 0
+      },
+      {
+        "seconds": 3390,
+        "level": 12,
+        "gear_score": 967,
+        "max_hp": 2725,
+        "max_anger": 100,
+        "fighting_power": 100,
+        "physical_defense": 219,
+        "magical_defense": 0
+      }
+    ],
+    "equipment": {
+      "level7_axe": {
+        "label": "Axe of the Trainee",
+        "gear_score": 463,
+        "strength": 36,
+        "observed_tooltip_at_seconds": 202.9
+      },
+      "level12_axe": {
+        "label": "Decapitating Axe of the Trainee",
+        "gear_score": 741,
+        "strength": 42,
+        "observed_tooltip_at_seconds": 3397
+      },
+      "chest": {
+        "label": "Trainee's Armor of Reliability",
+        "item_id": 21520013,
+        "gear_score": 110,
+        "physical_defense": 96,
+        "vitality": 8,
+        "observed_tooltip_at_seconds": 198.6
+      },
+      "legs": {
+        "label": "Trainee's Greaves of Reliability",
+        "item_id": 21520014,
+        "gear_score": 108,
+        "physical_defense": 90,
+        "vitality": 9,
+        "observed_tooltip_at_seconds": 3392
+      },
+      "feet_candidate": {
+        "item_id": 21510017,
+        "gear_score": 8,
+        "physical_defense": 33,
+        "vitality": 0,
+        "basis": "Visible starter feet icon and exact remaining gear score and defense."
+      },
+      "assumed_no_hp_set_bonus": "The three-medium Berserker status 213292 in 3910747 only lists parry chance and rc resist chance. It is a separate original client control.",
+      "sum_worn_armor_vitality": 17,
+      "sum_worn_armor_score": 226,
+      "sum_worn_armor_physical_defense": 219
+    }
+  },
+  "reference_patch": {
+    "url": "https://store.steampowered.com/news/app/681660/view/2396358622000662030",
+    "note": "Patch v1.0.0.4 states that HP increased for all classes. The pre-patch May Lv1 pixel estimate of 527 HP is compatible with 525 HP. Comparing to 1525 suggests a difference of 1000 in those two contexts but does not establish a uniform additive patch rule."
+  },
+  "conditional_vitality": {
+    "calibrated_hp_per_vitality": 25,
+    "formula": "61 + 3 * (level - 1) - floor(level / 5)",
+    "basis": "L1 1525, L3 1675, L4 1750 are exact equipped HUDs with no known flat effects. December L7 2375 and L12 2725 yield 78 and 92 after subtracting 17 observed/candidate item Vitality. May levels 4 to 5 and 14 to 15 show +2 Vitality. Multiple growth schedules can match these observations.",
+    "values_at_levels_1_5_10_12": {
+      "1": 61,
+      "5": 72,
+      "10": 86,
+      "12": 92
+    },
+    "health_after_gear_normalization_at_levels_1_5_10_12": {
+      "1": 1525,
+      "5": 1800,
+      "10": 2150,
+      "12": 2300
+    },
+    "limits": "The absolute stat assumes zero flat HP and unobserved HP effects. L5 and L10 are model values, L12 assumes no additional HP contribution such as Tactic Abilities, and applicability of a May growth step to both later characters is conditional. Race and patch transfer to final 3910747 are unverified."
+  },
+  "reference_artifacts": [
+    "berserker-level1-early-access-hp-observation.json",
+    "berserker-level4-early-access-character-info.json",
+    "berserker-level4-5-may2018-growth.json",
+    "berserker-level6-7-may2018-growth.json",
+    "berserker-level14-15-may2018-growth.json"
+  ],
+  "image_sha256": {
+    "berserker-oct2018-smoky-level1-4-hud-and-growth.png": "9821deaa7f7e694640d4aa188f358bf421fd37eb42c55e27dcb93aafcbca848c",
+    "berserker-dec2018-himari-level7-panel-and-gear.png": "d946abeb009b772663c2d9272c62627ea97bf6a4bd4426d63e03f6528c320d28",
+    "berserker-dec2018-himari-level12-panel-and-gear.png": "f2f9dc02b1d44ae625bc207a32759f9837107fcb943fc6d57e2a8732c9a816a7"
+  }
+}

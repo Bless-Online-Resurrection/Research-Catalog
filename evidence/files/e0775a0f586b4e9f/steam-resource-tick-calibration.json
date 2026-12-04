@@ -1,0 +1,2238 @@
+{
+  "target": "Bless Online Steam 3910747",
+  "provenance": "Числа сняты с HUD публичных игровых записей. Записи Мага и Паладина относятся к окну финальной Steam-версии. Видеозапись Берсерка относится к октябрю 2018 года.",
+  "timing": "Кадры HUD отобраны через 0,5 с. Метки — время в ролике по накопленной длине HLS. При оценке отдельных тиков учитывать дискретность кадров и микромонтаж. В кадре с одновременно применённым навыком, полученным уроном или достижением предела наблюдаемое изменение не обязано равняться одному естественному тику. Основной контроль Anger Lv1 дополнительно снят с шагом 0,25 с.",
+  "direct_observations": {
+    "mage_lv1": {
+      "source": "https://www.youtube.com/watch?v=fJhIiENODO0&t=1883s",
+      "clip": {
+        "video_id": "fJhIiENODO0",
+        "segment_start_seconds": 1864.533,
+        "segment_end_seconds": 1910.133,
+        "segment_sha256": "505e16db0b5aa53699fd7ef63331a36b2ae6727fd439710ea15155279ea03ada"
+      },
+      "control_clip": {
+        "video_id": "fJhIiENODO0",
+        "segment_start_seconds": 2295.2,
+        "segment_end_seconds": 2350.933,
+        "segment_sha256": "ee3c28d339e939eed317b60c6bf00cb1f851821199b9e82ceddae4a8a6d4ea8b"
+      },
+      "level": 1,
+      "gear_score": 156,
+      "max_hp": 1311,
+      "max_mp": 224,
+      "combat_mp": [
+        [
+          1883.03,
+          137
+        ],
+        [
+          1884.03,
+          139
+        ],
+        [
+          1885.03,
+          141
+        ],
+        [
+          1886.03,
+          143
+        ],
+        [
+          1887.03,
+          145
+        ],
+        [
+          1888.03,
+          147
+        ],
+        [
+          1889.03,
+          149
+        ],
+        [
+          1890.03,
+          151
+        ],
+        [
+          1891.03,
+          153
+        ],
+        [
+          1892.03,
+          155
+        ],
+        [
+          1893.03,
+          157
+        ]
+      ],
+      "after_combat_mp_values": [
+        101,
+        106,
+        111,
+        116,
+        121,
+        126,
+        131
+      ],
+      "after_combat_range_seconds": [
+        1894.03,
+        1900.53
+      ],
+      "independent_excerpt": {
+        "combat_range_seconds": [
+          2316.2,
+          2319.7
+        ],
+        "combat_mp_values": [
+          85,
+          87,
+          89,
+          91,
+          93
+        ],
+        "after_combat_range_seconds": [
+          2327.2,
+          2333.2
+        ],
+        "after_combat_mp_values": [
+          113,
+          118,
+          123,
+          128,
+          133,
+          138,
+          143
+        ]
+      },
+      "mp_tick": {
+        "in_combat": 2,
+        "after_combat": 5
+      },
+      "hp_tick_after_combat": 13,
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-mage-lv1-hud.png",
+          "sha256": "6b6be96b9e18e59bab842277312544484c1deb93a3772ee097d49b743492564f"
+        }
+      ]
+    },
+    "mage_lv2": {
+      "source": "https://www.youtube.com/watch?v=fJhIiENODO0&t=2605s",
+      "clip": {
+        "video_id": "fJhIiENODO0",
+        "segment_start_seconds": 2578.933,
+        "segment_end_seconds": 2629.6,
+        "segment_sha256": "0a550e63eb2b6a7e3c3d18eea71eeb95c1620bcbd46231c2caf2aa526e4a3e9d"
+      },
+      "level": 2,
+      "gear_score": 156,
+      "max_hp": 1380,
+      "max_mp": 252,
+      "combat_mp": [
+        [
+          2605.93,
+          190
+        ],
+        [
+          2607.43,
+          193
+        ],
+        [
+          2608.43,
+          196
+        ],
+        [
+          2615.43,
+          170
+        ],
+        [
+          2615.93,
+          173
+        ],
+        [
+          2616.93,
+          176
+        ],
+        [
+          2617.43,
+          179
+        ]
+      ],
+      "fast_mp": [
+        [
+          2608.93,
+          134
+        ],
+        [
+          2609.93,
+          140
+        ],
+        [
+          2610.93,
+          146
+        ],
+        [
+          2611.93,
+          152
+        ],
+        [
+          2612.43,
+          158
+        ],
+        [
+          2613.43,
+          164
+        ],
+        [
+          2614.93,
+          170
+        ],
+        [
+          2618.43,
+          185
+        ],
+        [
+          2619.93,
+          191
+        ],
+        [
+          2620.93,
+          197
+        ],
+        [
+          2621.93,
+          203
+        ],
+        [
+          2622.43,
+          209
+        ],
+        [
+          2623.43,
+          215
+        ],
+        [
+          2624.43,
+          221
+        ]
+      ],
+      "mp_tick": {
+        "slow_in_combat": 3,
+        "fast": 6
+      },
+      "fast_hp_tick": 13,
+      "scope": "Устойчивы два режима. Быстрый режим обычно совпадает с восстановлением HP. Рядом с границами режимов виден и входящий урон, поэтому по одному попаданию момент смены серверного состояния не определяется.",
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-mage-lv2-hud.png",
+          "sha256": "056065f3afa58b8e4997101613c247114beeea2724a452dd4849bd22fb94ccf5"
+        }
+      ]
+    },
+    "paladin_lv9": {
+      "source": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1082s",
+      "clip": {
+        "video_id": "uSUQJ2j6DNg",
+        "segment_start_seconds": 1064.0,
+        "segment_end_seconds": 1124.8,
+        "segment_sha256": "6119638a6b86428eb30fb4c8ca85036e8ddd75184e31dac64177de209b3d15c6"
+      },
+      "level": 9,
+      "gear_score": 741,
+      "max_hp": 3225,
+      "max_mp": 322,
+      "combat_mp": [
+        [
+          1083.5,
+          248
+        ],
+        [
+          1084.5,
+          257
+        ],
+        [
+          1085.5,
+          266
+        ],
+        [
+          1086.0,
+          275
+        ],
+        [
+          1087.5,
+          284
+        ],
+        [
+          1088.5,
+          293
+        ]
+      ],
+      "after_combat_mp": [
+        [
+          1113.5,
+          276
+        ],
+        [
+          1114.5,
+          295
+        ],
+        [
+          1115.5,
+          314
+        ],
+        [
+          1117.0,
+          322
+        ]
+      ],
+      "after_combat_hp": [
+        [
+          1113.5,
+          675
+        ],
+        [
+          1114.5,
+          707
+        ],
+        [
+          1115.5,
+          739
+        ],
+        [
+          1117.0,
+          771
+        ],
+        [
+          1118.0,
+          803
+        ],
+        [
+          1118.5,
+          835
+        ],
+        [
+          1119.5,
+          867
+        ]
+      ],
+      "mp_tick": {
+        "in_combat": 9,
+        "after_combat": 19
+      },
+      "hp_tick_after_combat": 32,
+      "scope": "У наблюдаемого Паладина на 9-м уровне Мудрость не измерена. 322 маны в последней строке — достижение предела.",
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-paladin-lv9-hud.png",
+          "sha256": "d4694f7823f61aceababf2bfedded0e16486dbaa3e7673f531ea11b35c1e2118"
+        },
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-paladin-lv9-scene.jpg",
+          "sha256": "05cfa767906e5a55090ceebfd2606b50f9409d4f30340bdc1484ef53c92bfb40"
+        }
+      ],
+      "reconstructed_effective_wisdom": 64,
+      "equipment_multiplier_candidate": 1
+    },
+    "berserker_lv3_to_lv4": {
+      "source": "https://www.youtube.com/watch?v=zbJgjzYgoXM&t=1624s",
+      "clip": {
+        "video_id": "zbJgjzYgoXM",
+        "segment_start_seconds": 1616.266,
+        "segment_end_seconds": 1661.866,
+        "segment_sha256": "8620b55400a0921587296715563054d3aa5942607ce121b39f8847b5c77f4c95"
+      },
+      "control_clip": {
+        "video_id": "zbJgjzYgoXM",
+        "segment_start_seconds": 628.267,
+        "segment_end_seconds": 668.8,
+        "segment_sha256": "1c70f1f08a7f0aa0f150e9f840b627cbff2a02bf36378b898b86f247df5e437a"
+      },
+      "max_anger": 100,
+      "last_hit_visual_seconds_approx": 1625.4,
+      "last_full_anger_hud_seconds_approx": 1634.27,
+      "hud_hidden_by_npc_dialogue_seconds_approx": [
+        1634.8,
+        1642.0
+      ],
+      "anger": [
+        [
+          1634.27,
+          100
+        ],
+        [
+          1642.27,
+          30
+        ],
+        [
+          1642.77,
+          20
+        ],
+        [
+          1643.27,
+          20
+        ],
+        [
+          1643.77,
+          10
+        ],
+        [
+          1644.27,
+          10
+        ],
+        [
+          1644.77,
+          0
+        ]
+      ],
+      "decay_amount": 10,
+      "observed_visible_decay_period_seconds": 1,
+      "early_controls": [
+        [
+          638.77,
+          44
+        ],
+        [
+          644.27,
+          44
+        ],
+        [
+          648.27,
+          44
+        ],
+        [
+          652.27,
+          66
+        ],
+        [
+          655.27,
+          66
+        ],
+        [
+          659.77,
+          66
+        ]
+      ],
+      "scope": "После убийства Anger держится ещё около 9 с по сцене. Затем диалог скрывает HUD. После диалога персонаж получает 4-й уровень и стоит у NPC. Три одинаковых шага 30→20→10→0 занимают около трёх тиков. Первый шаг всего спада, точный серверный момент выхода из боя и влияние перехода уровня ещё не изолированы.",
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-berserker-transition-hud.png",
+          "sha256": "be5d6272402c3c3330cf2654bdb8a739620102ae2a4f3f7d5e010e150dd58e52"
+        },
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-berserker-transition-scene.jpg",
+          "sha256": "9671e82ef72b2907d5334840d19fc483e3c7c2c8cc220cf68688d376a7759542"
+        },
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-berserker-early-hud.png",
+          "sha256": "3cb117c56cc0bef7c145800d004029b8e63035dded0dfec7fbb92cbfaab950c7"
+        },
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-berserker-early-scene.jpg",
+          "sha256": "6c9dcbe5fdf4d5bacccc7c1de1ee2369061df44b96df5f4a01b79715d47b9059"
+        }
+      ],
+      "lv3_max_hp": 1675,
+      "lv3_hp_recovery_states": [
+        [
+          1625.77,
+          923
+        ],
+        [
+          1626.27,
+          939
+        ],
+        [
+          1626.77,
+          955
+        ],
+        [
+          1627.77,
+          971
+        ],
+        [
+          1628.77,
+          987
+        ]
+      ],
+      "lv3_uncapped_hp_recovery_delta": 16
+    },
+    "berserker_lv1_uninterrupted": {
+      "source": "https://www.youtube.com/watch?v=zbJgjzYgoXM&t=679s",
+      "clip": {
+        "video_id": "zbJgjzYgoXM",
+        "segment_start_seconds": 663.733,
+        "segment_end_seconds": 709.333,
+        "segment_sha256": "f0fe99bd9e34f43903dde7bc000b733b9ab13c4d9b440ac6d3ea2802eb1ec8f7"
+      },
+      "level": 1,
+      "max_hp": 1525,
+      "max_anger": 100,
+      "combat_lasts_at_least_seconds": 682.983,
+      "target_down_by_seconds": 683.483,
+      "last_incoming_hit_interval_seconds": [
+        680.983,
+        681.233
+      ],
+      "last_full_anger_seconds": 691.983,
+      "first_reduced_anger_seconds": 692.233,
+      "delay_from_visible_combat_end_approx_seconds": [
+        8.5,
+        9.25
+      ],
+      "delay_from_last_incoming_hit_approx_seconds": [
+        10.75,
+        11.25
+      ],
+      "anger": [
+        [
+          691.983,
+          100
+        ],
+        [
+          692.233,
+          90
+        ],
+        [
+          693.233,
+          80
+        ],
+        [
+          694.233,
+          70
+        ],
+        [
+          695.983,
+          60
+        ],
+        [
+          696.983,
+          50
+        ],
+        [
+          697.983,
+          40
+        ],
+        [
+          698.983,
+          30
+        ],
+        [
+          699.983,
+          20
+        ],
+        [
+          700.983,
+          10
+        ],
+        [
+          701.983,
+          0
+        ]
+      ],
+      "scope": "Видно все десять последовательных уменьшений от 100 до 0 без смены уровня, скрытия HUD и потери HP после начала серии. На 682,983 ещё идёт последняя видимая атака, к 683,483 цель уже побеждена. Точное время внутреннего выхода из боя на HUD отсутствует. Наблюдение отделяет примерно 9 с после последней атаки от примерно 11 с после последнего полученного удара.",
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-berserker-clean-exit-hud.png",
+          "sha256": "312e1d820f02bbfec833ff35b6bb200e8c5b3197fed9957f94139113f07b00ba"
+        },
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-berserker-clean-exit-scene.jpg",
+          "sha256": "1b38bd72f05d506ae2a2013e406ffff8105577ff1c78bb11ab7f5dcc11bb9bf2"
+        }
+      ],
+      "hp_recovery_states": [
+        [
+          681.983,
+          1496
+        ],
+        [
+          682.233,
+          1511
+        ],
+        [
+          684.233,
+          1525
+        ]
+      ],
+      "uncapped_hp_recovery_delta": 15,
+      "capped_hp_recovery_delta": 14
+    },
+    "paladin_lv10": {
+      "source": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1292s",
+      "clip": {
+        "video_id": "uSUQJ2j6DNg",
+        "segment_start_seconds": 1292.0,
+        "segment_end_seconds": 1327.466,
+        "segment_sha256": "6b1f91c4bf253b7954006df84562e5f30b3cc241dff643d6d9e4d5a46dd4e79f"
+      },
+      "level": 10,
+      "max_hp": 3300,
+      "max_mp": 392,
+      "combat_mp": [
+        [
+          1292.5,
+          310
+        ],
+        [
+          1293.0,
+          322
+        ],
+        [
+          1293.5,
+          334
+        ],
+        [
+          1295.0,
+          322
+        ],
+        [
+          1295.5,
+          334
+        ]
+      ],
+      "after_combat_mp": [
+        [
+          1296.5,
+          334
+        ],
+        [
+          1297.0,
+          359
+        ],
+        [
+          1298.0,
+          384
+        ],
+        [
+          1298.5,
+          392
+        ]
+      ],
+      "after_combat_hp": [
+        [
+          1296.0,
+          2826
+        ],
+        [
+          1296.5,
+          2859
+        ],
+        [
+          1297.5,
+          2892
+        ],
+        [
+          1298.5,
+          2925
+        ],
+        [
+          1299.5,
+          2958
+        ],
+        [
+          1300.0,
+          2991
+        ]
+      ],
+      "mp_tick": {
+        "in_combat": 12,
+        "after_combat": 25
+      },
+      "hp_tick_after_combat": 33,
+      "reconstructed_effective_wisdom": 86,
+      "scope": "Устойчивый уровень и пределы в сцене. С 1294 с видно получение урона. На 1294,5 MP −12 из-за траты. После выхода HP восстанавливается по 33, MP по 25 до насыщения. Изменение Мудрости между персонажем Lv9 и экипированным состоянием Lv10 реконструировано по предметам и контролю MaxMP.",
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-paladin-lv10-hud.png",
+          "sha256": "1127bacac52deb11c769d355b364f1b8f13c5fd734554d91478e691504348033"
+        }
+      ],
+      "equipment_multiplier_candidate": 1
+    },
+    "paladin_lv18": {
+      "source": "https://www.youtube.com/watch?v=FI503O7wcvs&t=4500s",
+      "clip": {
+        "video_id": "FI503O7wcvs",
+        "segment_start_seconds": 4499.199,
+        "segment_end_seconds": 4544.799,
+        "segment_sha256": "aebac90a83a16011c9708467de2df11a037284b47abed31e168490fc310d6ecb"
+      },
+      "level": 18,
+      "max_hp": 7750,
+      "max_mp": 574,
+      "combat_mp": [
+        [
+          4501.2,
+          505
+        ],
+        [
+          4501.7,
+          525
+        ],
+        [
+          4502.7,
+          545
+        ],
+        [
+          4520.2,
+          532
+        ],
+        [
+          4520.7,
+          552
+        ],
+        [
+          4521.7,
+          572
+        ],
+        [
+          4534.7,
+          505
+        ],
+        [
+          4535.2,
+          525
+        ]
+      ],
+      "after_combat_mp": [
+        [
+          4515.2,
+          525
+        ],
+        [
+          4515.7,
+          565
+        ],
+        [
+          4535.7,
+          525
+        ],
+        [
+          4536.2,
+          565
+        ]
+      ],
+      "after_combat_hp": [
+        [
+          4535.7,
+          7553
+        ],
+        [
+          4536.2,
+          7630
+        ],
+        [
+          4537.2,
+          7707
+        ]
+      ],
+      "mp_tick": {
+        "in_combat": 20,
+        "after_combat": 40
+      },
+      "hp_tick_after_combat": 77,
+      "earlier_same_caps_panel": {
+        "seconds": 4191,
+        "max_hp": 7750,
+        "max_mp": 574,
+        "gear_score": 2023,
+        "displayed_Wisdom": 130,
+        "record": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-final-steam-stat-panel.json",
+          "sha256": "a13c586ad44b94955ff028059603edd1dcca178b2da87be4f582ea0c2edbc902"
+        },
+        "image": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-final-steam-character-info.png",
+          "sha256": "6131c4e31cfa46bb5b46e124a99e7bd197eeb468341e7f99a691be8ae1515a39"
+        }
+      },
+      "scope": "HP и MP совпадают с панелью за 5 минут до боя. Этой панели соответствует читаемая Wisdom 130. Wisdom и Gear Score в самом бою повторно не открыты. На 4535,7→4536,2 здоровье и мана растут одновременно.",
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-paladin-lv18-hud.png",
+          "sha256": "1379d5c52d81cb3f7135775a1c7dcb99f2fb2beebde650b407cc1c8ddca04cd7"
+        }
+      ],
+      "reconstructed_effective_wisdom": 130,
+      "equipment_multiplier": 1.05
+    },
+    "paladin_lv12": {
+      "source": "https://www.youtube.com/watch?v=FI503O7wcvs&t=1659s",
+      "clip": {
+        "video_id": "FI503O7wcvs",
+        "segment_start_seconds": 1646.666,
+        "segment_end_seconds": 1697.333,
+        "segment_sha256": "4a88b17aa8acb5810ddf3d9982bf249f875f69da42f61b0ef5367d57f8187a19"
+      },
+      "level": 12,
+      "gear_score": 1018,
+      "max_hp": 3525,
+      "max_mp": 420,
+      "combat_mp": [
+        [
+          1686.67,
+          364
+        ],
+        [
+          1687.17,
+          377
+        ],
+        [
+          1688.17,
+          390
+        ]
+      ],
+      "after_combat_mp": [
+        [
+          1662.67,
+          365
+        ],
+        [
+          1663.17,
+          392
+        ],
+        [
+          1664.17,
+          419
+        ],
+        [
+          1688.67,
+          390
+        ],
+        [
+          1689.17,
+          417
+        ]
+      ],
+      "mp_tick": {
+        "in_combat": 13,
+        "after_combat": 27
+      },
+      "hp_tick_after_combat": 35,
+      "reconstructed_effective_wisdom": 93,
+      "equipment_multiplier_candidate": 1,
+      "scope": "Сцена до семи последовательных замен брони на 13-м уровне. Мудрость 93 выведена по раннему набору предметов и MaxMP.",
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-paladin-lv12-hud.png",
+          "sha256": "4a6a5f66058663983b46e4ffa02d12d35f04ebe8826aba0c5adc1eec29053709"
+        }
+      ]
+    },
+    "paladin_lv19": {
+      "source": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=600s",
+      "clip": {
+        "video_id": "Oh92JjgjCuY",
+        "segment_start_seconds": 597.867,
+        "segment_end_seconds": 643.467,
+        "segment_sha256": "595bcc40959d09bbd88eb49ef3ab41c753bd375a67e60ce4a658951fbe0aca3b"
+      },
+      "level": 19,
+      "gear_score": 2023,
+      "max_hp": 7825,
+      "max_mp": 588,
+      "combat_mp": [
+        [
+          600.87,
+          525
+        ],
+        [
+          601.37,
+          545
+        ],
+        [
+          601.87,
+          506
+        ],
+        [
+          602.37,
+          526
+        ]
+      ],
+      "fast_mp": [
+        [
+          603.87,
+          514
+        ],
+        [
+          604.37,
+          555
+        ],
+        [
+          605.37,
+          588
+        ]
+      ],
+      "mp_tick": {
+        "in_combat": 20,
+        "fast": 41
+      },
+      "hp_tick_after_combat": 78,
+      "reconstructed_effective_wisdom": 132,
+      "equipment_multiplier": 1.05,
+      "scope": "Мудрость 132 выводится из прочитанной панели 130 и показанной прибавки +2 при том же рейтинге экипировки. Быстрый тик +41 виден непосредственно перед серией тиков HP +78. Один урон попадает в то же окно 0,5 с, поэтому точная граница серверных состояний неизвестна. Значение 588 — насыщение шкалы.",
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-paladin-lv19-hud.png",
+          "sha256": "ba6134ca64babf0a5d569b03d62f43c72e7a49f74cd91c627ce23928eec58bf1"
+        }
+      ]
+    },
+    "paladin_lv20": {
+      "source": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=707s",
+      "clip": {
+        "video_id": "Oh92JjgjCuY",
+        "segment_start_seconds": 699.2,
+        "segment_end_seconds": 744.8,
+        "segment_sha256": "de86e78a00b89f4dacbd795128983647624b6e72c72ed5db74821aee4b7d7aef"
+      },
+      "control_clip": {
+        "video_id": "Oh92JjgjCuY",
+        "segment_start_seconds": 775.2,
+        "segment_end_seconds": 820.8,
+        "segment_sha256": "d3d4867444b013536dcc1128e9f3a25dec34ee603c2bee8f9d1e67da4f482fde"
+      },
+      "level": 20,
+      "gear_score": 2393,
+      "max_hp": 8000,
+      "max_mp": 602,
+      "combat_mp": [
+        [
+          707.7,
+          497
+        ],
+        [
+          708.2,
+          518
+        ],
+        [
+          709.2,
+          539
+        ],
+        [
+          709.7,
+          560
+        ],
+        [
+          712.7,
+          496
+        ],
+        [
+          713.2,
+          517
+        ],
+        [
+          714.7,
+          519
+        ]
+      ],
+      "after_combat_mp": [
+        [
+          715.2,
+          486
+        ],
+        [
+          715.7,
+          529
+        ],
+        [
+          716.7,
+          572
+        ],
+        [
+          717.2,
+          572
+        ],
+        [
+          718.2,
+          602
+        ],
+        [
+          722.7,
+          538
+        ],
+        [
+          723.2,
+          581
+        ]
+      ],
+      "mp_tick": {
+        "in_combat": 21,
+        "after_combat": 43
+      },
+      "hp_tick_after_combat": 80,
+      "reconstructed_effective_wisdom": 138,
+      "equipment_multiplier": 1.05,
+      "scope": "Мудрость 138 выводится из прочитанной панели 130 на Lv18, двух показанных прибавок по +2 за уровни и +4 от булавы. Следующая замена щита даёт Vitality/Defense/Block/Absorption. Комплект семи доспехов сохраняется в показанной серии.",
+      "artifacts": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-paladin-lv20-hud.png",
+          "sha256": "89a4c4589ce759a5ea5164198c68ea33bfd1489292cdbb0589a369427edd2d61"
+        }
+      ]
+    },
+    "mage_lv31_elwin_cloth": {
+      "source": {
+        "url": "https://www.youtube.com/watch?v=fdL8xUDb2ZA&t=71s",
+        "title": "Bless Online | Paladin Gear Test on Mage",
+        "publication": "2018-06-18",
+        "scope": "Original Steam Early Access, до 3910747."
+      },
+      "character": {
+        "name": "Ludvik",
+        "class": "mage",
+        "level": 31,
+        "equipment": "семь частей комплекта Мага",
+        "displayed_Wisdom": 49,
+        "MaxMP": 3276,
+        "Intelligence": 234
+      },
+      "gear_panel": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level31-june2018-elwin-gear-swap-primary-control.json",
+        "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+      },
+      "capture": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-mage-elwin-lv31-hud.png",
+        "sha256": "029b11a5a79a00ee15c8f898833e34cced8512502dc603cbdfd85f8c4a54852d"
+      },
+      "source_clip": {
+        "file_name": "rating-elwin-section.mp4.part",
+        "sha256": "b0a1e7ca707ae55f53c166ee85451bd2131077b6ce0cb972047aea730edd5054",
+        "source_start_seconds": 10,
+        "dimension": [
+          1920,
+          1080
+        ]
+      },
+      "sampled_Mana_states_on_source_video": [
+        [
+          71.5,
+          141
+        ],
+        [
+          72.6,
+          165
+        ],
+        [
+          73.7,
+          189
+        ],
+        [
+          74.8,
+          213
+        ],
+        [
+          75.9,
+          237
+        ],
+        [
+          76.5,
+          261
+        ],
+        [
+          77.6,
+          285
+        ],
+        [
+          78.8,
+          309
+        ]
+      ],
+      "uncapped_tick_amount": 24,
+      "scan_observed_period_seconds_in_two_stable_runs": [
+        1.05,
+        1.17
+      ],
+      "scope": "Серия +24 на неизменном комплекте начинается после последнего видимого попадания по Training Scarecrow. Более поздние +491 идут отдельно. Склейки в ролике видны; это время видеосцены, а не точный серверный интервал. Переход PvP/PvE in-combat этим рядом не изолирован.",
+      "fit": {
+        "floor_effective_Wisdom_div_2": 24,
+        "floor_2_5_percent_MaxMP": 81
+      }
+    },
+    "mage_lv31_elwin_heavy": {
+      "source": {
+        "url": "https://www.youtube.com/watch?v=fdL8xUDb2ZA&t=170s",
+        "title": "Bless Online | Paladin Gear Test on Mage",
+        "publication": "2018-06-18",
+        "scope": "Original Steam Early Access, до 3910747."
+      },
+      "character": {
+        "name": "Ludvik",
+        "class": "mage",
+        "level": 31,
+        "equipment": "семь тяжёлых частей комплекта Паладина на Маге",
+        "displayed_Wisdom": 137,
+        "MaxMP": 2044,
+        "Intelligence": 146
+      },
+      "gear_panel": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level31-june2018-elwin-gear-swap-primary-control.json",
+        "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+      },
+      "capture": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-mage-elwin-lv31-hud.png",
+        "sha256": "029b11a5a79a00ee15c8f898833e34cced8512502dc603cbdfd85f8c4a54852d"
+      },
+      "source_clip": {
+        "file_name": "rating-elwin-recovery-cut.mp4.part",
+        "sha256": "0dc7500d1c0cc3dea5614bdd8c6be11b4f6e748bb152a7079bd1efc55f6b4f5b",
+        "source_start_seconds": 124,
+        "dimension": [
+          1280,
+          720
+        ]
+      },
+      "sampled_Mana_states_on_source_video": [
+        [
+          170.55,
+          519
+        ],
+        [
+          171.2,
+          587
+        ],
+        [
+          171.95,
+          655
+        ],
+        [
+          173.25,
+          723
+        ],
+        [
+          174.0,
+          791
+        ]
+      ],
+      "uncapped_tick_amount": 68,
+      "scope": "Эпизод с ударами по манекену. Серия +68 между видимыми действиями не устанавливает PvP/PvE флаг боя. Сумма сохраняется в повторных тиках.",
+      "fit": {
+        "floor_effective_Wisdom_div_2": 68,
+        "floor_2_5_percent_MaxMP": 51
+      }
+    }
+  },
+  "reconstruction": {
+    "period_seconds": 1,
+    "combat_mana": "floor(out_of_combat_mana_per_tick / 2)",
+    "combat_mana_observed": [
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        19,
+        9
+      ],
+      [
+        25,
+        12
+      ],
+      [
+        27,
+        13
+      ],
+      [
+        40,
+        20
+      ],
+      [
+        41,
+        20
+      ],
+      [
+        43,
+        21
+      ]
+    ],
+    "out_of_combat_hp": "floor(MaxHP / 100)",
+    "out_of_combat_hp_observed": [
+      [
+        1311,
+        13
+      ],
+      [
+        1380,
+        13
+      ],
+      [
+        3225,
+        32
+      ],
+      [
+        3300,
+        33
+      ],
+      [
+        3525,
+        35
+      ],
+      [
+        7750,
+        77
+      ],
+      [
+        7825,
+        78
+      ],
+      [
+        8000,
+        80
+      ],
+      [
+        1525,
+        15
+      ],
+      [
+        1675,
+        16
+      ]
+    ],
+    "mage_out_of_combat_mana_candidate": "floor(effective Wisdom / 2)",
+    "mage_out_of_combat_mana_control": [
+      [
+        11,
+        5
+      ],
+      [
+        13,
+        6
+      ],
+      [
+        18,
+        9
+      ],
+      [
+        19,
+        9
+      ],
+      [
+        49,
+        24
+      ],
+      [
+        137,
+        68
+      ]
+    ],
+    "mage_out_of_combat_mana_scope": "Модель floor(WIS/2) воспроизводит прямые значения на Lv1 и Lv2 и восстановленные по шкале значения на Lv6 и Lv7. WIS11/13/18/19 — реконструированные эффективные значения. На Lv7 подтверждена по шкале пара 9/4. Тот же расчёт воспроизводит два исторических состояния Мага Lv31 с WIS49/137 и тиками +24/+68 при MaxMP3276/2044. Эпизод с манекеном проверяет сумму тика независимо от уровня и против фиксированного процента от MaxMP. Боевой флаг в этом парном контроле не установлен.",
+    "paladin_out_of_combat_mana_scope": "С этой поправкой сходятся шесть сцен уровней 9, 10, 12, 18, 19, 20. Коэффициент 0,30 восстанавливается по данным с округлением. Для точного исходного коэффициента и общего порядка наложения эффектов требуется отдельный источник. Бонус брони применяется до округления в этой реконструкции.",
+    "berserker_decay_scope": "Два числовых контроля октября 2018 дают −10 в секунду, один от 100 до нуля на неизменном уровне. В первом контроле примерно 9 с между видимым завершением атаки и первым шагом. Steam 3910747 описывает задержанный спад. Нужен финальный числовой контроль задержки от серверного состояния. Скорость локального Veteran относится к другому эффекту.",
+    "paladin_out_of_combat_mana_candidate": "floor(0.30 × effective Wisdom × multiplier), где multiplier = 1.05 при семи доспехах нужного веса, иначе 1 в контролях без других эффектов.",
+    "paladin_out_of_combat_mana_control": [
+      [
+        64,
+        19
+      ],
+      [
+        86,
+        25
+      ],
+      [
+        93,
+        27
+      ],
+      [
+        130,
+        40
+      ],
+      [
+        132,
+        41
+      ],
+      [
+        138,
+        43
+      ]
+    ],
+    "paladin_wisdom_reconstruction": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-final-conditional-intrinsic-level1-12.json",
+      "sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8"
+    },
+    "paladin_recovery_calibration": {
+      "columns": [
+        "level",
+        "wisdom",
+        "cost_regen_multiplier",
+        "peace_mp_observed",
+        "combat_mp_observed"
+      ],
+      "rows": [
+        [
+          9,
+          64,
+          1,
+          19,
+          9
+        ],
+        [
+          10,
+          86,
+          1,
+          25,
+          12
+        ],
+        [
+          12,
+          93,
+          1,
+          27,
+          13
+        ],
+        [
+          18,
+          130,
+          1.05,
+          40,
+          20
+        ],
+        [
+          19,
+          132,
+          1.05,
+          41,
+          20
+        ],
+        [
+          20,
+          138,
+          1.05,
+          43,
+          21
+        ]
+      ],
+      "proportional_coefficient_bounds_assuming_observed_inputs": {
+        "inclusive_lower": 0.296875,
+        "exclusive_upper": 0.30036630036630035,
+        "exact_rationals": [
+          "19/64",
+          "82/273"
+        ]
+      },
+      "armor_rounding_control_lv19": {
+        "effective_wisdom": 132,
+        "observed": 41,
+        "floor_after_bonus": 41,
+        "floor_before_and_after_bonus": 40,
+        "raw_after_bonus": 41.58
+      },
+      "armor": {
+        "source_join": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase2-source-reconciliation/class-constant-effect-links.json",
+          "sha256": "158eb0e49f475bae784425347dacc26834b1654c0718da8f6d8ff73cbb5b753b"
+        },
+        "pcinfo": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCInfo.xml",
+          "sha256": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f"
+        },
+        "abnormal_status_info": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+          "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+        },
+        "localized_conditions": {
+          "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/AbnormalStatusInfo.ENG",
+          "sha256": "9547cfc5ef2218136f4204d9f2c32412d1631d6cbad3bfeac9f83fefbed4a6d4"
+        },
+        "iteminfo": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+          "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+        },
+        "item_names": {
+          "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG",
+          "sha256": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b"
+        },
+        "medium": {
+          "condition": "7 предметов Medium Armor",
+          "cid": 7420140,
+          "pcinfo_lines": [
+            4069,
+            4076
+          ],
+          "abnormal_xml_line": 23935,
+          "abnormal_eng_line": 20555,
+          "operator": "percent_inc",
+          "value_percent": 5
+        },
+        "heavy": {
+          "condition": "7 предметов Heavy Armor в ветви advanced",
+          "cid": 7420070,
+          "pcinfo_lines": [
+            4083
+          ],
+          "abnormal_xml_line": 23905,
+          "abnormal_eng_line": 20548,
+          "operator": "percent_inc",
+          "value_percent": 5
+        },
+        "medium_items_on_level18_panel": [
+          {
+            "slot": "head",
+            "id": 21520061,
+            "line": 42787,
+            "key": "AR_medium_helmet_uncommon_21"
+          },
+          {
+            "slot": "shoulder",
+            "id": 21520062,
+            "line": 42795,
+            "key": "AR_medium_shoulder_uncommon_21"
+          },
+          {
+            "slot": "chest",
+            "id": 21530023,
+            "line": 43250,
+            "key": "AR_medium_upper_rare_11"
+          },
+          {
+            "slot": "legs",
+            "id": 21520064,
+            "line": 42811,
+            "key": "AR_medium_lower_uncommon_21"
+          },
+          {
+            "slot": "waist",
+            "id": 21530025,
+            "line": 43272,
+            "key": "AR_medium_belt_rare_11"
+          },
+          {
+            "slot": "hands",
+            "id": 21530036,
+            "line": 43360,
+            "key": "AR_medium_glove_rare_12"
+          },
+          {
+            "slot": "feet",
+            "id": 21520067,
+            "line": 42835,
+            "key": "AR_medium_boots_uncommon_21"
+          }
+        ],
+        "item_change_history": [
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level13-final-armor-wisdom-mana-control.json",
+            "sha256": "69635be372f3f6f9a5eb1fc28d04e32a401895b34f0a226f2ae4c7824f0e8ec2"
+          },
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-final-conditional-intrinsic-level1-12.json",
+            "sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8"
+          },
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-final-steam-stat-panel.json",
+            "sha256": "a13c586ad44b94955ff028059603edd1dcca178b2da87be4f582ea0c2edbc902"
+          },
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-20-final-steam-growth-and-gear-control.json",
+            "sha256": "3c719929856dfc2cb07c126242d83d2d6ca657f79e3b1e9f7beda2fe3658b1ae"
+          }
+        ],
+        "scope": "Точный источник +5% и цепочка семи предметов. Уровень 18 даёт читаемую Wisdom 130, два следующих значения привязаны к журналу уровней и замене булавы. Уровни 9/10/12 используют условно восстановленную Wisdom. Суммирование и очередность нескольких одновременных эффектов здесь не проверены."
+      }
+    },
+    "out_of_combat_hp_scope": "Округление 1% максимального HP вниз соответствует десяти числовым контрольным состояниям Мага, Паладина и Берсерка. Сюда входят разные версии и экипировка. Общие бонусы HP recovery и пределы масштабирования требуют своих источников.",
+    "combat_mana_estimated_followup_mage_lv7": [
+      9,
+      4
+    ],
+    "mage_robe_cost_regen_boundary": {
+      "historical_control_patch_order": {
+        "video_published": "2018-06-18",
+        "armor_feature_patch": "2018-06-21",
+        "benefit": "В патче добавлен классовый бонус восстановления маны Мага от подходящего материала брони.",
+        "publication": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1530162478"
+      },
+      "target_3910747_status": {
+        "cid": 440016,
+        "worn_condition": {
+          "class": "mage",
+          "weight_category": "robe",
+          "count_equals": 7,
+          "branches": [
+            "default",
+            "advanced"
+          ]
+        },
+        "param": "cost_regen",
+        "param_change_type": "percent_inc",
+        "encoded_percent": 400,
+        "modifier_multiplier_if_standard_percent_path": 5,
+        "source": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase6-original-equipment-bridge/original-worn-bonus-cooked-status.json",
+          "sha256": "3e3ce7a068fe7c2318e8cbae961c4767b3570fe8a14066ea9e614d6b5af8d483"
+        }
+      },
+      "target_application_boundary": "Хранить условный бонус отдельно от intrinsic CostRegen. Запись статуса подтверждена XML и cooked. Совместное действие статуса с мирным и боевым восстановлением и момент округления требуют контроля финальной версии. Раннее видео проверяет базу тика.",
+      "illustration_at_Wisdom_49": {
+        "unmodified_observation": 24,
+        "round_after_percent_candidate": 122,
+        "round_before_percent_candidate": 120
+      },
+      "published_main": {
+        "commit": "eab67277d40d9e7c451508085bb5d41863a20663",
+        "schedule": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/auth_session.py#L105-L116",
+        "runtime": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L2756-L2809",
+        "behavior": "Авторские числовые расписания MagePedik +34 и Paladin +5 обходят вычисляемое значение CostRegen по amount_per_tick. Подстановка базы сама по себе не переключает остальных персонажей на общий тик."
+      }
+    }
+  },
+  "historical_bar_only_control": {
+    "source": "https://www.youtube.com/watch?v=pexAPdaSBiI&t=1733s",
+    "archive": {
+      "path": "J:/Relocated/Artifacts/Bless-Native-Stats/mage-level10-hd-start.mp4",
+      "sha256": "bfc3e9de9dd556c2dd850d27a5afa4ba915dee9b598038c6ac9870ac259666e0"
+    },
+    "identity_and_level_context": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level4-dec2018-growth.json",
+      "sha256": "79aaaff43781d98827f31214274f5baace327b664a9c3bf1c486e6fb41e233a7"
+    },
+    "character_level": 4,
+    "gear_score": 163,
+    "full_blue_length_px": 359,
+    "calibrated_blue_plateaus_px": [
+      [
+        1732.3,
+        285
+      ],
+      [
+        1733.5,
+        293
+      ],
+      [
+        1734.9,
+        228
+      ],
+      [
+        1735.9,
+        246
+      ],
+      [
+        1736.9,
+        263
+      ],
+      [
+        1737.9,
+        281
+      ],
+      [
+        1738.9,
+        299
+      ],
+      [
+        1739.9,
+        316
+      ],
+      [
+        1740.9,
+        334
+      ],
+      [
+        1741.9,
+        352
+      ]
+    ],
+    "slow_visible_increment_share": 0.022284122562674095,
+    "fast_mean_increment_share": 0.04934341424592121,
+    "sampling": "1920×1080, 10 кадров/с. Медиана шести самых длинных горизонтальных голубых участков, начинающихся у левой границы шкалы. Пороги G>95, B>112, B−R≥42 и G−R≥35. Ширина читается на плато после анимации.",
+    "scope": "В кадре не прочитаны максимальная мана, итоговая Wisdom и временные эффекты. Шаги шкалы составляют около 2,2% и 4,9% полного запаса. Нельзя утверждать, что эта запись соответствует абсолютным значениям финальной Steam-версии.",
+    "image": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-mage-dec2018-lv4-bar-only.png",
+      "sha256": "82d8d526ded07c88ccd7f25e9224ec302595cec24b15ed0dd5623df313399b3f"
+    }
+  },
+  "mage_final_window_bar_measurements": {
+    "visual_method": "Кадры сведены к 1920×1080, 8 кадров/с. На голубой шкале вычислена медианная длина пяти самых длинных горизонтальных рядов, начинающихся у левого края. Цветовые границы G>95, B>112, B−R≥42, G−R≥35. Изменения берутся по плато. Счётчик тиков включает пропущенное короткое плато, если разность соседей удваивается и время соответствует двум тикам.",
+    "confidence": "Целые значения 9 и 4 получены из длины шкалы, а не прямым чтением текущей маны.",
+    "character": "Masterbaiter, Aqua Elf Mage",
+    "gear_score": 215,
+    "cap_and_wisdom_controls": {
+      "anchor_level8": {
+        "displayed_mp": 448,
+        "displayed_hp": 1863,
+        "source": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level8-final-steam-gear-reconciliation.json",
+          "sha256": "8ad0d5e8287ef1a85fc51499fceaa5d0d03143b4c1433424a29d6c75355b3c87"
+        }
+      },
+      "observed_deltas": {
+        "6_to_7": {
+          "intelligence": 2,
+          "wisdom": 1,
+          "vitality": 2,
+          "source": {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level7-final-steam-growth.json",
+            "sha256": "3cbca40bc1d81981ae4a25195d6f9f0527b0147bd575a190fa7614e0e4f6fdfe"
+          }
+        },
+        "7_to_8": {
+          "intelligence": 2,
+          "wisdom": 1,
+          "vitality": 3,
+          "source": {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level8-final-steam-growth.json",
+            "sha256": "cd4ea0098221460841764e9a584f9f7ac1ac93803361d43de5d2a6d505ff5b0c"
+          }
+        }
+      },
+      "calculation": "При подтверждённых 14 MP за INT и неизменном комплекте MPmax6=448−14×4=392, MPmax7=448−14×2=420. Контроль абсолютного уровня Wisdom основан на формуле Ability Power и росте, а не на чтении этого поля в бою.",
+      "wisdom_growth_source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-early-wisdom-ability-power-candidate.json",
+        "sha256": "88312058d4a8cd0a9a99d923432b4965676209b2dc6e9e8a5d9037c714094427"
+      }
+    },
+    "reconstructed_rows": [
+      {
+        "level": 6,
+        "max_mana": 392,
+        "effective_wisdom_candidate": 18,
+        "out_of_combat_mana_per_tick_approx": 9,
+        "observations": [
+          {
+            "segment_start_seconds": 4235.733,
+            "segment_end_seconds": 4291.466,
+            "source": "https://www.youtube.com/watch?v=fJhIiENODO0&t=4240s",
+            "segment_sha256": "fd7e6a19a28b4618d4adb65191c18bf654082f28eba9a890162c8d52851762c4",
+            "context": "Тот же Маг, Lv6 GS215. Спокойное восстановление в защищённой зоне, мана и HP растут вместе.",
+            "full_blue_width_px": 359,
+            "plateau_columns": [
+              "first_frame_seconds",
+              "last_frame_seconds",
+              "blue_width",
+              "red_width",
+              "frame_count"
+            ],
+            "plateaus": [
+              [
+                4240.483,
+                4241.108,
+                222,
+                270,
+                6
+              ],
+              [
+                4241.608,
+                4242.233,
+                230,
+                273,
+                6
+              ],
+              [
+                4242.733,
+                4243.233,
+                238,
+                277,
+                5
+              ],
+              [
+                4243.733,
+                4244.358,
+                246,
+                280,
+                6
+              ],
+              [
+                4244.858,
+                4244.983,
+                255,
+                284,
+                2
+              ],
+              [
+                4245.483,
+                4246.108,
+                263,
+                287,
+                6
+              ],
+              [
+                4246.608,
+                4247.233,
+                271,
+                290,
+                6
+              ],
+              [
+                4250.483,
+                4251.108,
+                305,
+                305,
+                6
+              ],
+              [
+                4251.608,
+                4252.233,
+                313,
+                309,
+                6
+              ],
+              [
+                4252.733,
+                4253.233,
+                321,
+                312,
+                5
+              ],
+              [
+                4253.733,
+                4254.358,
+                330,
+                316,
+                6
+              ],
+              [
+                4254.858,
+                4255.608,
+                338,
+                319,
+                7
+              ],
+              [
+                4256.608,
+                4257.233,
+                354,
+                326,
+                6
+              ]
+            ],
+            "selected_timing_seconds": [
+              4240.483,
+              4256.608
+            ],
+            "natural_ticks": 16,
+            "endpoints_blue_width_px": [
+              222,
+              354
+            ],
+            "reconstructed_mana_per_tick": 9.0084,
+            "approximate_uncertainty_mana_for_two_pixel_endpoint_error": 0.1365,
+            "observed_tick_period_seconds_mean": 1.0078,
+            "evidence_image": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-jony-later-4240-hud.png",
+              "sha256": "e7bc14ea4dd8e3ed049a5c94411494595b5f3cf63fb5661f6a82237fd9df06ac"
+            }
+          }
+        ]
+      },
+      {
+        "level": 7,
+        "max_mana": 420,
+        "effective_wisdom_candidate": 19,
+        "out_of_combat_mana_per_tick_approx": 9,
+        "in_combat_mana_per_tick_approx": 4,
+        "observations": [
+          {
+            "segment_start_seconds": 846.133,
+            "segment_end_seconds": 886.667,
+            "source": "https://www.youtube.com/watch?v=gMZBkrylj9s&t=864s",
+            "segment_sha256": "cc0a23ba4b5b3640b0b63a6033ed43c35fe01779395be3930a5206da805ad901",
+            "context": "Lv7 GS215 после воскрешения. В течение ряда персонаж идёт и садится на коня. Получение урона в этом ряду не видно.",
+            "full_blue_width_px": 359,
+            "plateau_columns": [
+              "first_frame_seconds",
+              "last_frame_seconds",
+              "blue_width",
+              "red_width",
+              "frame_count"
+            ],
+            "plateaus": [
+              [
+                864.008,
+                864.383,
+                180,
+                252,
+                4
+              ],
+              [
+                864.883,
+                865.508,
+                188,
+                256,
+                6
+              ],
+              [
+                866.008,
+                866.633,
+                195,
+                259,
+                6
+              ],
+              [
+                867.008,
+                867.758,
+                203,
+                262,
+                7
+              ],
+              [
+                868.258,
+                868.883,
+                211,
+                266,
+                6
+              ],
+              [
+                869.383,
+                869.508,
+                219,
+                269,
+                2
+              ],
+              [
+                869.883,
+                870.508,
+                227,
+                273,
+                6
+              ],
+              [
+                871.008,
+                871.633,
+                234,
+                274,
+                6
+              ],
+              [
+                872.133,
+                872.758,
+                242,
+                280,
+                6
+              ],
+              [
+                873.258,
+                873.883,
+                250,
+                283,
+                6
+              ],
+              [
+                874.383,
+                874.508,
+                258,
+                287,
+                2
+              ],
+              [
+                874.883,
+                875.508,
+                265,
+                290,
+                6
+              ],
+              [
+                876.008,
+                876.633,
+                273,
+                293,
+                6
+              ],
+              [
+                877.133,
+                877.758,
+                281,
+                297,
+                6
+              ],
+              [
+                878.258,
+                878.758,
+                289,
+                300,
+                5
+              ],
+              [
+                879.008,
+                879.383,
+                296,
+                304,
+                4
+              ],
+              [
+                879.633,
+                880.508,
+                304,
+                307,
+                8
+              ],
+              [
+                880.758,
+                881.508,
+                312,
+                311,
+                7
+              ],
+              [
+                881.758,
+                882.633,
+                320,
+                314,
+                8
+              ],
+              [
+                882.883,
+                883.883,
+                327,
+                317,
+                9
+              ],
+              [
+                884.008,
+                884.383,
+                335,
+                321,
+                4
+              ],
+              [
+                884.633,
+                885.383,
+                343,
+                324,
+                7
+              ],
+              [
+                885.633,
+                885.883,
+                351,
+                328,
+                3
+              ]
+            ],
+            "selected_timing_seconds": [
+              864.008,
+              885.633
+            ],
+            "natural_ticks": 22,
+            "endpoints_blue_width_px": [
+              180,
+              351
+            ],
+            "reconstructed_mana_per_tick": 9.0934,
+            "approximate_uncertainty_mana_for_two_pixel_endpoint_error": 0.1064,
+            "observed_tick_period_seconds_mean": 0.983,
+            "evidence_image": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-mage-l7-final-851-hud.png",
+              "sha256": "ac6f63d3552bb85767b64b1b1aaac65e074e6cdb7b7a9c54e3dfc1b35476016d"
+            }
+          },
+          {
+            "segment_start_seconds": 927.2,
+            "segment_end_seconds": 993.067,
+            "source": "https://www.youtube.com/watch?v=gMZBkrylj9s&t=934s",
+            "segment_sha256": "0c7f371c66445374664961d4d22ead96e90b5f6027aa108d8c9ba66502783b12",
+            "context": "Второе воскрешение у того же Мага Lv7 GS215. Длинная серия устойчивых прибавок.",
+            "full_blue_width_px": 359,
+            "plateau_columns": [
+              "first_frame_seconds",
+              "last_frame_seconds",
+              "blue_width",
+              "red_width",
+              "frame_count"
+            ],
+            "plateaus": [
+              [
+                934.075,
+                934.45,
+                180,
+                252,
+                4
+              ],
+              [
+                934.95,
+                935.575,
+                188,
+                254,
+                6
+              ],
+              [
+                936.075,
+                936.575,
+                195,
+                258,
+                5
+              ],
+              [
+                936.825,
+                937.7,
+                203,
+                262,
+                8
+              ],
+              [
+                938.2,
+                938.825,
+                211,
+                266,
+                6
+              ],
+              [
+                939.825,
+                940.45,
+                227,
+                273,
+                6
+              ],
+              [
+                940.95,
+                941.575,
+                234,
+                276,
+                6
+              ],
+              [
+                941.95,
+                942.7,
+                242,
+                280,
+                7
+              ],
+              [
+                943.075,
+                943.7,
+                250,
+                283,
+                6
+              ],
+              [
+                944.075,
+                944.2,
+                257,
+                286,
+                2
+              ],
+              [
+                944.825,
+                945.45,
+                265,
+                290,
+                6
+              ],
+              [
+                945.95,
+                946.575,
+                273,
+                293,
+                6
+              ],
+              [
+                947.075,
+                947.7,
+                281,
+                297,
+                6
+              ],
+              [
+                948.2,
+                948.7,
+                289,
+                298,
+                5
+              ],
+              [
+                949.075,
+                949.325,
+                296,
+                304,
+                3
+              ],
+              [
+                949.575,
+                950.45,
+                304,
+                306,
+                8
+              ],
+              [
+                950.7,
+                951.575,
+                312,
+                310,
+                8
+              ],
+              [
+                951.7,
+                952.7,
+                320,
+                312,
+                9
+              ],
+              [
+                952.825,
+                953.7,
+                327,
+                317,
+                8
+              ],
+              [
+                953.95,
+                954.325,
+                335,
+                321,
+                4
+              ],
+              [
+                954.45,
+                955.45,
+                343,
+                324,
+                9
+              ],
+              [
+                955.575,
+                956.575,
+                351,
+                328,
+                9
+              ],
+              [
+                956.825,
+                957.7,
+                358,
+                331,
+                8
+              ]
+            ],
+            "selected_timing_seconds": [
+              934.075,
+              956.825
+            ],
+            "natural_ticks": 23,
+            "endpoints_blue_width_px": [
+              180,
+              358
+            ],
+            "reconstructed_mana_per_tick": 9.0541,
+            "approximate_uncertainty_mana_for_two_pixel_endpoint_error": 0.1017,
+            "observed_tick_period_seconds_mean": 0.9891,
+            "evidence_image": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-mage-l7-final-929-hud.png",
+              "sha256": "7cd4885a8fc0b0dd32e856bfe3365e86c68e456c49ec117bc94daf33449ff682"
+            }
+          },
+          {
+            "segment_start_seconds": 780.267,
+            "segment_end_seconds": 846.133,
+            "source": "https://www.youtube.com/watch?v=gMZBkrylj9s&t=816s",
+            "segment_sha256": "e70881c4f3d47068d900b7d2df17b40da942d88edbc7d80c65cbff7a845d8ff4",
+            "context": "Lv7 GS215, бой с Mazzini в помещении. Видны попадания по Магу и устойчивый рост синей шкалы.",
+            "full_blue_width_px": 359,
+            "plateau_columns": [
+              "first_frame_seconds",
+              "last_frame_seconds",
+              "blue_width",
+              "red_width",
+              "frame_count"
+            ],
+            "plateaus": [
+              [
+                816.767,
+                817.642,
+                300,
+                290,
+                8
+              ],
+              [
+                818.017,
+                818.767,
+                303,
+                232,
+                7
+              ],
+              [
+                819.142,
+                819.892,
+                307,
+                231,
+                7
+              ],
+              [
+                820.267,
+                821.017,
+                310,
+                184,
+                7
+              ],
+              [
+                821.392,
+                822.142,
+                314,
+                175,
+                7
+              ],
+              [
+                822.392,
+                822.642,
+                317,
+                183,
+                3
+              ],
+              [
+                823.017,
+                823.767,
+                320,
+                129,
+                7
+              ],
+              [
+                824.142,
+                824.892,
+                324,
+                138,
+                7
+              ],
+              [
+                825.267,
+                826.017,
+                327,
+                97,
+                7
+              ],
+              [
+                826.392,
+                827.142,
+                331,
+                97,
+                7
+              ],
+              [
+                827.517,
+                827.642,
+                334,
+                54,
+                2
+              ]
+            ],
+            "selected_timing_seconds": [
+              816.767,
+              827.517
+            ],
+            "natural_ticks": 10,
+            "endpoints_blue_width_px": [
+              300,
+              334
+            ],
+            "reconstructed_mana_per_tick": 3.9777,
+            "approximate_uncertainty_mana_for_two_pixel_endpoint_error": 0.234,
+            "observed_tick_period_seconds_mean": 1.075,
+            "evidence_image": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-mage-l7-final-785-hud.png",
+              "sha256": "c2d8337a46fa400ecde0c3962b94d0d17b085469e6c366aaa7a5e0a67290253d"
+            }
+          }
+        ]
+      }
+    ],
+    "alternative_maxmp": {
+      "formula": "floor(0.025 × MaxMP)",
+      "level7_prediction": 10,
+      "level7_estimate": 9,
+      "boundary": "Простое правило 2,5% от MaxMP совпадает с ранними уровнями 1, 2 и 6, но расходится с двумя длинными рядами уровня 7 при восстановленном MaxMP420."
+    },
+    "scope": "Это один персонаж и один комплект на поздних контрольных уровнях. Проверка зависимости от прямого изменения Мудрости при постоянном уровне и прочих равных пока отсутствует. Точное накопление нескольких временных модификаторов остаётся отдельным вопросом."
+  }
+}

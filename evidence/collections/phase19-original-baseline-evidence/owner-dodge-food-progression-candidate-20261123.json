@@ -1,0 +1,126 @@
+{
+  "purpose": "Recalculated candidate curve incorporating food; owner has requested retaining 50% ceiling and rare max, not yet approved food semantic adaptation",
+  "owner_targets": {
+    "cap_percent": 50,
+    "one_third_investment_target_percent": 25,
+    "extreme_investment_for_cap": true
+  },
+  "source_inventory": "owner-dodge-source-inventory-3910747-20261123.json",
+  "proposal": {
+    "base_pool": "R is pre-food permanent dodge rating from agility/items/runes/nodes/sets; raw and direct percentage bonuses must be normalized into a single pool before treating it as a complete class formula",
+    "food_adaptation": "Legacy food dodge_chance inc values are proposed to become relative increases of the pooled rating. +45 percentage points becomes +45% rating, not +45% final chance and not +45 percentage points. Requires owner confirmation.",
+    "food_coexistence": "One strongest active food bonus to dodge; same-category food bonuses do not add. Proposed rule, not recovered retail rule; requires confirmation.",
+    "formula": "R_effective=R*(1+food_percent/100); M=1.45*R_reference; DodgePercent=min(50,100*R_effective/(R_effective+M))",
+    "R_reference": "Attainable maximum pre-food permanent rating at PC50 under compatible equipment/skill choices; numerical value not yet established",
+    "normalization": "M is the full-investment effective rating with the strongest one-food bonus 45%. One third of M produces 25%; M produces 50%.",
+    "investment_metric": "Fraction of normalized weighted rating, not verified fraction of gold/enhancement cost",
+    "direct_percent_effects": "Class armor direct +3pp, stance direct +10pp, skill/area buffs cannot be blindly added after this curve. Conversion weights and temporary effect policy remain open; this is a food/rating submodel, not a finished all-source combat formula.",
+    "hard_cap": "All final dodge calculations must respect the owner target 50%; permanent vs temporary handling remains to be selected without silently discarding skill strength"
+  },
+  "rows": [
+    {
+      "fraction_of_pre_food_reference_rating": "0",
+      "percent_of_pre_food_reference_rating": 0.0,
+      "dodge_percent_by_food_rating_bonus_percent": {
+        "0": 0.0,
+        "5": 0.0,
+        "7": 0.0,
+        "9.5": 0.0,
+        "45": 0.0
+      }
+    },
+    {
+      "fraction_of_pre_food_reference_rating": "1/6",
+      "percent_of_pre_food_reference_rating": 16.666666666666668,
+      "dodge_percent_by_food_rating_bonus_percent": {
+        "0": 10.309278350515465,
+        "5": 10.76923076923077,
+        "7": 10.951893551688844,
+        "9.5": 11.179173047473201,
+        "45": 14.285714285714286
+      }
+    },
+    {
+      "fraction_of_pre_food_reference_rating": "1/3",
+      "percent_of_pre_food_reference_rating": 33.333333333333336,
+      "dodge_percent_by_food_rating_bonus_percent": {
+        "0": 18.69158878504673,
+        "5": 19.444444444444443,
+        "7": 19.74169741697417,
+        "9.5": 20.110192837465565,
+        "45": 25.0
+      }
+    },
+    {
+      "fraction_of_pre_food_reference_rating": "1/2",
+      "percent_of_pre_food_reference_rating": 50.0,
+      "dodge_percent_by_food_rating_bonus_percent": {
+        "0": 25.641025641025642,
+        "5": 26.582278481012658,
+        "7": 26.952141057934508,
+        "9.5": 27.409261576971215,
+        "45": 33.333333333333336
+      }
+    },
+    {
+      "fraction_of_pre_food_reference_rating": "2/3",
+      "percent_of_pre_food_reference_rating": 66.66666666666667,
+      "dodge_percent_by_food_rating_bonus_percent": {
+        "0": 31.496062992125985,
+        "5": 32.55813953488372,
+        "7": 32.973805855161785,
+        "9.5": 33.48623853211009,
+        "45": 40.0
+      }
+    },
+    {
+      "fraction_of_pre_food_reference_rating": "5/6",
+      "percent_of_pre_food_reference_rating": 83.33333333333333,
+      "dodge_percent_by_food_rating_bonus_percent": {
+        "0": 36.496350364963504,
+        "5": 37.634408602150536,
+        "7": 38.07829181494662,
+        "9.5": 38.62433862433863,
+        "45": 45.45454545454545
+      }
+    },
+    {
+      "fraction_of_pre_food_reference_rating": "1",
+      "percent_of_pre_food_reference_rating": 100.0,
+      "dodge_percent_by_food_rating_bonus_percent": {
+        "0": 40.816326530612244,
+        "5": 42.0,
+        "7": 42.46031746031746,
+        "9.5": 43.02554027504912,
+        "45": 50.0
+      }
+    }
+  ],
+  "ordinary_source_food_examples": [
+    {
+      "item_cid": 9910206,
+      "original_dodge_chance_inc": 0.05,
+      "proposed_rating_bonus_percent": 5
+    },
+    {
+      "item_cid": 9910221,
+      "original_dodge_chance_inc": 0.07,
+      "proposed_rating_bonus_percent": 7
+    },
+    {
+      "item_cid": 9910233,
+      "original_dodge_chance_inc": 0.095,
+      "proposed_rating_bonus_percent": 9.5
+    },
+    {
+      "item_cid": 9911110,
+      "original_dodge_chance_inc": 0.45,
+      "proposed_rating_bonus_percent": 45
+    }
+  ],
+  "implementation_changed": false,
+  "game_or_tests_launched": false,
+  "status": "food_to_rating_adaptation_rejected_by_owner_not_for_implementation",
+  "superseded_by": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\owner-dodge-all-food-forecast-20261123.json",
+  "owner_feedback": "Best food is expensive and hard to obtain; forecast all foods instead."
+}

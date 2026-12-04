@@ -1,0 +1,99 @@
+{
+  "quest_id": 11066,
+  "quest_code": "G08N206",
+  "client_quest": [
+    {
+      "quest_id": "11066",
+      "quest_code": "G08N206",
+      "name_en": "Distressing Death 1",
+      "name_rus_file": "Досадная смерть 1",
+      "quest_type": "episode",
+      "location": "G08_Narbarra",
+      "level_min": "13",
+      "level_recommended": "15",
+      "level_max": "60",
+      "acceptable_races": "amistad aquaElf pantera iblis mascu_U",
+      "repeatable": "false",
+      "reward_experience_client": "380",
+      "reward_money_client": "214",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "<font color='#8ff21a'><npcName:G08_Joaquin_Outlaw></font> declared that the knowledge that the Rebel base is just a stone's throw away from Navarra City must be spread, and gave you a dog tag with the name erased. <font color='#8ff21a'><npcName:G08_Joaquin_Outlaw></font> explained to you that <font color='#8ff21a'><npcName:G08_Military_Officer_Leon></font>, who guards the walls in the Navarra City Outskirts, should know who the owner of <font color='#01b6b8'><itemName:G08_Untitle_Chain></font> was, and instructed you to explain the situation to him after returning the tags.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"G08S042\",\"objective_index\":\"-1\"},\"children\":[]},{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"G08N205\",\"objective_index\":\"-1\"},\"children\":[]}]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Military_Officer_Leon\",\"summary\":\"$*questInfo-G08N206-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Military_Officer_Leon\"},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11066\",\"name\":\"G08N206\",\"local_name\":\"$*questInfo-G08N206-local_name\",\"level_min\":\"13\",\"level_recommended\":\"15\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"episode\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"acceptable_race_list\":\"amistad aquaElf pantera iblis mascu_U\",\"text_objective_summary\":\"$*questInfo-G08N206-text_objective_summary\",\"reward_money\":\"214\",\"reward_experience\":\"380\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"true\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Military_Officer_Leon\"},\"children\":[]}]},{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"G08S042\",\"objective_index\":\"-1\"},\"children\":[]},{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"G08N205\",\"objective_index\":\"-1\"},\"children\":[]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Military_Officer_Leon\",\"summary\":\"$*questInfo-G08N206-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]},{\"tag\":\"quest_failed\",\"attributes\":{},\"children\":[{\"tag\":\"notHaveItem\",\"attributes\":{\"RequireitemCid\":\"G08_Untitle_Chain\",\"RequireitemCount\":\"1\"},\"children\":[]}]}]"
+    }
+  ],
+  "objective": [
+    {
+      "quest_id": "11066",
+      "quest_code": "G08N206",
+      "quest_name_en": "Distressing Death 1",
+      "quest_name_rus_file": "Досадная смерть 1",
+      "quest_type": "episode",
+      "location": "G08_Narbarra",
+      "steam_flag": "true",
+      "objective_path": "essencial_objective/talkSelection[1]",
+      "objective_type": "talkSelection",
+      "count": "",
+      "attributes_json": "{\"npc\":\"G08_Military_Officer_Leon\",\"summary\":\"$*questInfo-G08N206-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+      "resolved_references_json": "[{\"field\":\"npc\",\"code\":\"G08_Military_Officer_Leon\",\"target\":\"npc\",\"matches\":[{\"id\":\"111034\",\"code\":\"G08_Military_Officer_Leon\"}]}]"
+    }
+  ],
+  "npc_source_placement": [
+    {
+      "npc_id": "111034",
+      "npc_code": "G08_Military_Officer_Leon",
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": "1841",
+      "territory": "G08_NabarracityARMY_NPC_003_02",
+      "levelinfo_pos_type": "fixed",
+      "levelinfo_pos": "G08_NabarracityARMY_NPC_003_02_01",
+      "candidate_actor_count": "1",
+      "actor_candidates_json": "[{\"actor_ref\":1331,\"name\":\"G08_NabarracityARMY_NPC_003_02_01\",\"location\":[-85053.09375,-66473.3125,2216.999755859375],\"rotation\":[0,-9408,0],\"parent_ref\":1841,\"payload_end\":300,\"payload_size\":300}]",
+      "levelinfo_ancestors_json": "[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270014\",\"name\":\"G08_NabarracityARMY_NPC_003\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_NabarracityARMY_NPC_003_02\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"npc\",\"name\":\"\",\"spawnNpcType\":\"G08_Military_Officer_Leon\",\"except_from_allspawn\":\"false\",\"pos_type\":\"fixed\",\"pos\":\"G08_NabarracityARMY_NPC_003_02_01\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}]"
+    }
+  ],
+  "client_dialogues": [
+    {
+      "dialog_id": "116404",
+      "dialog_code": "G08_Military_Officer_Leon_N206_QC1",
+      "npc_code": "G08_Military_Officer_Leon",
+      "npc_candidates_json": "[{\"id\":\"111034\",\"code\":\"G08_Military_Officer_Leon\",\"steam\":\"true\"}]",
+      "quest_code": "G08N206",
+      "quest_id": "11066",
+      "quest_matches_json": "[{\"id\":\"11066\",\"code\":\"G08N206\",\"name_en\":\"Distressing Death 1\",\"steam\":\"true\"}]",
+      "link_function": "talkSelection",
+      "link_attributes_json": "{\"quest\":\"G08N206\"}",
+      "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Military_Officer_Leon\",\"key\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC1-text-G08_Military_Officer_Leon\",\"english\":\"This is... the dog tag of one of our scouts.\",\"rus_file\":\"Это... идентификационная бирка нашего разведчика.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC1-selection_text-G08_Military_Officer_Leon\",\"english\":\"I was attacked by outlaws.\",\"rus_file\":\"На него напали разбойники.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC1-selection_text-G08_Military_Officer_Leon-0\",\"english\":\"Hold on.\",\"rus_file\":\"До свидания.\"}]",
+      "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"116404\",\"code_name\":\"G08_Military_Officer_Leon_N206_QC1\",\"npc_codename\":\"G08_Military_Officer_Leon\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Military_Officer_Leon\",\"text\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC1-text-G08_Military_Officer_Leon\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC1-selection_text-G08_Military_Officer_Leon\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"G08N206\"},\"children\":[]}]}]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC1-selection_text-G08_Military_Officer_Leon-0\"},\"children\":[]}]}"
+    },
+    {
+      "dialog_id": "116405",
+      "dialog_code": "G08_Military_Officer_Leon_N206_QC2",
+      "npc_code": "G08_Military_Officer_Leon",
+      "npc_candidates_json": "[{\"id\":\"111034\",\"code\":\"G08_Military_Officer_Leon\",\"steam\":\"true\"}]",
+      "quest_code": "G08N206",
+      "quest_id": "11066",
+      "quest_matches_json": "[{\"id\":\"11066\",\"code\":\"G08N206\",\"name_en\":\"Distressing Death 1\",\"steam\":\"true\"}]",
+      "link_function": "questReward",
+      "link_attributes_json": "{\"quest\":\"G08N206\"}",
+      "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Military_Officer_Leon\",\"key\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-text-G08_Military_Officer_Leon\",\"english\":\"It can't be... an attack...\",\"rus_file\":\"Этого не может быть. Это нападение... Невозможно!\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Military_Officer_Leon\",\"key\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-text-G08_Military_Officer_Leon-0\",\"english\":\"Only the Navarra army knows the parapet routes of the scouts.\",\"rus_file\":\"Никто не знает маршрут разведчиков, кроме войск Нарбарры.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Military_Officer_Leon\",\"key\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-text-G08_Military_Officer_Leon-1\",\"english\":\"Even if they do, they can't attack unless they know the exact time of the scout.\",\"rus_file\":\"Даже если маршрут и может быть кому-то известен, время обхода держат в тайне!\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-selection_text-G08_Military_Officer_Leon\",\"english\":\"Do you have anything in mind?\",\"rus_file\":\"И у вас нет никаких предположений?\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-selection_text-G08_Military_Officer_Leon-0\",\"english\":\"Hold on.\",\"rus_file\":\"До свидания.\"}]",
+      "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"116405\",\"code_name\":\"G08_Military_Officer_Leon_N206_QC2\",\"npc_codename\":\"G08_Military_Officer_Leon\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Military_Officer_Leon\",\"text\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-text-G08_Military_Officer_Leon\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Military_Officer_Leon\",\"text\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-text-G08_Military_Officer_Leon-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Military_Officer_Leon\",\"text\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-text-G08_Military_Officer_Leon-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-selection_text-G08_Military_Officer_Leon\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"questReward\",\"attributes\":{\"quest\":\"G08N206\"},\"children\":[]}]}]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Military_Officer_Leon_N206_QC2-selection_text-G08_Military_Officer_Leon-0\"},\"children\":[]}]}"
+    }
+  ],
+  "source_sha256": {
+    "BlessOnline_Quest_Client_Reference_20261202.csv": "d8cabbd068914b1c0568db52353fbb084d57f58d0336b4009a77ce823d4e84b6",
+    "BlessOnline_Quest_Objectives_20261202.csv": "f45ed785dae68a8454c9f6fa345cb10be8df9b37c982ea80995065e7d8bc0d9e",
+    "Quest_NPC_Fixed_Actor_Candidates_20261202.csv": "2383f2bf740ce1e3e7898bbb3b66b1f3f68bd676ca74e60d047734e0c2fd1308",
+    "BlessOnline_Quest_Dialogue_Links_20261202.csv": "38f18eca9eb0ed114355ed467e88f52592d0738ee9ff3ffef5f54e2d4a8cad1b"
+  },
+  "limits": "Связь предмета, цель и notHaveItem — данные клиента; семантика проверки и момент её применения сервером, уничтожение жетона, активация NPC и награда на видео не подтверждены. Сырые координаты фабрики не являются доказанной игровой точкой.",
+  "followup_source": "Quest_Distressing_Death2_Source_20261203.json"
+}

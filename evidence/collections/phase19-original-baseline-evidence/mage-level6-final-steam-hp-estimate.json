@@ -1,0 +1,85 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=gMZBkrylj9s&t=65s",
+    "public_client_release_window": "steam-3910747-public-release-window.json",
+    "published": "2019-09-10",
+    "quality": "public 1920x1080, format 299"
+  },
+  "character": {
+    "name": "Masterbaiter",
+    "class": "Mage",
+    "level": 6,
+    "gear_score": 215
+  },
+  "samples": [
+    {
+      "source_seconds_approx": 52,
+      "role": "Full HUD bar",
+      "visible_damage": null,
+      "bright_edge_right_x": 1173
+    },
+    {
+      "source_seconds_approx": 65.6,
+      "role": "Baseline before these five hits",
+      "visible_damage": null,
+      "bright_edge_right_x": 1097
+    },
+    {
+      "source_seconds_approx": 66.98,
+      "role": "Critical hit",
+      "visible_damage": 246,
+      "bright_edge_right_x": 1071
+    },
+    {
+      "source_seconds_approx": 68.9,
+      "role": "Ordinary hit",
+      "visible_damage": 123,
+      "bright_edge_right_x": 1045
+    },
+    {
+      "source_seconds_approx": 71.25,
+      "role": "Ordinary hit",
+      "visible_damage": 123,
+      "bright_edge_right_x": 1009
+    },
+    {
+      "source_seconds_approx": 73.62,
+      "role": "Ordinary hit",
+      "visible_damage": 123,
+      "bright_edge_right_x": 969
+    },
+    {
+      "source_seconds_approx": 75.51,
+      "role": "Ordinary hit",
+      "visible_damage": 123,
+      "bright_edge_right_x": 963
+    },
+    {
+      "source_seconds_approx": 76.7,
+      "role": "Settled final bar",
+      "visible_damage": null,
+      "bright_edge_right_x": 945
+    }
+  ],
+  "cumulative_incoming_damage": 738,
+  "loss_bright_edge_pixels": 152,
+  "nominal_full_bright_mask_width": 360,
+  "max_hp_nominal": 1747.8947368421052,
+  "sensitivity_assuming_width_359_to_361_and_edge_difference_error_2px": [
+    1720.4025974025974,
+    1776.12
+  ],
+  "hud_rule": "original-3910747-hud-hp-and-battletext.json",
+  "later_same_character": {
+    "level8_hp": 1863,
+    "level8_gear_score": 215,
+    "observed_vitality_gain_level6_to_8": 5,
+    "level6_7": "mage-level7-final-steam-growth.json",
+    "level7_8": "mage-level8-final-steam-growth.json",
+    "nominal_hp_gain_per_vitality_other_effects_held_fixed": 23.02105263157896
+  },
+  "limits": "Pixel estimate after five individually visible incoming hits. Assumes stable display width and no unseen HP changes in that interval. It does not measure an exact MaxHP, identify a flat offset, or rule out nearby slopes. Subsequent comparable gear score is only one equipment control.",
+  "image_sha256": {
+    "mage-level6-final-steam-hp-estimate.png": "b335d03327673297ad14fa5b5b76c92386a6ce963713ff57b2aff77004500c6e"
+  }
+}

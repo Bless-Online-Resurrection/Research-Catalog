@@ -1,0 +1,1846 @@
+{
+  "steam_build": 3910747,
+  "bless_exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+  "blgame_u_sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e",
+  "installed_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "backup_sha256": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98",
+  "charge": {
+    "launch": {
+      "opcode": 533,
+      "wrapper_rva": "0x1e2a210",
+      "array_read_rva": "0x1e2a34b",
+      "array_reader_rva": "0x1da13b0",
+      "package_event_export": 27728,
+      "array_wire_type": "int32",
+      "unit": "cumulative milliseconds",
+      "seconds_conversion_rva": "0x2892c86",
+      "constant_rva": "0x418fd38",
+      "constant": 0.001,
+      "prepare_handoff_rva": "0x2892d43"
+    },
+    "progress": {
+      "opcode": 91,
+      "wrapper_rva": "0x1e22c20",
+      "package_event_export": 26528,
+      "progress_consumer_rva": "0x2892d90",
+      "cursor_write_rva": "0x2892e78",
+      "adjacent_timeline_diff_rva": "0x2892e96",
+      "ui_index_adjust_rva": "0x2892ed8",
+      "ui_exports": [
+        38454,
+        38458,
+        38464
+      ],
+      "interval_seconds": "T[i+1]-T[i] for available next timestamp, otherwise 0; UI reset receives i-1 for wire section i"
+    },
+    "installed": {
+      "timeline_builder_line": 6880,
+      "stage_publish_line": 6930,
+      "release_validation_line": 6995,
+      "encoder_line": 122,
+      "classes": [
+        "ranger",
+        "berserker"
+      ]
+    },
+    "boundary": "Static evidence for how the final Steam client receives and consumes the timeline. The original server's use of Haste in this timeline is unproven. PR 1581 remains as accepted."
+  },
+  "rating": {
+    "publication": {
+      "haste_rating": 38,
+      "haste_fraction": 53
+    },
+    "authority": "Level-50 class attribute from the existing reconstruction, joined with 34 equipped item stat rows from the immutable 16:01 database copy. This is a projected rating, with no temporary effects.",
+    "bindings": {
+      "guardian": {
+        "hero": "Hierionguard",
+        "attribute": "Stability",
+        "equipment_status": 1400070,
+        "stance_status": 1410010,
+        "level": 50,
+        "equip_rows": 9,
+        "base_attribute": 46,
+        "equipment_attribute": 32,
+        "equipment_matches": [
+          {
+            "cid": 21650191,
+            "slot": 2,
+            "parameter": "balance",
+            "wire_type": 13,
+            "value": 8
+          },
+          {
+            "cid": 21650195,
+            "slot": 4,
+            "parameter": "balance",
+            "wire_type": 13,
+            "value": 11
+          },
+          {
+            "cid": 21650196,
+            "slot": 8,
+            "parameter": "balance",
+            "wire_type": 13,
+            "value": 13
+          }
+        ],
+        "effective_attribute": 78,
+        "base_rating": 34,
+        "projected_haste_rating": 58
+      },
+      "berserker": {
+        "hero": "Rrr",
+        "attribute": "Frenzy",
+        "equipment_status": 213292,
+        "stance_status": 233036,
+        "level": 50,
+        "equip_rows": 4,
+        "base_attribute": 85,
+        "equipment_attribute": 0,
+        "equipment_matches": [],
+        "effective_attribute": 85,
+        "base_rating": 42,
+        "projected_haste_rating": 42
+      },
+      "ranger": {
+        "hero": "Bobby",
+        "attribute": "Stability",
+        "equipment_status": 413112,
+        "stance_status": 4101460,
+        "level": 50,
+        "equip_rows": 4,
+        "base_attribute": 60,
+        "equipment_attribute": 0,
+        "equipment_matches": [],
+        "effective_attribute": 60,
+        "base_rating": 45,
+        "projected_haste_rating": 45
+      },
+      "paladin": {
+        "hero": "Paladin",
+        "attribute": "Knowledge",
+        "equipment_status": 7420130,
+        "stance_status": 7520020,
+        "level": 50,
+        "equip_rows": 8,
+        "base_attribute": 85,
+        "equipment_attribute": 0,
+        "equipment_matches": [],
+        "effective_attribute": 85,
+        "base_rating": 85,
+        "projected_haste_rating": 85
+      },
+      "mage": {
+        "hero": "MagePedik",
+        "attribute": "Frenzy",
+        "equipment_status": 440012,
+        "stance_status": 450040,
+        "level": 50,
+        "equip_rows": 4,
+        "base_attribute": 87,
+        "equipment_attribute": 0,
+        "equipment_matches": [],
+        "effective_attribute": 87,
+        "base_rating": 43,
+        "projected_haste_rating": 43
+      },
+      "assassin": {
+        "hero": "atsasin",
+        "attribute": "Frenzy",
+        "equipment_status": 350030,
+        "stance_status": 1350050,
+        "level": 50,
+        "equip_rows": 5,
+        "base_attribute": 60,
+        "equipment_attribute": 0,
+        "equipment_matches": [],
+        "effective_attribute": 60,
+        "base_rating": 30,
+        "projected_haste_rating": 30
+      }
+    },
+    "attribute_names": {
+      "Stability": "balance",
+      "Frenzy": "technique",
+      "Knowledge": "quickness"
+    },
+    "conversion": {
+      "Stability": [
+        3,
+        4
+      ],
+      "Frenzy": [
+        1,
+        2
+      ],
+      "Knowledge": [
+        1,
+        1
+      ]
+    },
+    "open": "General conversion from level and rating to Haste fraction, and the scope of scaling for charge thresholds and cooldown."
+  },
+  "normal_skill_timing": {
+    "launch": {
+      "opcode": 549,
+      "event_export": 27768,
+      "event_argument": "InPrepareTimeInMilliSeconds",
+      "reader_rva": "0x1e2a8e0",
+      "time_read_rva": "0x1e2aa15",
+      "native_dispatch_rva": "0x2892ad0",
+      "native_prepare_rva": "0x2892500",
+      "seconds_conversion_rva": "0x28925c8",
+      "dispatch_to_pawn_vtable_rva": "0x2892874",
+      "stored_script_export": 30835
+    },
+    "fired": {
+      "opcode": 544,
+      "event_export": 27752,
+      "event_argument": "InFiringTimeInMilliSeconds",
+      "reader_rva": "0x1e2a610",
+      "time_read_rva": "0x1e2a6f8",
+      "native_dispatch_rva": "0x2891eb0",
+      "native_fire_rva": "0x2891980",
+      "seconds_conversion_rva": "0x2891a24",
+      "dispatch_to_pawn_vtable_rva": "0x2891ca3",
+      "stored_script_export": 30844
+    },
+    "installed": {
+      "round_effective_times_line": 7411,
+      "prepare_action_send_line": 7427,
+      "fire_action_send_line": 7496,
+      "non_charge_time_snapshot_line": 6536
+    },
+    "boundary": "The converters multiply by 0.001f on the paths traced. This establishes the server-produced payload values and the consumer time units. Retail derivation of those durations and all conditions controlling cooldown remain unproven."
+  },
+  "skill_cooldown_contract": {
+    "steam_sources": {
+      "pc_skill_info_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+      "apply_gcd_script_property_export": 3425,
+      "apply_gcd_native_text_rva": "0x4ecaec0",
+      "skill_descriptor_property_rva": "0x292bd77",
+      "skill_descriptor_apply_gcd_offset": "0xcf"
+    },
+    "timer_update": {
+      "global": {
+        "opcode": 140,
+        "script_export": 26667,
+        "reader_rva": "0x1dbd370",
+        "wire_order_after_opcode": [
+          "total_ms_i32",
+          "remaining_ms_i32"
+        ],
+        "convert_and_dispatch_rva": "0x287b5e0",
+        "setter_rva": "0x1bc1820",
+        "memory_offsets": {
+          "remain_seconds": "0x80",
+          "total_seconds": "0x84"
+        }
+      },
+      "individual": {
+        "opcode": 752,
+        "script_export": 28283,
+        "reader_rva": "0x1e87f00",
+        "array_reader_rva": "0x1e717e0",
+        "wire_order_per_entry": [
+          "remaining_ms_i32",
+          "total_ms_i32",
+          "skill_cid_i32"
+        ],
+        "convert_and_dispatch_rva": "0x2888ae0",
+        "setter_rva": "0x1bce510"
+      }
+    },
+    "client_selection": {
+      "class_constructor_rva": "0x1bf6f80",
+      "vtable_rva": "0x48141d0",
+      "getter": "GetSkillCoolDown",
+      "getter_export": 8711,
+      "getter_rva": "0x1bec500",
+      "individual_scan_rva": "0x1bec540",
+      "global_greater_test_rva": "0x1bec570",
+      "apply_gcd_test_rva": "0x1bec606",
+      "output_gcd_rva": "0x1bec621",
+      "individual_only_check_rva": "0x1bcee10",
+      "bless_pc_individual_check_rva": "0x22747f0",
+      "countdown_tick_rva": "0x1bd33a0",
+      "select": "if applyGCD and global_remaining > individual_remaining, expose global remaining/total and set OutAppliedGCD=1; otherwise retain individual outputs"
+    },
+    "current_source": {
+      "sync_file": "server/starter_campaign.py",
+      "sync_reconfig_line": 6332,
+      "recovery_period_line": 6782,
+      "spend_line": 7202,
+      "post_commit_sync_line": 7232,
+      "recovery_file": "server/skill_recovery.py",
+      "configure_line": 68,
+      "advance_line": 24,
+      "global_sender_found": false,
+      "apply_gcd_read_found": false
+    },
+    "blink_illustrative": {
+      "skill_id": 550082,
+      "selected_capacity": 2,
+      "authored_base_seconds": 25,
+      "example_haste_fraction": 0.1,
+      "first_interval_seconds": 22.727272727272727,
+      "published_total_seconds": 25,
+      "second_ready_seconds": 47.72727272727273,
+      "qualification": "Static arithmetic for both charges spent before first due time, no changes thereafter. Example condition, not saved hero Haste or live measurement."
+    },
+    "open": [
+      "Steam GCD duration and grant timing",
+      "Steam Haste Rating to fraction",
+      "Haste impact on Steam GCD",
+      "Steam cooldown/minimum math and server acceptance"
+    ],
+    "scope_rows": {
+      "guardian": {
+        "hero": "Hierionguard",
+        "tactics": [
+          {
+            "tactic": 140001,
+            "root_skills": [
+              {
+                "skill_id": 141001,
+                "name": "Draw Sword",
+                "xml_line": 11714,
+                "applyGCD": false,
+                "coolTime_seconds": 1.5
+              },
+              {
+                "skill_id": 141009,
+                "name": "Shield Attack",
+                "xml_line": 11765,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              },
+              {
+                "skill_id": 141017,
+                "name": "Shout",
+                "xml_line": 11816,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              }
+            ],
+            "charge_releases": []
+          },
+          {
+            "tactic": 140002,
+            "root_skills": [
+              {
+                "skill_id": 141024,
+                "name": "Charge",
+                "xml_line": 11862,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              },
+              {
+                "skill_id": 141032,
+                "name": "Draw Sword",
+                "xml_line": 11914,
+                "applyGCD": false,
+                "coolTime_seconds": 20.0
+              },
+              {
+                "skill_id": 141039,
+                "name": "Breach",
+                "xml_line": 11961,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              }
+            ],
+            "charge_releases": []
+          }
+        ]
+      },
+      "berserker": {
+        "hero": "Rrr",
+        "tactics": [
+          {
+            "tactic": 200010,
+            "root_skills": [
+              {
+                "skill_id": 210010,
+                "name": "Rapid Slash",
+                "xml_line": 687,
+                "applyGCD": false,
+                "coolTime_seconds": 1.6
+              },
+              {
+                "skill_id": 210080,
+                "name": "Skull Crusher",
+                "xml_line": 750,
+                "applyGCD": false,
+                "coolTime_seconds": 8.0
+              },
+              {
+                "skill_id": 210150,
+                "name": "Whirlwind",
+                "xml_line": 863,
+                "applyGCD": false,
+                "coolTime_seconds": 10.0
+              }
+            ],
+            "charge_releases": []
+          },
+          {
+            "tactic": 200020,
+            "root_skills": [
+              {
+                "skill_id": 210220,
+                "name": "Brutal Smite",
+                "xml_line": 916,
+                "applyGCD": false,
+                "coolTime_seconds": 10.0
+              },
+              {
+                "skill_id": 210290,
+                "name": "Pull In",
+                "xml_line": 993,
+                "applyGCD": false,
+                "coolTime_seconds": 15.0
+              },
+              {
+                "skill_id": 210860,
+                "name": "Furious Cry",
+                "xml_line": 1568,
+                "applyGCD": false,
+                "coolTime_seconds": 20.0
+              }
+            ],
+            "charge_releases": []
+          }
+        ]
+      },
+      "paladin": {
+        "hero": "Paladin",
+        "tactics": [
+          {
+            "tactic": 700010,
+            "root_skills": [
+              {
+                "skill_id": 751150,
+                "name": "Strike",
+                "xml_line": 8022,
+                "applyGCD": false,
+                "coolTime_seconds": 1.5
+              },
+              {
+                "skill_id": 751200,
+                "name": "Retribution",
+                "xml_line": 8051,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              },
+              {
+                "skill_id": 751250,
+                "name": "Brand",
+                "xml_line": 8087,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              }
+            ],
+            "charge_releases": []
+          },
+          {
+            "tactic": 700020,
+            "root_skills": [
+              {
+                "skill_id": 751010,
+                "name": "Verdict",
+                "xml_line": 7932,
+                "applyGCD": false,
+                "coolTime_seconds": 15.0
+              },
+              {
+                "skill_id": 751060,
+                "name": "Punishment Chain",
+                "xml_line": 7968,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              },
+              {
+                "skill_id": 751110,
+                "name": "Brand",
+                "xml_line": 8003,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              }
+            ],
+            "charge_releases": []
+          }
+        ]
+      },
+      "ranger": {
+        "hero": "Bobby",
+        "tactics": [
+          {
+            "tactic": 400010,
+            "root_skills": [
+              {
+                "skill_id": 401010,
+                "name": "Fire",
+                "xml_line": 2879,
+                "applyGCD": false,
+                "coolTime_seconds": 1.6
+              },
+              {
+                "skill_id": 401110,
+                "name": "Focused Shot",
+                "xml_line": 2969,
+                "applyGCD": false,
+                "coolTime_seconds": 5.0
+              },
+              {
+                "skill_id": 401210,
+                "name": "Binding Arrow",
+                "xml_line": 3099,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              }
+            ],
+            "charge_releases": [
+              {
+                "skill_id": 401111,
+                "name": "[Temp] Focused Shot",
+                "xml_line": 2979,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              },
+              {
+                "skill_id": 401112,
+                "name": "[Temp] Focused Shot",
+                "xml_line": 2989,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              }
+            ]
+          },
+          {
+            "tactic": 400020,
+            "root_skills": [
+              {
+                "skill_id": 402010,
+                "name": "Snipe",
+                "xml_line": 3209,
+                "applyGCD": false,
+                "coolTime_seconds": 20.0
+              },
+              {
+                "skill_id": 402110,
+                "name": "Focused Shot",
+                "xml_line": 3340,
+                "applyGCD": false,
+                "coolTime_seconds": 10.0
+              },
+              {
+                "skill_id": 402210,
+                "name": "Poison Arrow",
+                "xml_line": 3491,
+                "applyGCD": false,
+                "coolTime_seconds": 15.0
+              }
+            ],
+            "charge_releases": [
+              {
+                "skill_id": 402011,
+                "name": "[Temp] Snipe",
+                "xml_line": 3219,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              },
+              {
+                "skill_id": 402012,
+                "name": "[Temp] Snipe",
+                "xml_line": 3229,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              },
+              {
+                "skill_id": 402013,
+                "name": "[Temp] Snipe",
+                "xml_line": 3239,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              },
+              {
+                "skill_id": 402014,
+                "name": "[Temp] Snipe",
+                "xml_line": 3249,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              },
+              {
+                "skill_id": 402111,
+                "name": "[Temp] Focused Shot",
+                "xml_line": 3350,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              },
+              {
+                "skill_id": 402112,
+                "name": "[Temp] Focused Shot",
+                "xml_line": 3360,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      "mage": {
+        "hero": "MagePedik",
+        "tactics": [
+          {
+            "tactic": 501,
+            "root_skills": [
+              {
+                "skill_id": 541010,
+                "name": "Magic Bolt",
+                "xml_line": 6098,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              },
+              {
+                "skill_id": 541080,
+                "name": "Kindle",
+                "xml_line": 6308,
+                "applyGCD": false,
+                "coolTime_seconds": 0.0
+              },
+              {
+                "skill_id": 541120,
+                "name": "Fiery Eruption",
+                "xml_line": 6428,
+                "applyGCD": false,
+                "coolTime_seconds": 15.0
+              }
+            ],
+            "charge_releases": []
+          },
+          {
+            "tactic": 504,
+            "root_skills": [
+              {
+                "skill_id": 541360,
+                "name": "Ice Flame",
+                "xml_line": 7258,
+                "applyGCD": true,
+                "coolTime_seconds": 0.0
+              },
+              {
+                "skill_id": 541370,
+                "name": "Static Charge",
+                "xml_line": 7280,
+                "applyGCD": false,
+                "coolTime_seconds": 15.0
+              },
+              {
+                "skill_id": 541390,
+                "name": "Chilling Wind",
+                "xml_line": 7318,
+                "applyGCD": false,
+                "coolTime_seconds": 15.0
+              }
+            ],
+            "charge_releases": []
+          }
+        ]
+      },
+      "assassin": {
+        "hero": "atsasin",
+        "tactics": [
+          {
+            "tactic": 300010,
+            "root_skills": [
+              {
+                "skill_id": 1320010,
+                "name": "Mutilate",
+                "xml_line": 12844,
+                "applyGCD": false,
+                "coolTime_seconds": 1.5
+              },
+              {
+                "skill_id": 1310080,
+                "name": "Strangulate",
+                "xml_line": 12917,
+                "applyGCD": false,
+                "coolTime_seconds": 15.0
+              },
+              {
+                "skill_id": 1310150,
+                "name": "Shadow Slash",
+                "xml_line": 12987,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              }
+            ],
+            "charge_releases": []
+          },
+          {
+            "tactic": 300020,
+            "root_skills": [
+              {
+                "skill_id": 1310220,
+                "name": "Ambush",
+                "xml_line": 13061,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              },
+              {
+                "skill_id": 1310290,
+                "name": "Hack",
+                "xml_line": 13135,
+                "applyGCD": false,
+                "coolTime_seconds": 7.0
+              },
+              {
+                "skill_id": 1310360,
+                "name": "Massacre",
+                "xml_line": 13208,
+                "applyGCD": false,
+                "coolTime_seconds": 15.0
+              }
+            ],
+            "charge_releases": []
+          }
+        ]
+      }
+    },
+    "ice_flame_finisher": {
+      "skill_id": 541361,
+      "name": "Ice Flame",
+      "xml_line": 7269,
+      "applyGCD": true,
+      "coolTime_seconds": 0.0
+    }
+  },
+  "direct_haste_controls": {
+    "steam_build": 3910747,
+    "assassin_execution_time": [
+      {
+        "skill_cid": 1320070,
+        "status_cids": [
+          321167
+        ],
+        "duration_seconds": 8,
+        "haste_fractions": [
+          0.2
+        ],
+        "skill_base_cooldown_seconds": 120
+      },
+      {
+        "skill_cid": 1320071,
+        "status_cids": [
+          321168,
+          321169,
+          321170,
+          321171,
+          321172
+        ],
+        "duration_seconds": 8,
+        "haste_fractions": [
+          0.3,
+          0.3,
+          0.35,
+          0.35,
+          0.4
+        ],
+        "skill_base_cooldown_seconds": 135
+      },
+      {
+        "skill_cid": 1320072,
+        "status_cids": [
+          321173,
+          321174,
+          321175,
+          321176,
+          321177
+        ],
+        "duration_seconds": 8,
+        "haste_fractions": [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ],
+        "attack_power_percent": [
+          10,
+          10,
+          15,
+          15,
+          20
+        ],
+        "skill_base_cooldown_seconds": 120
+      },
+      {
+        "skill_cid": 1320073,
+        "status_cids": [
+          321178
+        ],
+        "duration_seconds": 10,
+        "haste_fractions": [
+          0.1
+        ],
+        "skill_base_cooldown_seconds": 90
+      }
+    ],
+    "legacy_execution_time": {
+      "skill_cid": 320080,
+      "status_cid": 320050,
+      "duration_seconds": 13,
+      "haste_fraction": 0.3
+    },
+    "ranger_spinning_arrow": {
+      "skill_cid": 402170,
+      "node_cids": [
+        402175,
+        402176,
+        402177,
+        402178,
+        402179
+      ],
+      "named_status_cids": [
+        4002175,
+        4002176,
+        4002177,
+        4002178,
+        4002179
+      ],
+      "duration_seconds": 2,
+      "haste_fractions": [
+        0.04,
+        0.08,
+        0.12,
+        0.16,
+        0.2
+      ]
+    },
+    "hillan_wind_binding": {
+      "set_id": 200003,
+      "piece_count": 3,
+      "enhancement_threshold": 30,
+      "status_cid": 7500240,
+      "haste_rating": 91,
+      "cooked_status_param_id": 34,
+      "network_rating_field_id": 38
+    },
+    "hack_1310290_local_timing_arithmetic": [
+      {
+        "direct_haste": 0.0,
+        "cooldown_ms_local": 7000,
+        "firing_ms_local": 500,
+        "apply_ms_local": 200,
+        "launch_ms_local": [
+          120,
+          360
+        ],
+        "firing_ms_if_truncating": 500
+      },
+      {
+        "direct_haste": 0.2,
+        "cooldown_ms_local": 5833,
+        "firing_ms_local": 417,
+        "apply_ms_local": 167,
+        "launch_ms_local": [
+          100,
+          300
+        ],
+        "firing_ms_if_truncating": 416
+      },
+      {
+        "direct_haste": 0.4,
+        "cooldown_ms_local": 5000,
+        "firing_ms_local": 357,
+        "apply_ms_local": 143,
+        "launch_ms_local": [
+          86,
+          257
+        ],
+        "firing_ms_if_truncating": 357
+      }
+    ],
+    "bounds_for_current_level45_curve": {
+      "rating_and_displayed_percent": [
+        [
+          125,
+          4.38
+        ],
+        [
+          128,
+          4.44
+        ]
+      ],
+      "shared_additive_correction_intervals_percentage_points": [
+        [
+          0.406746,
+          0.416746
+        ],
+        [
+          0.375374,
+          0.385374
+        ]
+      ],
+      "shared_multiplicative_correction_intervals": [
+        [
+          1.1025,
+          1.10502
+        ],
+        [
+          1.092465,
+          1.094929
+        ]
+      ],
+      "both_pairs_overlap": false,
+      "condition": "Two tooltip states of the same historical level-45 Berserker. The inference assumes the rest of the modifiers and curve inputs stayed the same."
+    },
+    "reports": [
+      "STEAM-3910747-HASTE-AND-TIMING.md",
+      "steam-defensive-rating-reconstruction.json"
+    ],
+    "ablove_curve_identifiability": {
+      "class": "berserker",
+      "level": 45,
+      "recording_revision": "Steam v1.2.0.1 per uploader",
+      "paired_observations_pp": [
+        [
+          125,
+          4.38
+        ],
+        [
+          128,
+          4.44
+        ]
+      ],
+      "pc50_status": "Not a level-50 projection. No validated extrapolation to build 3910747 or other classes.",
+      "assumption": "Non-rating contributions and any other formula inputs stayed constant between the frames. Party Effects are visible but their exact active values are unobserved.",
+      "bounds_for_display_models": {
+        "nearest_0_01_pp": {
+          "unshifted_fixed_100_pct_scale_intervals": [
+            [
+              2725.6271379703535,
+              2732.1428571428573
+            ],
+            [
+              2751.6400449943753,
+              2758.1330326944762
+            ]
+          ],
+          "fixed_100_pct_intervals_overlap": false,
+          "free_ceiling_and_scale": [
+            [
+              8.44930123099199,
+              13.335
+            ],
+            [
+              115.85807385952083,
+              256.0
+            ]
+          ],
+          "fixed_100_pct_with_base_and_large_scale": [
+            [
+              1.3656658810556332,
+              2.2552431456531252
+            ],
+            [
+              4028.7428234737954,
+              5744.214588739208
+            ]
+          ]
+        },
+        "truncate_0_01_pp": {
+          "unshifted_fixed_100_pct_scale_intervals": [
+            [
+              2722.380410022779,
+              2728.8812785388127
+            ],
+            [
+              2748.404494382022,
+              2754.8828828828828
+            ]
+          ],
+          "fixed_100_pct_intervals_overlap": false,
+          "free_ceiling_and_scale": [
+            [
+              8.450115606936517,
+              13.319589977220982
+            ],
+            [
+              115.60693641618785,
+              255.12528473804176
+            ]
+          ],
+          "fixed_100_pct_with_base_and_large_scale": [
+            [
+              1.3706658810556331,
+              2.2602431456530865
+            ],
+            [
+              4028.7428234737954,
+              5744.214588739102
+            ]
+          ]
+        }
+      },
+      "exact_fit_examples": {
+        "free_ceiling_pp_and_scale": [
+          10.344255319149008,
+          170.21276595744888
+        ],
+        "nonnegative_base_pp_and_scale": [
+          1.812541071128222,
+          4743.627053556371
+        ],
+        "percent_at_ratings": {
+          "0": {
+            "free_ceiling": 0.0,
+            "free_base": 1.812541071128222
+          },
+          "30": {
+            "free_ceiling": 1.5499893730074337,
+            "free_base": 2.4409940202887537
+          },
+          "42": {
+            "free_ceiling": 2.0472789252055286,
+            "free_base": 2.690169008490961
+          },
+          "43": {
+            "free_ceiling": 2.086192994711101,
+            "free_base": 2.7108771963137395
+          },
+          "45": {
+            "free_ceiling": 2.1629362333168505,
+            "free_base": 2.7522676252473164
+          },
+          "58": {
+            "free_ceiling": 2.6289800484803227,
+            "free_base": 3.0204649551175407
+          },
+          "85": {
+            "free_ceiling": 3.4452105043768197,
+            "free_base": 3.5728758217152645
+          },
+          "125": {
+            "free_ceiling": 4.38,
+            "free_base": 4.38
+          },
+          "128": {
+            "free_ceiling": 4.44,
+            "free_base": 4.44
+          },
+          "216": {
+            "free_ceiling": 5.785306302335839,
+            "free_base": 6.167707249301118
+          }
+        }
+      },
+      "control_gear": {
+        "set_id": 200003,
+        "modifier": 91,
+        "baseline_rating_for_example": 125,
+        "patched_source": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1532395699"
+      },
+      "transportable_donor_rule": "V3 gives time scaling for a nonzero speed already resolved; it has no equivalent per-rating curve."
+    },
+    "decreases_and_legacy_arrow": {
+      "haste_percent_decrease_rows": 20,
+      "paralyzing_poison": {
+        "status_ids": [
+          300020,
+          300021
+        ],
+        "percent": 10,
+        "duration_s": 10
+      },
+      "envenom_decreases": {
+        "status_ids": [
+          321201,
+          321202,
+          321203,
+          321204,
+          321205,
+          321206
+        ],
+        "haste_percent": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "movement_percent": [
+          5,
+          8,
+          11,
+          14,
+          17,
+          20
+        ],
+        "duration_s": 2
+      },
+      "legacy_arrow": {
+        "skill_id": 422390,
+        "old_cases": [
+          {
+            "status_id": 4321040,
+            "haste_operation": "inc",
+            "value": 1.0,
+            "duration_s": 15
+          },
+          {
+            "status_id": 4321041,
+            "haste_operation": "inc",
+            "value": 0.5,
+            "duration_s": 5
+          },
+          {
+            "status_id": 4321042,
+            "haste_operation": "percent_dec",
+            "value": 100,
+            "duration_s": 8,
+            "text_case": "No Hit"
+          }
+        ]
+      },
+      "final_arrow": {
+        "stance_skill_id": 401170,
+        "positive_status_ids": [
+          4102001,
+          4102002
+        ],
+        "direct_reference_to_legacy_no_hit_status_found": false
+      },
+      "negative_modifier_composition_control": {
+        "base_haste": 0,
+        "decrease_percent": 10,
+        "base_ms": 1000,
+        "if_decrease_on_haste_rate_ms": 1000,
+        "if_on_total_speed_ms": 1111.111111111111
+      },
+      "original_modifier_placement_open": true
+    }
+  },
+  "installed_1c0961b6_selected_auxiliary_timing": {
+    "installed_build": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+    "snapshot_backup_utc": "2026-11-20T22:34:28.195612+00:00",
+    "backup_sha256": "8120afe33e297c28568c214233fdb0998869a81cae2aaf62cddfbf5903c4720b",
+    "steam_skill_xml_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "rows": [
+      {
+        "character": "Hierionguard",
+        "level": 50,
+        "partially_reconstructed_attribute_base": 46,
+        "equipped_attribute": 32,
+        "converted_rating_candidate": 58,
+        "equipment_haste_records": [
+          {
+            "parameter": "balance",
+            "wire_type": 13,
+            "value": 8
+          },
+          {
+            "parameter": "balance",
+            "wire_type": 13,
+            "value": 11
+          },
+          {
+            "parameter": "balance",
+            "wire_type": 13,
+            "value": 13
+          }
+        ],
+        "auxiliary_skills": [
+          {
+            "alias": 130002,
+            "base_skill_cid": 160002,
+            "effective_xml_cid": 160002,
+            "english_name": "Leap",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "hostile",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 920.0,
+              "applyMoment": 680.0
+            },
+            "authored_cooldown_ms": 16000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 16000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 130003,
+            "base_skill_cid": 160003,
+            "effective_xml_cid": 160017,
+            "english_name": "Bravery Boost: Enhancement Ⅲ",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 670.0,
+              "applyMoment": 370.0
+            },
+            "authored_cooldown_ms": 15000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 15000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 130001,
+            "base_skill_cid": 160001,
+            "effective_xml_cid": 160001,
+            "english_name": "Guardian's Faith",
+            "affected_by_haste": true,
+            "firing_type": "channeling",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 3000.0,
+              "applyMoment": 10.0
+            },
+            "authored_cooldown_ms": 30000.0,
+            "authored_capacity": 3,
+            "persisted_recovery": {
+              "capacity": 3,
+              "available_in_row": 3,
+              "period_ms": 30000.0,
+              "available_at_backup_after_advancing_to_backup_time": 3
+            }
+          },
+          {
+            "alias": 130004,
+            "base_skill_cid": 160004,
+            "effective_xml_cid": 160004,
+            "english_name": "Iron Will",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 670.0,
+              "applyMoment": 370.0
+            },
+            "authored_cooldown_ms": 60000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 0,
+              "period_ms": 60000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          }
+        ]
+      },
+      {
+        "character": "Rrr",
+        "level": 50,
+        "partially_reconstructed_attribute_base": 85,
+        "equipped_attribute": 0,
+        "converted_rating_candidate": 42,
+        "equipment_haste_records": [],
+        "auxiliary_skills": [
+          {
+            "alias": 201030,
+            "base_skill_cid": 220030,
+            "effective_xml_cid": 220030,
+            "english_name": "Unyielding Fighter",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 700.0,
+              "applyMoment": 300.0
+            },
+            "authored_cooldown_ms": 40000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 40000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 201020,
+            "base_skill_cid": 220020,
+            "effective_xml_cid": 220020,
+            "english_name": "Game Changer",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 900.0,
+              "applyMoment": 700.0
+            },
+            "authored_cooldown_ms": 40000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 40000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 201010,
+            "base_skill_cid": 220010,
+            "effective_xml_cid": 220010,
+            "english_name": "Dodge Move",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 500.0,
+              "applyMoment": 300.0
+            },
+            "authored_cooldown_ms": 30000.0,
+            "authored_capacity": 5,
+            "persisted_recovery": {
+              "capacity": 5,
+              "available_in_row": 4,
+              "period_ms": 30000.0,
+              "available_at_backup_after_advancing_to_backup_time": 5
+            }
+          },
+          {
+            "alias": 201040,
+            "base_skill_cid": 220040,
+            "effective_xml_cid": 220040,
+            "english_name": "Veteran",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 910.0,
+              "applyMoment": 900.0
+            },
+            "authored_cooldown_ms": 60000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 60000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          }
+        ]
+      },
+      {
+        "character": "Bobby",
+        "level": 50,
+        "partially_reconstructed_attribute_base": 60,
+        "equipped_attribute": 0,
+        "converted_rating_candidate": 45,
+        "equipment_haste_records": [],
+        "auxiliary_skills": [
+          {
+            "alias": 4401200,
+            "base_skill_cid": 440210,
+            "effective_xml_cid": 440210,
+            "english_name": "Locate",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 500.0,
+              "applyMoment": 221.5
+            },
+            "authored_cooldown_ms": 15000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 15000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 4401700,
+            "base_skill_cid": 440710,
+            "effective_xml_cid": 440710,
+            "english_name": "High-Angle Fire Stance",
+            "affected_by_haste": true,
+            "firing_type": "switching",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 425.59999999999997,
+              "applyMoment": 364.0
+            },
+            "authored_cooldown_ms": 0.0,
+            "authored_capacity": 1,
+            "persisted_recovery": null
+          },
+          {
+            "alias": 4401400,
+            "base_skill_cid": 440410,
+            "effective_xml_cid": 440410,
+            "english_name": "Barrage",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 600.0,
+              "applyMoment": 190.0
+            },
+            "authored_cooldown_ms": 25000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 25000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 4400100,
+            "base_skill_cid": 440010,
+            "effective_xml_cid": 440010,
+            "english_name": "Dodge Move",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 500.0,
+              "applyMoment": 100.0
+            },
+            "authored_cooldown_ms": 30000.0,
+            "authored_capacity": 3,
+            "persisted_recovery": {
+              "capacity": 3,
+              "available_in_row": 3,
+              "period_ms": 30000.0,
+              "available_at_backup_after_advancing_to_backup_time": 3
+            }
+          }
+        ]
+      },
+      {
+        "character": "Paladin",
+        "level": 50,
+        "partially_reconstructed_attribute_base": 85,
+        "equipped_attribute": 0,
+        "converted_rating_candidate": 85,
+        "equipment_haste_records": [],
+        "auxiliary_skills": [
+          {
+            "alias": 701108,
+            "base_skill_cid": 760080,
+            "effective_xml_cid": 760080,
+            "english_name": "Wrath of God",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 1500.0,
+              "applyMoment": 1050.0
+            },
+            "authored_cooldown_ms": 120000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 120000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 701101,
+            "base_skill_cid": 760010,
+            "effective_xml_cid": 760010,
+            "english_name": "Endure",
+            "affected_by_haste": true,
+            "firing_type": "channeling",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 3000.0,
+              "applyMoment": 10.0
+            },
+            "authored_cooldown_ms": 30000.0,
+            "authored_capacity": 3,
+            "persisted_recovery": {
+              "capacity": 3,
+              "available_in_row": 3,
+              "period_ms": 30000.0,
+              "available_at_backup_after_advancing_to_backup_time": 3
+            }
+          },
+          {
+            "alias": 701104,
+            "base_skill_cid": 760040,
+            "effective_xml_cid": 760040,
+            "english_name": "Resurrection",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "friendlyExceptMe",
+            "invoke_alive_condition": "dead",
+            "authored_ms": {
+              "prepare_time": 4000.0,
+              "firing_time": 1166.7,
+              "applyMoment": 10.0
+            },
+            "authored_cooldown_ms": 150000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": null
+          },
+          {
+            "alias": 701107,
+            "base_skill_cid": 760070,
+            "effective_xml_cid": 760070,
+            "english_name": "Sacred Ground",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 900.0,
+              "applyMoment": 690.0
+            },
+            "authored_cooldown_ms": 90000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 90000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          }
+        ]
+      },
+      {
+        "character": "MagePedik",
+        "level": 50,
+        "partially_reconstructed_attribute_base": 87,
+        "equipped_attribute": 0,
+        "converted_rating_candidate": 43,
+        "equipment_haste_records": [],
+        "auxiliary_skills": [
+          {
+            "alias": 50001,
+            "base_skill_cid": 550010,
+            "effective_xml_cid": 550010,
+            "english_name": "Elemental Release",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 600.0,
+              "applyMoment": 300.0
+            },
+            "authored_cooldown_ms": 45000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 45000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 50007,
+            "base_skill_cid": 550070,
+            "effective_xml_cid": 550070,
+            "english_name": "Elemental Armor",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 600.0,
+              "applyMoment": 400.0
+            },
+            "authored_cooldown_ms": 45000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 45000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 50008,
+            "base_skill_cid": 550080,
+            "effective_xml_cid": 550080,
+            "english_name": "Blink",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 500.0,
+              "applyMoment": 500.0
+            },
+            "authored_cooldown_ms": 25000.0,
+            "authored_capacity": 3,
+            "persisted_recovery": {
+              "capacity": 3,
+              "available_in_row": 3,
+              "period_ms": 25000.0,
+              "available_at_backup_after_advancing_to_backup_time": 3
+            }
+          },
+          {
+            "alias": 50006,
+            "base_skill_cid": 550060,
+            "effective_xml_cid": 550060,
+            "english_name": "Disenchant",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "friendly",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 500.0,
+              "applyMoment": 10.0
+            },
+            "authored_cooldown_ms": 10000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 10000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          }
+        ]
+      },
+      {
+        "character": "atsasin",
+        "level": 50,
+        "partially_reconstructed_attribute_base": 60,
+        "equipped_attribute": 0,
+        "converted_rating_candidate": 30,
+        "equipment_haste_records": [],
+        "auxiliary_skills": [
+          {
+            "alias": 301010,
+            "base_skill_cid": 1320011,
+            "effective_xml_cid": 1320011,
+            "english_name": "Shadow Charge",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 500.0,
+              "applyMoment": 500.0
+            },
+            "authored_cooldown_ms": 30000.0,
+            "authored_capacity": 3,
+            "persisted_recovery": {
+              "capacity": 3,
+              "available_in_row": 1,
+              "period_ms": 30000.0,
+              "available_at_backup_after_advancing_to_backup_time": 3
+            }
+          },
+          {
+            "alias": 301020,
+            "base_skill_cid": 1320020,
+            "effective_xml_cid": 1320020,
+            "english_name": "Abrupt Dodge",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 1070.0,
+              "applyMoment": 700.0
+            },
+            "authored_cooldown_ms": 30000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": null
+          },
+          {
+            "alias": 301030,
+            "base_skill_cid": 1320030,
+            "effective_xml_cid": 1320030,
+            "english_name": "Smoke Screen",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 800.0,
+              "applyMoment": 500.0
+            },
+            "authored_cooldown_ms": 90000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 0,
+              "period_ms": 90000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          },
+          {
+            "alias": 301040,
+            "base_skill_cid": 1320040,
+            "effective_xml_cid": 1320040,
+            "english_name": "Incognito",
+            "affected_by_haste": true,
+            "firing_type": "shooting",
+            "targeting_relationship": "all",
+            "invoke_alive_condition": "alive",
+            "authored_ms": {
+              "prepare_time": 0.0,
+              "firing_time": 580.0,
+              "applyMoment": 320.0
+            },
+            "authored_cooldown_ms": 60000.0,
+            "authored_capacity": 1,
+            "persisted_recovery": {
+              "capacity": 1,
+              "available_in_row": 1,
+              "period_ms": 60000.0,
+              "available_at_backup_after_advancing_to_backup_time": 1
+            }
+          }
+        ]
+      }
+    ],
+    "blink_550080": {
+      "stored_base_capacity": 3,
+      "base_period_ms": 25000,
+      "baseline_release_no_newly_adapted_rating": {
+        "haste_fraction": 0,
+        "full_period_sent_on_752_ms": 25000,
+        "full_period_sent_for_stack_ms": 25000,
+        "first_return_ms": 25000,
+        "three_returns_ms_when_all_spent_before_first": [
+          25000,
+          50000,
+          75000
+        ],
+        "three_returns_ms_if_provisional_period_is_retained": [
+          25000,
+          50000,
+          75000
+        ],
+        "firing_time_wire_ms_rounded": 500
+      },
+      "using_only_existing_project_curve_and_candidate_rating43": {
+        "haste_fraction": 0.012673150604185087,
+        "full_period_sent_on_752_ms": 25000,
+        "full_period_sent_for_stack_ms": 25000,
+        "first_return_ms": 24687,
+        "three_returns_ms_when_all_spent_before_first": [
+          24687,
+          49687,
+          74687
+        ],
+        "three_returns_ms_if_provisional_period_is_retained": [
+          24687,
+          49374,
+          74061
+        ],
+        "firing_time_wire_ms_rounded": 494
+      },
+      "stress_case_using_existing_project_curve_at_hypothetical_haste10pp": {
+        "haste_fraction": 0.1,
+        "full_period_sent_on_752_ms": 25000,
+        "full_period_sent_for_stack_ms": 25000,
+        "first_return_ms": 22727,
+        "three_returns_ms_when_all_spent_before_first": [
+          22727,
+          47727,
+          72727
+        ],
+        "three_returns_ms_if_provisional_period_is_retained": [
+          22727,
+          45455,
+          68182
+        ],
+        "firing_time_wire_ms_rounded": 455
+      },
+      "capacity_override_for_550082_not_applicable": true,
+      "haste_required_to_expose_publication_mismatch": true
+    },
+    "ranger_shooting_timing_from_v3_cl63683": [
+      {
+        "haste": 0,
+        "shooting_time_donor_ms_by_skill": {
+          "440210": 500,
+          "440410": 600,
+          "440010": 500
+        },
+        "scope": "ordinary shooting only; launch offsets, cooldowns, switching and charge gates require their own rules"
+      },
+      {
+        "haste": 0.05,
+        "shooting_time_donor_ms_by_skill": {
+          "440210": 476,
+          "440410": 571,
+          "440010": 476
+        },
+        "scope": "ordinary shooting only; launch offsets, cooldowns, switching and charge gates require their own rules"
+      },
+      {
+        "haste": 0.1,
+        "shooting_time_donor_ms_by_skill": {
+          "440210": 454,
+          "440410": 545,
+          "440010": 454
+        },
+        "scope": "ordinary shooting only; launch offsets, cooldowns, switching and charge gates require their own rules"
+      }
+    ],
+    "channels_coupled_to_protection": [
+      160001,
+      760010
+    ],
+    "paladin_resurrection_760040_disabled_in_certanon": true,
+    "switching_kept_separate": [
+      440710
+    ],
+    "fight_use_boundary": {
+      "mana_shield_550050_equipped": false,
+      "execution_time_1320070_equipped": false,
+      "execution_time_1320070_learned_and_has_recovery_row": true
+    }
+  }
+}

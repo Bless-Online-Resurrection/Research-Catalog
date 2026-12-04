@@ -1,0 +1,1135 @@
+{
+  "release_id": "bless-20261121-mage-stamina-681d4c7a",
+  "main_sha": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "tree": "1f5d6c88af1fc7b05adeb204567f7ae686b84c14",
+  "stage": "J:/Relocated/Workspaces/Bless-Release-681d4c7a",
+  "source_repository": "J:/Relocated/Workspaces/Bless Online Resurrection",
+  "archive_sha256": "BB162510C6E8DEF86545BAA21172C1FA82AC6B66672EB8843CEE91E70ADBDD7A",
+  "build_command": "python -m compileall -q -f stage/server",
+  "compile_exit": 0,
+  "compiled_count": 162,
+  "built_utc": "2026-11-21T16:59:14.401699+03:00",
+  "status": "BUILT",
+  "previous_main": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+  "previous_code": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-681d4c7a/previous-code",
+  "order": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-681d4c7a/deploy-order.json",
+  "order_sha256": "A48F203D3F325E9B4DECE58780B076471FFE75448D2691AC8CC98B14D087F765",
+  "packages": [
+    {
+      "pr": 1769,
+      "issue": 1013,
+      "head": "1e4658883943188d2b87a0ace86111bbbb044ae0",
+      "base": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+      "merged_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+      "scope": "Mage MaxHP uses 23 HP per effective Stamina plus direct MaxHP from equipment. Mana and other classes unchanged."
+    }
+  ],
+  "required_helpers": [
+    {
+      "path": "server/paladin_mana.py",
+      "git_blob": "23064682ee835bd09c4fc3cf843ed50235859053",
+      "requirement": "Preserve required accepted helper in archive/source manifest/installed runtime"
+    },
+    {
+      "path": "server/ranger_skill_resources.py",
+      "git_blob": "650780807d463de5ad9bf1be148ff30ce7d381fb",
+      "archive_lf_sha256": "fdb0cf0ecbbcb2603df88347136a0db8e9efb39b0d03362fb927a075c46d78fb",
+      "requirement": "Mandatory revised tracked helper. Verify exact Git blob, 7236 delivered bytes and LF SHA256 in archive, stage and live runtime. Previous release rollback keeps its own old helper."
+    },
+    {
+      "path": "server/paladin_purification.py",
+      "archive_lf_sha256": "801a8fa7ac67ef334b795d3644b69dd96594b3db8668562c2dd507587cd94f92",
+      "requirement": "Mandatory new tracked helper. Verify exact blob, Git bytes (537), SHA256 in archive, stage and installed runtime. Existing two helpers also mandatory.",
+      "git_blob": "f28165d30b6c475dfbe575fe60973cf10954b1cd"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "2f32531b704e0acde34ead49228db21460b6848e",
+      "path": "server/ranger_dodge.py"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "022ac104c9cc5f86e638da261c6230832b7a292f",
+      "path": "server/ranger_nerve_wrack.py"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "b4d99d4ae2857e9e512eb50774eece84c3269334",
+      "path": "server/ranger_nonstance.py"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "fbdabba8b21f5612332f6e622c29b6e5dfa180f3",
+      "path": "server/accepted_effects.py"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "91da6175ec543765d503869c10e2535427eda732",
+      "path": "server/semantic_reveal.py"
+    },
+    {
+      "path": "server/ranger_locate.py",
+      "git_blob": "3a0a2780de1bf7e0c6939b42d5299565e4a670a1",
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime."
+    },
+    {
+      "path": "server/ranger_chain_effects.py",
+      "git_blob": "dabc52949a1d387cc615d431c6ec3c4387e0b9b0",
+      "requirement": "Preserve exact tracked helper in archive, stage and installed runtime"
+    },
+    {
+      "path": "server/class_progression_stats.py",
+      "git_blob": "f354dae41c53c4491fc96dfdba793a5c3d04fcdb",
+      "requirement": "New tracked progression table"
+    }
+  ],
+  "verified_helper_artifacts": [
+    {
+      "path": "server/paladin_mana.py",
+      "git_blob": "23064682ee835bd09c4fc3cf843ed50235859053",
+      "delivered_sha256": "D0E2E52ACA7382C793ECB37C888B2CE9977F8D464252945A1092513EC3296F44",
+      "bytes": 514
+    },
+    {
+      "path": "server/ranger_skill_resources.py",
+      "git_blob": "650780807d463de5ad9bf1be148ff30ce7d381fb",
+      "delivered_sha256": "FDB0CF0ECBBCB2603DF88347136A0DB8E9EFB39B0D03362FB927A075C46D78FB",
+      "bytes": 7236
+    },
+    {
+      "path": "server/paladin_purification.py",
+      "git_blob": "f28165d30b6c475dfbe575fe60973cf10954b1cd",
+      "delivered_sha256": "801A8FA7AC67EF334B795D3644B69DD96594B3DB8668562C2DD507587CD94F92",
+      "bytes": 537
+    },
+    {
+      "path": "server/ranger_dodge.py",
+      "git_blob": "2f32531b704e0acde34ead49228db21460b6848e",
+      "delivered_sha256": "453916A0A3F6689D57DAF563D0FEC3283CD2059D8C6FE3978B2319BF51493E5E",
+      "bytes": 2369
+    },
+    {
+      "path": "server/ranger_nerve_wrack.py",
+      "git_blob": "022ac104c9cc5f86e638da261c6230832b7a292f",
+      "delivered_sha256": "9EF6EFD320A9BBC5230632A03F79E0DFBA83F3515F78791000BEBFDE082CC01F",
+      "bytes": 2624
+    },
+    {
+      "path": "server/ranger_nonstance.py",
+      "git_blob": "b4d99d4ae2857e9e512eb50774eece84c3269334",
+      "delivered_sha256": "2B997226804ED8F97159E8B63777D1B20AC61B768C1BAAA0BD657CABA0CDFA68",
+      "bytes": 2466
+    },
+    {
+      "path": "server/accepted_effects.py",
+      "git_blob": "fbdabba8b21f5612332f6e622c29b6e5dfa180f3",
+      "delivered_sha256": "2CCD6C246F1D7286FB1E55C6C3937759922038074CEC433822929E50B66D6CF0",
+      "bytes": 5812
+    },
+    {
+      "path": "server/semantic_reveal.py",
+      "git_blob": "91da6175ec543765d503869c10e2535427eda732",
+      "delivered_sha256": "1B4C7CB7D6F12A30BED3220533842EB4CFE15BFD53D7200CE0195545ADFD477D",
+      "bytes": 11616
+    },
+    {
+      "path": "server/ranger_locate.py",
+      "git_blob": "3a0a2780de1bf7e0c6939b42d5299565e4a670a1",
+      "delivered_sha256": "A37EDE5B8A6CAA1E8F245DB10F6E7186885BC84041955BDFC7DB4BCB44646067",
+      "bytes": 3880
+    },
+    {
+      "path": "server/ranger_chain_effects.py",
+      "git_blob": "dabc52949a1d387cc615d431c6ec3c4387e0b9b0",
+      "delivered_sha256": "3B2BF149AD70CAFCF633CA40982DD91AAED72F279D6FD862277796F3E78AA45E",
+      "bytes": 1122
+    },
+    {
+      "path": "server/class_progression_stats.py",
+      "git_blob": "f354dae41c53c4491fc96dfdba793a5c3d04fcdb",
+      "delivered_sha256": "98BF6344C3CC0885AEA167C7B4C43C4C9F5C0731DD3BA3EAC8F119E56F38E8F1",
+      "bytes": 11930
+    }
+  ],
+  "accepted_client_preservation": {
+    "rule": "Preserve installed Certanon v5 client and accepted input configuration",
+    "receipt": "J:/Relocated/Artifacts/Bless-Certanon-1x1-Client-20261121/installed-v5/client-install-receipt.json",
+    "files": [
+      {
+        "path": "BLGame/ClientContent/ClientData/CookedInfo/World_ColosseumWarInfo.blinfo",
+        "sha256": "FFFD01928DDABFD1640F85F98DBBE2FAC963EED85B355B64A157DE618D83C620"
+      },
+      {
+        "path": "BLGame/ClientContent/ClientData/CookedInfo/War_battlefieldApplicationUIInfo.blinfo",
+        "sha256": "E41C58E0782BA285054D74E9F52142F1D094C5A4D10F69E686E7A7481A527CBF"
+      },
+      {
+        "path": "BLGame/Localization/ENG/WorldInfo.ENG",
+        "sha256": "E05AB923DEAACF138E247878AFDC12B8123B503DE14CB8D392E36507D5F22E88"
+      },
+      {
+        "path": "BLGame/Localization/ENG/WarInfo.ENG",
+        "sha256": "0D96FA909F5BC4B3394CDF5858E05767D895F46598C13BD7B282543AE1118BEC"
+      },
+      {
+        "path": "BLGame/Localization/GER/WorldInfo.GER",
+        "sha256": "A19B8CA6DDD06FE04557C8E2DF4706E8983053B297A0C0B3DFC82786C21C54C0"
+      },
+      {
+        "path": "BLGame/Localization/GER/WarInfo.GER",
+        "sha256": "2205B5237461601AF7B1F8756458F37F519ADAA627965D95AFEB8D5D9C6682D3"
+      },
+      {
+        "path": "BLGame/Localization/KOR/WorldInfo.KOR",
+        "sha256": "666A8A2C9F136E2B555136DD12654AC3A4EF51BBDD568F74041262867CEC66F2"
+      },
+      {
+        "path": "BLGame/Localization/KOR/WarInfo.KOR",
+        "sha256": "840FB2E236705DA07E63640D143EA2C4C77427530D2E3C1C757B82955851BD26"
+      },
+      {
+        "path": "BLGame/Localization/RUS/WorldInfo.RUS",
+        "sha256": "39CD1CBAD5E2DE3B59E94B8DD06B03483DE148A3A4B72B081186F490C8EBB973"
+      },
+      {
+        "path": "BLGame/Localization/RUS/WarInfo.RUS",
+        "sha256": "F0D5039A2A91E1AF76CEA64BAF5A55A138172562BE7CCD9D094B8053122868EE"
+      },
+      {
+        "path": "BLGame/CookedContent/Script/BLGame.u",
+        "sha256": "5933AA74D0AC935CA93D89F20F30AB8E9A3306A1640791378ECA7AACF92B451B"
+      },
+      {
+        "path": "BLGame/Flash/UI_View/BLUIWarConquestList.swf",
+        "sha256": "FF8A6184A8405DB8D204B7FE8CA2EA44ADF0E279C27F0E42A86268530D0F45EA"
+      },
+      {
+        "path": "BLGame/Config\\DefaultInput.ini",
+        "sha256": "ef80c9b4bf23457299219438177a0c61921f9bb9325378d83d3dbb0e38df7121"
+      },
+      {
+        "path": "BLGame/Config\\BLInput.ini",
+        "sha256": "98b2b28187bb046cfcca8a2589139313e846719617f5172bb28ff1224e3b7eb8"
+      }
+    ]
+  },
+  "migrations": "NONE",
+  "admin_operations": "NONE",
+  "files": [
+    {
+      "path": "server/README.md",
+      "bytes": 48911,
+      "sha256": "132EB03611CB9CED404E925B8A778F5241B688C3E4775924C4F008A929092E1E"
+    },
+    {
+      "path": "server/accepted_effects.py",
+      "bytes": 5812,
+      "sha256": "2CCD6C246F1D7286FB1E55C6C3937759922038074CEC433822929E50B66D6CF0"
+    },
+    {
+      "path": "server/account_store.py",
+      "bytes": 3305,
+      "sha256": "FD4E0CF0BE3F79266DDAA6DE93F12A9E7A4B1064453299AFA80EE188F34FA89A"
+    },
+    {
+      "path": "server/admin_bootstrap.py",
+      "bytes": 1414,
+      "sha256": "633AC46B3814EAF9061BCC9F3ABC0186E09F5CA3DB9D9EE7C398EFB8EB547BBF"
+    },
+    {
+      "path": "server/admin_client_config.py",
+      "bytes": 5131,
+      "sha256": "8ABFC59A993EA33BF1AF74007100C2E0EAA6E026F3F5F4081B82DE30E0C85D76"
+    },
+    {
+      "path": "server/admin_gameplay.py",
+      "bytes": 3710,
+      "sha256": "CABEB839F0D8D68D5F020E57FC0B8402635A84EA44CEE5A170F6358C39D249B8"
+    },
+    {
+      "path": "server/admin_live.py",
+      "bytes": 12728,
+      "sha256": "843D95B25158BB3057B430729C84E4393804DF73CEF0573A5B95F4F35234DDAC"
+    },
+    {
+      "path": "server/admin_panel.html",
+      "bytes": 10513,
+      "sha256": "FAB3ECD7B8EE66C4099E426DE06E734C0A53C38C54BFF19C5CEA383AC8138FEB"
+    },
+    {
+      "path": "server/admin_panel.py",
+      "bytes": 20955,
+      "sha256": "05D67DF9ED93B919FDD85017BDC7013894D1A31B1C34C76A8CC9B102EDDFE6E4"
+    },
+    {
+      "path": "server/admin_panel_legacy.js",
+      "bytes": 11397,
+      "sha256": "5A59DF7B79A1C4B6DED749424138C8F3866CB4CD923A8F8C21B768DB44263281"
+    },
+    {
+      "path": "server/admin_receipts.py",
+      "bytes": 2145,
+      "sha256": "E6AA547C735EB7F93DDDFBD9796ACEF13749313FD67756A2F05F492CFDC2CF98"
+    },
+    {
+      "path": "server/arena_clock.py",
+      "bytes": 1938,
+      "sha256": "75C46B0EF135D8699CA25928FD9537F764E20E2884B2E93F74137F29BDFB0396"
+    },
+    {
+      "path": "server/arena_impacts.py",
+      "bytes": 90277,
+      "sha256": "9E37A8D98D50AB80482EA9CA83A9555EB1C0C29947BA899988BA64AA14B5EF7D"
+    },
+    {
+      "path": "server/arena_match.py",
+      "bytes": 23252,
+      "sha256": "9C0A08727EC24755BFCBBCD1230B01E36B483B4A9AA7EFA4B81F6727EF70E615"
+    },
+    {
+      "path": "server/arena_messages.py",
+      "bytes": 5474,
+      "sha256": "FF1AE406559613E40F0EE51C00C70E4AAFDAE73EA627EBD167FA1461D7C7D3CF"
+    },
+    {
+      "path": "server/arena_protocol.py",
+      "bytes": 35761,
+      "sha256": "FC2D296E5472DE228F9ECCFB37FC97D4AEE7666C641A041E93331B31ED60B033"
+    },
+    {
+      "path": "server/arena_queue.py",
+      "bytes": 9195,
+      "sha256": "23115DFE1E138ECB8BCA5CF4B6A2502581B4785F663A108D7F88475F7A93E476"
+    },
+    {
+      "path": "server/arena_return_store.py",
+      "bytes": 25590,
+      "sha256": "7730C84EBB9B16EED3EEB20204218589E35D5BCA1732253C7C6193FF85BD4BA2"
+    },
+    {
+      "path": "server/arena_reward_store.py",
+      "bytes": 18321,
+      "sha256": "7BE494EFCF438781B01352C06DC63BB405DDDC4AB3F789907F5FE05E828C777C"
+    },
+    {
+      "path": "server/arena_world.py",
+      "bytes": 53615,
+      "sha256": "32298D45CF1D5EDAA095419BB7ACC705FAC8C7F053AE2B030D58CB342D0F98B5"
+    },
+    {
+      "path": "server/armor_bonuses.py",
+      "bytes": 3180,
+      "sha256": "5D49A54AB45680848B5DC9D579E39E5EA7FBF8952336E6F594EF7CA262CDDD87"
+    },
+    {
+      "path": "server/assassin_envenom.py",
+      "bytes": 1887,
+      "sha256": "F01F2309A6AD5AFC0671FAC04120E5835CF5B97535E4004CAC042811A0A647B6"
+    },
+    {
+      "path": "server/assassin_periodic.py",
+      "bytes": 3611,
+      "sha256": "DDE44ED480216C2E4F77F2BF4110C1123B061C06D9D92336DD6027C0A4F0ADA6"
+    },
+    {
+      "path": "server/assassin_raid.py",
+      "bytes": 1990,
+      "sha256": "5DB70C81A30B0912D697E63DC4256AA968804E29222B603FE1F7FF39E43735ED"
+    },
+    {
+      "path": "server/assassin_shadow_raid.py",
+      "bytes": 2372,
+      "sha256": "078A3017208360A282FEFA555AC092A85D42DA0260973D5D042CCE8B74A2DDD8"
+    },
+    {
+      "path": "server/assassin_stacks.py",
+      "bytes": 7644,
+      "sha256": "88646280DA785D4217EF5B47720D02B3BF711055D7E261DE9DD608A6BA84E897"
+    },
+    {
+      "path": "server/assassin_throw.py",
+      "bytes": 4986,
+      "sha256": "AA5C6EE0C14CB814739E243BB0D56358791944435F9D28C2177B873AA29080A9"
+    },
+    {
+      "path": "server/auth_session.py",
+      "bytes": 60155,
+      "sha256": "043905080E07EF40CE7FACFD99DFAB27D321E85A6715F6C9B683771ACECE83D8"
+    },
+    {
+      "path": "server/berserker_dodge.py",
+      "bytes": 13358,
+      "sha256": "069E2768A440C93CBBB901852DAEFC5FE3BA47329234028DB807C0B358FCBE7C"
+    },
+    {
+      "path": "server/berserker_periodic.py",
+      "bytes": 1504,
+      "sha256": "88922C74FE97ED3D720CF43124F3F8E423517F34913CCBD23D2015BA11359CF7"
+    },
+    {
+      "path": "server/bless_protocol/abnormal_results.py",
+      "bytes": 2240,
+      "sha256": "310550EC6061DBE3934FF92DFB855159D4D0D06DDFF0EF98E8D420597B157905"
+    },
+    {
+      "path": "server/bless_protocol/abnormal_status.py",
+      "bytes": 1150,
+      "sha256": "5F54751FA524129AFDC9627238FB4AB98C223C8927A2E5D1AF4AE5B73CA8489B"
+    },
+    {
+      "path": "server/bless_protocol/arena.py",
+      "bytes": 8248,
+      "sha256": "CD62FE5F7AC023DDDD68D115E6FED4C8653E80AA236F1F071A3AC8C3ACBDF472"
+    },
+    {
+      "path": "server/bless_protocol/attack_chance.py",
+      "bytes": 420,
+      "sha256": "6C6202567BDC85AACC58A6C3BE7C98739409FDC221CF5E0C0D17729025470779"
+    },
+    {
+      "path": "server/bless_protocol/bitxor.py",
+      "bytes": 1555,
+      "sha256": "ECFACAB39A4D51C947E7C69D020A37A5E515A03E8D2E6DE7F4A056C8752D3B3F"
+    },
+    {
+      "path": "server/bless_protocol/characters.py",
+      "bytes": 4149,
+      "sha256": "D4CFEA5C2CFFDCB78550634B297CA9EA289399E2B0F51514F1394A77073E9F64"
+    },
+    {
+      "path": "server/bless_protocol/combat_points.py",
+      "bytes": 1529,
+      "sha256": "BDE46622903EC5795E8DC7AB945A1CEDCD0DDB789C8C8784F38D2EB0982D17C1"
+    },
+    {
+      "path": "server/bless_protocol/combat_skills.py",
+      "bytes": 7147,
+      "sha256": "830A603FB9A8535799BA113A590ECB7B8078B9A014872CE1BCE98F031FE19F7F"
+    },
+    {
+      "path": "server/bless_protocol/damage_floatter.py",
+      "bytes": 349,
+      "sha256": "365662D4410E3E8E2FD02376F24885ECE9E5AC054B99F6148FC5357D780F3D5C"
+    },
+    {
+      "path": "server/bless_protocol/duel.py",
+      "bytes": 1965,
+      "sha256": "3878D684ED5B55C9D1122FD8AC0C878F3975BF544783E00E8DE0290ACDC3D706"
+    },
+    {
+      "path": "server/bless_protocol/equipment.py",
+      "bytes": 1613,
+      "sha256": "54B02F0300FEE35A1F4F4758B1A00A5395391021CCA6F597E36DA3CE843E1546"
+    },
+    {
+      "path": "server/bless_protocol/equipment_fields.json",
+      "bytes": 2397,
+      "sha256": "1DB39AFC07051F9DA30EB1F7EB52E2863E56AF6EF7CFC3C34AF876D1EF3B801D"
+    },
+    {
+      "path": "server/bless_protocol/framing.py",
+      "bytes": 2459,
+      "sha256": "F2EF39E519A572E9E9EC0DEA0E02FAAB8B991D0AFDB1EFDA9AF50862A858E86F"
+    },
+    {
+      "path": "server/bless_protocol/gem_exchange.py",
+      "bytes": 2980,
+      "sha256": "EC3109A22FBCECF867BB1859FA39128309A5DFA57C57BF3A64F446B06783EAD8"
+    },
+    {
+      "path": "server/bless_protocol/inventory_fields.json",
+      "bytes": 2586,
+      "sha256": "C7ABE85A874D468F50D9FF97870855DE3CF93D044C54A025EE25AFB709A0F15D"
+    },
+    {
+      "path": "server/bless_protocol/item_stat_types.json",
+      "bytes": 3389,
+      "sha256": "F1FDA60C82B1DBF1F651086372611F949C37241FACD33357E6007BB7700B1D46"
+    },
+    {
+      "path": "server/bless_protocol/item_use.py",
+      "bytes": 1336,
+      "sha256": "27C50E80214883DE7A9A1EBD220E27D46446FAD5D72DC0601796F44F7F6A6E43"
+    },
+    {
+      "path": "server/bless_protocol/level_broadcast_fields.json",
+      "bytes": 1002,
+      "sha256": "93DCCBADC1C7A040BE90070D7F6425C6CF893E77BE064762E69C370F2990A10E"
+    },
+    {
+      "path": "server/bless_protocol/level_update_fields.json",
+      "bytes": 10070,
+      "sha256": "235E7941C83B9D574702763ED9CA2C06CABB6BFD9D016765D0DD6A528D2AFE2F"
+    },
+    {
+      "path": "server/bless_protocol/movement.py",
+      "bytes": 4304,
+      "sha256": "7659E0C36E6A5B2898CBB6C9F7FD7E8919F108F3FB79271F789AEF2735A73443"
+    },
+    {
+      "path": "server/bless_protocol/npc_action_wire.py",
+      "bytes": 1554,
+      "sha256": "FC7A7659A94A2070D4E2144070987B30386918CA6BAD5E544C6AFB6FBB9FAC4F"
+    },
+    {
+      "path": "server/bless_protocol/npc_skill_start.py",
+      "bytes": 1938,
+      "sha256": "5FF75F2E81A4C45BCAEF52AF5B2EA98ACBD659CEA060A9A9119400CE3F15E606"
+    },
+    {
+      "path": "server/bless_protocol/npcs.py",
+      "bytes": 1170,
+      "sha256": "EA07D17B270628EBCBF06EFB195CEA63A53F36C4E872E97F7527B727B6408312"
+    },
+    {
+      "path": "server/bless_protocol/parameter_updates.py",
+      "bytes": 507,
+      "sha256": "4F923D8C05C08D5E135AC9025EAF2176E1E1CC38A8F14B43779968E6A41FF101"
+    },
+    {
+      "path": "server/bless_protocol/party.py",
+      "bytes": 6005,
+      "sha256": "E8D235DED17F6500060FF45B138A147E0183256D4B3E084647E8E02BB3D51B92"
+    },
+    {
+      "path": "server/bless_protocol/party_snapshot.py",
+      "bytes": 4290,
+      "sha256": "34C0F20EE6893A7BF7F6A867E82EF74DEC3B83E5EDD6FCE40F76304721326F31"
+    },
+    {
+      "path": "server/bless_protocol/pawn_state.py",
+      "bytes": 2141,
+      "sha256": "92B59B46385D31444273AD4D074C34F4B521657E7D54271AC2EA8367F7063E31"
+    },
+    {
+      "path": "server/bless_protocol/pc_insight_fields.json",
+      "bytes": 4986,
+      "sha256": "4BAA81FFB8F21945C0A6ED1BCC7583BD012FF3615348ACDDD3B96A8057BE11EA"
+    },
+    {
+      "path": "server/bless_protocol/player_environment.py",
+      "bytes": 1405,
+      "sha256": "51A48CE52B5FD54284444BBC4838E67EC6D89A4C78AB1CC51A8A67F08F6073A5"
+    },
+    {
+      "path": "server/bless_protocol/player_visibility.py",
+      "bytes": 2723,
+      "sha256": "D918580E0F4E452E5E7F086B87EC0C787AD42624DAC94AF770034F177FF7D645"
+    },
+    {
+      "path": "server/bless_protocol/progression.py",
+      "bytes": 2799,
+      "sha256": "8990EDFEC69E27EB2B970A1A37C79A87578AFBC821302F1D9E8E12833A745BEF"
+    },
+    {
+      "path": "server/bless_protocol/rank_progression.py",
+      "bytes": 1173,
+      "sha256": "348AF6D13B6A8DADBED663E078693989CE0A3953082340260227CD59742A019B"
+    },
+    {
+      "path": "server/bless_protocol/revival.py",
+      "bytes": 3737,
+      "sha256": "80C23F1E5E40BE19EF0F81A3071B12B80C2E5DBCC38A4C7B18EAB7CE2DE37B6A"
+    },
+    {
+      "path": "server/bless_protocol/riot_control.py",
+      "bytes": 5239,
+      "sha256": "895A9AA2AD6E3E918CFED105F92BBCB4B69EDD0830604625BCB733B655CC7E1C"
+    },
+    {
+      "path": "server/bless_protocol/server_list.py",
+      "bytes": 2929,
+      "sha256": "43C019DB155C61DCD361D5337BE72F2E3DE6064EE5B2829D75FD093D431976FF"
+    },
+    {
+      "path": "server/bless_protocol/skill_results.py",
+      "bytes": 5051,
+      "sha256": "C96A0CFDC32AF8056FA8501EDC873610C70A2DDDFE8519FE776EE4B9C219096A"
+    },
+    {
+      "path": "server/bless_protocol/starter_items.py",
+      "bytes": 2050,
+      "sha256": "24892B6C72449E4E8DFDC4052C891E253E36FBF156AA1871D30C5196BDC8B993"
+    },
+    {
+      "path": "server/bless_protocol/starter_quests.py",
+      "bytes": 1199,
+      "sha256": "DB27CFF5E5B4FA828FA26C47FE632A71F0248451B22360BA9A119388D5798F6A"
+    },
+    {
+      "path": "server/bless_protocol/starting_skills.py",
+      "bytes": 730,
+      "sha256": "93AA36622D2D1A42D2EEEE68F9ED79D077F9ABC0306C9E4A0485F5D59D215EA5"
+    },
+    {
+      "path": "server/bless_protocol/version.py",
+      "bytes": 1127,
+      "sha256": "B7C4769D0A8F7A63622DAD081BD9FEB9242F2C11B8AED598D7A26E7C94D47A5E"
+    },
+    {
+      "path": "server/bless_protocol/voluntary_action.py",
+      "bytes": 744,
+      "sha256": "9E0F1E04A44FF651E070431AD9F17782E613C1E04564592EF9BFDB0504EF9A4B"
+    },
+    {
+      "path": "server/bless_protocol/wire.py",
+      "bytes": 2253,
+      "sha256": "B8A391DDF29CC6E4F2D5830B4D568C3318C9F367F9C6F85467D78CADCD23F930"
+    },
+    {
+      "path": "server/bless_protocol/world_entry.py",
+      "bytes": 5767,
+      "sha256": "9E35EA72D7DF3A7E0FF7F0C4D8AF3BCFB2412E1DC7F778AA60C30B2B762DE5FF"
+    },
+    {
+      "path": "server/bless_protocol/world_entry_fields.json",
+      "bytes": 12417,
+      "sha256": "CD7FD31A01E9703C6A12B20B6311A58649B8B1F3E33679FADAC3137065184F84"
+    },
+    {
+      "path": "server/bless_protocol/world_framing.py",
+      "bytes": 691,
+      "sha256": "575B2A929EF7A2C1BDA5D793E2966A555F9800C6E4B03A31D1663E3A8F1EAEAA"
+    },
+    {
+      "path": "server/bless_protocol/world_messages.py",
+      "bytes": 1809,
+      "sha256": "7E768060D3F7BD70F03A24D951642096783FF040EF9EF6F0BC6EA0C9CD7FAE27"
+    },
+    {
+      "path": "server/character_progression.py",
+      "bytes": 4238,
+      "sha256": "82F65D60025D258455ACABAAC220B87E8763BE8D76FE8B2CAFC32390D317EFC7"
+    },
+    {
+      "path": "server/character_store.py",
+      "bytes": 16647,
+      "sha256": "E073D613321AEB59293201E3F412C39227BD529CBFE1B1ABBC7DC6423FDFAA9E"
+    },
+    {
+      "path": "server/class_progression_stats.py",
+      "bytes": 11930,
+      "sha256": "98BF6344C3CC0885AEA167C7B4C43C4C9F5C0731DD3BA3EAC8F119E56F38E8F1"
+    },
+    {
+      "path": "server/class_skill_data.py",
+      "bytes": 24747,
+      "sha256": "4B5096F3227210CDA8308BDBE83C24D5A34F6ABC1532100D7F4C97617BBC3BAD"
+    },
+    {
+      "path": "server/combat_accuracy.py",
+      "bytes": 627,
+      "sha256": "A50FFF7CEE04D38FAD03804CB0B214B226551E56FE9893E265982058A9E72512"
+    },
+    {
+      "path": "server/combat_builds.py",
+      "bytes": 9220,
+      "sha256": "3B60B4F9B4A7E9F411203CC8839477ACFC94CD3C85CF8CBBB2CE7024C18429D2"
+    },
+    {
+      "path": "server/combat_control.py",
+      "bytes": 20791,
+      "sha256": "BCBD2B5D62981B228BC81A2D453307E2253CD7877566A59B3C739BEE9303E2A2"
+    },
+    {
+      "path": "server/combat_parameters.py",
+      "bytes": 11960,
+      "sha256": "21126C829B6BEAEC9C87E8739AF8000E84982B9B423F4D2F5B3E3E9FB9BF0660"
+    },
+    {
+      "path": "server/combat_status.py",
+      "bytes": 38618,
+      "sha256": "5FA33A81CDB34800472A45F46271DDE57BE16FCCB0A91BAA141C9F1A681764F8"
+    },
+    {
+      "path": "server/combat_targeting.py",
+      "bytes": 20561,
+      "sha256": "21D216824063A3D2AFF518E02FB03A78DA1C2DCBE2B6CE0397F501C2F1F8325E"
+    },
+    {
+      "path": "server/config/account_roles.json",
+      "bytes": 19,
+      "sha256": "A917EBB139A44DFCF6CE38AC4241603860A91246F5B46F2427C7C2D0BF90D9DB"
+    },
+    {
+      "path": "server/control_motion.json",
+      "bytes": 3475,
+      "sha256": "829A04B7AE58272DB83AFC5067A3785D4FABBCF2CBF2C35592024ECA104E91CD"
+    },
+    {
+      "path": "server/control_motion.py",
+      "bytes": 1777,
+      "sha256": "FE73E6504176F02B722F66645499F398B148C9A86EC2EFA866BBB47292C38016"
+    },
+    {
+      "path": "server/dark_phase_store.py",
+      "bytes": 5340,
+      "sha256": "E8539938D9D7DA6F2071F2F693F5D93AB29529C80E8CED39045B42BAE8DCE490"
+    },
+    {
+      "path": "server/energy_store.py",
+      "bytes": 3137,
+      "sha256": "4CE17E569DEEA1A2F0C48C1E87D88698762A5E89A46967E10F8994468305F7C4"
+    },
+    {
+      "path": "server/enhancement_store.py",
+      "bytes": 7642,
+      "sha256": "9B8C2D60CFE9221072E94D293D6F9581C7C60D29B72B9ED11A6B2DE271F3B6E9"
+    },
+    {
+      "path": "server/equipment_parameters.py",
+      "bytes": 2540,
+      "sha256": "B94B788471FBC0A6D7227D481FEB18DD02F1169AB535A6105F8413C83FC98783"
+    },
+    {
+      "path": "server/equipment_store.py",
+      "bytes": 9767,
+      "sha256": "0026F0A7D1D45B5D378C8A34E7F7EC651F72EB269EAFD43735C590EB781EB68D"
+    },
+    {
+      "path": "server/gem_exchange.py",
+      "bytes": 6213,
+      "sha256": "2524E00A22D3177571038C7E5CCC07103223C2274CB4B93A5FEC0E5E0A493E87"
+    },
+    {
+      "path": "server/gem_store.py",
+      "bytes": 14186,
+      "sha256": "2D26816056C3E7CC27A55116BC3F2F7BE3B97C61EAC71CF29CB8DE5EFE502E9A"
+    },
+    {
+      "path": "server/guardian_chain_effects.py",
+      "bytes": 22336,
+      "sha256": "5FF27D8A55860DF7D47D244DA45DFD3CE54A6F576CD09D163E5E92278BB7732B"
+    },
+    {
+      "path": "server/guardian_cheer.py",
+      "bytes": 2438,
+      "sha256": "49842E9B38697658FBA0CCFE9DB32BDEC6C4AB05CC1123B2BDFFF6CDE2636B61"
+    },
+    {
+      "path": "server/guardian_dark_phase.py",
+      "bytes": 6998,
+      "sha256": "2B138795774A2944FA86F59C079EA7BCE6BD0B2F3D76DBB50A49858E7EDB141A"
+    },
+    {
+      "path": "server/guardian_dark_skills.py",
+      "bytes": 8208,
+      "sha256": "0B33F92166B6216FF529834B8D7996F2B826607DDDF9696C2374465AEA6E3527"
+    },
+    {
+      "path": "server/guardian_darkness.py",
+      "bytes": 1277,
+      "sha256": "0620CEAB9B2E73E76FA36DDB8DA813488E32ED7E6C9C6A375A511CB1AF5AE16F"
+    },
+    {
+      "path": "server/guardian_enhancement.py",
+      "bytes": 9918,
+      "sha256": "458C8B1AF19A02C3F0325A9067E849E1D1BBD2403EEC4797C6773F8E77FFD52A"
+    },
+    {
+      "path": "server/guardian_faith.py",
+      "bytes": 8432,
+      "sha256": "C56B1EBD7147A8B0ED67795A4CFE8AFA04D27D061304BE1D1E45577B3A8CFE1C"
+    },
+    {
+      "path": "server/guardian_reflection.py",
+      "bytes": 1029,
+      "sha256": "B6DEF6CDDE0D7DE355223867D75E0A256AF191DF49C231B7A868FB89943801AB"
+    },
+    {
+      "path": "server/item_capacity.py",
+      "bytes": 2523,
+      "sha256": "ED01353A74A9A94090142036A99D69C7A4D0C36E9AF5DFEF908AE901EE3DB0AE"
+    },
+    {
+      "path": "server/item_definitions.py",
+      "bytes": 2586,
+      "sha256": "2E75859294675BAA3F237CFACF35668C4ECC725E6B50F125AA8E8DE4A9E4FF6C"
+    },
+    {
+      "path": "server/item_restrictions.py",
+      "bytes": 1405,
+      "sha256": "BC98CD07E6435CBC75524CD85618C857835DFEBC1B567751C93D7E46045D45B2"
+    },
+    {
+      "path": "server/item_stats.py",
+      "bytes": 3277,
+      "sha256": "71611CF75DCCD4EED83CFB99DF5706580F4B393B006F68F2DC12123B1BE07D48"
+    },
+    {
+      "path": "server/item_store.py",
+      "bytes": 3571,
+      "sha256": "EA0B02677C4662053046F7588B212573CBDF6B8DF62E1D9404ACD4FB31DB2631"
+    },
+    {
+      "path": "server/life_store.py",
+      "bytes": 19319,
+      "sha256": "646CDAD04BF00425F36DEDA605145F1D54E5F876B82EF7332C4EF91602EE7680"
+    },
+    {
+      "path": "server/local_control.py",
+      "bytes": 19235,
+      "sha256": "A6365BFABEFBCF6F590E292AADE37B70069116B3BFC31424BF0479A165C4F47E"
+    },
+    {
+      "path": "server/local_launch_profiles.py",
+      "bytes": 5025,
+      "sha256": "B42B419B13F32C53035CB23918B3DC343944FCFF02410397C0162760BEEFEAD3"
+    },
+    {
+      "path": "server/local_process_launch.py",
+      "bytes": 5483,
+      "sha256": "A43ABCE125789891416DE061BB07FE9B2C11623BAFC249B825017E2B15E5BD6F"
+    },
+    {
+      "path": "server/mage_armor.py",
+      "bytes": 5499,
+      "sha256": "AA703F1BC621ACE577684EFBC3D874547585D1108F623EAA19917684964D139E"
+    },
+    {
+      "path": "server/mage_counterspell.py",
+      "bytes": 2100,
+      "sha256": "8EEACF65CC771DE88C2A2B4F06FF73E69EEE2340F2AD97C70D0C8206E86F80AA"
+    },
+    {
+      "path": "server/mage_dust.py",
+      "bytes": 1696,
+      "sha256": "C0932FFACB8114C1B84ACD36FF29D7C37F3C876F24CA3019F88E815B0EDE1328"
+    },
+    {
+      "path": "server/mage_freeze.py",
+      "bytes": 1548,
+      "sha256": "3354C0B1E24CC70A8510D571F0CD264FED94DB88F17086AA41B65BA6DCEBBC91"
+    },
+    {
+      "path": "server/mage_frostbite.py",
+      "bytes": 1665,
+      "sha256": "57898900CDCD6C654871D943734FDF2EF8F3C026DD2EE9621C2BD7EA789ED3F3"
+    },
+    {
+      "path": "server/mage_mana_shield.py",
+      "bytes": 2022,
+      "sha256": "0BC64896F6593414AA591FAC0562B935AAF6BB78E382B1866AD8BAFD5776C7FC"
+    },
+    {
+      "path": "server/mage_mixed_hits.py",
+      "bytes": 2993,
+      "sha256": "EF92D1A2AB4FD8FF0B7F41606BC06AA4832DA5BD96EEE87A3034F94206EBBD23"
+    },
+    {
+      "path": "server/mage_periodic.py",
+      "bytes": 4972,
+      "sha256": "F1E34BA2E481E54E23960BC8CD85895E94493E0C38FA87706C421A0E0D65C3B0"
+    },
+    {
+      "path": "server/mage_sleep.py",
+      "bytes": 2995,
+      "sha256": "8C3F7AC14E8A209E64F2BDE883A4F48ECE1B5A4EEF4E1371BEC07B12CBCD05C4"
+    },
+    {
+      "path": "server/mage_spellclear.py",
+      "bytes": 3060,
+      "sha256": "21BA62F0424DF417519A4FA4983F8EB63E947ACEFC4141E377E975166927F79C"
+    },
+    {
+      "path": "server/mage_stance_runtime.py",
+      "bytes": 11114,
+      "sha256": "BE300997E4D5D31ABA74E98063E4454C5B3E9AA070F16BF5569D4E528B50B6B8"
+    },
+    {
+      "path": "server/mage_static_charge.py",
+      "bytes": 3028,
+      "sha256": "37D7180AD52520BFF00798C1770037BCC03E17B5A0811D5CD9B927A115A7CAD6"
+    },
+    {
+      "path": "server/mage_thunderbolt.py",
+      "bytes": 1752,
+      "sha256": "734657F72C81709A1846D5F0FE1AA00BC4F98F542D48BD029D89141BBC544A8B"
+    },
+    {
+      "path": "server/mage_vitals.py",
+      "bytes": 630,
+      "sha256": "0AE5091C6DFCDA4F8598351D1ED6DEF3E91367B0142BA5FCA349FCF5218058BB"
+    },
+    {
+      "path": "server/mana_store.py",
+      "bytes": 6424,
+      "sha256": "D24F80726BE93E0D3029C967CCAE80DF7925DDC31B4538B9C1CD68A93FA5E5C2"
+    },
+    {
+      "path": "server/mob_content.py",
+      "bytes": 26820,
+      "sha256": "6C1033877E669AE2B00CC490E3E900FB2B8B40CFDE111A343928C4890CCC8D36"
+    },
+    {
+      "path": "server/mobs/h09.json",
+      "bytes": 828204,
+      "sha256": "DF81F40B9E94F2471E1B47333F8A148780D3B401F9947E8592BD160D2E3B305C"
+    },
+    {
+      "path": "server/mobs/h09_unleashed_reference.json",
+      "bytes": 218361,
+      "sha256": "ABEB5828D60C9CB6DE423921F3DF144333A3F72E7E44B29B096AE1D99E1FB7FC"
+    },
+    {
+      "path": "server/paladin_arena_healing.py",
+      "bytes": 8556,
+      "sha256": "4816D07E4F44F0AC725D282A33D257A30287A31BCC642B4E187C4C2258B11E04"
+    },
+    {
+      "path": "server/paladin_mana.py",
+      "bytes": 514,
+      "sha256": "D0E2E52ACA7382C793ECB37C888B2CE9977F8D464252945A1092513EC3296F44"
+    },
+    {
+      "path": "server/paladin_purification.py",
+      "bytes": 537,
+      "sha256": "801A8FA7AC67EF334B795D3644B69DD96594B3DB8668562C2DD507587CD94F92"
+    },
+    {
+      "path": "server/paladin_threshold_shield.py",
+      "bytes": 2663,
+      "sha256": "35EF90FCC0871ED6437865D57C33AC5398549BE81BB96076402782B6C8825C40"
+    },
+    {
+      "path": "server/party_effects.py",
+      "bytes": 3364,
+      "sha256": "B49E06C0F0C54314228357867FBEDCE31FFFE0601284DB98378F24ACB13F627E"
+    },
+    {
+      "path": "server/party_protocol.py",
+      "bytes": 14758,
+      "sha256": "43F99FC994C05F9D6FF37B470DF56ED6E2ADD5F59424FC78F0FFAA726AAAAF74"
+    },
+    {
+      "path": "server/party_state.py",
+      "bytes": 9313,
+      "sha256": "9323D67EA848FE95F2CD89C1DC34A43AAC2AF0F52BD87B355C5179139E6838B7"
+    },
+    {
+      "path": "server/party_view.py",
+      "bytes": 5306,
+      "sha256": "167718BB3B55F98B71BF68DE08FDC9125057FFCC2B43AA88B96C089C7279F6AC"
+    },
+    {
+      "path": "server/pawn_state.py",
+      "bytes": 1497,
+      "sha256": "2B12960513CF57957DF75AA7D2D1CEF05665BD1550EF8151589572738ED5B956"
+    },
+    {
+      "path": "server/player_settings.py",
+      "bytes": 3931,
+      "sha256": "D8E652D79D7A2C04B853B5679C8C81F40B8277EB512D449D5151C86ACF9B2704"
+    },
+    {
+      "path": "server/player_skill_events.py",
+      "bytes": 1751,
+      "sha256": "7B11793D9F2BCCEA0313CF6306038EAC4D46912ACD89FEA9D5F3D07D7C85D59F"
+    },
+    {
+      "path": "server/player_status_events.py",
+      "bytes": 2195,
+      "sha256": "6077667F3199EEB46CAF28D121B63C3A087822265A7CE8A027ADEC772DA6902F"
+    },
+    {
+      "path": "server/player_view.py",
+      "bytes": 6381,
+      "sha256": "57DFC2580C8F4895C92DA1525951C41D1CBC9BEF415D8C40F3014104D2F86CFE"
+    },
+    {
+      "path": "server/player_visibility.py",
+      "bytes": 28654,
+      "sha256": "FDB46297CD11449E58217CAA5B0635CD95DB844BEB7BA33C949E47CD3F69A6CA"
+    },
+    {
+      "path": "server/private_duel_invites.py",
+      "bytes": 8570,
+      "sha256": "0C5E5B4E4E21332AB221A2873B411F7136451946CD659105070727580B935ECD"
+    },
+    {
+      "path": "server/ranger_chain_effects.py",
+      "bytes": 1122,
+      "sha256": "3B2BF149AD70CAFCF633CA40982DD91AAED72F279D6FD862277796F3E78AA45E"
+    },
+    {
+      "path": "server/ranger_dodge.py",
+      "bytes": 2369,
+      "sha256": "453916A0A3F6689D57DAF563D0FEC3283CD2059D8C6FE3978B2319BF51493E5E"
+    },
+    {
+      "path": "server/ranger_focus_store.py",
+      "bytes": 10738,
+      "sha256": "E032164EA7EE3F73E93F45E7563A07284D3D4E8850BCD5E47581C119F6B250E0"
+    },
+    {
+      "path": "server/ranger_locate.py",
+      "bytes": 3880,
+      "sha256": "A37EDE5B8A6CAA1E8F245DB10F6E7186885BC84041955BDFC7DB4BCB44646067"
+    },
+    {
+      "path": "server/ranger_nerve_wrack.py",
+      "bytes": 2624,
+      "sha256": "9EF6EFD320A9BBC5230632A03F79E0DFBA83F3515F78791000BEBFDE082CC01F"
+    },
+    {
+      "path": "server/ranger_nonstance.py",
+      "bytes": 2466,
+      "sha256": "2B997226804ED8F97159E8B63777D1B20AC61B768C1BAAA0BD657CABA0CDFA68"
+    },
+    {
+      "path": "server/ranger_skill_resources.py",
+      "bytes": 7236,
+      "sha256": "FDB0CF0ECBBCB2603DF88347136A0DB8E9EFB39B0D03362FB927A075C46D78FB"
+    },
+    {
+      "path": "server/semantic_reveal.py",
+      "bytes": 11616,
+      "sha256": "1B4C7CB7D6F12A30BED3220533842EB4CFE15BFD53D7200CE0195545ADFD477D"
+    },
+    {
+      "path": "server/skill_chain.py",
+      "bytes": 7726,
+      "sha256": "BF2E7E74E2762970E5ADEF2BFBA22B01A46707919AE8E64A24CB7583FC01995F"
+    },
+    {
+      "path": "server/skill_mobility.py",
+      "bytes": 2507,
+      "sha256": "A4F0FDBE645FA239098F1311E93EA7E786FA9FC3F00029AB363C192709EA2F74"
+    },
+    {
+      "path": "server/skill_recovery.py",
+      "bytes": 6971,
+      "sha256": "F397E7905B378CE640CF5A3B52D933C87602E952A5B0A05BD9D67F7CA4D8D541"
+    },
+    {
+      "path": "server/skill_resources.py",
+      "bytes": 9133,
+      "sha256": "C88DB56D1B0424ED371ACF015DFC90701F887CF9DC6BEC2890ED5E7FBA9B7C1B"
+    },
+    {
+      "path": "server/skill_store.py",
+      "bytes": 13564,
+      "sha256": "14F02725E02475CB59C6A0F43ED0BBDC15EF4ED790DB0F077EB0D1D605B29319"
+    },
+    {
+      "path": "server/skill_upgrades.py",
+      "bytes": 177229,
+      "sha256": "7FE8E8A10CC87B97FD8244A512E62F499EE904B721AAE7A5F0EF9F3F9238597F"
+    },
+    {
+      "path": "server/specialization_store.py",
+      "bytes": 8677,
+      "sha256": "D48CCFF4C09EB85E16178F9026537EF0A4A529BE480F4C4064588F01ED731F46"
+    },
+    {
+      "path": "server/spezia_boss.json",
+      "bytes": 4091,
+      "sha256": "A5EE66C4DD19764967416989EFEAAB85A5B6F00EF0AE4C628E67457AD32BB8F8"
+    },
+    {
+      "path": "server/spezia_training.json",
+      "bytes": 2275,
+      "sha256": "234E591735B0184D381720BFEEF97AF9B82405EF6997086C0C44C932FE6E9256"
+    },
+    {
+      "path": "server/starter_campaign.py",
+      "bytes": 546998,
+      "sha256": "D5A3D34561B44C56C295B24A4DFA14FFF4E4C610848FB2BD19ED913D592DB7AB"
+    },
+    {
+      "path": "server/starter_content.json",
+      "bytes": 31562,
+      "sha256": "009A01C6CFD88347372C20050B9DD46EE2981472D476282BD6B4318A0547D2F6"
+    },
+    {
+      "path": "server/starter_data.py",
+      "bytes": 18933,
+      "sha256": "4193E0CF90D792F275F17068B493D4FC5E534230258CD2E611A7CED565E1E298"
+    },
+    {
+      "path": "server/starter_store.py",
+      "bytes": 36746,
+      "sha256": "8692213AF1A26087D3E1073D4369569F51B1421EE3DCECB7B7522DA8C7941FD1"
+    },
+    {
+      "path": "server/story_route.py",
+      "bytes": 2973,
+      "sha256": "377AC055BAB7AFCE7DCC8937D7108B7EADCF0213A7F4CA053403C732FEF3B4BA"
+    },
+    {
+      "path": "server/version_session.py",
+      "bytes": 5726,
+      "sha256": "1A377C26071E6505819ABFF20C72A1EC0118ECA3AF7081EABD51AD18D340114A"
+    },
+    {
+      "path": "server/world_entry_data.py",
+      "bytes": 5025,
+      "sha256": "2835B3750010706E31158B4E1FBCE194577C0DF3779336D3E126C279CD7DF00F"
+    },
+    {
+      "path": "server/world_frame_failure.py",
+      "bytes": 1200,
+      "sha256": "8B9AF99CFA3DE515D9FD680F34723DBB75A63A638E737618250C9513860685D2"
+    },
+    {
+      "path": "server/world_geometry.py",
+      "bytes": 16183,
+      "sha256": "F2016CF79EB5D9F8A52723D4C7CDD44CC59A29C136B825C6979886516F42BB48"
+    },
+    {
+      "path": "server/world_geometry_catalog.py",
+      "bytes": 4453,
+      "sha256": "23A4810812488E326B0BB2DFA97E24CB414D00139B0CD0755C06980A8E743D64"
+    },
+    {
+      "path": "server/world_movement.py",
+      "bytes": 7320,
+      "sha256": "7E75835CA981F71D0C588BFD51A38F010BE776619789A688C2EF361684ECD3F3"
+    },
+    {
+      "path": "server/world_npc_actor.py",
+      "bytes": 27284,
+      "sha256": "654EF7431447512C4BDC3CF64EC0168D29B845D226E2E2B97BDA4165B760840C"
+    },
+    {
+      "path": "server/world_npcs.py",
+      "bytes": 16955,
+      "sha256": "40E3862442BCADC1F59B5E8939E95CFB203BFFA0A6B5B6474A77017C602ECFDC"
+    },
+    {
+      "path": "server/world_players.py",
+      "bytes": 4698,
+      "sha256": "3705B0942C74F2D1680C5377F9F9A407E2664D274F67229BD290952CC491F5B4"
+    },
+    {
+      "path": "server/world_sessions.py",
+      "bytes": 7597,
+      "sha256": "DFC07CF5B03B0C11552FAFF44A7CF9751533BDC1AAEBF59E54B0D58A443917E8"
+    },
+    {
+      "path": "server/world_warp.py",
+      "bytes": 4053,
+      "sha256": "361D2906EE6B9B2DEB981029E4C2D5FF5E5032FD0DFC937D68204DB410E4664D"
+    },
+    {
+      "path": "server/Запустить игру.cmd",
+      "bytes": 193,
+      "sha256": "A6B1F4D2DDE7AC02B10EB067BADD4D77FE4F07070997B39F9F683147DCB2319F"
+    },
+    {
+      "path": "server/Запустить сервер.cmd",
+      "bytes": 192,
+      "sha256": "5B173AC709D9E48CA4E42D1F80E6CF39180687F8D73F718FC0B3F4DD460EBB6A"
+    },
+    {
+      "path": "server/Остановить сервер.cmd",
+      "bytes": 191,
+      "sha256": "DB61F047F8FE9506585B6A1E931934A943CD866F5070EC738F8F01BAAAF0AEDA"
+    },
+    {
+      "path": "server/Состояние сервера.cmd",
+      "bytes": 177,
+      "sha256": "5C2711F3941D84C41B761FBCABE19E446ACAF02625C3B60FEF8183C24E33F9EE"
+    }
+  ]
+}

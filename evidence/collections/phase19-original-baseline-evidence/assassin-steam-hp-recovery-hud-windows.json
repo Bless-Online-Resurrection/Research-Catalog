@@ -1,0 +1,407 @@
+{
+  "title": "Assassin HP bar recovery in ordinary world encounters",
+  "source": {
+    "id": "kzalScDz8cw",
+    "upload_date": "2018-08-12",
+    "version_scope": "Steam Early Access; not final build 3910747",
+    "local_sha256": "1273ba9552cc1762e4be8c48d5f4ee8df06943067dd29b55d6c6f765ccb15b96",
+    "archived_fps": 30,
+    "resolution": [
+      1280,
+      720
+    ],
+    "raw_source_archive": "J:\\Relocated\\Temp\\Assassin-Video-Source-20261117\\kzalScDz8cw.720p.mp4",
+    "level_6_to_7_context": "assassin-level6-7-aug2018-growth.json"
+  },
+  "scene": "The Old Section, non-intro outdoor quests with HP below full and no visible damage during the fitted windows.",
+  "measurement": {
+    "full_width_px_reference": 239,
+    "red_bar_rows": [
+      651,
+      652,
+      653,
+      654
+    ],
+    "edge": "last threshold crossing in R-G with linear subpixel interpolation",
+    "estimator": "ordinary least squares across each rising stretch",
+    "windows": [
+      {
+        "level": 6,
+        "gear_score": 708,
+        "video_start_s": 186.67,
+        "video_end_s": 191.36,
+        "minimum_percent_per_video_second": 1.4443,
+        "maximum_percent_per_video_second": 1.4756,
+        "fits": [
+          {
+            "threshold_R_minus_G": 70,
+            "valid_frames": 140,
+            "pixels_per_video_second": 3.5142,
+            "bar_percentage_points_per_video_second": 1.4704
+          },
+          {
+            "threshold_R_minus_G": 85,
+            "valid_frames": 140,
+            "pixels_per_video_second": 3.5242,
+            "bar_percentage_points_per_video_second": 1.4746
+          },
+          {
+            "threshold_R_minus_G": 95,
+            "valid_frames": 140,
+            "pixels_per_video_second": 3.5266,
+            "bar_percentage_points_per_video_second": 1.4756
+          },
+          {
+            "threshold_R_minus_G": 105,
+            "valid_frames": 140,
+            "pixels_per_video_second": 3.4518,
+            "bar_percentage_points_per_video_second": 1.4443
+          },
+          {
+            "threshold_R_minus_G": 120,
+            "valid_frames": 140,
+            "pixels_per_video_second": 3.4746,
+            "bar_percentage_points_per_video_second": 1.4538
+          }
+        ]
+      },
+      {
+        "level": 6,
+        "gear_score": 708,
+        "video_start_s": 200.02,
+        "video_end_s": 205.45,
+        "minimum_percent_per_video_second": 1.5339,
+        "maximum_percent_per_video_second": 1.591,
+        "fits": [
+          {
+            "threshold_R_minus_G": 70,
+            "valid_frames": 163,
+            "pixels_per_video_second": 3.6661,
+            "bar_percentage_points_per_video_second": 1.5339
+          },
+          {
+            "threshold_R_minus_G": 85,
+            "valid_frames": 163,
+            "pixels_per_video_second": 3.6902,
+            "bar_percentage_points_per_video_second": 1.544
+          },
+          {
+            "threshold_R_minus_G": 95,
+            "valid_frames": 163,
+            "pixels_per_video_second": 3.6875,
+            "bar_percentage_points_per_video_second": 1.5429
+          },
+          {
+            "threshold_R_minus_G": 105,
+            "valid_frames": 163,
+            "pixels_per_video_second": 3.7334,
+            "bar_percentage_points_per_video_second": 1.5621
+          },
+          {
+            "threshold_R_minus_G": 120,
+            "valid_frames": 163,
+            "pixels_per_video_second": 3.8025,
+            "bar_percentage_points_per_video_second": 1.591
+          }
+        ]
+      },
+      {
+        "level": 7,
+        "gear_score": 708,
+        "video_start_s": 306.67,
+        "video_end_s": 313.67,
+        "minimum_percent_per_video_second": 1.4014,
+        "maximum_percent_per_video_second": 1.4739,
+        "fits": [
+          {
+            "threshold_R_minus_G": 70,
+            "valid_frames": 210,
+            "pixels_per_video_second": 3.3493,
+            "bar_percentage_points_per_video_second": 1.4014
+          },
+          {
+            "threshold_R_minus_G": 85,
+            "valid_frames": 210,
+            "pixels_per_video_second": 3.3837,
+            "bar_percentage_points_per_video_second": 1.4158
+          },
+          {
+            "threshold_R_minus_G": 95,
+            "valid_frames": 210,
+            "pixels_per_video_second": 3.435,
+            "bar_percentage_points_per_video_second": 1.4373
+          },
+          {
+            "threshold_R_minus_G": 105,
+            "valid_frames": 210,
+            "pixels_per_video_second": 3.5227,
+            "bar_percentage_points_per_video_second": 1.4739
+          },
+          {
+            "threshold_R_minus_G": 120,
+            "valid_frames": 210,
+            "pixels_per_video_second": 3.5215,
+            "bar_percentage_points_per_video_second": 1.4734
+          }
+        ]
+      }
+    ]
+  },
+  "v3_relation": "The earlier agreement with legacy Unleashed V3 (3% per two seconds at multiplier 1) assumed 1 video second equaled 1 game second. The HUD timer contradicts that assumption. In an independently timed level-7 interval the observed size is about 1% per tick, and the prior second segment yields about 1% per game second. Do not treat 1.5% per video second as V3 confirmation.",
+  "limits": [
+    "No numeric MaxHP or amount per tick is visible in these windows. No player-state bit or combat log timestamp is visible.",
+    "Playback speed is locally measured for the second fitted interval and a separate level-7 interval. Exact speed for the other two fitted intervals, intermittent modifiers and other possible HP sources remain open.",
+    "Use these as recovered fractional slopes and do not use the opening boss scene for early baseline HP.",
+    "The observations do not establish a class coefficient for final Steam 3910747."
+  ],
+  "game_time_recalibration": {
+    "sheet": "assassin-aug2018-hp-recovery-game-time-control.png",
+    "sheet_sha256": "4761103b48445961c35b6aa143c3f2b586b8365fcc21f98e8793f5517e400d91",
+    "hud_cooldown_points": [
+      {
+        "slot": 2,
+        "video_seconds": [
+          199.5,
+          200.1
+        ],
+        "displayed_seconds": [
+          1.0,
+          0.1
+        ],
+        "ratio_estimate": 1.5,
+        "scope": "Leads into the second HP window."
+      },
+      {
+        "slot": 5,
+        "video_seconds": [
+          203.833,
+          205.733
+        ],
+        "displayed_seconds": [
+          3.0,
+          0.2
+        ],
+        "ratio_estimate": 1.4736842105263157,
+        "scope": "Inside the second HP window. Contrast-only detail included alongside raw frame."
+      }
+    ],
+    "digit_display_uncertainty_seconds_per_endpoint": 0.05,
+    "slot5_game_seconds_per_video_second_range": [
+      1.4210526315789476,
+      1.5263157894736843
+    ],
+    "second_HP_window_percent_per_game_second_range": [
+      1.0049689655172414,
+      1.1195925925925925
+    ],
+    "additional_independent_hud_timed_window": "assassin-ranger-hp-recovery-controls.json",
+    "other_windows": "No separate numeric cooldown covers either entire other fitted window. Do not extrapolate the exact playback factor.",
+    "five_threshold_qualifying_plateaus": [
+      {
+        "video_range_s": [
+          186.67,
+          191.36
+        ],
+        "median_rightmost_red_stable_px": [
+          [
+            186.67,
+            187.203,
+            753
+          ],
+          [
+            187.47,
+            187.603,
+            755
+          ],
+          [
+            187.67,
+            187.803,
+            755
+          ],
+          [
+            187.837,
+            188.07,
+            757
+          ],
+          [
+            188.103,
+            188.87,
+            759
+          ],
+          [
+            188.903,
+            189.503,
+            761
+          ],
+          [
+            189.537,
+            190.303,
+            763
+          ],
+          [
+            190.503,
+            190.937,
+            765
+          ],
+          [
+            190.97,
+            191.137,
+            767
+          ],
+          [
+            191.17,
+            191.303,
+            769
+          ]
+        ]
+      },
+      {
+        "video_range_s": [
+          200.02,
+          205.45
+        ],
+        "median_rightmost_red_stable_px": [
+          [
+            200.02,
+            200.553,
+            719
+          ],
+          [
+            200.587,
+            200.853,
+            721
+          ],
+          [
+            200.953,
+            201.187,
+            721
+          ],
+          [
+            201.22,
+            201.587,
+            723
+          ],
+          [
+            201.62,
+            202.353,
+            725
+          ],
+          [
+            202.387,
+            202.687,
+            727
+          ],
+          [
+            202.72,
+            203.187,
+            729
+          ],
+          [
+            203.22,
+            203.42,
+            731
+          ],
+          [
+            203.453,
+            203.72,
+            729
+          ],
+          [
+            203.753,
+            203.92,
+            731
+          ],
+          [
+            203.953,
+            204.22,
+            733
+          ],
+          [
+            204.253,
+            205.02,
+            735
+          ],
+          [
+            205.053,
+            205.42,
+            737
+          ]
+        ]
+      },
+      {
+        "video_range_s": [
+          306.67,
+          313.67
+        ],
+        "median_rightmost_red_stable_px": [
+          [
+            306.67,
+            307.07,
+            739
+          ],
+          [
+            307.103,
+            307.437,
+            741
+          ],
+          [
+            307.47,
+            308.17,
+            743
+          ],
+          [
+            308.203,
+            308.97,
+            745
+          ],
+          [
+            309.003,
+            309.17,
+            747
+          ],
+          [
+            309.203,
+            309.803,
+            749
+          ],
+          [
+            309.837,
+            310.603,
+            751
+          ],
+          [
+            310.637,
+            310.903,
+            753
+          ],
+          [
+            310.937,
+            311.403,
+            755
+          ],
+          [
+            311.437,
+            311.903,
+            757
+          ],
+          [
+            311.937,
+            312.603,
+            759
+          ],
+          [
+            312.637,
+            313.303,
+            761
+          ],
+          [
+            313.337,
+            313.603,
+            763
+          ]
+        ]
+      }
+    ],
+    "scope": "The prior slopes per video second are retained for provenance. The second segment is locally accelerated. Its HP recovery is about 1.01–1.12% per displayed game second. Repeated small visible increases plus the separately calibrated level-7 window support roughly one percent per game tick."
+  }
+}

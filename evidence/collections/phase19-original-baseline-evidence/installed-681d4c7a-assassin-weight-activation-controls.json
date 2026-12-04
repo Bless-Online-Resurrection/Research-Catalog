@@ -1,0 +1,629 @@
+{
+  "steam_build": 3910747,
+  "release_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "issues": [
+    1013,
+    975
+  ],
+  "scope": "Static join of final Steam declarations and an archive of the installed source. No game or server operation.",
+  "sources": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "J:\\Relocated\\Artifacts\\Bless-Top-Gear-20261121\\equipped-receipt.md": "93bdb666b2fdd7fd09519eaf1bb2777d8a8831328ff8ccd8ef16ca0cffc7e6c0",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-hero-named-sets-and-assassin-armor.json": "6e8b0acb379ab8d4e356e41051e6078d6d3fedc953d03fa0bdc433d3d9cbdd7f",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-level50-ancient-ruins-equipment-controls.json": "4051f3f8eb1a2b4c28d22fb69dce23d81bed1c2033377168c3a0a172d19d24f7",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase17-original-equipment-sets\\original-equipment-set-effects.json": "8ea8d13f9f2dd7f2b15882a3779b0d45cce6d46d21d1e083e9e4cfc1073ddac5"
+  },
+  "class_weight_rules": {
+    "counts_by_stage": {
+      "default": 7,
+      "advanced": 14
+    },
+    "rules": [
+      {
+        "stage": "default",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 1,
+        "status": "assassin_light_armor_bonus_01",
+        "cid": 350010
+      },
+      {
+        "stage": "default",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 2,
+        "status": "assassin_light_armor_bonus_02",
+        "cid": 350020
+      },
+      {
+        "stage": "default",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 3,
+        "status": "assassin_light_armor_bonus_03",
+        "cid": 350030
+      },
+      {
+        "stage": "default",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 4,
+        "status": "assassin_light_armor_bonus_04",
+        "cid": 350040
+      },
+      {
+        "stage": "default",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 5,
+        "status": "assassin_light_armor_bonus_05",
+        "cid": 350050
+      },
+      {
+        "stage": "default",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 6,
+        "status": "assassin_light_armor_bonus_06",
+        "cid": 350060
+      },
+      {
+        "stage": "default",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 7,
+        "status": "assassin_light_armor_bonus_07",
+        "cid": 350070
+      },
+      {
+        "stage": "advanced",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 1,
+        "status": "assassin_light_armor_bonus_01",
+        "cid": 350010
+      },
+      {
+        "stage": "advanced",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 2,
+        "status": "assassin_light_armor_bonus_02",
+        "cid": 350020
+      },
+      {
+        "stage": "advanced",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 3,
+        "status": "assassin_light_armor_bonus_03",
+        "cid": 350030
+      },
+      {
+        "stage": "advanced",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 4,
+        "status": "assassin_light_armor_bonus_04",
+        "cid": 350040
+      },
+      {
+        "stage": "advanced",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 5,
+        "status": "assassin_light_armor_bonus_05",
+        "cid": 350050
+      },
+      {
+        "stage": "advanced",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 6,
+        "status": "assassin_light_armor_bonus_06",
+        "cid": 350060
+      },
+      {
+        "stage": "advanced",
+        "weight": "light",
+        "operator": "equalTo",
+        "pieces": 7,
+        "status": "assassin_light_armor_bonus_07",
+        "cid": 350070
+      },
+      {
+        "stage": "advanced",
+        "weight": "medium",
+        "operator": "equalTo",
+        "pieces": 1,
+        "status": "assassin_medium_armor_bonus_01",
+        "cid": 350110
+      },
+      {
+        "stage": "advanced",
+        "weight": "medium",
+        "operator": "equalTo",
+        "pieces": 2,
+        "status": "assassin_medium_armor_bonus_02",
+        "cid": 350120
+      },
+      {
+        "stage": "advanced",
+        "weight": "medium",
+        "operator": "equalTo",
+        "pieces": 3,
+        "status": "assassin_medium_armor_bonus_03",
+        "cid": 350130
+      },
+      {
+        "stage": "advanced",
+        "weight": "medium",
+        "operator": "equalTo",
+        "pieces": 4,
+        "status": "assassin_medium_armor_bonus_04",
+        "cid": 350140
+      },
+      {
+        "stage": "advanced",
+        "weight": "medium",
+        "operator": "equalTo",
+        "pieces": 5,
+        "status": "assassin_medium_armor_bonus_05",
+        "cid": 350150
+      },
+      {
+        "stage": "advanced",
+        "weight": "medium",
+        "operator": "equalTo",
+        "pieces": 6,
+        "status": "assassin_medium_armor_bonus_06",
+        "cid": 350160
+      },
+      {
+        "stage": "advanced",
+        "weight": "medium",
+        "operator": "equalTo",
+        "pieces": 7,
+        "status": "assassin_medium_armor_bonus_07",
+        "cid": 350170
+      }
+    ],
+    "permanent_statuses": {
+      "assassin_light_armor_bonus_01": {
+        "cid": 350010,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.004
+          }
+        ]
+      },
+      "assassin_light_armor_bonus_02": {
+        "cid": 350020,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.008
+          }
+        ]
+      },
+      "assassin_light_armor_bonus_03": {
+        "cid": 350030,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.012
+          }
+        ]
+      },
+      "assassin_light_armor_bonus_04": {
+        "cid": 350040,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.016
+          }
+        ]
+      },
+      "assassin_light_armor_bonus_05": {
+        "cid": 350050,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.02
+          }
+        ]
+      },
+      "assassin_light_armor_bonus_06": {
+        "cid": 350060,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.024
+          }
+        ]
+      },
+      "assassin_light_armor_bonus_07": {
+        "cid": 350070,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.03
+          },
+          {
+            "parameter": "attack_power",
+            "operation": "percent_inc",
+            "value": 3.0
+          },
+          {
+            "parameter": "critical_power",
+            "operation": "inc",
+            "value": 0.1
+          },
+          {
+            "parameter": "critical_chance",
+            "operation": "inc",
+            "value": 0.02
+          }
+        ]
+      },
+      "assassin_medium_armor_bonus_01": {
+        "cid": 350110,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.004
+          }
+        ]
+      },
+      "assassin_medium_armor_bonus_02": {
+        "cid": 350120,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.008
+          }
+        ]
+      },
+      "assassin_medium_armor_bonus_03": {
+        "cid": 350130,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.012
+          }
+        ]
+      },
+      "assassin_medium_armor_bonus_04": {
+        "cid": 350140,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.016
+          }
+        ]
+      },
+      "assassin_medium_armor_bonus_05": {
+        "cid": 350150,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.02
+          }
+        ]
+      },
+      "assassin_medium_armor_bonus_06": {
+        "cid": 350160,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.024
+          }
+        ]
+      },
+      "assassin_medium_armor_bonus_07": {
+        "cid": 350170,
+        "duration_seconds": 0.0,
+        "period_seconds": 0.0,
+        "group": "nil",
+        "type": "system",
+        "unconscious": false,
+        "modifiers": [
+          {
+            "parameter": "dodge_chance",
+            "operation": "inc",
+            "value": 0.03
+          },
+          {
+            "parameter": "attack_power",
+            "operation": "percent_inc",
+            "value": 3.0
+          },
+          {
+            "parameter": "critical_power",
+            "operation": "inc",
+            "value": 0.1
+          },
+          {
+            "parameter": "critical_chance",
+            "operation": "inc",
+            "value": 0.02
+          }
+        ]
+      }
+    },
+    "timed_statuses_outside_equip_rules": {
+      "assassin_light_armor_bonus_08": {
+        "cid": 350080,
+        "duration_seconds": 10.0
+      },
+      "assassin_medium_armor_bonus_08": {
+        "cid": 350180,
+        "duration_seconds": 10.0
+      }
+    }
+  },
+  "release_integration": {
+    "selection": "server/starter_campaign.py:669-674 currently disables Assassin ArmorBonuses",
+    "status_loading": "server/starter_campaign.py:762-777,881-929 does not add the Assassin armor required_names to load_statuses",
+    "selection_only_failure": "equipment_passive_definitions indexes status_definitions by name. assassin_medium_armor_bonus_07 would be missing.",
+    "reuse": {
+      "gear_and_stance_source": -140000,
+      "resolve": "server/starter_campaign.py:1568-1584",
+      "replace": "server/starter_campaign.py:1587-1614",
+      "equip_transaction_and_rollback": "server/starter_campaign.py:3928-3947; server/combat_status.py:147-199",
+      "entry": "server/starter_campaign.py:5017-5047",
+      "ordinary_promotion": "server/starter_campaign.py:2591-2601"
+    },
+    "wire": "Existing 17 attack power, 35 raw critical power, 48 physical critical chance. Direct Dodge participates in supported damage paths. Publishing field 41 requires separate work."
+  },
+  "stage_checks": {
+    "scope": "Eligible items only; the existing project stage switch at PC30 is reconstructed. The final Steam native boundary and mixed execution remain open.",
+    "seven_medium": {
+      "29": [],
+      "30": [
+        350170
+      ],
+      "31": [
+        350170
+      ]
+    },
+    "seven_light": {
+      "29": [
+        350070
+      ],
+      "30": [
+        350070
+      ],
+      "31": [
+        350070
+      ]
+    },
+    "three_light_four_medium": {
+      "29": {
+        "ids": [
+          350030
+        ],
+        "direct_dodge": 0.012
+      },
+      "30": {
+        "ids": [
+          350030,
+          350140
+        ],
+        "direct_dodge": 0.028
+      },
+      "31": {
+        "ids": [
+          350030,
+          350140
+        ],
+        "direct_dodge": 0.028
+      }
+    }
+  },
+  "named_set": {
+    "id": 400163,
+    "name": "Liberator of Hell Set",
+    "equipped_matching_cids": [
+      21550141,
+      21550142,
+      21550143,
+      21550144,
+      21550145,
+      21550146,
+      21550147
+    ],
+    "original_effect": {
+      "offset": 19908,
+      "effect_piece_count": 7,
+      "effect_equip_lv_count": 0,
+      "increase_gear_score": 33,
+      "status": {
+        "id": 7410720,
+        "xml_line": 8396,
+        "xml_modifiers": [],
+        "cooked": {
+          "ordinal": 2257,
+          "offset": 491502,
+          "map_key": 7410720,
+          "name": "item_Set_opt_Assassin_A_009",
+          "duration": 0,
+          "group_id": -1,
+          "parameter_rows": []
+        }
+      }
+    },
+    "after_helmet_removed": {
+      "set_threshold_reached": false,
+      "matched_pieces": 6
+    },
+    "substitute_eligible_non_member_medium_helmet": {
+      "set_threshold_reached": false,
+      "weight_cid": 350170
+    }
+  },
+  "hero": {
+    "name": "atsasin",
+    "pc": 50,
+    "removed_helmet_cid": 21550141,
+    "helmet_parameters": {
+      "armor": 605,
+      "agility": 40,
+      "stamina": 40,
+      "technique": 8
+    },
+    "after_removal_primary": {
+      "strength": 58,
+      "agility": 611,
+      "stamina": 429,
+      "armor_before_stance": 3120
+    },
+    "stances": [
+      {
+        "stance": 300020,
+        "release_with_seven": {
+          "weight_cid": null,
+          "max_hp": 11725,
+          "attack_power": 502,
+          "armor": 4283,
+          "critical_power": 0,
+          "critical_chance": 0,
+          "direct_dodge": 0.1
+        },
+        "candidate_with_seven": {
+          "weight_cid": 350170,
+          "max_hp": 11725,
+          "attack_power": 517,
+          "armor": 4283,
+          "critical_power": 0.1,
+          "critical_chance": 0,
+          "direct_dodge": 0.13
+        },
+        "candidate_with_six": {
+          "weight_cid": 350160,
+          "max_hp": 10725,
+          "attack_power": 472,
+          "armor": 3588,
+          "critical_power": 0,
+          "critical_chance": 0,
+          "direct_dodge": 0.124
+        },
+        "candidate_after_reequip": "Matches candidate_with_seven, one weight status"
+      },
+      {
+        "stance": 300010,
+        "release_with_seven": {
+          "weight_cid": null,
+          "max_hp": 11725,
+          "attack_power": 502,
+          "armor": 3725,
+          "critical_power": 0,
+          "critical_chance": 0,
+          "direct_dodge": 0
+        },
+        "candidate_with_seven": {
+          "weight_cid": 350170,
+          "max_hp": 11725,
+          "attack_power": 517,
+          "armor": 3725,
+          "critical_power": 0.1,
+          "critical_chance": 0.02,
+          "direct_dodge": 0.03
+        },
+        "candidate_with_six": {
+          "weight_cid": 350160,
+          "max_hp": 10725,
+          "attack_power": 472,
+          "armor": 3120,
+          "critical_power": 0,
+          "critical_chance": 0,
+          "direct_dodge": 0.024
+        },
+        "candidate_after_reequip": "Matches candidate_with_seven, one weight status"
+      }
+    ],
+    "scope": "Raw direct chances before rating conversion and combat rolls. Temporary statuses excluded. MaxHP only."
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "issue": 1013,
+  "related_issues": [
+    975
+  ],
+  "steam_build": "3910747",
+  "installed_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+  "receipt": "J:/Relocated/Artifacts/Bless-Mana-Shield-20261122/release-b9701713/installed-receipt.json",
+  "formula_rows": [
+    {
+      "mechanic": "База удара и рост навыка",
+      "confidence": "Подтверждено для Steam",
+      "steam": "В предпросмотре `D = N_sws×Wmag + N_sw×Wphys + N_sa×FP + N_sps×AP + N_lv×L + B`. Wphys/Wmag — целые средние диапазонов в единицах урона/силы оружия, FP/AP — Fighting/Ability Power, L — PCLevel, B — dealingAmount. Для изменяемого коэффициента сначала плоские поправки, затем суммарный процент. N_lv отдельный. Float32 в последовательности слагаемых, в конце усечение к нулю. Расчёт сервера по этому предпросмотру не доказан.",
+      "installed": "Суммирует те же шесть членов с дробными средними оружия. Сначала оружейный физический член, дальше магический, FP, AP, L и B. Округление HP выполняется после защиты.",
+      "discriminator": "Обычный удар при нечётной сумме концов диапазона и известном HP цели.",
+      "evidence": [
+        "../phase3-original-damage-preview/preview-contract.json",
+        "steam-3910747-weapon-coefficients-and-fire-growth-c8fc7b1a.json"
+      ],
+      "source": [
+        "server/starter_campaign.py:8823",
+        "server/combat_parameters.py:84"
+      ]
+    },
+    {
+      "mechanic": "Разброс обычного урона",
+      "confidence": "Согласуется с наблюдениями",
+      "steam": "Бросок W внутри диапазона оружия согласуется с сериями Strike 44–49 и Magic Bolt 25–27 при неизменном множителе после базы. Форма распределения и само место разброса в Steam не определены.",
+      "installed": "Фиксированное среднее min/max обоих оружейных каналов. Отдельного броска оружия здесь нет.",
+      "discriminator": "Два оружия с одинаковым средним и разной шириной диапазона, один навык и та же цель. Измерить дебет HP и серию результатов.",
+      "evidence": [
+        "steam-3910747-ordinary-hit-baseline-c8fc7b1a.json"
+      ],
+      "source": [
+        "server/starter_campaign.py:8839"
+      ]
+    },
+    {
+      "mechanic": "Бонус цепочки",
+      "confidence": "Подтверждено для Steam",
+      "steam": "Для 12 отобранных тактик в XML значения 0/20/50/50/50/80/80/80%. Связь индекса с MISS, DODGE и RESIST, место бонуса и правило после восьмого действия не установлены.",
+      "installed": "Один множитель `1 + chain_bonus_percent/100` после исходящего усиления и перед правками, зависящими от цели и её защиты.",
+      "discriminator": "Попадание, DODGE, затем успешное продолжение различает 0%, +20% и +50% на конкретном третьем действии.",
+      "evidence": [
+        "STEAM-3910747-HIT-CHANCE.md#продолжение-цепочки-и-бонус-урона"
+      ],
+      "source": [
+        "server/starter_campaign.py:8856",
+        "server/arena_impacts.py:263"
+      ]
+    },
+    {
+      "mechanic": "Armor, физическая защита",
+      "confidence": "Известно только по донору",
+      "steam": "Форма `K/(K+A)`, K в единицах рейтинга. Для обычных уровней игроков в V3 вход атакующего ограничивается уровнем цели. Steam подтверждает отдельные A и ArmorReduce, но выбор уровня и ту же кривую в PvP не подтверждает.",
+      "installed": "`D×K/(K+A)`, `K=100+65×Lатакующего`, A — Armor цели. После атакующих поправок, до входящих.",
+      "discriminator": "Обратные пары уровней 50→45 и 45→50 при A=6338 и одинаковой базе 1000 различают 346/323, 323/346 и 323/323 HP.",
+      "evidence": [
+        "steam-3910747-certanon-armor-level-bounds.json",
+        "STEAM-3910747-ARMOR-AND-SPELL-ARMOR-REDUCTION.md"
+      ],
+      "source": [
+        "server/combat_parameters.py:16",
+        "server/starter_campaign.py:1754"
+      ]
+    },
+    {
+      "mechanic": "SpellArmor, магическая защита",
+      "confidence": "Не установлено",
+      "steam": "Steam связывает SpellArmor с магическим уроном и показывает отдельную SpellArmorReduce. Verdict 751170 имеет тип magical, хотя база использует Weapon Damage и Fighting Power. Точная кривая и маршрут оригинального серверного расчёта открыты.",
+      "installed": "В Арене `D×K/(K+SpellArmor)` для прямого магического навыка Мага. Физическая броня выбрана по типу. Магический Verdict Паладина минует SpellArmor. У тиков Мага отдельный поздний шаг.",
+      "discriminator": "При известных характеристиках одной цели сравнить обычные прямые Magic Bolt и Verdict, затем тот же контроль со сменой SpellArmor. При свободном оружейном броске для выбранных примеров нужен известный рейтинг от 740.",
+      "evidence": [
+        "steam-3910747-pvp-armor-roll-discriminators-d99b7526.json",
+        "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG:201"
+      ],
+      "source": [
+        "server/arena_impacts.py:294",
+        "server/arena_impacts.py:1195",
+        "server/combat_parameters.py:37"
+      ]
+    },
+    {
+      "mechanic": "PvP-усиление и PvP-защита",
+      "confidence": "Подтверждено для Steam",
+      "steam": "Steam содержит исходящие и входящие процентные прибавки и плоские −19 HP у 730041. Для порядка Steam данных недостаточно. В V3 входящие плоские и проценты проходят до Armor со своими ограничителями. В Steam общий коэффициент и пределы не найдены.",
+      "installed": "На каждом этапе `max(0,(D + Σflat)×(1 + Σpercent/100))`. PvP-исходящие входят в исходящую группу до цепочки. PvP-входящие входят в общую входящую группу после Armor или SpellArmor прямого удара.",
+      "discriminator": "При известном D=1000 и Armor=6338 на PC50 включение −19 различает 327 HP после Armor и 339 HP при переносе до Armor.",
+      "evidence": [
+        "STEAM-3910747-PVP-DAMAGE-AMPLIFICATION.md",
+        "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:7299"
+      ],
+      "source": [
+        "server/starter_campaign.py:8850",
+        "server/starter_campaign.py:1758",
+        "server/combat_parameters.py:64"
+      ]
+    },
+    {
+      "mechanic": "PvP Armor и пробитие",
+      "confidence": "Известно только по донору",
+      "steam": "Позднее пробитие V3 и снижение Armor статусом меняют разные этапы. Для Steam подтверждён эффект Malevolence −50% Armor при соответствующих узлах. Отдельные поля PvP Armor и пробития, а также их формула в Steam не подтверждены.",
+      "installed": "Выбранный физический маршрут читает Armor с действующими статусами, в том числе с его изменением Malevolence. Отдельной общей ветки пробития в этом множителе нет.",
+      "discriminator": "В заданном Brutal Smite при Armor 6338 получаются неперекрывающиеся диапазоны 197–252, 293–375 и 384–491 HP для базы, −50% Armor и позднего пробития V3.",
+      "evidence": [
+        "steam-3910747-pvp-armor-roll-discriminators-d99b7526.json",
+        "STEAM-3910747-ARMOR-AND-SPELL-ARMOR-REDUCTION.md"
+      ],
+      "source": [
+        "server/starter_campaign.py:1754",
+        "server/combat_parameters.py:16"
+      ]
+    },
+    {
+      "mechanic": "Попадание и промах",
+      "confidence": "Не установлено",
+      "steam": "Есть отдельные Hit/Spell Hit, HitChance/SpellHitChance и таблица разницы уровней. Архивные 10→96,99% и 134→100,00% у ABLove отвергают проверенную форму мягкого предела. Кривая и порядок применения прямых шансов открыты.",
+      "installed": "Бросок по таблице для `Lцели−Lатакующего>0`. В обычном маршруте рейтинги и прямые HitChance/SpellHitChance не участвуют в данном броске. Все 36 пар PC45–50 из таблицы дают здесь 0%.",
+      "discriminator": "Панели с общим комплектом на одном уровне, с рейтингами 0, 10, 72, 134 и известным Enervation, затем отдельно повторить для магии. Боевая выборка с числом атак и MISS.",
+      "evidence": [
+        "STEAM-3910747-HIT-CHANCE.md",
+        "steam-3910747-hit-chance-curve-bounds.json"
+      ],
+      "source": [
+        "server/combat_accuracy.py:11",
+        "server/starter_campaign.py:1675"
+      ]
+    },
+    {
+      "mechanic": "Уклонение",
+      "confidence": "Не установлено",
+      "steam": "Steam публикует Dodge Rating и отдельно DodgeChance. Есть исходные прибавки к каждому полю. Архивные панели ограничивают кривые, единого перевода рейтинга и зависимости от уровня пока нет.",
+      "installed": "Перед блоком и парированием применяет прямой DodgeChance экипировки и статусов Мага/Ассасина и Лучника при активном условии Vengeful Arrow. Доля ограничена единицей в броске. Dodge Rating в нём не используется.",
+      "discriminator": "Одинаковый атакующий и канал с двумя значениями рейтинга, затем один известный прямой +DodgeChance. Записать число атак, DODGE и MISS отдельно.",
+      "evidence": [
+        "STEAM-3910747-DODGE-RATING-AND-CHANCE.md",
+        "steam-3910747-shared-dodge-parry-curve-family-bounds.json"
+      ],
+      "source": [
+        "server/starter_campaign.py:1675"
+      ]
+    },
+    {
+      "mechanic": "Критический шанс",
+      "confidence": "Не установлено",
+      "steam": "Steam разделяет физическое и магическое поля шанса и рейтинг. Прямые модификаторы и поправки узлов подтверждены по данным, перевод рейтинга, база и пределы оригинального броска открыты.",
+      "installed": "Канал по damage_type, итоговый актуальный шанс + заданные бонусы умения, верхний предел 1. Крит проверяется на оставшемся ORDINARY_HIT.",
+      "discriminator": "Для обоих каналов при одной защите нужны серии без щитов, с известным рейтингом и прямой прибавкой. Размер выборки и число критов записать отдельно.",
+      "evidence": [
+        "STEAM-3910747-CRITICAL-POWER-AND-MULTIPLIER.md"
+      ],
+      "source": [
+        "server/starter_campaign.py:8872",
+        "server/starter_campaign.py:1781"
+      ]
+    },
+    {
+      "mechanic": "Множитель критического урона",
+      "confidence": "Согласуется с наблюдениями",
+      "steam": "Кандидат около ×2 совместим со Strike 93 против 44–49 и Magic Bolt 49 против 25/27 при сопоставимых ударах. Простой ×1,30 не объясняет эти серии при том же видимом диапазоне. Исходная база и закон Critical Power открыты.",
+      "installed": "В критическом исходе умножает на итоговый critical_modifier перед округлением. Минимум 1,3 у Стража и 1,0 у остальных в общем вычислителе. Прямые прибавки меняют итог.",
+      "discriminator": "У одного навыка и цели собрать обычные и критические входы до и после известной смены Critical Power и с одинаковой экипировкой по остальным полям.",
+      "evidence": [
+        "steam-3910747-paladin-strike-critical-hud-control.json",
+        "steam-3910747-mage-magic-bolt-critical-control.json",
+        "STEAM-3910747-CRITICAL-POWER-AND-MULTIPLIER.md"
+      ],
+      "source": [
+        "server/starter_campaign.py:1781",
+        "server/combat_parameters.py:193"
+      ]
+    },
+    {
+      "mechanic": "Блок и Shield Absorption",
+      "confidence": "Согласуется с наблюдениями",
+      "steam": "Steam отделяет BlockRating/BlockChance от BlockReduceRating/BlockReduce. Блок со щитом с рейтингом 43 даёт 35 HP против обычного 199 в близком архивном контроле. При одинаковом входе это около 82,4%. Применение общей Armor-кривой к Shield Absorption напрямую не воспроизводит сравнимые пары.",
+      "installed": "После промаха и Dodge проверяет прямой шанс для физики. Умножает остаток на `1−BlockReduce`, обычный рейтинг не превращает в долю. При BlockReduce=0 контроль с входом 199 списывает 199 HP. Крит при блоке не бросается.",
+      "discriminator": "Одна атака, известный состав щита, та же защита цели. Снять обычное попадание и блок на двух щитах и при двух разных уровнях атакующего.",
+      "evidence": [
+        "STEAM-3910747-BLOCK-SHIELD-AND-PROTECTION.md",
+        "steam-3910747-paladin-block-absorption-hud-control.json"
+      ],
+      "source": [
+        "server/starter_campaign.py:1690",
+        "server/starter_campaign.py:1784"
+      ]
+    },
+    {
+      "mechanic": "Парирование",
+      "confidence": "Подтверждено для Steam",
+      "steam": "Steam связывает Parry со Силой и для Берсерка описывает плоский ParryAmount в HP против физики. Кривая рейтинга, точный порядок вычета, взаимодействие с критом открыты.",
+      "installed": "Прямой бросок только для физики против Берсерка после блока. После брони и входящих поправок `max(0,D−ParryAmount)`, затем округление. Крит при парировании не бросается.",
+      "discriminator": "Известный плоский ParryAmount и два состояния Armor различат вычет до и после брони.",
+      "evidence": [
+        "STEAM-3910747-PARRY-RATING-CHANCE-AND-AMOUNT.md"
+      ],
+      "source": [
+        "server/starter_campaign.py:1696",
+        "server/starter_campaign.py:1791"
+      ]
+    },
+    {
+      "mechanic": "Magic Resistance и Toughness",
+      "confidence": "Не установлено",
+      "steam": "Три отдельные механики. SpellArmor уменьшает магический урон. SpellResistChance связан с исходом RESIST. RCResistChance относится к контролю. Преобразование рейтингов в вероятности и точные правила HP/контроля оригинала открыты.",
+      "installed": "SpellArmor в своей ветке. В решателе обычного удара нет отдельного броска RESIST. AllRC и прямой шанс экипировки/статусов могут снять позиционный эффект отдельно от рассчитанного HP. Перевод Toughness в эту вероятность не подключён.",
+      "discriminator": "Отдельно фиксировать одновременный RESIST и потерю HP, отсутствие или длительность контроля. Нужны заклинание без контроля и тот же тип удара с контролем.",
+      "evidence": [
+        "STEAM-3910747-SPELL-AND-CONTROL-RESISTANCE.md"
+      ],
+      "source": [
+        "server/starter_campaign.py:1675",
+        "server/starter_campaign.py:5097",
+        "server/arena_impacts.py:1210",
+        "server/combat_status.py:540"
+      ]
+    },
+    {
+      "mechanic": "Mana Shield",
+      "confidence": "Подтверждено для Steam",
+      "steam": "Steam подтверждает порог 10% MaxMP, расход MP, повторное выключение и Dispassion −25% расхода без суммирования копий. Базовый обмен, поведение на 0 MP и порядок округления открыты. Данные варианта 550053 расходятся между 3 и 5 с.",
+      "installed": "После защиты и округления `A=min(D,floor(MP×R))`, `расход MP=ceil(A/R)`, `потеря HP=D−A` до ограничения HP. R=1 временно, R=6/5 у 550051. Dispassion не применяется. У 550053 −75% на 3 с без расхода MP.",
+      "discriminator": "Один и тот же удар с видимыми HP/MP, сначала достаточно маны, затем мало. Отдельно у 550053 контроль на 3,5 с с известным D.",
+      "evidence": [
+        "steam-3910747-mana-shield-dispassion-b9701713.json",
+        "STEAM-3910747-PVP-ORDINARY-HIT.md#mana-shield-и-расход-маны"
+      ],
+      "source": [
+        "server/mage_mana_shield.py:29",
+        "server/arena_impacts.py:1165",
+        "server/starter_campaign.py:6072"
+      ]
+    },
+    {
+      "mechanic": "Protective Shield, Protection",
+      "confidence": "Подтверждено для Steam",
+      "steam": "Активные исходные статусы 7520161–7520166 действуют 4 с, перезарядка 90 с. +100% к лечению, +100 п.п. к BlockChance и SpellResistChance. Точную ёмкость, порядок и измерение порога 40% исходные записи не раскрывают.",
+      "installed": "Класс-заготовка рассчитывает запуск на выжившем после списания ≥40% MaxHP и держит 4/90 с. В проверенном дереве вызова из боя нет. Внутри заготовки поле блока умножается на два, а Magic Resistance задан через рейтинг.",
+      "discriminator": "Сравнить архивный непороговый и пороговый хит, потом отдельный физический и магический удары внутри 4-секундного окна.",
+      "evidence": [
+        "STEAM-3910747-BLOCK-SHIELD-AND-PROTECTION.md#точные-исходные-поля-protective-shield",
+        "steam-3910747-protective-shield-donor-v3.json"
+      ],
+      "source": [
+        "server/paladin_threshold_shield.py:18"
+      ]
+    },
+    {
+      "mechanic": "Тики и многократные навыки",
+      "confidence": "Не установлено",
+      "steam": "Steam задаёт интервалы, длительности, launchMoment и тип исходного навыка. Закон каждого тика, выбор снимка и распределение подсказки между попаданиями в оригинальном бою не установлены. В V3 часть эффектов фиксирует силу при наложении и проходит защиту до усечения.",
+      "installed": "Обычный Burn хранит 2% исходной суммы за тик, Fiery Curse 1%. Ответный Burn хранит 2% потери HP Мага от вызвавшего попадания. Цель пересчитывает входящие защиты на тике, для ответного пропускается Armor of Insight. У тика Мага округление перед SpellArmor и повторно после. Для Repeated Fire прямой вход делится пополам.",
+      "discriminator": "Один тик с изменением защиты после наложения. Для многократного навыка непрерывные кадры числа и изменения HP после каждого запуска.",
+      "evidence": [
+        "STEAM-3910747-ARENA-PERIODIC-DAMAGE.md",
+        "steam-3910747-armor-burn-insight-b9701713.json",
+        "steam-3910747-assassin-double-slash-per-hit-scaling.json"
+      ],
+      "source": [
+        "server/mage_periodic.py:93",
+        "server/mage_armor.py:69",
+        "server/arena_impacts.py:1058",
+        "server/starter_campaign.py:8859"
+      ]
+    }
+  ],
+  "priority_differences": [
+    {
+      "order": 1,
+      "step": "Фиксированное среднее оружия",
+      "evidence_type": "Наблюдаемый HUD, расчёт при условном общем множителе",
+      "observed": "Strike 44–49 и Magic Bolt 25–27",
+      "installed": "46 и 26 при выбранных условных множителях",
+      "delta": "От −2 до +3 и от −1 до +1 в цифрах HUD; точный дебет HP неизвестен.",
+      "evidence": [
+        "steam-3910747-ordinary-hit-baseline-c8fc7b1a.json",
+        "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=776s",
+        "https://www.youtube.com/watch?v=gMZBkrylj9s&t=818s"
+      ]
+    },
+    {
+      "order": 2,
+      "step": "Выбор SpellArmor у прямой магии",
+      "evidence_type": "Подтверждённое поле Steam и статический числовой контроль",
+      "observed": "Verdict 751170 имеет тип magical в клиенте. Сопоставимого оригинального PvP-кадра пока нет.",
+      "installed": "588 HP на заданных входах. Кандидат с действующей SpellArmor-арифметикой: 539 HP.",
+      "delta": "49 HP при SpellArmor 305, на этапе выбора защиты. Разница расчётная.",
+      "evidence": [
+        "installed-01a14466-paladin-protection-verdict-spellarmor-control.json",
+        "steam-3910747-pvp-armor-roll-discriminators-d99b7526.json"
+      ]
+    },
+    {
+      "order": 3,
+      "step": "Порядок PvP-защиты −19 и Armor",
+      "evidence_type": "Подтверждённый исходный бонус и статический числовой контроль",
+      "observed": "Steam задаёт плоские −19. Точный момент операции в оригинальном PvP пока неизвестен.",
+      "installed": "327 HP для D=1000, PC50 и Armor=6338. Кандидат до Armor: 339 HP.",
+      "delta": "12 HP при перестановке. Разница расчётная.",
+      "evidence": [
+        "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:7299",
+        "STEAM-3910747-PVP-DAMAGE-AMPLIFICATION.md"
+      ]
+    }
+  ]
+}

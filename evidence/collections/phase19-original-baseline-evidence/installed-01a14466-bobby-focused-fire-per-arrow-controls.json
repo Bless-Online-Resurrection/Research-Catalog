@@ -1,0 +1,83 @@
+{
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "steam_build": 3910747,
+  "issue": 948,
+  "snipe_stance": 400020,
+  "chain": [
+    402210,
+    402220,
+    402250
+  ],
+  "chain_inputs": [
+    "R",
+    "hold R"
+  ],
+  "bobby_pc50_weapon_damage": [
+    370,
+    769
+  ],
+  "fighting_power": 695,
+  "focus_cost_for_release": 25,
+  "source_description_scope": "Full coefficient per arrow. Final charge only applies Ensnare per landed arrow for 3 s.",
+  "per_stage": [
+    {
+      "cid": 402251,
+      "charge_threshold_s": 0,
+      "source_moments_ms": [
+        80
+      ],
+      "release_01a14466_moments_ms": [
+        80
+      ],
+      "firing_time_ms": 400,
+      "raw_per_arrow": "328.020",
+      "raw_all_arrows": "328.020",
+      "damage_to_paladin_before_crit_and_block_if_no_chain_bonus_per_arrow": 113,
+      "with_50_percent_chain_bonus_raw_per_arrow": "492.0300"
+    },
+    {
+      "cid": 402252,
+      "charge_threshold_s": 1,
+      "source_moments_ms": [
+        50,
+        250,
+        450
+      ],
+      "release_01a14466_moments_ms": [
+        0
+      ],
+      "firing_time_ms": 650,
+      "raw_per_arrow": "465.715",
+      "raw_all_arrows": "1397.145",
+      "damage_to_paladin_before_crit_and_block_if_no_chain_bonus_per_arrow": 161,
+      "with_50_percent_chain_bonus_raw_per_arrow": "698.5725"
+    },
+    {
+      "cid": 402253,
+      "charge_threshold_s": 2,
+      "source_moments_ms": [
+        50,
+        250,
+        450,
+        650,
+        850,
+        1050,
+        1250
+      ],
+      "release_01a14466_moments_ms": [
+        0
+      ],
+      "firing_time_ms": 1450,
+      "raw_per_arrow": "445.375",
+      "raw_all_arrows": "3117.625",
+      "damage_to_paladin_before_crit_and_block_if_no_chain_bonus_per_arrow": 154,
+      "with_50_percent_chain_bonus_raw_per_arrow": "668.0625"
+    }
+  ],
+  "target_paladin_armor": 6338,
+  "scope": "Neutral arithmetic with no critical outcomes, effects or extra modifiers. Hypothetical summed HP assumes each arrow lands.",
+  "sources_sha256": {
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163"
+  }
+}

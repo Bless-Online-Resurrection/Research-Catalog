@@ -1,0 +1,296 @@
+{
+  "scope": "Original Steam Assassin Ari on release-window 2018 footage. Exact Character Info values and two item logs. Candidate item reconstruction uses 3910747 tables.",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=kGOuxNXE8ZA&t=10129s",
+    "title": "[PT/EN] RJ plays Bless Online | Assassin | Day 1",
+    "posted": "2018-10-30",
+    "name": "Ari",
+    "class": "Assassin",
+    "native_clip": [
+      1280,
+      720
+    ],
+    "time_note": "Local packet-slice timestamps are approximate."
+  },
+  "panel_rows": {
+    "column_order": [
+      "source_seconds_approx",
+      "level",
+      "Gear Score",
+      "Maximum Health",
+      "Fighting Power",
+      "Physical Defense",
+      "Magic Defense",
+      "candidate_armor_PDEF_before_factor",
+      "candidate_gear_Vitality",
+      "candidate_gear_Strength",
+      "candidate_gear_Agility_including_weapons",
+      "modeled_effective_Strength",
+      "modeled_effective_Agility"
+    ],
+    "rows": [
+      [
+        10129,
+        15,
+        1855,
+        3625,
+        98,
+        778,
+        17,
+        677,
+        55,
+        0,
+        82,
+        23,
+        124
+      ],
+      [
+        10136,
+        15,
+        1891,
+        3650,
+        95,
+        811,
+        17,
+        706,
+        56,
+        9,
+        74,
+        32,
+        116
+      ],
+      [
+        11104,
+        16,
+        1891,
+        3700,
+        96,
+        811,
+        17,
+        706,
+        56,
+        9,
+        74,
+        33,
+        118
+      ],
+      [
+        11128,
+        16,
+        1912,
+        3700,
+        105,
+        863,
+        0,
+        751,
+        56,
+        9,
+        86,
+        33,
+        130
+      ]
+    ]
+  },
+  "observed_item_events": [
+    {
+      "from_row": 0,
+      "to_row": 1,
+      "name": "Crude Gauntlets of the Traitor",
+      "defense_raw_delta": 29,
+      "agility_delta": -8,
+      "strength_delta": 9,
+      "vitality_delta": 1,
+      "frenzy_delta": 2,
+      "fighting_power": [
+        98,
+        95
+      ]
+    },
+    {
+      "from_row": 2,
+      "to_row": 3,
+      "name": "Cunning Armor of the Traitor",
+      "defense_raw_delta": 45,
+      "magic_defense_raw_delta": -15,
+      "agility_delta": 12,
+      "intelligence_delta": -12,
+      "fighting_power": [
+        96,
+        105
+      ]
+    }
+  ],
+  "level_event_between_item_swaps": {
+    "from": 15,
+    "to": 16,
+    "Gear Score": 1891,
+    "Fighting Power": [
+      95,
+      96
+    ],
+    "Maximum Health": [
+      3650,
+      3700
+    ],
+    "limits": "Unaffected Gear Score 1891 at the level-up. The primary deltas are read from the full chat line at 11099.16s. Absolute stats at that moment depend on the gear reconstruction.",
+    "printed_deltas": {
+      "Strength": 1,
+      "Agility": 2,
+      "Vitality": 2,
+      "Frenzy": 1
+    }
+  },
+  "gear": {
+    "final_equipped_slots": {
+      "head": [
+        21430011,
+        21430021
+      ],
+      "shoulder": [
+        21430012,
+        21430022
+      ],
+      "belt": [
+        21430015,
+        21430025
+      ],
+      "chest": [
+        21430023
+      ],
+      "legs": [
+        21420034
+      ],
+      "gloves": [
+        21530036
+      ],
+      "boots": [
+        21420037
+      ],
+      "each_dagger": [
+        11132002
+      ]
+    },
+    "narrowing_from_GS_and_armor": {
+      "armor_GS_terms": [
+        177,
+        146,
+        130,
+        240,
+        184,
+        160,
+        106
+      ],
+      "armor_PDEF_terms": [
+        129,
+        119,
+        69,
+        158,
+        116,
+        91,
+        69
+      ],
+      "armor_Agility_terms": [
+        8,
+        8,
+        6,
+        12,
+        7,
+        0,
+        3
+      ],
+      "armor_Vitality_terms": [
+        8,
+        5,
+        7,
+        12,
+        11,
+        6,
+        7
+      ],
+      "final_two_daggers_GS": 748,
+      "final_two_daggers_AGI": 42,
+      "GS_sum": "1912 = 1143 + 748 + 21; before chest replacement 1891 = 1143 + 748."
+    },
+    "set": {
+      "candidate_join": "The Cunning set 400025 turns on with the new chest, reaching three pieces. Two among head, shoulder and belt are Cunning under this score match; the remaining twin has the same A/V/PDEF/GS scalars in the Meticulous variant.",
+      "canonical_bonus": {
+        "Gear Score": 21,
+        "Frenzy": 14,
+        "Acceleration": 14
+      },
+      "modifier_boundary": "No set Strength, Agility, Vitality or Fighting Power. Three matched light pieces and more light gear plus Medium gloves leave six Light at most, below the seven-Light FP bonus.",
+      "gear_score_validation": "Both chest alternatives and the new chest have GS240. The primary item join is unchanged across the ambiguous Cunning/Meticulous slot choices."
+    },
+    "before_swaps": {
+      "chest_ids_with_shared_stats": [
+        21330013,
+        21330023
+      ],
+      "chest_armor_magic_int_vit_gs": [
+        113,
+        15,
+        12,
+        12,
+        240
+      ],
+      "gloves_before_Crude_candidate_id": 21420036,
+      "gloves_before_agi_vit_armor_gs": [
+        8,
+        5,
+        62,
+        124
+      ]
+    },
+    "dagger_bound": "With the same icon and two uncommon working daggers, 11132001 gives at most 313 each and 11132002 gives at least 374 each. The exact remaining 748 GS fits a pair of stage-zero 11132002. Source gear tooltips do not individually confirm the daggers and aliased armor pieces.",
+    "accessories": "All depicted accessory slots are empty. The canonical 3910747 no-extra-effect model is used to bind item effects.",
+    "defense_match": "floor(1.15 × armor) reproduces all four PDEF values 778,811,811,863. Before chest replacement, 15 raw magic defense gives floor(1.15×15)=17. The source of 1.15 remains open."
+  },
+  "inferences": {
+    "vitality_at_15_and_16_if_no_node_and_with_canonical_gear": [
+      90,
+      92
+    ],
+    "growth_current_affine_candidate_from_V1_58": [
+      32,
+      34
+    ],
+    "fp_formula_compatible": "floor(0.75×effective Agility + 0.25×effective Strength); all four states fit and show no multiplicative FP applied in this model.",
+    "starting_A1_as_joint_input": "The Ari rows constrain sums with Agility offsets [110,102,104,116] added to A1 and exact modeled effective Strength [23,32,33,33], with corresponding FP [98,95,96,105]. See the joint constraints with other historical characters.",
+    "frenzy_interpretation": "The gauntlet log directly gives +2 Frenzy; the candidate three-piece set gives a further +14. Without the right panel, neither identifies starting Frenzy."
+  },
+  "limits": "Ari right-panel primaries, all selected Ability nodes and exact 2019 runtime formula are unobserved. The reconstructed gear joins every GS, all defenses and both item deltas. Persistent external effects or other historically different sources could alter the inference.",
+  "sources": {
+    "items": {
+      "file": "../phase6-original-equipment-bridge/equipment-source-index.json",
+      "sha256": "384c46b04d1dc40b90637220ce58e1b990875126a25f89870a7007573f40f68e"
+    },
+    "english_items": {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG",
+      "sha256": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b"
+    },
+    "sets": {
+      "file": "../phase17-original-equipment-sets/original-equipment-set-effects.json",
+      "sha256": "8ea8d13f9f2dd7f2b15882a3779b0d45cce6d46d21d1e083e9e4cfc1073ddac5"
+    },
+    "early_vit_growth": {
+      "file": "assassin-bloodreya-oct2018-level1-level5-hp-and-fp.json",
+      "sha256": "eeec4f20c1d80b7b3b7acd9c0783a74fec9bdd3aaa416e9aac599e23c9dad090"
+    },
+    "earlier_ferryn_calibration": {
+      "file": "assassin-ferryn-level21-fighting-power-primary-calibration.json",
+      "sha256": "e93882499fe0aaa8bc0d6056b8d9e4d30df61e3900302d503414b61e43973c02"
+    }
+  },
+  "frames": {
+    "comparison": {
+      "file": "assassin-ari-oct2018-level15-16-compared-panels.png",
+      "sha256": "6201ca3b4734e786285eb7038527a5180a723f6d34e05d389349dc054dd5e56e"
+    },
+    "level_up_log": {
+      "file": "assassin-ari-oct2018-level15-to16-growth-log.png",
+      "sha256": "620d93275b18e87de8f6fa62476ac0eeb5b122dac919aa2dbbb889f7874a5f25",
+      "seconds_approx": 11099.16,
+      "url": "https://www.youtube.com/watch?v=kGOuxNXE8ZA&t=11099s"
+    }
+  }
+}

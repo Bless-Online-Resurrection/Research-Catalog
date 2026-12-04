@@ -1,0 +1,119 @@
+{
+  "issues": [
+    88,
+    975,
+    1013
+  ],
+  "steam_build_target": 3910747,
+  "current_release": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+  "sources": [
+    "steam-3910747-mage-magic-bolt-critical-control.json",
+    "mage-level8-final-steam-gear-reconciliation.json",
+    "steam-3910747-paladin-strike-critical-hud-control.json",
+    "paladin-level18-20-final-steam-growth-and-gear-control.json",
+    "steam-3910747-demo-root-skill-scaling.json"
+  ],
+  "cases": {
+    "mage_level7_magic_bolt": {
+      "cid": 541010,
+      "ordinary_hud": [
+        25,
+        27
+      ],
+      "critical_hud": 49,
+      "weapon_range": [
+        35,
+        53
+      ],
+      "weapon_coefficient": 0.1908,
+      "modeled_max_spread": 3.4344,
+      "witness_multiplier_interval_nearest": [
+        1.676205485512055,
+        2.1460529966703663
+      ],
+      "witness_multiplier_interval_at_most_one_per_reading": [
+        1.63074497866442,
+        2.215762044882476
+      ],
+      "minimum_spread_required_at_1_30_nearest": 11.807692307692308,
+      "additional_spread_required_at_1_30_nearest": 8.373292307692308,
+      "spread_increase_factor_required_at_1_30_nearest": 3.438065544983784,
+      "candidates_inside_nearest_interval": {
+        "1.30": false,
+        "2.00": true,
+        "2.10": true
+      }
+    },
+    "paladin_level20_strike_all": {
+      "cid": 751150,
+      "ordinary_hud": [
+        44,
+        49,
+        47,
+        49,
+        48
+      ],
+      "critical_hud": 93,
+      "weapon_range": [
+        101,
+        136
+      ],
+      "weapon_coefficient": 0.2,
+      "modeled_max_spread": 7.0,
+      "witness_multiplier_interval_nearest": [
+        1.796116504854369,
+        2.253012048192771
+      ],
+      "witness_multiplier_interval_at_most_one_per_reading": [
+        1.7692307692307692,
+        2.292682926829268
+      ],
+      "minimum_spread_required_at_1_30_nearest": 26.653846153846153,
+      "additional_spread_required_at_1_30_nearest": 19.653846153846153,
+      "spread_increase_factor_required_at_1_30_nearest": 3.8076923076923075,
+      "candidates_inside_nearest_interval": {
+        "1.30": false,
+        "2.00": true,
+        "2.10": true
+      }
+    },
+    "paladin_level20_strike_after_finish": {
+      "cid": 751150,
+      "ordinary_hud": [
+        47,
+        48
+      ],
+      "critical_hud": 93,
+      "weapon_range": [
+        101,
+        136
+      ],
+      "weapon_coefficient": 0.2,
+      "modeled_max_spread": 7.0,
+      "witness_multiplier_interval_nearest": [
+        1.6972477064220184,
+        2.308641975308642
+      ],
+      "witness_multiplier_interval_at_most_one_per_reading": [
+        1.6727272727272726,
+        2.35
+      ],
+      "minimum_spread_required_at_1_30_nearest": 23.653846153846153,
+      "additional_spread_required_at_1_30_nearest": 16.653846153846153,
+      "spread_increase_factor_required_at_1_30_nearest": 3.379120879120879,
+      "candidates_inside_nearest_interval": {
+        "1.30": false,
+        "2.00": true,
+        "2.10": true
+      }
+    }
+  },
+  "rules": {
+    "damage_model": "Stable affine normal-damage formula using weapon endpoints and source skill coefficient. The aggregate multiplicative slope after weapon scaling is at most one. No changes in attacker stats, attacker amplification, defender mitigation, chain state, conditional bonuses, or HP capping across compared impacts.",
+    "interval": "If absolute HUD error is e, the unrounded ordinary-equivalent of the critical is between max(ordinary)-e-spread and min(ordinary)+e+spread. Divide the bounded critical amount by the opposite endpoint. Each interval is a necessary range under the model, not a fitted baseline.",
+    "mage_weapon": "Staff 11171001 shown about four minutes later at PC8, same Gear Score 215. Matching GS supports continuity but does not prove the identical staff or unchanged effects during the comparison.",
+    "paladin_weapon": "Item 11112003 reconstructed at GS2393 from the change shown earlier in the same episode. After-FINISH comparisons form a separate, tighter condition on chain-match quality.",
+    "release": "The inspected project release uses the midpoint of the weapon range. The bound allows the whole range as in the optional V3 roll adaptation; it does not measure the released server.",
+    "decision_boundary": "1.30 is a documented donor fallback, not a numerical reproduction of either Steam recording under these assumptions. Both 2.00 and 2.10 fit the necessary intervals. Neither a naked Steam base nor a six-class shared multiplier follows."
+  }
+}

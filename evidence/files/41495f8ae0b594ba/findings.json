@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "target": {
+    "game": "Bless Online",
+    "steam_build": 3910747,
+    "config_version": "4.0.1.1"
+  },
+  "source_binary": {
+    "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-native\\Bless.exe",
+    "sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "image_base": "0x140000000"
+  },
+  "source_package": {
+    "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\CookedContent\\Script\\BLGame.u",
+    "sha256": "2db3e053442c3b50df2c612078a9dda25c2cad23c441208d350d0801b559c6c9"
+  },
+  "method_ru": "Только статическое чтение файлов, UE3-метаданных/байткода и ограниченных диапазонов машинного кода Capstone. Игровые EXE не загружались и не исполнялись.",
+  "findings": [
+    {
+      "id": "ONLINE-SCHEMA-PC-001",
+      "status": "confirmed_online_structure",
+      "claim_ru": "В отражённых PCInfoData и PCCommonConstantValueInfoData нет полей базовых HP, Strength, Stamina, Armor или кривых роста боевых характеристик.",
+      "evidence": [
+        {
+          "artifact": "original-reflected-schemas.json",
+          "owner_exports": [
+            4483,
+            4566
+          ]
+        }
+      ],
+      "detail_ru": "PCInfoData содержит KeyValue расы/класса/пола, размеры collision и скорости/прыжок. PCCommon содержит движение, пределы PC/SP, слоты, стоимости и позиции ролей группы.",
+      "limit_ru": "Ограниченный вывод о двух отражённых структурах. Не доказывает отсутствия native-only полей или формулы во всём клиенте."
+    },
+    {
+      "id": "ONLINE-SCHEMA-PC-002",
+      "status": "confirmed_online_structure",
+      "claim_ru": "PCGrowthValueInfoData содержит Level, ExpToLevel и четыре числа слотов; PCClassConstantValueInfoData содержит классовые константы и MaxSpForItem, без базовых HP/брони.",
+      "evidence": [
+        {
+          "artifact": "original-reflected-schemas.json",
+          "owner_exports": [
+            4520,
+            4527
+          ]
+        },
+        {
+          "artifact": "original-candidates.json",
+          "tables": [
+            "PC_PCGrowthValueInfo.blinfo",
+            "PC_PCClassConstantValueInfo.blinfo"
+          ]
+        }
+      ],
+      "limit_ru": "MaxSpForItem нельзя читать как MaxHP. Общий prefix PCGrowth закрыт отдельно ONLINE-GROWTH-PREFIX-001."
+    },
+    {
+      "id": "ONLINE-POINTS-001",
+      "status": "confirmed_in_assembly",
+      "claim_ru": "RemainSkillPoint(index) возвращает MyTotalSkillPoint минус ChangeUsedSP выбранной тактики; неверный индекс или null-тактика возвращает -1.",
+      "formula": "valid(index) && tactics[index] != null ? manager.MyTotalSkillPoint - tactics[index].ChangeUsedSP : -1",
+      "memory": {
+        "manager_total_skill_point": "0x7c",
+        "manager_tactics_array": "0xb4",
+        "manager_tactics_count": "0xbc",
+        "deck_change_used_sp": "0x64"
+      },
+      "native": {
+        "name_string_rva": "0x4b55608",
+        "registration_rva": "0x5926570",
+        "wrapper_rva": "0x232f7b0",
+        "vtable_rva": "0x490e4a0",
+        "vtable_slot": "0x288",
+        "function_rva": "0x1d1af60",
+        "function_end_exclusive_rva": "0x1d1af8b"
+      },
+      "evidence": [
+        {
+          "artifact": "native-name-bindings.json"
+        },
+        {
+          "artifact": "progression-wrappers.asm"
+        },
+        {
+          "artifact": "progression-class-register.asm"
+        },
+        {
+          "artifact": "progression-class-constructors.asm"
+        },
+        {
+          "artifact": "progression-deck-constructor.asm"
+        },
+        {
+          "artifact": "progression-remain-points.asm"
+        },
+        {
+          "artifact": "original-reflected-schemas.json",
+          "owner_exports": [
+            35637,
+            35735
+          ]
+        }
+      ],
+      "limit_ru": "Это расчёт оставшихся очков в клиентском предпросмотре. Источник MyTotalSkillPoint и серверное начисление за уровень не доказаны. Эти очки не приравнены к gems/ability points."
+    },
+    {
+      "id": "ONLINE-POINTS-002",
+      "status": "confirmed_in_assembly",
+      "claim_ru": "ResetTactics обнуляет изменённый расход очков; CancleTactics восстанавливает его из сохранённого UsedSP.",
+      "formulas": {
+        "reset": "deck.ChangeUsedSP = 0",
+        "cancel": "deck.ChangeUsedSP = deck.UsedSP"
+      },
+      "native": {
+        "tree_vtable_rva": "0x490c8b0",
+        "reset_wrapper_rva": "0x2330640",
+        "reset_slot": "0x2f0",
+        "reset_rva": "0x1d1adc0",
+        "reset_assignment_rva": "0x1d1add9",
+        "cancel_wrapper_rva": "0x2330680",
+        "cancel_slot": "0x2f8",
+        "cancel_rva": "0x1d21680",
+        "cancel_copy_rva": "0x1d21692",
+        "used_sp_offset": "0x60",
+        "change_used_sp_offset": "0x64"
+      },
+      "evidence": [
+        {
+          "artifact": "original-point-field-bindings.json"
+        },
+        {
+          "artifact": "progression-point-init.asm"
+        },
+        {
+          "artifact": "progression-tree-constructor.asm"
+        },
+        {
+          "artifact": "progression-tree-reset-cancel.asm"
+        }
+      ],
+      "limit_ru": "Зафиксированы только первые присваивания функций. Остальной UI/reset flow и фактическая серверная стоимость сброса здесь не объявлены восстановленными."
+    },
+    {
+      "id": "ONLINE-SP-001",
+      "status": "confirmed_in_assembly",
+      "claim_ru": "IsSPExpMaxLevel сравнивает SPLevel с загруженным SPExpMaxLevel на равенство.",
+      "formula": "manager.SPLevel == manager.SPExpMaxLevel",
+      "native": {
+        "wrapper_rva": "0x232fc10",
+        "vtable_slot": "0x2d8",
+        "function_rva": "0x1d141c0",
+        "sp_level_offset": "0x80",
+        "sp_max_level_offset": "0x90"
+      },
+      "evidence": [
+        {
+          "artifact": "progression-wrappers.asm"
+        },
+        {
+          "artifact": "progression-point-implementations.asm"
+        }
+      ],
+      "limit_ru": "Функция проверяет UI-состояние. Она не выдаёт опыт или очки и не определяет серверную политику XP после cap."
+    },
+    {
+      "id": "ONLINE-SP-002",
+      "status": "confirmed_in_assembly",
+      "claim_ru": "SetSPLevelUp занимается клиентским уведомлением и вызывает SetSPLevel; начисления очков внутри разобранной функции нет.",
+      "native": {
+        "wrapper_rva": "0x232fa50",
+        "vtable_slot": "0x2b8",
+        "function_rva": "0x1d25a20",
+        "delegate_set_sp_level_call_rva": "0x1d25b3d",
+        "delegate_set_sp_level_slot": "0x2c0"
+      },
+      "evidence": [
+        {
+          "artifact": "progression-wrappers.asm"
+        },
+        {
+          "artifact": "progression-point-implementations.asm"
+        }
+      ],
+      "limit_ru": "Не доказан источник уровня, естественного SP XP или наград за него."
+    },
+    {
+      "id": "ONLINE-RANK-001",
+      "status": "confirmed_in_assembly",
+      "claim_ru": "StatLevelInfo.FindStatLevelParam ищет строку таблицы и точное совпадение ранга в массиве, затем копирует запись. Это поиск готовых бонусов, не формула базовых характеристик.",
+      "native": {
+        "registration_rva": "0x5932510",
+        "wrapper_rva": "0x242f440",
+        "lookup_rva": "0x2940e00",
+        "table_global_rva": "0x5f04758",
+        "lookup_table_call_rva": "0x2940e31",
+        "rank_compare_rva": "0x2940e80",
+        "rank_record_stride": "0x28"
+      },
+      "evidence": [
+        {
+          "artifact": "native-name-bindings.json"
+        },
+        {
+          "artifact": "progression-wrappers.asm"
+        },
+        {
+          "artifact": "progression-class-register.asm"
+        }
+      ],
+      "limit_ru": "Активность меню/строк, выдача SP и серверная покупка ранга не проверялись исполнением."
+    },
+    {
+      "id": "ONLINE-PARAM-001",
+      "status": "read_in_bytecode",
+      "claim_ru": "BLPawn.MakeParamData упаковывает переданные InType и InValue в ParamData и возвращает пару.",
+      "evidence": [
+        {
+          "artifact": "original-make-param-data.json",
+          "export": 31071
+        }
+      ],
+      "limit_ru": "Наличие MakeParamData не является producer формул: входное значение здесь уже передано вызывающим кодом."
+    },
+    {
+      "id": "ONLINE-GROWTH-PREFIX-001",
+      "status": "confirmed_in_assembly_and_source_data",
+      "claim_ru": "Все 20 байт перед 24-байтным Level/XP/slots-суффиксом PCGrowth разобраны: map-key int32, record-id int32, три нулевых длины FString. Скрытых базовых статов в этом prefix нет.",
+      "layout": [
+        {
+          "row_offset": 0,
+          "kind": "int32",
+          "meaning": "map_key"
+        },
+        {
+          "row_offset": 4,
+          "kind": "int32",
+          "meaning": "record_id; exact semantic field name not inferred"
+        },
+        {
+          "row_offset": 8,
+          "kind": "FString",
+          "meaning": "first string; length0 in all60rows"
+        },
+        {
+          "row_offset": 12,
+          "kind": "FString",
+          "meaning": "second string; length0 in all60rows"
+        },
+        {
+          "row_offset": 16,
+          "kind": "FString",
+          "meaning": "third string; length0 in all60rows"
+        },
+        {
+          "row_offset": 20,
+          "kind": "six int32",
+          "meaning": "Level, ExpToLevel, OpenKeySkillDeckSlot, OpenActiveSkillDeckSlot, OpenPassiveSkillDeckSlot, OpenQTESkillDeckSlot"
+        }
+      ],
+      "native": {
+        "path_builder_function_rva": "0x226e2e0",
+        "path_literals": {
+          "0x48c3aa8": "CookedInfo\\",
+          "0x4a4c370": "PC",
+          "0x42ceae8": "_",
+          "0x4ad8720": "PCGrowthValueInfo",
+          "0x48c3a98": ".blinfo"
+        },
+        "cooked_reader_call_rva": "0x226e634",
+        "cooked_reader_rva": "0x2248f40",
+        "map_key_read_rva": "0x224909b",
+        "record_read_call_rva": "0x22490a5",
+        "record_reader_rva": "0x2a5b090",
+        "record_id_read_rva": "0x2a5b0ac",
+        "fstring_read_calls_rva": [
+          "0x2a5b0b8",
+          "0x2a5b0c4",
+          "0x2a5b0d0"
+        ],
+        "fstring_serializer_rva": "0x56aa70",
+        "suffix_read_first_rva": "0x2a5b0e2",
+        "suffix_read_last_rva": "0x2a5b146"
+      },
+      "source_data": {
+        "table": "PC_PCGrowthValueInfo.blinfo",
+        "sha256": "d42061e20b7f39239a12935ed25425da2eaf5c86f7f701f2252a5601d19e892b",
+        "row_count": 60,
+        "row_bytes": 44,
+        "file_bytes": 2644,
+        "file_header_bytes": 4,
+        "unconsumed_bytes": 0,
+        "all_map_key_record_id_level_equal": true,
+        "all_prefix_strings_empty": true
+      },
+      "evidence": [
+        {
+          "artifact": "original-growth-loader-refs.json"
+        },
+        {
+          "artifact": "original-growth-loader-context.asm"
+        },
+        {
+          "artifact": "original-growth-cooked-reader.asm"
+        },
+        {
+          "artifact": "original-growth-record-reader.asm"
+        },
+        {
+          "artifact": "original-growth-string-serializer.asm"
+        },
+        {
+          "artifact": "original-growth-prefix-decoded.json"
+        }
+      ],
+      "limit_ru": "Закрывает именно PC_PCGrowthValueInfo.blinfo данного build. Не доказывает отсутствие базовых характеристик в других таблицах/сервере. Точные семантические имена трёх пустых строк не установлены."
+    }
+  ],
+  "candidate_closure": [
+    {
+      "candidate": "PCInfoData4483/PCCommonConstantValueInfoData4566",
+      "result": "reflected schemas recovered",
+      "remaining": "base combat stat producer absent from these reflected fields; native-only fields elsewhere not excluded",
+      "next": "use donor base-parameter sources only as a separately labelled proposal"
+    },
+    {
+      "candidate": "PCClassConstantValueInfoData4520/PCGrowthValueInfoData4527",
+      "result": "reflected layouts recovered; PCGrowth cooked loader and entire44-byte rows accounted for, including previously unknown20-byte prefix",
+      "remaining": "no base HP/Armor/block conversion or race-level stat curve in these fields; other tables/native-only data not excluded",
+      "next": "retain original XP and slot curves; no hidden combat stats in the growth prefix; do not fabricate combat stats from MaxSpForItem"
+    },
+    {
+      "candidate": "BLSkillTacticsDeckManager.RemainSkillPoint/SetSPLevelUp",
+      "result": "remaining-points arithmetic and UI-SP functions recovered",
+      "remaining": "producer of MyTotalSkillPoint and current-build applicability of legacy points not proven",
+      "next": "classInfo add_skillpoint remains source-data evidence, separate from gems and current server grant"
+    },
+    {
+      "candidate": "StatLevelInfo.FindStatLevelParam",
+      "result": "exact table lookup and rank matching recovered",
+      "remaining": "server award/purchase rules and active menu not proven",
+      "next": "use exact table bonuses with source labels, not as base-level growth"
+    },
+    {
+      "candidate": "BLPawn.MakeParamData",
+      "result": "type/value packing function, not numerical producer",
+      "remaining": "base stat calculation unresolved",
+      "next": "stop treating similarly named parameter consumers as formula evidence"
+    },
+    {
+      "candidate": "Original primary conversions, armor/critical/block formulas",
+      "result": "not recovered by this bounded original-client pass",
+      "remaining": "exact original server arithmetic, coefficients, PvE/PvP branches, and rounding unknown",
+      "next": "donor adaptation must preserve donor provenance and dependencies"
+    }
+  ],
+  "scope_limits_ru": [
+    "459 export-кандидатов — индекс для адресного поиска, не 459 полностью разобранных функций.",
+    "19 cooked-заголовков — метаданные, не полный декодер всех записей.",
+    "pdata-region complete_range относится только к сохранённому диапазону; исходные функции могут иметь другие участки. Соседние инструкции после RET не относятся к выводу.",
+    "Скан записи по offset0x7c не отождествляет разные объекты: найденные записи других классов не приняты за источник MyTotalSkillPoint.",
+    "В UE3-скриптах не найдено прямых ссылок на MyTotalSkillPoint/UsedSP/ChangeUsedSP; это ограниченный результат поиска полных int32-ссылок в сохранённых телах UFunction.",
+    "Имеющаяся исходная экспонента/уровневая таблица не доказывает актуальное серверное начисление очков.",
+    "Тесты, игровые запуски, БД, изменения сервера и Steam-установки не выполнялись."
+  ],
+  "artifact_manifest": [
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\native-name-bindings.json",
+      "sha256": "6f2360fa15f3be1cba49ab3da46fee7d775dc41f0477105426ec8d4a86b35192",
+      "bytes": 4558
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-candidates.json",
+      "sha256": "059fb00483eed2125c1e78f3eef3783770cf78fb72f506b86a6a94575bd60c94",
+      "bytes": 140022
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-cooked-reader.asm",
+      "sha256": "8fb206287fcd253a491e0aba650889769aa1efdbc0b483d60a4dc6d5e8875f9b",
+      "bytes": 20269
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-cooked-reader.json",
+      "sha256": "5b167b42e55d9ebf14f7473a745a8f029d8b481e164039d56d0878b80c518f9b",
+      "bytes": 1030
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-loader-context.asm",
+      "sha256": "0dc61549695bfff01650b2d989d116b915d546a11254db301ab7740381219e71",
+      "bytes": 34146
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-loader-context.json",
+      "sha256": "f8fa740ee497ca7db4f786f06796973031abf1ceb6e74dc5bc406f7c3e30c31d",
+      "bytes": 810
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-loader-refs.json",
+      "sha256": "adfdaf732c9ff69ef01830af276a79a7d892732d4924ab7b2f71936ae7687d12",
+      "bytes": 1421
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-prefix-decoded.json",
+      "sha256": "238faadbdce48dfe60aae5a27cdd15fce346dcacd1481bb68c21513ea418559d",
+      "bytes": 31299
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-record-reader.asm",
+      "sha256": "903d146bce3f957610f43292c3348466b6589b3fc2e934691febdfaa3b011f89",
+      "bytes": 2832
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-record-reader.json",
+      "sha256": "7e9217c018e470720c378fd17b567033b0b790da6251ccf4e3911e27e06e88c2",
+      "bytes": 453
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-string-serializer.asm",
+      "sha256": "3184e050fe8559abb91d5260d4fd12045d143605d8d16398a653a7ae71c23cfc",
+      "bytes": 13244
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-growth-string-serializer.json",
+      "sha256": "d3ee7749efbf3823f2e864c6e152bf4e1cc1f9626fdc982aade81061c1cd7b89",
+      "bytes": 727
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-make-param-data.json",
+      "sha256": "cdf8554085b7632da4070085ab8fd12d1811249d75918fa7780b95bd0fbe7bc7",
+      "bytes": 812
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-manager-pointer-candidates.json",
+      "sha256": "1bfc6392c1367b17cb249cb7837bc51f47bea8358c2bbc1c9a1a017e36037119",
+      "bytes": 6098
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-point-field-bindings.json",
+      "sha256": "7967efed357452430872bc7cf22fc37eac73cf0d22efa249ae629313ed135a19",
+      "bytes": 2501
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-point-script-refs.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-point-write-candidates.json",
+      "sha256": "6d063e917ac404b31a3fe471ac79a0363549c149d59a6ecce98a6353d18f96aa",
+      "bytes": 6230
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-progression-class-refs.json",
+      "sha256": "2d83983b073b62402601ded30763d68a11aa8433c9abd5e9874b5192d10db6b4",
+      "bytes": 1876
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-reflected-schemas.json",
+      "sha256": "801b587b3dc24769d43965c73a9a21913683e914a8ce1d3d1cd605181914f05f",
+      "bytes": 18035
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\original-total-point-setter-callers.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-class-constructors.asm",
+      "sha256": "6206599ddad5177251931f6dfd169795229d3970b3d2e2df9fb72450190aad6b",
+      "bytes": 1753
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-class-constructors.json",
+      "sha256": "845bf863e566032b552ca023b299606b75b3d37c43f608e91ebc71b3c1bf7385",
+      "bytes": 737
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-class-register.asm",
+      "sha256": "2c342d162bd1fbbb23d3f1058a8a4703d13510ada7ca29976283e774ac6a178f",
+      "bytes": 10796
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-class-register.json",
+      "sha256": "d0fc9085d664badbb88c872f2519dfc7404fe6bb98f07c22d6032e2c5219b44f",
+      "bytes": 1021
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-deck-constructor.asm",
+      "sha256": "d8b9a2d6c7cf3120a92cd27108b3c237a992cd5a98e7c2383bf624881875d3d7",
+      "bytes": 1549
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-deck-constructor.json",
+      "sha256": "d16247b477540ea2fe6e95a8c7777db4aa25b88e755f411fabf9485adc1ff66c",
+      "bytes": 453
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-manager-data-updates.asm",
+      "sha256": "81b0a3c558944e2d58ce6108eef1a996d84a8f9751205e56140f69b11d80711b",
+      "bytes": 28384
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-manager-data-updates.json",
+      "sha256": "fbb45a0527eddce7989e38a4729d89cd86103d61f016d9159976d8658286bd77",
+      "bytes": 1305
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-point-implementations.asm",
+      "sha256": "3e6449cd5f7870c7df6951c95e24944048eb081725826d4bf3d5b34f8dc71903",
+      "bytes": 7254
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-point-implementations.json",
+      "sha256": "79ae9f59dabf2a66260b83399d10c9236f50a9007a03fd2f9de994c715cc7a6b",
+      "bytes": 1103
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-point-init-body.asm",
+      "sha256": "3e0a5c695d2d07663ad40fadd13cc2cf7da83d4430a33b3e517fedce6e518494",
+      "bytes": 20474
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-point-init-body.json",
+      "sha256": "97a716d2502c9b5caac681685f695c73876c35e4191fbeb855aa3fb8afc941b4",
+      "bytes": 462
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-point-init.asm",
+      "sha256": "6de0c7f27c98fbcf828f7bc3a5fb556abae50696e689270e18bbb6ef2bd86e2a",
+      "bytes": 6661
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-point-init.json",
+      "sha256": "15086094bfab39de220ec39cf29ba1488ce7424275469b62b0d0404dc4ad3f4a",
+      "bytes": 1305
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-point-write-owners.asm",
+      "sha256": "a941de634cad8e72d46faba685fb8a909679c9c2ee3a0745c608fbd01b388f97",
+      "bytes": 24966
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-point-write-owners.json",
+      "sha256": "9908b6b2c32a2c8b902ff0b1b6e769c7e00367e879c5796083cf1d54665dcf8f",
+      "bytes": 737
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-remain-points.asm",
+      "sha256": "6b619dc541ebcc365562ffa274eb9fdf35e52cc770a59ef55b3d41fb1b48f671",
+      "bytes": 4424
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-remain-points.json",
+      "sha256": "ce6a9ea59ea557c054d4857fc251d80ff01a3a065a0f9de55c071c1ccd21343b",
+      "bytes": 462
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-total-point-sources.asm",
+      "sha256": "e9e9972f51aa6b1321cf974a01d28021ba693cc3c32300539452d498d71f4561",
+      "bytes": 10260
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-total-point-sources.json",
+      "sha256": "1d84cf0e34885302bc945ea576e1db5c6df9ea57af6a02bce9931899e89024f5",
+      "bytes": 737
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-tree-constructor.asm",
+      "sha256": "dd28c8c1a918c85dce32c6cb81a4e36d8ffb8073f5bf60f1ca5b6e7c74d2d04d",
+      "bytes": 782
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-tree-constructor.json",
+      "sha256": "6a8da344c45db99764400e456f069d9555dd53063191135b840607c04b1c294e",
+      "bytes": 453
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-tree-reset-cancel.asm",
+      "sha256": "9dab234dfb384c1d96ee91259a0812b9c7e3cdd4f5ab9967e31dc86341983000",
+      "bytes": 1344
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-tree-reset-cancel.json",
+      "sha256": "fd3c06495f22201a6f7e92fb2e069aa4b31aa0cc0c2bc191b52de2a4bc2ac60a",
+      "bytes": 737
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-wrappers.asm",
+      "sha256": "867ba5117a95667ad080fe96159e798994a162aafc70045471978a1cf83d709f",
+      "bytes": 15510
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\online-native\\progression-wrappers.json",
+      "sha256": "b020e9be1ad0606fb13e06c7652bdced2cb373b551d8999c46320236f045c353",
+      "bytes": 1873
+    }
+  ]
+}

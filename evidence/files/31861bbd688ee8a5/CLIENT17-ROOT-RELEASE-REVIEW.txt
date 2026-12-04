@@ -1,0 +1,31 @@
+01.12.2026 — статическое ревью подготовленного выпуска клиента17.
+
+Точные исходники: df1bd45f/f843 (private), ed8e0ae7/2b3e93f2 (public).
+Независимые заключения о source/data: BLINK-DF1-CLIENT-161B-4C9E-STATIC-REVIEW.json
+и PUBLIC-BLINK-ED8E0AE7-STATIC-REVIEW.json в
+J:/Relocated/Artifacts/Bless-Movement-Coordinates-20261201/blink-client-distance/.
+Читаю именно предъявленные бинарные SHA161b6f8c... и4c9e72ee..., не старый клиент.
+
+Прочитаны prepare/install17 и их точные отличия от действующего выпуска16,
+prepared-client17.json, FROZEN-INPUTS.json, execution-order, кандидатные входы.
+Изменения адаптеров ограничены16→17, двумя точными binary paths, hash-inputs,
+источником согласованного Blink10m/.5s и новым tag/version. Atomic writer,
+path/reparse guards, no_clients, mutable config/cache detachment, rollback двух
+canonical payloads и обоих указателей, remote publication digest guards сохранены.
+Код установки не запускает и не перезапускает сервер/игру. Штатная подготовка
+проверила подписи прежним helper и сохранила74145 остальных signed records.
+Исходный16 и canonical payloads до установки сохранены, staging содержит новые
+два файла отдельно, City-конфигурации унаследованы. Факт подготовки не объявляется
+установкой; исполнение допускается только отдельным exact execution-order после
+штатного merge и публикации. Frozen installer SHA:
+c75a9f2108386e934adf0ae1a88002a83929e9e3ea4bdf548f5ec80380e0d2ed.
+Prepare SHA9c084a9419059cc5c77bfff62f7ff01dbdc0d34c07488d0453a6fd9ba318cd74.
+Prepared SHAbce975a5f99e81dea27ce031fd8ae52be5331ee204cb67164256adfe6ba9a10b.
+Manifest6b5053d63cbbc91de7954442818fccf6171abfbaae146e51ee6f736aa0db64dd.
+Client-info8471c2cb1899a3ecd260922bf387f1628aa3f0883133b94d509747b3d28704bd.
+
+В пределах прочитанного выпуска блокирующих замечаний не найдено. Это bounded
+static release review, не тест/прогон клиента/проверка игры, не доказательство
+исчезновения отката или визуального стана чучела. Последний симптом отдельно
+не закрывается только этим исправлением. Парный сервер необходим до публичного
+включения клиента17: старый сервер ещё отправляет selected-target point.

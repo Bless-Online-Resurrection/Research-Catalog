@@ -1,0 +1,105 @@
+{
+  "issues": [
+    1013,
+    975
+  ],
+  "target_build": 3910747,
+  "source": {
+    "public_url": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=698s",
+    "uploader": "Menthol",
+    "publish_date": "2019-04-03",
+    "build_scope": "Original Steam PvP before final 3910747; exact build and region not visible.",
+    "source_record": "steam-castra-syao-critical-hp-witness.json",
+    "fps": 30
+  },
+  "defender": {
+    "name": "sMuggle",
+    "class_name": "Assassin",
+    "maxhp": 27850,
+    "exact_level": null,
+    "armor": null,
+    "spellarmor": null,
+    "gear": null
+  },
+  "observations": [
+    {
+      "direction": "received",
+      "first_popup_frame": 20949,
+      "hp_before_frame": 20948,
+      "hp_after_frame": 20949,
+      "hp_before": 27850,
+      "hp_after": 25392,
+      "maxhp": 27850,
+      "popup": -2458,
+      "draw": "plain red; no visible named defense outcome",
+      "skill_cid": null,
+      "attacker": null,
+      "pop_to_hp_screen_frames": 0
+    },
+    {
+      "direction": "received",
+      "first_popup_frame": 20952,
+      "hp_before_frame": 20954,
+      "hp_after_frame": 20955,
+      "hp_before": 25392,
+      "hp_after": 22994,
+      "maxhp": 27850,
+      "popup": -2398,
+      "draw": "plain red; no visible named defense outcome",
+      "skill_cid": null,
+      "attacker": null,
+      "pop_to_hp_screen_frames": 3
+    },
+    {
+      "direction": "received",
+      "first_popup_frame": 21008,
+      "hp_before_frame": 21007,
+      "hp_after_frame": 21008,
+      "hp_before": 22994,
+      "hp_after": 18085,
+      "maxhp": 27850,
+      "popup": -4909,
+      "draw": "plain red; no visible named defense outcome",
+      "skill_cid": null,
+      "attacker": null,
+      "pop_to_hp_screen_frames": 0
+    },
+    {
+      "direction": "dealt",
+      "first_popup_frame": 12865,
+      "hp_before_frame": 12867,
+      "hp_after_frame": 12868,
+      "hp_before": 44012,
+      "hp_after": 43956,
+      "maxhp": 44475,
+      "popup": 56,
+      "draw": "plain white; direct versus periodic unproven",
+      "skill_cid": null,
+      "defender": "Syao",
+      "pop_to_hp_screen_frames": 3,
+      "displayed_battlefield_level": 50,
+      "underlying_player_level": null
+    }
+  ],
+  "limits": [
+    "Incoming projectiles and multiple players are visible. No exact skill or damage channel proven.",
+    "Timing is a screen recording observation, not network event order.",
+    "The 56 match is a separate outgoing witness of timing; it is not evidence that the next chain finisher shares its source."
+  ],
+  "screens": {
+    "castra-smuggle-698-incoming-pair.png": "castra-698-dense.png",
+    "castra-smuggle-700-incoming-4909.png": "castra-700-dense.png",
+    "castra-syao-428-outgoing-56.png": "castra-428-dense.png"
+  },
+  "picture_sha256": {
+    "castra-smuggle-698-incoming-pair.png": "2a787032714b2074d6a6ce6eda73709f9a70ea0d6300840c2fb9829c269d9de8",
+    "castra-smuggle-700-incoming-4909.png": "14e2a5fc6915197166632b863aaa3ce995b6f58293d94545bdea06d1d5a213c0",
+    "castra-syao-428-outgoing-56.png": "46c8d38a98ee4deaf53c808cb60febaddf52dabac210fb9413554d0362f566d6"
+  },
+  "battlefield_level_context": {
+    "scope": "Display during Castra. The nominal PvP level was normalized to 50 by the announced Steam rule. Persistent PC level and actual getter used in the original Armor formula are unproven.",
+    "battlefield": "Castra Grandis",
+    "original_patch": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1541664109",
+    "clarification": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2423394806001475320"
+  }
+}

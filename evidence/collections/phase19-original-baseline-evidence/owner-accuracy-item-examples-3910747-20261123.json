@@ -1,0 +1,208 @@
+{
+  "target": "Steam3910747 source examples, base RuneInfo and item rune_level=1 only",
+  "sources": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\ItemInfo.ENG": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b"
+  },
+  "examples": [
+    {
+      "item_cid": 9950180,
+      "item_name_en": "Weathered Wolf Spirit",
+      "grade": "uncommon",
+      "item_code": "Rune_attack_wolf_uncommon_1",
+      "rune_definition_cid": 1601,
+      "rune_display_name_en": "Weathered Wolf Spirit",
+      "rune_level": 1,
+      "hit_rating": 35,
+      "fighting_power": 18,
+      "ability_power": 0,
+      "required_socket": "wolf_socket_01",
+      "recommended_classes": "guardian berserker assassin ranger",
+      "minimum_pc_level": 1
+    },
+    {
+      "item_cid": 9950192,
+      "item_name_en": "Vivid Wolf Spirit",
+      "grade": "rare",
+      "item_code": "Rune_attack_wolf_rare_1",
+      "rune_definition_cid": 1701,
+      "rune_display_name_en": "Vivid Wolf Spirit",
+      "rune_level": 1,
+      "hit_rating": 62,
+      "fighting_power": 32,
+      "ability_power": 0,
+      "required_socket": "wolf_socket_01",
+      "recommended_classes": "guardian berserker assassin ranger",
+      "minimum_pc_level": 0
+    },
+    {
+      "item_cid": 9950204,
+      "item_name_en": "Mystical Wolf Spirit",
+      "grade": "epic",
+      "item_code": "Rune_attack_wolf_epic_1",
+      "rune_definition_cid": 1801,
+      "rune_display_name_en": "Mysterious Wolf Spirit",
+      "rune_level": 1,
+      "hit_rating": 91,
+      "fighting_power": 46,
+      "ability_power": 0,
+      "required_socket": "wolf_socket_01",
+      "recommended_classes": "guardian berserker assassin ranger",
+      "minimum_pc_level": 0
+    },
+    {
+      "item_cid": 9950288,
+      "item_name_en": "Weathered Owl Spirit",
+      "grade": "uncommon",
+      "item_code": "Rune_attack_owl_uncommon_1",
+      "rune_definition_cid": 2501,
+      "rune_display_name_en": "Weathered Owl Spirit",
+      "rune_level": 1,
+      "hit_rating": 35,
+      "fighting_power": 0,
+      "ability_power": 18,
+      "required_socket": "owl_socket_01",
+      "recommended_classes": "mage mystic paladin",
+      "minimum_pc_level": 1
+    },
+    {
+      "item_cid": 9950300,
+      "item_name_en": "Vivid Owl Spirit",
+      "grade": "rare",
+      "item_code": "Rune_attack_owl_rare_1",
+      "rune_definition_cid": 2601,
+      "rune_display_name_en": "Vivid Owl Spirit",
+      "rune_level": 1,
+      "hit_rating": 62,
+      "fighting_power": 0,
+      "ability_power": 32,
+      "required_socket": "owl_socket_01",
+      "recommended_classes": "mage mystic paladin",
+      "minimum_pc_level": 0
+    },
+    {
+      "item_cid": 9950312,
+      "item_name_en": "Mystical Owl Spirit",
+      "grade": "epic",
+      "item_code": "Rune_attack_owl_epic_1",
+      "rune_definition_cid": 2701,
+      "rune_display_name_en": "Mysterious Owl Spirit",
+      "rune_level": 1,
+      "hit_rating": 91,
+      "fighting_power": 0,
+      "ability_power": 46,
+      "required_socket": "owl_socket_01",
+      "recommended_classes": "mage mystic paladin",
+      "minimum_pc_level": 0
+    }
+  ],
+  "physical_power_tradeoff": [
+    {
+      "item_cid": 9950060,
+      "item_name_en": "Mystical Bear Spirit",
+      "grade": "epic",
+      "item_code": "Rune_attack_bear_epic_1",
+      "rune_definition_cid": 601,
+      "rune_display_name_en": "Mysterious Bear Spirit",
+      "rune_level": 1,
+      "hit_rating": 0,
+      "fighting_power": 93,
+      "ability_power": 0,
+      "required_socket": "bear_socket_01",
+      "recommended_classes": "guardian berserker assassin ranger",
+      "minimum_pc_level": 0
+    }
+  ],
+  "rating_is_not_percentage": true,
+  "implementation_or_current_inventory_not_checked": true,
+  "illustrative_unapproved_conversion": {
+    "base_percent": 90,
+    "cap_percent": 99,
+    "rating_for_cap_example_only": 100,
+    "one_uncommon_35_percent": 93.15,
+    "one_rare_62_percent": 95.58,
+    "one_epic_91_percent": 98.19,
+    "two_rare_rating": 124,
+    "two_epic_rating": 182,
+    "not_selected_as_balance_rule": true
+  },
+  "native_curve_scan": "No hit_rating fields found in StatsUpgradeOpt of base item stat curves; this does not exclude set effects or special item options.",
+  "limits": [
+    "Equipping a rune requires a compatible socket. More-than-one-rune examples require enough compatible equipment sockets.",
+    "No amplified rune levels or hypothetical random rolls are included.",
+    "Recommended class is not treated as a hard wearable restriction."
+  ],
+  "rating_and_dodge_comparison": {
+    "status": "provisionally_retained_for_future_gameplay_evaluation_after_implementation",
+    "conversion": "accuracy_percent=min(99,90+0.09*HitRating)",
+    "land_formula": "accuracy_percent*(1-DodgeChance/100)",
+    "rating_for_cap": 100,
+    "rating_for_cap_not_approved": false,
+    "dodge_values_are_hypothetical": true,
+    "rating_sources_are_real_steam_item_values": true,
+    "rows": [
+      {
+        "source": "Без бонусов точности",
+        "hit_rating": 0,
+        "accuracy_percent": 90.0,
+        "land_percent_dodge_0": 90.0,
+        "land_percent_dodge_10": 81.0,
+        "land_percent_dodge_20": 72.0
+      },
+      {
+        "source": "Одна необычная руна Волка/Совы",
+        "hit_rating": 35,
+        "accuracy_percent": 93.15,
+        "land_percent_dodge_0": 93.15,
+        "land_percent_dodge_10": 83.835,
+        "land_percent_dodge_20": 74.52
+      },
+      {
+        "source": "Одна редкая руна Волка/Совы",
+        "hit_rating": 62,
+        "accuracy_percent": 95.58,
+        "land_percent_dodge_0": 95.58,
+        "land_percent_dodge_10": 86.022,
+        "land_percent_dodge_20": 76.464
+      },
+      {
+        "source": "Одна эпическая руна Волка/Совы",
+        "hit_rating": 91,
+        "accuracy_percent": 98.19,
+        "land_percent_dodge_0": 98.19,
+        "land_percent_dodge_10": 88.371,
+        "land_percent_dodge_20": 78.552
+      },
+      {
+        "source": "Две редкие руны при двух подходящих гнёздах",
+        "hit_rating": 124,
+        "accuracy_percent": 99.0,
+        "land_percent_dodge_0": 99.0,
+        "land_percent_dodge_10": 89.1,
+        "land_percent_dodge_20": 79.2
+      },
+      {
+        "source": "Две эпические руны при двух подходящих гнёздах",
+        "hit_rating": 182,
+        "accuracy_percent": 99.0,
+        "land_percent_dodge_0": 99.0,
+        "land_percent_dodge_10": 89.1,
+        "land_percent_dodge_20": 79.2
+      }
+    ],
+    "provisional_only": true,
+    "reference_pc_level": 50
+  },
+  "owner_trial_decision": {
+    "date": "2026-11-23",
+    "source": "codex://threads/01a1f057-a1b7-7822-943d-ade350b5ca44",
+    "quote": "Ладно, вроде более менее думаю надо тестировать",
+    "decision_scope": "Presented separate-roll table and PC50 scaling retained provisionally for future evaluation; not final balance",
+    "base_accuracy_percent": 90,
+    "maximum_accuracy_percent": 99,
+    "trial_rating_for_cap_pc50": 100,
+    "dodge_cancellation_by_overcap_rating": false,
+    "implementation_observed": false,
+    "gameplay_run_performed": false
+  }
+}

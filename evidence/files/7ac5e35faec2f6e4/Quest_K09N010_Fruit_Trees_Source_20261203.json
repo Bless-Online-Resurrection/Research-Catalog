@@ -1,0 +1,665 @@
+{
+  "quest_id": 24035,
+  "quest_code": "K09N010",
+  "client_quest_evidence": "QuestInfo additional_mapinfo TargetPROP K09_SmallTree01 и K09_SmallTree02; цель getitem K09_Fruit count=6.",
+  "client_props": {
+    "K09_SmallTree01": {
+      "attributes": {
+        "prop_id": "24005",
+        "name": "K09_SmallTree01",
+        "name_k": "$*propInfo-K09_SmallTree01-name_k",
+        "title": "$*propInfo-K09_SmallTree01-title",
+        "title_k": "$*propInfo-K09_SmallTree01-title_k",
+        "prop_category": "interact",
+        "duration": "0",
+        "description_k": "$*propInfo-K09_SmallTree01-description_k",
+        "interact_description": "$*propInfo-K09_SmallTree01-interact_description",
+        "can_target": "true",
+        "interact_type": "gather",
+        "interact_by_type": "action",
+        "interact_casting_time": "2",
+        "gather_data": "nil",
+        "need_acting_point": "0",
+        "collision_cylinder_radius": "8",
+        "collision_cylinder_height": "5",
+        "icon_index": "360002",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "raw_xml": "<ns0:propInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:prop_id=\"24005\" ns0:name=\"K09_SmallTree01\" ns0:name_k=\"$*propInfo-K09_SmallTree01-name_k\" ns0:title=\"$*propInfo-K09_SmallTree01-title\" ns0:title_k=\"$*propInfo-K09_SmallTree01-title_k\" ns0:prop_category=\"interact\" ns0:duration=\"0\" ns0:description_k=\"$*propInfo-K09_SmallTree01-description_k\" ns0:interact_description=\"$*propInfo-K09_SmallTree01-interact_description\" ns0:can_target=\"true\" ns0:interact_type=\"gather\" ns0:interact_by_type=\"action\" ns0:interact_casting_time=\"2\" ns0:gather_data=\"nil\" ns0:need_acting_point=\"0\" ns0:collision_cylinder_radius=\"8\" ns0:collision_cylinder_height=\"5\" ns0:icon_index=\"360002\" ns0:apply_build=\"true\" ns0:apply_build_RB=\"true\" ns0:apply_build_RUS=\"true\" ns0:apply_build_CHN=\"true\" ns0:apply_build_JPN=\"true\" ns0:apply_build_ENG=\"true\" ns0:apply_build_STEAM=\"true\">\n    <ns0:interactCondition>\n      <ns0:quest ns0:quest_condition_type=\"havingNotCompleted\" ns0:quest_cid=\"K09N010\" ns0:objective_index=\"-1\" />\n    </ns0:interactCondition>\n    <ns0:interact_effect>\n      <ns0:loot />\n    </ns0:interact_effect>\n  </ns0:propInfo>\n  "
+    },
+    "K09_SmallTree02": {
+      "attributes": {
+        "prop_id": "24006",
+        "name": "K09_SmallTree02",
+        "name_k": "$*propInfo-K09_SmallTree02-name_k",
+        "title": "$*propInfo-K09_SmallTree02-title",
+        "title_k": "$*propInfo-K09_SmallTree02-title_k",
+        "prop_category": "interact",
+        "duration": "0",
+        "description_k": "$*propInfo-K09_SmallTree02-description_k",
+        "interact_description": "$*propInfo-K09_SmallTree02-interact_description",
+        "can_target": "true",
+        "interact_type": "gather",
+        "interact_by_type": "action",
+        "interact_casting_time": "2",
+        "gather_data": "nil",
+        "need_acting_point": "0",
+        "collision_cylinder_radius": "8",
+        "collision_cylinder_height": "5",
+        "icon_index": "360002",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "raw_xml": "<ns0:propInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:prop_id=\"24006\" ns0:name=\"K09_SmallTree02\" ns0:name_k=\"$*propInfo-K09_SmallTree02-name_k\" ns0:title=\"$*propInfo-K09_SmallTree02-title\" ns0:title_k=\"$*propInfo-K09_SmallTree02-title_k\" ns0:prop_category=\"interact\" ns0:duration=\"0\" ns0:description_k=\"$*propInfo-K09_SmallTree02-description_k\" ns0:interact_description=\"$*propInfo-K09_SmallTree02-interact_description\" ns0:can_target=\"true\" ns0:interact_type=\"gather\" ns0:interact_by_type=\"action\" ns0:interact_casting_time=\"2\" ns0:gather_data=\"nil\" ns0:need_acting_point=\"0\" ns0:collision_cylinder_radius=\"8\" ns0:collision_cylinder_height=\"5\" ns0:icon_index=\"360002\" ns0:apply_build=\"true\" ns0:apply_build_RB=\"true\" ns0:apply_build_RUS=\"true\" ns0:apply_build_CHN=\"true\" ns0:apply_build_JPN=\"true\" ns0:apply_build_ENG=\"true\" ns0:apply_build_STEAM=\"true\">\n    <ns0:interactCondition>\n      <ns0:quest ns0:quest_condition_type=\"havingNotCompleted\" ns0:quest_cid=\"K09N010\" ns0:objective_index=\"-1\" />\n    </ns0:interactCondition>\n    <ns0:interact_effect>\n      <ns0:loot />\n    </ns0:interact_effect>\n  </ns0:propInfo>\n  "
+    }
+  },
+  "placements": [
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_01"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_02"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_03"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_04"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_05"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_06"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_07"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_08"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_09"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_10"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_11"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_12"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_13"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_01_14"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree01",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_02_01"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree02",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_02_02"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree02",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_02_03"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree02",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_02_04"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree02",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_02_05"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree02",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12080005",
+        "name": "K09_OsLake",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_OsLake_prop_02_06"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_SmallTree02",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    }
+  ],
+  "limits": "QuestInfo указывает объекты в навигации, а PropInfo содержит условие havingNotCompleted K09N010 и эффект loot; состав loot и шанс не указаны. Позиции random — не координаты. respawn_time нельзя подменять проверенным серверным поведением. Сопоставление видео и клиента остаётся кандидатным.",
+  "sources": [
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml",
+      "sha256": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PropInfo.xml",
+      "sha256": "cdf67c9730ed6fbeabf0aa83f305a6b4444d10ecc1480ceab7aca1b563581d35"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+      "sha256": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2"
+    }
+  ],
+  "video": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Lake_Tracker_Counters_305_20261203.json"
+}

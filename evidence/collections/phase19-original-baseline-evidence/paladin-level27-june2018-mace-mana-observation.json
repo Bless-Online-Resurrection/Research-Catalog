@@ -1,0 +1,105 @@
+{
+  "original_capture": {
+    "url": "https://gaisciochmagazine.com/articles/a_blessed_adventure__new_players_guide.html",
+    "title": "A BLESSed Adventure - New Players Guide",
+    "author": "Briseadh",
+    "playtime": "June 2018 (stated by author)",
+    "region_and_period": "North American Steam Early Access. Exact patch and individual screenshot times not published."
+  },
+  "character": {
+    "name": "Briseadh",
+    "class": "Paladin",
+    "level": 27
+  },
+  "absolute_displayed_totals": {
+    "worn": {
+      "gear_score": 3126,
+      "HP": 9075,
+      "MaxMP": 924,
+      "FightingPower": 175,
+      "AbilityPower": 207,
+      "PhysicalDefense": 1461,
+      "MagicDefense": 20
+    },
+    "repair_overlay": {
+      "gear_score": 3126,
+      "HP": 9075,
+      "MaxMP": 840,
+      "FightingPower": 139,
+      "AbilityPower": 174,
+      "PhysicalDefense": 1461,
+      "MagicDefense": 20
+    },
+    "removed": {
+      "gear_score": 2208,
+      "HP": 9075,
+      "MaxMP": 840,
+      "FightingPower": 139,
+      "AbilityPower": 174,
+      "PhysicalDefense": 1461,
+      "MagicDefense": 20
+    }
+  },
+  "checked_context": {
+    "worn": "Mace is in the weapon slot. Screenshot 19 (same statistics) includes chat naming the equipped Crusader\u2019s Mace of the Oath, and mentions +5 Strength and +5 Wisdom relative to the prior equipped weapon.",
+    "repair_overlay": "Weapon, helmet and leg slot are tinted red in Repair mounted equipment mode. The author describes red items as damaged, so exact condition and any breakage threshold are unknown.",
+    "removed": "Weapon slot is visibly empty. Crusader\u2019s Mace of the Oath is shown in the maximum-durability repair window. All other visible equipment slots retain their shown items, while buffs and full item metadata are not identified.",
+    "effect_between_worn_and_removed": "MaxMP +84, FightingPower +36, AbilityPower +33 in the worn screenshot. HP and both defenses are equal. These are different scenes. Relative Mana change is measured, but item causality and controlled status equality are not guaranteed."
+  },
+  "cross_version_item_hypothesis": {
+    "steam_3910747_english_name": "Crusader's Mace of the Oath",
+    "english_name_match_line": 8508,
+    "item_code": "WP_1h_mace_uncommon_40",
+    "item_cid": 11112004,
+    "item_xml_line": 40282,
+    "item_level": 30,
+    "curve_code": "uncommon_1hMace_25",
+    "curve_id": 960,
+    "curve_xml_line": 90623,
+    "curve_primary_fields": {
+      "wisdom": {
+        "axis": 0,
+        "slope": 1,
+        "period": 1
+      },
+      "strength": {
+        "axis": 0,
+        "slope": 1,
+        "period": 1
+      }
+    },
+    "direct_intelligence_modifier_in_curve": false,
+    "direct_maxmp_modifier_in_curve": false,
+    "arithmetic_if_unchanged_item_and_effect": "At unupgraded ItemLevel30 the 3910747 curve gives +30 Wisdom. Conditional 20% Wisdom-to-Intelligence conversion and 14 MaxMP per point give 30*0.20*14=84.",
+    "limits": "The numeric curve and tactic data are from later Steam 3910747. The June screenshot does not prove its upgrade stage, exact Wisdom bonus, active tactic, or server order. The calculation is a cross-version compatibility check only."
+  },
+  "source_paths": {
+    "decoded_item_and_curve": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+    "steam_loc": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG",
+    "item_scalar_contract": "../phase6-original-equipment-bridge/starting-equipment-scalar-profile.json",
+    "paladin_tactic_contract": "paladin-maxmp-intelligence-tactic-evidence.json"
+  },
+  "tutorial_control": {
+    "source": "https://gaisciochmagazine.com/articles/a_blessed_adventure__new_players_guide.html#",
+    "screenshot": "https://gaisciochmagazine.com/images/art/236540_4.jpg",
+    "observation": "Briseadh explicitly distinguishes tutorial combat Level 4 from entering the open world at Level 2. This agrees with the later Lyneaor footage. The guide does not supply any absolute unequipped Level 1 totals."
+  },
+  "image_evidence": {
+    "worn": {
+      "filename": "paladin-level27-june2018-mace-worn.jpg",
+      "sha256": "5c3b309319fe6cc59ed3a9d376e2f5b2bf77a6ec9bf317aba26748a3c2b7ec45",
+      "source": "https://gaisciochmagazine.com/images/art/236540_18.jpg"
+    },
+    "repair_overlay": {
+      "filename": "paladin-level27-june2018-mace-repair_overlay.jpg",
+      "sha256": "bd7a34aa3f18bf40bf260479b647c1ae82721dfb0b920a1738456ce34e791746",
+      "source": "https://gaisciochmagazine.com/images/art/236540_22.jpg"
+    },
+    "removed": {
+      "filename": "paladin-level27-june2018-mace-removed.jpg",
+      "sha256": "e7abda55734d58c28dc3df70a9e7419656d727a877c7fdc7ac8a7fac75950a94",
+      "source": "https://gaisciochmagazine.com/images/art/236540_23.jpg"
+    }
+  },
+  "not_a_starting_base": "This publication gives exact historical geared totals and a same-level equipment comparison. The primary pane is collapsed, and none of these screenshots yields absolute unbuffed starting stats for the 3910747 target."
+}

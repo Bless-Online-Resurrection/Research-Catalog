@@ -1,0 +1,284 @@
+{
+  "source": {
+    "build": 3910747,
+    "pcSkillInfo": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+    "itemInfo": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+    "localizedDescription": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:2995"
+  },
+  "evidence": {
+    "screenshot": "rapid-fire-cutedimsum-130.png",
+    "ordinary_white_values": [
+      402,
+      499
+    ],
+    "same_cast_attribution_confirmed": false,
+    "retail_build_in_screenshot_known": false
+  },
+  "variants": {
+    "activeStanceSkills": [
+      401070,
+      403070,
+      404180,
+      405150
+    ],
+    "activeStanceSlots": [
+      401023,
+      403070,
+      404110,
+      405150
+    ],
+    "activeStanceXmlLines": [
+      2959,
+      3681,
+      4108,
+      4329
+    ],
+    "legacySkill": {
+      "cid": 422100,
+      "xmlLine": 4832,
+      "skillBookCids": [
+        4422100,
+        4422101
+      ],
+      "legacySkillTreeIDs": [
+        402002,
+        4105001
+      ],
+      "focusGate": 40,
+      "focusCost": 40,
+      "formula": {
+        "N_sw": 0.3036,
+        "N_sa": 0.2148,
+        "N_lv": 0.96,
+        "dealingAmount": 1
+      },
+      "legacyWordingHasDurationIncrease": true,
+      "retailServerAccessConfirmed": false,
+      "perHitMultipliersKnown": false
+    },
+    "shared": {
+      "icon": 1601,
+      "duration": 2.632,
+      "launches": [
+        0.4,
+        0.6,
+        0.8,
+        1,
+        1.2,
+        1.4,
+        1.6,
+        1.8,
+        2,
+        2.2,
+        2.4
+      ]
+    },
+    "stanceGrowth": {
+      "onePercentAddend": 5,
+      "rankCount": 5,
+      "bases": {
+        "N_sw": 0.15,
+        "N_sa": 0.12,
+        "N_lv": 0.32,
+        "dealingAmount": 3
+      },
+      "growthGroups": [
+        [
+          401060,
+          401064
+        ],
+        [
+          403070,
+          403074
+        ],
+        [
+          404180,
+          404184
+        ],
+        [
+          405150,
+          405154
+        ]
+      ],
+      "appliesToLevelCoefficient": false,
+      "serverArithmeticVerified": false
+    }
+  },
+  "model": {
+    "commonPostBaseMultiplier": true,
+    "noFlatPostMultiplier": true,
+    "ordinaryHitsOnly": true,
+    "safeMinimumRatioTruncation": 1.2382133995037221,
+    "minimumRatioNearest": 1.2385093167701864,
+    "level": 50,
+    "scannedAuthoritativeBows": 32,
+    "scannedWithDirectNumericCurves": 30,
+    "scannedVariants": 501,
+    "missingNumericWeaponCurve": [
+      213001,
+      215020
+    ],
+    "largestWeaponObjective": {
+      "cid": 11215008,
+      "evolution": 1,
+      "upgrade": 15,
+      "range": [
+        765,
+        1589
+      ]
+    },
+    "caseRows": [
+      {
+        "lo": 29,
+        "hi": 60,
+        "controls": [
+          {
+            "rank": 0,
+            "a": 0.15,
+            "b": 0.12,
+            "C": 19,
+            "max_fp": -31.914062500000004,
+            "raw_fp695": [
+              106.74999999999999,
+              111.39999999999999
+            ],
+            "q_min_fp695_trunc": 4.47935368043088,
+            "q_max_fp695_trunc_exclusive": 3.7751756440281037
+          },
+          {
+            "rank": 5,
+            "a": 0.1875,
+            "b": 0.15,
+            "C": 19,
+            "max_fp": -0.24739583333333334,
+            "raw_fp695": [
+              128.6875,
+              134.5
+            ],
+            "q_min_fp695_trunc": 3.7100371747211898,
+            "q_max_fp695_trunc_exclusive": 3.131617289946576
+          }
+        ]
+      },
+      {
+        "lo": 370,
+        "hi": 769,
+        "controls": [
+          {
+            "rank": 0,
+            "a": 0.15,
+            "b": 0.12,
+            "C": 19,
+            "max_fp": 1472.8776041666663,
+            "raw_fp695": [
+              157.89999999999998,
+              217.75
+            ],
+            "q_min_fp695_trunc": 2.2916188289322617,
+            "q_max_fp695_trunc_exclusive": 2.5522482583913875
+          },
+          {
+            "rank": 5,
+            "a": 0.1875,
+            "b": 0.15,
+            "C": 19,
+            "max_fp": 1504.544270833333,
+            "raw_fp695": [
+              192.625,
+              267.4375
+            ],
+            "q_min_fp695_trunc": 1.8658565085300305,
+            "q_max_fp695_trunc_exclusive": 2.09214795587281
+          }
+        ]
+      },
+      {
+        "lo": 572,
+        "hi": 1189,
+        "controls": [
+          {
+            "rank": 0,
+            "a": 0.15,
+            "b": 0.12,
+            "C": 19,
+            "max_fp": 2364.309895833333,
+            "raw_fp695": [
+              188.2,
+              280.75
+            ],
+            "q_min_fp695_trunc": 1.7773820124666073,
+            "q_max_fp695_trunc_exclusive": 2.1413390010626996
+          },
+          {
+            "rank": 5,
+            "a": 0.1875,
+            "b": 0.15,
+            "C": 19,
+            "max_fp": 2395.9765624999995,
+            "raw_fp695": [
+              230.5,
+              346.1875
+            ],
+            "q_min_fp695_trunc": 1.4414154179454775,
+            "q_max_fp695_trunc_exclusive": 1.7483731019522777
+          }
+        ]
+      },
+      {
+        "lo": 765,
+        "hi": 1589,
+        "controls": [
+          {
+            "rank": 0,
+            "a": 0.15,
+            "b": 0.12,
+            "C": 19,
+            "max_fp": 3209.2708333333326,
+            "raw_fp695": [
+              217.14999999999998,
+              340.75
+            ],
+            "q_min_fp695_trunc": 1.4644167278063096,
+            "q_max_fp695_trunc_exclusive": 1.855860004605112
+          },
+          {
+            "rank": 5,
+            "a": 0.1875,
+            "b": 0.15,
+            "C": 19,
+            "max_fp": 3240.9374999999995,
+            "raw_fp695": [
+              266.6875,
+              421.1875
+            ],
+            "q_min_fp695_trunc": 1.1847455112034426,
+            "q_max_fp695_trunc_exclusive": 1.5111319428169674
+          }
+        ]
+      }
+    ],
+    "currentBobbyControl": {
+      "fp": 135,
+      "bow": [
+        29,
+        60
+      ],
+      "base": [
+        39.55,
+        44.2
+      ],
+      "minimumRelativeAdditionalMultiplier": 1.1079488676554798
+    }
+  },
+  "installed": {
+    "commit": "bb1d166c7d8ce51c439824b3907aee5a603e06c0",
+    "releaseLog": "G:/Мой диск/Bless Online Resurrection/BUILD-QA-LOG.md:509",
+    "rollingActiveVariants": [
+      401070,
+      403070,
+      404180,
+      405150
+    ],
+    "activeRollRule": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/bb1d166c7d8ce51c439824b3907aee5a603e06c0/server/starter_campaign.py#L8997"
+  }
+}

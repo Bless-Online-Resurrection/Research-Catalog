@@ -1,0 +1,95 @@
+{
+  "order_id": "bless-20261119-private-duel-16029781",
+  "code_sha": "16029781e19a19321a5de6de6fc5486a61004b70",
+  "tree": "0ffe4ad8ce6428d9a48046451ff7f973ad594852",
+  "previous_code": "c15b982df49548020fbaf7c2de2ee47a670cbd16",
+  "previous_pid": 22788,
+  "previous_started": "2026-11-19T11:57:51.505868+03:00",
+  "source_git_repository": "J:\\Relocated\\Workspaces\\Bless-Locate-1660-20261119",
+  "source_git_ref": "16029781e19a19321a5de6de6fc5486a61004b70",
+  "receipt_directory": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-16029781",
+  "authorization": "Liardy explicitly approved the private duel PR #1731 in the PR Reviewer chat and directed checked merge followed by Builder release. Developer has the standing assignment to send the exact order.",
+  "packages": [
+    {
+      "scope": "Challenge to a Duel starts a private 1x1 at the current field coordinates. Normal exit keeps the current positions; queued Certanon Arena uses its existing transfer path.",
+      "merged_commit": "16029781e19a19321a5de6de6fc5486a61004b70",
+      "pr": 1731,
+      "issue": 186,
+      "head": "6f20e9a102f690932c2ef2f26baafb087d756bc8",
+      "base": "c15b982df49548020fbaf7c2de2ee47a670cbd16",
+      "review": "codex://threads/01a1f057-afc1-7fe1-8005-ad7328642a9b"
+    }
+  ],
+  "required_helpers": [
+    {
+      "path": "server/paladin_mana.py",
+      "git_blob": "23064682ee835bd09c4fc3cf843ed50235859053",
+      "requirement": "Preserve required accepted helper in archive/source manifest/installed runtime"
+    },
+    {
+      "path": "server/ranger_skill_resources.py",
+      "git_blob": "650780807d463de5ad9bf1be148ff30ce7d381fb",
+      "archive_lf_sha256": "fdb0cf0ecbbcb2603df88347136a0db8e9efb39b0d03362fb927a075c46d78fb",
+      "requirement": "Mandatory revised tracked helper. Verify exact Git blob, 7236 delivered bytes and LF SHA256 in archive, stage and live runtime. Previous release rollback keeps its own old helper."
+    },
+    {
+      "path": "server/paladin_purification.py",
+      "archive_lf_sha256": "801a8fa7ac67ef334b795d3644b69dd96594b3db8668562c2dd507587cd94f92",
+      "requirement": "Mandatory new tracked helper. Verify exact blob, Git bytes (537), SHA256 in archive, stage and installed runtime. Existing two helpers also mandatory.",
+      "git_blob": "f28165d30b6c475dfbe575fe60973cf10954b1cd"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "2f32531b704e0acde34ead49228db21460b6848e",
+      "path": "server/ranger_dodge.py"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "022ac104c9cc5f86e638da261c6230832b7a292f",
+      "path": "server/ranger_nerve_wrack.py"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "b4d99d4ae2857e9e512eb50774eece84c3269334",
+      "path": "server/ranger_nonstance.py"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "fbdabba8b21f5612332f6e622c29b6e5dfa180f3",
+      "path": "server/accepted_effects.py"
+    },
+    {
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime.",
+      "git_blob": "91da6175ec543765d503869c10e2535427eda732",
+      "path": "server/semantic_reveal.py"
+    },
+    {
+      "path": "server/ranger_locate.py",
+      "git_blob": "3a0a2780de1bf7e0c6939b42d5299565e4a670a1",
+      "requirement": "Preserve the exact tracked helper in the archive, stage and installed runtime."
+    }
+  ],
+  "accepted_client_preservation": {
+    "rule": "Preserve all three installed private client files. BLInput current98b2 has accepted IniVersion+blank-line changes; preserve fresh runtime changes by reconciliation, never overwrite from old cb533 candidate. Prior addendum common-6fc90d23-client-preservation-addendum-v1.json applies.",
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Common-Client-Input-20261118\\installed-client-v1\\installed-client-receipt.json",
+    "files": [
+      {
+        "sha256": "2db3e053442c3b50df2c612078a9dda25c2cad23c441208d350d0801b559c6c9",
+        "path": "BLGame\\CookedContent\\Script\\BLGame.u"
+      },
+      {
+        "sha256": "ef80c9b4bf23457299219438177a0c61921f9bb9325378d83d3dbb0e38df7121",
+        "path": "BLGame\\Config\\DefaultInput.ini"
+      },
+      {
+        "sha256": "98b2b28187bb046cfcca8a2589139313e846719617f5172bb28ff1224e3b7eb8",
+        "path": "BLGame\\Config\\BLInput.ini"
+      }
+    ]
+  },
+  "migrations": "NONE",
+  "admin_operations": "NONE",
+  "rollback": "Previous compatible CODE only; no database restore",
+  "qa_handoff": "No tests or game launch. QA requires a separate owner instruction.",
+  "created_utc": "2026-11-19T08:59:46.0540037+00:00"
+}

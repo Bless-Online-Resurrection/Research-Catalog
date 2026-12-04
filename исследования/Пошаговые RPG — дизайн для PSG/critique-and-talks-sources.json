@@ -1,0 +1,348 @@
+{
+  "research_date": "2026-11-09",
+  "round": "R1",
+  "scope": "Пошаговая сеточная тактика и отдельно партийный JRPG-бой; обзор инструментов/образовательных методов, без выполнения тестов",
+  "methods": [
+    "Чтение локального предыдущего HTML",
+    "Web search/open первичных источников",
+    "Чтение полных PDF через уже имеющийся pypdf; ничего не устанавливалось",
+    "Чтение основных разделов авторских полных публикаций"
+  ],
+  "executions": {
+    "install": false,
+    "connect": false,
+    "game": false,
+    "tests": false,
+    "project_changes": false
+  },
+  "sources": [
+    {
+      "id": "old-v2",
+      "title": "Инструменты Codex для PSG — предыдущий отчёт",
+      "url": "G:/Мой диск/Каталог исследований/исследования/Инструменты Codex для PSG/index.html",
+      "type": "local_report",
+      "read_depth": "Повторно прочитаны выводы, карта, design/balance/analytics и связанные разделы; QA/code/godot прочитаны и сверены ранее",
+      "use": "Критика приоритетов, без приписывания отчёту отсутствующих слабостей"
+    },
+    {
+      "id": "gdc-itb-card",
+      "title": "'Into the Breach' Design Postmortem",
+      "url": "https://www.gdcvault.com/play/1025772/-Into-the-Breach-Design",
+      "year": 2019,
+      "event": "GDC 2019",
+      "speaker": "Matthew Davis",
+      "company": "Subset Games",
+      "access": "free content по карточке; воспроизведение не проверено",
+      "read_depth": "Полная карточка/аннотация",
+      "license": "Copyright GDC/Informa, свободная лицензия не заявлена"
+    },
+    {
+      "id": "gdc-itb-slides",
+      "title": "Into the Breach Design Postmortem",
+      "url": "https://media.gdcvault.com/gdc2019/presentations/Into%20the%20Breach%20Postmortem%20Final.pdf",
+      "year": 2019,
+      "event": "GDC 2019",
+      "speaker": "Matthew Davis",
+      "role": "Programmer / Designer на слайде2",
+      "access": "Полный PDF бесплатно,49страниц",
+      "read_depth": "Текст всех49страниц прочитан, видео не просмотрено",
+      "license": "Публичный доступ; разрешение на переиспользование содержимого не установлено",
+      "local_research_copy": false
+    },
+    {
+      "id": "davis-role",
+      "title": "Subset Games Contact",
+      "url": "https://server.subsetgames.com/contact.html",
+      "access": "Индексированный первичный текст; прямой open вернул403",
+      "read_depth": "Индексированный текст страницы",
+      "role_evidence": "Matthew Davis — Programmer and co-designer",
+      "use": "Отдельное подтверждение профессии"
+    },
+    {
+      "id": "gdc-tbw-lee-card",
+      "title": "Level Design Summit: The Unusual Level Design of 'Tactical Breach Wizards'",
+      "url": "https://gdcvault.com/play/1035209/Level-Design-Summit-The-Unusual",
+      "year": 2025,
+      "event": "GDC 2025 / Level Design Summit",
+      "speaker": "Steve Lee",
+      "access": "free content по карточке",
+      "read_depth": "Полная карточка/аннотация",
+      "caution": "Half Mermaid — компания спикера в карточке, не разработчик Tactical Breach Wizards"
+    },
+    {
+      "id": "gdc-tbw-lee-slides",
+      "title": "The Unusual Level Design of Tactical Breach Wizards",
+      "url": "https://media.gdcvault.com/gdc2025/Slides/Lee_Steve_TheUnusualLevel.pdf",
+      "year": 2025,
+      "event": "GDC 2025",
+      "speaker": "Steve Lee",
+      "role": "Contract level designer; около100из130уровней, по слайду10",
+      "access": "Полный PDF бесплатно,116страниц",
+      "read_depth": "Текст всех116страниц прочитан; видео не просмотрено",
+      "license": "Публичный доступ, открытая лицензия не установлена",
+      "local_research_copy": "J:/Relocated/Artifacts/codex-tools-research-2026-11-09/tactics-source-notes/Lee2025.pdf"
+    },
+    {
+      "id": "lee-role",
+      "title": "Steve Lee / Double Function",
+      "url": "https://doublefunction.co.uk/",
+      "access": "Свободная полная страница",
+      "read_depth": "Полная страница",
+      "role_evidence": "Game Designer/consultant; Level Designer TBW; Lead LD Half Mermaid — отдельные роли"
+    },
+    {
+      "id": "gdc-xcom2-card",
+      "title": "Plot and Parcel: Procedural Level Design in 'XCom 2'",
+      "url": "https://www.gdcvault.com/play/1025213/Plot-and-Parcel-Procedural-Level",
+      "year": 2018,
+      "event": "GDC 2018 / Design",
+      "speaker": "Brian Hess",
+      "company": "Firaxis Games",
+      "access": "free content по карточке",
+      "read_depth": "Полная карточка"
+    },
+    {
+      "id": "gdc-xcom2-slides",
+      "title": "Plot and Parcel: Procedural Level Design in XCOM 2",
+      "url": "https://media.gdcvault.com/gdc2018/presentations/Hess_Brian_PlotAndParcel.pdf",
+      "year": 2018,
+      "event": "GDC 2018",
+      "speaker": "Brian Hess",
+      "role": "Lead Level Designer, Firaxis Games на титуле",
+      "access": "Полный PDF бесплатно,38страниц",
+      "read_depth": "Текст всех38страниц прочитан; не визуальный разбор демонстраций",
+      "license": "Публичный доступ, открытая лицензия не установлена",
+      "local_research_copy": "J:/Relocated/Artifacts/codex-tools-research-2026-11-09/tactics-source-notes/Hess2018.pdf"
+    },
+    {
+      "id": "gdc-xcom2-video",
+      "title": "Plot and Parcel: Procedural Level Design in XCOM 2 — official GDC video",
+      "url": "https://www.youtube.com/watch?v=5jrq5rDI4dk",
+      "year": 2018,
+      "publication_year": 2020,
+      "event": "GDC 2018",
+      "access": "Официальная публичная видеопубликация",
+      "read_depth": "Только метаданные; НЕ просмотрено"
+    },
+    {
+      "id": "xcom2-credits",
+      "title": "XCOM2 XboxOne Russian manual / Firaxis credits",
+      "url": "https://downloads.2kgames.com/xcom2/manuals/eu/XCOM2_XB1_ONLINE_mnl_RU_LR.pdf",
+      "read_depth": "Целевое чтение credits, PDF page 19 (печатная 18)",
+      "access": "Полный PDF бесплатно",
+      "role_evidence": [
+        "Brian Hess — Lead Level Designer",
+        "Alex Cheng — Gameplay Engineer"
+      ],
+      "caution": "Титры XCOM2 не подтверждают точное звание Cheng в2013"
+    },
+    {
+      "id": "carmi-publisher",
+      "title": "Automated Play-Testing through RL Based Human-Like Play-Styles Generation",
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/21958",
+      "doi": "10.1609/aiide.v18i1.21958",
+      "year": 2022,
+      "event": "AIIDE 2022 / Research Track Posters",
+      "pages": "146–154",
+      "authors": [
+        "Pierre Le Pelletier de Woillemont",
+        "Rémi Labory",
+        "Vincent Corruble"
+      ],
+      "roles": "Ubisoft La Forge / Sorbonne Université, CNRS, LIP6 по статье",
+      "access": "Открытая публикация; прямое open иногда BotStopper",
+      "read_depth": "Индексированная библиография/аннотация"
+    },
+    {
+      "id": "carmi-author-pdf",
+      "title": "Automated Play-Testing Through RL Based Human-Like Play-Styles Generation",
+      "url": "https://arxiv.org/pdf/2211.17188",
+      "canonical_url": "https://arxiv.org/abs/2211.17188",
+      "year": 2022,
+      "version": "arXiv:2211.17188v1,29Nov2022",
+      "access": "Полный авторскийPDF бесплатно",
+      "read_depth": "Основной текст всех9страниц, включая environment, protocol, results, discussion",
+      "license": "В PDF Copyright2022 AAAI all rights reserved; свободный доступ не даёт открытой лицензии",
+      "local_research_copy": "J:/Relocated/Artifacts/codex-tools-research-2026-11-09/tactics-source-notes/CARMI2022.pdf",
+      "cautions": [
+        "Совпадение агрегатов ≠ совпадение траекторий",
+        "Данные25из30участников,7training и2testlevels",
+        "Unity ML-Agents, не готовая Godot-интеграция"
+      ]
+    },
+    {
+      "id": "cotg-publisher",
+      "title": "Engaging Turn-Based Combat in the Children of the Galaxy Videogame",
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/13041",
+      "doi": "10.1609/aiide.v14i1.13041",
+      "year": 2018,
+      "event": "AIIDE 2018 / Poster Papers",
+      "pages": "229–235",
+      "authors": [
+        "Pavel Šmejkal",
+        "Jakub Gemrot"
+      ],
+      "roles": "Faculty of Mathematics and Physics, Charles University по статье",
+      "access": "Открытая публикация",
+      "read_depth": "Библиография/аннотация"
+    },
+    {
+      "id": "cotg-full",
+      "title": "Engaging Turn-Based Combat in the Children of the Galaxy Videogame",
+      "url": "https://cdn.aaai.org/ojs/13041/13041-52-16558-1-2-20201228.pdf",
+      "year": 2018,
+      "access": "Полный издательскийPDF бесплатно,7страниц",
+      "read_depth": "Основной текст целиком; алгоритмы, эксперимент, результаты и conclusion",
+      "license": "Copyright2018 AAAI all rights reserved",
+      "local_research_copy": "J:/Relocated/Artifacts/codex-tools-research-2026-11-09/tactics-source-notes/CotG2018.pdf",
+      "cautions": [
+        "Упрощённая4X-модель",
+        "HPнерастёт — предпосылка normalization",
+        "Интеграция в полную игру workinprogress"
+      ]
+    },
+    {
+      "id": "fighter-publisher",
+      "title": "FighterDDA: A Simulation Testbed for Evaluating Director-Based Dynamic Balancing",
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/36846",
+      "doi": "10.1609/aiide.v21i1.36846",
+      "year": 2025,
+      "event": "AIIDE 2025 / Case Studies",
+      "pages": "401–405",
+      "authors": [
+        "Samuel Shields",
+        "Edward F. Melcer"
+      ],
+      "roles": "UCSC / Carleton по статье",
+      "access": "Открытая публикация; прямое open BotStopper",
+      "read_depth": "Индексированная библиография/аннотация"
+    },
+    {
+      "id": "fighter-author-full",
+      "title": "FighterDDA — author-uploaded full text",
+      "url": "https://www.researchgate.net/publication/397406220_FighterDDA_A_Simulation_Testbed_for_Evaluating_Director-Based_Dynamic_Balancing",
+      "year": 2025,
+      "access": "Публичный полный текст, uploaded by coauthor EdwardMelcer21Nov2025",
+      "read_depth": "System/simulation/agents, частьresults, futurework/limitations; не полный код-аудит",
+      "license": "CopyrightAAAI в статье; code license отдельно не подтверждена"
+    },
+    {
+      "id": "designer-publisher",
+      "title": "Designer Difficulties: Visualizing the Possibility Spaces of Dynamic Difficulty Adjustment Systems",
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/36835",
+      "doi": "10.1609/aiide.v21i1.36835",
+      "year": 2025,
+      "event": "AIIDE 2025 / Poster Research",
+      "pages": "315–325",
+      "authors": [
+        "Samuel Shields",
+        "Oliver Withington",
+        "Edward Melcer"
+      ],
+      "roles": "UCSC / QMUL / Carleton по статье",
+      "access": "Открытая публикация; прямойPDF может блокироваться",
+      "read_depth": "Индексированная библиография"
+    },
+    {
+      "id": "designer-author-full",
+      "title": "Designer Difficulties — author-uploaded full text",
+      "url": "https://www.researchgate.net/publication/397404779_Designer_Difficulties_Visualizing_the_Possibility_Spaces_of_Dynamic_Difficulty_Adjustment_Systems",
+      "year": 2025,
+      "access": "Публичный полный текст, uploaded by coauthor EdwardMelcer21Nov2025",
+      "read_depth": "Description,system,метод,частьresults,analysis,limitations/conclusion; не полный технический аудит",
+      "license": "Copyright2025AAAI; открытая лицензия не подтверждена",
+      "cautions": [
+        "ATB/FFVII-подобная модель, неOctopathII/сетка",
+        "Дизайнер задаётметрики; человеческая интерпретация кластеров",
+        "Humanvalidation остаётся ограничением"
+      ]
+    },
+    {
+      "id": "fighter-code",
+      "title": "smshields/FighterDDA",
+      "url": "https://github.com/smshields/FighterDDA",
+      "access": "Publicupstream",
+      "read_depth": "READMEи корневойсписокфайлов; коднеаудирован",
+      "license": "Не подтверждена поREADME/корневомусписку",
+      "caution": "ИсследовательскийJS/Node/Pythonстенд; неготоваяGodotинтеграция; ничего не установлено/не запущено"
+    },
+    {
+      "id": "xcomai-card",
+      "title": "AI Postmortems: Assassin's Creed III, XCOM: Enemy Unknown, and Warframe",
+      "url": "https://gdcvault.com/play/1018223/AI-Postmortems-Assassin-s-Creed",
+      "year": 2013,
+      "event": "GDC2013 / AI Summit",
+      "speakers": [
+        "Daniel Brewer",
+        "Alex Cheng",
+        "Richard Dumas",
+        "Aleissia Laidacker"
+      ],
+      "selected_speaker": "Alex Cheng / Firaxis",
+      "access": "free content по карточке; player не проверен",
+      "read_depth": "Толькоаннотация/метаданные; НЕ просмотрено",
+      "caution": "ДляPSGтолькоXCOMсегмент; не приписывать utilityformula по стороннему пересказу"
+    },
+    {
+      "id": "xcomai-organizer",
+      "title": "AI postmortems of Assassin's Creed III, XCOM, AI rant planned for GDC2013",
+      "url": "https://gdconf.com/article/ai-postmortems-of-assassin-s-creed-iii-xcom-ai-rant-planned-for-gdc-2013/",
+      "year": 2013,
+      "read_depth": "Полная организаторская статья",
+      "use": "ПодтверждаетAlexCheng/Firaxis, тему movement/abilityusage дляalienarchetypes, event"
+    },
+    {
+      "id": "wildermyth-card",
+      "title": "Independent Games Summit Session: Getting Players Emotionally Invested in Procedural Characters in 'Wildermyth'",
+      "url": "https://www.gdcvault.com/play/1027924/Independent-Games-Summit-Session-Getting",
+      "year": 2022,
+      "event": "GDC2022 / IndependentGamesSummit",
+      "speaker": "Nate Austin",
+      "company": "WorldwalkerGamesLLC",
+      "access": "free content по карточке; player не проверен",
+      "read_depth": "Толькоаннотация/метаданные; НЕ просмотрено"
+    },
+    {
+      "id": "austin-role",
+      "title": "WorldwalkerGames official presskit",
+      "url": "https://wildermyth.com/press/",
+      "read_depth": "Полнаястраница",
+      "access": "Бесплатно",
+      "role_evidence": "NateAustin Founder/Programmer; DouglasAustin LeadWriter"
+    },
+    {
+      "id": "francis-card",
+      "title": "Independent Games Summit: Writing 'Tactical Breach Wizards': How to String Out a Joke for 15 Hours",
+      "url": "https://gdcvault.com/play/1035078/Independent-Games-Summit-Writing-Tactical",
+      "year": 2025,
+      "event": "GDC2025 / IndependentGamesSummit",
+      "speaker": "TomFrancis",
+      "company": "SuspiciousDevelopments",
+      "access": "Индексированная карточка/аннотация; directopen→maintenance, фактическийplayerнеподтвержден",
+      "read_depth": "Толькоаннотация; НЕ просмотрено"
+    },
+    {
+      "id": "francis-role",
+      "title": "WhatI'mWorkingOnAndWhatI'veDone",
+      "url": "https://www.pentadact.com/2014-08-09-what-im-working-on-and-what-ive-done/",
+      "read_depth": "Страница целиком, целевое чтение TBW roles",
+      "access": "Бесплатно",
+      "role_evidence": "Designer,writer,programmer,leveldesigner,sounddesignerTBW",
+      "caution": "СтарыйдатированныйURL, содержимоеобновлялось — не датироватьTBWэтим2014"
+    },
+    {
+      "id": "student-review-exclusion",
+      "title": "GDCGameNarrativeReview",
+      "url": "https://gdcvault.com/gamenarrativereview",
+      "read_depth": "Описаниеконкурсаи релевантныестроки",
+      "use": "Исключениеподменыprofessionalcreator→studentreview",
+      "access": "Бесплатно"
+    }
+  ],
+  "gaps": [
+    "ПрямойпрофессиональныйконференционныйматериалоTriangleStrategy/OctopathTravelerIIбоевойсистемене подтвержден",
+    "Книги и профессиональные авторские статьи исследует другаяветка",
+    "R2/R3предстоят"
+  ],
+  "license_note": "Free access не означает open license. Ничегоизкода/слайдовневнедрялось."
+}

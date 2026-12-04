@@ -1,0 +1,149 @@
+{
+  "source": {
+    "title": "Bless Assassin Play #9 Level 22 and getting ready for the dungeon.",
+    "uploader": "theidiothammer",
+    "upload_date": "2018-09-24",
+    "url": "https://www.youtube.com/watch?v=yi9ITx0T6Ik&t=1881s",
+    "scope": "Original Bless Online Steam Early Access. The title mentions Level 22; Character Info in the sampled interval explicitly shows Level 21.",
+    "source_video_resolution": [
+      1920,
+      1080
+    ],
+    "client_build": null,
+    "realm": null
+  },
+  "character": {
+    "name": "Ferryn",
+    "class": "Assassin",
+    "level": 21,
+    "visible_zone": "Raben Village",
+    "Maximum Malevolence": 100,
+    "Ability Power": 0,
+    "Magic Defense": 0
+  },
+  "observations": [
+    {
+      "seconds": 1881,
+      "Gear Score": 4056,
+      "Maximum Health": 6600,
+      "Fighting Power": 246,
+      "Physical Defense": 892,
+      "equip_event": null
+    },
+    {
+      "seconds": 1883,
+      "Gear Score": 4121,
+      "Maximum Health": 6625,
+      "Fighting Power": 247,
+      "Physical Defense": 948,
+      "equip_event": "Ridgenest Headband of Aiming",
+      "log": {
+        "Vitality": 1
+      },
+      "HP_delta": 25
+    },
+    {
+      "seconds": 1884,
+      "Gear Score": 4143,
+      "Maximum Health": 6625,
+      "Fighting Power": 246,
+      "Physical Defense": 970,
+      "equip_event": "Daydream Shoulderguards of the Rapid",
+      "log": {},
+      "HP_delta": 0
+    },
+    {
+      "seconds": 1886,
+      "Gear Score": 4156,
+      "Maximum Health": 6600,
+      "Fighting Power": 237,
+      "Physical Defense": 1000,
+      "equip_event": "Butcher's Top of the Hunter",
+      "log": {
+        "Vitality": -1
+      },
+      "HP_delta": -25
+    },
+    {
+      "seconds": 1886.5,
+      "Gear Score": 4189,
+      "Maximum Health": 6575,
+      "Fighting Power": 237,
+      "Physical Defense": 1029,
+      "equip_event": "Binding Kneeguards of Precision",
+      "log": {
+        "Vitality": -1
+      },
+      "HP_delta": -25
+    },
+    {
+      "seconds": 1887,
+      "Gear Score": 4207,
+      "Maximum Health": 6575,
+      "Fighting Power": 237,
+      "Physical Defense": 1041,
+      "equip_event": "Veteran Soldier's Sash of Celerity",
+      "log": {},
+      "HP_delta": 0
+    },
+    {
+      "seconds": 1888.75,
+      "Gear Score": 4230,
+      "Maximum Health": 6575,
+      "Fighting Power": 237,
+      "Physical Defense": 1056,
+      "equip_event": "Harvester's Gloves of Perseverance",
+      "log": {},
+      "HP_delta": 0
+    },
+    {
+      "seconds": 1889.5,
+      "Gear Score": 4249,
+      "Maximum Health": 6550,
+      "Fighting Power": 246,
+      "Physical Defense": 1058,
+      "equip_event": "Hopecrusher's Sabatons of Celerity",
+      "log": {
+        "Vitality": -1
+      },
+      "HP_delta": -25
+    }
+  ],
+  "boot_tooltips_at_seconds_1893": {
+    "equipped": {
+      "name": "Hopecrusher's Sabatons of Celerity",
+      "armor_weight": "Light",
+      "Vitality": 8,
+      "Agility": 3,
+      "Physical Defense": 103
+    },
+    "removed": {
+      "name": "Enduring Shoes of the Traitor",
+      "armor_weight": "Medium",
+      "Vitality": 9,
+      "Strength": 3,
+      "Wisdom": 3,
+      "Physical Defense": 102
+    },
+    "url": "https://www.youtube.com/watch?v=yi9ITx0T6Ik&t=1893s"
+  },
+  "inference": {
+    "equipped_marginal_relation_observed": "Delta Maximum Health = 25 * Delta Vitality",
+    "explicit_vitality_changes": 4,
+    "remaining_geared_snapshots_with_no_logged_vitality_change": 3,
+    "limits": "Seven consecutive changes at a fixed level; the source right panel is collapsed, total Vitality is unobserved, and the absolute intercept, low-level spread and final Steam coefficient are not established from these pairs alone. The fourth VIT change is also traceable independently through both boots tooltips."
+  },
+  "frames": {
+    "sequence": {
+      "filename": "assassin-level21-sep2018-ferryn-vitality-hp-20261119-sequence.png",
+      "sha256": "eb5ac97c572dc982e2d56c0f6b00f86d58e2419964af34e18cf1da509963dc1d",
+      "description": "Eight unresized crops of Character Info and corresponding chat entries, read left-to-right and top-to-bottom."
+    },
+    "boots": {
+      "filename": "assassin-level21-sep2018-ferryn-vitality-hp-20261119-boots.png",
+      "sha256": "f32f37d3a937c83f36601c6047219f8baa2426173a8135bf1bc1e26ab706da0a",
+      "seconds": 1893,
+      "description": "Full frame, including the character, health, chat, and both compared boots tooltips."
+    }
+  }
+}

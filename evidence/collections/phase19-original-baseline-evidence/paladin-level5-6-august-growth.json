@@ -1,0 +1,56 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=lXdahIvVIHY",
+    "uploader": "Lyneaor",
+    "episode": 2,
+    "upload_date": "2019-08-27",
+    "public_client_release_window": "steam-3910747-public-release-window.json"
+  },
+  "character": {
+    "class": "Paladin",
+    "race": "Mascu",
+    "location": "Griffon’s Nest Inn"
+  },
+  "before": {
+    "video_seconds_approx": 462,
+    "url": "https://www.youtube.com/watch?v=lXdahIvVIHY&t=462s",
+    "level": 5,
+    "gear_score": 209,
+    "maximum_health": 2050,
+    "maximum_mana": 126,
+    "image": "paladin-level5-august-gs209-before-growth.png"
+  },
+  "after": {
+    "video_seconds_approx": 581,
+    "url": "https://www.youtube.com/watch?v=lXdahIvVIHY&t=581s",
+    "level": 6,
+    "gear_score": 209,
+    "maximum_health": 2125,
+    "maximum_mana": 126,
+    "image": "paladin-level6-august-gs209-after-growth.png"
+  },
+  "interval": {
+    "last_sampled_level_5_seconds_approx": 462,
+    "first_sampled_level_6_seconds_approx": 579,
+    "note": "A conversation and cutscenes hide the HUD across the transition. Both evidence frames precede the later Death and Resurrection demonstration."
+  },
+  "observed_changes": {
+    "chat_header": "Character Statistics changed by",
+    "strength": 1,
+    "wisdom": 2,
+    "vitality": 3,
+    "knowledge": 1,
+    "maximum_health": 75,
+    "maximum_mana": 0,
+    "gear_score": 0,
+    "note": "The stat changes appear together in one system message visible in the after frame. The before frame instead contains a separate chat message for equipping the footwear."
+  },
+  "interpretation": {
+    "scope": "One observed level transition 5 to 6, on the same character at Gear Score 209. A separate level 5 footwear swap shifted HP by +150 with +6 Vitality and had an identical HP/Vitality ratio. Here the net +75 HP for +3 Vitality is consistent with 25 HP per point at these states.",
+    "limits": "The moment of recalculation is hidden. Gear Score and visible icons match across the selected frames, but the full equipment list and hidden effects in the intervening cutscenes are not captured. A single level increment does not determine either the full level-growth curve or remaining stat conversion coefficients."
+  },
+  "image_sha256": {
+    "paladin-level5-august-gs209-before-growth.png": "1111bd9e414a02fa32d0c58b8d14a775cb37d66bb18b2e18fc26e29934c2571a",
+    "paladin-level6-august-gs209-after-growth.png": "439e443876c6accdf605c171e158c3c1fd82bc864c6e0f0ae2bf77d8a758e909"
+  }
+}

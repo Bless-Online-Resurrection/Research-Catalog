@@ -1,0 +1,209 @@
+{
+  "issues": [
+    1013,
+    975
+  ],
+  "steam_build": 3910747,
+  "checked_installed_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "receipt": "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-f5deea1c\\installed-receipt.json",
+  "receipt_sha256": "8cad1f3757162427b4fc5e3655d5deaa2da5d6e5dab53698c1f8cdf4fe31c643",
+  "source_hashes": {
+    "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+  },
+  "steam_official_announcement": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1547084429&feed=steam_community_announcements",
+  "source_rows": {
+    "light_monster_leg": [
+      9911108,
+      640190,
+      18952,
+      4841
+    ],
+    "saffron_baguette": [
+      9910245,
+      640067,
+      18213,
+      4078
+    ],
+    "light_meat_pie": [
+      9911111,
+      640193,
+      18967,
+      4856
+    ],
+    "paladin_pvp_node": [
+      741152,
+      7510122,
+      58795,
+      24035
+    ],
+    "curved_mace": [
+      11111001,
+      39143
+    ],
+    "strike": [
+      751150,
+      8022
+    ]
+  },
+  "control_scope": {
+    "player_levels": [
+      50,
+      50
+    ],
+    "strike_cid": 751150,
+    "weapon_min_max": [
+      29,
+      39
+    ],
+    "both_percent_fields_on_recipient": true,
+    "armor_multiplier": "3350 / (3350 + measured Armor)",
+    "reconstructed_raw": "0.2*W + 0.16*Fighting Power + 0.41*PCLevel + 1",
+    "valid_outcome": "Only ordinary, positive, uncapped hits. Exclude misses, dodges, blocks, criticals, thresholds and concurrent damage. No other changing statuses.",
+    "limits": "Hypothetical panel values. Armor curve taken as conditional for comparing models at the same measured rating. No intermediate armor quantization is modeled. No direct archival hit with both statuses has been identified. No game or test was run."
+  },
+  "light_meat_pie_example": {
+    "fighting_power": 500,
+    "armor_ratings": [
+      298
+    ],
+    "paths": {
+      "base": {
+        "multiplier": "1.0",
+        "unrounded_range": [
+          98.5348136,
+          100.3714364
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          98,
+          100
+        ]
+      },
+      "general_only": {
+        "multiplier": "0.8",
+        "unrounded_range": [
+          78.82785088,
+          80.29714912
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          78,
+          80
+        ]
+      },
+      "pvp_only": {
+        "multiplier": "0.85",
+        "unrounded_range": [
+          83.75459156,
+          85.31572094
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          83,
+          85
+        ]
+      },
+      "additive": {
+        "multiplier": "0.65",
+        "unrounded_range": [
+          64.04762884,
+          65.24143366
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          64,
+          65
+        ]
+      },
+      "multiplicative": {
+        "multiplier": "0.68",
+        "unrounded_range": [
+          67.00367325,
+          68.25257675
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          67,
+          68
+        ]
+      }
+    },
+    "multiplicative_also_allowing_intermediate_quantization": [
+      66,
+      68
+    ]
+  },
+  "matched_food_example": {
+    "fighting_power": 900,
+    "armor_ratings": [
+      309,
+      310
+    ],
+    "paths": {
+      "base": {
+        "multiplier": "1.0",
+        "unrounded_range": [
+          156.79098361,
+          158.66493577
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          156,
+          159
+        ]
+      },
+      "general_only": {
+        "multiplier": "0.881",
+        "unrounded_range": [
+          138.13285656,
+          139.78380842
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          138,
+          140
+        ]
+      },
+      "pvp_only": {
+        "multiplier": "0.85",
+        "unrounded_range": [
+          133.27233607,
+          134.86519541
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          133,
+          135
+        ]
+      },
+      "additive": {
+        "multiplier": "0.731",
+        "unrounded_range": [
+          114.61420902,
+          115.98406805
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          114,
+          116
+        ]
+      },
+      "multiplicative": {
+        "multiplier": "0.74885",
+        "unrounded_range": [
+          117.41292807,
+          118.81623715
+        ],
+        "inclusive_final_truncate_or_nearest": [
+          117,
+          119
+        ]
+      }
+    },
+    "multiplicative_also_allowing_intermediate_quantization": [
+      117,
+      119
+    ]
+  },
+  "local_source_lines": {
+    "incoming_modifiers": 1773,
+    "ordinary_rounding": 1805,
+    "modifier_sum": 64,
+    "item_use": 4260,
+    "item_effect_parser": 102
+  },
+  "local_implementation_limit": "The installed item use route admits supported health potions and gems. These Food CIDs do not reach the abnormal attachment route from ordinary use. Both hit modifiers being active is a conditional arithmetic comparison only."
+}

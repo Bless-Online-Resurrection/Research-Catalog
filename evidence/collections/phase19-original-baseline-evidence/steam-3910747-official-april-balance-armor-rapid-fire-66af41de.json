@@ -1,0 +1,218 @@
+{
+  "scope": "NA/EU Steam release notes cross-checked with exact 3910747 client tables and local static inputs",
+  "issues": [
+    1013,
+    975,
+    948
+  ],
+  "steam_build": 3910747,
+  "installed_commit": "66af41ded2902d228c1d672ceea04941bcb2e164",
+  "official_sources": {
+    "apr": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1554707563&feed=steam_community_announcements",
+    "ranger": "https://steamcommunity.com/games/681660/announcements/detail/1805287806314938067",
+    "paladin": "https://steamcommunity.com/games/681660/announcements/detail/1805287806314437998",
+    "rollback": "https://steamcommunity.com/games/681660/announcements/detail/1726475446411267637",
+    "july": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1533139872"
+  },
+  "client_tables": {
+    "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml",
+    "rapid_skill_line": 4108,
+    "rapid_stance_line": 23573,
+    "rapid_root_line": 23764,
+    "celestial_skill_line": 8010,
+    "celestial_buffs_line": 24747,
+    "insight_buffs_line": 24861,
+    "celestial_fifth_node_line": 58061,
+    "insight_fifth_node_line": 58201
+  },
+  "date_boundary": {
+    "proposal": "2019-03-27",
+    "same_day_rollback": true,
+    "released": "2019-04-03"
+  },
+  "rapid_fire": {
+    "stance": 400040,
+    "root": 404110,
+    "skill": 404180,
+    "old_name": "Snipe",
+    "per_arrow_example": 144,
+    "launches": 11,
+    "example_scope": "authored patch-note example, character and target unknown",
+    "cute_dim_sum_attribution": "unresolved"
+  },
+  "paladin": {
+    "celestial": {
+      "skill": 751120,
+      "root": 751110,
+      "min_pc_level": 19,
+      "icon": 2439,
+      "seconds": 6,
+      "old_bases": [
+        50,
+        30
+      ],
+      "type": "armor",
+      "percent_by_rank": [
+        25,
+        28,
+        31,
+        34,
+        37,
+        40
+      ],
+      "first_status": 7521014
+    },
+    "insight": {
+      "skill": 751260,
+      "root": 751250,
+      "min_pc_level": 17,
+      "icon": 2440,
+      "seconds": 6,
+      "old_base": 50,
+      "type": "receive_magical_deal_amplification",
+      "percent_by_rank": [
+        40,
+        45,
+        50,
+        55,
+        60,
+        65
+      ],
+      "first_status": 7521038
+    },
+    "fifth_node": {
+      "PC": 50,
+      "SP": 40
+    },
+    "regular_sp_cap": 20
+  },
+  "example_limit": "Static illustrative input and nearest integral output. Original measured armor and spread formulas remain unknown.",
+  "steam_source_rows": [
+    {
+      "gid": "2508976515638934490",
+      "title": "Bless Online v3.5.0.0 Patch Notes",
+      "date": 1554278442,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2508976515638934490",
+      "bbcode_sha256": "90527dd2505341665a1404cd3b2462967d4bf98368c33f4b9903dd695d2151b6"
+    },
+    {
+      "gid": "2465065785294400049",
+      "title": "Cancellation of March 27th Maintenance and Update Rollback",
+      "date": 1553693305,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2465065785294400049",
+      "bbcode_sha256": "b2149d49b92fe4ce0ceec998432fea1848b082d0ed9fdac93a70ca059d786638"
+    },
+    {
+      "gid": "2465065785294099836",
+      "title": "Paladin Skill Balance Patch Key Points (1)",
+      "date": 1553686132,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2465065785294099836",
+      "bbcode_sha256": "3248dab5d426a71809f1c4b3e70aaa77359b1f3a18137faeddd5dc347f09b4a2"
+    },
+    {
+      "gid": "2465065785294029023",
+      "title": "Ranger Skill Balance Patch Key Points (4)",
+      "date": 1553684439,
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2465065785294029023",
+      "bbcode_sha256": "270a2a73efb73df6ed74f54c1d6e585621ec8611e66f5e770a43b60d5c271a70"
+    }
+  ],
+  "local_physical": {
+    "base_raw": 1000,
+    "base_armor": 3200,
+    "pc50_ranks_0_1_5": [
+      {
+        "armor_bonus": 0,
+        "armor_rank": -1,
+        "armor": 3200,
+        "rating_model": 511,
+        "flat_reduction_model": 511
+      },
+      {
+        "armor_bonus": 25,
+        "armor_rank": 0,
+        "armor": 4000,
+        "rating_model": 456,
+        "flat_reduction_model": 384
+      },
+      {
+        "armor_bonus": 28,
+        "armor_rank": 1,
+        "armor": 4096,
+        "rating_model": 450,
+        "flat_reduction_model": 368
+      },
+      {
+        "armor_bonus": 31,
+        "armor_rank": 2,
+        "armor": 4192,
+        "rating_model": 444,
+        "flat_reduction_model": 353
+      },
+      {
+        "armor_bonus": 34,
+        "armor_rank": 3,
+        "armor": 4288,
+        "rating_model": 439,
+        "flat_reduction_model": 338
+      },
+      {
+        "armor_bonus": 37,
+        "armor_rank": 4,
+        "armor": 4384,
+        "rating_model": 433,
+        "flat_reduction_model": 322
+      },
+      {
+        "armor_bonus": 40,
+        "armor_rank": 5,
+        "armor": 4480,
+        "rating_model": 428,
+        "flat_reduction_model": 307
+      }
+    ],
+    "level_pairs": [
+      {
+        "PC": [
+          50,
+          45
+        ],
+        "predictions_under_rank0_celestial": {
+          "attacker": 456,
+          "target": 431,
+          "min": 431
+        }
+      },
+      {
+        "PC": [
+          45,
+          50
+        ],
+        "predictions_under_rank0_celestial": {
+          "attacker": 431,
+          "target": 456,
+          "min": 431
+        }
+      }
+    ]
+  },
+  "local_magical": {
+    "base_raw": 1000,
+    "spell_armor": 521,
+    "Mage": [
+      865,
+      519,
+      346
+    ],
+    "Paladin": [
+      1000,
+      600,
+      400
+    ],
+    "column_order": [
+      "no Insight",
+      "rank0 Insight",
+      "rank4 Insight"
+    ]
+  }
+}

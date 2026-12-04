@@ -1,0 +1,441 @@
+{
+  "steam_build": 3910747,
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "issues": [
+    1013,
+    975,
+    11
+  ],
+  "observed_steam_paladin": {
+    "level": 18,
+    "max_hp": 7750,
+    "timed_hp_readings_seconds": [
+      [
+        4529.7,
+        7245
+      ],
+      [
+        4530.2,
+        7322
+      ],
+      [
+        4531.2,
+        7399
+      ],
+      [
+        4532.2,
+        7476
+      ],
+      [
+        4533.2,
+        7553
+      ]
+    ],
+    "changes": [
+      77,
+      77,
+      77,
+      77
+    ],
+    "batch_total_observed": 308,
+    "batch_total_with_fractional_carry_min_coefficient": 310,
+    "second_sequence_clamp": [
+      [
+        4535.7,
+        7553
+      ],
+      [
+        4536.2,
+        7630
+      ],
+      [
+        4537.2,
+        7707
+      ],
+      [
+        4538.2,
+        7750
+      ]
+    ],
+    "minimum_floor_model_coefficient": "1/100",
+    "upper_floor_model_coefficient_exclusive": "39/3875",
+    "boundary": "Evidence against carrying fractional HP across full consecutive ticks under this measured floor model. Results for food/talent arithmetic and all modes are still separate."
+  },
+  "proposed_local_calculation": {
+    "peace_base": "MaxHP/100 at an eligible one-second tick, before optional modifiers",
+    "peace_tick": "min(MaxHP-HP, max(0,floor((MaxHP/100+flat)*(1+percent/100))))",
+    "rounding": "Floor each tick without cross-tick fractional carry. Modifier ordering is a candidate; measured normal ticks did not contain an isolated modifier.",
+    "combat": "Certanon fighting gate suppresses passive ticks for both enrolled participants; do not count blocked seconds as owed healing.",
+    "persistence": "Re-read current eligible session, life, max HP and arena/warp state at the commit boundary. Preserve LifeStore CAS. Persist before updating self or sending 661/65. Avoid holding a life lock across transport.",
+    "publication": "Pass configured computed HPRegen to its common snapshot and 661/56 where needed; apply HP changes through 661/65 after a successful write. Exact original panel value during the arena prohibition is open.",
+    "boundary": "Steam peace delay and general in-combat coefficient are unverified. Heal effects, arena round restore and explicit revival use separate paths."
+  },
+  "hp_regen_tree_origins": {
+    "guardian": {
+      "10": {
+        "node_cid": 103049,
+        "pc_sp": [
+          40,
+          0
+        ]
+      },
+      "5": {
+        "node_cid": 103059,
+        "pc_sp": [
+          13,
+          0
+        ]
+      }
+    },
+    "berserker": {
+      "10": {
+        "node_cid": 243090,
+        "pc_sp": [
+          40,
+          0
+        ]
+      },
+      "5": {
+        "node_cid": 244020,
+        "pc_sp": [
+          13,
+          0
+        ]
+      }
+    },
+    "ranger": {
+      "10": {
+        "node_cid": 452090,
+        "pc_sp": [
+          40,
+          0
+        ]
+      },
+      "5": {
+        "node_cid": 453020,
+        "pc_sp": [
+          13,
+          0
+        ]
+      }
+    },
+    "paladin": {
+      "10": {
+        "node_cid": 743090,
+        "pc_sp": [
+          40,
+          0
+        ]
+      },
+      "5": {
+        "node_cid": 744020,
+        "pc_sp": [
+          13,
+          0
+        ]
+      }
+    },
+    "mage": {
+      "10": {
+        "node_cid": 543090,
+        "pc_sp": [
+          40,
+          0
+        ]
+      },
+      "5": {
+        "node_cid": 544020,
+        "pc_sp": [
+          13,
+          0
+        ]
+      }
+    },
+    "assassin": {
+      "10": {
+        "node_cid": 343090,
+        "pc_sp": [
+          40,
+          0
+        ]
+      },
+      "5": {
+        "node_cid": 344020,
+        "pc_sp": [
+          13,
+          0
+        ]
+      }
+    }
+  },
+  "neutral_early_levels": [
+    {
+      "class": "guardian",
+      "pc": 1,
+      "intrinsic_max_hp_candidate": 1575,
+      "peace_tick_candidate": 15,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "guardian",
+      "pc": 5,
+      "intrinsic_max_hp_candidate": 1900,
+      "peace_tick_candidate": 19,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "guardian",
+      "pc": 10,
+      "intrinsic_max_hp_candidate": 2275,
+      "peace_tick_candidate": 22,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "guardian",
+      "pc": 12,
+      "intrinsic_max_hp_candidate": 2425,
+      "peace_tick_candidate": 24,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "berserker",
+      "pc": 1,
+      "intrinsic_max_hp_candidate": 1525,
+      "peace_tick_candidate": 15,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "berserker",
+      "pc": 5,
+      "intrinsic_max_hp_candidate": 1800,
+      "peace_tick_candidate": 18,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "berserker",
+      "pc": 10,
+      "intrinsic_max_hp_candidate": 2150,
+      "peace_tick_candidate": 21,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "berserker",
+      "pc": 12,
+      "intrinsic_max_hp_candidate": 2300,
+      "peace_tick_candidate": 23,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "ranger",
+      "pc": 1,
+      "intrinsic_max_hp_candidate": 1334,
+      "peace_tick_candidate": 13,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "ranger",
+      "pc": 5,
+      "intrinsic_max_hp_candidate": 1541,
+      "peace_tick_candidate": 15,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "ranger",
+      "pc": 10,
+      "intrinsic_max_hp_candidate": 1794,
+      "peace_tick_candidate": 17,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "ranger",
+      "pc": 12,
+      "intrinsic_max_hp_candidate": 1909,
+      "peace_tick_candidate": 19,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "paladin",
+      "pc": 1,
+      "intrinsic_max_hp_candidate": 1575,
+      "peace_tick_candidate": 15,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "paladin",
+      "pc": 5,
+      "intrinsic_max_hp_candidate": 1900,
+      "peace_tick_candidate": 19,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "paladin",
+      "pc": 10,
+      "intrinsic_max_hp_candidate": 2275,
+      "peace_tick_candidate": 22,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "paladin",
+      "pc": 12,
+      "intrinsic_max_hp_candidate": 2425,
+      "peace_tick_candidate": 24,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "mage",
+      "pc": 1,
+      "intrinsic_max_hp_candidate": 1311,
+      "peace_tick_candidate": 13,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "mage",
+      "pc": 5,
+      "intrinsic_max_hp_candidate": 1541,
+      "peace_tick_candidate": 15,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "mage",
+      "pc": 10,
+      "intrinsic_max_hp_candidate": 1840,
+      "peace_tick_candidate": 18,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "mage",
+      "pc": 12,
+      "intrinsic_max_hp_candidate": 1955,
+      "peace_tick_candidate": 19,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "assassin",
+      "pc": 1,
+      "intrinsic_max_hp_candidate": 1450,
+      "peace_tick_candidate": 14,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "assassin",
+      "pc": 5,
+      "intrinsic_max_hp_candidate": 1675,
+      "peace_tick_candidate": 16,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "assassin",
+      "pc": 10,
+      "intrinsic_max_hp_candidate": 1950,
+      "peace_tick_candidate": 19,
+      "parameter_node_hp_regen_percent": 0
+    },
+    {
+      "class": "assassin",
+      "pc": 12,
+      "intrinsic_max_hp_candidate": 2075,
+      "peace_tick_candidate": 20,
+      "parameter_node_hp_regen_percent": 0
+    }
+  ],
+  "saved_active_roster_static_projection": [
+    {
+      "hero": "Hierionguard",
+      "active_stance": 140004,
+      "effective_max_hp_candidate": 18486,
+      "observed_preinstall_max_hp": 14662,
+      "current_selected_parameter_node_hp_regen_percent": 0,
+      "peace_tick_candidate": 184,
+      "peace_if_selected_plus_5": 194,
+      "peace_if_selected_plus_10": 203,
+      "peace_if_selected_plus_5_and_10": 212,
+      "floor_base_before_modifiers_comparison_plus_15": 211,
+      "peace_if_food_plus_400": 924,
+      "fighting_arena_passive_tick_candidate": 0
+    },
+    {
+      "hero": "Rrr",
+      "active_stance": 200020,
+      "effective_max_hp_candidate": 12674,
+      "observed_preinstall_max_hp": 4950,
+      "current_selected_parameter_node_hp_regen_percent": 0,
+      "peace_tick_candidate": 126,
+      "peace_if_selected_plus_5": 133,
+      "peace_if_selected_plus_10": 139,
+      "peace_if_selected_plus_5_and_10": 145,
+      "floor_base_before_modifiers_comparison_plus_15": 144,
+      "peace_if_food_plus_400": 633,
+      "fighting_arena_passive_tick_candidate": 0
+    },
+    {
+      "hero": "Bobby",
+      "active_stance": 400010,
+      "effective_max_hp_candidate": 10787,
+      "observed_preinstall_max_hp": 10787,
+      "current_selected_parameter_node_hp_regen_percent": 0,
+      "peace_tick_candidate": 107,
+      "peace_if_selected_plus_5": 113,
+      "peace_if_selected_plus_10": 118,
+      "peace_if_selected_plus_5_and_10": 124,
+      "floor_base_before_modifiers_comparison_plus_15": 123,
+      "peace_if_food_plus_400": 539,
+      "fighting_arena_passive_tick_candidate": 0
+    },
+    {
+      "hero": "Paladin",
+      "active_stance": 700010,
+      "effective_max_hp_candidate": 16125,
+      "observed_preinstall_max_hp": 16125,
+      "current_selected_parameter_node_hp_regen_percent": 0,
+      "peace_tick_candidate": 161,
+      "peace_if_selected_plus_5": 169,
+      "peace_if_selected_plus_10": 177,
+      "peace_if_selected_plus_5_and_10": 185,
+      "floor_base_before_modifiers_comparison_plus_15": 185,
+      "peace_if_food_plus_400": 806,
+      "fighting_arena_passive_tick_candidate": 0
+    },
+    {
+      "hero": "MagePedik",
+      "active_stance": 502,
+      "effective_max_hp_candidate": 11063,
+      "observed_preinstall_max_hp": 5000,
+      "current_selected_parameter_node_hp_regen_percent": 0,
+      "peace_tick_candidate": 110,
+      "peace_if_selected_plus_5": 116,
+      "peace_if_selected_plus_10": 121,
+      "peace_if_selected_plus_5_and_10": 127,
+      "floor_base_before_modifiers_comparison_plus_15": 126,
+      "peace_if_food_plus_400": 553,
+      "fighting_arena_passive_tick_candidate": 0
+    },
+    {
+      "hero": "atsasin",
+      "active_stance": 300020,
+      "effective_max_hp_candidate": 11725,
+      "observed_preinstall_max_hp": 4250,
+      "current_selected_parameter_node_hp_regen_percent": 0,
+      "peace_tick_candidate": 117,
+      "peace_if_selected_plus_5": 123,
+      "peace_if_selected_plus_10": 128,
+      "peace_if_selected_plus_5_and_10": 134,
+      "floor_base_before_modifiers_comparison_plus_15": 134,
+      "peace_if_food_plus_400": 586,
+      "fighting_arena_passive_tick_candidate": 0
+    }
+  ],
+  "input_sha256": {
+    "steam-core-progression-1-50.json": "3df05a47aae8da0ade06c7741c30dbb88bf445aaba2e384b1d0ec02b62f1e5db",
+    "installed-681d4c7a-hp-recovery-current-roster-controls.json": "b00fd576fb12c34433fe1717ad8b83e239e7b429124b564e33ad203285d7f8e5",
+    "steam-3910747-parameter-node-origin-prerequisites.json": "8d2f74b3cdb1797a456244f9b385e553b1001a5b44f354f6d9a2ca1fbef5d867",
+    "steam-resource-tick-paladin-lv18-hud.png": "1379d5c52d81cb3f7135775a1c7dcb99f2fb2beebde650b407cc1c8ddca04cd7",
+    "steam-resource-tick-calibration.json": "9f7fbe6e01574967848eac5ec334d29e7dd8d12dfed4d45c8fb5aa419c0c632c"
+  },
+  "installed_source_sha256": {
+    "server/starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "server/life_store.py": "646cdad04bf00425f36deda605145f1d54e5f876b82ef7332c4ef91602ee7680",
+    "server/arena_world.py": "32298d45cf1d5edaa095419bb7acc705fac8c7f053ae2b030d58cb342d0f98b5",
+    "server/bless_protocol/world_entry_fields.json": "cd7fd31a01e9703c6a12b20b6311a58649b8b1f3e33679fadac3137065184f84",
+    "server/bless_protocol/level_update_fields.json": "235e7941c83b9d574702763ed9ca2c06cabb6bfd9d016765d0dd6a528d2afe2f"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "scope": "Historical original Steam early Assassin. Effective HP directly observed in HUD at Lv10, and a separately calibrated estimate at Lv12. Static item and Abilities comparison uses final 3910747 data. Target server-side equivalence remains unverified.",
+  "BloodReya": {
+    "source": {
+      "url": "https://www.youtube.com/watch?v=r7-ysmS1_uo&t=3602s",
+      "game": "Bless Online original Steam",
+      "upload_date": "2018-10-24",
+      "class": "Assassin",
+      "name": "BloodReya"
+    },
+    "observed_HUD": {
+      "columns": [
+        "level",
+        "Gear Score",
+        "maximum_HP",
+        "source_seconds_approx"
+      ],
+      "rows": [
+        [
+          6,
+          708,
+          2750,
+          627
+        ],
+        [
+          7,
+          708,
+          2825,
+          1812
+        ],
+        [
+          8,
+          708,
+          2875,
+          2412
+        ],
+        [
+          9,
+          708,
+          2925,
+          2495
+        ],
+        [
+          9,
+          1028,
+          2925,
+          2652
+        ],
+        [
+          10,
+          1028,
+          2975,
+          3602
+        ]
+      ]
+    },
+    "direct_weapon_swap": {
+      "seconds_approx": 2612,
+      "printed_events": 2,
+      "item": "Dagger of the Trainee",
+      "Agility_per_item": 18,
+      "average_weapon_attack_damage_delta_per_item": 21,
+      "score_reconciliation": "1028 = 560 armor + 2×234 daggers, whereas 708 = 560 armor + 2×74 starter daggers.",
+      "hp_unchanged_at_same_level": 2925
+    },
+    "direct_growth_9_to_10": {
+      "Strength": 1,
+      "Agility": 2,
+      "Vitality": 2,
+      "Frenzy": 1,
+      "before_after_HP": [
+        2925,
+        2975
+      ],
+      "Gear Score": 1028
+    },
+    "observed_ability_at_10_after_purchase": {
+      "Agility": 40,
+      "Vitality": 0,
+      "readable_summary": "Increases Agility 40 is the only line."
+    },
+    "intrinsic_HP_and_vitality_under_match": {
+      "class_coefficient": 25,
+      "gear_Vitality": 41,
+      "HP_at_level_10_exact_obs": 2975,
+      "base_HP_at_level_10_conditional": 1950,
+      "base_Vitality_level_10_conditional": 78,
+      "condition": "Use 25 HP per Vitality, the calibrated +41 Vitality Blackknot bundle and no passive Vitality beyond it. The two daggers add only Agility and weapon damage. An equivalent chest in the bag has the same gear and stat values."
+    }
+  },
+  "Ferryn": {
+    "sources": {
+      "level_12_item_and_hit_sequence": "https://www.youtube.com/watch?v=3qSwZfs3rhs&t=1045s",
+      "upload_dates": [
+        "2018-09-01",
+        "2018-09-06"
+      ],
+      "Abilities_and_weapons": "https://www.youtube.com/watch?v=W9GMq2CnfyQ&t=1699s"
+    },
+    "level11_initial": {
+      "Gear Score": 748,
+      "conditional_matching_items": "2 × Dagger of the Trainee 234 plus three Light pieces 110+108+62. The chest has 8 Vitality, legs have 9 under the later equip-log correction, boots have 6.",
+      "observed_saved_tactic": {
+        "Vitality": 100,
+        "other_visible_stat_modifiers": []
+      },
+      "HP_bar_before_after_save_px": [
+        232,
+        118
+      ],
+      "observed_fill_ratio": 0.5086206896551724,
+      "candidate_HP_before_after": [
+        2600,
+        5100
+      ],
+      "candidate_after_ratio": 0.5098039215686274,
+      "limits": "Left allocation real; only approximate relative bar, with subpixel and animation effects."
+    },
+    "direct_equipped_weapons_before_level12": {
+      "name": "Knife of the Trainee",
+      "both_hands": true,
+      "per_weapon_Gear_Score": 374,
+      "per_weapon_Agility": 21,
+      "before_armor_change_Gear_Score": 1028
+    },
+    "new_seventh_item_observed_wording": {
+      "name": "Soulbinding Shoes of the Wild",
+      "stats_diff": {
+        "Physical Defense": 22,
+        "Agility": 1,
+        "Vitality": 1
+      },
+      "old_boots": "Blackknot Footwraps of the Trainee",
+      "score_before_after": [
+        1657,
+        1701
+      ]
+    },
+    "level12_same_stat_upgrade_gear_normalization": {
+      "gear_score_full_sequence": [
+        1028,
+        1356,
+        1432,
+        1533,
+        1657,
+        1701
+      ],
+      "score_terms_before_and_after": "The first score is 748 weapons + 280 armor. The final score is 748 weapons + 953 armor.",
+      "armor_VIT_before_after": [
+        23,
+        48
+      ],
+      "full_armor_stat_increase_Vitality": 25,
+      "known_seventh_item_delta_Vitality": 1,
+      "candidate_intrinsic_Vitality": 83,
+      "active_Vitality_if_L11_tactic_kept": 100,
+      "modeled_HP_pre_post_upgrade_if_tactic_kept": [
+        5150,
+        5775
+      ],
+      "modeled_final_HP_if_0_50_100_bonus": [
+        3275,
+        4525,
+        5775
+      ],
+      "limits": "Next video begins with the same character. The +100 nodes were directly shown at Lv11 and are inferred to persist at Lv12. The stat display of max HP is hidden in this PvE recording."
+    },
+    "level12_independent_damage_calibration": {
+      "Gear Score": 1701,
+      "verified_level": 12,
+      "columns": [
+        "time_before",
+        "damage_float_time",
+        "time_after",
+        "damage",
+        "width_before",
+        "width_after"
+      ],
+      "rows": [
+        [
+          1045.67,
+          1045.82,
+          1046.42,
+          202,
+          184,
+          176
+        ],
+        [
+          1100.75,
+          1101.2,
+          1101.75,
+          154,
+          168,
+          161
+        ]
+      ],
+      "full_width_approx_px": 232,
+      "approximate_HP_intersection_with_two_px_width_change_slack": [
+        4666,
+        7176
+      ],
+      "per_hit_compatibility_intervals_with_px_slack": [
+        [
+          4666.2,
+          7844.333333333333
+        ],
+        [
+          3952.6666666666665,
+          7176.4
+        ]
+      ],
+      "method": "At stable frames identify the final column x with at least three orange samples from y652..656 after x546. The color mask has R>125, R>G+40, G>B+10, and 10R>12G. Use damage×full_width / width_drop, allowing 231–233 full width and ±2 px in each drop. Health regeneration, combat flashes and rounding limit precision.",
+      "inference": "With the isolated selected hits the inferred interval contains 5775 and leaves 3275 or 4525 below the lower endpoint. Under the fixed gear and no other effects this supports two +50 nodes remaining in Lv12. It does not directly read an exact raw game-panel value."
+    }
+  },
+  "sources": {
+    "BloodReya_known_level6_battle_gear": {
+      "file": "assassin-bloodreya-oct2018-level6-fp50-light-equipment.json",
+      "sha256": "d7d15b93ed48b2add972aeace13e27055a48aa8c1ac0c0f50df5915a3d56bd2c"
+    },
+    "BloodReya_early": {
+      "file": "assassin-bloodreya-oct2018-level1-level5-hp-and-fp.json",
+      "sha256": "eeec4f20c1d80b7b3b7acd9c0783a74fec9bdd3aaa416e9aac599e23c9dad090"
+    },
+    "Ferryn_level12_earlier_six_log": {
+      "file": "assassin-level11-12-sep2018-growth-equipment.json",
+      "sha256": "3a8d27b1c0b2a07490cae3e543dcfd9e25173396a0ce6b52b9574b66d3e0a768"
+    },
+    "BlackFox_full_light_armor_scalars": {
+      "file": "assassin-blackfox-level14-equipment-fighting-power-agi-boundary.json",
+      "sha256": "ed93cde4900cd30f9a4a2a8ce9d0147c0427619fb57d08e848a2f7ef6e09b5cb"
+    },
+    "original_growth": {
+      "file": "original-observed-primary-growth-index.json",
+      "sha256": "7ec06ab54fb289c021de1c851cfad221a4786bd57d426049d7519e337234f899"
+    }
+  },
+  "frames": {
+    "BloodReya_level10_HP": {
+      "file": "assassin-level10-12-bloodreya-level10-exact-hp.png",
+      "sha256": "2e92a8f0c9b8f05f54bd66c3e5e6c8f81f670fe044dc3078b390b33299e2e92b",
+      "source_seconds_approx": 3602
+    },
+    "BloodReya_dagger_swap": {
+      "file": "assassin-level10-12-bloodreya-level9-two-dagger-swaps.png",
+      "sha256": "e90490f91559e254757f2b4bee4a60b6cb04ca5aba55ba6e35f262e6c93203e3",
+      "source_seconds_approx": 2612
+    },
+    "BloodReya_level10_entry": {
+      "file": "assassin-level10-12-bloodreya-level10-growth-log.png",
+      "sha256": "677bff92c9cf732deee8306790d9485717d8106d13fc61b643fdc493614a3a91",
+      "source_seconds_approx": 2987
+    },
+    "BloodReya_level10_tactic": {
+      "file": "assassin-level10-12-bloodreya-level10-ability.png",
+      "sha256": "43922759fb609b4b6a096ff80fa6b82243980338cd660bd0f8e78f9b96889fd9",
+      "source_seconds_approx": 3260
+    },
+    "Ferryn_level11_tactic": {
+      "file": "assassin-level10-12-ferryn-level11-plus100-tactic.png",
+      "sha256": "05400198af7d585eda71a78baff5eb77a18bdbc951724714303e34b6c9cf2614",
+      "source_seconds_approx": 1699.55
+    },
+    "Ferryn_daggers": {
+      "file": "assassin-level10-12-ferryn-level11-main-and-offhand.png",
+      "sha256": "f2c45f7c3251b4b876ae21e0967cba1d7d341a7f9b9748eba11ec27366515f80",
+      "source_seconds_approx": 1722
+    },
+    "Ferryn_seventh_slot": {
+      "file": "assassin-level10-12-ferryn-level12-boots-log.png",
+      "sha256": "e5e9169524d52b97ecdbfaa492eadcba96b17f308bea7c5d18e649e631e818e6",
+      "source_seconds_approx": 880.98
+    },
+    "Ferryn_level12_damage": {
+      "file": "assassin-level10-12-ferryn-level12-damage-controls.png",
+      "sha256": "a06d15ff0e7f07f2d79ea6e746bf317224dbad31fda247313aada79842fade11"
+    }
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "scope": "Current installed arithmetic for projections on 16:01 saved equipment, 50v50. No game or server connection.",
+  "release_sha": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "snapshot_local_time": "2026-11-20 16:01 MSK",
+  "physical_mitigation_formula": "Armor/(Armor + 100 + 65*attacker_level)",
+  "spell_armor_rate_formula": "SpellArmor/(SpellArmor + 100 + 65*attacker_level) when channel is enabled",
+  "runtime_rules": {
+    "physical_direct": "the six PC defender classes use the common physical handler",
+    "direct_magical_arena": "class must be mage and damage_type magical",
+    "periodic_arena": "class must be mage and amount nonzero; no additional magic-type test in this branch",
+    "npc_to_player_magical": "no SpellArmor multiplier in common incoming handler",
+    "paladin_direct_magical_arena": "SpellArmor stage skipped",
+    "panel_fields_without_effective_producer": [
+      "ArmorReduce",
+      "SpellArmorReduce"
+    ],
+    "packet_delta_ids": {
+      "ArmorReduce": 51,
+      "SpellArmorReduce": 52
+    }
+  },
+  "equipment_rows": {
+    "Hierionguard": {
+      "armor": 5281,
+      "spell_armor": 0,
+      "items": [
+        {
+          "slot": 0,
+          "cid": 11101001,
+          "armor": 0,
+          "spell_armor": 0
+        },
+        {
+          "slot": 1,
+          "cid": 11221001,
+          "armor": 63,
+          "spell_armor": 0
+        },
+        {
+          "slot": 2,
+          "cid": 21650191,
+          "armor": 848,
+          "spell_armor": 0
+        },
+        {
+          "slot": 3,
+          "cid": 21650193,
+          "armor": 1044,
+          "spell_armor": 0
+        },
+        {
+          "slot": 4,
+          "cid": 21650195,
+          "armor": 456,
+          "spell_armor": 0
+        },
+        {
+          "slot": 5,
+          "cid": 21650194,
+          "armor": 978,
+          "spell_armor": 0
+        },
+        {
+          "slot": 6,
+          "cid": 21650197,
+          "armor": 587,
+          "spell_armor": 0
+        },
+        {
+          "slot": 7,
+          "cid": 21650192,
+          "armor": 783,
+          "spell_armor": 0
+        },
+        {
+          "slot": 8,
+          "cid": 21650196,
+          "armor": 522,
+          "spell_armor": 0
+        }
+      ]
+    },
+    "Rrr": {
+      "armor": 147,
+      "spell_armor": 0,
+      "items": [
+        {
+          "slot": 0,
+          "cid": 11141001,
+          "armor": 0,
+          "spell_armor": 0
+        },
+        {
+          "slot": 3,
+          "cid": 21510013,
+          "armor": 59,
+          "spell_armor": 0
+        },
+        {
+          "slot": 5,
+          "cid": 21510014,
+          "armor": 55,
+          "spell_armor": 0
+        },
+        {
+          "slot": 6,
+          "cid": 21510017,
+          "armor": 33,
+          "spell_armor": 0
+        }
+      ]
+    },
+    "Bobby": {
+      "armor": 128,
+      "spell_armor": 0,
+      "items": [
+        {
+          "slot": 0,
+          "cid": 11211001,
+          "armor": 0,
+          "spell_armor": 0
+        },
+        {
+          "slot": 3,
+          "cid": 21410013,
+          "armor": 51,
+          "spell_armor": 0
+        },
+        {
+          "slot": 5,
+          "cid": 21410014,
+          "armor": 48,
+          "spell_armor": 0
+        },
+        {
+          "slot": 6,
+          "cid": 21410017,
+          "armor": 29,
+          "spell_armor": 0
+        }
+      ]
+    },
+    "Paladin": {
+      "armor": 298,
+      "spell_armor": 0,
+      "items": [
+        {
+          "slot": 0,
+          "cid": 11111001,
+          "armor": 0,
+          "spell_armor": 0
+        },
+        {
+          "slot": 1,
+          "cid": 11221001,
+          "armor": 63,
+          "spell_armor": 0
+        },
+        {
+          "slot": 2,
+          "cid": 21510011,
+          "armor": 48,
+          "spell_armor": 0
+        },
+        {
+          "slot": 4,
+          "cid": 21510015,
+          "armor": 26,
+          "spell_armor": 0
+        },
+        {
+          "slot": 5,
+          "cid": 21510014,
+          "armor": 55,
+          "spell_armor": 0
+        },
+        {
+          "slot": 6,
+          "cid": 21510017,
+          "armor": 33,
+          "spell_armor": 0
+        },
+        {
+          "slot": 7,
+          "cid": 21510012,
+          "armor": 44,
+          "spell_armor": 0
+        },
+        {
+          "slot": 8,
+          "cid": 21510016,
+          "armor": 29,
+          "spell_armor": 0
+        }
+      ]
+    },
+    "MagePedik": {
+      "armor": 91,
+      "spell_armor": 10,
+      "items": [
+        {
+          "slot": 0,
+          "cid": 11171001,
+          "armor": 0,
+          "spell_armor": 0
+        },
+        {
+          "slot": 3,
+          "cid": 21310013,
+          "armor": 37,
+          "spell_armor": 4
+        },
+        {
+          "slot": 5,
+          "cid": 21310014,
+          "armor": 34,
+          "spell_armor": 4
+        },
+        {
+          "slot": 6,
+          "cid": 21310017,
+          "armor": 20,
+          "spell_armor": 2
+        }
+      ]
+    },
+    "atsasin": {
+      "armor": 128,
+      "spell_armor": 0,
+      "items": [
+        {
+          "slot": 0,
+          "cid": 11131001,
+          "armor": 0,
+          "spell_armor": 0
+        },
+        {
+          "slot": 1,
+          "cid": 11131001,
+          "armor": 0,
+          "spell_armor": 0
+        },
+        {
+          "slot": 3,
+          "cid": 21410013,
+          "armor": 51,
+          "spell_armor": 0
+        },
+        {
+          "slot": 5,
+          "cid": 21410014,
+          "armor": 48,
+          "spell_armor": 0
+        },
+        {
+          "slot": 6,
+          "cid": 21410017,
+          "armor": 29,
+          "spell_armor": 0
+        }
+      ]
+    }
+  },
+  "stance_projections": [
+    {
+      "hero": "Hierionguard",
+      "tactic_cid": 140001,
+      "tactic": "Gladiatorial",
+      "armor": 5281,
+      "armor_reduce_target_lv50_fraction": 0.6118642104043563,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 388.1357895956436,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "Hierionguard",
+      "tactic_cid": 140002,
+      "tactic": "Charge",
+      "armor": 4752,
+      "armor_reduce_target_lv50_fraction": 0.5865218464576648,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 413.47815354233524,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "Rrr",
+      "tactic_cid": 200010,
+      "tactic": "Gale",
+      "armor": 147,
+      "armor_reduce_target_lv50_fraction": 0.042036030883614524,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 957.9639691163854,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "Rrr",
+      "tactic_cid": 200020,
+      "tactic": "Anger",
+      "armor": 147,
+      "armor_reduce_target_lv50_fraction": 0.042036030883614524,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 957.9639691163854,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "Paladin",
+      "tactic_cid": 700010,
+      "tactic": "Protection",
+      "armor": 298,
+      "armor_reduce_target_lv50_fraction": 0.08168859649122807,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 918.311403508772,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "Paladin",
+      "tactic_cid": 700020,
+      "tactic": "Interruption",
+      "armor": 298,
+      "armor_reduce_target_lv50_fraction": 0.08168859649122807,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 918.311403508772,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "Bobby",
+      "tactic_cid": 400010,
+      "tactic": "Ranged",
+      "armor": 128,
+      "armor_reduce_target_lv50_fraction": 0.03680276020701553,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 963.1972397929844,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "Bobby",
+      "tactic_cid": 400020,
+      "tactic": "Snipe",
+      "armor": 128,
+      "armor_reduce_target_lv50_fraction": 0.03680276020701553,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 963.1972397929844,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "MagePedik",
+      "tactic_cid": 501,
+      "tactic": "Flame",
+      "armor": 91,
+      "armor_reduce_target_lv50_fraction": 0.026445800639349027,
+      "spell_armor": 10,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.002976190476190476,
+      "physical_damage_1000_after_only_armor": 973.554199360651,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 997.0238095238095,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "MagePedik",
+      "tactic_cid": 504,
+      "tactic": "Mixed Elements Tactic A",
+      "armor": 91,
+      "armor_reduce_target_lv50_fraction": 0.026445800639349027,
+      "spell_armor": 10,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.002976190476190476,
+      "physical_damage_1000_after_only_armor": 973.554199360651,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 997.0238095238095,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "atsasin",
+      "tactic_cid": 300010,
+      "tactic": "Assassinate",
+      "armor": 128,
+      "armor_reduce_target_lv50_fraction": 0.03680276020701553,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 963.1972397929844,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    },
+    {
+      "hero": "atsasin",
+      "tactic_cid": 300020,
+      "tactic": "Withstand",
+      "armor": 147,
+      "armor_reduce_target_lv50_fraction": 0.042036030883614524,
+      "spell_armor": 0,
+      "spell_armor_reduce_target_lv50_applies_to_direct_mage_fraction": 0.0,
+      "physical_damage_1000_after_only_armor": 957.9639691163854,
+      "direct_magical_mage_damage_1000_after_only_spell_armor": 1000.0,
+      "direct_magical_paladin_damage_1000_after_spell_armor_stage_installed": 1000
+    }
+  ],
+  "provenance": [
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/database-backups/bless.sqlite3",
+      "sha256": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/server-source.zip",
+      "sha256": "f73d7ede920a5c9c22f81b58f9dfd2a53f2f2c979dbcc88cae053510c1d2f288"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/installed-receipt.json",
+      "sha256": "ea77f9f6fc04b989136ef3e0e998a05efeada4438c103d68863b4600f2f21b5b"
+    }
+  ]
+}

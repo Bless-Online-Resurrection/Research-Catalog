@@ -1,0 +1,631 @@
+{
+  "dialogues": [
+    {
+      "tag": "dialogInfo",
+      "attributes": {
+        "dialog_id": "510548",
+        "code_name": "M08_Lamaria_01_G2",
+        "npc_codename": "M08_Lamaria_01"
+      },
+      "children": [
+        {
+          "tag": "dialog_text",
+          "attributes": {
+            "talker": "M08_Lamaria_01",
+            "text": "$*dialogInfo-M08_Lamaria_01_G2-text-M08_Lamaria_01"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-M08_Lamaria_01_G2-selection_text-M08_Lamaria_01"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-M08_Lamaria_01_G2-selection_text-M08_Lamaria_01-0"
+          },
+          "children": [
+            {
+              "tag": "function",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "additem",
+                  "attributes": {
+                    "item": "M08_pin",
+                    "count": "1"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "dialogInfo",
+      "attributes": {
+        "dialog_id": "510677",
+        "code_name": "N08_Narcelia_G2",
+        "npc_codename": "N08_Narcelia"
+      },
+      "children": [
+        {
+          "tag": "dialog_text",
+          "attributes": {
+            "talker": "N08_Narcelia",
+            "text": "$*dialogInfo-N08_Narcelia_G2-text-N08_Narcelia"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-N08_Narcelia_G2-selection_text-N08_Narcelia"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-N08_Narcelia_G2-selection_text-N08_Narcelia-0"
+          },
+          "children": [
+            {
+              "tag": "function",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "additem",
+                  "attributes": {
+                    "item": "N08_pin",
+                    "count": "1"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "quests": [
+    {
+      "tag": "questInfo",
+      "attributes": {
+        "quest_id": "51007",
+        "name": "N08S102_U",
+        "local_name": "$*questInfo-N08S102_U-local_name",
+        "level_min": "42",
+        "level_recommended": "43",
+        "level_max": "60",
+        "recommended_PC_number": "1",
+        "quest_type": "story",
+        "location_type": "N08_Saltus_North",
+        "time_limit": "0",
+        "sequential_Objective": "false",
+        "selective_count": "0",
+        "text_objective_summary": "$*questInfo-N08S102_U-text_objective_summary",
+        "reward_money": "0",
+        "reward_experience": "0",
+        "repeatable": "false",
+        "repeatcount": "0",
+        "max_repeatcount": "0",
+        "abandon_possible": "true",
+        "minimum_diameter": "0",
+        "merge_volume_distance": "0",
+        "filter_out": "false",
+        "apply_build": "true",
+        "apply_build_KOR": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "children": [
+        {
+          "tag": "additional_mapinfo",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "TargetNPC",
+              "attributes": {
+                "npc_type": "N08_Narcelia",
+                "obj_index": "0",
+                "area_type": "Normal"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_giver",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "auto",
+              "attributes": {},
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_rewarder",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "auto",
+              "attributes": {},
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "essencial_objective",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "getitem",
+              "attributes": {
+                "item": "N08_pin",
+                "count": "1",
+                "summary": "$*questInfo-N08S102_U-summary",
+                "navi": "navi_on",
+                "path": "path_on"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "questInfo",
+      "attributes": {
+        "quest_id": "51000",
+        "name": "N08S102_H",
+        "local_name": "$*questInfo-N08S102_H-local_name",
+        "level_min": "42",
+        "level_recommended": "43",
+        "level_max": "60",
+        "recommended_PC_number": "1",
+        "quest_type": "story",
+        "location_type": "N08_Saltus_North",
+        "time_limit": "0",
+        "sequential_Objective": "false",
+        "selective_count": "0",
+        "text_objective_summary": "$*questInfo-N08S102_H-text_objective_summary",
+        "reward_money": "0",
+        "reward_experience": "0",
+        "repeatable": "false",
+        "repeatcount": "0",
+        "max_repeatcount": "0",
+        "abandon_possible": "true",
+        "minimum_diameter": "0",
+        "merge_volume_distance": "0",
+        "filter_out": "false",
+        "apply_build": "true",
+        "apply_build_KOR": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "children": [
+        {
+          "tag": "additional_mapinfo",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "TargetNPC",
+              "attributes": {
+                "npc_type": "M08_Lamaria",
+                "obj_index": "0",
+                "area_type": "Normal"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_giver",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "auto",
+              "attributes": {},
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_rewarder",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "auto",
+              "attributes": {},
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "essencial_objective",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "getitem",
+              "attributes": {
+                "item": "M08_pin",
+                "count": "1",
+                "summary": "$*questInfo-N08S102_H-summary",
+                "navi": "navi_on",
+                "path": "path_on"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "questInfo",
+      "attributes": {
+        "quest_id": "51555",
+        "name": "N08N114_S",
+        "local_name": "$*questInfo-N08N114_S-local_name",
+        "level_min": "42",
+        "level_recommended": "43",
+        "level_max": "60",
+        "recommended_PC_number": "1",
+        "quest_type": "episode",
+        "location_type": "N08_Herden_Forest",
+        "time_limit": "0",
+        "sequential_Objective": "false",
+        "selective_count": "0",
+        "text_objective_summary": "$*questInfo-N08N114_S-text_objective_summary",
+        "reward_money": "1060",
+        "reward_experience": "1690",
+        "repeatable": "false",
+        "repeatcount": "0",
+        "max_repeatcount": "0",
+        "abandon_possible": "true",
+        "minimum_diameter": "0",
+        "merge_volume_distance": "0",
+        "filter_out": "true",
+        "apply_build": "true",
+        "apply_build_KOR": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "children": [
+        {
+          "tag": "additional_mapinfo",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "TargetNPC",
+              "attributes": {
+                "npc_type": "N08_Ariane",
+                "obj_index": "0",
+                "area_type": "Normal"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_giver",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "NPC",
+              "attributes": {
+                "npc_type": "N08_Narcelia"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_rewarder",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "auto",
+              "attributes": {},
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "accept_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "N08N112_S",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "accept_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "N08N113_S",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "offer_list",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "item",
+              "attributes": {
+                "item": "N08_pin",
+                "count": "1",
+                "pcclass": "none"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "essencial_objective",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "talk",
+              "attributes": {
+                "npc": "N08_Ariane",
+                "summary": "$*questInfo-N08N114_S-summary",
+                "navi": "navi_on",
+                "path": "path_on"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "questInfo",
+      "attributes": {
+        "quest_id": "52555",
+        "name": "M08N104_S",
+        "local_name": "$*questInfo-M08N104_S-local_name",
+        "level_min": "42",
+        "level_recommended": "43",
+        "level_max": "60",
+        "recommended_PC_number": "1",
+        "quest_type": "episode",
+        "location_type": "M08_Hunterbug_Forest",
+        "time_limit": "0",
+        "sequential_Objective": "false",
+        "selective_count": "0",
+        "text_objective_summary": "$*questInfo-M08N104_S-text_objective_summary",
+        "reward_money": "1060",
+        "reward_experience": "1690",
+        "repeatable": "false",
+        "repeatcount": "0",
+        "max_repeatcount": "0",
+        "abandon_possible": "true",
+        "minimum_diameter": "0",
+        "merge_volume_distance": "0",
+        "filter_out": "true",
+        "apply_build": "true",
+        "apply_build_KOR": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "children": [
+        {
+          "tag": "additional_mapinfo",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "TargetNPC",
+              "attributes": {
+                "npc_type": "N08_Ariane",
+                "obj_index": "0",
+                "area_type": "Normal"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_giver",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "NPC",
+              "attributes": {
+                "npc_type": "M08_Lamaria_01"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_rewarder",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "auto",
+              "attributes": {},
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "accept_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "M08N102_S",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "accept_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "M08N103_S",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "offer_list",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "item",
+              "attributes": {
+                "item": "M08_pin",
+                "count": "1",
+                "pcclass": "none"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "essencial_objective",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "talk",
+              "attributes": {
+                "npc": "N08_Ariane",
+                "summary": "$*questInfo-M08N104_S-summary",
+                "navi": "navi_on",
+                "path": "path_on"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "tag": "itemInfo",
+      "attributes": {
+        "item_id": "50982",
+        "name": "N08_pin",
+        "name_k": "$*itemInfo-N08_pin-name_k",
+        "description_k": "$*itemInfo-N08_pin-description_k",
+        "item_category": "Quest_collect",
+        "tablet_material_category": "nil",
+        "icon_index": "250097",
+        "grade": "common",
+        "onuse_skill": "nil",
+        "enable_sale": "false",
+        "buy_price": "20",
+        "sell_price": "0",
+        "cinis_bonus_modifier": "0",
+        "gold_bonus_modifier": "0",
+        "destroyable": "true",
+        "bondingType": "OnGet",
+        "stackable": "1000",
+        "max_holding_count": "1000",
+        "equip_category": "none",
+        "usable_realm": "none",
+        "usable_minlv": "0",
+        "usable_maxlv": "0",
+        "legend_optpool": "nil",
+        "max_potential_lv": "0",
+        "item_set_name": "nil",
+        "exchange_auto_fill": "false",
+        "socketset_link": "nil",
+        "rune_link": "nil",
+        "rune_type": "nil",
+        "rune_level": "0",
+        "exchange_limit_price_preset": "nil",
+        "repair_cost": "0",
+        "desynthesizable": "false",
+        "desynthesis_slot_min": "0",
+        "desynthesis_great_success_chance": "0",
+        "max_equip_evolution": "0",
+        "gear_score": "0"
+      },
+      "children": []
+    },
+    {
+      "tag": "itemInfo",
+      "attributes": {
+        "item_id": "51004",
+        "name": "M08_pin",
+        "name_k": "$*itemInfo-M08_pin-name_k",
+        "description_k": "$*itemInfo-M08_pin-description_k",
+        "item_category": "Quest_collect",
+        "tablet_material_category": "nil",
+        "icon_index": "250013",
+        "grade": "common",
+        "onuse_skill": "nil",
+        "enable_sale": "false",
+        "buy_price": "20",
+        "sell_price": "0",
+        "cinis_bonus_modifier": "0",
+        "gold_bonus_modifier": "0",
+        "destroyable": "true",
+        "bondingType": "OnGet",
+        "stackable": "1000",
+        "max_holding_count": "1000",
+        "equip_category": "none",
+        "usable_realm": "none",
+        "usable_minlv": "0",
+        "usable_maxlv": "0",
+        "legend_optpool": "nil",
+        "max_potential_lv": "0",
+        "item_set_name": "nil",
+        "exchange_auto_fill": "false",
+        "socketset_link": "nil",
+        "rune_link": "nil",
+        "rune_type": "nil",
+        "rune_level": "0",
+        "exchange_limit_price_preset": "nil",
+        "repair_cost": "0",
+        "desynthesizable": "false",
+        "desynthesis_slot_min": "0",
+        "desynthesis_great_success_chance": "0",
+        "max_equip_evolution": "0",
+        "gear_score": "0"
+      },
+      "children": []
+    }
+  ],
+  "sources_sha256": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\DialogInfo.xml": "c5c49369adda71702166122788afc86c22d34c15ad34a12cebbd6dac99c689f5",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+  },
+  "facts": [
+    "В M08_Lamaria_01_G2 510548 есть additem M08_pin ×1.",
+    "В N08_Narcelia_G2 510677 есть additem N08_pin ×1.",
+    "Дополнительно offer_list соответствующих побочных заданий M08N104_S и N08N114_S содержит соответствующий предмет."
+  ],
+  "limits": "Наличие функций и offer_list не доказывает их доступность, фактическую выдачу или конкретный выбранный путь. M08_Lamaria и M08_Lamaria_01 — разные исходные имена, отождествление требует подтверждения. Фракция и ID события в видео неизвестны."
+}

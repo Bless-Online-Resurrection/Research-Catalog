@@ -1,0 +1,146 @@
+{
+  "source": {
+    "uploader": "Lyneaor",
+    "public_client_release_window": "steam-3910747-public-release-window.json"
+  },
+  "character": {
+    "class": "Paladin",
+    "race": "Mascu"
+  },
+  "field_order": [
+    "Strength",
+    "Agility",
+    "Intelligence",
+    "Wisdom",
+    "Stamina",
+    "Technique",
+    "Balance",
+    "Quickness"
+  ],
+  "events": [
+    {
+      "url": "https://www.youtube.com/watch?v=lXdahIvVIHY&t=1002s",
+      "episode": 2,
+      "quest": "Severus in the Dungeon",
+      "before": {
+        "video_seconds_approx": 944,
+        "level": 6,
+        "gear_score": 212,
+        "maximum_health": 2125,
+        "maximum_mana": 126
+      },
+      "after": {
+        "video_seconds_approx": 1002,
+        "level": 7,
+        "gear_score": 212,
+        "maximum_health": 2200,
+        "maximum_mana": 140
+      },
+      "effective_delta_by_field": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "maximum_health_difference": 75,
+      "maximum_mana_difference": 14,
+      "image": "paladin-level6-7-august-growth.png"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=359s",
+      "episode": 3,
+      "quest": "A Teacher of Principles",
+      "before": {
+        "video_seconds_approx": 274,
+        "level": 7,
+        "gear_score": 741,
+        "maximum_health": 3075,
+        "maximum_mana": 308
+      },
+      "after": {
+        "video_seconds_approx": 359,
+        "level": 8,
+        "gear_score": 741,
+        "maximum_health": 3150,
+        "maximum_mana": 308
+      },
+      "effective_delta_by_field": [
+        1,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "maximum_health_difference": 75,
+      "maximum_mana_difference": 0,
+      "image": "paladin-level7-8-august-growth.png"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=596s",
+      "episode": 3,
+      "quest": "Missing Professor",
+      "before": {
+        "video_seconds_approx": 419,
+        "level": 8,
+        "gear_score": 741,
+        "maximum_health": 3150,
+        "maximum_mana": 308
+      },
+      "after": {
+        "video_seconds_approx": 596,
+        "level": 9,
+        "gear_score": 741,
+        "maximum_health": 3225,
+        "maximum_mana": 322
+      },
+      "effective_delta_by_field": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        2
+      ],
+      "maximum_health_difference": 75,
+      "maximum_mana_difference": 14,
+      "image": "paladin-level8-9-august-growth.png"
+    }
+  ],
+  "image_sha256": {
+    "paladin-level6-7-august-growth.png": "22be9238593026c1e0819a6d6ae08072e6deb182f2f31afabce0f1007f901bca",
+    "paladin-level7-8-august-growth.png": "90e6afb556f5184bc4153712034cc194db3c852e600df044ee31fa8266d715fc",
+    "paladin-level8-9-august-growth.png": "af635bc6b4ffa23a714b2a032a1c472e77748e7950b52b1032d605722c155bce",
+    "paladin-level7-august-mace-wisdom-control.png": "227e518611c1d9703b9522f2652f3c57e84d5d3019008fa72d8cc37cc9cbc69c"
+  },
+  "equipment_control": {
+    "basis": "The displayed Gear Score agrees within each pair. It changed between the 6 to 7 and 7 to 8 pairs.",
+    "before_level8_equipment_window": "The video shows gear swaps after the level 7 log, including Club of the Trainee at about t1021 in episode 2.",
+    "same_level_mace_check": {
+      "before_event_index": 0,
+      "before_maximum_health": 2200,
+      "before_maximum_mana": 140,
+      "before_gear_score": 212,
+      "after_seconds_approx": 1021,
+      "after_gear_score": 420,
+      "after_maximum_health": 2200,
+      "after_maximum_mana": 140,
+      "displayed_item_changes": {
+        "average_weapon_attack_damage": 21,
+        "average_weapon_ability_power": 16,
+        "Strength": 18,
+        "Wisdom": 18
+      },
+      "image": "paladin-level7-august-mace-wisdom-control.png"
+    }
+  },
+  "limits": "The rows are level-event differences of the server snapshots. No primary absolute or independent character base follows. Gear Score does not guarantee all temporary modifiers were identical."
+}

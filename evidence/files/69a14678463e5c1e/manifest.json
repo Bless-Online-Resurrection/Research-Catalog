@@ -1,0 +1,22 @@
+{
+  "scope": "Disable movement-rejection teleport and detach NPC area telegraph from live target",
+  "files": [
+    {
+      "path": "server/auth_session.py",
+      "sha256": "F9AABE11F87A04E3ABB2440238B1218A8B00D0C0D25B080395D9E2F051E267A3"
+    },
+    {
+      "path": "server/starter_campaign.py",
+      "sha256": "7FC2E918BD1BD95B25C26C841A09C0BFF9ADFD42D555986CF8826545BDAE1060"
+    },
+    {
+      "path": "server/world_npc_actor.py",
+      "sha256": "3F9612C96F19593DC5B91CA0DE63C8EB0714D4249E1EEC5CC4FA22E98381D891"
+    }
+  ],
+  "tests_run": false,
+  "native_acceptance": false,
+  "status": "installed; ordinary server restart completed",
+  "limitation": "Rejected positions still remain rejected; native behavior of target SID zero requires gameplay confirmation.",
+  "runtime_pid": 32836
+}

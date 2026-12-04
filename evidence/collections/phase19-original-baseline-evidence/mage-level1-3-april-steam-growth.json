@@ -1,0 +1,94 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=JbHr_sHU6wQ",
+    "uploader": "TLS MMO Game",
+    "title": "BLESS ONLINE ► Старт Расы Mascu ◄ Класс: Mage",
+    "upload_date": "2019-04-04",
+    "version": "Historical English-language Steam client. Exact executable build not identified. The upload predates 3910747."
+  },
+  "character": {
+    "class": "Mage",
+    "race": "Mascu",
+    "identity_basis": "Source title and matching in-game creation sequence and spells."
+  },
+  "events": [
+    {
+      "before": {
+        "level": 1,
+        "gear_score": 156,
+        "second_approx": 789,
+        "image": "mage-level1-april-steam-before-level2.png"
+      },
+      "after": {
+        "level": 2,
+        "gear_score": 156,
+        "second_approx": 804,
+        "image": "mage-level2-april-steam-growth-log.png"
+      },
+      "timestamp_url": "https://www.youtube.com/watch?v=JbHr_sHU6wQ&t=804s",
+      "trigger": "Golden Key Traders quest turn-in (2960 EXP).",
+      "displayed_delta": {
+        "Agility": 1,
+        "Intelligence": 2,
+        "Wisdom": 2,
+        "Vitality": 3,
+        "Frenzy": 1
+      },
+      "absent_from_log": [
+        "Strength"
+      ]
+    },
+    {
+      "before": {
+        "level": 2,
+        "gear_score": 163,
+        "second_approx": 1007,
+        "image": "mage-level2-april-steam-before-level3.png"
+      },
+      "after": {
+        "level": 3,
+        "gear_score": 163,
+        "second_approx": 1013.5,
+        "image": "mage-level3-april-steam-growth-log.png"
+      },
+      "timestamp_url": "https://www.youtube.com/watch?v=JbHr_sHU6wQ&t=1013s",
+      "trigger": "Monster in the Sewage quest turn-in (2220 EXP). The HUD and level banner show level 3.",
+      "displayed_delta": {
+        "Strength": 1,
+        "Intelligence": 2,
+        "Wisdom": 1,
+        "Vitality": 2,
+        "Frenzy": 2
+      },
+      "absent_from_log": [
+        "Agility"
+      ]
+    }
+  ],
+  "comparisons": {
+    "sum_as_displayed": {
+      "Strength": 1,
+      "Agility": 1,
+      "Intelligence": 4,
+      "Wisdom": 3,
+      "Vitality": 5,
+      "Frenzy": 3
+    },
+    "historical_sum": "The sum matches mage-level1-3-dec2018-growth.json, which has one combined 1 to 3 jump. An omitted field contributes no displayed increment to the sum.",
+    "final_steam_reference": "The displayed 2 to 3 fields exactly match the independent 6 to 7 event in mage-level7-final-steam-growth.json. This comparison does not establish any absolute primary baselines or confirm final Steam levels 1 to 3."
+  },
+  "limitations": [
+    "The right Info pane is closed. The screenshots show level-up deltas and no absolute primary values.",
+    "Gear Score is constant within each pair and changes between pairs. The HP and MP bar values are not directly printed in these frames."
+  ],
+  "image_resolution": [
+    1280,
+    720
+  ],
+  "image_sha256": {
+    "mage-level1-april-steam-before-level2.png": "706587ee37214456e6dedf967f217a363e6a50974f7e66e7d2c715be3b1bc37c",
+    "mage-level2-april-steam-growth-log.png": "2b1cc4f9befab55b7f0f069b33970715bc3568be8d84a1cad622c81a088348e8",
+    "mage-level2-april-steam-before-level3.png": "624915cde9c80d866f0c153c3e7f69c0ed9b5c722f07a82755c8ba17967db2c0",
+    "mage-level3-april-steam-growth-log.png": "321ce4c3139869281b8c538fab97b58934a66f60b558136aed09279e0b0e9b7f"
+  }
+}

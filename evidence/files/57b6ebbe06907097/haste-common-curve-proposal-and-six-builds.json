@@ -1,0 +1,676 @@
+{
+  "date": "2026-11-26",
+  "task": 1013,
+  "status": "OWNER_APPROVED_PROJECT_HASTE_CURVE_AND_POSITIVE_CAPS",
+  "rating_formula_percent": "Hr=50*max(0,R)/(max(0,R)+55*L+25)",
+  "positive_haste_composition": "H=min(100,Hr+applicable_permanent_direct_pp+one_food_pp+compatible_temporary_direct_pp)",
+  "duration_formula": "positive S=min(2,1+H/100); effective_ms=trunc_i32(float32(float32(base_ms)/S))",
+  "domain": {
+    "classes": [
+      "guardian",
+      "berserker",
+      "assassin",
+      "ranger",
+      "mage",
+      "paladin"
+    ],
+    "levels": [
+      1,
+      50
+    ],
+    "status": "Owner-approved project rule for all six classes at levels1–50, not native original evidence."
+  },
+  "design_rationale": {
+    "same_curve_for_every_class": true,
+    "level_cost": "55*L+25 is a proposed smooth positive level price:80 atPC1 and2775 atPC50.",
+    "rating_ceiling": "Owner-approved26.11.2026: rating contribution approaches50% from below.",
+    "positive_total_ceiling": "Owner-approved26.11.2026: positive total acceleration including buffs cannot exceed100%; speed≤2.",
+    "negative_modifiers": "Only positive examples are evaluated here. Existing percent_inc/percent_dec operation meaning and debuff placement are not rewritten by this proposal.",
+    "timing_scope": "Prepare/firing duration law adopted by owner. No new assertion of retail cooldown/GCD/staged-charge behavior; buff durations are not divided by Haste.",
+    "project_cooldown_progress": "Owner26.11.2026 approved dynamic speed changes for running cooldowns with accumulated progress preserved; see dedicated receipt. Retail proof and other timer-specific questions remain distinct."
+  },
+  "build_scope": {
+    "equipment": "Same archived legendary weapons and7-piece class-appropriate armor as the previous six-class PC50 comparison, not a new server snapshot.",
+    "primary_stats": "Existing project reconstruction with original item values; not proof of original PC50 attributes.",
+    "optional_slots": "No new accessory, rune, legacy stat talent or secondary random option is silently added. This is a specific reference build, not an all-source maximum.",
+    "skill_selection": "Base Execution Time and base Arrow of Destiny illustrate available positive buffs; no new skill growth ranks selected. Other four reference builds have no extra selected global-Haste active bonus in these cases.",
+    "food": {
+      "name": "Golden Apple Madeleine",
+      "cid": 9910162,
+      "status_cid": 640012,
+      "grade": "rare",
+      "duration_s": 1800,
+      "direct_haste_pp": 5,
+      "one_food_only": true,
+      "crit_bonus_scope": "The separate3pp critical bonus is irrelevant to the Haste duration examples."
+    }
+  },
+  "source_equipment_boundary": "All6 selected legendary set-effect rows A_009 have no children and descriptions ??? in this client. Their unknown set behavior is not assigned a Haste value, and this package does not claim full retail set reconstruction.",
+  "pc50_rows": [
+    {
+      "class_name": "guardian",
+      "level": 50,
+      "hero": "Hierionguard",
+      "equipment_cids": [
+        11105008,
+        11225008,
+        21650191,
+        21650193,
+        21650195,
+        21650194,
+        21650197,
+        21650192,
+        21650196
+      ],
+      "base_rating": 58,
+      "rating_percent": 1.0236498411577832,
+      "permanent_direct_pp": 0,
+      "permanent_haste_percent": 1.0236498411577832,
+      "with_food_percent": 6.023649841157783,
+      "selected_skill_effects": [],
+      "skill_cid": 141001,
+      "skill_name": "Draw Sword",
+      "authored_firing_ms": 450,
+      "cases": [
+        {
+          "name": "without_food_or_temporary_skill",
+          "haste_percent": 1.0236498411577832,
+          "firing_ms": 445
+        },
+        {
+          "name": "with_one_food",
+          "haste_percent": 6.023649841157783,
+          "firing_ms": 424
+        }
+      ],
+      "illustrative_1s_duration_at_highest_listed_case_ms": 943
+    },
+    {
+      "class_name": "berserker",
+      "level": 50,
+      "hero": "Rrr",
+      "equipment_cids": [
+        11145008,
+        21650201,
+        21650203,
+        21650205,
+        21650204,
+        21650207,
+        21650202,
+        21650206
+      ],
+      "base_rating": 58,
+      "rating_percent": 1.0236498411577832,
+      "permanent_direct_pp": 0,
+      "permanent_haste_percent": 1.0236498411577832,
+      "with_food_percent": 6.023649841157783,
+      "selected_skill_effects": [],
+      "skill_cid": 210010,
+      "skill_name": "Rapid Slash",
+      "authored_firing_ms": 450,
+      "cases": [
+        {
+          "name": "without_food_or_temporary_skill",
+          "haste_percent": 1.0236498411577832,
+          "firing_ms": 445
+        },
+        {
+          "name": "with_one_food",
+          "haste_percent": 6.023649841157783,
+          "firing_ms": 424
+        }
+      ],
+      "illustrative_1s_duration_at_highest_listed_case_ms": 943
+    },
+    {
+      "class_name": "assassin",
+      "level": 50,
+      "hero": "atsasin",
+      "equipment_cids": [
+        11135008,
+        11135008,
+        21550141,
+        21550143,
+        21550145,
+        21550144,
+        21550147,
+        21550142,
+        21550146
+      ],
+      "base_rating": 46,
+      "rating_percent": 0.815313718539525,
+      "permanent_direct_pp": 0,
+      "permanent_haste_percent": 0.815313718539525,
+      "with_food_percent": 5.8153137185395245,
+      "selected_skill_effects": [
+        {
+          "name": "Execution Time",
+          "skill_cid": 1320070,
+          "status_cid": 321167,
+          "selected_variant": "base_unupgraded",
+          "direct_add_pp": 20,
+          "duration_s": 8,
+          "authored_cooldown_s": 120,
+          "availability_pc": 28
+        }
+      ],
+      "skill_cid": 1320010,
+      "skill_name": "Mutilate",
+      "authored_firing_ms": 500,
+      "cases": [
+        {
+          "name": "without_food_or_temporary_skill",
+          "haste_percent": 0.815313718539525,
+          "firing_ms": 495
+        },
+        {
+          "name": "with_one_food",
+          "haste_percent": 5.8153137185395245,
+          "firing_ms": 472
+        },
+        {
+          "name": "food_plus_Execution Time",
+          "haste_percent": 25.815313718539525,
+          "firing_ms": 397,
+          "effect": {
+            "name": "Execution Time",
+            "skill_cid": 1320070,
+            "status_cid": 321167,
+            "selected_variant": "base_unupgraded",
+            "direct_add_pp": 20,
+            "duration_s": 8,
+            "authored_cooldown_s": 120,
+            "availability_pc": 28
+          }
+        }
+      ],
+      "illustrative_1s_duration_at_highest_listed_case_ms": 794
+    },
+    {
+      "class_name": "ranger",
+      "level": 50,
+      "hero": "Bobby",
+      "equipment_cids": [
+        11215008,
+        21550131,
+        21550133,
+        21550135,
+        21550134,
+        21550137,
+        21550132,
+        21550136
+      ],
+      "base_rating": 69,
+      "rating_percent": 1.2130801687763713,
+      "permanent_direct_pp": 2,
+      "permanent_haste_percent": 3.2130801687763713,
+      "with_food_percent": 8.213080168776372,
+      "selected_skill_effects": [
+        {
+          "name": "Arrow of Destiny normal hit",
+          "skill_cid": 401170,
+          "status_cid": 4102001,
+          "direct_add_pp": 5,
+          "duration_s": 5,
+          "variant_group": "arrow_result_mutually_exclusive"
+        },
+        {
+          "name": "Arrow of Destiny critical hit",
+          "skill_cid": 401170,
+          "status_cid": 4102002,
+          "direct_add_pp": 10,
+          "duration_s": 5,
+          "variant_group": "arrow_result_mutually_exclusive"
+        }
+      ],
+      "skill_cid": 401010,
+      "skill_name": "Fire",
+      "authored_firing_ms": 700,
+      "cases": [
+        {
+          "name": "without_food_or_temporary_skill",
+          "haste_percent": 3.2130801687763713,
+          "firing_ms": 678
+        },
+        {
+          "name": "with_one_food",
+          "haste_percent": 8.213080168776372,
+          "firing_ms": 646
+        },
+        {
+          "name": "food_plus_Arrow of Destiny normal hit",
+          "haste_percent": 13.213080168776372,
+          "firing_ms": 618,
+          "effect": {
+            "name": "Arrow of Destiny normal hit",
+            "skill_cid": 401170,
+            "status_cid": 4102001,
+            "direct_add_pp": 5,
+            "duration_s": 5,
+            "variant_group": "arrow_result_mutually_exclusive"
+          }
+        },
+        {
+          "name": "food_plus_Arrow of Destiny critical hit",
+          "haste_percent": 18.213080168776372,
+          "firing_ms": 592,
+          "effect": {
+            "name": "Arrow of Destiny critical hit",
+            "skill_cid": 401170,
+            "status_cid": 4102002,
+            "direct_add_pp": 10,
+            "duration_s": 5,
+            "variant_group": "arrow_result_mutually_exclusive"
+          }
+        }
+      ],
+      "illustrative_1s_duration_at_highest_listed_case_ms": 845
+    },
+    {
+      "class_name": "mage",
+      "level": 50,
+      "hero": "MagePedik",
+      "equipment_cids": [
+        11175008,
+        21350131,
+        21350133,
+        21350135,
+        21350134,
+        21350137,
+        21350132,
+        21350136
+      ],
+      "base_rating": 59,
+      "rating_percent": 1.0409315455187014,
+      "permanent_direct_pp": 0,
+      "permanent_haste_percent": 1.0409315455187014,
+      "with_food_percent": 6.040931545518701,
+      "selected_skill_effects": [],
+      "skill_cid": 541010,
+      "skill_name": "Magic Bolt",
+      "authored_firing_ms": 750,
+      "cases": [
+        {
+          "name": "without_food_or_temporary_skill",
+          "haste_percent": 1.0409315455187014,
+          "firing_ms": 742
+        },
+        {
+          "name": "with_one_food",
+          "haste_percent": 6.040931545518701,
+          "firing_ms": 707
+        }
+      ],
+      "illustrative_1s_duration_at_highest_listed_case_ms": 943
+    },
+    {
+      "class_name": "paladin",
+      "level": 50,
+      "hero": "Paladin",
+      "equipment_cids": [
+        11115008,
+        11225008,
+        21650211,
+        21650213,
+        21650215,
+        21650214,
+        21650217,
+        21650212,
+        21650216
+      ],
+      "base_rating": 117,
+      "rating_percent": 2.0228215767634854,
+      "permanent_direct_pp": 0,
+      "permanent_haste_percent": 2.0228215767634854,
+      "with_food_percent": 7.022821576763485,
+      "selected_skill_effects": [],
+      "skill_cid": 751150,
+      "skill_name": "Strike",
+      "authored_firing_ms": 450,
+      "cases": [
+        {
+          "name": "without_food_or_temporary_skill",
+          "haste_percent": 2.0228215767634854,
+          "firing_ms": 441
+        },
+        {
+          "name": "with_one_food",
+          "haste_percent": 7.022821576763485,
+          "firing_ms": 420
+        }
+      ],
+      "illustrative_1s_duration_at_highest_listed_case_ms": 934
+    }
+  ],
+  "curve_examples_pc50": [
+    {
+      "rating": 0,
+      "haste_percent": 0.0
+    },
+    {
+      "rating": 50,
+      "haste_percent": 0.8849557522123894
+    },
+    {
+      "rating": 100,
+      "haste_percent": 1.7391304347826086
+    },
+    {
+      "rating": 200,
+      "haste_percent": 3.361344537815126
+    },
+    {
+      "rating": 300,
+      "haste_percent": 4.878048780487805
+    },
+    {
+      "rating": 500,
+      "haste_percent": 7.633587786259542
+    },
+    {
+      "rating": 1000,
+      "haste_percent": 13.245033112582782
+    },
+    {
+      "rating": 2000,
+      "haste_percent": 20.94240837696335
+    },
+    {
+      "rating": 5000,
+      "haste_percent": 32.154340836012864
+    }
+  ],
+  "level_examples": [
+    {
+      "level": 1,
+      "denominator_level_cost": 80,
+      "rating100_percent": 27.77777777777778
+    },
+    {
+      "level": 2,
+      "denominator_level_cost": 135,
+      "rating100_percent": 21.27659574468085
+    },
+    {
+      "level": 3,
+      "denominator_level_cost": 190,
+      "rating100_percent": 17.24137931034483
+    },
+    {
+      "level": 4,
+      "denominator_level_cost": 245,
+      "rating100_percent": 14.492753623188406
+    },
+    {
+      "level": 5,
+      "denominator_level_cost": 300,
+      "rating100_percent": 12.5
+    },
+    {
+      "level": 6,
+      "denominator_level_cost": 355,
+      "rating100_percent": 10.989010989010989
+    },
+    {
+      "level": 7,
+      "denominator_level_cost": 410,
+      "rating100_percent": 9.803921568627452
+    },
+    {
+      "level": 8,
+      "denominator_level_cost": 465,
+      "rating100_percent": 8.849557522123893
+    },
+    {
+      "level": 9,
+      "denominator_level_cost": 520,
+      "rating100_percent": 8.064516129032258
+    },
+    {
+      "level": 10,
+      "denominator_level_cost": 575,
+      "rating100_percent": 7.407407407407407
+    },
+    {
+      "level": 11,
+      "denominator_level_cost": 630,
+      "rating100_percent": 6.8493150684931505
+    },
+    {
+      "level": 12,
+      "denominator_level_cost": 685,
+      "rating100_percent": 6.369426751592357
+    },
+    {
+      "level": 13,
+      "denominator_level_cost": 740,
+      "rating100_percent": 5.9523809523809526
+    },
+    {
+      "level": 14,
+      "denominator_level_cost": 795,
+      "rating100_percent": 5.58659217877095
+    },
+    {
+      "level": 15,
+      "denominator_level_cost": 850,
+      "rating100_percent": 5.2631578947368425
+    },
+    {
+      "level": 16,
+      "denominator_level_cost": 905,
+      "rating100_percent": 4.975124378109452
+    },
+    {
+      "level": 17,
+      "denominator_level_cost": 960,
+      "rating100_percent": 4.716981132075472
+    },
+    {
+      "level": 18,
+      "denominator_level_cost": 1015,
+      "rating100_percent": 4.484304932735426
+    },
+    {
+      "level": 19,
+      "denominator_level_cost": 1070,
+      "rating100_percent": 4.273504273504273
+    },
+    {
+      "level": 20,
+      "denominator_level_cost": 1125,
+      "rating100_percent": 4.081632653061225
+    },
+    {
+      "level": 21,
+      "denominator_level_cost": 1180,
+      "rating100_percent": 3.90625
+    },
+    {
+      "level": 22,
+      "denominator_level_cost": 1235,
+      "rating100_percent": 3.745318352059925
+    },
+    {
+      "level": 23,
+      "denominator_level_cost": 1290,
+      "rating100_percent": 3.597122302158273
+    },
+    {
+      "level": 24,
+      "denominator_level_cost": 1345,
+      "rating100_percent": 3.4602076124567476
+    },
+    {
+      "level": 25,
+      "denominator_level_cost": 1400,
+      "rating100_percent": 3.3333333333333335
+    },
+    {
+      "level": 26,
+      "denominator_level_cost": 1455,
+      "rating100_percent": 3.215434083601286
+    },
+    {
+      "level": 27,
+      "denominator_level_cost": 1510,
+      "rating100_percent": 3.1055900621118013
+    },
+    {
+      "level": 28,
+      "denominator_level_cost": 1565,
+      "rating100_percent": 3.003003003003003
+    },
+    {
+      "level": 29,
+      "denominator_level_cost": 1620,
+      "rating100_percent": 2.9069767441860463
+    },
+    {
+      "level": 30,
+      "denominator_level_cost": 1675,
+      "rating100_percent": 2.816901408450704
+    },
+    {
+      "level": 31,
+      "denominator_level_cost": 1730,
+      "rating100_percent": 2.73224043715847
+    },
+    {
+      "level": 32,
+      "denominator_level_cost": 1785,
+      "rating100_percent": 2.6525198938992043
+    },
+    {
+      "level": 33,
+      "denominator_level_cost": 1840,
+      "rating100_percent": 2.577319587628866
+    },
+    {
+      "level": 34,
+      "denominator_level_cost": 1895,
+      "rating100_percent": 2.506265664160401
+    },
+    {
+      "level": 35,
+      "denominator_level_cost": 1950,
+      "rating100_percent": 2.4390243902439024
+    },
+    {
+      "level": 36,
+      "denominator_level_cost": 2005,
+      "rating100_percent": 2.375296912114014
+    },
+    {
+      "level": 37,
+      "denominator_level_cost": 2060,
+      "rating100_percent": 2.314814814814815
+    },
+    {
+      "level": 38,
+      "denominator_level_cost": 2115,
+      "rating100_percent": 2.2573363431151243
+    },
+    {
+      "level": 39,
+      "denominator_level_cost": 2170,
+      "rating100_percent": 2.202643171806167
+    },
+    {
+      "level": 40,
+      "denominator_level_cost": 2225,
+      "rating100_percent": 2.150537634408602
+    },
+    {
+      "level": 41,
+      "denominator_level_cost": 2280,
+      "rating100_percent": 2.100840336134454
+    },
+    {
+      "level": 42,
+      "denominator_level_cost": 2335,
+      "rating100_percent": 2.0533880903490758
+    },
+    {
+      "level": 43,
+      "denominator_level_cost": 2390,
+      "rating100_percent": 2.0080321285140563
+    },
+    {
+      "level": 44,
+      "denominator_level_cost": 2445,
+      "rating100_percent": 1.9646365422396856
+    },
+    {
+      "level": 45,
+      "denominator_level_cost": 2500,
+      "rating100_percent": 1.9230769230769231
+    },
+    {
+      "level": 46,
+      "denominator_level_cost": 2555,
+      "rating100_percent": 1.8832391713747645
+    },
+    {
+      "level": 47,
+      "denominator_level_cost": 2610,
+      "rating100_percent": 1.845018450184502
+    },
+    {
+      "level": 48,
+      "denominator_level_cost": 2665,
+      "rating100_percent": 1.8083182640144666
+    },
+    {
+      "level": 49,
+      "denominator_level_cost": 2720,
+      "rating100_percent": 1.7730496453900708
+    },
+    {
+      "level": 50,
+      "denominator_level_cost": 2775,
+      "rating100_percent": 1.7391304347826086
+    }
+  ],
+  "optional_same_base_jewelry_91_example": {
+    "class_name": "ranger",
+    "status_cid": 7500240,
+    "base_rating": 69,
+    "extra_rating": 91,
+    "after_rating": 160,
+    "before_food_percent": 3.2130801687763713,
+    "after_food_percent": 9.72572402044293,
+    "scope": "Incremental rating-only illustration; not a full equipped accessory profile or selection of its other stats."
+  },
+  "skill_notes": {
+    "arrow": "Normal and critical variants are alternatives, not additive15pp. No invented100% uptime or average critical chance is supplied.",
+    "execution": "8s at20pp for the unupgraded active; no unreachableSP40 improvement imported.",
+    "unselected_rating_passives": "Present source rows like Ranger+40 and legacy Paladin stat ranks+20..100 are not declared active without a chosen available build. They can be evaluated by the same R formula after selection."
+  },
+  "source_records": [
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Haste-Research-20261126\\haste-original-v3-six-class-pc50.json",
+      "sha256": "b1ad94b43b2d735dffcdd05f2525e6a7da39b8b2a9e1add381227c104b2dee2a"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Haste-Research-20261126\\owner-time-division-approval-20261126.json",
+      "sha256": "ec3e51231811dfc45670bacd35d8bd6ee11696310582895f7294b2c5037932b1"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-ranger-arrow-of-destiny-haste.json",
+      "sha256": "67564c032201d36ad394c186bb4d087d0fe65954d83712c382512cd3fbda95ab"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-haste-timeline-and-hero-ratings.json",
+      "sha256": "539d6e9c9ddfd57ef723380c222576e52452da9760c628cde4e863d2eb6eaf63"
+    }
+  ],
+  "server_changed": false,
+  "source_code_changed": false,
+  "tests_run": false,
+  "game_started": false,
+  "previous_decision_status": "TIME_DIVISION_OWNER_APPROVED_RATING_CURVE_PROPOSED",
+  "owner_approval_record": "J:\\Relocated\\Artifacts\\Bless-Haste-Research-20261126\\owner-haste-curve-and-caps-approval-20261126.json",
+  "owner_approval_date": "2026-11-26",
+  "owner_dynamic_cooldown_approval_record": "J:\\Relocated\\Artifacts\\Bless-Haste-Research-20261126\\owner-dynamic-haste-cooldowns-approval-20261126.json"
+}

@@ -1,0 +1,1244 @@
+{
+  "scope": "Original Bless Online only. A single character sheet pair does not isolate hidden effects. Exact reads, between-state deltas, and derived residuals are recorded with their conditions.",
+  "paladin_mascu_final_window": {
+    "hp_residuals": [
+      {
+        "level": 5,
+        "exact_displayed_hp": 1900,
+        "vitality_from_traced_item_changes": 0,
+        "hp_residual_after_known_equipment": 1900
+      },
+      {
+        "level": 10,
+        "exact_displayed_hp": 3300,
+        "vitality_from_traced_item_changes": 41,
+        "hp_residual_after_known_equipment": 2275
+      },
+      {
+        "level": 12,
+        "exact_displayed_hp": 3525,
+        "vitality_from_traced_item_changes": 44,
+        "hp_residual_after_known_equipment": 2425
+      }
+    ],
+    "item_vitality_changes": {
+      "boots": 6,
+      "level7_shield_chest_legs": [
+        18,
+        8,
+        9
+      ],
+      "level11_shield": 3
+    },
+    "all_residuals_match_observed_level_growth_at_25_hp_each": true,
+    "level1_back_extrapolation": {
+      "hp": 1575,
+      "from_level5_hp": 1900,
+      "mixed_race_vitality_growth_1_to_5": 13,
+      "scene_pixel_estimate_nominal": 1544,
+      "refined_display_model_possible_range_if_width_and_edges_are_exact": [
+        1568,
+        1612
+      ],
+      "scene_control": "The 1575 back-extrapolation uses two Amistad level-ups, a constant stamina-to-HP term from later ranges, and no changing hidden modifier. It is compatible with a recorded airship sequence, whereas the subsequent Lv3 tutorial estimate has an inconsistent context. No exact Level 1 server value follows."
+    },
+    "limits": "The reconstructed five-piece level-5 set has no direct HP or Vitality option. These are residuals after listed item changes under the observed 25 slope. They can still contain race, flat class terms and unobserved persistent effects. The raw Vitality and intercept are unidentified.",
+    "level18_direct_primary_control": {
+      "vitality": 310,
+      "intelligence": 41,
+      "maximum_health": 7750,
+      "maximum_mana": 574,
+      "source_file": "paladin-level18-final-steam-stat-panel.json",
+      "interpretation": "Same character and final service date window. Both numbers are exact products of the displayed primary attributes and the independently observed local coefficients. Primary pane and full effect stack of earlier levels remain unavailable."
+    },
+    "earlier_effective_primary_candidates_if_level18_equations_hold": {
+      "5": {
+        "vitality_total": 76,
+        "intelligence_total": 9,
+        "vitality_after_known_equipment_corrections": 76
+      },
+      "10": {
+        "vitality_total": 132,
+        "intelligence_total_by_recorded_state": [
+          24,
+          28
+        ],
+        "vitality_after_known_equipment_corrections": 91
+      },
+      "12": {
+        "vitality_total": 141,
+        "intelligence_total": 30,
+        "vitality_after_known_equipment_corrections": 97
+      },
+      "limits": "The reverse calculation assumes the same resource equations, including zero offsets, in the earlier scenes. Removing traced gear does not remove unknown persistent effects or generalize across races."
+    },
+    "same_level_mana_changes_across_edits": {
+      "7": [
+        140,
+        308
+      ],
+      "10": [
+        336,
+        392
+      ],
+      "limits": "Both transitions are video edits. Gear Score and HP maxima match on both sides, but intervening actions and active statuses are unavailable."
+    },
+    "fixed_level_13_armor_control": {
+      "hp_after_cut": 6600,
+      "hp_after_seven_items": 7275,
+      "item_vitality": 27,
+      "mana_after_cut": 448,
+      "mana_after_seven_items": 532,
+      "item_wisdom": 30,
+      "candidate_per_wisdom_conversion_formula": "With the same independent Intelligence, add 14 mana for each whole five points of effective Wisdom.",
+      "separate_hidden_hp_change": [
+        3600,
+        6600
+      ],
+      "same_displayed_level_and_gear_score_across_edit": [
+        13,
+        1018
+      ],
+      "source_file": "paladin-level13-final-armor-wisdom-mana-control.json"
+    }
+  },
+  "ranger": {
+    "exact_same_panel_pairs": [
+      {
+        "name": "InFeRNo",
+        "level": 45,
+        "vitality": 409,
+        "maximum_hp": 9407,
+        "date": "2018-06-12",
+        "gear_score": 7560
+      },
+      {
+        "name": "TexasRanger",
+        "level": 45,
+        "vitality": 415,
+        "maximum_hp": 9545,
+        "date": "2018-06-24",
+        "gear_score": 10050
+      },
+      {
+        "name": "Hirundo",
+        "level": 50,
+        "vitality": 727,
+        "maximum_hp": 16721,
+        "date": "2019-06-26",
+        "gear_score": 23742
+      }
+    ],
+    "formula_agreement_at_these_states": "MaxHP = 23 * displayed Vitality",
+    "all_three_agree": true,
+    "two_historical_same_level_delta": [
+      6,
+      138
+    ],
+    "canonical_armor_weight_ranges_without_max_hp_or_stamina": [
+      [
+        413110,
+        413116
+      ],
+      [
+        413120,
+        413126
+      ]
+    ],
+    "limits": "Three characters, three equipped settings, two Steam date windows. No direct isolated equip intervention or naked level-1 absolute Vitality.",
+    "conditional_early_base_after_hp_patch": {
+      "april_2019_level5_equipped_max_hp_interval": [
+        1490,
+        1539
+      ],
+      "vitality_candidates_by_level": {
+        "1": [
+          56,
+          57
+        ],
+        "5": [
+          65,
+          66
+        ],
+        "10": [
+          76,
+          77
+        ],
+        "12": null
+      },
+      "limits": "Level 5 assumes its observed/equivalent starter gear and no hidden HP effects. Level 10 transfers printed growth from mixed historical footage. Final-build raw values and the Level 11-to-12 increment remain unknown."
+    },
+    "conditional_six_primary_growth_fit": {
+      "level50_residual_after_traced_item_and_ability_effects": {
+        "Strength": 46,
+        "Agility": 112,
+        "Intelligence": 31,
+        "Vitality": 170,
+        "Wisdom": 31,
+        "Stability": 60
+      },
+      "level50_unexplained_gear_score": 1189,
+      "candidate_by_level": {
+        "1": {
+          "Strength": 9,
+          "Agility": 14,
+          "Intelligence": 7,
+          "Vitality": [
+            56,
+            57
+          ],
+          "Wisdom": 7,
+          "Stability": 11,
+          "Maximum Health": [
+            1288,
+            1311
+          ]
+        },
+        "5": {
+          "Strength": 12,
+          "Agility": 22,
+          "Intelligence": 9,
+          "Vitality": [
+            65,
+            66
+          ],
+          "Wisdom": 9,
+          "Stability": 15,
+          "Maximum Health": [
+            1495,
+            1518
+          ]
+        },
+        "10": {
+          "Strength": 16,
+          "Agility": 32,
+          "Intelligence": 11,
+          "Vitality": [
+            76,
+            77
+          ],
+          "Wisdom": 11,
+          "Stability": 20,
+          "Maximum Health": [
+            1748,
+            1771
+          ]
+        },
+        "12": {
+          "Strength": 17,
+          "Agility": 36,
+          "Intelligence": 12,
+          "Vitality": [
+            81,
+            82
+          ],
+          "Wisdom": 12,
+          "Stability": 22,
+          "Maximum Health": [
+            1863,
+            1886
+          ]
+        }
+      },
+      "limits": "Cross-version/race model. June 26 publication is in the final-window, and the recording date/hash is unknown. Level 11-to-12 stats are only modeled."
+    }
+  },
+  "mage": {
+    "exact_hp_levels_5_8_13": [
+      1541,
+      1863,
+      5267
+    ],
+    "common_divisor": 23,
+    "legacy_to_final_compare": {
+      "hp_delta": 322,
+      "character_level_gain_observations_vitality": [
+        3,
+        2,
+        3
+      ],
+      "known_gear_vitality_addition": 6,
+      "hp_difference_per_vitality_if_shared_terms": 23.0
+    },
+    "same_final_character_health_comparison": {
+      "level8_hp": 1863,
+      "level8_gear_score": 215,
+      "observed_vitality_gain_level6_to_8": 5,
+      "level6_7": "mage-level7-final-steam-growth.json",
+      "level7_8": "mage-level8-final-steam-growth.json",
+      "nominal_hp_gain_per_vitality_other_effects_held_fixed": 23.02105263157896
+    },
+    "limits": "Level 5 is a historical December recording; 5 to 6 Vitality is from historical April. The separate final comparison uses a pixel estimate. These observations support 23 but do not directly calibrate a Mage equip delta.",
+    "level12_kukusik_final_window": {
+      "gear_score": 1301,
+      "nominal_effective_hp_interval": [
+        5256,
+        5523
+      ],
+      "edge_uncertainty_interval": [
+        4505,
+        6444
+      ],
+      "limits": "Two HUD damage readings. No exact numeric maximum, no isolated equipment or actual vitality."
+    },
+    "historical_same_character_control": {
+      "levels": [
+        1,
+        5
+      ],
+      "gear_score": [
+        156,
+        156
+      ],
+      "exact_max_health": [
+        1311,
+        1541
+      ],
+      "exact_max_mana": [
+        224,
+        336
+      ],
+      "differences": {
+        "hp": 230,
+        "mana": 112,
+        "ability_power": 9
+      },
+      "source": "mage-level1-5-dec2018-character-info-control.json",
+      "interpretation": "The health and mana differences are consistent with the candidate coefficient and the directly recorded partial early growth. Absolute primaries and the missing 4 to 5 log are unverified."
+    },
+    "level13_kukusik_final_window_candidate_gear_normalization": {
+      "candidate_item_vitality": 41,
+      "candidate_item_intelligence": 79,
+      "health_after_candidate_gear": 4324,
+      "mana_after_candidate_gear": 1680,
+      "conditional_equipped_health_level12_if_gear_and_other_effects_constant": 5198,
+      "limits": "The item hypothesis matches exact chest tooltip, aggregate Gear Score and both defenses. Values after candidate gear remain dependent on the resource coefficients, unidentified effects and item identity assumptions."
+    },
+    "level12_kukusik_observed_tactic_abilities": {
+      "Intelligence": 80,
+      "Vitality": 100,
+      "conditional_base_by_level": {
+        "1": [
+          57,
+          16
+        ],
+        "5": [
+          67,
+          24
+        ],
+        "10": [
+          80,
+          34
+        ],
+        "12": [
+          85,
+          38
+        ]
+      },
+      "attributes_in_pairs": [
+        "Vitality",
+        "Intelligence"
+      ],
+      "limits": "Abilities are observed. Candidate bases still assume resource slopes, zero offsets, matched gear and comparable growth across characters."
+    },
+    "two_direct_elwin_resource_pairs": [
+      {
+        "level": 31,
+        "vitality": 229,
+        "hp": 5267,
+        "intelligence": 234,
+        "mp": 3276
+      },
+      {
+        "level": 31,
+        "vitality": 229,
+        "hp": 5267,
+        "intelligence": 146,
+        "mp": 2044
+      }
+    ],
+    "other_conditional_early_primaries_from_elwin_and_progression": {
+      "levels": [
+        1,
+        5,
+        10,
+        12
+      ],
+      "wisdom": [
+        11,
+        16,
+        23,
+        25
+      ],
+      "strength": [
+        7,
+        9,
+        11,
+        12
+      ],
+      "agility": [
+        14,
+        16,
+        19,
+        20
+      ],
+      "frenzy_if_neutral_rings_and_curve_x31": [
+        14,
+        20,
+        27,
+        30
+      ],
+      "limits": "The Mage armor, Paladin armor, staff and rings are matched by independently agreeing sums. The starter candidates also require transferring the growth model across characters and the absence of independent effects."
+    }
+  },
+  "berserker": {
+    "observed_effective_vitality": 1029,
+    "observed_effective_max_hp": 26239,
+    "max_hp_model_if_seven_medium_or_heavy": 26239,
+    "conditional_status_id_by_armor_weight": {
+      "medium": 213296,
+      "heavy": 213326
+    },
+    "limits": "Seven armor slots occupied, their shared weight or other active effects are not identified in this frame. Fits 25 per Vitality before the candidate +2% bonus.",
+    "early_access_level4": {
+      "displayed_health": 1750,
+      "after_known_equipment_effects": 1750,
+      "limits": "The starter loadout and chest replacement match gear score and defense and contribute no direct HP under 3910747 item data. Primary pane and remaining modifiers are unavailable in the historical video."
+    },
+    "early_access_level10": {
+      "displayed_health": 2975,
+      "candidate_item_vitality_from_3910747_loadout": 23,
+      "conditional_residual_health": 2400,
+      "limits": "The candidate set reproduces both Gear Score (743) and Physical Defense (240). The four item IDs are not all directly verified at level 10 and the health coefficient is conditional here."
+    },
+    "late2018_early_base_candidate": {
+      "october_exact_level1_hp": 1525,
+      "october_same_gear_hp_change_per_observed_vitality": 25,
+      "december_exact_level12_equipped_hp": 2725,
+      "december_matched_level12_item_vitality": 17,
+      "conditional_base_vitality_by_level": {
+        "1": 61,
+        "5": 72,
+        "10": 86,
+        "12": 92
+      },
+      "limits": "October/December 2018 and April 2019 with separate early historical growth checks. Level 10 is a model constrained by a pixel estimate and direct growth. Exact raw primaries assume no other effects or flat HP. Final 3910747 is unverified.",
+      "april2019_exact_level5_hp": 1800,
+      "april2019_level5_observed_gear_score": 163,
+      "december_estimated_level10_equipped_hp": 2573,
+      "december_model_level10_equipped_hp": 2575,
+      "december_level9_to_10_observed_vitality": 2
+    },
+    "conditional_six_primary_growth_from_july_level45": {
+      "1": [
+        14,
+        9,
+        7,
+        7,
+        61,
+        12
+      ],
+      "5": [
+        22,
+        12,
+        9,
+        9,
+        72,
+        18
+      ],
+      "10": [
+        32,
+        16,
+        11,
+        11,
+        86,
+        25
+      ],
+      "12": [
+        36,
+        17,
+        12,
+        12,
+        92,
+        28
+      ]
+    },
+    "august2019_kuta_three_heavy_piece_unequip_boundary": {
+      "before_max_hp": 40009,
+      "after_max_hp": 32450,
+      "conditional_heavy_armor_modifier_before_after": [
+        1.02,
+        1.0
+      ],
+      "conditional_effective_vitality_before_after": [
+        1569,
+        1298
+      ],
+      "effect_vitality_delta": 271,
+      "maximum_fixed_item_vitality_from_canonical_curves": {
+        "helm_21650171": 84,
+        "gloves_21650176": 67,
+        "boots_21650177": 91
+      },
+      "unexplained_vitality_equivalent_under_model": 29,
+      "limits": "The three-piece Eisenbrute +35 Vitality remains enabled with four pieces equipped. Seven-piece Eisenbrute has no direct fixed Vitality. The observed physical removal is verified. Additional gear properties, Spirit and Party Effects or other changes were not isolated. No clean final-build absolute can be inferred from the combined change."
+    }
+  },
+  "guardian": {
+    "early_access_may_2018": {
+      "level5_equipped_hp_before_and_after_boot_swap": [
+        900,
+        1050
+      ],
+      "boot_vitality_delta": 6,
+      "effective_hp_per_item_vitality": 25,
+      "level6_observed_equipment_sequence": {
+        "health_after_known_item_vitality": 975,
+        "fighting_power_after_known_item_strength": 30,
+        "states": 7,
+        "scope": "Historical Lupus character. These residuals can still contain permanent modifiers."
+      }
+    },
+    "historical_april_2019": "See guardian-level13-april-equipment-calibration.json for the measured 25 coefficient and six-/seven-medium-piece bonuses.",
+    "limits": "The 2019 reconstruction removes the directly observed Tactic and independently traced armor contributions. Its raw primary interpretation is conditional. The May and April characters and rules require separate treatment.",
+    "historical_april_tactic_removed": {
+      "observed_strength_and_vitality_at_level12": [
+        40,
+        120
+      ],
+      "gear_and_ability_normalized_hp_by_level": {
+        "1": 1575,
+        "5": 1900,
+        "10": 2275,
+        "12": 2425,
+        "13": 2500
+      },
+      "raw_base_vitality_candidate_by_level": {
+        "1": 63,
+        "5": 76,
+        "10": 91,
+        "12": 97,
+        "13": 100
+      },
+      "level5_independent_equipped_hp_estimate": 1955,
+      "limits": "April 2019 Mascu. The level-13 normalization assumes the observed nodes were retained. Early values use the printed growth pattern. Raw Vitality requires zero flat and hidden HP effects."
+    },
+    "independent_march2019_habicht_level6_control": {
+      "displayed_max_health": 2884,
+      "equipped_vitality_under_25_and_six_medium_model": 112,
+      "item_vitality_under_matched_set": 33,
+      "candidate_base_vitality": 79,
+      "normalized_hp": 1975,
+      "limits": "The robe and gear changes are direct. Other gear is reconstructed by two exact totals. Initial raw Vitality remains conditional on zero other effects."
+    },
+    "june2018_aspen_three_direct_hp_vitality_pairs": [
+      {
+        "level": 17,
+        "gear_score": 2023,
+        "max_hp": 6200,
+        "vitality": 248
+      },
+      {
+        "level": 18,
+        "gear_score": 2010,
+        "max_hp": 6150,
+        "vitality": 246
+      },
+      {
+        "level": 18,
+        "gear_score": 2147,
+        "max_hp": 6375,
+        "vitality": 255
+      }
+    ],
+    "candidate_base_fighting_power_by_level": {
+      "1": 18,
+      "5": 28,
+      "10": 40,
+      "12": 44
+    },
+    "conditional_strength_agility_wisdom_intelligence": {
+      "hypotheses": "No other equipped item or active effect adds Agility, Intelligence or Wisdom in the June belt-normalized Aspen frame. Historical growth pattern transfers from level 1 to 18. The FP control transfers between the referenced observations.",
+      "field_order": [
+        "Strength",
+        "Agility",
+        "Intelligence",
+        "Wisdom"
+      ],
+      "rows": {
+        "1": [
+          14,
+          9,
+          7,
+          7
+        ],
+        "5": [
+          22,
+          12,
+          9,
+          9
+        ],
+        "10": [
+          32,
+          16,
+          11,
+          11
+        ],
+        "12": [
+          36,
+          17,
+          12,
+          12
+        ]
+      },
+      "proven_agility_item_contribution": 6,
+      "limit": "The earlier 28 Agility is explained by a 6-point belt. The normalized Agility 22 is an observed equipped total; other gear and statuses are not all isolated."
+    },
+    "conditional_stability_by_level": {
+      "1": 9,
+      "5": 12,
+      "10": 16,
+      "12": 17
+    }
+  },
+  "assassin": {
+    "same_panel_vitality_and_max_hp": {
+      "character": "Vindice",
+      "level": 45,
+      "vitality": 581,
+      "maximum_hp": 14525,
+      "upload_date": "2018-08-13"
+    },
+    "same_character_level21_gear_calibration": {
+      "character": "Ferryn",
+      "level": 21,
+      "hp_per_vitality": 25,
+      "nonzero_delta_panels": 4,
+      "unchanged_controls": 3,
+      "upload_date": "2018-09-24"
+    },
+    "ferryn_early_growth_observed_vit_increments_from_level1": {
+      "5": 9,
+      "10": 20,
+      "12": 25
+    },
+    "limits": "Two August HUD-based HP estimates and Ferryn growth and gear controls come from different characters. The ranges assume transferable race/build effects, a match to the starter gear and zero flat or hidden HP contribution. The narrower range additionally assumes the 1px measurement model. All direct observations are 2018.",
+    "early_base_vit_candidate_by_level": {
+      "1": [
+        54,
+        61
+      ],
+      "5": [
+        63,
+        70
+      ],
+      "10": [
+        74,
+        81
+      ],
+      "12": [
+        79,
+        86
+      ]
+    },
+    "earlier_single_hud_edge_candidate": {
+      "1": [
+        53,
+        58
+      ],
+      "5": [
+        62,
+        67
+      ],
+      "10": [
+        73,
+        78
+      ],
+      "12": [
+        78,
+        83
+      ]
+    },
+    "early_base_vit_candidate_under_1px_model": {
+      "1": [
+        57,
+        61
+      ],
+      "5": [
+        66,
+        70
+      ],
+      "10": [
+        77,
+        81
+      ],
+      "12": [
+        82,
+        86
+      ]
+    },
+    "same_character_level14_gear_calibration": {
+      "character": "BlackFox",
+      "level": 14,
+      "hp_per_vitality": 25,
+      "nonzero_delta_panels": 5,
+      "hp_gain": 775,
+      "vitality_gain": 31
+    },
+    "same_character_observed_abilities_level45": {
+      "Agility": 80,
+      "Vitality": 100,
+      "Frenzy": 40,
+      "limits": "Demonstrates that these positive modifiers are not primary growth. The armor set and some accessory effects are matched. The intrinsic remainder is unverified."
+    },
+    "separate_equipment_source_check": {
+      "offhand_agility": 120,
+      "three_piece_set_frenzy": 37,
+      "limits": "These are direct item and set controls on another equipped character. They demonstrate possible gear contributions but provide no intrinsic starter reference."
+    },
+    "additional_conditional_primary_ranges_from_levels14_and45": {
+      "Fighting Power marginal Agility in BlackFox six states": [
+        0.7212205270457698,
+        0.7692307692307693
+      ],
+      "Frenzy1_if_belt_known_by_canonical_range_and_early_growth_continues": [
+        9,
+        14
+      ],
+      "limits": "BlackFox saved +80 Agility, +50 Vitality and +20 Frenzy with an immediate health bar response. Persistence across later samples is supported; absolute starts still depend on the equipment match, the exact Fighting Power Strength weight, and other stated model assumptions. The tighter Frenzy interval additionally requires no unknown Vitality from runes or active effects and a shared Vitality growth family through Lv45.",
+      "Frenzy1_if_early_shared_vit_curve_explains_Vindice_belt": [
+        10,
+        11
+      ],
+      "AGI1_if_fixed_gear_quarter_strength_weight_and_80_saved_ability_still_active": 14,
+      "VIT1_if_fixed_gear_50_saved_ability_still_active_and_early_affine_growth": 58,
+      "observed_lvl13_to14_vitality_delta": 3
+    },
+    "same_character_observed_abilities_level14": {
+      "Agility": 80,
+      "Vitality": 50,
+      "Frenzy": 20,
+      "character": "BlackFox",
+      "gear_score": 2884,
+      "local_health_bar_fill_px_after_save_before_save": [
+        163,
+        225
+      ],
+      "limits": "Save and health bar response directly observed. Level and starting equipment rating match the later six-state gear control. Sampled Tactic visits show no new Ability action. The gear comparison does not show nodes on the same frame."
+    },
+    "ferryn_level21_seven_light_HP_reconciliation": {
+      "Maximum Health": 6550,
+      "armor_Vitality": 58,
+      "remaining_Vitality": 204,
+      "possible_activated_tactic_Vitality": [
+        0,
+        50,
+        100
+      ],
+      "conditional_shared_curve_choice": {
+        "tactic_Vitality": 100,
+        "intrinsic_at_L21": 104,
+        "D20": 46,
+        "intrinsic_at_L1": 58
+      },
+      "limits": "Conditional on the matched daggers and rings, no other bonus, and the same affine floor growth family as inferred earlier. Neither live base nor the tactic is directly viewed in this scene."
+    },
+    "final_release_window_equipped_HUD": {
+      "character": "sMuggle",
+      "level": 50,
+      "total_Maximum_Health": 37175,
+      "bounds": "2019-06-17 Castra footage with active effects. No separating observations."
+    },
+    "BloodReya_October_2018_exact_early_HUD": {
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "Maximum Health": [
+        1450,
+        1500,
+        1550,
+        1625,
+        1675
+      ],
+      "Gear Score": [
+        183,
+        183,
+        190,
+        190,
+        190
+      ],
+      "historical_growth_matches_at_25_HP_per_point": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "candidate_Vitality": [
+        58,
+        60,
+        62,
+        65,
+        67
+      ],
+      "boundary": "Exact HUD totals, conditional starter-gear match. The combination of values and independent level logs supports the early base series under the stated no-extra-effect conditions.",
+      "separate_level6_equipped": {
+        "HP": 2750,
+        "Gear Score": 708,
+        "gear_Vitality": 41,
+        "conditional_intrinsic_Vitality": 69,
+        "qualification": "Uses the exact seven Light gear match and 25 HP per Vitality."
+      }
+    },
+    "Ari_equipment_normalized_observations_at_L15_L16": {
+      "Maximum Health_after_glove_equip": [
+        3650,
+        3700
+      ],
+      "gear_Vitality": [
+        56,
+        56
+      ],
+      "conditional_intrinsic_Vitality": [
+        90,
+        92
+      ]
+    },
+    "more_precise_Vindice_normalization_if_PERI_integer_offhand_transfers": {
+      "candidate_V45_and_F45_pairs": [
+        [
+          158,
+          54
+        ],
+        [
+          159,
+          55
+        ]
+      ],
+      "F1_if_plus_one_through_L45": [
+        10,
+        11
+      ],
+      "only_active_GS_model_in_enumeration": {
+        "armor": 70,
+        "accessories": 264,
+        "daggers_extra": 292,
+        "conditional_F1": 10,
+        "contradicts_shared_Vitality_projection": 159
+      },
+      "limits": "Primary recurrence and thresholds are unverified historical producer assumptions. Treat one tuple as a candidate until directly tested."
+    },
+    "middle_and_target_level_health": {
+      "bloodreya_direct_level10": {
+        "Max HP": 2975,
+        "Gear Score": 1028,
+        "matched_gear_VIT": 41,
+        "conditional_intrinsic_HP": 1950
+      },
+      "ferryn_level12": {
+        "Gear Score": 1701,
+        "matched_gear_VIT": 48,
+        "previously_saved_VIT": 100,
+        "conditional_equipped_HP": 5775,
+        "conditional_intrinsic_HP": 2075,
+        "approximate_damage_calibrated_HP_range": [
+          4666,
+          7176
+        ]
+      },
+      "reference": {
+        "file": "assassin-level10-12-historical-hp-normalization.json",
+        "sha256": "73cbc424dae1fd65fcb7c6bf4cb6887011c2b382be7c12375b7d8affbb3c5852"
+      }
+    },
+    "late_multi_character_Vitality_and_Frenzy_fit": {
+      "V35": 136,
+      "F35": 45,
+      "V45": 159,
+      "F45": 55,
+      "preferred_F1_with_plus1": 11,
+      "reference": {
+        "file": "assassin-historical-frenzy-vitality-joint-projection.json",
+        "sha256": "56072cd75884409f6862c0085f1c5ddeb5bc7181d132c514118f527038cbbbbb"
+      }
+    }
+  },
+  "sources": {
+    "growth": {
+      "file": "original-observed-primary-growth-index.json",
+      "sha256": "7ec06ab54fb289c021de1c851cfad221a4786bd57d426049d7519e337234f899"
+    },
+    "paladin_level5": {
+      "file": "paladin-level5-august-starter-gear-reconciliation.json",
+      "sha256": "2ae4db516ce2b74e5a4ac6ba09260ae2b2c3305ace99803e8cfbd5c35c69ad3d"
+    },
+    "paladin_boots": {
+      "file": "paladin-level5-august-boots-delta.json",
+      "sha256": "db4e98f33459a7724a7b3f632979e560c820fa6f736a51d25db6dfad982378f0"
+    },
+    "paladin_gear7": {
+      "file": "paladin-level7-august-equipment-vitality-control.json",
+      "sha256": "cfd6c233837650d45d4fb1549843f1a18c012408239ee21da8724fa21b579b7f"
+    },
+    "paladin_level10": {
+      "file": "paladin-level10-august-hud-exact.json",
+      "sha256": "576e8aa2735b526f302e80e73a3c44b002992515e880529581e6efc0d91fdda2"
+    },
+    "paladin_level11": {
+      "file": "paladin-level10-11-august-growth.json",
+      "sha256": "643ab3d8a2abe393a99a032fe3221fc691b4a81f06ddddeee057236b2f1d1e51"
+    },
+    "paladin_level12": {
+      "file": "paladin-level12-august-hud.json",
+      "sha256": "5dd3a0e3d7de787172acd02d7fee167998f5f9d6801531d7c0f24c1c958a2601"
+    },
+    "paladin_airship": {
+      "file": "paladin-level1-august-hp-observation.json",
+      "sha256": "b29d631882b39606184bfa7074625a4781f22e49f25014c3b3134f92e44d4709"
+    },
+    "paladin_level3": {
+      "file": "paladin-level3-august-hp-observation.json",
+      "sha256": "699e4f79df26a042e8df828bfcc1e118632c1b44da2ebc8fd6152d074c06013c"
+    },
+    "guardian_gear": {
+      "file": "guardian-level13-april-equipment-calibration.json",
+      "sha256": "2cd40abbcda614a7d4450c2fb580a9bac3f96d11326ae0e0620dbe3435ec0762"
+    },
+    "ranger_history": {
+      "file": "ranger-level45-june2018-steam-info-hp-conversion.json",
+      "sha256": "dce0014ff1213c07bed978b91750b50e1b2e22dc61bd07d055958b04a4ffb7b1"
+    },
+    "ranger_final": {
+      "file": "ranger-level50-june-character-info.json",
+      "sha256": "cb59aac63cdadb01f77c75825c9fbe9cf7c66ba3c6bd0ae48f190a86ce2d3ab1"
+    },
+    "ranger_early": {
+      "file": "ranger-level3-early-access-character-info.json",
+      "sha256": "fa5dc8f6729335dbf2233645de8a05113e64459c439c0aeb84e5462244825607"
+    },
+    "mage_level5": {
+      "file": "mage-level5-character-info.json",
+      "sha256": "dea02e051a55c51425f3968f272f6dabd88f1dc820905379daffe119175ec3fa"
+    },
+    "mage_level6": {
+      "file": "mage-level6-final-steam-hp-estimate.json",
+      "sha256": "a46e9d3dfd42d2297d21846895fc0adcc9a5754dc37c788f319ea86b5b9c1dea"
+    },
+    "mage_level8": {
+      "file": "mage-level8-final-steam-gear-reconciliation.json",
+      "sha256": "8ad0d5e8287ef1a85fc51499fceaa5d0d03143b4c1433424a29d6c75355b3c87"
+    },
+    "mage_level13": {
+      "file": "mage-level12-13-final-steam-observation.json",
+      "sha256": "e82b5eedd69651066cdfe23be62a63c717c38d45fdb131bf3176df2659cf0845"
+    },
+    "berserker_final": {
+      "file": "berserker-bracelet-september-delta.json",
+      "sha256": "f989300fbd8e03b76db50818b8192278bb7e7dc56fec0021472c0cf52b775ea2"
+    },
+    "guardian_may_2018": {
+      "file": "guardian-level5-6-may2018-equipment-control.json",
+      "sha256": "5a846bc55db1efb7a5e0a46e60f9eedcd29a405731df0f08d999b9ddb1f4f22a"
+    },
+    "mage_level12_independent_hit": {
+      "file": "mage-level12-final-steam-repeat-hp-estimate.json",
+      "sha256": "64e4e7b12dd50eaa6222d05c69be1c632369ad7c339d91f1f9ffaf4d8c3cbc65"
+    },
+    "berserker_june_2018_level4": {
+      "file": "berserker-level4-early-access-character-info.json",
+      "sha256": "beb3f03f9d4e647a7f3607e23e5a1b5042bb8dd4ea643110e92bc962111a1479"
+    },
+    "mage_dec2018_level1_to_5": {
+      "file": "mage-level1-5-dec2018-character-info-control.json",
+      "sha256": "a7ce61530bde4a5b81ba1596d018c9fbb3073d48c2e9da58e6ca8006eeee982a"
+    },
+    "paladin_final_level18_primary_and_secondary": {
+      "file": "paladin-level18-final-steam-stat-panel.json",
+      "sha256": "a13c586ad44b94955ff028059603edd1dcca178b2da87be4f582ea0c2edbc902"
+    },
+    "berserker_may2018_level10": {
+      "file": "berserker-level10-may2018-character-info.json",
+      "sha256": "0f3f6354a86903c3ee7b86fd5546397e06f9a46c575c2cec03858bf35ec76ee0"
+    },
+    "paladin_may2018_boot_and_mace_controls": {
+      "file": "paladin-level6-7-may2018-mace-wisdom-control.json",
+      "sha256": "6758993b57556e7e66dbbf8d2dd3de3a17757a14f8a3f80d783ca9062618133f"
+    },
+    "paladin_final_mana_crossfades": {
+      "file": "paladin-mana-fixed-level-video-edit-controls.json",
+      "sha256": "0b9c9dd0940238d1c8df6b7d290a1b50c1006ef80c73caa2406a7ebbbcd7750f"
+    },
+    "mage_kukusik_candidate_gear_normalization": {
+      "file": "mage-level12-13-final-steam-kukusik-gear-reconciliation.json",
+      "sha256": "bddb55a6baba75a35fcfc1b1b64bcf05a59de34675797d6b73b6dc87ca38c579"
+    },
+    "paladin_level13_armor_wisdom_control": {
+      "file": "paladin-level13-final-armor-wisdom-mana-control.json",
+      "sha256": "69635be372f3f6f9a5eb1fc28d04e32a401895b34f0a226f2ae4c7824f0e8ec2"
+    },
+    "paladin_level18_through20_growth_and_gear": {
+      "file": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+      "sha256": "3c719929856dfc2cb07c126242d83d2d6ca657f79e3b1e9f7beda2fe3658b1ae"
+    },
+    "paladin_conditional_intrinsic_model": {
+      "file": "paladin-final-conditional-intrinsic-level1-12.json",
+      "sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8"
+    },
+    "guardian_april_abilities_early_base": {
+      "file": "guardian-april-abilities-and-early-base-reconciliation.json",
+      "sha256": "4a07fdc6eb7591e141df09c83ad356bb9dd03a98e3bb36c35d689a46c196c0e1"
+    },
+    "mage_early_primary_ability_reconciliation": {
+      "file": "mage-conditional-early-primary-growth-node-reconciliation.json",
+      "sha256": "98431a3c0ee16ce3f7f604ee8b36f2065d1df051f3b0cd21f42cd12655baac56"
+    },
+    "early_access_class_hp_patch": {
+      "file": "original-2018-06-01-class-hp-patch-boundary.json",
+      "sha256": "4c3a769919c5ff7131b3ea017a1a5087f2ecc099eb199f2c5d5c5e6e6a5f4d44"
+    },
+    "mage_final_level11_12_growth": {
+      "file": "mage-level11-12-final-steam-kukusik-growth.json",
+      "sha256": "3257587256f6d731ee23b02f3551a0be623f8d64c0d02778483d28c22daf1174"
+    },
+    "assassin_vindice_direct_hp_vit": {
+      "file": "assassin-level45-aug2018-vindice-character-info-20261119.json",
+      "sha256": "ff43719a0802abf17af8695748b6d6a0e478e20b4fe76203f003f1d766085f19"
+    },
+    "assassin_ferryn_gear_swap_hp_vit": {
+      "file": "assassin-level21-sep2018-ferryn-vitality-hp-20261119.json",
+      "sha256": "ce7a5eba3e197c9d932aa90989376659d50c2961d16229bcb29503214c58a3e9"
+    },
+    "ranger_late_historical_base_candidate": {
+      "file": "ranger-target-levels-primary-candidate.json",
+      "sha256": "f7eeebc216d77382f5666d8229eb6ce3336ab02b091074f26e6dae84120c8312"
+    },
+    "ranger_extra_growth": {
+      "file": "ranger-level7-12-june2018-growth-timeline.json",
+      "sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66"
+    },
+    "assassin_grm_level1_hp": {
+      "file": "assassin-level1-aug2018-five-hit-hp-estimate.json",
+      "sha256": "a87dfcbcc99134a629d2f33a29e58c86190afb973cb7c5a83819d14b79625003"
+    },
+    "guardian_march2019_habicht": {
+      "file": "guardian-level6-march2019-habicht-early-base-control.json",
+      "sha256": "a7eb35600b53b8bcd0d3de6f09f31353f56430eb2ab4a0319d681e49eebd255e"
+    },
+    "assassin_independent_level1_hp_cross_check": {
+      "file": "assassin-level1-aug2018-health-hud-independent-20261119.json",
+      "sha256": "882b4690293a007cd5e734030b0eda18907c20305bb6a7b1a5dc8323852924ea"
+    },
+    "berserker_early_base_late2018": {
+      "file": "berserker-late2018-early-base-vitality-reconciliation.json",
+      "sha256": "df41d195b10c7d39d98a6e3ffca9d6cb95994d07c639caafde534ae24491e5dd"
+    },
+    "berserker_may2018_extra_growth": {
+      "file": "berserker-level6-7-may2018-growth.json",
+      "sha256": "ff4607a28db422027504fe2a39205f7f8b42f30ea9f61cb8c1ff1c3e74b9de0a"
+    },
+    "ranger_level50_tactic_and_equipment": {
+      "file": "ranger-level50-june-equipment-reconciliation.json",
+      "sha256": "3bfb0cb20b51839b166b17765adf506cf0573637196ede06617829a9e681c032"
+    },
+    "berserker_april_level5_absolute_and_growth": {
+      "file": "berserker-level4-5-april2019-growth-and-level5-panel.json",
+      "sha256": "b7dd6bc8df4c8e0a7ffa6baa0e5ce74aad0283e1d38b4d1b7ba7dcf32e29453b"
+    },
+    "berserker_october_level1_to_3_growth": {
+      "file": "berserker-level1-3-oct2018-growth.json",
+      "sha256": "91732dae5e645ffdbcda96bb4ac74bbca1e1bc68df33ccb445447f1d7ff2288c"
+    },
+    "assassin_blackfox_level14_gear_calibration": {
+      "file": "assassin-level14-aug2018-blackfox-vitality-hp-20261119.json",
+      "sha256": "126fd6b8d0484aecf06fb1dbbae4aebd9a5c6c825d7d2f8fa7cf46b2af3d9072"
+    },
+    "berserker_may2018_level9_10_growth": {
+      "file": "berserker-level9-10-may2018-growth.json",
+      "sha256": "3460f947c138c929aa6dc9084329480caf944b07ca4373881c9d3d80baf3edf3"
+    },
+    "berserker_dec2018_level9_10_growth": {
+      "file": "berserker-level9-10-dec2018-himari-growth.json",
+      "sha256": "34eca404159d0d3117db45928d8f70edf9f390fc33092c057f744b38fcca0c0a"
+    },
+    "berserker_dec2018_level10_hp_estimate": {
+      "file": "berserker-level10-dec2018-himari-gear689-hp-estimate.json",
+      "sha256": "b502ae91ea09cc20ebf057be8db0213bfa3285f4e9fc0d7b250dc2fadda3f29b"
+    },
+    "guardian_aspen_three_expanded_panels": {
+      "file": "guardian-level17-18-jun2018-aspen-expanded-info.json",
+      "sha256": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718"
+    },
+    "guardian_aspen_belt_and_stability": {
+      "file": "guardian-level17-18-jun2018-aspen-belt-and-stability-control.json",
+      "sha256": "4a4a490574716b82fb0cab48482e7e833dacf012080dcc8f9e5cb2630de6aa6e"
+    },
+    "mage_elwin_level31_direct_hp_mana_primaries": {
+      "file": "mage-level31-june2018-elwin-gear-swap-primary-control.json",
+      "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+    },
+    "mage_early_wisdom_and_ability_power_fit": {
+      "file": "mage-early-wisdom-ability-power-candidate.json",
+      "sha256": "88312058d4a8cd0a9a99d923432b4965676209b2dc6e9e8a5d9037c714094427"
+    },
+    "assassin_vindice_observed_ability_and_equipment": {
+      "file": "assassin-level45-aug2018-vindice-ability-gear-20261119.json",
+      "sha256": "eb631848cbafed347cc861f85464cf6bfb0c56c0fd34baba859ad9b8c73b5277"
+    },
+    "guardian_aspen_observed_abilities_and_stability": {
+      "file": "guardian-level17-jun2018-aspen-abilities-and-base-stability.json",
+      "sha256": "523312eeabfa6ffd827577b43f2dcb2ba4a4cb0a5933228c153e723273489c2c"
+    },
+    "assassin_dagger_known_primary_coverage": {
+      "file": "assassin-vindice-dagger-primary-coverage.json",
+      "sha256": "97005428de42d57e0dbb2cc9ce8cc51e6383b8ff4ff9335ce148e53d465b3dc1"
+    },
+    "berserker_ablove_total_gear_and_tactic_primary_reconciliation": {
+      "file": "berserker-original-primary-growth-july-lv45-reconciliation.json",
+      "sha256": "50f762fd51888c84eac1a1cf7894db425ed35fca4955b54f5dd30b9bb8ab4707"
+    },
+    "assassin_behindyou_gear_controls": {
+      "file": "assassin-behindyou-novdec2018-gear-controls-20261119.json",
+      "sha256": "4bd5108a2e0b176e0988952bba580f0cb62acee90e93f0af987bd4c7600aef6b"
+    },
+    "assassin_blackfox_agility_and_armor_control": {
+      "file": "assassin-blackfox-level14-equipment-fighting-power-agi-boundary.json",
+      "sha256": "ed93cde4900cd30f9a4a2a8ce9d0147c0427619fb57d08e848a2f7ef6e09b5cb"
+    },
+    "assassin_vindice_six_armor_pieces": {
+      "file": "assassin-vindice-six-armor-pieces-identifiability-20261119.json",
+      "sha256": "5875764a5841dd1af7f852a2d4ac307c876050aed5420f345c0c592093ec9d22"
+    },
+    "berserker_kuta_final_window_three_piece_unequip": {
+      "file": "berserker-kuta-aug2019-three-piece-unequip-control.json",
+      "sha256": "fe5651a3932e48535c6e79f84d22cb44a79325ebc5be6df0239b4013847c8954"
+    },
+    "assassin_blackfox_ability_selection": {
+      "file": "assassin-blackfox-aug2018-ability-selection-control.json",
+      "sha256": "a2e343117bde557512b1db631cb4aac9f244f53a046dd051a50b830eb4ff3563"
+    },
+    "assassin_vindice_belt_and_pool": {
+      "file": "assassin-vindice-icon-aliases-belt-pool-control-20261119.json",
+      "sha256": "d194683d824cb073b5ebba1fcd9508295add79aa1e1a8b6602253d287e6a1695"
+    },
+    "assassin_ferryn_seven_light_and_base_primaries": {
+      "file": "assassin-ferryn-level21-fighting-power-primary-calibration.json",
+      "sha256": "e93882499fe0aaa8bc0d6056b8d9e4d30df61e3900302d503414b61e43973c02"
+    },
+    "assassin_vindice_damage_gs_ambiguity": {
+      "file": "assassin-vindice-weapon-damage-gear-score-witnesses-20261119.json",
+      "sha256": "235b1672adf5a3c08d795e4cdf6c261761a840dc96931eab5342ecbfa9d33bd9"
+    },
+    "assassin_smuggle_final_release_window_hp": {
+      "file": "assassin-smuggle-jun2019-hud-hp-observation.json",
+      "sha256": "2ab0d9f9be20ecf0f000aabcd51b98eeba83081a8cc0a227082d0dde5625b772"
+    },
+    "assassin_bloodreya_exact_early_HUD": {
+      "file": "assassin-bloodreya-oct2018-level1-level5-hp-and-fp.json",
+      "sha256": "eeec4f20c1d80b7b3b7acd9c0783a74fec9bdd3aaa416e9aac599e23c9dad090"
+    },
+    "assassin_bloodreya_exact_level6": {
+      "file": "assassin-bloodreya-oct2018-level6-fp50-light-equipment.json",
+      "sha256": "d7d15b93ed48b2add972aeace13e27055a48aa8c1ac0c0f50df5915a3d56bd2c"
+    },
+    "assassin_ari_level15_and16": {
+      "file": "assassin-ari-oct2018-level15-16-fighting-power-gear-control.json",
+      "sha256": "c1dfb516290dca4d3c3480a437908eaae1ff0b2ec0eef58b51ecdefb4b1b831b"
+    },
+    "assassin_peri_observed_level35_totals": {
+      "file": "assassin-peri-oct2018-level35-character-info-and-gear.json",
+      "sha256": "1cdae90e3da75cbbb65d46d1a6b3e3239bc220859ce7977039c9ac35b27f363b"
+    },
+    "assassin_five_character_fighting_power": {
+      "file": "assassin-historical-fighting-power-joint-agility-start.json",
+      "sha256": "1af55e675c77fa1189cf7e9b9e3e7dacc9de56ba15961981df1093301289cdd7"
+    },
+    "assassin_frenzy_independent_inputs_limit": {
+      "file": "assassin-vindice-frenzy1-identifiability-bloodreya-20261119.json",
+      "sha256": "118d577b515fcba3e79a9d10c13bb1b019debf8d85c0c5fe87a88e92394a5cd1"
+    },
+    "assassin_PERI_Vindice_offhand_and_Frenzy_limits": {
+      "file": "assassin-peri-vindice-offhand-joint-20261119.json",
+      "sha256": "4562f5e774e1c90ac4809be8a4b0e8c7e56f2cc5a17fda5a1a7230ab96a66acf"
+    },
+    "assassin_exact_level10_and_estimated_level12_HP": {
+      "file": "assassin-level10-12-historical-hp-normalization.json",
+      "sha256": "73cbc424dae1fd65fcb7c6bf4cb6887011c2b382be7c12375b7d8affbb3c5852"
+    },
+    "assassin_late_Ferryn_growth": {
+      "file": "assassin-ferryn-sep-oct2018-later-frenzy-growth.json",
+      "sha256": "d625d06938d461aae63731fae6bb790df3b6075ec8f691e4ae83a6cec4d22791"
+    },
+    "assassin_PERI_normalized_level35": {
+      "file": "assassin-peri-lv35-frenzy-gear-normalization-20261119.json",
+      "sha256": "05de094608ea673cd64012f99f249cdb70b668723dbc37ae3e1d8325f32094e8"
+    },
+    "assassin_VIT_Frenzy_joint_growth": {
+      "file": "assassin-historical-frenzy-vitality-joint-projection.json",
+      "sha256": "56072cd75884409f6862c0085f1c5ddeb5bc7181d132c514118f527038cbbbbb"
+    }
+  },
+  "paladin_early_access_may_2018": {
+    "level6_boot_swap": {
+      "equipped_hp": [
+        975,
+        1125
+      ],
+      "equipped_mana": [
+        182,
+        196
+      ],
+      "added_item_vitality": 6,
+      "added_item_wisdom": 2,
+      "added_item_strength": 2
+    },
+    "level7_repeated_mace_swap": {
+      "equipped_hp": [
+        1200,
+        1200
+      ],
+      "equipped_mana": [
+        210,
+        266
+      ],
+      "added_item_wisdom": 18,
+      "added_item_strength": 18,
+      "fighting_power_change": 22,
+      "ability_power_change": 20
+    },
+    "limits": "May 2018 character and effect state differ from the final-window character. Under 14 mana per displayed Intelligence, mana changes are equivalent to +1 and +4 Intelligence. Exact policy of the Wisdom passive remains unknown.",
+    "matched_level_and_gear_score_final_window_comparison": {
+      "6": {
+        "gear_score": 209,
+        "may2018_hp": 1125,
+        "aug2019_hp": 2125,
+        "may2018_mana": 196,
+        "aug2019_mana": 126
+      },
+      "7": {
+        "gear_score": 212,
+        "may2018_hp": 1200,
+        "aug2019_hp": 2200,
+        "may2018_mana": 210,
+        "aug2019_mana": 140
+      },
+      "difference_in_each_case": {
+        "hp": 1000,
+        "mana": -70
+      },
+      "limits": "Different characters and dates. Equipment effects, race and other persistent effects are not fully controlled across the two players."
+    }
+  },
+  "official_class_armor_effects_boundary": {
+    "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1530162478",
+    "patch": "v1.2.0.1 June 2018",
+    "relevance": "In Added Content, the patch notes introduce class armor bonuses by number of equipped pieces and under/over level 30. Health effects are listed for Guardian and Berserker. This postdates the May controls. The notice gives no underlying starting values or per-attribute formulas."
+  },
+  "early_access_class_hp_boundary": {
+    "patch": "1.0.0.4",
+    "date": "2018-06-01",
+    "change": "Player HP increased across the five then-released classes. The amount and arithmetic were not published. Do not fit pre- and post-patch HP as one series."
+  }
+}

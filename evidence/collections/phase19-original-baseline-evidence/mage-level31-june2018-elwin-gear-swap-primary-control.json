@@ -1,0 +1,582 @@
+{
+  "scope": "Observed equipped Mage values and a same-character set swap in original English Steam Early Access. Publication predates final 3910747. The gear candidate uses separate 3910747 data.",
+  "source": {
+    "title": "Bless Online | Paladin Gear Test on Mage",
+    "uploader": "Elwin",
+    "upload_date": "2018-06-18",
+    "url": "https://www.youtube.com/watch?v=fdL8xUDb2ZA",
+    "mage_gear_url": "https://www.youtube.com/watch?v=fdL8xUDb2ZA&t=22s",
+    "paladin_gear_url": "https://www.youtube.com/watch?v=fdL8xUDb2ZA&t=86s",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "format_id": "137",
+    "clips_sha256": {
+      "fdL8xUDb2ZA-14.mp4": "9d27cd078e204ec455f6fb7b04d08e8efeacc552b068e5b1eabfd46c7a8f27d7",
+      "fdL8xUDb2ZA-78.mp4": "bfce1bba830d73a50bf8b250b3acbd3eaacd411bc0b80605932cf9b365f1f9ef"
+    }
+  },
+  "character": {
+    "name": "Ludvik",
+    "class": "Mage",
+    "level": 31,
+    "race": "Mascu, inferred from visible model"
+  },
+  "observed_panels": {
+    "mage_gear": {
+      "level": 31,
+      "gear_score": 3799,
+      "agility": 29,
+      "vitality": 229,
+      "frenzy": 59,
+      "max_hp": 5267,
+      "weapon_damage": [
+        143,
+        193
+      ],
+      "weapon_power": [
+        175,
+        262
+      ],
+      "hit": 0,
+      "critical_hit": 59,
+      "acceleration": 29,
+      "dodge": 4,
+      "parry": 0,
+      "block": 0,
+      "shield_absorption": 0,
+      "magic_resistance": 79,
+      "timestamp_seconds_approx": 22,
+      "strength": 22,
+      "intelligence": 234,
+      "wisdom": 49,
+      "max_mana": 3276,
+      "toughness": 254
+    },
+    "paladin_gear": {
+      "level": 31,
+      "gear_score": 3799,
+      "agility": 29,
+      "vitality": 229,
+      "frenzy": 59,
+      "max_hp": 5267,
+      "weapon_damage": [
+        143,
+        193
+      ],
+      "weapon_power": [
+        175,
+        262
+      ],
+      "hit": 0,
+      "critical_hit": 59,
+      "acceleration": 29,
+      "dodge": 4,
+      "parry": 0,
+      "block": 0,
+      "shield_absorption": 0,
+      "magic_resistance": 79,
+      "timestamp_seconds_approx": 86,
+      "strength": 110,
+      "intelligence": 146,
+      "wisdom": 137,
+      "max_mana": 2044,
+      "toughness": 573
+    }
+  },
+  "panel_limits": "The left resource and Ability Power fields are covered by the author credit overlay. Maximum HP and Mana are read as full current/maximum from the bottom HUD. Individual item tooltips and the live Abilities page are absent from these scenes.",
+  "visible_slots": {
+    "both": {
+      "occupied": [
+        "helmet",
+        "shoulders",
+        "chest",
+        "legs",
+        "belt",
+        "gloves",
+        "boots",
+        "staff",
+        "ring_1",
+        "ring_2"
+      ],
+      "empty": [
+        "off_hand",
+        "earring",
+        "necklace"
+      ],
+      "weapon_and_ring_icons_unchanged": true
+    },
+    "both_armor_states": "All seven armor icons visibly change. Both groups are green rarity on screen. The author labels the second group Paladin gear while the left panel still says Mage."
+  },
+  "exact_checks": {
+    "health_vitality_pairs": [
+      [
+        229,
+        5267
+      ],
+      [
+        229,
+        5267
+      ]
+    ],
+    "mana_intelligence_pairs": [
+      [
+        234,
+        3276
+      ],
+      [
+        146,
+        2044
+      ]
+    ],
+    "same_level_intelligence_difference": -88,
+    "same_level_mana_difference": -1232,
+    "same_level_strength_difference": 88,
+    "same_level_wisdom_difference": 88,
+    "same_level_frenzy_difference": 0,
+    "same_level_acceleration_difference": 0,
+    "interpretation": "The two points fit 14 maximum mana per displayed Intelligence with zero intercept; the swap directly isolates its slope. The fixed HP/Vitality pair agrees with 23 maximum HP per displayed Vitality and zero intercept. Frenzy 59, Critical Hit 59 and Acceleration 29 agree with one and one-half multipliers, respectively, with truncation. No Frenzy change is observed to isolate those last two relationships."
+  },
+  "gear_reconstruction_3910747": {
+    "item_info_xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+    "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "aggregation": "For each item scalar, f32(axis + f32(item_level * slope)) truncated towards zero. Sum the individual integers.",
+    "staff": {
+      "name": "WP_2h_staff_uncommon_50",
+      "cid": 11172005,
+      "grade": "uncommon",
+      "icon_index": 30013,
+      "min_level": 30,
+      "item_level": 35,
+      "gear_score": 1621,
+      "curve": "uncommon_2hStaff_25",
+      "equip_category": "WP_2h_staff",
+      "parameters": {
+        "main_weapon_min_damage": 143,
+        "main_weapon_max_damage": 193,
+        "weapon_spell_damage_min": 175,
+        "weapon_spell_damage_max": 262,
+        "main_weapon_attack_period": 1,
+        "intelligence": 70
+      },
+      "named_set": "nil",
+      "socketset": "nil"
+    },
+    "mage_set": [
+      {
+        "name": "AR_robe_helmet_rare_40",
+        "cid": 21330071,
+        "grade": "uncommon",
+        "icon_index": 130248,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 283,
+        "curve": "uncommon_robeHelmet_25_mage",
+        "equip_category": "AR_Robe_helmet",
+        "parameters": {
+          "spell_armor": 22,
+          "armor": 165,
+          "intelligence": 13,
+          "stamina": 13
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_robe_shoulder_rare_40",
+        "cid": 21330072,
+        "grade": "uncommon",
+        "icon_index": 170247,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 235,
+        "curve": "uncommon_robeShoulder_25_mage",
+        "equip_category": "AR_Robe_shoulder",
+        "parameters": {
+          "spell_armor": 20,
+          "armor": 153,
+          "intelligence": 12,
+          "stamina": 8
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_robe_upper_rare_40",
+        "cid": 21330073,
+        "grade": "uncommon",
+        "icon_index": 190266,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 384,
+        "curve": "uncommon_robeUpper_25_mage",
+        "equip_category": "AR_Robe_upper",
+        "parameters": {
+          "spell_armor": 27,
+          "armor": 204,
+          "intelligence": 18,
+          "stamina": 18
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_robe_lower_rare_40",
+        "cid": 21330074,
+        "grade": "uncommon",
+        "icon_index": 150247,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 379,
+        "curve": "uncommon_robeLower_25_mage",
+        "equip_category": "AR_Robe_lower",
+        "parameters": {
+          "spell_armor": 25,
+          "armor": 191,
+          "intelligence": 14,
+          "stamina": 22
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_robe_belt_rare_40",
+        "cid": 21330075,
+        "grade": "uncommon",
+        "icon_index": 70247,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 208,
+        "curve": "uncommon_robeBelt_25_mage",
+        "equip_category": "AR_Robe_belt",
+        "parameters": {
+          "spell_armor": 11,
+          "armor": 89,
+          "intelligence": 10,
+          "stamina": 11
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_robe_glove_rare_40",
+        "cid": 21330076,
+        "grade": "uncommon",
+        "icon_index": 110247,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 256,
+        "curve": "uncommon_robeGlove_25_mage",
+        "equip_category": "AR_Robe_glove",
+        "parameters": {
+          "spell_armor": 13,
+          "armor": 102,
+          "intelligence": 15,
+          "stamina": 10
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_robe_boots_rare_40",
+        "cid": 21330077,
+        "grade": "uncommon",
+        "icon_index": 90248,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 219,
+        "curve": "uncommon_robeBoots_25_mage",
+        "equip_category": "AR_Robe_boots",
+        "parameters": {
+          "spell_armor": 15,
+          "armor": 114,
+          "intelligence": 6,
+          "stamina": 14
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      }
+    ],
+    "paladin_set": [
+      {
+        "name": "AR_heavy_helmet_rare_42",
+        "cid": 21630061,
+        "grade": "uncommon",
+        "icon_index": 130241,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 283,
+        "curve": "uncommon_heavyHelmet_25_paladin",
+        "equip_category": "AR_Heavy_helmet",
+        "parameters": {
+          "armor": 373,
+          "wisdom": 13,
+          "strength": 13,
+          "stamina": 13
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_heavy_shoulder_rare_42",
+        "cid": 21630062,
+        "grade": "uncommon",
+        "icon_index": 170241,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 235,
+        "curve": "uncommon_heavyShoulder_25_paladin",
+        "equip_category": "AR_Heavy_shoulder",
+        "parameters": {
+          "armor": 344,
+          "wisdom": 12,
+          "strength": 12,
+          "stamina": 8
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_heavy_upper_rare_42",
+        "cid": 21630063,
+        "grade": "uncommon",
+        "icon_index": 190246,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 384,
+        "curve": "uncommon_heavyUpper_25_paladin",
+        "equip_category": "AR_Heavy_upper",
+        "parameters": {
+          "armor": 459,
+          "wisdom": 18,
+          "strength": 18,
+          "stamina": 18
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_heavy_lower_rare_42",
+        "cid": 21630064,
+        "grade": "uncommon",
+        "icon_index": 150242,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 379,
+        "curve": "uncommon_heavyLower_25_paladin",
+        "equip_category": "AR_Heavy_lower",
+        "parameters": {
+          "armor": 431,
+          "wisdom": 14,
+          "strength": 14,
+          "stamina": 22
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_heavy_belt_rare_42",
+        "cid": 21630065,
+        "grade": "uncommon",
+        "icon_index": 70241,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 208,
+        "curve": "uncommon_heavyBelt_25_paladin",
+        "equip_category": "AR_Heavy_belt",
+        "parameters": {
+          "armor": 201,
+          "wisdom": 10,
+          "strength": 10,
+          "stamina": 11
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_heavy_glove_rare_42",
+        "cid": 21630066,
+        "grade": "uncommon",
+        "icon_index": 110241,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 256,
+        "curve": "uncommon_heavyGlove_25_paladin",
+        "equip_category": "AR_Heavy_glove",
+        "parameters": {
+          "armor": 229,
+          "wisdom": 15,
+          "strength": 15,
+          "stamina": 10
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "AR_heavy_boots_rare_42",
+        "cid": 21630067,
+        "grade": "uncommon",
+        "icon_index": 90242,
+        "min_level": 30,
+        "item_level": 40,
+        "gear_score": 219,
+        "curve": "uncommon_heavyBoots_25_paladin",
+        "equip_category": "AR_Heavy_boots",
+        "parameters": {
+          "armor": 258,
+          "wisdom": 6,
+          "strength": 6,
+          "stamina": 14
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      }
+    ],
+    "same_score_ring_candidates": [
+      {
+        "name": "ACC_ring_uncommon_A_10",
+        "cid": 31810001,
+        "grade": "uncommon",
+        "icon_index": 210002,
+        "min_level": 15,
+        "item_level": 20,
+        "gear_score": 107,
+        "curve": "uncommon_ring_1_ranger",
+        "equip_category": "EE_etc_ring",
+        "parameters": {
+          "spell_armor": 49,
+          "stamina": 1,
+          "balance": 7
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "ACC_ring_uncommon_B_10",
+        "cid": 31810003,
+        "grade": "uncommon",
+        "icon_index": 210002,
+        "min_level": 15,
+        "item_level": 20,
+        "gear_score": 107,
+        "curve": "uncommon_ring_1_berserker",
+        "equip_category": "EE_etc_ring",
+        "parameters": {
+          "spell_armor": 49,
+          "stamina": 1,
+          "technique": 7
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "ACC_ring_uncommon_C_10",
+        "cid": 31810005,
+        "grade": "uncommon",
+        "icon_index": 210002,
+        "min_level": 15,
+        "item_level": 20,
+        "gear_score": 107,
+        "curve": "uncommon_ring_1_paladin",
+        "equip_category": "EE_etc_ring",
+        "parameters": {
+          "spell_armor": 49,
+          "stamina": 1,
+          "quickness": 7
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "ACC_ring_uncommon_D_10",
+        "cid": 31810013,
+        "grade": "uncommon",
+        "icon_index": 210002,
+        "min_level": 15,
+        "item_level": 99,
+        "gear_score": 107,
+        "curve": "uncommon_ring_45_a",
+        "equip_category": "EE_etc_ring",
+        "parameters": {
+          "max_energy": 8
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      },
+      {
+        "name": "ACC_ring_uncommon_D_11",
+        "cid": 31810014,
+        "grade": "uncommon",
+        "icon_index": 210002,
+        "min_level": 15,
+        "item_level": 49,
+        "gear_score": 107,
+        "curve": "uncommon_ring_45_b",
+        "equip_category": "EE_etc_ring",
+        "parameters": {
+          "energy_regen": 0
+        },
+        "named_set": "nil",
+        "socketset": "nil"
+      }
+    ],
+    "ring_exact_identification": "All listed green GS107 candidate rings use icon 210002. This shot cannot identify the equipped variants.",
+    "ring_sum_technique_options": [
+      0,
+      7,
+      14
+    ],
+    "ring_sum_stamina_options": [
+      0,
+      1,
+      2
+    ],
+    "summed_mage_armor_scalars": {
+      "armor": 1018,
+      "intelligence": 88,
+      "spell_armor": 133,
+      "stamina": 96
+    },
+    "summed_paladin_armor_scalars": {
+      "armor": 2295,
+      "stamina": 96,
+      "strength": 88,
+      "wisdom": 88
+    },
+    "score_equation": "1621 staff + 1964 armor + 107 + 107 rings = 3799 in either panel.",
+    "paired_stat_equations": [
+      "The 7 robe pieces supply +88 Intelligence; the 7 heavy Paladin pieces supply +88 Strength and +88 Wisdom.",
+      "Both matched armor groups supply +96 Vitality; neither group has an item Frenzy or Agility effect.",
+      "Both panels have exactly the four matched weapon damage ranges, while the staff contributes +70 Intelligence.",
+      "trunc(1018*0.25)=254 and trunc(2295*0.25)=573 match the two Toughness readings (conditional formula)."
+    ],
+    "residual_after_known_equipment": {
+      "strength": 22,
+      "agility": 29,
+      "intelligence": 76,
+      "wisdom": 49,
+      "vitality_candidates_with_ring_uncertainty": [
+        131,
+        132,
+        133
+      ],
+      "frenzy_candidates_with_ring_uncertainty": [
+        45,
+        52,
+        59
+      ]
+    },
+    "limits": "Exact item names are not directly exposed. The candidate matches the slot colors and reproduces the gear score, weapon ranges and all three primary swap differences. The matched items have no named set and no socketset in 3910747. Residuals may include Abilities, class effects, and statuses."
+  },
+  "frames": {
+    "mage-level31-june2018-elwin-mage-gear-primary.png": {
+      "sha256": "fcb4faabdcc2aff6a971298350ae3a79eb97f7adc36bc08b6255008464c0293a",
+      "timestamp_seconds_approx": 22
+    },
+    "mage-level31-june2018-elwin-paladin-gear-primary.png": {
+      "sha256": "b147d095ff99c257dae908eb57b82c564dcde388eb3c871af098df6d9136c6cc",
+      "timestamp_seconds_approx": 86
+    }
+  }
+}

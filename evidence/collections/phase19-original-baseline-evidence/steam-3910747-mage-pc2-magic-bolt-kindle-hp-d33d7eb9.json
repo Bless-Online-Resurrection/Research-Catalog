@@ -1,0 +1,186 @@
+{
+  "issues": [
+    1013,
+    975
+  ],
+  "steam_build_target": 3910747,
+  "archive": {
+    "url": "https://www.youtube.com/watch?v=fJhIiENODO0&t=2602s",
+    "published": "2019-09-09",
+    "actor_started": "2019-09-07, uploader description",
+    "region": "Western Steam, NA/EU undetermined",
+    "exact_build_visible": false,
+    "clip": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\jony-mp-clip-2583.ts",
+    "sha256": "0a550e63eb2b6a7e3c3d18eea71eeb95c1620bcbd46231c2caf2aa526e4a3e9d",
+    "proof": "mage-pc2-magic-bolt-kindle-exact-hp.jpg",
+    "proof_sha256": "54e9b473706d94e1d70463f8d1f87b2ff07be095273c09ffced004641ffd12b7"
+  },
+  "attacker": {
+    "name": "Masterbaiter",
+    "class_name": "Mage",
+    "pc": 2,
+    "gear_score": 156,
+    "stance": "Flame Tactic 501",
+    "weapon_power": null,
+    "ability_power": null,
+    "checked_in": "mage-level1-5-september2019-jony-resources-and-growth.json"
+  },
+  "observations": [
+    {
+      "action": "Magic Bolt 541010",
+      "previous_and_new_HP_PTS_60hz": [
+        156178,
+        156179
+      ],
+      "previous_and_new_HP_seconds": [
+        2602.966667,
+        2602.983333
+      ],
+      "floating_numbers": [
+        22
+      ],
+      "hp": [
+        119,
+        97
+      ],
+      "actual_damage": 22
+    },
+    {
+      "action": "Magic Bolt 541010",
+      "previous_and_new_HP_PTS_60hz": [
+        156229,
+        156230
+      ],
+      "previous_and_new_HP_seconds": [
+        2603.816667,
+        2603.833333
+      ],
+      "floating_numbers": [
+        22
+      ],
+      "hp": [
+        97,
+        75
+      ],
+      "actual_damage": 22
+    },
+    {
+      "action": "First Kindle 541080 and additional 11",
+      "previous_and_new_HP_PTS_60hz": [
+        156397,
+        156398
+      ],
+      "previous_and_new_HP_seconds": [
+        2606.616667,
+        2606.633333
+      ],
+      "floating_numbers": [
+        32,
+        11
+      ],
+      "hp": [
+        75,
+        32
+      ],
+      "actual_damage": 43
+    },
+    {
+      "action": "Separate tick consistent with Burn 420010",
+      "previous_and_new_HP_PTS_60hz": [
+        156525,
+        156526
+      ],
+      "previous_and_new_HP_seconds": [
+        2608.75,
+        2608.766667
+      ],
+      "floating_numbers": [
+        10
+      ],
+      "hp": [
+        32,
+        22
+      ],
+      "actual_damage": 10
+    },
+    {
+      "action": "Second Kindle 541080, lethal",
+      "previous_and_new_HP_PTS_60hz": [
+        156540,
+        156541
+      ],
+      "previous_and_new_HP_seconds": [
+        2609.0,
+        2609.016667
+      ],
+      "floating_numbers": [
+        32
+      ],
+      "hp": [
+        22,
+        0
+      ],
+      "actual_damage": 22
+    }
+  ],
+  "timing_between_first_kindle_and_isolated_tick_s": 2.1333333333333333,
+  "origin": {
+    "magic_bolt": {
+      "cid": 541010,
+      "line": 6099,
+      "expression": "0.1908*Wmag + 0.1299*AP + 0.6043*PC + 9"
+    },
+    "kindle": {
+      "cid": 541080,
+      "line": 6312,
+      "expression": "0.3355*Wmag + 0.2284*AP + 1",
+      "description_eng_line": 3198
+    },
+    "burn": {
+      "cid": 420010,
+      "abnormal_status_info_line": 2434,
+      "interval_s": 2,
+      "duration_s": 12,
+      "damage_coefficient": null
+    }
+  },
+  "reference_calculation": {
+    "commit": "d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f",
+    "formula": "round(0.02 * resolved ordinary direct pre-integer damage), under identical linear incoming factors",
+    "first_schedule": "attachment + 2 seconds",
+    "equivalent_direct_range": [
+      31.5,
+      32.5
+    ],
+    "hypothetical_tick_pre_round": [
+      0.63,
+      0.65
+    ],
+    "rounded_tick": 1,
+    "archive_tick": 10,
+    "gap_HP": 9,
+    "minimum_ratio_of_other_tick_factors_if_local_fraction_is_kept": 14.615384615384615
+  },
+  "limits": [
+    "Video PTS of HUD changes do not establish original server event or tick timestamps.",
+    "The isolated 10 is consistent with Burn; no original wire ID is visible.",
+    "The simultaneous 11 may be an initial Burn tick or a different component.",
+    "The conditional comparison does not use or recover an NPC stat or identify a retail multiplier."
+  ],
+  "player_only_base_damage_constraint": {
+    "attacker_level": 2,
+    "skill_cid": 541010,
+    "skill_source_expression": "0.1908*Wmag + 0.1299*AP + 0.6043*PC + 9",
+    "level_substitution": "0.1908*Wmag + 0.1299*AP + 10.2086",
+    "observed_hp_damage": [
+      22,
+      22
+    ],
+    "conditional_assumption": "If the two observed HP losses equal the unmodified skill formula with a unit incoming factor and no intermediate transformation, then the weapon/AP contribution is near 11.7914.",
+    "compatible_preinteger_intervals": {
+      "nearest_integer": "21.5 <= total < 22.5; therefore 11.2914 <= 0.1908*Wmag + 0.1299*AP < 12.2914",
+      "truncate": "22 <= total < 23; therefore 11.7914 <= 0.1908*Wmag + 0.1299*AP < 12.7914"
+    },
+    "limits": "Wmag and AP are not visible in this attack segment. Incoming damage modifiers and target protection are not established. This constrains the attacking player formula only under the stated assumption; it does not infer any NPC stat or distinguish Wmag from AP."
+  }
+}

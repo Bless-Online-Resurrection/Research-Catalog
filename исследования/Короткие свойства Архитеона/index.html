@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Короткие формулировки и значки для карт Архитеона: приёмы девяти игр и варианты переработки 258 свойств.">
+  <title>Короткие свойства и значки Архитеона</title>
+  <style>
+    :root { color-scheme: light; --background: #f4f3ee; --surface: #fffefa; --text: #222e2b; --accent: #285c4a; --muted: #5c6862; --border: #d9ded4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--text); font: 16px/1.65 "Segoe UI", Arial, sans-serif; }
+    main { width: min(1180px, calc(100% - 48px)); margin: 32px auto 48px; }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+    .back { display: inline-block; margin-bottom: 24px; text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+    .intro { padding: 30px 34px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; }
+    .eyebrow { margin: 0 0 10px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 0 0 16px; font: 400 clamp(28px, 4vw, 42px)/1.2 Georgia, "Times New Roman", serif; }
+    .description { max-width: 850px; margin: 0; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 24px; }
+    .primary { display: inline-block; padding: 11px 18px; background: var(--accent); color: var(--surface); border-radius: 9px; text-decoration: none; font-weight: 600; }
+    .primary:hover { background: #1c4638; }
+    .secondary { font-weight: 600; }
+    .page-navigation { position: sticky; top: 12px; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 24px; padding: 12px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 4px 18px #222e2b0a; }
+    .page-navigation-label { margin-right: 5px; color: var(--muted); font-size: 14px; }
+    .page-navigation a { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; min-height: 36px; padding: 4px 9px; border: 1px solid var(--border); border-radius: 7px; text-decoration: none; font-weight: 600; }
+    .page-navigation a:hover { background: #edf1e8; border-color: var(--accent); }
+    .pdf-page { margin-top: 24px; overflow: hidden; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); scroll-margin-top: 94px; }
+    .page-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 12px 18px; border-bottom: 1px solid var(--border); }
+    .page-heading h2 { margin: 0; font: 600 14px/1.5 "Segoe UI", Arial, sans-serif; }
+    .page-heading span { color: var(--muted); font-size: 13px; }
+    .pdf-page img { display: block; width: 100%; height: auto; background: white; }
+    @media (max-width: 600px) { main { width: calc(100% - 28px); margin-top: 20px; } .intro { padding: 24px 22px; } .links { align-items: flex-start; flex-direction: column; } .page-navigation { top: 6px; padding: 10px; gap: 6px; } .pdf-page { scroll-margin-top: 90px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../../index.html">← Каталог исследований</a>
+    <header class="intro">
+      <p class="eyebrow">Архитеон · Язык карт</p>
+      <h1>Короткие свойства и значки Архитеона</h1>
+      <p class="description">Исследование коротких формулировок и значков для свойств карт: приёмы девяти игр и варианты переработки всех 258 свойств Архитеона.</p>
+      <nav class="links" aria-label="Материалы исследования">
+        <a class="primary" href="Архитеон — исследование коротких свойств.pdf" target="_blank" rel="noopener">Открыть исследование PDF</a>
+        <a class="secondary" href="Архитеон — новые формулировки и значки — 258 свойств.xlsx" download>Таблица формулировок XLSX</a>
+      </nav>
+    </header>
+    <nav class="page-navigation" aria-label="Страницы исследования">
+      <span class="page-navigation-label">Страницы</span>
+      <a href="#page-1" aria-label="Перейти к странице 1">1</a>
+      <a href="#page-2" aria-label="Перейти к странице 2">2</a>
+      <a href="#page-3" aria-label="Перейти к странице 3">3</a>
+      <a href="#page-4" aria-label="Перейти к странице 4">4</a>
+      <a href="#page-5" aria-label="Перейти к странице 5">5</a>
+      <a href="#page-6" aria-label="Перейти к странице 6">6</a>
+      <a href="#page-7" aria-label="Перейти к странице 7">7</a>
+      <a href="#page-8" aria-label="Перейти к странице 8">8</a>
+    </nav>
+    <section class="pdf-page" id="page-1" data-reader-page="1" aria-labelledby="page-title-1">
+      <header class="page-heading"><h2 id="page-title-1">Страница 1</h2><span>1 из 8</span></header>
+      <img src="pages/page-001.png" width="1241" height="1754" loading="lazy" decoding="async" alt="Страница 1">
+    </section>
+    <section class="pdf-page" id="page-2" data-reader-page="2" aria-labelledby="page-title-2">
+      <header class="page-heading"><h2 id="page-title-2">Страница 2</h2><span>2 из 8</span></header>
+      <img src="pages/page-002.png" width="1241" height="1754" loading="lazy" decoding="async" alt="Страница 2">
+    </section>
+    <section class="pdf-page" id="page-3" data-reader-page="3" aria-labelledby="page-title-3">
+      <header class="page-heading"><h2 id="page-title-3">Страница 3</h2><span>3 из 8</span></header>
+      <img src="pages/page-003.png" width="1241" height="1754" loading="lazy" decoding="async" alt="Страница 3">
+    </section>
+    <section class="pdf-page" id="page-4" data-reader-page="4" aria-labelledby="page-title-4">
+      <header class="page-heading"><h2 id="page-title-4">Страница 4</h2><span>4 из 8</span></header>
+      <img src="pages/page-004.png" width="1241" height="1754" loading="lazy" decoding="async" alt="Страница 4">
+    </section>
+    <section class="pdf-page" id="page-5" data-reader-page="5" aria-labelledby="page-title-5">
+      <header class="page-heading"><h2 id="page-title-5">Страница 5</h2><span>5 из 8</span></header>
+      <img src="pages/page-005.png" width="1241" height="1754" loading="lazy" decoding="async" alt="Страница 5">
+    </section>
+    <section class="pdf-page" id="page-6" data-reader-page="6" aria-labelledby="page-title-6">
+      <header class="page-heading"><h2 id="page-title-6">Страница 6</h2><span>6 из 8</span></header>
+      <img src="pages/page-006.png" width="1241" height="1754" loading="lazy" decoding="async" alt="Страница 6">
+    </section>
+    <section class="pdf-page" id="page-7" data-reader-page="7" aria-labelledby="page-title-7">
+      <header class="page-heading"><h2 id="page-title-7">Страница 7</h2><span>7 из 8</span></header>
+      <img src="pages/page-007.png" width="1241" height="1754" loading="lazy" decoding="async" alt="Страница 7">
+    </section>
+    <section class="pdf-page" id="page-8" data-reader-page="8" aria-labelledby="page-title-8">
+      <header class="page-heading"><h2 id="page-title-8">Страница 8</h2><span>8 из 8</span></header>
+      <img src="pages/page-008.png" width="1241" height="1754" loading="lazy" decoding="async" alt="Страница 8">
+    </section>
+  </main>
+  <script defer src="../../assets/reader-bridge.js"></script>
+</body>
+</html>

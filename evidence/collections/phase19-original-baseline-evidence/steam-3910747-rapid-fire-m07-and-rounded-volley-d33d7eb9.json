@@ -1,0 +1,122 @@
+{
+  "steam_build": 3910747,
+  "compared_commit": "d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f",
+  "scope": "Source attribution and exact discrete probabilities for current code. No original combat validation.",
+  "geometry": {
+    "image_a": "rapid-fire-cutedimsum-000.png",
+    "image_b": "rapid-fire-cutedimsum-130.png",
+    "feature_algorithm": "SIFT, upper scene, 0.72 ratio, homography RANSAC 3 pixels",
+    "matches": 191,
+    "inliers": 89,
+    "meaning": "Same visual training ground. Does not identify target instance or chronology.",
+    "crop": {
+      "file": "rapid-fire-cutedimsum-m07-name-comparison.jpg",
+      "sha256": "e38053e058fcc40de394ef79f39ac0eaa0eca179198f63c9c687086ef3edf5ed"
+    }
+  },
+  "location": {
+    "inferred_area": "Broken Bow Scouter's Base",
+    "field": "M07_El_Gradis",
+    "english_field": "Eternal Shade",
+    "eng_names": [
+      "Broken Bow Trainee",
+      "Training Scarecrow"
+    ],
+    "image_names": [
+      "Trainee Broken Bow",
+      "Dummy"
+    ],
+    "level_xml_lines": [
+      67785,
+      68335,
+      68340,
+      68345,
+      68350
+    ],
+    "localization_lines": [
+      9335,
+      9370,
+      9381
+    ],
+    "unknown": [
+      "client version",
+      "server region",
+      "cast identity",
+      "ordinary impact order"
+    ]
+  },
+  "installed": {
+    "weapon_model": "Independent uniform real-valued roll over weapon damage for each impact",
+    "skill_cids": [
+      401070,
+      403070,
+      404180,
+      405150
+    ],
+    "codes": [
+      "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f/server/starter_campaign.py#L8254",
+      "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f/server/starter_campaign.py#L9003"
+    ],
+    "inputs": {
+      "pc": 12,
+      "fp": 100,
+      "weapon": [
+        29,
+        60
+      ],
+      "projectile_count": 11,
+      "chain_bonus": 0,
+      "attacker_armor_scale": 880
+    },
+    "rows": [
+      {
+        "armor": 0,
+        "before_rounding": [
+          23.19,
+          27.84
+        ],
+        "hp_probabilities": {
+          "23": "1/15",
+          "24": "20/93",
+          "25": "20/93",
+          "26": "20/93",
+          "27": "20/93",
+          "28": "34/465"
+        },
+        "probability_all_same": 1.8200300035438127e-07,
+        "mean_distinct_displayed_hp": 4.81924698339263,
+        "probability_nondecreasing": 2.9645175413969826e-05
+      },
+      {
+        "armor": 130,
+        "before_rounding": [
+          20.205148514851484,
+          24.256633663366337
+        ],
+        "hp_probabilities": {
+          "20": "1489/20460",
+          "21": "505/2046",
+          "22": "505/2046",
+          "23": "505/2046",
+          "24": "3821/20460"
+        },
+        "probability_all_same": 6.310286020638054e-07,
+        "mean_distinct_displayed_hp": 4.328816364795373,
+        "probability_nondecreasing": 5.603028955752326e-05
+      },
+      {
+        "armor": 6338,
+        "before_rounding": [
+          2.827265170407315,
+          3.394181213632585
+        ],
+        "hp_probabilities": {
+          "3": "1"
+        },
+        "probability_all_same": 1.0,
+        "mean_distinct_displayed_hp": 1.0,
+        "probability_nondecreasing": 1.0
+      }
+    ]
+  }
+}

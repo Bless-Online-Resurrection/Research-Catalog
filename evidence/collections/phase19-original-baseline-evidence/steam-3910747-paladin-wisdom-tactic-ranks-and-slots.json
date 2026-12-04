@@ -1,0 +1,367 @@
+{
+  "scope": "Early access participant report plus final client authored tiers and final period recordings. Neither an original-server controlled slot-removal trace nor a change to the installed server.",
+  "issues": [
+    947,
+    1013
+  ],
+  "release": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "source_sha256": {
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "AbnormalStatusInfo.ENG": "9547cfc5ef2218136f4204d9f2c32412d1631d6cbad3bfeac9f83fefbed4a6d4",
+    "AbnormalStatusInfo.KOR": "51fe07cebd4dd7dcda6913f1edfccfb9b1a95e137e6f8bde6a534598f0c88d4b",
+    "bless.sqlite3": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90",
+    "installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+    "paladin-final-steam-protection-wisdom-transfer-control.json": "3634426857d02377eb993d66954b51f2b4e2ddbbc11ef5239f6adcb18af55952",
+    "paladin-level5-august-starter-gear-reconciliation.json": "2ae4db516ce2b74e5a4ac6ba09260ae2b2c3305ace99803e8cfbd5c35c69ad3d",
+    "paladin-amistad-level3-5-july-growth.json": "4b5db125d44dce1c579444764d4f9768f66552639710cd2379e9580dbfe027f3"
+  },
+  "historic_firsthand": {
+    "url": "https://bless-source.com/thread/19007-basic-paladin-guide/",
+    "date": "2018-05-30",
+    "observation": "Player reported 60% Wisdom-to-Int with both mana stances paired. The post also reports some names/effects swapped and one bug. Qualitative evidence about pairs in Early Access, no final ID mapping or new final numeric panel.",
+    "july_neowiz_ui_revision": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1532395699"
+  },
+  "final_panel_observations": {
+    "protection_capacity_when_both_saved": {
+      "video_url": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1211s",
+      "seconds_approx": 1211.2,
+      "pc_level": 10,
+      "gear_score": 741,
+      "displayed_mp": 336,
+      "selected_markers": [
+        700010,
+        700020
+      ],
+      "active_HUD_stance": 700010,
+      "open_skill_tree": 700020,
+      "displayed_preset_number": 1,
+      "other_two_preset_tabs_locked": true,
+      "Change_OK_visually_disabled": true,
+      "status_frame": "paladin-level10-august-tactic-open-mana336.png",
+      "sha256": "13919e3c1ba0c24c88dfa37c835b5930e839d976c747a8f283a267fa3a99a4d0",
+      "reproducing_effective_values": {
+        "intelligence_without_transfer": 11,
+        "wisdom": 66,
+        "effective_intelligence": 24,
+        "maxmp": 336
+      }
+    },
+    "pc5_geared_baseline": {
+      "observed_mp": 126,
+      "gear_score": 155,
+      "intrinsic_int_candidate": 9,
+      "wisdom_candidate": 22,
+      "if_always_granted_by_unlock_alone": 182
+    },
+    "pc4_learned_after_stat_delta": {
+      "gear_score": 155,
+      "raw_reported_int_delta": 0,
+      "mana_panel": null
+    }
+  },
+  "actual_saved_profile": {
+    "pc": 50,
+    "sp": 0,
+    "stance_gems": 0,
+    "selected_deck": 0,
+    "active": 700010,
+    "saved_stances": [
+      700010,
+      700020
+    ],
+    "selected_nodes": [],
+    "root_qte_overlap_with_node_ids": {
+      "711001": "paladin_stance_01_startskill01_realdata",
+      "713001": "paladin_stance_01_startskill03_realdata"
+    }
+  },
+  "ranks_by_stance": {
+    "700020": [
+      {
+        "rank": 0,
+        "rate_percent": 20,
+        "status_cid": 7520010,
+        "node_cid": null,
+        "pc50_control": {
+          "added_intelligence": 103,
+          "effective_intelligence": 134,
+          "max_mp_with_this_stance_only": 1876,
+          "added_strength": 103,
+          "fighting_power": 601,
+          "ability_power": 602
+        }
+      },
+      {
+        "rank": 1,
+        "rate_percent": 21,
+        "status_cid": 7520101,
+        "passive_status_name": "paladin_stance01_passive_abnormal_01",
+        "node_cid": 711001,
+        "growth_cid": 710001,
+        "node_min_pc": 0,
+        "node_min_sp": 0,
+        "node_cost_gems": 14,
+        "source_raw_parameters": [],
+        "pc50_control": {
+          "added_intelligence": 108,
+          "effective_intelligence": 139,
+          "max_mp_with_this_stance_only": 1946,
+          "added_strength": 108,
+          "fighting_power": 606,
+          "ability_power": 605
+        }
+      },
+      {
+        "rank": 2,
+        "rate_percent": 22,
+        "status_cid": 7520102,
+        "passive_status_name": "paladin_stance01_passive_abnormal_02",
+        "node_cid": 711002,
+        "growth_cid": 710002,
+        "node_min_pc": 0,
+        "node_min_sp": 0,
+        "node_cost_gems": 28,
+        "source_raw_parameters": [],
+        "pc50_control": {
+          "added_intelligence": 113,
+          "effective_intelligence": 144,
+          "max_mp_with_this_stance_only": 2016,
+          "added_strength": 113,
+          "fighting_power": 611,
+          "ability_power": 607
+        }
+      },
+      {
+        "rank": 3,
+        "rate_percent": 23,
+        "status_cid": 7520103,
+        "passive_status_name": "paladin_stance01_passive_abnormal_03",
+        "node_cid": 711003,
+        "growth_cid": 710003,
+        "node_min_pc": 0,
+        "node_min_sp": 0,
+        "node_cost_gems": 42,
+        "source_raw_parameters": [],
+        "pc50_control": {
+          "added_intelligence": 119,
+          "effective_intelligence": 150,
+          "max_mp_with_this_stance_only": 2100,
+          "added_strength": 119,
+          "fighting_power": 617,
+          "ability_power": 610
+        }
+      },
+      {
+        "rank": 4,
+        "rate_percent": 24,
+        "status_cid": 7520104,
+        "passive_status_name": "paladin_stance01_passive_abnormal_04",
+        "node_cid": 711004,
+        "growth_cid": 710004,
+        "node_min_pc": 45,
+        "node_min_sp": 0,
+        "node_cost_gems": 70,
+        "source_raw_parameters": [],
+        "pc50_control": {
+          "added_intelligence": 124,
+          "effective_intelligence": 155,
+          "max_mp_with_this_stance_only": 2170,
+          "added_strength": 124,
+          "fighting_power": 622,
+          "ability_power": 613
+        }
+      },
+      {
+        "rank": 5,
+        "rate_percent": 25,
+        "status_cid": 7520105,
+        "passive_status_name": "paladin_stance01_passive_abnormal_05",
+        "node_cid": 711005,
+        "growth_cid": 710005,
+        "node_min_pc": 50,
+        "node_min_sp": 40,
+        "node_cost_gems": 98,
+        "source_raw_parameters": [],
+        "pc50_control": {
+          "added_intelligence": 129,
+          "effective_intelligence": 160,
+          "max_mp_with_this_stance_only": 2240,
+          "added_strength": 129,
+          "fighting_power": 627,
+          "ability_power": 615
+        }
+      }
+    ],
+    "700030": [
+      {
+        "rank": 0,
+        "rate_percent": 40,
+        "status_cid": 7520030,
+        "node_cid": null,
+        "pc50_control": {
+          "added_intelligence": 207,
+          "effective_intelligence": 238,
+          "max_mp_with_this_stance_only": 3332
+        }
+      },
+      {
+        "rank": 1,
+        "rate_percent": 41,
+        "status_cid": 7520121,
+        "passive_status_name": "paladin_stance03_passive_abnormal_01",
+        "node_cid": 713001,
+        "growth_cid": 730001,
+        "node_min_pc": 0,
+        "node_min_sp": 0,
+        "node_cost_gems": 14,
+        "source_raw_parameters": [
+          {
+            "param_type": "strength",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "pc50_control": {
+          "added_intelligence": 212,
+          "effective_intelligence": 243,
+          "max_mp_with_this_stance_only": 3402
+        }
+      },
+      {
+        "rank": 2,
+        "rate_percent": 42,
+        "status_cid": 7520122,
+        "passive_status_name": "paladin_stance03_passive_abnormal_02",
+        "node_cid": 713002,
+        "growth_cid": 730002,
+        "node_min_pc": 0,
+        "node_min_sp": 0,
+        "node_cost_gems": 28,
+        "source_raw_parameters": [
+          {
+            "param_type": "strength",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "pc50_control": {
+          "added_intelligence": 217,
+          "effective_intelligence": 248,
+          "max_mp_with_this_stance_only": 3472
+        }
+      },
+      {
+        "rank": 3,
+        "rate_percent": 43,
+        "status_cid": 7520123,
+        "passive_status_name": "paladin_stance03_passive_abnormal_03",
+        "node_cid": 713003,
+        "growth_cid": 730003,
+        "node_min_pc": 0,
+        "node_min_sp": 0,
+        "node_cost_gems": 42,
+        "source_raw_parameters": [
+          {
+            "param_type": "strength",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "pc50_control": {
+          "added_intelligence": 222,
+          "effective_intelligence": 253,
+          "max_mp_with_this_stance_only": 3542
+        }
+      },
+      {
+        "rank": 4,
+        "rate_percent": 44,
+        "status_cid": 7520124,
+        "passive_status_name": "paladin_stance03_passive_abnormal_04",
+        "node_cid": 713004,
+        "growth_cid": 730004,
+        "node_min_pc": 45,
+        "node_min_sp": 0,
+        "node_cost_gems": 70,
+        "source_raw_parameters": [
+          {
+            "param_type": "strength",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "pc50_control": {
+          "added_intelligence": 227,
+          "effective_intelligence": 258,
+          "max_mp_with_this_stance_only": 3612
+        }
+      },
+      {
+        "rank": 5,
+        "rate_percent": 45,
+        "status_cid": 7520125,
+        "passive_status_name": "paladin_stance03_passive_abnormal_05",
+        "node_cid": 713005,
+        "growth_cid": 730005,
+        "node_min_pc": 50,
+        "node_min_sp": 40,
+        "node_cost_gems": 98,
+        "source_raw_parameters": [
+          {
+            "param_type": "strength",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "pc50_control": {
+          "added_intelligence": 233,
+          "effective_intelligence": 264,
+          "max_mp_with_this_stance_only": 3696
+        }
+      }
+    ]
+  },
+  "explicit_limits": {
+    "permission_to_implement": false,
+    "final_slot_removal_trigger_proven": false,
+    "final_pair_rounding_proven": false,
+    "healing_strength_penalty_scope_outside_current_deck": null
+  },
+  "candidate_saved_deck_vs_active_only": {
+    "rows": [
+      {
+        "operation": "start ordinary balance with both saved",
+        "current_mp": 1000,
+        "cap": 1876
+      },
+      {
+        "operation": "swap the active stance and retain both saved",
+        "current_mp": 1000,
+        "cap": 1876
+      },
+      {
+        "operation": "remove bonus-bearing stance and persist chosen save",
+        "current_mp": 434,
+        "cap": 434
+      },
+      {
+        "operation": "re-add same stance without refill or ticks",
+        "current_mp": 434,
+        "cap": 1876
+      }
+    ],
+    "erroneous_clamp_if_just_switching_down_while_slots_unchanged_loses_mp": 566
+  },
+  "historical_pair_rounding_proposed_discriminator_only": {
+    "wisdom": 519,
+    "int_before_transfer": 31,
+    "sum_after_individual_floor": 4774,
+    "floor_once_after_adding_percentages": 4788
+  }
+}

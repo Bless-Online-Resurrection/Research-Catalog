@@ -1,0 +1,2673 @@
+{
+  "date": "2026-11-26",
+  "task": 1013,
+  "status": "OWNER_APPROVED_PROJECT_MAGIC_RESISTANCE_NOT_IMPLEMENTED",
+  "research_result": "No original universal rating→SpellResistChance equation or generalized retail damage/status policy recovered. BlessCore calculator shell known, but linked JS follow-up404. Original food XML/Cooked input set contains no direct resist_rating/spell_resist_chance food bonus; INT/WIS food changes are real inputs.",
+  "formula": {
+    "rating": "R=floor(9*(effective_INT+effective_WIS)/32)+flat_resistance_rating",
+    "chance_percent": "P=clamp(30*max(0,R)/(max(0,R)+100+15*own_level)+applicable_direct_chance_pp,0,30)",
+    "domain": "Own level1–50; source-derived inputs, designed chance/level curve.",
+    "class_policy": "Owner-approved26.11.2026: no passive complete magic RESIST for Guardian/Berserker; Mage/Paladin/Ranger/Assassin share the accepted curve. Explicit guaranteed immunity/absorption remains separate.",
+    "cap": "30% including ordinary direct modifiers. Explicit guaranteed immunity/absorption skills remain separate and are not nerfed to30%.",
+    "rationale": "Keep full cancellation as a secondary defense; low-level base INT/WIS produce a similar small chance to PC50, high investment has diminishing returns."
+  },
+  "composition_proposal": "Food percentage modifiers act on base+equipment INT/WIS with per-primary integer truncation, then Protection Tactic recomputes its20%WIS→INT once. Flat rating nodes/set bonuses follow. Source activation/order is not claimed original; these deterministic rules define the proposal calculations.",
+  "combat_proposal": {
+    "accuracy": "First spell hit chance, then an independent RESIST check. Accuracy does not subtract resistance.",
+    "success": "Successful complete RESIST cancels the magical hit damage and attached hostile control/statuses of that hit. Independent control effects retain their own checks; explicit unresistable source exceptions remain.",
+    "dots": "One resist check when the DoT is applied; no new RESIST check on each tick of an already applied DoT.",
+    "chain": "Existing owner rule preserved: failed impact does not reset an executed chain step or its bonus.",
+    "exceptions": "Sleep and identified upgraded Frigid Spear bypass this passive spell-resist roll as described in source. This is not a blanket immunity bypass."
+  },
+  "food_rules": {
+    "one_food_at_a_time": true,
+    "food_direct_magic_resist_bonus_found": false,
+    "known_input_item_count": 286,
+    "scope": "Stat impacts only; other food effects retain their source values and are not included in the displayed resistance delta."
+  },
+  "food_catalog": [
+    {
+      "cid": 9911051,
+      "name": "Spicy Grilled Crab",
+      "grade": "rare",
+      "intelligence_inc_percent": 10.0,
+      "wisdom_inc_percent": 10.0,
+      "duration_seconds": 1800,
+      "source_modifiers": [
+        {
+          "param_type": "strength",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "agility",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "stamina",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    {
+      "cid": 9911058,
+      "name": "Excellent Spicy Beef Grilled Tendon",
+      "grade": "rare",
+      "intelligence_inc_percent": 11.8,
+      "wisdom_inc_percent": 11.8,
+      "duration_seconds": 1800,
+      "source_modifiers": [
+        {
+          "param_type": "attack_power",
+          "param_change_type": "percent_inc",
+          "value": "2.5",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "spell_power",
+          "param_change_type": "percent_inc",
+          "value": "2.5",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "strength",
+          "param_change_type": "percent_inc",
+          "value": "11.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "agility",
+          "param_change_type": "percent_inc",
+          "value": "11.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "stamina",
+          "param_change_type": "percent_inc",
+          "value": "11.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "11.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "11.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "technique",
+          "param_change_type": "percent_inc",
+          "value": "0.7",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "balance",
+          "param_change_type": "percent_inc",
+          "value": "0.7",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "quickness",
+          "param_change_type": "percent_inc",
+          "value": "0.7",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    {
+      "cid": 9911075,
+      "name": "Delicious Spicy Grilled Crab",
+      "grade": "epic",
+      "intelligence_inc_percent": 13.8,
+      "wisdom_inc_percent": 13.8,
+      "duration_seconds": 1800,
+      "source_modifiers": [
+        {
+          "param_type": "strength",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "agility",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "stamina",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "deal_amplification",
+          "param_change_type": "percent_inc",
+          "value": "5",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    {
+      "cid": 9911099,
+      "name": "Great Spicy Grilled Crab",
+      "grade": "legendary",
+      "intelligence_inc_percent": 23.8,
+      "wisdom_inc_percent": 23.8,
+      "duration_seconds": 1800,
+      "source_modifiers": [
+        {
+          "param_type": "strength",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "agility",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "stamina",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "deal_amplification",
+          "param_change_type": "percent_inc",
+          "value": "5",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "technique",
+          "param_change_type": "percent_inc",
+          "value": "2",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "balance",
+          "param_change_type": "percent_inc",
+          "value": "2",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "quickness",
+          "param_change_type": "percent_inc",
+          "value": "2",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    {
+      "cid": 9911105,
+      "name": "Fantastic Spicy Pork Pate",
+      "grade": "legendary",
+      "intelligence_inc_percent": 30.0,
+      "wisdom_inc_percent": 30.0,
+      "duration_seconds": 1800,
+      "source_modifiers": [
+        {
+          "param_type": "strength",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "agility",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "stamina",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "deal_amplification",
+          "param_change_type": "percent_inc",
+          "value": "8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "technique",
+          "param_change_type": "percent_inc",
+          "value": "2",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "balance",
+          "param_change_type": "percent_inc",
+          "value": "2",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "quickness",
+          "param_change_type": "percent_inc",
+          "value": "2",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    {
+      "cid": 9910162,
+      "name": "Golden Apple Madeleine",
+      "grade": "rare",
+      "intelligence_inc_percent": 0,
+      "wisdom_inc_percent": 0,
+      "duration_seconds": 1800,
+      "source_modifiers": [
+        {
+          "param_type": "haste",
+          "param_change_type": "inc",
+          "value": "0.05",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "critical_chance",
+          "param_change_type": "inc",
+          "value": "0.03",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.03",
+          "modifyHPorMP": "true"
+        }
+      ]
+    }
+  ],
+  "class_calculations": [
+    {
+      "class_name": "guardian",
+      "base_primary_reconstruction": {
+        "intelligence": 31,
+        "wisdom": 31
+      },
+      "gear_variants": [
+        {
+          "name": "no_equipment",
+          "evolution": null,
+          "enhancement": null,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 0,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        },
+        {
+          "name": "epic45_armor_0_with_same_legendary50_weapon_0",
+          "set_cid": 400092,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus0",
+          "evolution": 0,
+          "enhancement": 0,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus15",
+          "evolution": 0,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        },
+        {
+          "name": "legendary50_evolution1_plus15",
+          "evolution": 1,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        }
+      ],
+      "food_on_legendary0_cases": [
+        {
+          "food_cid": 9911051,
+          "food_name": "Spicy Grilled Crab",
+          "primary_inc_percent": 10.0,
+          "calculation": {
+            "effective_intelligence": 34,
+            "effective_wisdom": 34,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9911058,
+          "food_name": "Excellent Spicy Beef Grilled Tendon",
+          "primary_inc_percent": 11.8,
+          "calculation": {
+            "effective_intelligence": 34,
+            "effective_wisdom": 34,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9911075,
+          "food_name": "Delicious Spicy Grilled Crab",
+          "primary_inc_percent": 13.8,
+          "calculation": {
+            "effective_intelligence": 35,
+            "effective_wisdom": 35,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9911099,
+          "food_name": "Great Spicy Grilled Crab",
+          "primary_inc_percent": 23.8,
+          "calculation": {
+            "effective_intelligence": 38,
+            "effective_wisdom": 38,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 21,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9911105,
+          "food_name": "Fantastic Spicy Pork Pate",
+          "primary_inc_percent": 30.0,
+          "calculation": {
+            "effective_intelligence": 40,
+            "effective_wisdom": 40,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 22,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9910162,
+          "food_name": "Golden Apple Madeleine",
+          "primary_inc_percent": 0,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        }
+      ],
+      "selected_defensive_talent_rating": 0,
+      "specialized_max_equipment_without_food": {
+        "effective_intelligence": 31,
+        "effective_wisdom": 31,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 17,
+        "effective_resistance_rating": 0,
+        "flat_gear_rating": 0,
+        "talent_rating": 0,
+        "armor_direct_chance_pp": 0,
+        "rating_chance_percent": 0,
+        "total_resist_percent": 0,
+        "expected_damage_per_1000_post_armor_hit": 1000.0,
+        "expected_damage_100_spells_at_accuracy90": 90000.0
+      },
+      "specialized_max_equipment_food30": {
+        "effective_intelligence": 40,
+        "effective_wisdom": 40,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 22,
+        "effective_resistance_rating": 0,
+        "flat_gear_rating": 0,
+        "talent_rating": 0,
+        "armor_direct_chance_pp": 0,
+        "rating_chance_percent": 0,
+        "total_resist_percent": 0,
+        "expected_damage_per_1000_post_armor_hit": 1000.0,
+        "expected_damage_100_spells_at_accuracy90": 90000.0
+      }
+    },
+    {
+      "class_name": "berserker",
+      "base_primary_reconstruction": {
+        "intelligence": 31,
+        "wisdom": 31
+      },
+      "gear_variants": [
+        {
+          "name": "no_equipment",
+          "evolution": null,
+          "enhancement": null,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 0,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        },
+        {
+          "name": "epic45_armor_0_with_same_legendary50_weapon_0",
+          "set_cid": 400093,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus0",
+          "evolution": 0,
+          "enhancement": 0,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus15",
+          "evolution": 0,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        },
+        {
+          "name": "legendary50_evolution1_plus15",
+          "evolution": 1,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          }
+        }
+      ],
+      "food_on_legendary0_cases": [
+        {
+          "food_cid": 9911051,
+          "food_name": "Spicy Grilled Crab",
+          "primary_inc_percent": 10.0,
+          "calculation": {
+            "effective_intelligence": 34,
+            "effective_wisdom": 34,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9911058,
+          "food_name": "Excellent Spicy Beef Grilled Tendon",
+          "primary_inc_percent": 11.8,
+          "calculation": {
+            "effective_intelligence": 34,
+            "effective_wisdom": 34,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9911075,
+          "food_name": "Delicious Spicy Grilled Crab",
+          "primary_inc_percent": 13.8,
+          "calculation": {
+            "effective_intelligence": 35,
+            "effective_wisdom": 35,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9911099,
+          "food_name": "Great Spicy Grilled Crab",
+          "primary_inc_percent": 23.8,
+          "calculation": {
+            "effective_intelligence": 38,
+            "effective_wisdom": 38,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 21,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9911105,
+          "food_name": "Fantastic Spicy Pork Pate",
+          "primary_inc_percent": 30.0,
+          "calculation": {
+            "effective_intelligence": 40,
+            "effective_wisdom": 40,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 22,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        },
+        {
+          "food_cid": 9910162,
+          "food_name": "Golden Apple Madeleine",
+          "primary_inc_percent": 0,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 0,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0,
+            "total_resist_percent": 0,
+            "expected_damage_per_1000_post_armor_hit": 1000.0,
+            "expected_damage_100_spells_at_accuracy90": 90000.0
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0
+        }
+      ],
+      "selected_defensive_talent_rating": 0,
+      "specialized_max_equipment_without_food": {
+        "effective_intelligence": 31,
+        "effective_wisdom": 31,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 17,
+        "effective_resistance_rating": 0,
+        "flat_gear_rating": 0,
+        "talent_rating": 0,
+        "armor_direct_chance_pp": 0,
+        "rating_chance_percent": 0,
+        "total_resist_percent": 0,
+        "expected_damage_per_1000_post_armor_hit": 1000.0,
+        "expected_damage_100_spells_at_accuracy90": 90000.0
+      },
+      "specialized_max_equipment_food30": {
+        "effective_intelligence": 40,
+        "effective_wisdom": 40,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 22,
+        "effective_resistance_rating": 0,
+        "flat_gear_rating": 0,
+        "talent_rating": 0,
+        "armor_direct_chance_pp": 0,
+        "rating_chance_percent": 0,
+        "total_resist_percent": 0,
+        "expected_damage_per_1000_post_armor_hit": 1000.0,
+        "expected_damage_100_spells_at_accuracy90": 90000.0
+      }
+    },
+    {
+      "class_name": "assassin",
+      "base_primary_reconstruction": {
+        "intelligence": 31,
+        "wisdom": 31
+      },
+      "gear_variants": [
+        {
+          "name": "no_equipment",
+          "evolution": null,
+          "enhancement": null,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 0,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          }
+        },
+        {
+          "name": "epic45_armor_0_with_same_legendary50_weapon_0",
+          "set_cid": 400095,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus0",
+          "evolution": 0,
+          "enhancement": 0,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus15",
+          "evolution": 0,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          }
+        },
+        {
+          "name": "legendary50_evolution1_plus15",
+          "evolution": 1,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          }
+        }
+      ],
+      "food_on_legendary0_cases": [
+        {
+          "food_cid": 9911051,
+          "food_name": "Spicy Grilled Crab",
+          "primary_inc_percent": 10.0,
+          "calculation": {
+            "effective_intelligence": 34,
+            "effective_wisdom": 34,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 19,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.6559263521288837,
+            "total_resist_percent": 0.6559263521288837,
+            "expected_damage_per_1000_post_armor_hit": 993.4407364787111,
+            "expected_damage_100_spells_at_accuracy90": 89409.666283084
+          },
+          "increment_rating": 2,
+          "increment_chance_pp": 0.06769105801123665
+        },
+        {
+          "food_cid": 9911058,
+          "food_name": "Excellent Spicy Beef Grilled Tendon",
+          "primary_inc_percent": 11.8,
+          "calculation": {
+            "effective_intelligence": 34,
+            "effective_wisdom": 34,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 19,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.6559263521288837,
+            "total_resist_percent": 0.6559263521288837,
+            "expected_damage_per_1000_post_armor_hit": 993.4407364787111,
+            "expected_damage_100_spells_at_accuracy90": 89409.666283084
+          },
+          "increment_rating": 2,
+          "increment_chance_pp": 0.06769105801123665
+        },
+        {
+          "food_cid": 9911075,
+          "food_name": "Delicious Spicy Grilled Crab",
+          "primary_inc_percent": 13.8,
+          "calculation": {
+            "effective_intelligence": 35,
+            "effective_wisdom": 35,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 19,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.6559263521288837,
+            "total_resist_percent": 0.6559263521288837,
+            "expected_damage_per_1000_post_armor_hit": 993.4407364787111,
+            "expected_damage_100_spells_at_accuracy90": 89409.666283084
+          },
+          "increment_rating": 2,
+          "increment_chance_pp": 0.06769105801123665
+        },
+        {
+          "food_cid": 9911099,
+          "food_name": "Great Spicy Grilled Crab",
+          "primary_inc_percent": 23.8,
+          "calculation": {
+            "effective_intelligence": 38,
+            "effective_wisdom": 38,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 21,
+            "effective_resistance_rating": 21,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.7233065442020666,
+            "total_resist_percent": 0.7233065442020666,
+            "expected_damage_per_1000_post_armor_hit": 992.7669345579794,
+            "expected_damage_100_spells_at_accuracy90": 89349.02411021815
+          },
+          "increment_rating": 4,
+          "increment_chance_pp": 0.13507125008441956
+        },
+        {
+          "food_cid": 9911105,
+          "food_name": "Fantastic Spicy Pork Pate",
+          "primary_inc_percent": 30.0,
+          "calculation": {
+            "effective_intelligence": 40,
+            "effective_wisdom": 40,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 22,
+            "effective_resistance_rating": 22,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.7568807339449541,
+            "total_resist_percent": 0.7568807339449541,
+            "expected_damage_per_1000_post_armor_hit": 992.4311926605504,
+            "expected_damage_100_spells_at_accuracy90": 89318.80733944954
+          },
+          "increment_rating": 5,
+          "increment_chance_pp": 0.16864543982730706
+        },
+        {
+          "food_cid": 9910162,
+          "food_name": "Golden Apple Madeleine",
+          "primary_inc_percent": 0,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0.0
+        }
+      ],
+      "selected_defensive_talent_rating": 200,
+      "specialized_max_equipment_without_food": {
+        "effective_intelligence": 31,
+        "effective_wisdom": 31,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 217,
+        "effective_resistance_rating": 217,
+        "flat_gear_rating": 0,
+        "talent_rating": 200,
+        "armor_direct_chance_pp": 0,
+        "rating_chance_percent": 6.101218369259606,
+        "total_resist_percent": 6.101218369259606,
+        "expected_damage_per_1000_post_armor_hit": 938.9878163074039,
+        "expected_damage_100_spells_at_accuracy90": 84508.90346766636
+      },
+      "specialized_max_equipment_food30": {
+        "effective_intelligence": 40,
+        "effective_wisdom": 40,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 222,
+        "effective_resistance_rating": 222,
+        "flat_gear_rating": 0,
+        "talent_rating": 200,
+        "armor_direct_chance_pp": 0,
+        "rating_chance_percent": 6.212686567164179,
+        "total_resist_percent": 6.212686567164179,
+        "expected_damage_per_1000_post_armor_hit": 937.8731343283582,
+        "expected_damage_100_spells_at_accuracy90": 84408.58208955223
+      }
+    },
+    {
+      "class_name": "ranger",
+      "base_primary_reconstruction": {
+        "intelligence": 31,
+        "wisdom": 31
+      },
+      "gear_variants": [
+        {
+          "name": "no_equipment",
+          "evolution": null,
+          "enhancement": null,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 0,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          }
+        },
+        {
+          "name": "epic45_armor_0_with_same_legendary50_weapon_0",
+          "set_cid": 400096,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 37,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 54,
+            "effective_resistance_rating": 54,
+            "flat_gear_rating": 37,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 1.7920353982300885,
+            "total_resist_percent": 1.7920353982300885,
+            "expected_damage_per_1000_post_armor_hit": 982.0796460176991,
+            "expected_damage_100_spells_at_accuracy90": 88387.16814159292
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus0",
+          "evolution": 0,
+          "enhancement": 0,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus15",
+          "evolution": 0,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          }
+        },
+        {
+          "name": "legendary50_evolution1_plus15",
+          "evolution": 1,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          }
+        }
+      ],
+      "food_on_legendary0_cases": [
+        {
+          "food_cid": 9911051,
+          "food_name": "Spicy Grilled Crab",
+          "primary_inc_percent": 10.0,
+          "calculation": {
+            "effective_intelligence": 34,
+            "effective_wisdom": 34,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 19,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.6559263521288837,
+            "total_resist_percent": 0.6559263521288837,
+            "expected_damage_per_1000_post_armor_hit": 993.4407364787111,
+            "expected_damage_100_spells_at_accuracy90": 89409.666283084
+          },
+          "increment_rating": 2,
+          "increment_chance_pp": 0.06769105801123665
+        },
+        {
+          "food_cid": 9911058,
+          "food_name": "Excellent Spicy Beef Grilled Tendon",
+          "primary_inc_percent": 11.8,
+          "calculation": {
+            "effective_intelligence": 34,
+            "effective_wisdom": 34,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 19,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.6559263521288837,
+            "total_resist_percent": 0.6559263521288837,
+            "expected_damage_per_1000_post_armor_hit": 993.4407364787111,
+            "expected_damage_100_spells_at_accuracy90": 89409.666283084
+          },
+          "increment_rating": 2,
+          "increment_chance_pp": 0.06769105801123665
+        },
+        {
+          "food_cid": 9911075,
+          "food_name": "Delicious Spicy Grilled Crab",
+          "primary_inc_percent": 13.8,
+          "calculation": {
+            "effective_intelligence": 35,
+            "effective_wisdom": 35,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 19,
+            "effective_resistance_rating": 19,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.6559263521288837,
+            "total_resist_percent": 0.6559263521288837,
+            "expected_damage_per_1000_post_armor_hit": 993.4407364787111,
+            "expected_damage_100_spells_at_accuracy90": 89409.666283084
+          },
+          "increment_rating": 2,
+          "increment_chance_pp": 0.06769105801123665
+        },
+        {
+          "food_cid": 9911099,
+          "food_name": "Great Spicy Grilled Crab",
+          "primary_inc_percent": 23.8,
+          "calculation": {
+            "effective_intelligence": 38,
+            "effective_wisdom": 38,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 21,
+            "effective_resistance_rating": 21,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.7233065442020666,
+            "total_resist_percent": 0.7233065442020666,
+            "expected_damage_per_1000_post_armor_hit": 992.7669345579794,
+            "expected_damage_100_spells_at_accuracy90": 89349.02411021815
+          },
+          "increment_rating": 4,
+          "increment_chance_pp": 0.13507125008441956
+        },
+        {
+          "food_cid": 9911105,
+          "food_name": "Fantastic Spicy Pork Pate",
+          "primary_inc_percent": 30.0,
+          "calculation": {
+            "effective_intelligence": 40,
+            "effective_wisdom": 40,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 22,
+            "effective_resistance_rating": 22,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.7568807339449541,
+            "total_resist_percent": 0.7568807339449541,
+            "expected_damage_per_1000_post_armor_hit": 992.4311926605504,
+            "expected_damage_100_spells_at_accuracy90": 89318.80733944954
+          },
+          "increment_rating": 5,
+          "increment_chance_pp": 0.16864543982730706
+        },
+        {
+          "food_cid": 9910162,
+          "food_name": "Golden Apple Madeleine",
+          "primary_inc_percent": 0,
+          "calculation": {
+            "effective_intelligence": 31,
+            "effective_wisdom": 31,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 17,
+            "effective_resistance_rating": 17,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 0.5882352941176471,
+            "total_resist_percent": 0.5882352941176471,
+            "expected_damage_per_1000_post_armor_hit": 994.1176470588235,
+            "expected_damage_100_spells_at_accuracy90": 89470.58823529413
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0.0
+        }
+      ],
+      "selected_defensive_talent_rating": 200,
+      "specialized_max_equipment_without_food": {
+        "effective_intelligence": 31,
+        "effective_wisdom": 31,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 217,
+        "effective_resistance_rating": 217,
+        "flat_gear_rating": 0,
+        "talent_rating": 200,
+        "armor_direct_chance_pp": 0,
+        "rating_chance_percent": 6.101218369259606,
+        "total_resist_percent": 6.101218369259606,
+        "expected_damage_per_1000_post_armor_hit": 938.9878163074039,
+        "expected_damage_100_spells_at_accuracy90": 84508.90346766636
+      },
+      "specialized_max_equipment_food30": {
+        "effective_intelligence": 40,
+        "effective_wisdom": 40,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 222,
+        "effective_resistance_rating": 222,
+        "flat_gear_rating": 0,
+        "talent_rating": 200,
+        "armor_direct_chance_pp": 0,
+        "rating_chance_percent": 6.212686567164179,
+        "total_resist_percent": 6.212686567164179,
+        "expected_damage_per_1000_post_armor_hit": 937.8731343283582,
+        "expected_damage_100_spells_at_accuracy90": 84408.58208955223
+      }
+    },
+    {
+      "class_name": "mage",
+      "base_primary_reconstruction": {
+        "intelligence": 114,
+        "wisdom": 73
+      },
+      "gear_variants": [
+        {
+          "name": "no_equipment",
+          "evolution": null,
+          "enhancement": null,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 0,
+          "calculation": {
+            "effective_intelligence": 114,
+            "effective_wisdom": 73,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 52,
+            "effective_resistance_rating": 52,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 1.729490022172949,
+            "total_resist_percent": 1.729490022172949,
+            "expected_damage_per_1000_post_armor_hit": 982.7050997782704,
+            "expected_damage_100_spells_at_accuracy90": 88443.45898004434
+          }
+        },
+        {
+          "name": "epic45_armor_0_with_same_legendary50_weapon_0",
+          "set_cid": 400091,
+          "gear_intelligence": 444,
+          "gear_wisdom": 0,
+          "flat_rating": 30,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 558,
+            "effective_wisdom": 73,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 207,
+            "effective_resistance_rating": 207,
+            "flat_gear_rating": 30,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 5.8751182592242195,
+            "total_resist_percent": 7.8751182592242195,
+            "expected_damage_per_1000_post_armor_hit": 921.2488174077578,
+            "expected_damage_100_spells_at_accuracy90": 82912.3935666982
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus0",
+          "evolution": 0,
+          "enhancement": 0,
+          "gear_intelligence": 540,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 654,
+            "effective_wisdom": 73,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 204,
+            "effective_resistance_rating": 204,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 5.806451612903226,
+            "total_resist_percent": 7.806451612903226,
+            "expected_damage_per_1000_post_armor_hit": 921.9354838709677,
+            "expected_damage_100_spells_at_accuracy90": 82974.19354838709
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus15",
+          "evolution": 0,
+          "enhancement": 15,
+          "gear_intelligence": 922,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 1036,
+            "effective_wisdom": 73,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 311,
+            "effective_resistance_rating": 311,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 8.036175710594316,
+            "total_resist_percent": 10.036175710594316,
+            "expected_damage_per_1000_post_armor_hit": 899.6382428940568,
+            "expected_damage_100_spells_at_accuracy90": 80967.44186046511
+          }
+        },
+        {
+          "name": "legendary50_evolution1_plus15",
+          "evolution": 1,
+          "enhancement": 15,
+          "gear_intelligence": 1244,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 1358,
+            "effective_wisdom": 73,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 402,
+            "effective_resistance_rating": 402,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 9.63258785942492,
+            "total_resist_percent": 11.63258785942492,
+            "expected_damage_per_1000_post_armor_hit": 883.6741214057508,
+            "expected_damage_100_spells_at_accuracy90": 79530.67092651757
+          }
+        }
+      ],
+      "food_on_legendary0_cases": [
+        {
+          "food_cid": 9911051,
+          "food_name": "Spicy Grilled Crab",
+          "primary_inc_percent": 10.0,
+          "calculation": {
+            "effective_intelligence": 719,
+            "effective_wisdom": 80,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 224,
+            "effective_resistance_rating": 224,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 6.256983240223463,
+            "total_resist_percent": 8.256983240223462,
+            "expected_damage_per_1000_post_armor_hit": 917.4301675977654,
+            "expected_damage_100_spells_at_accuracy90": 82568.71508379889
+          },
+          "increment_rating": 20,
+          "increment_chance_pp": 0.45053162732023644
+        },
+        {
+          "food_cid": 9911058,
+          "food_name": "Excellent Spicy Beef Grilled Tendon",
+          "primary_inc_percent": 11.8,
+          "calculation": {
+            "effective_intelligence": 731,
+            "effective_wisdom": 81,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 228,
+            "effective_resistance_rating": 228,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 6.345083487940631,
+            "total_resist_percent": 8.34508348794063,
+            "expected_damage_per_1000_post_armor_hit": 916.5491651205937,
+            "expected_damage_100_spells_at_accuracy90": 82489.42486085344
+          },
+          "increment_rating": 24,
+          "increment_chance_pp": 0.5386318750374048
+        },
+        {
+          "food_cid": 9911075,
+          "food_name": "Delicious Spicy Grilled Crab",
+          "primary_inc_percent": 13.8,
+          "calculation": {
+            "effective_intelligence": 744,
+            "effective_wisdom": 83,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 232,
+            "effective_resistance_rating": 232,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 6.432532347504621,
+            "total_resist_percent": 8.43253234750462,
+            "expected_damage_per_1000_post_armor_hit": 915.6746765249538,
+            "expected_damage_100_spells_at_accuracy90": 82410.72088724584
+          },
+          "increment_rating": 28,
+          "increment_chance_pp": 0.6260807346013948
+        },
+        {
+          "food_cid": 9911099,
+          "food_name": "Great Spicy Grilled Crab",
+          "primary_inc_percent": 23.8,
+          "calculation": {
+            "effective_intelligence": 809,
+            "effective_wisdom": 90,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 252,
+            "effective_resistance_rating": 252,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 6.860254083484573,
+            "total_resist_percent": 8.860254083484573,
+            "expected_damage_per_1000_post_armor_hit": 911.3974591651543,
+            "expected_damage_100_spells_at_accuracy90": 82025.77132486388
+          },
+          "increment_rating": 48,
+          "increment_chance_pp": 1.0538024705813474
+        },
+        {
+          "food_cid": 9911105,
+          "food_name": "Fantastic Spicy Pork Pate",
+          "primary_inc_percent": 30.0,
+          "calculation": {
+            "effective_intelligence": 850,
+            "effective_wisdom": 94,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 265,
+            "effective_resistance_rating": 265,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 7.130044843049327,
+            "total_resist_percent": 9.130044843049326,
+            "expected_damage_per_1000_post_armor_hit": 908.6995515695068,
+            "expected_damage_100_spells_at_accuracy90": 81782.95964125561
+          },
+          "increment_rating": 61,
+          "increment_chance_pp": 1.3235932301461002
+        },
+        {
+          "food_cid": 9910162,
+          "food_name": "Golden Apple Madeleine",
+          "primary_inc_percent": 0,
+          "calculation": {
+            "effective_intelligence": 654,
+            "effective_wisdom": 73,
+            "protection_derived_intelligence": 0,
+            "raw_rating_before_class_policy": 204,
+            "effective_resistance_rating": 204,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 2,
+            "rating_chance_percent": 5.806451612903226,
+            "total_resist_percent": 7.806451612903226,
+            "expected_damage_per_1000_post_armor_hit": 921.9354838709677,
+            "expected_damage_100_spells_at_accuracy90": 82974.19354838709
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0.0
+        }
+      ],
+      "selected_defensive_talent_rating": 200,
+      "specialized_max_equipment_without_food": {
+        "effective_intelligence": 1358,
+        "effective_wisdom": 73,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 602,
+        "effective_resistance_rating": 602,
+        "flat_gear_rating": 0,
+        "talent_rating": 200,
+        "armor_direct_chance_pp": 2,
+        "rating_chance_percent": 12.438016528925619,
+        "total_resist_percent": 14.438016528925619,
+        "expected_damage_per_1000_post_armor_hit": 855.6198347107438,
+        "expected_damage_100_spells_at_accuracy90": 77005.78512396694
+      },
+      "specialized_max_equipment_food30": {
+        "effective_intelligence": 1765,
+        "effective_wisdom": 94,
+        "protection_derived_intelligence": 0,
+        "raw_rating_before_class_policy": 722,
+        "effective_resistance_rating": 722,
+        "flat_gear_rating": 0,
+        "talent_rating": 200,
+        "armor_direct_chance_pp": 2,
+        "rating_chance_percent": 13.778625954198473,
+        "total_resist_percent": 15.778625954198473,
+        "expected_damage_per_1000_post_armor_hit": 842.2137404580152,
+        "expected_damage_100_spells_at_accuracy90": 75799.23664122137
+      }
+    },
+    {
+      "class_name": "paladin",
+      "base_primary_reconstruction": {
+        "intelligence": 31,
+        "wisdom": 112
+      },
+      "gear_variants": [
+        {
+          "name": "no_equipment",
+          "evolution": null,
+          "enhancement": null,
+          "gear_intelligence": 0,
+          "gear_wisdom": 0,
+          "flat_rating": 0,
+          "parts": 0,
+          "calculation": {
+            "effective_intelligence": 53,
+            "effective_wisdom": 112,
+            "protection_derived_intelligence": 22,
+            "raw_rating_before_class_policy": 46,
+            "effective_resistance_rating": 46,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 0,
+            "rating_chance_percent": 1.5401785714285714,
+            "total_resist_percent": 1.5401785714285714,
+            "expected_damage_per_1000_post_armor_hit": 984.5982142857142,
+            "expected_damage_100_spells_at_accuracy90": 88613.83928571429
+          }
+        },
+        {
+          "name": "epic45_armor_0_with_same_legendary50_weapon_0",
+          "set_cid": 400094,
+          "gear_intelligence": 0,
+          "gear_wisdom": 310,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 115,
+            "effective_wisdom": 422,
+            "protection_derived_intelligence": 84,
+            "raw_rating_before_class_policy": 151,
+            "effective_resistance_rating": 151,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 4.525474525474525,
+            "total_resist_percent": 7.525474525474525,
+            "expected_damage_per_1000_post_armor_hit": 924.7452547452547,
+            "expected_damage_100_spells_at_accuracy90": 83227.07292707292
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus0",
+          "evolution": 0,
+          "enhancement": 0,
+          "gear_intelligence": 0,
+          "gear_wisdom": 406,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 134,
+            "effective_wisdom": 518,
+            "protection_derived_intelligence": 103,
+            "raw_rating_before_class_policy": 183,
+            "effective_resistance_rating": 183,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 5.314617618586641,
+            "total_resist_percent": 8.314617618586642,
+            "expected_damage_per_1000_post_armor_hit": 916.8538238141336,
+            "expected_damage_100_spells_at_accuracy90": 82516.84414327203
+          }
+        },
+        {
+          "name": "legendary50_evolution0_plus15",
+          "evolution": 0,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 698,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 193,
+            "effective_wisdom": 810,
+            "protection_derived_intelligence": 162,
+            "raw_rating_before_class_policy": 282,
+            "effective_resistance_rating": 282,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 7.4734982332155475,
+            "total_resist_percent": 10.473498233215548,
+            "expected_damage_per_1000_post_armor_hit": 895.2650176678445,
+            "expected_damage_100_spells_at_accuracy90": 80573.851590106
+          }
+        },
+        {
+          "name": "legendary50_evolution1_plus15",
+          "evolution": 1,
+          "enhancement": 15,
+          "gear_intelligence": 0,
+          "gear_wisdom": 935,
+          "flat_rating": 0,
+          "parts": 7,
+          "calculation": {
+            "effective_intelligence": 240,
+            "effective_wisdom": 1047,
+            "protection_derived_intelligence": 209,
+            "raw_rating_before_class_policy": 361,
+            "effective_resistance_rating": 361,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 8.943022295623452,
+            "total_resist_percent": 11.943022295623452,
+            "expected_damage_per_1000_post_armor_hit": 880.5697770437655,
+            "expected_damage_100_spells_at_accuracy90": 79251.27993393889
+          }
+        }
+      ],
+      "food_on_legendary0_cases": [
+        {
+          "food_cid": 9911051,
+          "food_name": "Spicy Grilled Crab",
+          "primary_inc_percent": 10.0,
+          "calculation": {
+            "effective_intelligence": 147,
+            "effective_wisdom": 569,
+            "protection_derived_intelligence": 113,
+            "raw_rating_before_class_policy": 201,
+            "effective_resistance_rating": 201,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 5.737392959086584,
+            "total_resist_percent": 8.737392959086584,
+            "expected_damage_per_1000_post_armor_hit": 912.6260704091342,
+            "expected_damage_100_spells_at_accuracy90": 82136.34633682207
+          },
+          "increment_rating": 18,
+          "increment_chance_pp": 0.4227753404999426
+        },
+        {
+          "food_cid": 9911058,
+          "food_name": "Excellent Spicy Beef Grilled Tendon",
+          "primary_inc_percent": 11.8,
+          "calculation": {
+            "effective_intelligence": 149,
+            "effective_wisdom": 579,
+            "protection_derived_intelligence": 115,
+            "raw_rating_before_class_policy": 204,
+            "effective_resistance_rating": 204,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 5.806451612903226,
+            "total_resist_percent": 8.806451612903226,
+            "expected_damage_per_1000_post_armor_hit": 911.9354838709677,
+            "expected_damage_100_spells_at_accuracy90": 82074.19354838709
+          },
+          "increment_rating": 21,
+          "increment_chance_pp": 0.49183399431658437
+        },
+        {
+          "food_cid": 9911075,
+          "food_name": "Delicious Spicy Grilled Crab",
+          "primary_inc_percent": 13.8,
+          "calculation": {
+            "effective_intelligence": 152,
+            "effective_wisdom": 589,
+            "protection_derived_intelligence": 117,
+            "raw_rating_before_class_policy": 208,
+            "effective_resistance_rating": 208,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 5.897920604914934,
+            "total_resist_percent": 8.897920604914933,
+            "expected_damage_per_1000_post_armor_hit": 911.0207939508507,
+            "expected_damage_100_spells_at_accuracy90": 81991.87145557656
+          },
+          "increment_rating": 25,
+          "increment_chance_pp": 0.5833029863282917
+        },
+        {
+          "food_cid": 9911099,
+          "food_name": "Great Spicy Grilled Crab",
+          "primary_inc_percent": 23.8,
+          "calculation": {
+            "effective_intelligence": 166,
+            "effective_wisdom": 641,
+            "protection_derived_intelligence": 128,
+            "raw_rating_before_class_policy": 226,
+            "effective_resistance_rating": 226,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 6.301115241635688,
+            "total_resist_percent": 9.301115241635689,
+            "expected_damage_per_1000_post_armor_hit": 906.9888475836432,
+            "expected_damage_100_spells_at_accuracy90": 81628.99628252789
+          },
+          "increment_rating": 43,
+          "increment_chance_pp": 0.986497623049047
+        },
+        {
+          "food_cid": 9911105,
+          "food_name": "Fantastic Spicy Pork Pate",
+          "primary_inc_percent": 30.0,
+          "calculation": {
+            "effective_intelligence": 174,
+            "effective_wisdom": 673,
+            "protection_derived_intelligence": 134,
+            "raw_rating_before_class_policy": 238,
+            "effective_resistance_rating": 238,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 6.5625,
+            "total_resist_percent": 9.5625,
+            "expected_damage_per_1000_post_armor_hit": 904.375,
+            "expected_damage_100_spells_at_accuracy90": 81393.75
+          },
+          "increment_rating": 55,
+          "increment_chance_pp": 1.2478823814133584
+        },
+        {
+          "food_cid": 9910162,
+          "food_name": "Golden Apple Madeleine",
+          "primary_inc_percent": 0,
+          "calculation": {
+            "effective_intelligence": 134,
+            "effective_wisdom": 518,
+            "protection_derived_intelligence": 103,
+            "raw_rating_before_class_policy": 183,
+            "effective_resistance_rating": 183,
+            "flat_gear_rating": 0,
+            "talent_rating": 0,
+            "armor_direct_chance_pp": 3,
+            "rating_chance_percent": 5.314617618586641,
+            "total_resist_percent": 8.314617618586642,
+            "expected_damage_per_1000_post_armor_hit": 916.8538238141336,
+            "expected_damage_100_spells_at_accuracy90": 82516.84414327203
+          },
+          "increment_rating": 0,
+          "increment_chance_pp": 0.0
+        }
+      ],
+      "selected_defensive_talent_rating": 100,
+      "specialized_max_equipment_without_food": {
+        "effective_intelligence": 240,
+        "effective_wisdom": 1047,
+        "protection_derived_intelligence": 209,
+        "raw_rating_before_class_policy": 461,
+        "effective_resistance_rating": 461,
+        "flat_gear_rating": 0,
+        "talent_rating": 100,
+        "armor_direct_chance_pp": 3,
+        "rating_chance_percent": 10.549199084668192,
+        "total_resist_percent": 13.549199084668192,
+        "expected_damage_per_1000_post_armor_hit": 864.5080091533181,
+        "expected_damage_100_spells_at_accuracy90": 77805.72082379862
+      },
+      "specialized_max_equipment_food30": {
+        "effective_intelligence": 312,
+        "effective_wisdom": 1361,
+        "protection_derived_intelligence": 272,
+        "raw_rating_before_class_policy": 570,
+        "effective_resistance_rating": 570,
+        "flat_gear_rating": 0,
+        "talent_rating": 100,
+        "armor_direct_chance_pp": 3,
+        "rating_chance_percent": 12.04225352112676,
+        "total_resist_percent": 15.04225352112676,
+        "expected_damage_per_1000_post_armor_hit": 849.5774647887324,
+        "expected_damage_100_spells_at_accuracy90": 76461.97183098592
+      }
+    }
+  ],
+  "curve_examples_pc50": [
+    {
+      "rating": 0,
+      "percent": 0.0
+    },
+    {
+      "rating": 50,
+      "percent": 1.6666666666666667
+    },
+    {
+      "rating": 100,
+      "percent": 3.1578947368421053
+    },
+    {
+      "rating": 200,
+      "percent": 5.714285714285714
+    },
+    {
+      "rating": 500,
+      "percent": 11.11111111111111
+    },
+    {
+      "rating": 1000,
+      "percent": 16.216216216216218
+    },
+    {
+      "rating": 2000,
+      "percent": 21.05263157894737
+    }
+  ],
+  "source_and_assumption_boundary": "Primary level bases and item-stat reconstruction come from existing project research. Original item definitions, gear tiers, set bonuses, food values and prerequisite rows are sourced; proposed conversions/composition/class policy and combat outcome rules are not original facts. No unverified jewelry, runes, random affixes or unavailableSP40 nodes added. Unknown legendary A009 set effects are not assigned invented stats.",
+  "source_records": [
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Magic-Resistance-20261126\\magic-resistance-online-v3-existing-evidence.json",
+      "sha256": "5fa3325ec7a64c8a81ca43b63690b61ea5ea3ea5c3a4e60351e5c67e2a2667f2"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Magic-Resistance-20261126\\gear-int-wis-evolution-source-projections.json",
+      "sha256": "4574d80367cdb9ff3f83f9cd26c9eb2994e52534bbb003ff1d868b65be3f6c35"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Magic-Resistance-20261126\\epic-armor-source-projections.json",
+      "sha256": "c5417de3f556c307c75bc346489300449d44bb794021d9c47d1b7bc468d346da"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Magic-Resistance-20261126\\blesscore-archive-followup-20261126.json",
+      "sha256": "1b0b950c5224532e03ba64f84e128eebee70d1e7db1a55d55bf0e21e037b333e"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase16-original-consumables\\original-food-attachments.json",
+      "sha256": "361cfc4d9be7a6c0cc7406d5fa5f0fc8aeec42c27c221e17ca4b9549ae911530"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-magic-resistance-rating-and-direct-controls.json",
+      "sha256": "1c7aa079851f627022be03a3d343eb329d4cd193510b1e056ab13b523e1d1a26"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml",
+      "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    }
+  ],
+  "restrictions": {
+    "server_changed": false,
+    "source_code_changed": false,
+    "tests_run": false,
+    "game_started": false,
+    "owner_rule_changed": false
+  },
+  "all_reviewed_int_wis_food_inputs": [
+    {
+      "cid": 9911051,
+      "name": "Spicy Grilled Crab",
+      "grade": "rare",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640133
+      ]
+    },
+    {
+      "cid": 9911052,
+      "name": "Chili Foie Gras",
+      "grade": "rare",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640134
+      ]
+    },
+    {
+      "cid": 9911053,
+      "name": "Tasty Spicy Beef Stew",
+      "grade": "rare",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640135
+      ]
+    },
+    {
+      "cid": 9911054,
+      "name": "Delicious Spicy Fried Snakeskin",
+      "grade": "rare",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640136
+      ]
+    },
+    {
+      "cid": 9911055,
+      "name": "Tasty Spicy Meat Fries",
+      "grade": "rare",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640137
+      ]
+    },
+    {
+      "cid": 9911056,
+      "name": "Tasty Chili Foie Gras",
+      "grade": "rare",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640138
+      ]
+    },
+    {
+      "cid": 9911057,
+      "name": "Succulent Spicy Meat Fries",
+      "grade": "rare",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "11.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "11.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640139
+      ]
+    },
+    {
+      "cid": 9911058,
+      "name": "Excellent Spicy Beef Grilled Tendon",
+      "grade": "rare",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "11.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "11.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640140
+      ]
+    },
+    {
+      "cid": 9911075,
+      "name": "Delicious Spicy Grilled Crab",
+      "grade": "epic",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640157
+      ]
+    },
+    {
+      "cid": 9911076,
+      "name": "Delicious Chili Foie Gras",
+      "grade": "epic",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640158
+      ]
+    },
+    {
+      "cid": 9911077,
+      "name": "Great Spicy Beef Stew",
+      "grade": "epic",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640159
+      ]
+    },
+    {
+      "cid": 9911078,
+      "name": "Great Spicy Fried Snakeskin",
+      "grade": "epic",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640160
+      ]
+    },
+    {
+      "cid": 9911079,
+      "name": "Great Spicy Pork Pate",
+      "grade": "epic",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640161
+      ]
+    },
+    {
+      "cid": 9911080,
+      "name": "Excellent Chili Foie Gras",
+      "grade": "epic",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640162
+      ]
+    },
+    {
+      "cid": 9911081,
+      "name": "Blinding Spicy Pork Pate",
+      "grade": "epic",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640163
+      ]
+    },
+    {
+      "cid": 9911082,
+      "name": "Shining Spicy Grilled Beef Tendon",
+      "grade": "epic",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "13.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640164
+      ]
+    },
+    {
+      "cid": 9911099,
+      "name": "Great Spicy Grilled Crab",
+      "grade": "legendary",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640181
+      ]
+    },
+    {
+      "cid": 9911100,
+      "name": "Excellent Chili Foie Gras",
+      "grade": "legendary",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640182
+      ]
+    },
+    {
+      "cid": 9911101,
+      "name": "Succulent Spicy Beef Stew",
+      "grade": "legendary",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640183
+      ]
+    },
+    {
+      "cid": 9911102,
+      "name": "Shining Spicy Fried Snakeskin",
+      "grade": "legendary",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640184
+      ]
+    },
+    {
+      "cid": 9911103,
+      "name": "Shining Spicy Pork Pate",
+      "grade": "legendary",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640185
+      ]
+    },
+    {
+      "cid": 9911104,
+      "name": "Succulent Chili Foie Gras",
+      "grade": "legendary",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "23.8",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640186
+      ]
+    },
+    {
+      "cid": 9911105,
+      "name": "Fantastic Spicy Pork Pate",
+      "grade": "legendary",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640187
+      ]
+    },
+    {
+      "cid": 9911106,
+      "name": "Blinding Spicy Grilled Beef Tendon",
+      "grade": "legendary",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        640188
+      ]
+    },
+    {
+      "cid": 50000058,
+      "name": "Valentine's Chocolate",
+      "grade": "rare",
+      "modifiers": [
+        {
+          "param_type": "intelligence",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "wisdom",
+          "param_change_type": "percent_inc",
+          "value": "10",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "source_status_ids": [
+        902433
+      ]
+    }
+  ],
+  "research_followup_sources": [
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1401805819",
+      "finding": "Primary calculator-author changelog confirms a gear calculator existed and stat formulas changed, not the missing formula itself."
+    },
+    {
+      "url": "https://bless-source.com/thread/19320-advanced-paladin-guide/",
+      "finding": "June2018 player explanation interprets resistance as nullifying magical hits; accuracy counterclaims are player testimony, not recovered native math and not binding on this proposal."
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Magic-Resistance-20261126\\blesscore-archive-followup-20261126.json",
+      "finding": "Direct requested archived JS returned404. No script executed or formula recovered."
+    }
+  ],
+  "previous_decision_status": "BALANCE_PROPOSAL_NOT_OWNER_APPROVED_NOT_IMPLEMENTED",
+  "owner_approval_date": "2026-11-26",
+  "owner_approval_record": "J:\\Relocated\\Artifacts\\Bless-Magic-Resistance-20261126\\owner-magic-resistance-approval-20261126.json",
+  "previous_explicit_open_approval_choices": [
+    "Adopt proposed common rating and chance curves/30percent cap",
+    "Apply final-KOR complete-resist eligibility to Guardian/Berserker",
+    "Adopt independent accuracy/resist order and complete cancellation of attached hostile effects",
+    "Adopt DoT-application and source-exception policy"
+  ],
+  "explicit_open_approval_choices": [],
+  "approved_scope": "Presented rating/chance formulas, cap, class policy, accuracy/resist order, hit/attached-effect cancellation, DoT application roll and named source exceptions; source and design evidence remain distinguished."
+}

@@ -1,0 +1,130 @@
+{
+  "issues": [
+    1013,
+    975,
+    88
+  ],
+  "steam_build": 3910747,
+  "installed_commit": "66af41ded2902d228c1d672ceea04941bcb2e164",
+  "installed_receipt": "J:/Relocated/Artifacts/Bless-Certanon-1459-20261122/release-66af41de/installed-receipt.json",
+  "inputs": {
+    "pc_level": 7,
+    "ability_power": 32,
+    "spell_weapon": [
+      35,
+      53
+    ],
+    "chain_bonus": 0,
+    "skill_rank": 0,
+    "qualification": "PC7 and GS215 visible, AP32 inferred from later AP34, staff shown at PC8 and same GS, controlled rank 0"
+  },
+  "sources": {
+    "skill_xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+    "skill_lines": [
+      6098,
+      6308
+    ],
+    "burn_xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+    "burn_line": 2434,
+    "kindle_eng_line": 3198,
+    "weapon_mean": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/66af41ded2902d228c1d672ceea04941bcb2e164/server/starter_campaign.py#L8997",
+    "installed_tick": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/66af41ded2902d228c1d672ceea04941bcb2e164/server/mage_periodic.py#L92",
+    "base_flame_passive": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/66af41ded2902d228c1d672ceea04941bcb2e164/server/mage_stance_runtime.py#L142"
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=gMZBkrylj9s&t=816s",
+    "published": "2019-09-10",
+    "scope": "Western Steam shutdown, subregion and exact build absent on screen",
+    "sha256": "e70881c4f3d47068d900b7d2df17b40da942d88edbc7d80c65cbff7a845d8ff4",
+    "frames_display_pts": [
+      816.783333,
+      816.883333,
+      819.083333,
+      820.983333
+    ],
+    "floating_numbers": [
+      38,
+      14,
+      15,
+      15
+    ],
+    "excluded_from_direct_control": true,
+    "reason": "Concurrent attacks and lack of a source attribution or packet log. No usable same-target Kindle series. Small numbers are possible periodic results.",
+    "prior_same_target_magic_bolt": [
+      25,
+      27
+    ],
+    "prior_evidence": "steam-3910747-final-magic-bolt-target-bar-witness.json",
+    "contact_sheets": [
+      {
+        "file": "steam-3910747-mage-left-burn-0.jpg",
+        "sha256": "3c564df14e866ece952d132d6d4f2261c9bd669281d9d1ac43031d1222268803"
+      },
+      {
+        "file": "steam-3910747-mage-left-burn-1.jpg",
+        "sha256": "8f86f8a3f146dad67a7956e2e790694c6a87e62ae5abb4b84105d013472b2f82"
+      },
+      {
+        "file": "steam-3910747-mage-left-burn-2.jpg",
+        "sha256": "2a381639baf183103ae92a443456a832b957d8c19729f8710e87640364c50fe5"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "name": "Magic Bolt",
+      "cid": 541010,
+      "W": "0.1908",
+      "AP": "0.1299",
+      "PC": "0.6043",
+      "constant": "9",
+      "raw_min": "24.0649",
+      "raw_max": "27.4993",
+      "raw_mean": "25.7821",
+      "relative_half_width": "0.06660434952932460893410544525",
+      "nearest_integer_limits": [
+        24,
+        27
+      ],
+      "nearest_integer_at_mean": 26
+    },
+    {
+      "name": "Kindle",
+      "cid": 541080,
+      "W": "0.3355",
+      "AP": "0.2284",
+      "PC": "0",
+      "constant": "1",
+      "raw_min": "20.0513",
+      "raw_max": "26.0903",
+      "raw_mean": "23.0708",
+      "relative_half_width": "0.1308797267541654385630320578",
+      "nearest_integer_limits": [
+        20,
+        26
+      ],
+      "nearest_integer_at_mean": 23,
+      "local_with_base_flame_passive": {
+        "raw_min": "21.053865",
+        "raw_mean": "24.224340",
+        "raw_max": "27.394815",
+        "ordinary_at_mean": 24,
+        "local_raw_burn_tick_interval": [
+          "0.42107730",
+          "0.54789630"
+        ]
+      }
+    }
+  ],
+  "burn": {
+    "cid": 420010,
+    "duration_seconds": 12,
+    "period_seconds": 2,
+    "local_formula": "0.01 * period * raw",
+    "comparison_status": "conditional only",
+    "local_raw_tick_interval": [
+      "0.401026",
+      "0.521806"
+    ]
+  }
+}

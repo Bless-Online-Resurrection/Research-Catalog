@@ -1,0 +1,2255 @@
+{
+  "issues": [
+    1013,
+    975,
+    948
+  ],
+  "release_commit": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+  "snapshot": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-1c0961b6\\database-backups-final\\bless.sqlite3",
+  "snapshot_sha256": "8120afe33e297c28568c214233fdb0998869a81cae2aaf62cddfbf5903c4720b",
+  "field_types": {
+    "HasteRating": 38,
+    "Haste": 53
+  },
+  "flow": {
+    "entry_912": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/bless_protocol/world_entry.py#L92",
+    "level_up_748": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L2600",
+    "parameter_delta": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L5057",
+    "filter": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/combat_parameters.py#L154",
+    "release_exceptions": {
+      "mage": "HasteRating exists with no class-stat producer. Haste uses the temporary rating formula and direct modifiers.",
+      "assassin": "The effective-parameter path restores only Haste from direct equipment and statuses.",
+      "other_four": "Both fields are omitted by the generic producer. The recorded builds have no selected node or previously emitted value bringing either back."
+    }
+  },
+  "early_control_levels": [
+    1,
+    5,
+    10,
+    12
+  ],
+  "cases_by_class": {
+    "guardian": [
+      {
+        "pc_level": 1,
+        "neutral_class_stat": 9,
+        "neutral_rating_candidate": 6,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 2,
+        "neutral_class_stat": 10,
+        "neutral_rating_candidate": 7,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 3,
+        "neutral_class_stat": 10,
+        "neutral_rating_candidate": 7,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 4,
+        "neutral_class_stat": 11,
+        "neutral_rating_candidate": 8,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 5,
+        "neutral_class_stat": 12,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 6,
+        "neutral_class_stat": 13,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 7,
+        "neutral_class_stat": 13,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 8,
+        "neutral_class_stat": 14,
+        "neutral_rating_candidate": 10,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 9,
+        "neutral_class_stat": 15,
+        "neutral_rating_candidate": 11,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 10,
+        "neutral_class_stat": 16,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 11,
+        "neutral_class_stat": 16,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 12,
+        "neutral_class_stat": 17,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 13,
+        "neutral_class_stat": 18,
+        "neutral_rating_candidate": 13,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 14,
+        "neutral_class_stat": 19,
+        "neutral_rating_candidate": 14,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 15,
+        "neutral_class_stat": 19,
+        "neutral_rating_candidate": 14,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 16,
+        "neutral_class_stat": 20,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 17,
+        "neutral_class_stat": 21,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 18,
+        "neutral_class_stat": 22,
+        "neutral_rating_candidate": 16,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 19,
+        "neutral_class_stat": 22,
+        "neutral_rating_candidate": 16,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 20,
+        "neutral_class_stat": 23,
+        "neutral_rating_candidate": 17,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 21,
+        "neutral_class_stat": 24,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 22,
+        "neutral_class_stat": 25,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 23,
+        "neutral_class_stat": 25,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 24,
+        "neutral_class_stat": 26,
+        "neutral_rating_candidate": 19,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 25,
+        "neutral_class_stat": 27,
+        "neutral_rating_candidate": 20,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 26,
+        "neutral_class_stat": 28,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 27,
+        "neutral_class_stat": 28,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 28,
+        "neutral_class_stat": 29,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 29,
+        "neutral_class_stat": 30,
+        "neutral_rating_candidate": 22,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 30,
+        "neutral_class_stat": 31,
+        "neutral_rating_candidate": 23,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 31,
+        "neutral_class_stat": 31,
+        "neutral_rating_candidate": 23,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 32,
+        "neutral_class_stat": 32,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 33,
+        "neutral_class_stat": 33,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 34,
+        "neutral_class_stat": 34,
+        "neutral_rating_candidate": 25,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 35,
+        "neutral_class_stat": 34,
+        "neutral_rating_candidate": 25,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 36,
+        "neutral_class_stat": 35,
+        "neutral_rating_candidate": 26,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 37,
+        "neutral_class_stat": 36,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 38,
+        "neutral_class_stat": 37,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 39,
+        "neutral_class_stat": 37,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 40,
+        "neutral_class_stat": 38,
+        "neutral_rating_candidate": 28,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 41,
+        "neutral_class_stat": 39,
+        "neutral_rating_candidate": 29,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 42,
+        "neutral_class_stat": 40,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 43,
+        "neutral_class_stat": 40,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 44,
+        "neutral_class_stat": 41,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 45,
+        "neutral_class_stat": 42,
+        "neutral_rating_candidate": 31,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 46,
+        "neutral_class_stat": 43,
+        "neutral_rating_candidate": 32,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 47,
+        "neutral_class_stat": 43,
+        "neutral_rating_candidate": 32,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 48,
+        "neutral_class_stat": 44,
+        "neutral_rating_candidate": 33,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 49,
+        "neutral_class_stat": 45,
+        "neutral_rating_candidate": 33,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 50,
+        "neutral_class_stat": 46,
+        "neutral_rating_candidate": 34,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      }
+    ],
+    "berserker": [
+      {
+        "pc_level": 1,
+        "neutral_class_stat": 12,
+        "neutral_rating_candidate": 6,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 2,
+        "neutral_class_stat": 13,
+        "neutral_rating_candidate": 6,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 3,
+        "neutral_class_stat": 15,
+        "neutral_rating_candidate": 7,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 4,
+        "neutral_class_stat": 16,
+        "neutral_rating_candidate": 8,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 5,
+        "neutral_class_stat": 18,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 6,
+        "neutral_class_stat": 19,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 7,
+        "neutral_class_stat": 21,
+        "neutral_rating_candidate": 10,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 8,
+        "neutral_class_stat": 22,
+        "neutral_rating_candidate": 11,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 9,
+        "neutral_class_stat": 24,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 10,
+        "neutral_class_stat": 25,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 11,
+        "neutral_class_stat": 27,
+        "neutral_rating_candidate": 13,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 12,
+        "neutral_class_stat": 28,
+        "neutral_rating_candidate": 14,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 13,
+        "neutral_class_stat": 30,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 14,
+        "neutral_class_stat": 31,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 15,
+        "neutral_class_stat": 33,
+        "neutral_rating_candidate": 16,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 16,
+        "neutral_class_stat": 34,
+        "neutral_rating_candidate": 17,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 17,
+        "neutral_class_stat": 36,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 18,
+        "neutral_class_stat": 37,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 19,
+        "neutral_class_stat": 39,
+        "neutral_rating_candidate": 19,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 20,
+        "neutral_class_stat": 40,
+        "neutral_rating_candidate": 20,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 21,
+        "neutral_class_stat": 42,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 22,
+        "neutral_class_stat": 43,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 23,
+        "neutral_class_stat": 45,
+        "neutral_rating_candidate": 22,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 24,
+        "neutral_class_stat": 46,
+        "neutral_rating_candidate": 23,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 25,
+        "neutral_class_stat": 48,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 26,
+        "neutral_class_stat": 49,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 27,
+        "neutral_class_stat": 51,
+        "neutral_rating_candidate": 25,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 28,
+        "neutral_class_stat": 52,
+        "neutral_rating_candidate": 26,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 29,
+        "neutral_class_stat": 54,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 30,
+        "neutral_class_stat": 55,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 31,
+        "neutral_class_stat": 57,
+        "neutral_rating_candidate": 28,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 32,
+        "neutral_class_stat": 58,
+        "neutral_rating_candidate": 29,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 33,
+        "neutral_class_stat": 60,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 34,
+        "neutral_class_stat": 61,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 35,
+        "neutral_class_stat": 63,
+        "neutral_rating_candidate": 31,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 36,
+        "neutral_class_stat": 64,
+        "neutral_rating_candidate": 32,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 37,
+        "neutral_class_stat": 66,
+        "neutral_rating_candidate": 33,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 38,
+        "neutral_class_stat": 67,
+        "neutral_rating_candidate": 33,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 39,
+        "neutral_class_stat": 69,
+        "neutral_rating_candidate": 34,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 40,
+        "neutral_class_stat": 70,
+        "neutral_rating_candidate": 35,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 41,
+        "neutral_class_stat": 72,
+        "neutral_rating_candidate": 36,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 42,
+        "neutral_class_stat": 73,
+        "neutral_rating_candidate": 36,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 43,
+        "neutral_class_stat": 75,
+        "neutral_rating_candidate": 37,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 44,
+        "neutral_class_stat": 76,
+        "neutral_rating_candidate": 38,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 45,
+        "neutral_class_stat": 78,
+        "neutral_rating_candidate": 39,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 46,
+        "neutral_class_stat": 79,
+        "neutral_rating_candidate": 39,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 47,
+        "neutral_class_stat": 81,
+        "neutral_rating_candidate": 40,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 48,
+        "neutral_class_stat": 82,
+        "neutral_rating_candidate": 41,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 49,
+        "neutral_class_stat": 84,
+        "neutral_rating_candidate": 42,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 50,
+        "neutral_class_stat": 85,
+        "neutral_rating_candidate": 42,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      }
+    ],
+    "ranger": [
+      {
+        "pc_level": 1,
+        "neutral_class_stat": 11,
+        "neutral_rating_candidate": 8,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 2,
+        "neutral_class_stat": 12,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 3,
+        "neutral_class_stat": 13,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 4,
+        "neutral_class_stat": 14,
+        "neutral_rating_candidate": 10,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 5,
+        "neutral_class_stat": 15,
+        "neutral_rating_candidate": 11,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 6,
+        "neutral_class_stat": 16,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 7,
+        "neutral_class_stat": 17,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 8,
+        "neutral_class_stat": 18,
+        "neutral_rating_candidate": 13,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 9,
+        "neutral_class_stat": 19,
+        "neutral_rating_candidate": 14,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 10,
+        "neutral_class_stat": 20,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 11,
+        "neutral_class_stat": 21,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 12,
+        "neutral_class_stat": 22,
+        "neutral_rating_candidate": 16,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 13,
+        "neutral_class_stat": 23,
+        "neutral_rating_candidate": 17,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 14,
+        "neutral_class_stat": 24,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 15,
+        "neutral_class_stat": 25,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 16,
+        "neutral_class_stat": 26,
+        "neutral_rating_candidate": 19,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 17,
+        "neutral_class_stat": 27,
+        "neutral_rating_candidate": 20,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 18,
+        "neutral_class_stat": 28,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 19,
+        "neutral_class_stat": 29,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 20,
+        "neutral_class_stat": 30,
+        "neutral_rating_candidate": 22,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 21,
+        "neutral_class_stat": 31,
+        "neutral_rating_candidate": 23,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 22,
+        "neutral_class_stat": 32,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 23,
+        "neutral_class_stat": 33,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 24,
+        "neutral_class_stat": 34,
+        "neutral_rating_candidate": 25,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 25,
+        "neutral_class_stat": 35,
+        "neutral_rating_candidate": 26,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 26,
+        "neutral_class_stat": 36,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 27,
+        "neutral_class_stat": 37,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 28,
+        "neutral_class_stat": 38,
+        "neutral_rating_candidate": 28,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 29,
+        "neutral_class_stat": 39,
+        "neutral_rating_candidate": 29,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 30,
+        "neutral_class_stat": 40,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 31,
+        "neutral_class_stat": 41,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 32,
+        "neutral_class_stat": 42,
+        "neutral_rating_candidate": 31,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 33,
+        "neutral_class_stat": 43,
+        "neutral_rating_candidate": 32,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 34,
+        "neutral_class_stat": 44,
+        "neutral_rating_candidate": 33,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 35,
+        "neutral_class_stat": 45,
+        "neutral_rating_candidate": 33,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 36,
+        "neutral_class_stat": 46,
+        "neutral_rating_candidate": 34,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 37,
+        "neutral_class_stat": 47,
+        "neutral_rating_candidate": 35,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 38,
+        "neutral_class_stat": 48,
+        "neutral_rating_candidate": 36,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 39,
+        "neutral_class_stat": 49,
+        "neutral_rating_candidate": 36,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 40,
+        "neutral_class_stat": 50,
+        "neutral_rating_candidate": 37,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 41,
+        "neutral_class_stat": 51,
+        "neutral_rating_candidate": 38,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 42,
+        "neutral_class_stat": 52,
+        "neutral_rating_candidate": 39,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 43,
+        "neutral_class_stat": 53,
+        "neutral_rating_candidate": 39,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 44,
+        "neutral_class_stat": 54,
+        "neutral_rating_candidate": 40,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 45,
+        "neutral_class_stat": 55,
+        "neutral_rating_candidate": 41,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 46,
+        "neutral_class_stat": 56,
+        "neutral_rating_candidate": 42,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 47,
+        "neutral_class_stat": 57,
+        "neutral_rating_candidate": 42,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 48,
+        "neutral_class_stat": 58,
+        "neutral_rating_candidate": 43,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 49,
+        "neutral_class_stat": 59,
+        "neutral_rating_candidate": 44,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 50,
+        "neutral_class_stat": 60,
+        "neutral_rating_candidate": 45,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      }
+    ],
+    "paladin": [
+      {
+        "pc_level": 1,
+        "neutral_class_stat": 12,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 2,
+        "neutral_class_stat": 13,
+        "neutral_rating_candidate": 13,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 3,
+        "neutral_class_stat": 15,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 4,
+        "neutral_class_stat": 16,
+        "neutral_rating_candidate": 16,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 5,
+        "neutral_class_stat": 18,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 6,
+        "neutral_class_stat": 19,
+        "neutral_rating_candidate": 19,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 7,
+        "neutral_class_stat": 21,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 8,
+        "neutral_class_stat": 22,
+        "neutral_rating_candidate": 22,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 9,
+        "neutral_class_stat": 24,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 10,
+        "neutral_class_stat": 25,
+        "neutral_rating_candidate": 25,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 11,
+        "neutral_class_stat": 27,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 12,
+        "neutral_class_stat": 28,
+        "neutral_rating_candidate": 28,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 13,
+        "neutral_class_stat": 30,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 14,
+        "neutral_class_stat": 31,
+        "neutral_rating_candidate": 31,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 15,
+        "neutral_class_stat": 33,
+        "neutral_rating_candidate": 33,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 16,
+        "neutral_class_stat": 34,
+        "neutral_rating_candidate": 34,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 17,
+        "neutral_class_stat": 36,
+        "neutral_rating_candidate": 36,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 18,
+        "neutral_class_stat": 37,
+        "neutral_rating_candidate": 37,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 19,
+        "neutral_class_stat": 39,
+        "neutral_rating_candidate": 39,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 20,
+        "neutral_class_stat": 40,
+        "neutral_rating_candidate": 40,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 21,
+        "neutral_class_stat": 42,
+        "neutral_rating_candidate": 42,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 22,
+        "neutral_class_stat": 43,
+        "neutral_rating_candidate": 43,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 23,
+        "neutral_class_stat": 45,
+        "neutral_rating_candidate": 45,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 24,
+        "neutral_class_stat": 46,
+        "neutral_rating_candidate": 46,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 25,
+        "neutral_class_stat": 48,
+        "neutral_rating_candidate": 48,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 26,
+        "neutral_class_stat": 49,
+        "neutral_rating_candidate": 49,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 27,
+        "neutral_class_stat": 51,
+        "neutral_rating_candidate": 51,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 28,
+        "neutral_class_stat": 52,
+        "neutral_rating_candidate": 52,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 29,
+        "neutral_class_stat": 54,
+        "neutral_rating_candidate": 54,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 30,
+        "neutral_class_stat": 55,
+        "neutral_rating_candidate": 55,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 31,
+        "neutral_class_stat": 57,
+        "neutral_rating_candidate": 57,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 32,
+        "neutral_class_stat": 58,
+        "neutral_rating_candidate": 58,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 33,
+        "neutral_class_stat": 60,
+        "neutral_rating_candidate": 60,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 34,
+        "neutral_class_stat": 61,
+        "neutral_rating_candidate": 61,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 35,
+        "neutral_class_stat": 63,
+        "neutral_rating_candidate": 63,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 36,
+        "neutral_class_stat": 64,
+        "neutral_rating_candidate": 64,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 37,
+        "neutral_class_stat": 66,
+        "neutral_rating_candidate": 66,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 38,
+        "neutral_class_stat": 67,
+        "neutral_rating_candidate": 67,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 39,
+        "neutral_class_stat": 69,
+        "neutral_rating_candidate": 69,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 40,
+        "neutral_class_stat": 70,
+        "neutral_rating_candidate": 70,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 41,
+        "neutral_class_stat": 72,
+        "neutral_rating_candidate": 72,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 42,
+        "neutral_class_stat": 73,
+        "neutral_rating_candidate": 73,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 43,
+        "neutral_class_stat": 75,
+        "neutral_rating_candidate": 75,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 44,
+        "neutral_class_stat": 76,
+        "neutral_rating_candidate": 76,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 45,
+        "neutral_class_stat": 78,
+        "neutral_rating_candidate": 78,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 46,
+        "neutral_class_stat": 79,
+        "neutral_rating_candidate": 79,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 47,
+        "neutral_class_stat": 81,
+        "neutral_rating_candidate": 81,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 48,
+        "neutral_class_stat": 82,
+        "neutral_rating_candidate": 82,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 49,
+        "neutral_class_stat": 84,
+        "neutral_rating_candidate": 84,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 50,
+        "neutral_class_stat": 85,
+        "neutral_rating_candidate": 85,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      }
+    ],
+    "mage": [
+      {
+        "pc_level": 1,
+        "neutral_class_stat": 14,
+        "neutral_rating_candidate": 7,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 2,
+        "neutral_class_stat": 15,
+        "neutral_rating_candidate": 7,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 3,
+        "neutral_class_stat": 17,
+        "neutral_rating_candidate": 8,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 4,
+        "neutral_class_stat": 18,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 5,
+        "neutral_class_stat": 20,
+        "neutral_rating_candidate": 10,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 6,
+        "neutral_class_stat": 21,
+        "neutral_rating_candidate": 10,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 7,
+        "neutral_class_stat": 23,
+        "neutral_rating_candidate": 11,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 8,
+        "neutral_class_stat": 24,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 9,
+        "neutral_class_stat": 26,
+        "neutral_rating_candidate": 13,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 10,
+        "neutral_class_stat": 27,
+        "neutral_rating_candidate": 13,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 11,
+        "neutral_class_stat": 29,
+        "neutral_rating_candidate": 14,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 12,
+        "neutral_class_stat": 30,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 13,
+        "neutral_class_stat": 32,
+        "neutral_rating_candidate": 16,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 14,
+        "neutral_class_stat": 33,
+        "neutral_rating_candidate": 16,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 15,
+        "neutral_class_stat": 35,
+        "neutral_rating_candidate": 17,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 16,
+        "neutral_class_stat": 36,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 17,
+        "neutral_class_stat": 38,
+        "neutral_rating_candidate": 19,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 18,
+        "neutral_class_stat": 39,
+        "neutral_rating_candidate": 19,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 19,
+        "neutral_class_stat": 41,
+        "neutral_rating_candidate": 20,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 20,
+        "neutral_class_stat": 42,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 21,
+        "neutral_class_stat": 44,
+        "neutral_rating_candidate": 22,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 22,
+        "neutral_class_stat": 45,
+        "neutral_rating_candidate": 22,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 23,
+        "neutral_class_stat": 47,
+        "neutral_rating_candidate": 23,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 24,
+        "neutral_class_stat": 48,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 25,
+        "neutral_class_stat": 50,
+        "neutral_rating_candidate": 25,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 26,
+        "neutral_class_stat": 51,
+        "neutral_rating_candidate": 25,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 27,
+        "neutral_class_stat": 53,
+        "neutral_rating_candidate": 26,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 28,
+        "neutral_class_stat": 54,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 29,
+        "neutral_class_stat": 56,
+        "neutral_rating_candidate": 28,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 30,
+        "neutral_class_stat": 57,
+        "neutral_rating_candidate": 28,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 31,
+        "neutral_class_stat": 59,
+        "neutral_rating_candidate": 29,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 32,
+        "neutral_class_stat": 60,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 33,
+        "neutral_class_stat": 62,
+        "neutral_rating_candidate": 31,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 34,
+        "neutral_class_stat": 63,
+        "neutral_rating_candidate": 31,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 35,
+        "neutral_class_stat": 65,
+        "neutral_rating_candidate": 32,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 36,
+        "neutral_class_stat": 66,
+        "neutral_rating_candidate": 33,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 37,
+        "neutral_class_stat": 68,
+        "neutral_rating_candidate": 34,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 38,
+        "neutral_class_stat": 69,
+        "neutral_rating_candidate": 34,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 39,
+        "neutral_class_stat": 71,
+        "neutral_rating_candidate": 35,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 40,
+        "neutral_class_stat": 72,
+        "neutral_rating_candidate": 36,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 41,
+        "neutral_class_stat": 74,
+        "neutral_rating_candidate": 37,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 42,
+        "neutral_class_stat": 75,
+        "neutral_rating_candidate": 37,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 43,
+        "neutral_class_stat": 77,
+        "neutral_rating_candidate": 38,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 44,
+        "neutral_class_stat": 78,
+        "neutral_rating_candidate": 39,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 45,
+        "neutral_class_stat": 80,
+        "neutral_rating_candidate": 40,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 46,
+        "neutral_class_stat": 81,
+        "neutral_rating_candidate": 40,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 47,
+        "neutral_class_stat": 83,
+        "neutral_rating_candidate": 41,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 48,
+        "neutral_class_stat": 84,
+        "neutral_rating_candidate": 42,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 49,
+        "neutral_class_stat": 86,
+        "neutral_rating_candidate": 43,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 50,
+        "neutral_class_stat": 87,
+        "neutral_rating_candidate": 43,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      }
+    ],
+    "assassin": [
+      {
+        "pc_level": 1,
+        "neutral_class_stat": 11,
+        "neutral_rating_candidate": 5,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 2,
+        "neutral_class_stat": 12,
+        "neutral_rating_candidate": 6,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 3,
+        "neutral_class_stat": 13,
+        "neutral_rating_candidate": 6,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 4,
+        "neutral_class_stat": 14,
+        "neutral_rating_candidate": 7,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 5,
+        "neutral_class_stat": 15,
+        "neutral_rating_candidate": 7,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 6,
+        "neutral_class_stat": 16,
+        "neutral_rating_candidate": 8,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 7,
+        "neutral_class_stat": 17,
+        "neutral_rating_candidate": 8,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 8,
+        "neutral_class_stat": 18,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 9,
+        "neutral_class_stat": 19,
+        "neutral_rating_candidate": 9,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 10,
+        "neutral_class_stat": 20,
+        "neutral_rating_candidate": 10,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 11,
+        "neutral_class_stat": 21,
+        "neutral_rating_candidate": 10,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 12,
+        "neutral_class_stat": 22,
+        "neutral_rating_candidate": 11,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 13,
+        "neutral_class_stat": 23,
+        "neutral_rating_candidate": 11,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 14,
+        "neutral_class_stat": 24,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 15,
+        "neutral_class_stat": 25,
+        "neutral_rating_candidate": 12,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 16,
+        "neutral_class_stat": 26,
+        "neutral_rating_candidate": 13,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 17,
+        "neutral_class_stat": 27,
+        "neutral_rating_candidate": 13,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 18,
+        "neutral_class_stat": 28,
+        "neutral_rating_candidate": 14,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 19,
+        "neutral_class_stat": 29,
+        "neutral_rating_candidate": 14,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 20,
+        "neutral_class_stat": 30,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 21,
+        "neutral_class_stat": 31,
+        "neutral_rating_candidate": 15,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 22,
+        "neutral_class_stat": 32,
+        "neutral_rating_candidate": 16,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 23,
+        "neutral_class_stat": 33,
+        "neutral_rating_candidate": 16,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 24,
+        "neutral_class_stat": 34,
+        "neutral_rating_candidate": 17,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 25,
+        "neutral_class_stat": 35,
+        "neutral_rating_candidate": 17,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 26,
+        "neutral_class_stat": 36,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 27,
+        "neutral_class_stat": 37,
+        "neutral_rating_candidate": 18,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 28,
+        "neutral_class_stat": 38,
+        "neutral_rating_candidate": 19,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 29,
+        "neutral_class_stat": 39,
+        "neutral_rating_candidate": 19,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 30,
+        "neutral_class_stat": 40,
+        "neutral_rating_candidate": 20,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 31,
+        "neutral_class_stat": 41,
+        "neutral_rating_candidate": 20,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 32,
+        "neutral_class_stat": 42,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 33,
+        "neutral_class_stat": 43,
+        "neutral_rating_candidate": 21,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 34,
+        "neutral_class_stat": 44,
+        "neutral_rating_candidate": 22,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 35,
+        "neutral_class_stat": 45,
+        "neutral_rating_candidate": 22,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 36,
+        "neutral_class_stat": 46,
+        "neutral_rating_candidate": 23,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 37,
+        "neutral_class_stat": 47,
+        "neutral_rating_candidate": 23,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 38,
+        "neutral_class_stat": 48,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 39,
+        "neutral_class_stat": 49,
+        "neutral_rating_candidate": 24,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 40,
+        "neutral_class_stat": 50,
+        "neutral_rating_candidate": 25,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 41,
+        "neutral_class_stat": 51,
+        "neutral_rating_candidate": 25,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 42,
+        "neutral_class_stat": 52,
+        "neutral_rating_candidate": 26,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 43,
+        "neutral_class_stat": 53,
+        "neutral_rating_candidate": 26,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 44,
+        "neutral_class_stat": 54,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 45,
+        "neutral_class_stat": 55,
+        "neutral_rating_candidate": 27,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 46,
+        "neutral_class_stat": 56,
+        "neutral_rating_candidate": 28,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 47,
+        "neutral_class_stat": 57,
+        "neutral_rating_candidate": 28,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 48,
+        "neutral_class_stat": 58,
+        "neutral_rating_candidate": 29,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 49,
+        "neutral_class_stat": 59,
+        "neutral_rating_candidate": 29,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      },
+      {
+        "pc_level": 50,
+        "neutral_class_stat": 60,
+        "neutral_rating_candidate": 30,
+        "release_neutral_rating": 0,
+        "release_neutral_haste": 0.0
+      }
+    ]
+  },
+  "current_heroes": {
+    "Hierionguard": {
+      "class": "guardian",
+      "pc_level": 50,
+      "selected_nodes": 2,
+      "source_class_stat": "Stability",
+      "saved_equipment_class_stat_points": 32,
+      "neutral_unequipped_rating_candidate": 34,
+      "equipped_rating_candidate": 58,
+      "release_idle_rating": 0,
+      "release_idle_effective_haste": 0.0,
+      "generic_rating_producer_present": false,
+      "runtime_direct_haste_producer_present": false,
+      "runtime_haste_timing_consumer": false
+    },
+    "Rrr": {
+      "class": "berserker",
+      "pc_level": 50,
+      "selected_nodes": 0,
+      "source_class_stat": "Frenzy",
+      "saved_equipment_class_stat_points": 0,
+      "neutral_unequipped_rating_candidate": 42,
+      "equipped_rating_candidate": 42,
+      "release_idle_rating": 0,
+      "release_idle_effective_haste": 0.0,
+      "generic_rating_producer_present": false,
+      "runtime_direct_haste_producer_present": false,
+      "runtime_haste_timing_consumer": false
+    },
+    "Bobby": {
+      "class": "ranger",
+      "pc_level": 50,
+      "selected_nodes": 12,
+      "source_class_stat": "Stability",
+      "saved_equipment_class_stat_points": 0,
+      "neutral_unequipped_rating_candidate": 45,
+      "equipped_rating_candidate": 45,
+      "release_idle_rating": 0,
+      "release_idle_effective_haste": 0.0,
+      "generic_rating_producer_present": false,
+      "runtime_direct_haste_producer_present": false,
+      "runtime_haste_timing_consumer": false
+    },
+    "Paladin": {
+      "class": "paladin",
+      "pc_level": 50,
+      "selected_nodes": 0,
+      "source_class_stat": "Knowledge",
+      "saved_equipment_class_stat_points": 0,
+      "neutral_unequipped_rating_candidate": 85,
+      "equipped_rating_candidate": 85,
+      "release_idle_rating": 0,
+      "release_idle_effective_haste": 0.0,
+      "generic_rating_producer_present": false,
+      "runtime_direct_haste_producer_present": false,
+      "runtime_haste_timing_consumer": false
+    },
+    "MagePedik": {
+      "class": "mage",
+      "pc_level": 50,
+      "selected_nodes": 0,
+      "source_class_stat": "Frenzy",
+      "saved_equipment_class_stat_points": 0,
+      "neutral_unequipped_rating_candidate": 43,
+      "equipped_rating_candidate": 43,
+      "release_idle_rating": 0,
+      "release_idle_effective_haste": 0.0,
+      "generic_rating_producer_present": true,
+      "runtime_direct_haste_producer_present": true,
+      "runtime_haste_timing_consumer": true
+    },
+    "atsasin": {
+      "class": "assassin",
+      "pc_level": 50,
+      "selected_nodes": 0,
+      "source_class_stat": "Frenzy",
+      "saved_equipment_class_stat_points": 0,
+      "neutral_unequipped_rating_candidate": 30,
+      "equipped_rating_candidate": 30,
+      "release_idle_rating": 0,
+      "release_idle_effective_haste": 0.0,
+      "generic_rating_producer_present": false,
+      "runtime_direct_haste_producer_present": true,
+      "runtime_haste_timing_consumer": true
+    }
+  },
+  "ranger_arrow_of_destiny_single_firing_control": [
+    {
+      "status_cid": null,
+      "direct_haste_fraction": 0,
+      "publish_type_53_after_linkage": 0,
+      "fire_401010_release_firing_ms": 700,
+      "fire_401010_v3_direct_haste_firing_ms": 700
+    },
+    {
+      "status_cid": 4102001,
+      "direct_haste_fraction": 0.05,
+      "publish_type_53_after_linkage": 0.05,
+      "fire_401010_release_firing_ms": 700,
+      "fire_401010_v3_direct_haste_firing_ms": 666
+    },
+    {
+      "status_cid": 4102002,
+      "direct_haste_fraction": 0.1,
+      "publish_type_53_after_linkage": 0.1,
+      "fire_401010_release_firing_ms": 700,
+      "fire_401010_v3_direct_haste_firing_ms": 636
+    }
+  ],
+  "remaining": "Steam conversion from raw rating to fractional Haste is open. The Mage temporary curve is a local reconstruction. V3 source used here proves only the direct firing time factor and truncation."
+}

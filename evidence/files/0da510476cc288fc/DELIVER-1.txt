@@ -1,0 +1,304 @@
+@kvvcynteka По #924 передаю полные записи следующего plot M07_S01_P02 той же сохранённой Steam3910747 по поручению liardy помогать с данными. Порядок взят из storyquest_list, не из номеров. Это разрешённые адресные текстовые выдержки, без публикации клиента или полного ресурса.
+
+- QuestInfo.xml: XML `4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851`, BLML `690b80c06ff33852a08ddc45a66beab03acb95f7c1e8513183d647d630f2791a`
+- QuestAdditionalInfo.xml: XML `f8310ad39459d11fbcfc34577fb4ae61ec3fb90e639dac8d83b2cb9e1668d80f`, BLML `8c31a225a847c431e01f972380595e8cb8c5a6445b73af7ea7f37d59d83d67aa`
+- DialogInfo.xml: XML `c5c49369adda71702166122788afc86c22d34c15ad34a12cebbd6dac99c689f5`, BLML `5d5dbbf0bed536d8006fad0a548ed4fe44f5f0274da66c4a8a635515564c8e3b`
+- NPCInfo.xml: XML `7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161`, BLML `e9839687570345ec060ae62fbfc71d3781993a16d5948955ccf5b78fc6ec832b`
+- ItemInfo.xml: XML `88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805`, BLML `03f6df54e2ba6f51f00fbf3ea7457aee6c511791903a8d51ae6ddced3a8ff4bf`
+- AbnormalStatusInfo.xml: XML `b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2`, BLML `06f1a96ae470d5e2ac1353613d6de5337adf0a0b23d5ea558da9011b8baca3ed`
+- PropInfo.xml: XML `cdf67c9730ed6fbeabf0aa83f305a6b4444d10ecc1480ceab7aca1b563581d35`, BLML `b925790d3b84412dec64ce17ca0381b8a55764525bc5b6bced71d199d7b77fc9`
+
+Обработчик объектов/принятое взаимодействие — отдельная серверная зависимость. Координаты Additional не подменяют source placements; эти данные сами не разрешают изменение общего runtime или БД.
+
+
+@kvvcynteka #924, P02 — QuestInfo: plot и все 14 полных заданий.
+
+```xml
+<bl:plotInfo xmlns:bl="http://bless-comm/BLGame" bl:name="M07_S01_P02" bl:local_name="$*storyInfo-M07_S01-local_name-1" bl:description="$*storyInfo-M07_S01-description-1" bl:storyquest_list="M07S006 M07S007 M07S008 M07S038 M07S009 M07S010 M07S011 M07S039 M07S012 M07S013 M07S014 M07S034 M07S035 M07S015" />
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33006" bl:name="M07S006" bl:local_name="$*questInfo-M07S006-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S006-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_tanara_f" bl:summary="$*questInfo-M07S006-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33007" bl:name="M07S007" bl:local_name="$*questInfo-M07S007-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S007-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_beren" bl:summary="$*questInfo-M07S007-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33008" bl:name="M07S008" bl:local_name="$*questInfo-M07S008-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S008-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_beren" bl:summary="$*questInfo-M07S008-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33038" bl:name="M07S038" bl:local_name="$*questInfo-M07S038-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S038-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:additional_mapinfo>
+      <bl:Territory bl:territory_type="M07_village_enter_ter" bl:obj_index="0" bl:area_type="Normal" />
+    </bl:additional_mapinfo>
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:offer_list>
+      <bl:abnormalstatus bl:abnormal_status="All_Windbuff" />
+    </bl:offer_list>
+    <bl:essencial_objective>
+      <bl:enterTerritory bl:territory="M07_village_enter_ter" bl:summary="$*questInfo-M07S038-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33009" bl:name="M07S009" bl:local_name="$*questInfo-M07S009-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S009-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_patrick" bl:summary="$*questInfo-M07S009-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33010" bl:name="M07S010" bl:local_name="$*questInfo-M07S010-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S010-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="1" bl:merge_volume_distance="17" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:offer_list>
+      <bl:item bl:item="M07_holy_water" bl:count="1" bl:pcclass="none" />
+    </bl:offer_list>
+    <bl:essencial_objective>
+      <bl:interact bl:prop="M07_burning_ground" bl:count="5" bl:summary="$*questInfo-M07S010-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33011" bl:name="M07S011" bl:local_name="$*questInfo-M07S011-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S011-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_patrick" bl:summary="$*questInfo-M07S011-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33039" bl:name="M07S039" bl:local_name="$*questInfo-M07S039-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S039-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:additional_mapinfo>
+      <bl:Territory bl:territory_type="M07_sanctum_life_pha_01_npc_01" bl:obj_index="0" bl:area_type="Normal" />
+    </bl:additional_mapinfo>
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:offer_list>
+      <bl:abnormalstatus bl:abnormal_status="All_Windbuff" />
+    </bl:offer_list>
+    <bl:essencial_objective>
+      <bl:enterTerritory bl:territory="M07_sanctum_life_pha_01_npc_01" bl:summary="$*questInfo-M07S039-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33012" bl:name="M07S012" bl:local_name="$*questInfo-M07S012-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S012-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_elain_ih" bl:summary="$*questInfo-M07S012-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33013" bl:name="M07S013" bl:local_name="$*questInfo-M07S013-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S013-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:kill bl:npc="M07_weak" bl:count="1" bl:summary="$*questInfo-M07S013-summary" bl:navi="navi_on" bl:path="path_on" />
+      <bl:kill bl:npc="M07_greed" bl:count="1" bl:summary="$*questInfo-M07S013-summary-0" bl:navi="navi_on" bl:path="path_on" />
+      <bl:kill bl:npc="M07_arrogance" bl:count="1" bl:summary="$*questInfo-M07S013-summary-1" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+    <bl:quest_failed>
+      <bl:Death />
+      <bl:logout />
+      <bl:levelOut bl:territory_type="M07_sanctum_life_ins_00" />
+    </bl:quest_failed>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33014" bl:name="M07S014" bl:local_name="$*questInfo-M07S014-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S014-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_elain_ih" bl:summary="$*questInfo-M07S014-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33034" bl:name="M07S034" bl:local_name="$*questInfo-M07S034-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S034-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:additional_mapinfo>
+      <bl:TargetNPC bl:npc_type="M07_gatekeeper" bl:obj_index="0" bl:area_type="Normal" />
+      <bl:TargetNPC bl:npc_type="M07_gatekeeper_root" bl:obj_index="0" bl:area_type="Normal" />
+    </bl:additional_mapinfo>
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_gatekeeper" bl:summary="$*questInfo-M07S034-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33035" bl:name="M07S035" bl:local_name="$*questInfo-M07S035-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S035-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:additional_mapinfo>
+      <bl:TargetNPC bl:npc_type="M07_gatekeeper" bl:obj_index="0" bl:area_type="Normal" />
+      <bl:TargetNPC bl:npc_type="M07_gatekeeper_root" bl:obj_index="0" bl:area_type="Normal" />
+    </bl:additional_mapinfo>
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:offer_list>
+      <bl:abnormalstatus bl:abnormal_status="All_Windbuff" />
+    </bl:offer_list>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_gatekeeper_root" bl:summary="$*questInfo-M07S035-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33015" bl:name="M07S015" bl:local_name="$*questInfo-M07S015-local_name" bl:level_min="1" bl:level_recommended="2" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S015-text_objective_summary" bl:reward_money="566" bl:reward_experience="3940" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:additional_mapinfo>
+      <bl:TargetNPC bl:npc_type="M07_gatekeeper" bl:obj_index="0" bl:area_type="Normal" />
+      <bl:TargetNPC bl:npc_type="M07_elain_ib" bl:obj_index="0" bl:area_type="Normal" />
+    </bl:additional_mapinfo>
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:NPC bl:npc_type="M07_elain_ib" />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_elain_ib" bl:summary="$*questInfo-M07S015-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+    <bl:reward_fix bl:item="M07_medium_heir_uniform" bl:count="1" bl:pcclass="guardian" />
+    <bl:reward_fix bl:item="M07_medium_heir_uniform" bl:count="1" bl:pcclass="paladin" />
+    <bl:reward_fix bl:item="M07_light_heir_uniform" bl:count="1" bl:pcclass="assassin" />
+    <bl:reward_fix bl:item="M07_medium_heir_uniform" bl:count="1" bl:pcclass="berserker" />
+    <bl:reward_fix bl:item="M07_heir_uniform" bl:count="1" bl:pcclass="mage" />
+    <bl:reward_fix bl:item="M07_heir_uniform" bl:count="1" bl:pcclass="mystic" />
+    <bl:reward_fix bl:item="M07_light_heir_uniform" bl:count="1" bl:pcclass="ranger" />
+  </bl:questInfo>
+```
+
+
+@kvvcynteka #924, P02 — QuestAdditionalInfo: полные связанные записи.
+
+```xml
+<QuestAdditionalInfo QuestId="33006">
+    <ObjectiveQuestAreaInfo QuestId="33006" QuestType="1" ObjectiveIndex="0" X="59623.992188" Y="-86471.992188" Z="-393.000122" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33007">
+    <ObjectiveQuestAreaInfo QuestId="33007" QuestType="1" ObjectiveIndex="0" X="58888.000000" Y="-85956.000000" Z="-383.619507" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33008">
+    <ObjectiveQuestAreaInfo QuestId="33008" QuestType="1" ObjectiveIndex="0" X="58888.000000" Y="-85956.000000" Z="-383.619507" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33009">
+    <ObjectiveQuestAreaInfo QuestId="33009" QuestType="1" ObjectiveIndex="0" X="62704.000000" Y="-90200.000000" Z="-746.125061" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33010">
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="63890.496094" Y="-89458.828125" Z="-670.112061" Radius="1521.434814" Ratio="1.458941" Angle="66.445724" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="64362.492188" Y="-90265.492188" Z="-712.000000" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="64686.492188" Y="-90133.492188" Z="-769.960999" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="64666.492188" Y="-90525.492188" Z="-704.359253" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="63410.492188" Y="-88877.492188" Z="-610.999878" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="65094.492188" Y="-90461.492188" Z="-665.839111" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="65454.492188" Y="-90473.492188" Z="-657.961060" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="65170.492188" Y="-90049.492188" Z="-694.366394" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="65562.492188" Y="-90073.492188" Z="-677.000061" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="65466.492188" Y="-89569.492188" Z="-684.680481" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="65786.492188" Y="-89333.492188" Z="-654.360901" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="65356.492188" Y="-89125.492188" Z="-697.601868" Radius="156.966171" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="65026.492188" Y="-88905.492188" Z="-628.360718" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="64594.492188" Y="-88765.492188" Z="-784.559265" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="64890.492188" Y="-88317.492188" Z="-612.999939" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="64454.492188" Y="-88393.492188" Z="-617.000000" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33010" QuestType="1" ObjectiveIndex="0" X="64014.492188" Y="-88333.492188" Z="-621.240601" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="11" InteractPropCid="33004" UseItemCid="-1">
+        <InteractPropItem ItemCid="50189" />
+    </QuestObjectiveInfo>
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33011">
+    <ObjectiveQuestAreaInfo QuestId="33011" QuestType="1" ObjectiveIndex="0" X="62704.000000" Y="-90200.000000" Z="-746.125061" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33012">
+    <ObjectiveQuestAreaInfo QuestId="33012" QuestType="1" ObjectiveIndex="0" X="65112.000000" Y="-85832.000000" Z="-613.749146" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33013">
+    <ObjectiveQuestAreaInfo QuestId="33013" QuestType="1" ObjectiveIndex="0" X="65060.000000" Y="-85626.000000" Z="-554.500000" Radius="484.596161" Ratio="1.014208" Angle="31.001143" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33013" QuestType="1" ObjectiveIndex="1" X="65060.000000" Y="-85626.000000" Z="-554.500000" Radius="484.596161" Ratio="1.014208" Angle="31.001143" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33013" QuestType="1" ObjectiveIndex="2" X="65060.000000" Y="-85626.000000" Z="-554.500000" Radius="484.596161" Ratio="1.014208" Angle="31.001143" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="1" InteractPropCid="-1" UseItemCid="-1" />
+    <QuestObjectiveInfo ObjectiveType="1" InteractPropCid="-1" UseItemCid="-1" />
+    <QuestObjectiveInfo ObjectiveType="1" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33014">
+    <ObjectiveQuestAreaInfo QuestId="33014" QuestType="1" ObjectiveIndex="0" X="65112.000000" Y="-85832.000000" Z="-613.749146" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33015">
+    <QuestRewarderLocationInfo QuestId="33015" CID="331007" X="64763.117188" Y="-89727.320313" Z="103.644081" WorldMapCId="2" />
+    <ObjectiveQuestAreaInfo QuestId="33015" QuestType="1" ObjectiveIndex="0" X="64763.117188" Y="-89727.320313" Z="103.644081" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="2" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33015" QuestType="1" ObjectiveIndex="0" X="64928.000000" Y="-85664.000000" Z="-613.749146" Radius="71.217972" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33034">
+    <ObjectiveQuestAreaInfo QuestId="33034" QuestType="1" ObjectiveIndex="0" X="64928.000000" Y="-85664.000000" Z="-613.749146" Radius="71.217972" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33034" QuestType="1" ObjectiveIndex="0" X="66232.867188" Y="-91782.562500" Z="209.605865" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="2" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33035">
+    <ObjectiveQuestAreaInfo QuestId="33035" QuestType="1" ObjectiveIndex="0" X="66232.867188" Y="-91782.562500" Z="209.605865" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="2" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33035" QuestType="1" ObjectiveIndex="0" X="64928.000000" Y="-85664.000000" Z="-613.749146" Radius="71.217972" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33038">
+    <ObjectiveQuestAreaInfo QuestId="33038" QuestType="1" ObjectiveIndex="0" X="62464.000000" Y="-89880.000000" Z="-580.500000" Radius="1407.112427" Ratio="1.000000" Angle="-22.500254" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="10" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33039">
+    <ObjectiveQuestAreaInfo QuestId="33039" QuestType="1" ObjectiveIndex="0" X="65043.996094" Y="-85612.000000" Z="-452.000000" Radius="1435.590820" Ratio="1.000000" Angle="-11.249701" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="10" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+```

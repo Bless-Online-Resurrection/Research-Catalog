@@ -1,0 +1,143 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=426s",
+    "uploader": "Menthol",
+    "date": "2019-04-03",
+    "patch_label_by_uploader": "3.5.0.0",
+    "patch_note": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1554707563&feed=steam_community_announcements",
+    "steam_build": null,
+    "region": null,
+    "fps": 30,
+    "sha256": "288dba0554ad0432ce43b330d4c0534f3ae575c1b435e548ea3fc28a0ae5160a"
+  },
+  "target": {
+    "name": "Syao",
+    "player_level": null,
+    "max_hp": 44475,
+    "armor": null,
+    "spell_armor": null,
+    "class": "Probably Paladin per visible Healing Light; not used as a formula input.",
+    "displayed_battlefield_level": 50,
+    "underlying_player_level": null
+  },
+  "hp_observations": [
+    {
+      "number": 1286,
+      "first_popup_frame": 12796,
+      "hp_before_frame": 12800,
+      "hp_after_frame": 12801,
+      "popup_to_hp_frames": 5,
+      "hp_before": 29089,
+      "hp_after": 27803,
+      "source_skill_cid": null
+    },
+    {
+      "number": 684,
+      "first_popup_frame": 12810,
+      "hp_before_frame": 12806,
+      "hp_after_frame": 12807,
+      "popup_to_hp_frames": -3,
+      "hp_before": 25927,
+      "hp_after": 25243,
+      "source_skill_cid": null
+    },
+    {
+      "number": 747,
+      "first_popup_frame": 12826,
+      "hp_before_frame": 12827,
+      "hp_after_frame": 12828,
+      "popup_to_hp_frames": 2,
+      "hp_before": 26302,
+      "hp_after": 25555,
+      "source_skill_cid": null
+    },
+    {
+      "number": 68,
+      "first_popup_frame": 12839,
+      "hp_before_frame": 12839,
+      "hp_after_frame": 12840,
+      "popup_to_hp_frames": 1,
+      "hp_before": 23696,
+      "hp_after": 23628,
+      "source_skill_cid": null
+    }
+  ],
+  "visible_qte": [
+    {
+      "frame": 12729,
+      "icon": 5626,
+      "skill_name": "Ankle Attack",
+      "final_skill_cid": 1310170
+    },
+    {
+      "frame": 12794,
+      "icon": 5646,
+      "skill_name": "Shadow Vortex",
+      "final_skill_cid": 1310200
+    },
+    {
+      "frame": 12838,
+      "icon": 5649,
+      "skill_name": "Bloodshed",
+      "final_skill_cid": 1310100
+    },
+    {
+      "frame": 12868,
+      "icon": 5615,
+      "skill_name": "Shadow Dance",
+      "final_skill_cid": 1310130
+    }
+  ],
+  "equivalent_ordinary_base": {
+    "cids": [
+      1310170,
+      1310100
+    ],
+    "n_sw": 0.486,
+    "n_sa": 0.198,
+    "n_lv": 0.261,
+    "dealing_amount": 1,
+    "position_in_chain": 2,
+    "all_other_raw_coefficients": 0
+  },
+  "original_vortex": {
+    "skill_cid": 1310200,
+    "damage_type": "physical",
+    "status_cid": 321254,
+    "period_seconds": 1,
+    "increased_attack_power_effect": false,
+    "rule_for_ticking_damage": null
+  },
+  "local_arena_control": {
+    "installed_sha": "3cd6215fc3a62a7b37f00fb2fbc1096274524c94",
+    "receipt": "J:/Relocated/Artifacts/Bless-Trap-948-Native-20261119/release-3cd6215f/installed-receipt.json",
+    "attack_level": 50,
+    "armor": 6338,
+    "armor_k": 3350,
+    "raw_direct": 1000,
+    "provisional_tick_fraction": 0.25,
+    "raw_tick": 250.0,
+    "pvp_flat_reduction": 19,
+    "pvp_flat_status_cid": 730041,
+    "reference_direct_hp": 327,
+    "local_tick_hp": 250,
+    "tick_armor_only_hp": 86,
+    "tick_pvp_flat_only_hp": 231,
+    "tick_armor_then_flat_hp": 67,
+    "read_only_static_arithmetic": true
+  },
+  "limits": [
+    "No independent source attribution for the four white amounts. Other combatants and healing overlap.",
+    "No original source-matched PvP tick under known Armor and 730041. The local example is an arithmetic control."
+  ],
+  "frame_sheet": {
+    "file": "castra-syao-ordinary-hp-and-qte.jpg",
+    "sha256": "e3a154e74649dc67a050bb6d0f73ab399f36fc0f0b8064568f594d43776081e2"
+  },
+  "battlefield_level_context": {
+    "scope": "Display during Castra. The nominal PvP level was normalized to 50 by the announced Steam rule. Persistent PC level and actual getter used in the original Armor formula are unproven.",
+    "battlefield": "Castra Grandis",
+    "original_patch": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1541664109",
+    "clarification": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2423394806001475320"
+  }
+}

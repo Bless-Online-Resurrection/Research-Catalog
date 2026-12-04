@@ -1,0 +1,138 @@
+{
+  "issue": 975,
+  "related_issues": [
+    1013,
+    1717
+  ],
+  "steam_build": "3910747",
+  "installed_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+  "receipt": "J:/Relocated/Artifacts/Bless-Mana-Shield-20261122/release-b9701713/installed-receipt.json",
+  "steam": {
+    "reactive_skill_cid": 550071,
+    "reactive_skill_child_damage_type": "magical",
+    "direct_damage_coefficients_all_zero": true,
+    "burn_status_cid": 420010,
+    "duration_seconds": 12,
+    "period_seconds": 2,
+    "insight_skill_cid": 751260,
+    "insight_status_ids": [
+      7521038,
+      7521039,
+      7521040,
+      7521041,
+      7521042,
+      7521043
+    ],
+    "insight_receive_magical_reductions_percent": [
+      40,
+      45,
+      50,
+      55,
+      60,
+      65
+    ],
+    "native_tick_amount": null,
+    "native_reactive_tick_defense_order": null,
+    "sources": [
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:7534",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:2434",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:24861",
+      "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:3331",
+      "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:3437"
+    ]
+  },
+  "runtime": {
+    "reaction_inputs": "Committed triggering HP loss on the Mage after Mana Shield and HP cap; requires an accepted short-range nonperiodic attack and successful reaction roll.",
+    "starting_tick_amount": "0.01 * period_seconds * triggering_committed_hp_loss",
+    "ordinary_ignite_retains_origin": true,
+    "reactive_ignite_retains_origin": true,
+    "generic_tick_applies_magic_inbound_modifier": true,
+    "reactive_tick_applies_magic_inbound_modifier": false,
+    "reactive_tick_rechecks_generic_inbound_and_party_protection": true,
+    "reactive_spellarmor_stage": "After initial round and before recipient Mana Shield and HP cap.",
+    "sources": [
+      "server/arena_impacts.py:955",
+      "server/arena_impacts.py:1058",
+      "server/arena_impacts.py:1195",
+      "server/arena_impacts.py:1392",
+      "server/mage_armor.py:69",
+      "server/combat_parameters.py:37"
+    ]
+  },
+  "example": {
+    "kind": "Synthetic arithmetic from verified release paths. Candidate uses the current ordinary magical tick modifier on the reactive branch. No observation of Steam server behavior.",
+    "level": 50,
+    "spellarmor": 305,
+    "damage_before_mage_mana_shield": 1000,
+    "all_other_modifiers_held_fixed": true,
+    "spellarmor_multiplier": [
+      670,
+      731
+    ],
+    "cases": [
+      {
+        "trigger_damage_absorbed_by_mana_shield": 0,
+        "initial_periodic_amount": 20.0,
+        "insight_reduction_percent": 0,
+        "hp_loss_installed": 18,
+        "hp_loss_if_insight_applied": 18
+      },
+      {
+        "trigger_damage_absorbed_by_mana_shield": 0,
+        "initial_periodic_amount": 20.0,
+        "insight_reduction_percent": 40,
+        "hp_loss_installed": 18,
+        "hp_loss_if_insight_applied": 11
+      },
+      {
+        "trigger_damage_absorbed_by_mana_shield": 0,
+        "initial_periodic_amount": 20.0,
+        "insight_reduction_percent": 65,
+        "hp_loss_installed": 18,
+        "hp_loss_if_insight_applied": 6
+      },
+      {
+        "trigger_damage_absorbed_by_mana_shield": 500,
+        "initial_periodic_amount": 10.0,
+        "insight_reduction_percent": 0,
+        "hp_loss_installed": 9,
+        "hp_loss_if_insight_applied": 9
+      },
+      {
+        "trigger_damage_absorbed_by_mana_shield": 500,
+        "initial_periodic_amount": 10.0,
+        "insight_reduction_percent": 40,
+        "hp_loss_installed": 9,
+        "hp_loss_if_insight_applied": 5
+      },
+      {
+        "trigger_damage_absorbed_by_mana_shield": 500,
+        "initial_periodic_amount": 10.0,
+        "insight_reduction_percent": 65,
+        "hp_loss_installed": 9,
+        "hp_loss_if_insight_applied": 4
+      },
+      {
+        "trigger_damage_absorbed_by_mana_shield": 1000,
+        "initial_periodic_amount": 0.0,
+        "insight_reduction_percent": 0,
+        "hp_loss_installed": 0,
+        "hp_loss_if_insight_applied": 0
+      },
+      {
+        "trigger_damage_absorbed_by_mana_shield": 1000,
+        "initial_periodic_amount": 0.0,
+        "insight_reduction_percent": 40,
+        "hp_loss_installed": 0,
+        "hp_loss_if_insight_applied": 0
+      },
+      {
+        "trigger_damage_absorbed_by_mana_shield": 1000,
+        "initial_periodic_amount": 0.0,
+        "insight_reduction_percent": 65,
+        "hp_loss_installed": 0,
+        "hp_loss_if_insight_applied": 0
+      }
+    ]
+  }
+}

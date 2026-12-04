@@ -1,0 +1,106 @@
+{
+  "steam_build": 3910747,
+  "commit": "d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f",
+  "receipt": "J:/Relocated/Artifacts/Bless-Paladin-Armor-1013-20261123/release-d33d7eb9/installed-receipt.json",
+  "sources": {
+    "mark": {
+      "cid": 261086,
+      "xml_line": 1861
+    },
+    "fury": {
+      "passive": 532060,
+      "carrier": 430020,
+      "xml_line": 2567,
+      "eng_line": 3154,
+      "slow_pct": 20,
+      "spell_armor_pct": 30,
+      "seconds": 2.5
+    },
+    "ice_arrow": {
+      "cid": 420030,
+      "xml_line": 2444
+    },
+    "movement": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f/server/combat_status.py#L237",
+    "reactive_burn": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f/server/arena_impacts.py#L981",
+    "spell_armor": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f/server/arena_impacts.py#L1216",
+    "parry": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f/server/starter_campaign.py#L1797"
+  },
+  "interpretation": "Static installed arithmetic and controls. Original retail immunity granularity, reactive Burn scale and Parry order remain open.",
+  "receipt_sha256": "75fd5f55d9657a4e10b19daa975362303a44a2a18db228814a24990b2ad558ce",
+  "burn": {
+    "incoming_hp_loss": 1000,
+    "raw_tick": 20,
+    "spell_armor": 305,
+    "no_insight": 18,
+    "insight_rank0": 11,
+    "insight_rank4": 7
+  },
+  "movement": {
+    "input": 1000,
+    "mage_spell_armor_full": 1500,
+    "mage_spell_armor_after_fury": 1050,
+    "order": [
+      "Insight then Fury",
+      "Fury then Insight"
+    ],
+    "installed": [
+      414,
+      457
+    ],
+    "block_speed_only": [
+      457,
+      457
+    ],
+    "whole_status_plus_cleanse": [
+      414,
+      414
+    ],
+    "celestial_armor": [
+      4000,
+      2720
+    ],
+    "celestial_hp": [
+      456,
+      552
+    ]
+  },
+  "parry": {
+    "input": 3000,
+    "pc": 50,
+    "amount": 848,
+    "rows": [
+      {
+        "armor": 5218,
+        "pvp_remaining": 1.0,
+        "ordinary": 1173,
+        "late": 325,
+        "between": 325,
+        "early": 841
+      },
+      {
+        "armor": 5218,
+        "pvp_remaining": 0.87,
+        "ordinary": 1020,
+        "late": 172,
+        "between": 283,
+        "early": 732
+      },
+      {
+        "armor": 4370,
+        "pvp_remaining": 1.0,
+        "ordinary": 1302,
+        "late": 454,
+        "between": 454,
+        "early": 934
+      },
+      {
+        "armor": 4370,
+        "pvp_remaining": 0.87,
+        "ordinary": 1133,
+        "late": 285,
+        "between": 395,
+        "early": 812
+      }
+    ]
+  }
+}

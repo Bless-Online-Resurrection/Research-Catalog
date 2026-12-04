@@ -1,0 +1,923 @@
+{
+  "issues": [
+    947,
+    975,
+    1013
+  ],
+  "donor": {
+    "build": "Bless Unleashed V3 CL63683",
+    "server_binary": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\unleashed-donor-native\\BLServer.exe.bin",
+    "binary_sha256": "553d835063b8c9ea1dc38b6a04879a67194c5d400bdc49ce9db39e55bb11a609",
+    "share_binary_sha256": "f52b41354e22eddda3ad6dea2aa275be682d728c0c8a7a079ef8f69cd25e8bba",
+    "xml": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\unleashed\\raw\\Server\\Content\\ServerData\\AbnormalStatusInfo.xml",
+    "xml_sha256": "2c743f5061eabffc79eafc66d22a3cb59a26d8ebcdce5ecbff733ad0435f7092",
+    "rows": {
+      "510494": {
+        "attributes": {
+          "abnormal_status_id": "510494",
+          "name": "item_opt_special_portect_barrier_per_hp_condition",
+          "duration": "0",
+          "cool_time": "0",
+          "expire_count": "-1",
+          "expire_amount": "-1",
+          "expire_HP_ratio": "-1",
+          "N_da": "1",
+          "PvP_damage_coefficient": "1",
+          "variable_Value_0": "10",
+          "variable_Value_1": "10",
+          "variable_Value_2": "3"
+        },
+        "children": [
+          {
+            "term_effect": {}
+          },
+          {
+            "param_state": {
+              "ParamType": "HP",
+              "LeftOperator": "greaterThan",
+              "LeftValue": "0",
+              "RightOperator": "lessEqual",
+              "RightValue": "10",
+              "AbnormalStatusCid": "item_opt_special_portect_barrier_per_hp_effect"
+            }
+          }
+        ]
+      },
+      "510495": {
+        "attributes": {
+          "abnormal_status_id": "510495",
+          "name": "item_opt_special_portect_barrier_per_hp_effect",
+          "duration": "5",
+          "cool_time": "120",
+          "expire_count": "3",
+          "expire_amount": "-1",
+          "expire_HP_ratio": "-1",
+          "N_da": "1",
+          "PvP_damage_coefficient": "1",
+          "variable_Value_0": "10",
+          "variable_Value_1": "3"
+        },
+        "children": [
+          {
+            "module_info": {}
+          },
+          {
+            "protect": {
+              "DamageType": "none",
+              "JudgeType": "none",
+              "ProtectRatio": "1",
+              "CostRatio": "0"
+            }
+          }
+        ]
+      },
+      "100210": {
+        "attributes": {
+          "abnormal_status_id": "100210",
+          "name": "Preist_Barrior",
+          "duration": "10",
+          "cool_time": "0",
+          "expire_count": "1",
+          "expire_amount": "-1",
+          "expire_HP_ratio": "-1",
+          "N_da": "1",
+          "PvP_damage_coefficient": "1"
+        },
+        "children": [
+          {
+            "Priority_info": {
+              "PriorityGroupId": "priest_barrior",
+              "Priority": "4"
+            }
+          },
+          {
+            "module_info": {}
+          },
+          {
+            "protect": {
+              "DamageType": "none",
+              "JudgeType": "none",
+              "ProtectRatio": "1",
+              "CostRatio": "0"
+            }
+          },
+          {
+            "rc_immune_list": {
+              "rc_immune_type": "all",
+              "strength": "5"
+            }
+          }
+        ]
+      },
+      "100347": {
+        "attributes": {
+          "abnormal_status_id": "100347",
+          "name": "Preist_Barrior_lv2",
+          "duration": "10",
+          "cool_time": "0",
+          "expire_count": "2",
+          "expire_amount": "-1",
+          "expire_HP_ratio": "-1",
+          "N_da": "1",
+          "PvP_damage_coefficient": "1"
+        },
+        "children": [
+          {
+            "Priority_info": {
+              "PriorityGroupId": "priest_barrior",
+              "Priority": "3"
+            }
+          },
+          {
+            "module_info": {}
+          },
+          {
+            "protect": {
+              "DamageType": "none",
+              "JudgeType": "none",
+              "ProtectRatio": "1",
+              "CostRatio": "0"
+            }
+          },
+          {
+            "rc_immune_list": {
+              "rc_immune_type": "all",
+              "strength": "5"
+            }
+          }
+        ]
+      },
+      "100426": {
+        "attributes": {
+          "abnormal_status_id": "100426",
+          "name": "Preist_Barrior_lv3",
+          "duration": "10",
+          "cool_time": "0",
+          "expire_count": "3",
+          "expire_amount": "-1",
+          "expire_HP_ratio": "-1",
+          "N_da": "1",
+          "PvP_damage_coefficient": "1"
+        },
+        "children": [
+          {
+            "Priority_info": {
+              "PriorityGroupId": "priest_barrior",
+              "Priority": "2"
+            }
+          },
+          {
+            "module_info": {}
+          },
+          {
+            "protect": {
+              "DamageType": "none",
+              "JudgeType": "none",
+              "ProtectRatio": "1",
+              "CostRatio": "0"
+            }
+          },
+          {
+            "rc_immune_list": {
+              "rc_immune_type": "all",
+              "strength": "5"
+            }
+          }
+        ]
+      },
+      "100442": {
+        "attributes": {
+          "abnormal_status_id": "100442",
+          "name": "Preist_Barrior_lv4",
+          "duration": "10",
+          "cool_time": "0",
+          "expire_count": "4",
+          "expire_amount": "-1",
+          "expire_HP_ratio": "-1",
+          "N_da": "1",
+          "PvP_damage_coefficient": "1"
+        },
+        "children": [
+          {
+            "Priority_info": {
+              "PriorityGroupId": "priest_barrior",
+              "Priority": "1"
+            }
+          },
+          {
+            "module_info": {}
+          },
+          {
+            "protect": {
+              "DamageType": "none",
+              "JudgeType": "none",
+              "ProtectRatio": "1",
+              "CostRatio": "0"
+            }
+          },
+          {
+            "rc_immune_list": {
+              "rc_immune_type": "all",
+              "strength": "5"
+            }
+          }
+        ]
+      },
+      "801091": {
+        "attributes": {
+          "abnormal_status_id": "801091",
+          "name": "item_option_reference_damage_barrier",
+          "duration": "0",
+          "cool_time": "0",
+          "expire_count": "-1",
+          "expire_amount": "-1",
+          "expire_HP_ratio": "-1",
+          "N_da": "1",
+          "PvP_damage_coefficient": "1",
+          "variable_Value_0": "20",
+          "variable_Value_1": "15",
+          "variable_Value_2": "10"
+        },
+        "children": []
+      },
+      "801092": {
+        "attributes": {
+          "abnormal_status_id": "801092",
+          "name": "item_option_reference_damage_barrier_effect",
+          "duration": "15",
+          "cool_time": "0",
+          "expire_count": "-1",
+          "expire_amount": "-1",
+          "expire_HP_ratio": "30",
+          "N_da": "1",
+          "PvP_damage_coefficient": "1",
+          "variable_Value_0": "3"
+        },
+        "children": [
+          {
+            "module_info": {}
+          },
+          {
+            "protect": {
+              "DamageType": "none",
+              "JudgeType": "none",
+              "ProtectRatio": "1",
+              "CostRatio": "0"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "native": {
+    "getter_bindings": {
+      "expire_count": [
+        "0x4ea470",
+        "0x378"
+      ],
+      "expire_amount": [
+        "0x4ea3e0",
+        "0x37c"
+      ],
+      "expire_HP_ratio": [
+        "0x4ea350",
+        "0x3d0"
+      ],
+      "N_da": [
+        "0x4f7dc0",
+        "0x330"
+      ],
+      "pvp_damage_coefficient": [
+        "0x4fa940",
+        "0x334"
+      ],
+      "ProtectRatio": [
+        "0x4fa8b0",
+        "0x14"
+      ],
+      "CostRatio": [
+        "0x4e3540",
+        "0x18"
+      ]
+    },
+    "maxhp_param": {
+      "id": 16,
+      "read": "0xcc0ac0",
+      "float_to_int": "trunc"
+    },
+    "init": "Start with trunc(max(f32(expire_amount), f32(trunc(MaxHP)*f64(expire_HP_ratio)*0.01))). If this is >=0, each applicable protect module (5403, 5404, 54017) adds (attack_power_snapshot + extra_power_snapshot + rolled_weapon_snapshot)*adjusted_N_da*file_pvp_damage_coefficient with f32 intermediate operations and truncates back into the pool. Negative value bypasses pool decrease.",
+    "apply": "0x11cbb0 selects Protect 0x151b and passes both module ratios to 0x11e180. At a positive balance, the blocked fraction of the input is capped by the remaining pool. This amount is subtracted from damage, added to prevented damage and its truncated integer sent to 0x1379d0 for pool debit. The buff is marked for expiration when balance becomes zero or less.",
+    "constant_0_01": {
+      "rva": "0x19e7da8",
+      "value": 0.01
+    },
+    "disassembly": {
+      "0x139876": [
+        {
+          "rva": "0x139876",
+          "instruction": "mov eax, dword ptr [rcx + 0x378]",
+          "bytes": "8b8178030000"
+        },
+        {
+          "rva": "0x13987c",
+          "instruction": "mov dword ptr [rdi + 0x98], eax",
+          "bytes": "898798000000"
+        },
+        {
+          "rva": "0x139882",
+          "instruction": "mov rax, qword ptr [rdi + 0x20]",
+          "bytes": "488b4720"
+        },
+        {
+          "rva": "0x139886",
+          "instruction": "mov edx, 0x10",
+          "bytes": "ba10000000"
+        },
+        {
+          "rva": "0x13988b",
+          "instruction": "mov rcx, qword ptr [rax + 0x528]",
+          "bytes": "488b8828050000"
+        },
+        {
+          "rva": "0x139892",
+          "instruction": "call 0xcc0ac0",
+          "bytes": "e82972b800"
+        },
+        {
+          "rva": "0x139897",
+          "instruction": "mov rsi, qword ptr [rdi + 0x50]",
+          "bytes": "488b7750"
+        },
+        {
+          "rva": "0x13989b",
+          "instruction": "vmovss xmm0, dword ptr [rsi + 0x3d0]",
+          "bytes": "c5fa1086d0030000"
+        },
+        {
+          "rva": "0x1398a3",
+          "instruction": "vcvtss2sd xmm0, xmm0, xmm0",
+          "bytes": "c5fa5ac0"
+        },
+        {
+          "rva": "0x1398a7",
+          "instruction": "vmulsd xmm2, xmm0, qword ptr [rip + 0x18ae4f9]",
+          "bytes": "c5fb5915f9e48a01"
+        },
+        {
+          "rva": "0x1398af",
+          "instruction": "vxorps xmm1, xmm1, xmm1",
+          "bytes": "c5f057c9"
+        },
+        {
+          "rva": "0x1398b3",
+          "instruction": "vcvtsi2sd xmm1, xmm1, eax",
+          "bytes": "c5f32ac8"
+        },
+        {
+          "rva": "0x1398b7",
+          "instruction": "vmulsd xmm2, xmm2, xmm1",
+          "bytes": "c5eb59d1"
+        },
+        {
+          "rva": "0x1398bb",
+          "instruction": "vcvtsd2ss xmm3, xmm2, xmm2",
+          "bytes": "c5eb5ada"
+        },
+        {
+          "rva": "0x1398bf",
+          "instruction": "vxorps xmm0, xmm0, xmm0",
+          "bytes": "c5f857c0"
+        },
+        {
+          "rva": "0x1398c3",
+          "instruction": "vcvtsi2ss xmm0, xmm0, dword ptr [rsi + 0x37c]",
+          "bytes": "c5fa2a867c030000"
+        },
+        {
+          "rva": "0x1398cb",
+          "instruction": "vmaxss xmm0, xmm3, xmm0",
+          "bytes": "c5e25fc0"
+        },
+        {
+          "rva": "0x1398cf",
+          "instruction": "vcvttss2si eax, xmm0",
+          "bytes": "c5fa2cc0"
+        },
+        {
+          "rva": "0x1398d3",
+          "instruction": "mov dword ptr [rdi + 0x9c], eax",
+          "bytes": "89879c000000"
+        }
+      ],
+      "0x139a5f": [
+        {
+          "rva": "0x139a5f",
+          "instruction": "cmp eax, 0x151b",
+          "bytes": "3d1b150000"
+        },
+        {
+          "rva": "0x139a64",
+          "instruction": "je 0x139a86",
+          "bytes": "7420"
+        },
+        {
+          "rva": "0x139a66",
+          "instruction": "mov rax, qword ptr [rbx]",
+          "bytes": "488b03"
+        },
+        {
+          "rva": "0x139a69",
+          "instruction": "mov rcx, rbx",
+          "bytes": "488bcb"
+        },
+        {
+          "rva": "0x139a6c",
+          "instruction": "call qword ptr [rax + 0x18]",
+          "bytes": "ff5018"
+        },
+        {
+          "rva": "0x139a6f",
+          "instruction": "cmp eax, 0x151c",
+          "bytes": "3d1c150000"
+        },
+        {
+          "rva": "0x139a74",
+          "instruction": "je 0x139a86",
+          "bytes": "7410"
+        },
+        {
+          "rva": "0x139a76",
+          "instruction": "mov rax, qword ptr [rbx]",
+          "bytes": "488b03"
+        },
+        {
+          "rva": "0x139a79",
+          "instruction": "mov rcx, rbx",
+          "bytes": "488bcb"
+        },
+        {
+          "rva": "0x139a7c",
+          "instruction": "call qword ptr [rax + 0x18]",
+          "bytes": "ff5018"
+        },
+        {
+          "rva": "0x139a7f",
+          "instruction": "cmp eax, 0xd301",
+          "bytes": "3d01d30000"
+        },
+        {
+          "rva": "0x139a84",
+          "instruction": "jne 0x139ad1",
+          "bytes": "754b"
+        },
+        {
+          "rva": "0x139a86",
+          "instruction": "cmp dword ptr [rdi + 0x9c], -1",
+          "bytes": "83bf9c000000ff"
+        },
+        {
+          "rva": "0x139a8d",
+          "instruction": "jle 0x139ad1",
+          "bytes": "7e42"
+        },
+        {
+          "rva": "0x139a8f",
+          "instruction": "mov rbx, qword ptr [rdi + 0xf0]",
+          "bytes": "488b9ff0000000"
+        },
+        {
+          "rva": "0x139a96",
+          "instruction": "mov rcx, rbx",
+          "bytes": "488bcb"
+        },
+        {
+          "rva": "0x139a99",
+          "instruction": "call 0x853250",
+          "bytes": "e8b2977100"
+        },
+        {
+          "rva": "0x139a9e",
+          "instruction": "vmovaps xmm6, xmm0",
+          "bytes": "c5f828f0"
+        },
+        {
+          "rva": "0x139aa2",
+          "instruction": "mov rcx, rbx",
+          "bytes": "488bcb"
+        },
+        {
+          "rva": "0x139aa5",
+          "instruction": "call 0x853530",
+          "bytes": "e8869a7100"
+        },
+        {
+          "rva": "0x139aaa",
+          "instruction": "vaddss xmm1, xmm6, xmm0",
+          "bytes": "c5ca58c8"
+        },
+        {
+          "rva": "0x139aae",
+          "instruction": "vmulss xmm2, xmm1, xmm7",
+          "bytes": "c5f259d7"
+        },
+        {
+          "rva": "0x139ab2",
+          "instruction": "vmulss xmm3, xmm2, xmm8",
+          "bytes": "c4c16a59d8"
+        },
+        {
+          "rva": "0x139ab7",
+          "instruction": "vxorps xmm0, xmm0, xmm0",
+          "bytes": "c5f857c0"
+        },
+        {
+          "rva": "0x139abb",
+          "instruction": "vcvtsi2ss xmm0, xmm0, dword ptr [rdi + 0x9c]",
+          "bytes": "c5fa2a879c000000"
+        },
+        {
+          "rva": "0x139ac3",
+          "instruction": "vaddss xmm1, xmm0, xmm3",
+          "bytes": "c5fa58cb"
+        },
+        {
+          "rva": "0x139ac7",
+          "instruction": "vcvttss2si eax, xmm1",
+          "bytes": "c5fa2cc1"
+        },
+        {
+          "rva": "0x139acb",
+          "instruction": "mov dword ptr [rdi + 0x9c], eax",
+          "bytes": "89879c000000"
+        }
+      ],
+      "0x11cdc7": [
+        {
+          "rva": "0x11cdc7",
+          "instruction": "vmovss xmm0, dword ptr [rax + 0x18]",
+          "bytes": "c5fa104018"
+        },
+        {
+          "rva": "0x11cdcc",
+          "instruction": "vmovss xmm1, dword ptr [rax + 0x14]",
+          "bytes": "c5fa104814"
+        },
+        {
+          "rva": "0x11cdd1",
+          "instruction": "mov byte ptr [rsp + 0x30], r14b",
+          "bytes": "4488742430"
+        },
+        {
+          "rva": "0x11cdd6",
+          "instruction": "vmovss dword ptr [rsp + 0x28], xmm0",
+          "bytes": "c5fa11442428"
+        },
+        {
+          "rva": "0x11cddc",
+          "instruction": "vmovss dword ptr [rsp + 0x20], xmm1",
+          "bytes": "c5fa114c2420"
+        },
+        {
+          "rva": "0x11cde2",
+          "instruction": "mov r9, r15",
+          "bytes": "4d8bcf"
+        },
+        {
+          "rva": "0x11cde5",
+          "instruction": "mov r8, rsi",
+          "bytes": "4c8bc6"
+        },
+        {
+          "rva": "0x11cde8",
+          "instruction": "lea rdx, [rbp - 0x40]",
+          "bytes": "488d55c0"
+        },
+        {
+          "rva": "0x11cdec",
+          "instruction": "mov rcx, r13",
+          "bytes": "498bcd"
+        },
+        {
+          "rva": "0x11cdef",
+          "instruction": "call 0x11e180",
+          "bytes": "e88c130000"
+        }
+      ],
+      "0x11e1d1": [
+        {
+          "rva": "0x11e1d1",
+          "instruction": "vmulss xmm6, xmm0, dword ptr [rsi]",
+          "bytes": "c5fa5936"
+        },
+        {
+          "rva": "0x11e1d5",
+          "instruction": "call 0x138780",
+          "bytes": "e8a6a50100"
+        },
+        {
+          "rva": "0x11e1da",
+          "instruction": "test eax, eax",
+          "bytes": "85c0"
+        },
+        {
+          "rva": "0x11e1dc",
+          "instruction": "jle 0x11e204",
+          "bytes": "7e26"
+        },
+        {
+          "rva": "0x11e1de",
+          "instruction": "mov rcx, qword ptr [rdi]",
+          "bytes": "488b0f"
+        },
+        {
+          "rva": "0x11e1e1",
+          "instruction": "call 0x138780",
+          "bytes": "e89aa50100"
+        },
+        {
+          "rva": "0x11e1e6",
+          "instruction": "vxorps xmm0, xmm0, xmm0",
+          "bytes": "c5f857c0"
+        },
+        {
+          "rva": "0x11e1ea",
+          "instruction": "vcvtsi2ss xmm0, xmm0, eax",
+          "bytes": "c5fa2ac0"
+        },
+        {
+          "rva": "0x11e1ee",
+          "instruction": "vcomiss xmm0, xmm6",
+          "bytes": "c5f82fc6"
+        },
+        {
+          "rva": "0x11e1f2",
+          "instruction": "jae 0x11e204",
+          "bytes": "7310"
+        },
+        {
+          "rva": "0x11e1f4",
+          "instruction": "mov rcx, qword ptr [rdi]",
+          "bytes": "488b0f"
+        },
+        {
+          "rva": "0x11e1f7",
+          "instruction": "call 0x138780",
+          "bytes": "e884a50100"
+        },
+        {
+          "rva": "0x11e1fc",
+          "instruction": "vxorps xmm6, xmm6, xmm6",
+          "bytes": "c5c857f6"
+        },
+        {
+          "rva": "0x11e200",
+          "instruction": "vcvtsi2ss xmm6, xmm6, eax",
+          "bytes": "c5ca2af0"
+        },
+        {
+          "rva": "0x11e204",
+          "instruction": "vmovss xmm0, dword ptr [rsi]",
+          "bytes": "c5fa1006"
+        },
+        {
+          "rva": "0x11e208",
+          "instruction": "vsubss xmm1, xmm0, xmm6",
+          "bytes": "c5fa5cce"
+        },
+        {
+          "rva": "0x11e20c",
+          "instruction": "vmovss dword ptr [rsi], xmm1",
+          "bytes": "c5fa110e"
+        },
+        {
+          "rva": "0x11e210",
+          "instruction": "vaddss xmm0, xmm6, dword ptr [rbp]",
+          "bytes": "c5ca584500"
+        },
+        {
+          "rva": "0x11e215",
+          "instruction": "vmovss dword ptr [rbp], xmm0",
+          "bytes": "c5fa114500"
+        },
+        {
+          "rva": "0x11e21a",
+          "instruction": "mov rcx, qword ptr [rdi]",
+          "bytes": "488b0f"
+        },
+        {
+          "rva": "0x11e21d",
+          "instruction": "vcvttss2si edx, xmm6",
+          "bytes": "c5fa2cd6"
+        },
+        {
+          "rva": "0x11e221",
+          "instruction": "call 0x1379d0",
+          "bytes": "e8aa970100"
+        },
+        {
+          "rva": "0x11e226",
+          "instruction": "cmp byte ptr [rsp + 0x70], 1",
+          "bytes": "807c247001"
+        },
+        {
+          "rva": "0x11e22b",
+          "instruction": "jne 0x11e235",
+          "bytes": "7508"
+        },
+        {
+          "rva": "0x11e22d",
+          "instruction": "mov rcx, qword ptr [rdi]",
+          "bytes": "488b0f"
+        },
+        {
+          "rva": "0x11e230",
+          "instruction": "call 0x137a40",
+          "bytes": "e80b980100"
+        }
+      ],
+      "0x1379d6": [
+        {
+          "rva": "0x1379d6",
+          "instruction": "mov rbx, qword ptr [rcx + 0x18]",
+          "bytes": "488b5918"
+        },
+        {
+          "rva": "0x1379da",
+          "instruction": "cmp dword ptr [rbx + 0x9c], 0",
+          "bytes": "83bb9c00000000"
+        },
+        {
+          "rva": "0x1379e1",
+          "instruction": "jl 0x137a37",
+          "bytes": "7c54"
+        },
+        {
+          "rva": "0x1379e3",
+          "instruction": "neg edx",
+          "bytes": "f7da"
+        },
+        {
+          "rva": "0x1379e5",
+          "instruction": "lock xadd dword ptr [rbx + 0x9c], edx",
+          "bytes": "f00fc1939c000000"
+        },
+        {
+          "rva": "0x1379ed",
+          "instruction": "mov eax, dword ptr [rbx + 0x28]",
+          "bytes": "8b4328"
+        },
+        {
+          "rva": "0x1379f0",
+          "instruction": "lea rdx, [rsp + 0x20]",
+          "bytes": "488d542420"
+        },
+        {
+          "rva": "0x1379f5",
+          "instruction": "mov dword ptr [rsp + 0x24], eax",
+          "bytes": "89442424"
+        },
+        {
+          "rva": "0x1379f9",
+          "instruction": "mov rax, qword ptr [rbx + 0x50]",
+          "bytes": "488b4350"
+        },
+        {
+          "rva": "0x1379fd",
+          "instruction": "mov dword ptr [rsp + 0x20], 0xffffffff",
+          "bytes": "c7442420ffffffff"
+        },
+        {
+          "rva": "0x137a05",
+          "instruction": "mov dword ptr [rsp + 0x28], 0",
+          "bytes": "c744242800000000"
+        },
+        {
+          "rva": "0x137a0d",
+          "instruction": "mov ecx, dword ptr [rax + 0x158]",
+          "bytes": "8b8858010000"
+        },
+        {
+          "rva": "0x137a13",
+          "instruction": "mov eax, dword ptr [rbx + 0x9c]",
+          "bytes": "8b839c000000"
+        },
+        {
+          "rva": "0x137a19",
+          "instruction": "mov dword ptr [rsp + 0x20], ecx",
+          "bytes": "894c2420"
+        },
+        {
+          "rva": "0x137a1d",
+          "instruction": "mov rcx, qword ptr [rbx + 0x20]",
+          "bytes": "488b4b20"
+        },
+        {
+          "rva": "0x137a21",
+          "instruction": "mov dword ptr [rsp + 0x28], eax",
+          "bytes": "89442428"
+        },
+        {
+          "rva": "0x137a25",
+          "instruction": "call 0xcd6580",
+          "bytes": "e856ebb900"
+        },
+        {
+          "rva": "0x137a2a",
+          "instruction": "cmp dword ptr [rbx + 0x9c], 0",
+          "bytes": "83bb9c00000000"
+        },
+        {
+          "rva": "0x137a31",
+          "instruction": "jg 0x137a37",
+          "bytes": "7f04"
+        },
+        {
+          "rva": "0x137a33",
+          "instruction": "mov byte ptr [rbx + 0x2c], 1",
+          "bytes": "c6432c01"
+        }
+      ],
+      "0x138780": [
+        {
+          "rva": "0x138780",
+          "instruction": "mov rax, qword ptr [rcx + 0x18]",
+          "bytes": "488b4118"
+        },
+        {
+          "rva": "0x138784",
+          "instruction": "mov eax, dword ptr [rax + 0x9c]",
+          "bytes": "8b809c000000"
+        },
+        {
+          "rva": "0x13878a",
+          "instruction": "ret ",
+          "bytes": "c3"
+        }
+      ]
+    }
+  },
+  "steam_boundary": {
+    "tactic": 700010,
+    "active_rows": [
+      7520161,
+      7520162,
+      7520163,
+      7520164,
+      7520165,
+      7520166
+    ],
+    "cooldown_row": 7520167,
+    "owner_selected_threshold_basis": "post-mitigation committed nonlethal HP loss",
+    "threshold_percent": 40,
+    "duration_s": 4,
+    "cooldown_s": 90,
+    "early_firsthand_stance_scope": "Curly, 2018-06-04, says Protection passive persists with another active stance and triggers on a single blow. No late video of a confirmed trigger in Interruption.",
+    "early_source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1402839083",
+    "own_capacity_and_rank_formula_in_steam_unknown": true
+  },
+  "adaptation": {
+    "live_hero": "Paladin",
+    "snapshot_MaxHP": 5325,
+    "minimum_single_hit_HP_loss": 2130,
+    "stepped_without_gear_thresholds": {
+      "1": 630,
+      "5": 760,
+      "10": 910,
+      "12": 970
+    },
+    "hold_steam_timing": true,
+    "v3_template": "801092; has 30% MaxHP before source scaling and separates the volume from the loss trigger",
+    "percent_component_only": 1597,
+    "using_full_reference_pool_with_candidate_Physical_pair_29_to_39": {
+      "with_transfer_fp96": [
+        1722,
+        1727,
+        1732
+      ],
+      "without_transfer_fp74": [
+        1700,
+        1705,
+        1710
+      ]
+    },
+    "full_shield_example_midpoint": {
+      "trigger_HP_loss_already_committed": 2130,
+      "HP_after_trigger": 3195,
+      "initial_pool": 1727,
+      "next_two_damage_inputs": [
+        1000,
+        1000
+      ],
+      "HP_loss_on_two_inputs": [
+        0,
+        273
+      ],
+      "balance_after_each": [
+        727,
+        0
+      ]
+    },
+    "terms": "No supplied independent source/target N_da changes in the numerical projection. The weapon channel is an explicitly chosen Steam adaptation. The V3 template has N_da=1, PvP damage coefficient=1. No separate count limit is imported.",
+    "rank_boundary": "Different interpretations of Steam +1% per talent remain unverified. No selected left rank in this Paladin snapshot."
+  }
+}

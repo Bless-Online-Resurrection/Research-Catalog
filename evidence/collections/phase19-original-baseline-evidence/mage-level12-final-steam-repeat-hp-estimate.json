@@ -1,0 +1,83 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=VfgJMGfzIaM&t=572s",
+    "title": "Bless Online. Последние минуты.",
+    "date": "2019-09-09",
+    "period": "Final official Steam service. The shutdown notice is visible in the same recording. Executable build ID is not displayed.",
+    "media_format": "YouTube 136, 1152x720",
+    "clip_requested_s": [
+      543,
+      576
+    ]
+  },
+  "character": {
+    "name": "Kukusik",
+    "class": "Mage",
+    "level": 12,
+    "gear_score": 1301
+  },
+  "new_hit": {
+    "damage_text": 146,
+    "settled_comparison_s": {
+      "before": 572.65,
+      "hit_text": 573.05,
+      "after": [
+        573.45,
+        573.8
+      ]
+    },
+    "method": "Rightmost saturated red x-coordinate on rows y621–624, R>118 and R–G>40 and R–B>70. The tooltip was not opened. Edge positions vary by row and compression.",
+    "x_before_rows_621_to_624": [
+      703,
+      703,
+      703,
+      703
+    ],
+    "x_after_rows_621_to_624": [
+      697,
+      698,
+      698,
+      697
+    ],
+    "full_red_bar_width_px_approx": 216,
+    "nominal_bar_drop_px": [
+      5,
+      6
+    ],
+    "nominal_hp_interval": [
+      5256,
+      6307.2
+    ],
+    "one_pixel_edge_sensitivity_px": [
+      4,
+      7
+    ],
+    "frame_file": "mage-level12-final-steam-repeat-hp-hit.png",
+    "frame_sha256": "1994df289fc0448446582a1a09a9db8f0878ee072bd63e79c15973c8d54b2961"
+  },
+  "earlier_hit_reference": {
+    "file": "mage-level12-13-final-steam-observation.json",
+    "sha256": "e82b5eedd69651066cdfe23be62a63c717c38d45fdb131bf3176df2659cf0845",
+    "damage_text": 179,
+    "nominal_drop_px": [
+      7,
+      8
+    ],
+    "one_pixel_edge_sensitivity_px": [
+      6,
+      9
+    ]
+  },
+  "joint_model_if_approximate_width_fixed_and_no_other_hp_change": {
+    "formula": "full bar width * damage / bar edge displacement",
+    "nominal_interval_hp_rounded": [
+      5256,
+      5523
+    ],
+    "interval_allowing_one_pixel_displacement_uncertainty_hp_rounded": [
+      4505,
+      6444
+    ],
+    "limit": "This narrows the nominal video estimate only. Compression, rendering, uncertain fill boundaries, healing, equipment and other effects prevent a precise HP read. Neither naked HP nor absolute Vitality follows from this analysis."
+  }
+}

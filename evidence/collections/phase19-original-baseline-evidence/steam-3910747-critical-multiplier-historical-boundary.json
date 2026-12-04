@@ -1,0 +1,238 @@
+{
+  "issues": [
+    88,
+    975,
+    1013
+  ],
+  "steam_build": 3910747,
+  "scope": "Расчёты при уже успешном прямом критическом ударе.",
+  "early_paladin_report": {
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=1402839083",
+    "date": "2018-06-04",
+    "reported_percent": 200,
+    "scope": "Наблюдение игрока без контрольной пары попаданий. Величина базы классов финального Steam этим не установлена."
+  },
+  "vindice": {
+    "source": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=197s",
+    "displayed_total_multiplier": 2.3,
+    "known_late_client_flat_conditions": [
+      {
+        "cid": 350170,
+        "add": 0.1
+      },
+      {
+        "cid": 7410410,
+        "add": 0.1
+      }
+    ],
+    "accessory": {
+      "set": 200001,
+      "cid": 7500030,
+      "threshold_sum": 20,
+      "known_rings": [
+        4,
+        4
+      ],
+      "necklace_min_for_threshold": 12,
+      "necklace_stages_matching_gear_score_and_weapon_damage": [
+        2,
+        4,
+        7,
+        9,
+        10
+      ],
+      "enumeration_complete_in_each_listed_branch": [
+        {
+          "model": "whole_cards/vindice/highest/sum/292",
+          "count": 2,
+          "necklace_stages": [
+            9,
+            9
+          ]
+        },
+        {
+          "model": "whole_cards/vindice/highest/base_plus_highest/292",
+          "count": 2,
+          "necklace_stages": [
+            9,
+            9
+          ]
+        },
+        {
+          "model": "raw/vindice/sum/sum/292",
+          "count": 1,
+          "necklace_stages": [
+            10
+          ]
+        },
+        {
+          "model": "raw/vindice/sum/highest/292",
+          "count": 2,
+          "necklace_stages": [
+            4,
+            10
+          ]
+        },
+        {
+          "model": "raw/vindice/sum/base_plus_highest/292",
+          "count": 1,
+          "necklace_stages": [
+            10
+          ]
+        },
+        {
+          "model": "raw/vindice/highest/sum/146",
+          "count": 1,
+          "necklace_stages": [
+            4
+          ]
+        },
+        {
+          "model": "raw/vindice/highest/sum/292",
+          "count": 4,
+          "necklace_stages": [
+            9,
+            9,
+            2,
+            9
+          ]
+        },
+        {
+          "model": "raw/vindice/highest/highest/146",
+          "count": 1,
+          "necklace_stages": [
+            4
+          ]
+        },
+        {
+          "model": "raw/vindice/highest/highest/292",
+          "count": 1,
+          "necklace_stages": [
+            7
+          ]
+        },
+        {
+          "model": "raw/vindice/highest/base_plus_highest/146",
+          "count": 1,
+          "necklace_stages": [
+            4
+          ]
+        },
+        {
+          "model": "raw/vindice/highest/base_plus_highest/292",
+          "count": 4,
+          "necklace_stages": [
+            9,
+            9,
+            2,
+            9
+          ]
+        }
+      ],
+      "older_model_necklace_stages": [
+        3,
+        6
+      ],
+      "bounds_without_gear_score_model": [
+        0,
+        15
+      ]
+    },
+    "residual_after_two_flat_modifiers_if_applicable": 2.1,
+    "residual_if_accessory_threshold_reached": 2.0,
+    "limits": "Результат 2,10 включает базу и все прочие эффекты. Допущения моделей GS/оружия и перенос части чисел клиента 3910747 на август 2018 ограничивают вывод."
+  },
+  "six_hero_direct_damage_sensitivity": [
+    {
+      "class": "guardian",
+      "skill_cid": 141024,
+      "skill_name": "Charge",
+      "target": "Bobby",
+      "ordinary_damage": 172,
+      "critical_as_installed": 224,
+      "damage_after_armor_before_critical": "172.142611",
+      "conditional_critical_by_multiplier": {
+        "1.3": 224,
+        "2.0": 344,
+        "2.1": 361
+      }
+    },
+    {
+      "class": "berserker",
+      "skill_cid": 210220,
+      "skill_name": "Brutal Smite",
+      "target": "Bobby",
+      "ordinary_damage": 100,
+      "critical_as_installed": 100,
+      "damage_after_armor_before_critical": "99.999137",
+      "conditional_critical_by_multiplier": {
+        "1.3": 130,
+        "2.0": 200,
+        "2.1": 210
+      }
+    },
+    {
+      "class": "ranger",
+      "skill_cid": 402014,
+      "skill_name": "[Temp] Snipe",
+      "target": "Rrr",
+      "ordinary_damage": 531,
+      "critical_as_installed": 531,
+      "damage_after_armor_before_critical": "530.879683",
+      "conditional_critical_by_multiplier": {
+        "1.3": 690,
+        "2.0": 1062,
+        "2.1": 1115
+      }
+    },
+    {
+      "class": "paladin",
+      "skill_cid": 751010,
+      "skill_name": "Verdict",
+      "target": "Bobby",
+      "ordinary_damage": 108,
+      "critical_as_installed": 108,
+      "damage_after_armor_before_critical": "107.880000",
+      "conditional_critical_by_multiplier": {
+        "1.3": 140,
+        "2.0": 216,
+        "2.1": 227
+      }
+    },
+    {
+      "class": "mage",
+      "skill_cid": 541010,
+      "skill_name": "Magic Bolt",
+      "target": "Bobby",
+      "ordinary_damage": 63,
+      "critical_as_installed": 63,
+      "damage_after_armor_before_critical": "63.458000",
+      "conditional_critical_by_multiplier": {
+        "1.3": 82,
+        "2.0": 127,
+        "2.1": 133
+      }
+    },
+    {
+      "class": "assassin",
+      "skill_cid": 1310150,
+      "skill_name": "Shadow Slash",
+      "target": "Bobby",
+      "ordinary_damage": 35,
+      "critical_as_installed": 35,
+      "damage_after_armor_before_critical": "35.152846",
+      "conditional_critical_by_multiplier": {
+        "1.3": 46,
+        "2.0": 70,
+        "2.1": 74
+      }
+    }
+  ],
+  "input_sha256": {
+    "original-equipment-set-effects.json": "8ea8d13f9f2dd7f2b15882a3779b0d45cce6d46d21d1e083e9e4cfc1073ddac5",
+    "assassin-peri-vindice-offhand-joint-20261119.json": "4562f5e774e1c90ac4809be8a4b0e8c7e56f2cc5a17fda5a1a7230ab96a66acf",
+    "assassin-vindice-weapon-damage-gear-score-witnesses-20261119.json": "235b1672adf5a3c08d795e4cdf6c261761a840dc96931eab5342ecbfa9d33bd9",
+    "steam-3910747-critical-flame-timeline-and-six-hero-damage.json": "c00462893524961beecba5caaa5b2cb5188cdbf078993c9c190ff6f9271d44d5",
+    "steam-defensive-rating-reconstruction.json": "4864dc0927a1262e69790ce802e84de76167dc53d051616dbbd3a0f12c27a609"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "source_file": "guardian-level13-april-equipment-calibration.json",
+  "source_sha256": "2cd40abbcda614a7d4450c2fb580a9bac3f96d11326ae0e0620dbe3435ec0762",
+  "model_comparison": [
+    {
+      "time_seconds_approx": 8780.666,
+      "observed": 524,
+      "raw_3910747_item_armor_sum": 586.6034965515137,
+      "integer_item_armor_sum": 583,
+      "raw_sum_then_modifier": 527,
+      "integer_sum_then_modifier": 524,
+      "modifier_per_integer_item_then_sum": 521,
+      "raw_sum_compatible_flat_offset_half_open": [
+        -4.3812743292915,
+        -3.2701632181803006
+      ]
+    },
+    {
+      "time_seconds_approx": 8781.333,
+      "observed": 570,
+      "raw_3910747_item_armor_sum": 637.3184928894043,
+      "integer_item_armor_sum": 634,
+      "raw_sum_then_modifier": 573,
+      "integer_sum_then_modifier": 570,
+      "modifier_per_integer_item_then_sum": 566,
+      "raw_sum_compatible_flat_offset_half_open": [
+        -3.9851595560709256,
+        -2.87404844495984
+      ]
+    },
+    {
+      "time_seconds_approx": 8781.999,
+      "observed": 638,
+      "raw_3910747_item_armor_sum": 712.6665000915527,
+      "integer_item_armor_sum": 709,
+      "raw_sum_then_modifier": 641,
+      "integer_sum_then_modifier": 638,
+      "modifier_per_integer_item_then_sum": 633,
+      "raw_sum_compatible_flat_offset_half_open": [
+        -3.7776112026638202,
+        -2.6665000915527344
+      ]
+    },
+    {
+      "time_seconds_approx": 8782.666,
+      "observed": 675,
+      "raw_3910747_item_armor_sum": 753.2384986877441,
+      "integer_item_armor_sum": 750,
+      "raw_sum_then_modifier": 677,
+      "integer_sum_then_modifier": 675,
+      "modifier_per_integer_item_then_sum": 670,
+      "raw_sum_compatible_flat_offset_half_open": [
+        -3.2384986877441406,
+        -2.1273875766330548
+      ]
+    },
+    {
+      "time_seconds_approx": 8783.333,
+      "observed": 714,
+      "raw_3910747_item_armor_sum": 797.1915016174316,
+      "integer_item_armor_sum": 794,
+      "raw_sum_then_modifier": 717,
+      "integer_sum_then_modifier": 714,
+      "modifier_per_integer_item_then_sum": 709,
+      "raw_sum_compatible_flat_offset_half_open": [
+        -3.858168284098383,
+        -2.7470571729871835
+      ]
+    },
+    {
+      "time_seconds_approx": 8783.999,
+      "observed": 741,
+      "raw_3910747_item_armor_sum": 827.6205024719238,
+      "integer_item_armor_sum": 824,
+      "raw_sum_then_modifier": 744,
+      "integer_sum_then_modifier": 741,
+      "modifier_per_integer_item_then_sum": 736,
+      "raw_sum_compatible_flat_offset_half_open": [
+        -4.287169138590571,
+        -3.176058027479371
+      ]
+    },
+    {
+      "time_seconds_approx": 8836.666,
+      "observed": 790,
+      "raw_3910747_item_armor_sum": 881.7165184020996,
+      "integer_item_armor_sum": 878,
+      "raw_sum_then_modifier": 793,
+      "integer_sum_then_modifier": 790,
+      "modifier_per_integer_item_then_sum": 785,
+      "raw_sum_compatible_flat_offset_half_open": [
+        -3.9387406243218948,
+        -2.8276295132106952
+      ]
+    },
+    {
+      "time_seconds_approx": 8892.666,
+      "observed": 810,
+      "raw_3910747_item_armor_sum": 905.3835220336914,
+      "integer_item_armor_sum": 901,
+      "raw_sum_then_modifier": 814,
+      "integer_sum_then_modifier": 810,
+      "modifier_per_integer_item_then_sum": 806,
+      "raw_sum_compatible_flat_offset_half_open": [
+        -5.383522033691406,
+        -4.27241092258032
+      ]
+    }
+  ],
+  "raw_sum_offset_intersection": {
+    "maximum_lower_bound": -3.2384986877441406,
+    "minimum_upper_bound": -4.27241092258032,
+    "intersection_nonempty": false
+  },
+  "agreement_counts": {
+    "raw_sum_then_modifier": 0,
+    "integer_sum_then_modifier": 8,
+    "modifier_per_integer_item_then_sum": 0
+  },
+  "scope": "Same April 2019 Guardian and eight observed panels. Comparing raw item scalars from final 3910747 and matching historical tooltip integers. A flat hidden armor offset is insufficient to reconcile that particular raw-sum model at a fixed 0.9 multiplier. The exact historical raw item scalars and server operation order outside these cases are not independently verified."
+}

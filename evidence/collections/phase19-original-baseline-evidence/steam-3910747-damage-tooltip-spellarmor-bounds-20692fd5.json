@@ -1,0 +1,605 @@
+{
+  "steam_build": 3910747,
+  "installed_commit": "20692fd5c0cd6d8d75b92d864d66a6c49fa79294",
+  "exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+  "pcskill_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+  "native_excerpt": "steam-3910747-damage-tooltip-spellarmor-bounds-20692fd5.asm",
+  "native_excerpt_sha256": "7eb828f3be87b4d6cebc381c75338a007959b27745241902d5a35ee1fd071935",
+  "active_token": {
+    "name": "CT_damage",
+    "producer_rva": "0x2606780",
+    "token_rva": "0x4cf6cd8",
+    "formatter_rva": "0x2606be7",
+    "weapon_helper_rva": "0x25ed610",
+    "weapon_param_types": {
+      "physical": [
+        20,
+        21
+      ],
+      "magical": [
+        23,
+        24
+      ]
+    },
+    "renderer": "integer center by channel, float32 products and additions, final truncate, no target or launch count input"
+  },
+  "other_property": {
+    "name": "$Damage",
+    "dispatcher_rva": "0x292b643",
+    "damage_type_dispatch": "0x292b668",
+    "count_rva": "0x292b658",
+    "integer_rva": "0x292b6a7",
+    "physical_helper": "0x28e8ea0",
+    "magical_helper": "0x28e9060",
+    "physical_formula": "N_sw * ((main_hand_min + main_hand_max) / 2 / main_hand_attack_period) + N_sa * FP + dealingAmount (zero weapon component if period not positive)",
+    "magical_formula": "N_sps * AP + dealingAmount",
+    "postprocessing": "multiply by max(1, SkillInfoData.LaunchMomentList.Num), then trunc",
+    "localization_scan": {
+      "ENG": {
+        "files": 52,
+        "relevant_tables": {
+          "PCSkillInfo.ENG": {
+            "player_ct_damage_lines": 832,
+            "legacy_damage_lines": [],
+            "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+          }
+        }
+      },
+      "GER": {
+        "files": 53,
+        "relevant_tables": {
+          "PCSkillInfo.GER": {
+            "player_ct_damage_lines": 829,
+            "legacy_damage_lines": [],
+            "sha256": "d6c3544007595c5f7869ee1ac936705af452512591e689a6754891ea8a3b2e53"
+          }
+        }
+      },
+      "KOR": {
+        "files": 57,
+        "relevant_tables": {
+          "Item.KOR": {
+            "player_ct_damage_lines": 0,
+            "legacy_damage_lines": [
+              111
+            ],
+            "sha256": "b241c7cb583141a919022502c2527f530e3ea10c9599d252b1c640bf0d2bd902"
+          },
+          "PCSkillInfo.KOR": {
+            "player_ct_damage_lines": 827,
+            "legacy_damage_lines": [],
+            "sha256": "3cd89f61f8a304e411d20299704c305887fbe4bf055cef9f2c01e13c087a66ca"
+          }
+        }
+      }
+    }
+  },
+  "dual_positive_weapon_coefficient_rows": [
+    {
+      "cid": 722270,
+      "class": "paladin",
+      "code": "CB1_paladin_skill_new030",
+      "N_sw": "1.5",
+      "N_sws": "1.5",
+      "dealing": "0",
+      "healing": "1"
+    },
+    {
+      "cid": 910811,
+      "class": "none",
+      "code": "PC_test_CC_stun",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910812,
+      "class": "none",
+      "code": "PC_test_CC_stun_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910813,
+      "class": "none",
+      "code": "PC_test_CC_stun_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910821,
+      "class": "none",
+      "code": "PC_test_CC_restrain",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910822,
+      "class": "none",
+      "code": "PC_test_CC_restrain_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910823,
+      "class": "none",
+      "code": "PC_test_CC_restrain_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910831,
+      "class": "none",
+      "code": "PC_test_CC_faint",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910832,
+      "class": "none",
+      "code": "PC_test_CC_faint_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910833,
+      "class": "none",
+      "code": "PC_test_CC_faint_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910841,
+      "class": "none",
+      "code": "PC_test_CC_banish",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910842,
+      "class": "none",
+      "code": "PC_test_CC_banish_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910843,
+      "class": "none",
+      "code": "PC_test_CC_banish_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910851,
+      "class": "none",
+      "code": "PC_test_CC_blind",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910852,
+      "class": "none",
+      "code": "PC_test_CC_blind_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910853,
+      "class": "none",
+      "code": "PC_test_CC_blind_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910861,
+      "class": "none",
+      "code": "PC_test_CC_silence",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910862,
+      "class": "none",
+      "code": "PC_test_CC_silence_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910863,
+      "class": "none",
+      "code": "PC_test_CC_silence_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910911,
+      "class": "none",
+      "code": "PC_test_RC_hitUp",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910912,
+      "class": "none",
+      "code": "PC_test_RC_hitUp_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910913,
+      "class": "none",
+      "code": "PC_test_RC_hitUp_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910921,
+      "class": "none",
+      "code": "PC_test_RC_push",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910922,
+      "class": "none",
+      "code": "PC_test_RC_push_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910923,
+      "class": "none",
+      "code": "PC_test_RC_push_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910931,
+      "class": "none",
+      "code": "PC_test_RC_pull",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910932,
+      "class": "none",
+      "code": "PC_test_RC_pull_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910933,
+      "class": "none",
+      "code": "PC_test_RC_pull_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910941,
+      "class": "none",
+      "code": "PC_test_RC_down",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910942,
+      "class": "none",
+      "code": "PC_test_RC_down_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910943,
+      "class": "none",
+      "code": "PC_test_RC_down_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910951,
+      "class": "none",
+      "code": "PC_test_RC_pushDown",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910952,
+      "class": "none",
+      "code": "PC_test_RC_pushDown_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910953,
+      "class": "none",
+      "code": "PC_test_RC_pushDown_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910961,
+      "class": "none",
+      "code": "PC_test_RC_smash",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910962,
+      "class": "none",
+      "code": "PC_test_RC_smash_range",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 910963,
+      "class": "none",
+      "code": "PC_test_RC_smash_non_target",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "1",
+      "healing": "0"
+    },
+    {
+      "cid": 1014119,
+      "class": "none",
+      "code": "item_casting_Self_SuperBuff",
+      "N_sw": "10",
+      "N_sws": "10",
+      "dealing": "1000000",
+      "healing": "0"
+    },
+    {
+      "cid": 1014150,
+      "class": "guardian",
+      "code": "item_casting_test_killmobs",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "25000",
+      "healing": "0"
+    },
+    {
+      "cid": 1014151,
+      "class": "guardian",
+      "code": "item_casting_test_burnarea",
+      "N_sw": "2",
+      "N_sws": "2",
+      "dealing": "50000",
+      "healing": "0"
+    },
+    {
+      "cid": 1014152,
+      "class": "guardian",
+      "code": "item_casting_test_beam",
+      "N_sw": "3",
+      "N_sws": "3",
+      "dealing": "100000",
+      "healing": "0"
+    },
+    {
+      "cid": 1014153,
+      "class": "guardian",
+      "code": "item_casting_test_multishot",
+      "N_sw": "1",
+      "N_sws": "1",
+      "dealing": "12500",
+      "healing": "0"
+    }
+  ],
+  "archive_scan": {
+    "status": "No candidate recognized in sampled frames. OCR can miss text and sampling can miss short hovers. No positive witness is claimed.",
+    "fps": 1,
+    "recognizer": "Windows.Media.Ocr en-US",
+    "search_counts": {
+      "deals?": 0,
+      "verdict": 0,
+      "magic.{0,4}bolt": 0,
+      "divine.{0,4}explosion": 0,
+      "damage to the enemy": 0,
+      "cooldown time": 0
+    },
+    "clips": [
+      {
+        "name": "mage-l7-final-785",
+        "frames": 66,
+        "frames_with_text": 61,
+        "start_s": "780.283333",
+        "sha256": "e70881c4f3d47068d900b7d2df17b40da942d88edbc7d80c65cbff7a845d8ff4"
+      },
+      {
+        "name": "mage-l7-final-851",
+        "frames": 41,
+        "frames_with_text": 37,
+        "start_s": "846.150000",
+        "sha256": "cc0a23ba4b5b3640b0b63a6033ed43c35fe01779395be3930a5206da805ad901"
+      },
+      {
+        "name": "mage-l7-final-929",
+        "frames": 66,
+        "frames_with_text": 59,
+        "start_s": "927.216667",
+        "sha256": "0c7f371c66445374664961d4d22ead96e90b5f6027aa108d8c9ba66502783b12"
+      },
+      {
+        "name": "paladin-effect130-4500",
+        "frames": 46,
+        "frames_with_text": 38,
+        "start_s": "4499.216667",
+        "sha256": "aebac90a83a16011c9708467de2df11a037284b47abed31e168490fc310d6ecb"
+      },
+      {
+        "name": "paladin-mp-ch4-1650",
+        "frames": 51,
+        "frames_with_text": 38,
+        "start_s": "1646.683333",
+        "sha256": "4a88b17aa8acb5810ddf3d9982bf249f875f69da42f61b0ef5367d57f8187a19"
+      },
+      {
+        "name": "paladin-mp-ch5-600",
+        "frames": 46,
+        "frames_with_text": 40,
+        "start_s": "597.883333",
+        "sha256": "595bcc40959d09bbd88eb49ef3ab41c753bd375a67e60ce4a658951fbe0aca3b"
+      },
+      {
+        "name": "paladin-mp-ch5-700",
+        "frames": 46,
+        "frames_with_text": 28,
+        "start_s": "699.216667",
+        "sha256": "de86e78a00b89f4dacbd795128983647624b6e72c72ed5db74821aee4b7d7aef"
+      },
+      {
+        "name": "paladin-mp-ch5-780",
+        "frames": 46,
+        "frames_with_text": 42,
+        "start_s": "775.216667",
+        "sha256": "d3d4867444b013536dcc1128e9f3a25dec34ee603c2bee8f9d1e67da4f482fde"
+      },
+      {
+        "name": "paladin-mp-clip-1068",
+        "frames": 61,
+        "frames_with_text": 61,
+        "start_s": "1064.016667",
+        "sha256": "6119638a6b86428eb30fb4c8ca85036e8ddd75184e31dac64177de209b3d15c6"
+      },
+      {
+        "name": "paladin-mp-next-1292",
+        "frames": 35,
+        "frames_with_text": 35,
+        "start_s": "1292.016667",
+        "sha256": "6b1f91c4bf253b7954006df84562e5f30b3cc241dff643d6d9e4d5a46dd4e79f"
+      }
+    ]
+  },
+  "pvp_control": {
+    "status": "Numerical predictions, no client/server execution. The display percentage is a hypothesized actual reduction for that attacker. Other multipliers fixed and neutral, announced range bounds used to bracket the initial weapon value, standard nearest or truncation considered.",
+    "q_for_spell_armor_tooltip_8_34_percent_with_display_rounding": [
+      "0.91655",
+      "0.91665"
+    ],
+    "tolerance_float32": "0.0001 HP for low-scale control only",
+    "base_range": "CT damage ≤ B(Wmid) < CT damage + 1. For one positive weapon coefficient a, add a*(Wmin-Wmid) / a*(Wmax-Wmid) at the respective endpoints. For two independent entries add both endpoint differences.",
+    "cases": [
+      {
+        "name": "Magic Bolt",
+        "cid": 541010,
+        "PCLevel_example": 50,
+        "Ability_Power_example": 195,
+        "weapon_power": [
+          35,
+          53
+        ],
+        "displayed_weapon_center": 44,
+        "N_sws": "0.1908",
+        "source_raw_before_truncation": "72.9407",
+        "hypothetical_tooltip": 72,
+        "raw_interval_including_float32_margin": [
+          "70.2827",
+          "74.7173"
+        ],
+        "impact_integers_if_no_spellarmor": [
+          70,
+          75
+        ],
+        "impact_integers_if_target_tooltip_fraction_applies": [
+          64,
+          68
+        ]
+      },
+      {
+        "name": "Divine Explosion",
+        "cid": 760060,
+        "PCLevel_example": 50,
+        "Ability_Power_example": 195,
+        "weapon_power": [
+          21,
+          26
+        ],
+        "displayed_weapon_center": 23,
+        "N_sws": "0.60",
+        "source_raw_before_truncation": "83.80",
+        "hypothetical_tooltip": 83,
+        "raw_interval_including_float32_margin": [
+          "81.7999",
+          "85.8001"
+        ],
+        "impact_integers_if_no_spellarmor": [
+          81,
+          86
+        ],
+        "impact_integers_if_target_tooltip_fraction_applies": [
+          74,
+          79
+        ]
+      }
+    ]
+  }
+}

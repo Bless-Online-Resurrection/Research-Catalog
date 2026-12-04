@@ -1,0 +1,653 @@
+{
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "local_queue_cid": 2,
+  "initial_world_transfer_admission_before_countdown": 90,
+  "after_transfer_preparation_seconds": {
+    "first_round": 5,
+    "later_round": 5
+  },
+  "original_steam_queue_cid": 1,
+  "original_steam_waiting_seconds": 90,
+  "conditions": [
+    "Static calculation after successful admission, with no actions, no death gate and continued clock eligibility.",
+    "Five complete ticks are a scenario. Mana clocks restart or persist at transfer completion before the published countdown. Presence and task scheduling can change the tick count at phase transition.",
+    "Cost eligibility is separate from skill control, stance, targets, cooldowns and conditions for resources.",
+    "First-round HP starts at current HP. Archived numbers are conditional projections, not current live values."
+  ],
+  "hp": [
+    {
+      "hero": "Hierionguard",
+      "stance": 140004,
+      "first_round_from_archive": [
+        12577,
+        18486
+      ],
+      "later_round": [
+        18486,
+        18486
+      ],
+      "candidate_five_peace_ticks_from_archive": [
+        13497,
+        18486
+      ]
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200020,
+      "first_round_from_archive": [
+        12674,
+        12674
+      ],
+      "later_round": [
+        12674,
+        12674
+      ],
+      "candidate_five_peace_ticks_from_archive": [
+        12674,
+        12674
+      ]
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700010,
+      "first_round_from_archive": [
+        16125,
+        16125
+      ],
+      "later_round": [
+        16125,
+        16125
+      ],
+      "candidate_five_peace_ticks_from_archive": [
+        16125,
+        16125
+      ]
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400010,
+      "first_round_from_archive": [
+        10787,
+        10787
+      ],
+      "later_round": [
+        10787,
+        10787
+      ],
+      "candidate_five_peace_ticks_from_archive": [
+        10787,
+        10787
+      ]
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 502,
+      "first_round_from_archive": [
+        7827,
+        11063
+      ],
+      "later_round": [
+        11063,
+        11063
+      ],
+      "candidate_five_peace_ticks_from_archive": [
+        8377,
+        11063
+      ]
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300020,
+      "first_round_from_archive": [
+        11725,
+        11725
+      ],
+      "later_round": [
+        11725,
+        11725
+      ],
+      "candidate_five_peace_ticks_from_archive": [
+        11725,
+        11725
+      ]
+    }
+  ],
+  "mana": {
+    "MagePedik": [
+      {
+        "model": "named release",
+        "max_mp": 5000,
+        "mp_per_tick": 34,
+        "from_zero_after_five_ticks": 170,
+        "ticks_to_fill_from_zero": 148,
+        "cost_gates": [
+          {
+            "cid": 541360,
+            "name": "Ice Flame",
+            "stance": 504,
+            "cost": 250,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 80
+          },
+          {
+            "cid": 541370,
+            "name": "Static Charge",
+            "stance": 504,
+            "cost": 325,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 155
+          },
+          {
+            "cid": 541390,
+            "name": "Chilling Wind",
+            "stance": 504,
+            "cost": 150,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541011,
+            "name": "Magic Bolt",
+            "stance": 502,
+            "cost": 0,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541180,
+            "name": "Biting Cold",
+            "stance": 502,
+            "cost": 190,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 20
+          },
+          {
+            "cid": 541210,
+            "name": "Frozen Ground",
+            "stance": 502,
+            "cost": 200,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 30
+          },
+          {
+            "cid": 550010,
+            "name": "Elemental Release",
+            "stance": null,
+            "cost": 150,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 550070,
+            "name": "Elemental Armor",
+            "stance": null,
+            "cost": 600,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 430
+          },
+          {
+            "cid": 550080,
+            "name": "Blink",
+            "stance": null,
+            "cost": 400,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 230
+          },
+          {
+            "cid": 550060,
+            "name": "Disenchant",
+            "stance": null,
+            "cost": 200,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 30
+          }
+        ]
+      },
+      {
+        "model": "Steam robe status candidate",
+        "max_mp": 9156,
+        "mp_per_tick": 182,
+        "from_zero_after_five_ticks": 910,
+        "ticks_to_fill_from_zero": 51,
+        "cost_gates": [
+          {
+            "cid": 541360,
+            "name": "Ice Flame",
+            "stance": 504,
+            "cost": 416,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541370,
+            "name": "Static Charge",
+            "stance": 504,
+            "cost": 533,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541390,
+            "name": "Chilling Wind",
+            "stance": 504,
+            "cost": 233,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541011,
+            "name": "Magic Bolt",
+            "stance": 502,
+            "cost": 0,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541180,
+            "name": "Biting Cold",
+            "stance": 502,
+            "cost": 315,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541210,
+            "name": "Frozen Ground",
+            "stance": 502,
+            "cost": 325,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 550010,
+            "name": "Elemental Release",
+            "stance": null,
+            "cost": 233,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 550070,
+            "name": "Elemental Armor",
+            "stance": null,
+            "cost": 1016,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 106
+          },
+          {
+            "cid": 550080,
+            "name": "Blink",
+            "stance": null,
+            "cost": 691,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 550060,
+            "name": "Disenchant",
+            "stance": null,
+            "cost": 325,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          }
+        ]
+      },
+      {
+        "model": "two robe statuses candidate",
+        "max_mp": 9156,
+        "mp_per_tick": 184,
+        "from_zero_after_five_ticks": 920,
+        "ticks_to_fill_from_zero": 50,
+        "cost_gates": [
+          {
+            "cid": 541360,
+            "name": "Ice Flame",
+            "stance": 504,
+            "cost": 416,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541370,
+            "name": "Static Charge",
+            "stance": 504,
+            "cost": 533,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541390,
+            "name": "Chilling Wind",
+            "stance": 504,
+            "cost": 233,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541011,
+            "name": "Magic Bolt",
+            "stance": 502,
+            "cost": 0,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541180,
+            "name": "Biting Cold",
+            "stance": 502,
+            "cost": 315,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 541210,
+            "name": "Frozen Ground",
+            "stance": 502,
+            "cost": 325,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 550010,
+            "name": "Elemental Release",
+            "stance": null,
+            "cost": 233,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 550070,
+            "name": "Elemental Armor",
+            "stance": null,
+            "cost": 1016,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 96
+          },
+          {
+            "cid": 550080,
+            "name": "Blink",
+            "stance": null,
+            "cost": 691,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 550060,
+            "name": "Disenchant",
+            "stance": null,
+            "cost": 325,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          }
+        ]
+      }
+    ],
+    "Paladin": [
+      {
+        "model": "named release",
+        "max_mp": 5000,
+        "mp_per_tick": 5,
+        "from_zero_after_five_ticks": 25,
+        "ticks_to_fill_from_zero": 1000,
+        "cost_gates": [
+          {
+            "cid": 751150,
+            "name": "Strike",
+            "stance": 700010,
+            "cost": 0,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751200,
+            "name": "Retribution",
+            "stance": 700010,
+            "cost": 50,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 25
+          },
+          {
+            "cid": 751250,
+            "name": "Brand",
+            "stance": 700010,
+            "cost": 154,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 129
+          },
+          {
+            "cid": 751010,
+            "name": "Verdict",
+            "stance": 700020,
+            "cost": 260,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 235
+          },
+          {
+            "cid": 751060,
+            "name": "Punishment Chain",
+            "stance": 700020,
+            "cost": 300,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 275
+          },
+          {
+            "cid": 751110,
+            "name": "Brand",
+            "stance": 700020,
+            "cost": 154,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 129
+          },
+          {
+            "cid": 760080,
+            "name": "Wrath of God",
+            "stance": null,
+            "cost": 1110,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 1085
+          },
+          {
+            "cid": 760010,
+            "name": "Endure",
+            "stance": null,
+            "cost": 1000,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 975
+          },
+          {
+            "cid": 760070,
+            "name": "Sacred Ground",
+            "stance": null,
+            "cost": 600,
+            "passes_cost_from_zero_after_five_ticks": false,
+            "min_mp_at_countdown_start": 575
+          }
+        ]
+      },
+      {
+        "model": "saved-slot Wisdom transfer candidate",
+        "max_mp": 1876,
+        "mp_per_tick": 163,
+        "from_zero_after_five_ticks": 815,
+        "ticks_to_fill_from_zero": 12,
+        "cost_gates": [
+          {
+            "cid": 751150,
+            "name": "Strike",
+            "stance": 700010,
+            "cost": 0,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751200,
+            "name": "Retribution",
+            "stance": 700010,
+            "cost": 19,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751250,
+            "name": "Brand",
+            "stance": 700010,
+            "cost": 61,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751010,
+            "name": "Verdict",
+            "stance": 700020,
+            "cost": 104,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751060,
+            "name": "Punishment Chain",
+            "stance": 700020,
+            "cost": 113,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751110,
+            "name": "Brand",
+            "stance": 700020,
+            "cost": 61,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 760080,
+            "name": "Wrath of God",
+            "stance": null,
+            "cost": 486,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 760010,
+            "name": "Endure",
+            "stance": null,
+            "cost": 376,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 760070,
+            "name": "Sacred Ground",
+            "stance": null,
+            "cost": 288,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          }
+        ]
+      },
+      {
+        "model": "without Wisdom transfer candidate",
+        "max_mp": 434,
+        "mp_per_tick": 163,
+        "from_zero_after_five_ticks": 434,
+        "ticks_to_fill_from_zero": 3,
+        "cost_gates": [
+          {
+            "cid": 751150,
+            "name": "Strike",
+            "stance": 700010,
+            "cost": 0,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751200,
+            "name": "Retribution",
+            "stance": 700010,
+            "cost": 5,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751250,
+            "name": "Brand",
+            "stance": 700010,
+            "cost": 18,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751010,
+            "name": "Verdict",
+            "stance": 700020,
+            "cost": 32,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751060,
+            "name": "Punishment Chain",
+            "stance": 700020,
+            "cost": 27,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 751110,
+            "name": "Brand",
+            "stance": 700020,
+            "cost": 18,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 760080,
+            "name": "Wrath of God",
+            "stance": null,
+            "cost": 197,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 760010,
+            "name": "Endure",
+            "stance": null,
+            "cost": 87,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          },
+          {
+            "cid": 760070,
+            "name": "Sacred Ground",
+            "stance": null,
+            "cost": 144,
+            "passes_cost_from_zero_after_five_ticks": true,
+            "min_mp_at_countdown_start": 0
+          }
+        ]
+      }
+    ]
+  },
+  "source_commit_file_sha256": {
+    "arena_match.py": "99fe030f04ec54407b835b4395e6c3573ace642cb763d5b7901f4f75a0df2dc3",
+    "arena_protocol.py": "b35ce81787b79fee52d3163bc6c9f8d0f89ec96219fdb6fcef58159e78b42b29",
+    "arena_messages.py": "ff1ae406559613e40f0ee51c00c70e4aafdae73ea627ebd167fa1461d7c7d3cf",
+    "arena_world.py": "32298d45cf1d5edaa095419bb7acc705fac8c7f053ae2b030d58cb342d0f98b5",
+    "auth_session.py": "043905080e07ef40ce7facfd99dfab27d321e85a6715f6c9b683771acece83d8",
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "mana_store.py": "d24f80726be93e0d3029c967ccae80df7925ddc31b4538b9c1cd68a93fa5e5c2"
+  },
+  "source_artifacts": {
+    "installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+    "installed-1c0961b6-top-gear-mana-costs.json": "f66973932cd57b6f2191fd0c1ea3550a4849d72f3dbbc045c3039e35339f258f"
+  },
+  "links": {
+    "source_steam_world": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/WorldInfo.xml:2955",
+    "first_round": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/01a14466af87349da9d157a6a654eddca5f2487e/server/arena_protocol.py#L435-L456",
+    "later_rounds": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/01a14466af87349da9d157a6a654eddca5f2487e/server/arena_protocol.py#L474-L488",
+    "messages": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/01a14466af87349da9d157a6a654eddca5f2487e/server/arena_messages.py#L76-L90",
+    "restore_hp": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/01a14466af87349da9d157a6a654eddca5f2487e/server/arena_world.py#L535-L565",
+    "restart_mana_clock": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/01a14466af87349da9d157a6a654eddca5f2487e/server/auth_session.py#L628-L634",
+    "mana_rate": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/01a14466af87349da9d157a6a654eddca5f2487e/server/auth_session.py#L105-L116"
+  }
+}

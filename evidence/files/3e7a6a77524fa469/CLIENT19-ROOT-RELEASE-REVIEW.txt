@@ -1,0 +1,31 @@
+01.12.2026 — статическая проверка точного исправленного выпуска Client19.
+База18/signedmanifest a6a7aa1b8cca74efc372abc97e5faa6271928642531a5b2305e9b3a6170cf39a.
+Manifest19 c25e6c101cc039ea57af95d07c96477c56966eeba32001af4627773bf106e1d4;
+info dd9e0415a7d134b1d3ab708dd0572bb4cc230cc99fadca5298c001bd0016e070.
+
+Три исходных payload независимо прочитаны реверс-инженером: BLGame7e2f585f
+(только7773/7779, fail-open presenceguard двух известныхRangerstunappearances,
+не tuple/fullFXfix), PackageFileCache14b45524 (9новых имён/путей, все старые
+21608records preserved), Cache.idx47502d9f (удалены ровно3rawстарыхbindingrecords,
+остальные157120/BOM/CRLF byte-identical). Cache.dat regions/bytes не изменяются.
+Native filename/handle miss→обычныйReadFile замкнут. Индекс регистрации,
+Cache.idx, PCSkillInfo.RUS и BLGame.u сами вIDX не кэшированы. Это исправляет
+найденную source/data угрозу чтения старыхSkillSetting/Blinkcachedbytes.
+
+Прочитан полный install18→19diff и preparediff. Перенос hashpin/version/source
+ограничен18→19 и ровно3existingfiles;9новыхclones и14RUStекстов18 сохранены.
+Исправленный installer SHA6b6347a71f77bf7b6a3592818c85c7a012d60cdcbbefbec7716d5656275737a9:
+checked_previous получает индивидуальныйSHA, stage.expected содержит3paths.
+Неверная промежуточнаяset-подстановка270f была отклонена до запуска, stageне
+выполнялся. Mutable refresh проверяет каждыйapprovedpayloadSHA и пропускает
+только frozenpaths во всехдвухчастях обхода; новыйPKG/IDX не затираетсястарым.
+Остальныеcache/config/admin mutablefiles обновляются прежнимспособом. Старые
+no_clients/path/reparse/atomic/rollback/current/remote digest/review/order
+ограничения сохранены; source18 и остальнаяподписанная74153запись сохраняются.
+
+Новых блокирующих замечаний в прочитанном исправленном release нет. Это static
+releasePASS для действующего поручения установить проверенные правки, не
+игровая/движковая проверка исчезновенияBlinkrollback/Retreatvisual/orphanFX.
+Полная tuple/SIDreuse/old-disappear защита не заявляется. КешиндексныйP1
+состава18 не скрывается: отдельная19квитанция должнаподтвердитьегоустановку.
+Игра, тесты, AST, импорт игровогоruntime, compile и сервер не запускались.

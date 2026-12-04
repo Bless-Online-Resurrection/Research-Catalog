@@ -1,0 +1,202 @@
+{
+  "scope": "Original Steam 3910747 table joins. August 2018 inventory snapshots do not disclose the two dagger names, belt enhancement, belt evolution, or active effects.",
+  "historical_controls": {
+    "Vindice_August_2018": {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-ability-gear-20261119-boots-32-5.png",
+      "sha256": "891058ae9834d2878a4cba9c4a3ddf6c7b1efad07b14ae05f0d40ccb98328045"
+    },
+    "BehindYouToo_November_2018": {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-behindyou-novdec2018-gear-controls-20261119-patala-offhand.png",
+      "sha256": "9630595982cf8c33bda79835b10f1c1dc9cf1ea7e0368cedadb4d3f13ba6bead"
+    },
+    "six_cards": {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-vindice-six-armor-pieces-identifiability-20261119.json",
+      "sha256": "5875764a5841dd1af7f852a2d4ac307c876050aed5420f345c0c592093ec9d22"
+    }
+  },
+  "table_sources": [
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+      "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+    },
+    {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG",
+      "sha256": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b"
+    },
+    {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase17-original-equipment-sets/original-equipment-set-effects.json",
+      "sha256": "8ea8d13f9f2dd7f2b15882a3779b0d45cce6d46d21d1e083e9e4cfc1073ddac5"
+    }
+  ],
+  "belt": {
+    "slot_display": "Purple; reported Swift Armor of Dimension (7/7). All three identically named sets share icon 70300 at the belt slot.",
+    "variants_by_set": [
+      {
+        "set_id": 100075,
+        "belt_id": 21540045,
+        "grade": "epic",
+        "base_gear_score": 389,
+        "other_six_base_gear_scores": [
+          526,
+          436,
+          716,
+          707,
+          479,
+          408
+        ]
+      },
+      {
+        "set_id": 100085,
+        "belt_id": 21550045,
+        "grade": "legendary",
+        "base_gear_score": 436,
+        "other_six_base_gear_scores": [
+          589,
+          488,
+          802,
+          791,
+          537,
+          457
+        ]
+      },
+      {
+        "set_id": 400095,
+        "belt_id": 21540145,
+        "grade": "epic",
+        "base_gear_score": 428,
+        "other_six_base_gear_scores": [
+          579,
+          480,
+          788,
+          777,
+          527,
+          449
+        ]
+      }
+    ],
+    "six_observed_base_gear_scores": [
+      579,
+      480,
+      788,
+      777,
+      527,
+      449
+    ],
+    "conditional_join": "Positive same-item control for all six visible pieces only for set 400095. The in-game 7/7 count joins the seventh slot to its belt 21540145. The redrawn label and icon are shared.",
+    "rune_source": {
+      "ItemInfo_socket_pool_code": "rune",
+      "socket_pool_id": 300,
+      "socket_codes": 15,
+      "matching_runes": 49,
+      "gear_score_options": [
+        1,
+        198,
+        273,
+        519
+      ],
+      "nonzero_primary_counts": {
+        "Strength": 0,
+        "Agility": 0,
+        "Intelligence": 0,
+        "Wisdom": 0,
+        "Vitality": 20,
+        "Frenzy": 0
+      }
+    },
+    "remaining": "Exact belt enhancement/evolution and defensive rune Vitality remain unresolved."
+  },
+  "daggers": {
+    "behind_you_join": "Forgotten Dagger of the Storm +11 and base GS1621 match 11134005. The same curved red artwork appears in both Vindice slots. Artwork provides a candidate icon reference, not a Vindice item ID.",
+    "icon6504_aliases": [
+      [
+        11134003,
+        "Furtive Carver of the Storm",
+        "epic",
+        45,
+        1473
+      ],
+      [
+        11134005,
+        "Forgotten Dagger of the Storm",
+        "epic",
+        45,
+        1621
+      ],
+      [
+        11135003,
+        "Furtive Carver of the Storm",
+        "legendary",
+        45,
+        1636
+      ],
+      [
+        11135004,
+        "Kirito",
+        "legendary",
+        45,
+        1866
+      ],
+      [
+        11135005,
+        "Shadow Hustle",
+        "legendary",
+        45,
+        2135
+      ],
+      [
+        920501,
+        "[Temporary] Dungeon Test Dagger",
+        "epic",
+        1,
+        220
+      ]
+    ],
+    "primary_option_pool": {
+      "id": 10501,
+      "label": "assassin_001",
+      "applies_to": [
+        11134003,
+        11134005
+      ],
+      "all_twelve_options": "Eight cooldown reductions and four on-use Malevolence effects in English descriptions.",
+      "matching_empty_param_status_ids": [
+        999380,
+        999381,
+        999382,
+        999383,
+        999384,
+        999385,
+        999386,
+        999387,
+        999388,
+        999389,
+        999390,
+        999391
+      ],
+      "upgrade_empty_param_status_ids": [
+        999814,
+        999815,
+        999816,
+        999817,
+        999818,
+        999819,
+        999820,
+        999821,
+        999862,
+        999863,
+        999864,
+        999865,
+        999866,
+        999867,
+        999868,
+        999869
+      ],
+      "limits": "These rows and the visible tooltip do not establish whether unobserved server-side or historical conditions add effects."
+    }
+  },
+  "result": "The belt ItemInfo row is conditionally pinned by set membership. No static Agility/Frenzy effects occur in the checked rune/option rows. Both dagger identities and enhancement are unconfirmed. Base Agility and Frenzy remain unestablished."
+}

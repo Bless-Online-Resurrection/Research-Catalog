@@ -1,0 +1,1064 @@
+{
+  "source_build": 3910747,
+  "source_sha256": "fd5d6189817d8ca8bf5891648e5b3eebcd4a01e97c5b10b1e3faae0e0af712d1",
+  "glossary_sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f",
+  "scope": "Class-tagged PCSkillInfo skillInfo rows. Positive coefficients alone can describe healing. Paladin grants include exact slots and one-step skillchangeInfo variants. Slot order is from the source, not a claim all abilities work on the release.",
+  "counts_by_class": {
+    "guardian": {
+      "pc_skill_rows": 251,
+      "magical_flag": 11
+    },
+    "berserker": {
+      "pc_skill_rows": 302,
+      "magical_flag": 4
+    },
+    "ranger": {
+      "pc_skill_rows": 300,
+      "magical_flag": 5
+    },
+    "mage": {
+      "pc_skill_rows": 291,
+      "magical_flag": 291,
+      "positive_shared_coefficient_or_base": 213,
+      "positive_damage_field_hostile_or_all": 209
+    },
+    "paladin": {
+      "pc_skill_rows": 183,
+      "magical_flag": 154,
+      "positive_shared_coefficient_or_base": 50,
+      "positive_damage_field_hostile_or_all": 28
+    },
+    "assassin": {
+      "pc_skill_rows": 224,
+      "magical_flag": 10
+    }
+  },
+  "paladin_positive_rows": [
+    {
+      "cid": 722017,
+      "name": "[Provisional] retribution",
+      "skill_code": "CB1_paladin_skill_new002_2",
+      "relation": "all",
+      "category": "passiveInvoke",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 4.1,
+        "N_sa": 0.0,
+        "N_sps": 1.38,
+        "N_lv": 0.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722018,
+      "name": "[Provisional] retribution",
+      "skill_code": "CB1_paladin_skill_new002_1",
+      "relation": "all",
+      "category": "passiveInvoke",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 1.5,
+        "N_sa": 0.0,
+        "N_sps": 0.45,
+        "N_lv": 0.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722040,
+      "name": "Beacon of Healing",
+      "skill_code": "CB1_paladin_skill_new005",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 5.7,
+        "N_sa": 0.0,
+        "N_sps": 2.0,
+        "N_lv": 0.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722050,
+      "name": "Healing Light",
+      "skill_code": "CB1_paladin_skill_new006",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 9.9,
+        "N_sa": 0.0,
+        "N_sps": 3.5,
+        "N_lv": 0.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722060,
+      "name": "Divine Explosion",
+      "skill_code": "CB1_paladin_skill_new008",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 1.2,
+        "N_sa": 0.0,
+        "N_sps": 0.4,
+        "N_lv": 1.2
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722080,
+      "name": "Penalize",
+      "skill_code": "CB1_paladin_skill_new011",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.6,
+        "N_sa": 0.0,
+        "N_sps": 0.25,
+        "N_lv": 0.2277
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722089,
+      "name": "Judgment",
+      "skill_code": "CB1_paladin_skill_new010",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 1.4,
+        "N_sa": 0.0,
+        "N_sps": 0.75,
+        "N_lv": 0.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722090,
+      "name": "Verdict",
+      "skill_code": "CB1_paladin_skill_new012",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 1.1,
+        "N_sws": 0.0,
+        "N_sa": 0.67,
+        "N_sps": 0.0,
+        "N_lv": 1.5
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722130,
+      "name": "Hammer of Judgment",
+      "skill_code": "CB1_paladin_skill_new016",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.572,
+        "N_sa": 0.0,
+        "N_sps": 0.572,
+        "N_lv": 0.3289
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722200,
+      "name": "Sacred Verdict",
+      "skill_code": "CB1_paladin_skill_new023",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.88,
+        "N_sa": 0.0,
+        "N_sps": 0.536,
+        "N_lv": 1.2
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722210,
+      "name": "Sacrificial Plea",
+      "skill_code": "CB1_paladin_skill_new024",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 7.0,
+        "N_sa": 0.0,
+        "N_sps": 2.5,
+        "N_lv": 7.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722240,
+      "name": "Healing Brilliance",
+      "skill_code": "CB1_paladin_skill_new027",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 15.0,
+        "N_sa": 0.0,
+        "N_sps": 5.0,
+        "N_lv": 0.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722270,
+      "name": "Magic Absorption",
+      "skill_code": "CB1_paladin_skill_new030",
+      "relation": "all",
+      "category": "QTE_Active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 1.5,
+        "N_sws": 1.5,
+        "N_sa": 0.8,
+        "N_sps": 0.8,
+        "N_lv": 5.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722280,
+      "name": "Flash of Penitence",
+      "skill_code": "CB1_paladin_skill_new031",
+      "relation": "hostile",
+      "category": "QTE_Active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 1.8,
+        "N_sa": 0.0,
+        "N_sps": 1.0,
+        "N_lv": 0.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722340,
+      "name": "Punitive Strike",
+      "skill_code": "CB1_paladin_skill_new037",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.75,
+        "N_sa": 0.0,
+        "N_sps": 0.32,
+        "N_lv": 0.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 722351,
+      "name": "[Temporary] Punishment Chain",
+      "skill_code": "CB1_paladin_skill_new038_1",
+      "relation": "hostile",
+      "category": "passiveInvoke",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.6,
+        "N_sa": 0.0,
+        "N_sps": 0.31,
+        "N_lv": 1.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751010,
+      "name": "Verdict",
+      "skill_code": "paladin_stance_01_startskill01_realdata",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.73,
+        "N_sws": 0.0,
+        "N_sa": 0.44,
+        "N_sps": 0.0,
+        "N_lv": 0.99
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 4,
+      "source_slot": "paladin_stance_01_startskill01",
+      "among_first_two_tactics": 700020
+    },
+    {
+      "cid": 751020,
+      "name": "Judgment",
+      "skill_code": "paladin_stance_01_startskill01_qte01_realdata",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.9,
+        "N_sa": 0.0,
+        "N_sps": 0.49,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 4,
+      "source_slot": "paladin_stance_01_startskill01_qte01",
+      "among_first_two_tactics": 700020
+    },
+    {
+      "cid": 751040,
+      "name": "Sacred Verdict",
+      "skill_code": "paladin_stance_01_startskill01_finish01_realdata",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.57,
+        "N_sa": 0.0,
+        "N_sps": 0.36,
+        "N_lv": 0.77
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 4,
+      "source_slot": "paladin_stance_01_startskill01_finish01",
+      "among_first_two_tactics": 700020
+    },
+    {
+      "cid": 751070,
+      "name": "Judgment",
+      "skill_code": "paladin_stance_01_startskill02_qte01_realdata",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.9,
+        "N_sa": 0.0,
+        "N_sps": 0.49,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 12,
+      "source_slot": "paladin_stance_01_startskill02_qte01",
+      "among_first_two_tactics": 700020
+    },
+    {
+      "cid": 751170,
+      "name": "Verdict",
+      "skill_code": "paladin_stance_02_startskill01_qte02_realdata",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.73,
+        "N_sws": 0.0,
+        "N_sa": 0.44,
+        "N_sps": 0.0,
+        "N_lv": 0.99
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 6,
+      "source_slot": "paladin_stance_02_startskill01_qte02",
+      "among_first_two_tactics": 700010
+    },
+    {
+      "cid": 751200,
+      "name": "Retribution",
+      "skill_code": "paladin_stance_02_startskill02_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 2.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 9.31,
+        "N_sa": 0.0,
+        "N_sps": 2.97,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 1,
+      "source_slot": "paladin_stance_02_startskill02",
+      "among_first_two_tactics": 700010
+    },
+    {
+      "cid": 751210,
+      "name": "Verdict",
+      "skill_code": "paladin_stance_02_startskill02_qte01_realdata",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.73,
+        "N_sws": 0.0,
+        "N_sa": 0.44,
+        "N_sps": 0.0,
+        "N_lv": 0.99
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 1,
+      "source_slot": "paladin_stance_02_startskill02_qte01",
+      "among_first_two_tactics": 700010
+    },
+    {
+      "cid": 751230,
+      "name": "Sacred Verdict",
+      "skill_code": "paladin_stance_02_startskill02_finish01_realdata",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.57,
+        "N_sa": 0.0,
+        "N_sps": 0.36,
+        "N_lv": 0.77
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 11,
+      "source_slot": "paladin_stance_02_startskill02_finish01",
+      "among_first_two_tactics": 700010
+    },
+    {
+      "cid": 751240,
+      "name": "Penalize",
+      "skill_code": "paladin_stance_02_startskill02_finish02_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.39,
+        "N_sa": 0.0,
+        "N_sps": 0.17,
+        "N_lv": 0.14
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 15,
+      "source_slot": "paladin_stance_02_startskill02_finish02",
+      "among_first_two_tactics": 700010
+    },
+    {
+      "cid": 751290,
+      "name": "Beacon of Healing",
+      "skill_code": "paladin_stance_03_startskill01_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 14.128,
+        "N_sa": 0.0,
+        "N_sps": 4.96,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 26,
+      "source_slot": "paladin_stance_03_startskill01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751300,
+      "name": "Healing Brilliance",
+      "skill_code": "paladin_stance_03_startskill01_qte01_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 23.24,
+        "N_sa": 0.0,
+        "N_sps": 7.75,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 26,
+      "source_slot": "paladin_stance_03_startskill01_qte01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751330,
+      "name": "Sacrificial Plea",
+      "skill_code": "paladin_stance_03_startskill01_finish02_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 7.378,
+        "N_sa": 0.0,
+        "N_sps": 2.6316,
+        "N_lv": 7.378
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 29,
+      "source_slot": "paladin_stance_03_startskill01_finish02",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751350,
+      "name": "Healing Light",
+      "skill_code": "paladin_stance_03_startskill02_qte01_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 15.34,
+        "N_sa": 0.0,
+        "N_sps": 5.42,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 32,
+      "source_slot": "paladin_stance_03_startskill02_qte01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751360,
+      "name": "Healing Brilliance",
+      "skill_code": "paladin_stance_03_startskill02_qte02_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 23.24,
+        "N_sa": 0.0,
+        "N_sps": 7.75,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 36,
+      "source_slot": "paladin_stance_03_startskill02_qte02",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751380,
+      "name": "Healing Light",
+      "skill_code": "paladin_stance_03_startskill02_finish01_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 15.34,
+        "N_sa": 0.0,
+        "N_sps": 5.42,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 32,
+      "source_slot": "paladin_stance_03_startskill02_finish01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751440,
+      "name": "Sacrificial Plea",
+      "skill_code": "paladin_stance_04_startskill01_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 7.378,
+        "N_sa": 0.0,
+        "N_sps": 2.6316,
+        "N_lv": 7.378
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 27,
+      "source_slot": "paladin_stance_04_startskill01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751450,
+      "name": "Healing Brilliance",
+      "skill_code": "paladin_stance_04_startskill01_qte01_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 23.24,
+        "N_sa": 0.0,
+        "N_sps": 7.75,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 27,
+      "source_slot": "paladin_stance_04_startskill01_qte01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751460,
+      "name": "Healing Light",
+      "skill_code": "paladin_stance_04_startskill01_qte02_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 15.34,
+        "N_sa": 0.0,
+        "N_sps": 5.42,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 31,
+      "source_slot": "paladin_stance_04_startskill01_qte02",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751470,
+      "name": "Healing Brilliance",
+      "skill_code": "paladin_stance_04_startskill01_finish01_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 23.24,
+        "N_sa": 0.0,
+        "N_sps": 7.75,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 27,
+      "source_slot": "paladin_stance_04_startskill01_finish01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751480,
+      "name": "Healing Brilliance",
+      "skill_code": "paladin_stance_04_startskill01_finish02_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 23.24,
+        "N_sa": 0.0,
+        "N_sps": 7.75,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 31,
+      "source_slot": "paladin_stance_04_startskill01_finish02",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751490,
+      "name": "Retribution",
+      "skill_code": "paladin_stance_04_startskill02_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 3.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 10.07,
+        "N_sa": 0.0,
+        "N_sps": 3.21,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 34,
+      "source_slot": "paladin_stance_04_startskill02",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751500,
+      "name": "Healing Light",
+      "skill_code": "paladin_stance_04_startskill02_qte01_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 15.34,
+        "N_sa": 0.0,
+        "N_sps": 5.42,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 34,
+      "source_slot": "paladin_stance_04_startskill02_qte01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751520,
+      "name": "Healing Light",
+      "skill_code": "paladin_stance_04_startskill02_finish01_realdata",
+      "relation": "friendly",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 1.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 15.34,
+        "N_sa": 0.0,
+        "N_sps": 5.42,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 34,
+      "source_slot": "paladin_stance_04_startskill02_finish01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751530,
+      "name": "Verdict",
+      "skill_code": "paladin_stance_04_startskill02_finish02_realdata",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.73,
+        "N_sws": 0.0,
+        "N_sa": 0.44,
+        "N_sps": 0.0,
+        "N_lv": 0.99
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 38,
+      "source_slot": "paladin_stance_04_startskill02_finish02",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751580,
+      "name": "Penalize",
+      "skill_code": "paladin_stance_05_startskill01_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.39,
+        "N_sa": 0.0,
+        "N_sps": 0.17,
+        "N_lv": 0.14
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 46,
+      "source_slot": "paladin_stance_05_startskill01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751610,
+      "name": "Penalize",
+      "skill_code": "paladin_stance_05_startskill01_finish01_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.39,
+        "N_sa": 0.0,
+        "N_sps": 0.17,
+        "N_lv": 0.14
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 46,
+      "source_slot": "paladin_stance_05_startskill01_finish01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751620,
+      "name": "Divine Explosion",
+      "skill_code": "paladin_stance_05_startskill01_finish02_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.6,
+        "N_sa": 0.0,
+        "N_sps": 0.2,
+        "N_lv": 0.6
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 48,
+      "source_slot": "paladin_stance_05_startskill01_finish02",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751630,
+      "name": "Punitive Strike",
+      "skill_code": "paladin_stance_05_startskill02_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.75,
+        "N_sa": 0.0,
+        "N_sps": 0.32,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 47,
+      "source_slot": "paladin_stance_05_startskill02",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751660,
+      "name": "Punitive Strike",
+      "skill_code": "paladin_stance_05_startskill02_finish01_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.75,
+        "N_sa": 0.0,
+        "N_sps": 0.32,
+        "N_lv": 0.0
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 47,
+      "source_slot": "paladin_stance_05_startskill02_finish01",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 751670,
+      "name": "Hammer of Judgment",
+      "skill_code": "paladin_stance_05_startskill02_finish02_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.572,
+        "N_sa": 0.0,
+        "N_sps": 0.572,
+        "N_lv": 0.3289
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 49,
+      "source_slot": "paladin_stance_05_startskill02_finish02",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 760060,
+      "name": "Divine Explosion",
+      "skill_code": "paladin_nonstanceskill_06_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.6,
+        "N_sa": 0.0,
+        "N_sps": 0.2,
+        "N_lv": 0.6
+      },
+      "acquisition": "explicit_slot",
+      "base_slot_level": 23,
+      "source_slot": "paladin_nonstanceskill_06",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 760250,
+      "name": "Divine Explosion: Enhancement Ⅱ",
+      "skill_code": "paladin_nonstanceskill_06_node2_realdata",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 1.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 1.2,
+        "N_sa": 0.0,
+        "N_sps": 0.4,
+        "N_lv": 1.2
+      },
+      "acquisition": "direct_upgrade_variant",
+      "base_slot_level": 23,
+      "source_slot": "paladin_nonstanceskill_06",
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 901500,
+      "name": "Divine Explosion",
+      "skill_code": "CB2EVENT_item_GM_RCSkill01",
+      "relation": "hostile",
+      "category": "active",
+      "dealing_amount": 100.0,
+      "healing_amount": 0.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 0.0,
+        "N_sa": 0.0,
+        "N_sps": 0.0,
+        "N_lv": 0.0
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    },
+    {
+      "cid": 901501,
+      "name": "Beacon of Healing",
+      "skill_code": "CB2EVENT_item_GM_HealSkill02",
+      "relation": "all",
+      "category": "active",
+      "dealing_amount": 0.0,
+      "healing_amount": 2000.0,
+      "coefficient_fields": {
+        "N_sw": 0.0,
+        "N_sws": 1.4,
+        "N_sa": 0.0,
+        "N_sps": 1.4,
+        "N_lv": 0.7
+      },
+      "acquisition": null,
+      "base_slot_level": null,
+      "source_slot": null,
+      "among_first_two_tactics": null
+    }
+  ],
+  "paladin_hostile_or_all_damaging_acquired_rows": [
+    751010,
+    751020,
+    751040,
+    751070,
+    751170,
+    751210,
+    751230,
+    751240,
+    751530,
+    751580,
+    751610,
+    751620,
+    751630,
+    751660,
+    751670,
+    760060,
+    760250
+  ],
+  "paladin_damage_rows_accessible_by_base_slot_level": {
+    "1": 1,
+    "5": 4,
+    "10": 5,
+    "12": 7,
+    "50": 17
+  }
+}

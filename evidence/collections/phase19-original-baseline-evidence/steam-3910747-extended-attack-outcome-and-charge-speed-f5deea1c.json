@@ -1,0 +1,155 @@
+{
+  "steam_build": 3910747,
+  "executable_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+  "installed_release": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "extended_outcomes": {
+    "opcode": 445,
+    "wrapper_rva": "0x1EDC130",
+    "list_reader_rva": "0x1ED08C0",
+    "record_in_wire_order": [
+      [
+        "Amount",
+        "i32"
+      ],
+      [
+        "Type",
+        "i32"
+      ],
+      [
+        "TargetSID",
+        "u32"
+      ],
+      [
+        "AttackerSID",
+        "u32"
+      ]
+    ],
+    "struct_export": 6210,
+    "type_enum_export": 205,
+    "battle_message_enum_export": 2131,
+    "render_converter_rva": "0x2275530",
+    "converter": [
+      {
+        "wire": 1,
+        "type": "Protect",
+        "display": 11,
+        "label": "Absorb"
+      },
+      {
+        "wire": 2,
+        "type": "Reflect",
+        "display": 12,
+        "label": "Reflect"
+      },
+      {
+        "wire": 3,
+        "type": "Shift Damage",
+        "display": 6,
+        "label": "Ordinary Hit"
+      }
+    ],
+    "native_consumer_rva": "0x28888A0",
+    "log_call_rva": "0x2888A3A",
+    "floater_call_rva": "0x2888A88",
+    "generic_floater": {
+      "opcode": 362,
+      "wrapper_rva": "0x1E271D0",
+      "native_consumer_rva": "0x287C230",
+      "fixed_presentation_input_rva": "0x287C2AD",
+      "fixed_display": 6
+    },
+    "guard_effect": {
+      "cid": 1410009,
+      "percent": 3,
+      "duration_s": 10,
+      "eng_line": 25403
+    },
+    "control": {
+      "post_mitigation_hit": 1000,
+      "remaining_victim_hp": 300,
+      "installed_reflection": 9,
+      "hypothetical_pre_hp_cap_reflection": 30
+    },
+    "open": [
+      "original server basis for reflection on a killing hit",
+      "order or coexistence of primary critical and block modifiers"
+    ]
+  },
+  "charge_movement": {
+    "issue": 1777,
+    "pull": 1831,
+    "speed_packet": {
+      "opcode": 661,
+      "wrapper_rva": "0x1EC1BA0",
+      "record_in_wire_order": [
+        [
+          "Value",
+          "f32"
+        ],
+        [
+          "Type",
+          "i32"
+        ],
+        [
+          "PawnSID",
+          "u32"
+        ]
+      ],
+      "type_converter_rvas": [
+        "0x24E2290",
+        "0x24D2EB0"
+      ],
+      "types": [
+        {
+          "wire": 0,
+          "client": 1,
+          "name": "Run Forward Speed"
+        },
+        {
+          "wire": 1,
+          "client": 2,
+          "name": "Run Backward Speed"
+        },
+        {
+          "wire": 4,
+          "client": 5,
+          "name": "Full Run Forward Speed"
+        }
+      ],
+      "callback_rva": "0x2161060",
+      "script_exports": [
+        28900,
+        20161,
+        19954
+      ]
+    },
+    "stage_packet": {
+      "opcode": 91,
+      "wrapper_rva": "0x1E22C20",
+      "consumer_rva": "0x2892D90",
+      "fields": [
+        "SkillCID",
+        "SectionIndex",
+        "CasterSID"
+      ],
+      "stage_duration_rvas": [
+        "0x2892E96",
+        "0x2892E9D",
+        "0x2892EA3"
+      ]
+    },
+    "launch_opcode": 533,
+    "observer_opcode": 699,
+    "eng_source_matrix": "steam-3910747-charge-movement-pcskill-eng-1777.json",
+    "documented_factors": {
+      "stance_snipe": 0.5,
+      "stance_berserker": 0.75,
+      "focused_shot_401050": null
+    },
+    "open": [
+      "server rule stacking on buffs or effective speed",
+      "multiplier after max charge without release",
+      "Focused Shot base slowdown percentage"
+    ]
+  }
+}

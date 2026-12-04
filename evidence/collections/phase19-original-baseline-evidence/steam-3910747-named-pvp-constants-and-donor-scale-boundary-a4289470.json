@@ -1,0 +1,258 @@
+{
+  "game": "Bless Online NA/EU Steam",
+  "build": 3910747,
+  "original": {
+    "exe": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-native/Bless.exe",
+    "exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "pcinfo_xml_sha256": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "pcinfo_xml_empty_element_line": 4087,
+    "descriptor": {
+      "name": "bl:FPCPvPConstantValue",
+      "name_rva": "0x45e99a8",
+      "descriptor_rva": "0x5903d08",
+      "factory_reference_rva": "0x1a7f85a",
+      "embedded_object_rva": "0x1a7f86f",
+      "embedded_object_offset": "0x368",
+      "root_constructor": "0x1a89260",
+      "embedded_constructor_call": "0x1a892f3",
+      "constructor": "0x1a734e0",
+      "constructor_return": "0x1a7361d",
+      "vtable": "0x4779c60",
+      "slot_0x18": "0x1a8da90",
+      "named_parser_return": "0x1a8e0e1",
+      "sample_empty_string_branch": "0x1a8daf6",
+      "sample_numeric_store": "0x1a8db05",
+      "named_attributes": [
+        {
+          "name": "maxCap_kill_cp",
+          "name_load_rva": "0x1a8dac1",
+          "destination_offset": "0x08",
+          "storage": "f32",
+          "constructor_value": 5,
+          "value_write_rva": "0x1a734e0"
+        },
+        {
+          "name": "minCap_death_cp",
+          "name_load_rva": "0x1a8db0e",
+          "destination_offset": "0x10",
+          "storage": "f32",
+          "constructor_value": -5,
+          "value_write_rva": "0x1a734ee"
+        },
+        {
+          "name": "SM_modifier_max_cp",
+          "name_load_rva": "0x1a8db51",
+          "destination_offset": "0x18",
+          "storage": "f32",
+          "constructor_value": 1,
+          "value_write_rva": "0x1a734fc"
+        },
+        {
+          "name": "CR_DP_bonus_cp",
+          "name_load_rva": "0x1a8db94",
+          "destination_offset": "0x20",
+          "storage": "f32",
+          "constructor_value": 1.5,
+          "value_write_rva": "0x1a7350a"
+        },
+        {
+          "name": "Lv_difference_max_cp",
+          "name_load_rva": "0x1a8dbd7",
+          "destination_offset": "0x28",
+          "storage": "f32",
+          "constructor_value": 2,
+          "value_write_rva": "0x1a73518"
+        },
+        {
+          "name": "amount_guild_cp_produced",
+          "name_load_rva": "0x1a8dc1a",
+          "destination_offset": "0x30",
+          "storage": "f32",
+          "constructor_value": 0.10000000149011612,
+          "value_write_rva": "0x1a73526"
+        },
+        {
+          "name": "maxCap_kill_exp",
+          "name_load_rva": "0x1a8dc5d",
+          "destination_offset": "0x38",
+          "storage": "f32",
+          "constructor_value": 5,
+          "value_write_rva": "0x1a73534"
+        },
+        {
+          "name": "minCap_death_exp",
+          "name_load_rva": "0x1a8dca0",
+          "destination_offset": "0x40",
+          "storage": "f32",
+          "constructor_value": -5,
+          "value_write_rva": "0x1a73542"
+        },
+        {
+          "name": "SM_modifier_max_exp",
+          "name_load_rva": "0x1a8dce3",
+          "destination_offset": "0x48",
+          "storage": "f32",
+          "constructor_value": 1,
+          "value_write_rva": "0x1a73550"
+        },
+        {
+          "name": "CR_DP_bonus_exp",
+          "name_load_rva": "0x1a8dd26",
+          "destination_offset": "0x50",
+          "storage": "f32",
+          "constructor_value": 1.5,
+          "value_write_rva": "0x1a7355e"
+        },
+        {
+          "name": "Lv_difference_max_exp",
+          "name_load_rva": "0x1a8dd69",
+          "destination_offset": "0x58",
+          "storage": "f32",
+          "constructor_value": 2,
+          "value_write_rva": "0x1a7356c"
+        },
+        {
+          "name": "SM_reset_time",
+          "name_load_rva": "0x1a8ddac",
+          "destination_offset": "0x60",
+          "storage": "i32",
+          "constructor_value": 300,
+          "value_write_rva": "0x1a7357a"
+        },
+        {
+          "name": "start_waiting_time",
+          "name_load_rva": "0x1a8dde9",
+          "destination_offset": "0x68",
+          "storage": "i32",
+          "constructor_value": null,
+          "value_write_rva": null
+        },
+        {
+          "name": "fight_combat_limit_time",
+          "name_load_rva": "0x1a8de26",
+          "destination_offset": "0x70",
+          "storage": "i32",
+          "constructor_value": null,
+          "value_write_rva": null
+        },
+        {
+          "name": "fight_start_possible_distance",
+          "name_load_rva": "0x1a8de63",
+          "destination_offset": "0x78",
+          "storage": "i32",
+          "constructor_value": null,
+          "value_write_rva": null
+        },
+        {
+          "name": "fight_ongoing_distance",
+          "name_load_rva": "0x1a8dea0",
+          "destination_offset": "0x80",
+          "storage": "i32",
+          "constructor_value": null,
+          "value_write_rva": null
+        },
+        {
+          "name": "fight_ongoing_out_caution_distance",
+          "name_load_rva": "0x1a8dee3",
+          "destination_offset": "0x88",
+          "storage": "i32",
+          "constructor_value": null,
+          "value_write_rva": null
+        },
+        {
+          "name": "fight_end_share_victory",
+          "name_load_rva": "0x1a8df26",
+          "destination_offset": "0x90",
+          "storage": "i32",
+          "constructor_value": null,
+          "value_write_rva": null
+        },
+        {
+          "name": "fight_ongoing_abnormal",
+          "name_load_rva": "0x1a8df69",
+          "destination_offset": "0x98",
+          "storage": "array",
+          "constructor_value": [],
+          "value_write_rva": "0x1a735af"
+        },
+        {
+          "name": "fight_ongoing_prop_union",
+          "name_load_rva": "0x1a8df98",
+          "destination_offset": "0xbc",
+          "storage": "reference_i32",
+          "constructor_value": -1,
+          "value_write_rva": "0x1a735ca"
+        },
+        {
+          "name": "fight_ongoing_prop_heiron",
+          "name_load_rva": "0x1a8dfe5",
+          "destination_offset": "0xc4",
+          "storage": "reference_i32",
+          "constructor_value": -1,
+          "value_write_rva": "0x1a735e1"
+        },
+        {
+          "name": "fight_winner_social",
+          "name_load_rva": "0x1a8e032",
+          "destination_offset": "0xcc",
+          "storage": "reference_i32",
+          "constructor_value": -1,
+          "value_write_rva": "0x1a735eb"
+        },
+        {
+          "name": "fight_loser_social",
+          "name_load_rva": "0x1a8e07f",
+          "destination_offset": "0xd4",
+          "storage": "reference_i32",
+          "constructor_value": -1,
+          "value_write_rva": "0x1a735ff"
+        }
+      ]
+    },
+    "cooked_common": {
+      "filename": "PC_PCCommonConstantValueInfo.blinfo",
+      "bytes": 157,
+      "decoded_field_count": 29,
+      "unconsumed_bytes": 0,
+      "sha256": "916c40915941bd0b6790a481080d0fc0148c192fd697ced312b7097a9bdf174e",
+      "evidence": "../phase2-original/original-cooked-class-common-decoded.json:755"
+    },
+    "war": {
+      "filename": "War_BattleFieldConstantInfo.blinfo",
+      "sha256": "6137d53982e6ae6635514ea76ec77c193bdace49a68b4e9d35fdc5520716fc61",
+      "war_xml_sha256": "84bb6a7565bb73a7fcdff042ac9326b6ef2ae4584cac59129f2a0ce238cf69bb",
+      "xml_line": 622,
+      "declared_xml_attributes": {
+        "penalty_reset_time": 100,
+        "penalty_max_level": 5,
+        "Active_code": "War"
+      }
+    },
+    "boundary": "Named metadata and constructor values in these Steam client sources concern rewards and fight metadata, with no named global player damage factor. Retail server-side configuration and application are open."
+  },
+  "donor": {
+    "build": "CL63683",
+    "conditional_pvp_context": "E1A9C0",
+    "damage_operator_rva": "0xE1BF80",
+    "common_field_name_source": "BLShareEA0D40",
+    "correction_float32": 0.09600000083446503,
+    "source": "../phase4-donor-combat-resolution/formula-catalog.json:47"
+  },
+  "installed": {
+    "commit": "a4289470d154b5da514872131f796110d76f84d0",
+    "receipt": "J:/Relocated/Artifacts/Bless-Ranger-Focused-Fire-948-20261122/release-a4289470/installed-receipt.json",
+    "ordinary_example": {
+      "input_before_armor": 1000,
+      "attacker_level": 50,
+      "armor": 2838,
+      "installed_hp": 541,
+      "hypothetical_donor_factor_on_same_pipeline_hp": 52,
+      "delta_hp": 489,
+      "meaning": "Sensitivity only, not a Steam observation or estimate of the full donor pipeline."
+    }
+  },
+  "report": {
+    "name": "STEAM-3910747-PVP-DAMAGE-AMPLIFICATION.md",
+    "line": 67
+  }
+}

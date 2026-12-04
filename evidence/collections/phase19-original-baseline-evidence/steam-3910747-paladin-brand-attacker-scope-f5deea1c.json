@@ -1,0 +1,180 @@
+{
+  "steam_build": 3910747,
+  "installed_release": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "source_hashes": {
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "AbnormalStatusInfo.ENG": "9547cfc5ef2218136f4204d9f2c32412d1631d6cbad3bfeac9f83fefbed4a6d4",
+    "PCSkillInfo.ENG": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+  },
+  "statuses": [
+    {
+      "cid": 7541012,
+      "field": "receive_deal_amplification",
+      "percent": 10,
+      "seconds": 10,
+      "icon": 2422,
+      "description_scope": "damage from Paladins",
+      "installed_skill": 751110
+    },
+    {
+      "cid": 7525040,
+      "field": "receive_deal_amplification",
+      "percent": 10,
+      "seconds": 10,
+      "icon": 2422,
+      "description_scope": "damage from Paladins",
+      "associated_source_skill_name": 751680
+    },
+    {
+      "cid": 7521032,
+      "field": "deal_amplification",
+      "percent": -20,
+      "seconds": 60,
+      "icon": 829,
+      "description_percent": 20,
+      "installed_skill": 751250
+    }
+  ],
+  "historical_patch": {
+    "date": "2018-07-19",
+    "version": "1.4.0.0",
+    "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1532395699",
+    "published_rule": "No stacking for Protection and Interruption Brand and damage amplification reduced from 20% to 10%."
+  },
+  "controls": {
+    "magic_bolt": {
+      "skill": 541010,
+      "level": 50,
+      "ap": 579,
+      "weapon_power": [
+        35,
+        44,
+        53
+      ],
+      "spell_armor": 740,
+      "arithmetic": [
+        {
+          "m": 0.8,
+          "pre": [
+            121.1051,
+            122.82229999999998,
+            124.53949999999998
+          ],
+          "mit": [
+            99.19366381418094,
+            100.60017237163814,
+            102.00668092909534
+          ],
+          "after": [
+            79.35493105134475,
+            80.48013789731051,
+            81.60534474327628
+          ],
+          "ints": [
+            79,
+            80,
+            82
+          ]
+        },
+        {
+          "m": 1,
+          "pre": [
+            121.1051,
+            122.82229999999998,
+            124.53949999999998
+          ],
+          "mit": [
+            99.19366381418094,
+            100.60017237163814,
+            102.00668092909534
+          ],
+          "after": [
+            99.19366381418094,
+            100.60017237163814,
+            102.00668092909534
+          ],
+          "ints": [
+            99,
+            101,
+            102
+          ]
+        },
+        {
+          "m": 1.1,
+          "pre": [
+            121.1051,
+            122.82229999999998,
+            124.53949999999998
+          ],
+          "mit": [
+            99.19366381418094,
+            100.60017237163814,
+            102.00668092909534
+          ],
+          "after": [
+            109.11303019559904,
+            110.66018960880196,
+            112.20734902200488
+          ],
+          "ints": [
+            109,
+            111,
+            112
+          ]
+        },
+        {
+          "m": 1.2,
+          "pre": [
+            121.1051,
+            122.82229999999998,
+            124.53949999999998
+          ],
+          "mit": [
+            99.19366381418094,
+            100.60017237163814,
+            102.00668092909534
+          ],
+          "after": [
+            119.03239657701712,
+            120.72020684596576,
+            122.4080171149144
+          ],
+          "ints": [
+            119,
+            121,
+            122
+          ]
+        }
+      ]
+    },
+    "verdict": {
+      "skill": 751170,
+      "level": 50,
+      "weapon_damage_mid": 438,
+      "fighting_power": 494,
+      "base": 587.6,
+      "release": [
+        588,
+        646
+      ],
+      "with_spell_armor_740": [
+        481,
+        529
+      ]
+    },
+    "flat_order": {
+      "post_armor": 1000,
+      "modifier_cid": 730041,
+      "flat": -19,
+      "local": 1079,
+      "brand_before_flat": 1081
+    }
+  },
+  "retail_open": [
+    "PvP HP on a single target before and after 7541012 for Mage and Paladin",
+    "Protection 751250 active status, sign and direction",
+    "stack/replacement across Paladins and with Wide Brand",
+    "placement relative to a flat PvP reduction"
+  ]
+}

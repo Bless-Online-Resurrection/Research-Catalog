@@ -1,0 +1,78 @@
+{
+  "sha": "6fc90d235e05a92f177eeef5c2b40731a6f194ea",
+  "server_pid": 46384,
+  "runtime": "20261118-004125-0e337b21",
+  "character_id": 2,
+  "scope": "ASS-002 firing_movement ValueError regression",
+  "result": "TARGETED_THREE_ROUTES_PASS",
+  "routes": [
+    {
+      "stance": 300020,
+      "keys": "3TT",
+      "cids": [
+        1310360,
+        1310380,
+        1310410
+      ],
+      "applied_moscow": [
+        "03:44:59.419527",
+        "03:45:01.413828",
+        "03:45:03.138809"
+      ],
+      "damage": [
+        77,
+        103,
+        77
+      ],
+      "evidence": "6fc-assassin-B-3tt-retest.jpg"
+    },
+    {
+      "stance": 300010,
+      "keys": "3RR",
+      "cids": [
+        1310150,
+        1310160,
+        1310190
+      ],
+      "applied_moscow": [
+        "03:45:57.981259",
+        "03:45:59.456763",
+        "03:46:00.897668"
+      ],
+      "damage": [
+        44,
+        40,
+        135
+      ],
+      "evidence": "6fc-assassin-A-3rr-retest.jpg"
+    },
+    {
+      "stance": 300010,
+      "keys": "2TT",
+      "cids": [
+        1310080,
+        1310100,
+        1310130
+      ],
+      "applied_moscow": [
+        "03:46:06.422388",
+        "03:46:07.864590",
+        "03:46:10.882945"
+      ],
+      "damage": [
+        87,
+        60,
+        182
+      ],
+      "evidence": "6fc-assassin-A-2tt-retest.jpg"
+    }
+  ],
+  "prior_exception_reproduced": false,
+  "ui": "3CHAIN; B chain animation and A3 dummy knockup visible; FINISH not captured",
+  "panels": "Original300010+300020 unchanged; activeB restored",
+  "limits": [
+    "Not full class or all effects acceptance",
+    "Dummy HP immutable; logged damage is not actual HP proof",
+    "Other paths sharing corrected root still need their own run"
+  ]
+}

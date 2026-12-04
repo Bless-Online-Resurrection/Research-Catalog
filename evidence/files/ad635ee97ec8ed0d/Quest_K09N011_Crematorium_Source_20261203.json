@@ -1,0 +1,162 @@
+{
+  "quest": {
+    "attributes": {
+      "quest_id": "24036",
+      "name": "K09N011",
+      "local_name": "$*questInfo-K09N011-local_name",
+      "level_min": "25",
+      "level_recommended": "27",
+      "level_max": "60",
+      "recommended_PC_number": "1",
+      "quest_type": "episode",
+      "location_type": "K09_Ostium",
+      "time_limit": "0",
+      "sequential_Objective": "false",
+      "selective_count": "0",
+      "acceptable_race_list": "habichts sylvanElf lupus fedayin mascu_H",
+      "text_objective_summary": "$*questInfo-K09N011-text_objective_summary",
+      "reward_money": "825",
+      "reward_experience": "1640",
+      "repeatable": "false",
+      "repeatcount": "0",
+      "max_repeatcount": "0",
+      "abandon_possible": "true",
+      "minimum_diameter": "0",
+      "merge_volume_distance": "0",
+      "filter_out": "true",
+      "apply_build": "true",
+      "apply_build_KOR": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true"
+    },
+    "raw_xml": "<ns0:questInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:quest_id=\"24036\" ns0:name=\"K09N011\" ns0:local_name=\"$*questInfo-K09N011-local_name\" ns0:level_min=\"25\" ns0:level_recommended=\"27\" ns0:level_max=\"60\" ns0:recommended_PC_number=\"1\" ns0:quest_type=\"episode\" ns0:location_type=\"K09_Ostium\" ns0:time_limit=\"0\" ns0:sequential_Objective=\"false\" ns0:selective_count=\"0\" ns0:acceptable_race_list=\"habichts sylvanElf lupus fedayin mascu_H\" ns0:text_objective_summary=\"$*questInfo-K09N011-text_objective_summary\" ns0:reward_money=\"825\" ns0:reward_experience=\"1640\" ns0:repeatable=\"false\" ns0:repeatcount=\"0\" ns0:max_repeatcount=\"0\" ns0:abandon_possible=\"true\" ns0:minimum_diameter=\"0\" ns0:merge_volume_distance=\"0\" ns0:filter_out=\"true\" ns0:apply_build=\"true\" ns0:apply_build_KOR=\"true\" ns0:apply_build_RB=\"true\" ns0:apply_build_RUS=\"true\" ns0:apply_build_CHN=\"true\" ns0:apply_build_JPN=\"true\" ns0:apply_build_ENG=\"true\" ns0:apply_build_STEAM=\"true\">\n    <ns0:quest_giver>\n      <ns0:NPC ns0:npc_type=\"K09_DR_Alleid\" />\n    </ns0:quest_giver>\n    <ns0:quest_rewarder>\n      <ns0:auto />\n    </ns0:quest_rewarder>\n    <ns0:accept_condition ns0:quest_condition_type=\"resolved\" ns0:quest_cid=\"K09N009\" ns0:objective_index=\"-1\" />\n    <ns0:offer_list>\n      <ns0:item ns0:item=\"K09_DeadBug\" ns0:count=\"1\" ns0:pcclass=\"none\" />\n    </ns0:offer_list>\n    <ns0:essencial_objective>\n      <ns0:interact ns0:prop=\"K09_Crematorium\" ns0:count=\"1\" ns0:summary=\"$*questInfo-K09N011-summary\" ns0:navi=\"navi_on\" ns0:path=\"path_on\" />\n    </ns0:essencial_objective>\n  </ns0:questInfo>\n  "
+  },
+  "prop": {
+    "attributes": {
+      "prop_id": "24007",
+      "name": "K09_Crematorium",
+      "name_k": "$*propInfo-K09_Crematorium-name_k",
+      "title": "$*propInfo-K09_Crematorium-title",
+      "title_k": "$*propInfo-K09_Crematorium-title_k",
+      "prop_category": "interact",
+      "duration": "0",
+      "description_k": "$*propInfo-K09_Crematorium-description_k",
+      "interact_description": "$*propInfo-K09_Crematorium-interact_description",
+      "can_target": "true",
+      "interact_type": "gather",
+      "interact_by_type": "item",
+      "interact_casting_time": "5",
+      "gather_data": "nil",
+      "need_acting_point": "0",
+      "collision_cylinder_radius": "17",
+      "collision_cylinder_height": "34",
+      "icon_index": "360002",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true"
+    },
+    "raw_xml": "<ns0:propInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:prop_id=\"24007\" ns0:name=\"K09_Crematorium\" ns0:name_k=\"$*propInfo-K09_Crematorium-name_k\" ns0:title=\"$*propInfo-K09_Crematorium-title\" ns0:title_k=\"$*propInfo-K09_Crematorium-title_k\" ns0:prop_category=\"interact\" ns0:duration=\"0\" ns0:description_k=\"$*propInfo-K09_Crematorium-description_k\" ns0:interact_description=\"$*propInfo-K09_Crematorium-interact_description\" ns0:can_target=\"true\" ns0:interact_type=\"gather\" ns0:interact_by_type=\"item\" ns0:interact_casting_time=\"5\" ns0:gather_data=\"nil\" ns0:need_acting_point=\"0\" ns0:collision_cylinder_radius=\"17\" ns0:collision_cylinder_height=\"34\" ns0:icon_index=\"360002\" ns0:apply_build=\"true\" ns0:apply_build_RB=\"true\" ns0:apply_build_RUS=\"true\" ns0:apply_build_CHN=\"true\" ns0:apply_build_JPN=\"true\" ns0:apply_build_ENG=\"true\" ns0:apply_build_STEAM=\"true\">\n    <ns0:interactCondition>\n      <ns0:item ns0:item_name=\"K09_DeadBug\" ns0:count=\"1\" ns0:remove=\"true\" />\n      <ns0:quest ns0:quest_condition_type=\"havingNotCompleted\" ns0:quest_cid=\"K09N011\" ns0:objective_index=\"-1\" />\n    </ns0:interactCondition>\n  </ns0:propInfo>\n  "
+  },
+  "item": {
+    "attributes": {
+      "item_id": "50480",
+      "name": "K09_DeadBug",
+      "name_k": "$*itemInfo-K09_DeadBug-name_k",
+      "description_k": "$*itemInfo-K09_DeadBug-description_k",
+      "item_category": "Quest_use",
+      "tablet_material_category": "nil",
+      "icon_index": "250192",
+      "grade": "common",
+      "onuse_skill": "nil",
+      "enable_sale": "false",
+      "buy_price": "20",
+      "sell_price": "0",
+      "cinis_bonus_modifier": "0",
+      "gold_bonus_modifier": "0",
+      "destroyable": "false",
+      "bondingType": "OnGet",
+      "stackable": "1",
+      "max_holding_count": "1",
+      "equip_category": "none",
+      "usable_realm": "none",
+      "usable_minlv": "1",
+      "usable_maxlv": "0",
+      "legend_optpool": "nil",
+      "description_FA": "$*itemInfo-K09_DeadBug-description_FA",
+      "max_potential_lv": "0",
+      "item_set_name": "nil",
+      "exchange_auto_fill": "false",
+      "socketset_link": "nil",
+      "rune_link": "nil",
+      "rune_type": "nil",
+      "rune_level": "0",
+      "exchange_limit_price_preset": "nil",
+      "repair_cost": "0",
+      "desynthesizable": "false",
+      "desynthesis_slot_min": "0",
+      "desynthesis_great_success_chance": "0",
+      "max_equip_evolution": "0",
+      "gear_score": "0"
+    },
+    "raw_xml": "<ns0:itemInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:item_id=\"50480\" ns0:name=\"K09_DeadBug\" ns0:name_k=\"$*itemInfo-K09_DeadBug-name_k\" ns0:description_k=\"$*itemInfo-K09_DeadBug-description_k\" ns0:item_category=\"Quest_use\" ns0:tablet_material_category=\"nil\" ns0:icon_index=\"250192\" ns0:grade=\"common\" ns0:onuse_skill=\"nil\" ns0:enable_sale=\"false\" ns0:buy_price=\"20\" ns0:sell_price=\"0\" ns0:cinis_bonus_modifier=\"0\" ns0:gold_bonus_modifier=\"0\" ns0:destroyable=\"false\" ns0:bondingType=\"OnGet\" ns0:stackable=\"1\" ns0:max_holding_count=\"1\" ns0:equip_category=\"none\" ns0:usable_realm=\"none\" ns0:usable_minlv=\"1\" ns0:usable_maxlv=\"0\" ns0:legend_optpool=\"nil\" ns0:description_FA=\"$*itemInfo-K09_DeadBug-description_FA\" ns0:max_potential_lv=\"0\" ns0:item_set_name=\"nil\" ns0:exchange_auto_fill=\"false\" ns0:socketset_link=\"nil\" ns0:rune_link=\"nil\" ns0:rune_type=\"nil\" ns0:rune_level=\"0\" ns0:exchange_limit_price_preset=\"nil\" ns0:repair_cost=\"0\" ns0:desynthesizable=\"false\" ns0:desynthesis_slot_min=\"0\" ns0:desynthesis_great_success_chance=\"0\" ns0:max_equip_evolution=\"0\" ns0:gear_score=\"0\">\n    <ns0:onUseEffect>\n      <ns0:interact />\n    </ns0:onUseEffect>\n    <ns0:UsableTargetCheck>\n      <ns0:prop ns0:prop_1=\"K09_Crematorium\" ns0:prop_2=\"nil\" ns0:prop_3=\"nil\" ns0:prop_4=\"nil\" ns0:prop_5=\"nil\" />\n    </ns0:UsableTargetCheck>\n  </ns0:itemInfo>\n  "
+  },
+  "placements": [
+    {
+      "level": {
+        "level_id": "12080008",
+        "name": "K09_Scarabcamp",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "K09_Ostium",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "K09_Scarabcamp_prop_01_01"
+      },
+      "spawn": {
+        "objectType": "prop",
+        "name": "",
+        "spawnPropType": "K09_Crematorium",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "1",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    }
+  ],
+  "video": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Lake_Three_Completions_20261203.json",
+  "limits": "Клиентская запись offer_list даёт предмет 50480 ×1, PropInfo содержит item count 1 remove=true и havingNotCompleted K09N011; семантика условий и удаления сервером не проверена. pos_type=random не даёт точных координат; видео-ID и размер награды по серверу не доказаны.",
+  "sources": [
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml",
+      "sha256": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PropInfo.xml",
+      "sha256": "cdf67c9730ed6fbeabf0aa83f305a6b4444d10ecc1480ceab7aca1b563581d35"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml",
+      "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+      "sha256": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2"
+    }
+  ]
+}

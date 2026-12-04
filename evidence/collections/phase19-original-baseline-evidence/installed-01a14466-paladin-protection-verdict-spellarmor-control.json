@@ -1,0 +1,255 @@
+{
+  "source_steam_build": 3910747,
+  "release_sha": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "sources": {
+    "pc_skill_xml": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    "archive": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\database-backups\\bless.sqlite3",
+      "sha256": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90"
+    },
+    "snapshot_projection": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json",
+      "sha256": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163"
+    }
+  },
+  "scope": "Static from release source and archived saved equipment. Current Arena round, sufficient MP and HP, a valid hostile opponent in range, no timed modifiers or damage/MP shield. QTE input within the 2.5 s chain window.",
+  "saved_route": {
+    "attacker": "Paladin",
+    "target": "MagePedik",
+    "pc_levels": [
+      50,
+      50
+    ],
+    "stance": 700010,
+    "root_alias": 721001,
+    "root_skill": 751150,
+    "qte_alias": 721102,
+    "qte_skill": 751170,
+    "qte_key": "T",
+    "qte_unlock_pc": 6,
+    "chain_deadline_seconds": 2.5,
+    "qte_data_seconds": 5.0,
+    "mp_cost_release_full_cap": 260,
+    "no_selected_nodes": true,
+    "hostile_distance_upper_limit_m": 4.0,
+    "authored_riot_control": false,
+    "damage_channel": "magical",
+    "coefficients": {
+      "N_sw": 0.73,
+      "N_sws": 0.0,
+      "N_sa": 0.44,
+      "N_sps": 0.0,
+      "N_lv": 0.99,
+      "dealingAmount": 1.0
+    },
+    "spell_armor_target": 305,
+    "physical_armor_target": 2313
+  },
+  "scenarios": {
+    "release": {
+      "fighting_power": 494,
+      "spell_armor_multiplier": 1.0,
+      "critical_multiplier": 1.0,
+      "critical_chance_after_dodge": 0.0,
+      "outcomes_per_cast_at_same_level": {
+        "dodge": 0.06,
+        "ordinary": 0.94,
+        "critical": 0.0
+      },
+      "strike_dodged_qte_has_no_chain_bonus": {
+        "chain_bonus_percent": 0,
+        "rows": [
+          {
+            "weapon_damage": 372,
+            "pre_defense": 539.42,
+            "after_spell_armor": 539.42,
+            "ordinary_hp_loss": 539,
+            "critical_hp_loss": 539
+          },
+          {
+            "weapon_damage": 438,
+            "pre_defense": 587.6,
+            "after_spell_armor": 587.6,
+            "ordinary_hp_loss": 588,
+            "critical_hp_loss": 588
+          },
+          {
+            "weapon_damage": 504,
+            "pre_defense": 635.78,
+            "after_spell_armor": 635.78,
+            "ordinary_hp_loss": 636,
+            "critical_hp_loss": 636
+          }
+        ]
+      },
+      "strike_landed_qte_within_chain_deadline": {
+        "chain_bonus_percent": 20,
+        "rows": [
+          {
+            "weapon_damage": 372,
+            "pre_defense": 647.304,
+            "after_spell_armor": 647.304,
+            "ordinary_hp_loss": 647,
+            "critical_hp_loss": 647
+          },
+          {
+            "weapon_damage": 438,
+            "pre_defense": 705.12,
+            "after_spell_armor": 705.12,
+            "ordinary_hp_loss": 705,
+            "critical_hp_loss": 705
+          },
+          {
+            "weapon_damage": 504,
+            "pre_defense": 762.936,
+            "after_spell_armor": 762.936,
+            "ordinary_hp_loss": 763,
+            "critical_hp_loss": 763
+          }
+        ]
+      }
+    },
+    "v3_1v1_candidate": {
+      "fighting_power": 494,
+      "spell_armor_multiplier": 0.9165526675786594,
+      "critical_multiplier": 1.3,
+      "critical_chance_after_dodge": 0.01,
+      "outcomes_per_cast_at_same_level": {
+        "dodge": 0.06,
+        "ordinary": 0.9306,
+        "critical": 0.0094
+      },
+      "strike_dodged_qte_has_no_chain_bonus": {
+        "chain_bonus_percent": 0,
+        "rows": [
+          {
+            "weapon_damage": 372,
+            "pre_defense": 539.42,
+            "after_spell_armor": 494.4068399452804,
+            "ordinary_hp_loss": 494,
+            "critical_hp_loss": 643
+          },
+          {
+            "weapon_damage": 438,
+            "pre_defense": 587.6,
+            "after_spell_armor": 538.5663474692202,
+            "ordinary_hp_loss": 539,
+            "critical_hp_loss": 700
+          },
+          {
+            "weapon_damage": 504,
+            "pre_defense": 635.78,
+            "after_spell_armor": 582.72585499316,
+            "ordinary_hp_loss": 583,
+            "critical_hp_loss": 758
+          }
+        ]
+      },
+      "strike_landed_qte_within_chain_deadline": {
+        "chain_bonus_percent": 20,
+        "rows": [
+          {
+            "weapon_damage": 372,
+            "pre_defense": 647.304,
+            "after_spell_armor": 593.2882079343365,
+            "ordinary_hp_loss": 593,
+            "critical_hp_loss": 771
+          },
+          {
+            "weapon_damage": 438,
+            "pre_defense": 705.12,
+            "after_spell_armor": 646.2796169630643,
+            "ordinary_hp_loss": 646,
+            "critical_hp_loss": 840
+          },
+          {
+            "weapon_damage": 504,
+            "pre_defense": 762.936,
+            "after_spell_armor": 699.271025991792,
+            "ordinary_hp_loss": 699,
+            "critical_hp_loss": 909
+          }
+        ]
+      }
+    },
+    "v3_1v1_and_wisdom_transfer_candidate": {
+      "fighting_power": 601,
+      "spell_armor_multiplier": 0.9165526675786594,
+      "critical_multiplier": 1.3,
+      "critical_chance_after_dodge": 0.01,
+      "outcomes_per_cast_at_same_level": {
+        "dodge": 0.06,
+        "ordinary": 0.9306,
+        "critical": 0.0094
+      },
+      "strike_dodged_qte_has_no_chain_bonus": {
+        "chain_bonus_percent": 0,
+        "rows": [
+          {
+            "weapon_damage": 372,
+            "pre_defense": 586.5,
+            "after_spell_armor": 537.5581395348837,
+            "ordinary_hp_loss": 538,
+            "critical_hp_loss": 699
+          },
+          {
+            "weapon_damage": 438,
+            "pre_defense": 634.68,
+            "after_spell_armor": 581.7176470588236,
+            "ordinary_hp_loss": 582,
+            "critical_hp_loss": 756
+          },
+          {
+            "weapon_damage": 504,
+            "pre_defense": 682.86,
+            "after_spell_armor": 625.8771545827633,
+            "ordinary_hp_loss": 626,
+            "critical_hp_loss": 814
+          }
+        ]
+      },
+      "strike_landed_qte_within_chain_deadline": {
+        "chain_bonus_percent": 20,
+        "rows": [
+          {
+            "weapon_damage": 372,
+            "pre_defense": 703.8,
+            "after_spell_armor": 645.0697674418604,
+            "ordinary_hp_loss": 645,
+            "critical_hp_loss": 839
+          },
+          {
+            "weapon_damage": 438,
+            "pre_defense": 761.616,
+            "after_spell_armor": 698.0611764705882,
+            "ordinary_hp_loss": 698,
+            "critical_hp_loss": 907
+          },
+          {
+            "weapon_damage": 504,
+            "pre_defense": 819.432,
+            "after_spell_armor": 751.052585499316,
+            "ordinary_hp_loss": 751,
+            "critical_hp_loss": 976
+          }
+        ]
+      }
+    }
+  },
+  "unresolved_separate_impact": {
+    "issue": 1716,
+    "skills": [
+      751010,
+      751210
+    ],
+    "control": "pushDown 2/6/9"
+  },
+  "caveats": [
+    "Low and high weapon values are sensitivity controls. The installed code uses the mean.",
+    "A V3-derived proposal for 1x1 does not establish the Steam 3910747 native SpellArmor or critical conversion.",
+    "This is a source-level prediction, with no live game or server run."
+  ]
+}

@@ -1,0 +1,1360 @@
+{
+  "steam_build": 3910747,
+  "scope": "Direct edges of all three slots in every class-tagged StanceInfo, recursively via StanceSkillInfo. Excludes non-stance skills, separate derived/release skill rows and periodic statuses. Compares generic scheduler selection, not actual all-impact or timing claims for the whole battle path.",
+  "source": {
+    "xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+    "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+  },
+  "installed": {
+    "sha": "66af41ded2902d228c1d672ceea04941bcb2e164",
+    "selector": "server/starter_campaign.py:323",
+    "dispatch": "server/starter_campaign.py:8247"
+  },
+  "summary": {
+    "guardian": {
+      "stances": 6,
+      "source_multi_damage": 0,
+      "installed_multi_damage": 0,
+      "source_multi_heal": 0,
+      "fallback_damage_cids": []
+    },
+    "berserker": {
+      "stances": 6,
+      "source_multi_damage": 7,
+      "installed_multi_damage": 5,
+      "source_multi_heal": 0,
+      "fallback_damage_cids": [
+        210970,
+        211160
+      ]
+    },
+    "ranger": {
+      "stances": 6,
+      "source_multi_damage": 15,
+      "installed_multi_damage": 12,
+      "source_multi_heal": 0,
+      "fallback_damage_cids": [
+        401253,
+        405020,
+        405050
+      ]
+    },
+    "mage": {
+      "stances": 6,
+      "source_multi_damage": 12,
+      "installed_multi_damage": 12,
+      "source_multi_heal": 0,
+      "fallback_damage_cids": []
+    },
+    "paladin": {
+      "stances": 6,
+      "source_multi_damage": 0,
+      "installed_multi_damage": 0,
+      "source_multi_heal": 2,
+      "fallback_damage_cids": []
+    },
+    "assassin": {
+      "stances": 6,
+      "source_multi_damage": 22,
+      "installed_multi_damage": 0,
+      "source_multi_heal": 0,
+      "fallback_damage_cids": [
+        1310020,
+        1310030,
+        1310040,
+        1310110,
+        1310130,
+        1310150,
+        1310160,
+        1310230,
+        1310290,
+        1310300,
+        1310310,
+        1310410,
+        1310540,
+        1310590,
+        1310620,
+        1310630,
+        1310650,
+        1310670,
+        1310780,
+        1310830,
+        1310870,
+        1311030
+      ]
+    }
+  },
+  "rows": {
+    "guardian": [],
+    "berserker": [
+      {
+        "cid": 210150,
+        "xml_line": 863,
+        "name": "Whirlwind",
+        "authored": [
+          "0.57",
+          "0.8356",
+          "1.1712"
+        ],
+        "firing_type": "multi_hit",
+        "code": "berserker_stance_01_startskill03_realdata",
+        "stance": [
+          200010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 210170,
+        "xml_line": 877,
+        "name": "Whirlwind",
+        "authored": [
+          "0.57",
+          "0.8356",
+          "1.1712"
+        ],
+        "firing_type": "multi_hit",
+        "code": "berserker_stance_01_startskill03_qte02_realdata",
+        "stance": [
+          200010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 210190,
+        "xml_line": 891,
+        "name": "Whirlwind",
+        "authored": [
+          "0.57",
+          "0.8356",
+          "1.1712"
+        ],
+        "firing_type": "multi_hit",
+        "code": "berserker_stance_01_startskill03_finish01_realdata",
+        "stance": [
+          200010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 210200,
+        "xml_line": 898,
+        "name": "Whirlwind",
+        "authored": [
+          "0.57",
+          "0.8356",
+          "1.1712"
+        ],
+        "firing_type": "multi_hit",
+        "code": "berserker_stance_01_startskill03_finish02_realdata",
+        "stance": [
+          200010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 210260,
+        "xml_line": 944,
+        "name": "Whirlwind",
+        "authored": [
+          "0.57",
+          "0.8356",
+          "1.1712"
+        ],
+        "firing_type": "multi_hit",
+        "code": "berserker_stance_02_startskill01_finish01_realdata",
+        "stance": [
+          200020
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 210970,
+        "xml_line": 1645,
+        "name": "Whirlwind",
+        "authored": [
+          "0.57",
+          "0.8356",
+          "1.1712"
+        ],
+        "firing_type": "multi_hit",
+        "code": "berserker_stance_04_startskill03_finish03_realdata_change",
+        "stance": [
+          200040,
+          200060
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 211160,
+        "xml_line": 1807,
+        "name": "Whirlwind",
+        "authored": [
+          "0.57",
+          "0.8356",
+          "1.1712"
+        ],
+        "firing_type": "multi_hit",
+        "code": "berserker_stance_05_startskill03_qte03_realdata",
+        "stance": [
+          200050
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": false
+      }
+    ],
+    "ranger": [
+      {
+        "cid": 401020,
+        "xml_line": 2889,
+        "name": "Repeated Fire",
+        "authored": [
+          "0.102",
+          "0.32"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Stance_A_StanceSkill_01_QTESkill_01_MultiShot_Activate",
+        "stance": [
+          400010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 401070,
+        "xml_line": 2959,
+        "name": "Rapid Fire",
+        "authored": [
+          "0.4",
+          "0.6",
+          "0.8",
+          "1.0",
+          "1.2",
+          "1.4",
+          "1.6",
+          "1.8",
+          "2.0",
+          "2.2",
+          "2.4"
+        ],
+        "firing_type": "channeling",
+        "code": "Stance_A_StanceSkill_01_QTESkill_06_Fusillade_Activate",
+        "stance": [
+          400010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 401253,
+        "xml_line": 3169,
+        "name": "Shellfire",
+        "authored": [
+          "0",
+          "0.05",
+          "0.1"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Stance_A_StanceSkill_03_QTESkill_04_BrokenMentalD_Activate",
+        "stance": [
+          400010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 401280,
+        "xml_line": 3199,
+        "name": "Rain of Arrows",
+        "authored": [
+          "1.5",
+          "1.8",
+          "2.29",
+          "2.62",
+          "2.95",
+          "3.53",
+          "4.175",
+          "4.76",
+          "5.31",
+          "5.9",
+          "6.46",
+          "7.1"
+        ],
+        "firing_type": "channeling",
+        "code": "Stance_A_StanceSkill_03_QTESkill_06_ShowerofArrow_Activate",
+        "stance": [
+          400010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 402040,
+        "xml_line": 3279,
+        "name": "Repeated Fire",
+        "authored": [
+          "0.102",
+          "0.32"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Stance_B_StanceSkill_01_QTESkill_03_MultiShot_Activate",
+        "stance": [
+          400020
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 402230,
+        "xml_line": 3511,
+        "name": "Repeated Fire",
+        "authored": [
+          "0.102",
+          "0.32"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Stance_B_StanceSkill_03_QTESkill_02_MultiShot_Activate",
+        "stance": [
+          400020
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 403070,
+        "xml_line": 3681,
+        "name": "Rapid Fire",
+        "authored": [
+          "0.4",
+          "0.6",
+          "0.8",
+          "1.0",
+          "1.2",
+          "1.4",
+          "1.6",
+          "1.8",
+          "2.0",
+          "2.2",
+          "2.4"
+        ],
+        "firing_type": "channeling",
+        "code": "Stance_C_StanceSkill_01_QTESkill_06_Fusillade_Activate",
+        "stance": [
+          400030
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 403330,
+        "xml_line": 3844,
+        "name": "Repeated Fire",
+        "authored": [
+          "0.102",
+          "0.32"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Stance_C_StanceSkill_02_MultiShot_Activate",
+        "stance": [
+          400030
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 404120,
+        "xml_line": 4051,
+        "name": "Repeated Fire",
+        "authored": [
+          "0.102",
+          "0.32"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Stance_D_StanceSkill_02_QTESkill_01_MultiShot_Activate",
+        "stance": [
+          400040,
+          400060
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 404180,
+        "xml_line": 4108,
+        "name": "Rapid Fire",
+        "authored": [
+          "0.4",
+          "0.6",
+          "0.8",
+          "1.0",
+          "1.2",
+          "1.4",
+          "1.6",
+          "1.8",
+          "2.0",
+          "2.2",
+          "2.4"
+        ],
+        "firing_type": "channeling",
+        "code": "Stance_D_StanceSkill_02_Fusillade_Activate",
+        "stance": [
+          400040,
+          400060
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 405020,
+        "xml_line": 4228,
+        "name": "Shellfire",
+        "authored": [
+          "0",
+          "0.05",
+          "0.1"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Stance_E_StanceSkill_01_QTESkill_01_BrokenMentalD_Activate",
+        "stance": [
+          400050
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 405050,
+        "xml_line": 4258,
+        "name": "Shellfire",
+        "authored": [
+          "0",
+          "0.05",
+          "0.1"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Stance_E_StanceSkill_01_QTESkill_04_BrokenMentalD_Activate",
+        "stance": [
+          400050
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 405150,
+        "xml_line": 4329,
+        "name": "Rapid Fire",
+        "authored": [
+          "0.4",
+          "0.6",
+          "0.8",
+          "1.0",
+          "1.2",
+          "1.4",
+          "1.6",
+          "1.8",
+          "2.0",
+          "2.2",
+          "2.4"
+        ],
+        "firing_type": "channeling",
+        "code": "Stance_E_StanceSkill_02_QTESkill_04_Fusillade_Activate",
+        "stance": [
+          400050
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 405220,
+        "xml_line": 4369,
+        "name": "Repeated Fire",
+        "authored": [
+          "0.102",
+          "0.32"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Stance_E_StanceSkill_03_QTESkill_01_MultiShot_Activate",
+        "stance": [
+          400050
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 405260,
+        "xml_line": 4409,
+        "name": "Repeated Fire",
+        "authored": [
+          "0.102",
+          "0.32"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Stance_E_StanceSkill_03_QTESkill_05_MultiShot_Activate",
+        "stance": [
+          400050
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      }
+    ],
+    "mage": [
+      {
+        "cid": 541230,
+        "xml_line": 6820,
+        "name": "Blizzard",
+        "authored": [
+          "1",
+          "1.5",
+          "2",
+          "2.5",
+          "3",
+          "3.5",
+          "4",
+          "4.5",
+          "5",
+          "5.5",
+          "6",
+          "6.5",
+          "7"
+        ],
+        "firing_type": "channeling",
+        "code": "Ma_Blizzard_s2",
+        "stance": [
+          502
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541231,
+        "xml_line": 6830,
+        "name": "Blizzard",
+        "authored": [
+          "1",
+          "1.5",
+          "2",
+          "2.5",
+          "3",
+          "3.5",
+          "4",
+          "4.5",
+          "5",
+          "5.5",
+          "6",
+          "6.5",
+          "7"
+        ],
+        "firing_type": "channeling",
+        "code": "Ma_Blizzard_s5",
+        "stance": [
+          505
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541232,
+        "xml_line": 6840,
+        "name": "Blizzard",
+        "authored": [
+          "1",
+          "1.5",
+          "2",
+          "2.5",
+          "3",
+          "3.5",
+          "4",
+          "4.5",
+          "5",
+          "5.5",
+          "6",
+          "6.5",
+          "7"
+        ],
+        "firing_type": "channeling",
+        "code": "Ma_Blizzard_s6",
+        "stance": [
+          506
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541260,
+        "xml_line": 6924,
+        "name": "Chain Lightning",
+        "authored": [
+          "0.4",
+          "0.55",
+          "0.7",
+          "0.85",
+          "1.0"
+        ],
+        "firing_type": "chain_shooting",
+        "code": "Ma_ChainLightning_s3",
+        "stance": [
+          503
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541262,
+        "xml_line": 6944,
+        "name": "Chain Lightning",
+        "authored": [
+          "0.4",
+          "0.55",
+          "0.7",
+          "0.85",
+          "1.0"
+        ],
+        "firing_type": "chain_shooting",
+        "code": "Ma_ChainLightning_s3_1",
+        "stance": [
+          503
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541264,
+        "xml_line": 6964,
+        "name": "Chain Lightning",
+        "authored": [
+          "0.4",
+          "0.55",
+          "0.7",
+          "0.85",
+          "1.0"
+        ],
+        "firing_type": "chain_shooting",
+        "code": "Ma_ChainLightning_s6",
+        "stance": [
+          506
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541330,
+        "xml_line": 7185,
+        "name": "Piercing Wind",
+        "authored": [
+          "0",
+          "0.5",
+          "1",
+          "1.5",
+          "2",
+          "2.5",
+          "3",
+          "3.5",
+          "4",
+          "4.5",
+          "5",
+          "5.5"
+        ],
+        "firing_type": "channeling",
+        "code": "Ma_Jangpung_s3",
+        "stance": [
+          503
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.5",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541331,
+        "xml_line": 7195,
+        "name": "Piercing Wind",
+        "authored": [
+          "0",
+          "0.5",
+          "1",
+          "1.5",
+          "2",
+          "2.5",
+          "3",
+          "3.5",
+          "4",
+          "4.5",
+          "5",
+          "5.5"
+        ],
+        "firing_type": "channeling",
+        "code": "Ma_Jangpung_s5",
+        "stance": [
+          505
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.5",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541340,
+        "xml_line": 7205,
+        "name": "Typhoon",
+        "authored": [
+          "0.5",
+          "1",
+          "1.5",
+          "2",
+          "2.5",
+          "3",
+          "3.5",
+          "4",
+          "4.5",
+          "5",
+          "5.5",
+          "6",
+          "6.5",
+          "7",
+          "7.5"
+        ],
+        "firing_type": "channeling",
+        "code": "Ma_Typhoon_s3",
+        "stance": [
+          503
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541341,
+        "xml_line": 7215,
+        "name": "Typhoon",
+        "authored": [
+          "0.5",
+          "1",
+          "1.5",
+          "2",
+          "2.5",
+          "3",
+          "3.5",
+          "4",
+          "4.5",
+          "5",
+          "5.5",
+          "6",
+          "6.5",
+          "7",
+          "7.5"
+        ],
+        "firing_type": "channeling",
+        "code": "Ma_Typhoon_s6",
+        "stance": [
+          506
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541360,
+        "xml_line": 7258,
+        "name": "Ice Flame",
+        "authored": [
+          "0.4",
+          "0.6"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Ma_FireIce_s4",
+        "stance": [
+          504
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": true
+      },
+      {
+        "cid": 541361,
+        "xml_line": 7269,
+        "name": "Ice Flame",
+        "authored": [
+          "0.4",
+          "0.6"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Ma_FireIce_s6",
+        "stance": [
+          506
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.01",
+        "installed_scheduler_selects_launchMoment": true
+      }
+    ],
+    "paladin": [
+      {
+        "cid": 751330,
+        "xml_line": 8134,
+        "name": "Sacrificial Plea",
+        "authored": [
+          "1",
+          "1.9",
+          "2.8",
+          "3.7",
+          "4.6",
+          "5.5"
+        ],
+        "firing_type": "channeling",
+        "code": "paladin_stance_03_startskill01_finish02_realdata",
+        "stance": [
+          700030
+        ],
+        "damage": false,
+        "healing": true,
+        "applyMoment": "0.5",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 751440,
+        "xml_line": 8199,
+        "name": "Sacrificial Plea",
+        "authored": [
+          "1",
+          "1.9",
+          "2.8",
+          "3.7",
+          "4.6",
+          "5.5"
+        ],
+        "firing_type": "channeling",
+        "code": "paladin_stance_04_startskill01_realdata",
+        "stance": [
+          700040,
+          700060
+        ],
+        "damage": false,
+        "healing": true,
+        "applyMoment": "0.5",
+        "installed_scheduler_selects_launchMoment": false
+      }
+    ],
+    "assassin": [
+      {
+        "cid": 1310020,
+        "xml_line": 12857,
+        "name": "Hack",
+        "authored": [
+          "0.12",
+          "0.36"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_01_startskill01_qte01_realdata",
+        "stance": [
+          300010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310030,
+        "xml_line": 12870,
+        "name": "Double Slash",
+        "authored": [
+          "0.18",
+          "0.457"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_01_startskill01_qte02_realdata",
+        "stance": [
+          300010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310040,
+        "xml_line": 12883,
+        "name": "Sordid Strike",
+        "authored": [
+          "0.12",
+          "0.48"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_01_startskill01_qte03_realdata",
+        "stance": [
+          300010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310110,
+        "xml_line": 12956,
+        "name": "Hack",
+        "authored": [
+          "0.12",
+          "0.36"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_01_startskill02_qte03_realdata",
+        "stance": [
+          300010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310130,
+        "xml_line": 12976,
+        "name": "Shadow Dance",
+        "authored": [
+          "0.078",
+          "0.3211",
+          "0.5953",
+          "0.919",
+          "1.2793",
+          "2.05"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Assassin_stance_01_startskill02_finish02_realdata",
+        "stance": [
+          300010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.1",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310150,
+        "xml_line": 12987,
+        "name": "Shadow Slash",
+        "authored": [
+          "0.04",
+          "0.135"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_01_startskill03_realdata",
+        "stance": [
+          300010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.33",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310160,
+        "xml_line": 13000,
+        "name": "Double Slash",
+        "authored": [
+          "0.18",
+          "0.457"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_01_startskill03_qte01_realdata",
+        "stance": [
+          300010
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310230,
+        "xml_line": 13074,
+        "name": "Sordid Strike",
+        "authored": [
+          "0.12",
+          "0.48"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_02_startskill01_qte01_realdata",
+        "stance": [
+          300020
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310290,
+        "xml_line": 13135,
+        "name": "Hack",
+        "authored": [
+          "0.12",
+          "0.36"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_02_startskill02_realdata",
+        "stance": [
+          300020
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310300,
+        "xml_line": 13148,
+        "name": "Hack",
+        "authored": [
+          "0.12",
+          "0.36"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_02_startskill02_qte01_realdata",
+        "stance": [
+          300020
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310310,
+        "xml_line": 13161,
+        "name": "Double Slash",
+        "authored": [
+          "0.18",
+          "0.457"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_02_startskill02_qte02_realdata",
+        "stance": [
+          300020
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310410,
+        "xml_line": 13267,
+        "name": "Shadow Slash",
+        "authored": [
+          "0.04",
+          "0.135"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_02_startskill03_finish02_realdata",
+        "stance": [
+          300020
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.33",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310540,
+        "xml_line": 13407,
+        "name": "Shadow Slash",
+        "authored": [
+          "0.04",
+          "0.135"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_03_startskill02_finish01_realdata",
+        "stance": [
+          300030
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.33",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310590,
+        "xml_line": 13455,
+        "name": "Hack",
+        "authored": [
+          "0.12",
+          "0.36"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_03_startskill03_qte02_realdata",
+        "stance": [
+          300030
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310620,
+        "xml_line": 13488,
+        "name": "Shadow Dance",
+        "authored": [
+          "0.078",
+          "0.3211",
+          "0.5953",
+          "0.919",
+          "1.2793",
+          "2.05"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Assassin_stance_03_startskill03_finish02_realdata",
+        "stance": [
+          300030
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.1",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310630,
+        "xml_line": 13492,
+        "name": "Shadow Slash",
+        "authored": [
+          "0.04",
+          "0.135"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_03_startskill03_finish03_realdata",
+        "stance": [
+          300030
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.33",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310650,
+        "xml_line": 13512,
+        "name": "Hack",
+        "authored": [
+          "0.12",
+          "0.36"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_04_startskill01_qte01_realdata",
+        "stance": [
+          300040,
+          300060
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310670,
+        "xml_line": 13538,
+        "name": "Double Slash",
+        "authored": [
+          "0.18",
+          "0.457"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_04_startskill01_qte03_realdata",
+        "stance": [
+          300040,
+          300060
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310780,
+        "xml_line": 13647,
+        "name": "Shadow Slash",
+        "authored": [
+          "0.04",
+          "0.135"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_04_startskill03_realdata",
+        "stance": [
+          300040,
+          300060
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.33",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310830,
+        "xml_line": 13706,
+        "name": "Sordid Strike",
+        "authored": [
+          "0.12",
+          "0.48"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Assassin_stance_04_startskill03_finish02_realdata",
+        "stance": [
+          300040,
+          300060
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.2",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1310870,
+        "xml_line": 14027,
+        "name": "Shadow Slash",
+        "authored": [
+          "0.04",
+          "0.135"
+        ],
+        "firing_type": "multi_strike",
+        "code": "Assassin_stance_05_startskill01_qte02_realdata",
+        "stance": [
+          300050
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.33",
+        "installed_scheduler_selects_launchMoment": false
+      },
+      {
+        "cid": 1311030,
+        "xml_line": 14201,
+        "name": "Shadow Dance",
+        "authored": [
+          "0.078",
+          "0.3211",
+          "0.5953",
+          "0.919",
+          "1.2793",
+          "2.05"
+        ],
+        "firing_type": "multi_hit",
+        "code": "Assassin_stance_05_startskill03_finish01_realdata",
+        "stance": [
+          300050
+        ],
+        "damage": true,
+        "healing": false,
+        "applyMoment": "0.1",
+        "installed_scheduler_selects_launchMoment": false
+      }
+    ]
+  },
+  "archive_control": {
+    "earlier_3_5_0_0_round": {
+      "id": "UXkTZcyhLes",
+      "date": "2019-04-03",
+      "time_s": [
+        1574.8,
+        1577.73
+      ],
+      "frames": [
+        47244,
+        47332
+      ],
+      "candidate_float_pair": [
+        1544,
+        1880
+      ],
+      "selected_HP_all_checked": [
+        27479,
+        31602
+      ],
+      "scope": "Do not divide the two numbers. Exact selected target HP stays unchanged through those floats.",
+      "proof": "castra-shadow-dance-second-activation-target-hp.png",
+      "selected_player": "Krystias",
+      "proof_sha256": "e031dc4e5b7f2b98163facc7d2d068d51d935413ae04afad633cef1c163da58e"
+    },
+    "double_slash": {
+      "id": "ObcI1luEnb0",
+      "date": "2018-09-22",
+      "frames_s": [
+        50.8,
+        51.1
+      ],
+      "damage": [
+        2268,
+        1115
+      ],
+      "outcomes": [
+        "critical",
+        "ordinary"
+      ],
+      "scope": "Historical target dummy, not PvP. Separate outcomes observed. No proof of independence or equal chance."
+    },
+    "priority": "Recover the second Double Slash scheduling phase, bind each result outcome separately and verify damage allocation before applying to other skills."
+  }
+}

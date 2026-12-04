@@ -1,0 +1,4767 @@
+{
+  "scope": "База Bless Unleashed V3 как источник реконструкции Bless Online Steam 3910747. Шесть классов, без экипировки и эффектов.",
+  "status": "Подготовлен блок базовой прогрессии. Остальные формулы и классовые ресурсы открыты.",
+  "source_decision": "G:/Мой диск/Bless Online Resurrection/OWNER-DECISIONS.md:26",
+  "game_versions": {
+    "target_steam": 3910747,
+    "donor_server_cl": 63683,
+    "donor_client_cl": 64408
+  },
+  "sources": {
+    "donor_base_to_45": {
+      "path": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-v3-MediaFire/live-measurements/stat-growth/v3-six-class-parameters.json",
+      "sha256": "13c6cab25a10b919494a0b21c944d9996ecb2a77709f4e1e3b4ec2e2ba637fd6"
+    },
+    "donor_neutral_table_to_60": {
+      "path": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-v3-MediaFire/live-measurements/stat-growth/v3-neutral-profile.csv",
+      "sha256": "35f047a880b63b85b47f4a948bd0c647045a75085bb2fb24a4dae720d88b9d96"
+    },
+    "donor_v3_july_equality": {
+      "path": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-v3-MediaFire/live-measurements/stat-growth/provenance.json",
+      "sha256": "04c4a5046d22125ae9741b32fa33cfb08b29ab435538cab09909228a9a11ff8d"
+    },
+    "donor_native_formula_catalog": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/donor-conversions/formula-catalog.json",
+      "sha256": "2f61cc41019afd227df6e6248ae10b7e8f6360e31fdc0a773b44580833d09e43"
+    },
+    "original_observed_level_transitions": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/original-observed-primary-growth-index.json",
+      "sha256": "3c5ef41d22396572dc6580711e3ff59f218e739a1a1b13146693424cfcf92550"
+    },
+    "original_conditional_anchor_rows": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/original-steam-base-primary-target-levels.json",
+      "sha256": "cb561a68cf38cda28165dba6db64404871e9580fed284dfe8517ca426b83e7d6"
+    }
+  },
+  "level_policy": {
+    "1_45": "Точная строка класса и уровня из V3, с пометкой legacy для Ассасина и Паладина.",
+    "46_50": "Реконструкция по уже поставляемым строкам PCInfo V3. Источник вне игрового предела V3. Уровень и пять атрибутов выбираются по строке, прибавка является разностью с предыдущим уровнем.",
+    "max_hp": "В донорском расчёте MaxHP = 5 × Выносливость. У Стража, Берсерка, Лучника и Мага с 46 по 50 уровень Выносливость остаётся на значении 45-го уровня, главный боевой атрибут растёт. У Ассасина и Паладина продолжают расти оба поля.",
+    "two_mana_names": "V3 MaxCost дан как параметр донора. Maximum Mana и отдельные ресурсы Steam 3910747 сверяются по контексту класса.",
+    "temporary_project_overrides": {
+      "guardian_existing_hp_grant": "Существующий персонажный минимум применяется к базе до модификаторов, итоговый абсолютный минимум и Cheer сохраняются согласно №1635.",
+      "paladin_local_mana": "100 × PCLevel + бонус MaxCost надетых предметов, регенерация 5/с согласно №1619. Это временное решение проекта.",
+      "references": [
+        "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/1635",
+        "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/1619"
+      ]
+    },
+    "build_number_differences": "Замеры группируются по периоду публикации. Совпадение отдельных полей или приростов оценивается на точных уровнях.",
+    "profile_boundary": "Боевые коэффициенты, прогрессия XP, Frenzy, Stability, Knowledge и ресурсы класса описываются отдельными контрактами. Изолированные абсолютные замеры требуют согласованной кривой и учёта предметов перед объединением."
+  },
+  "classes": {
+    "guardian": {
+      "source_class": "GuardianInfo",
+      "legacy_rows": false,
+      "selected_attack_primary": "strength",
+      "level_45_reference": {
+        "Strength": 2460,
+        "Agility": 0,
+        "Intelligence": 0,
+        "Wisdom": 0,
+        "Vitality": 3223,
+        "AttackPower": 2460,
+        "MaxHP": 16115,
+        "HPRegen": 0.0,
+        "MaxCost": 15969.2724609375,
+        "CostRegenInput": 1996.1650390625
+      },
+      "levels_46_50": {
+        "46": {
+          "pcinfo_xml_child_ordinal": 2014,
+          "values": {
+            "Strength": 2563,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3223,
+            "AttackPower": 2563,
+            "MaxHP": 16115,
+            "HPRegen": 0.0,
+            "MaxCost": 15969.2724609375,
+            "CostRegenInput": 1996.1650390625
+          },
+          "level_up_delta": {
+            "Strength": 103,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 103,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "47": {
+          "pcinfo_xml_child_ordinal": 2015,
+          "values": {
+            "Strength": 2669,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3223,
+            "AttackPower": 2669,
+            "MaxHP": 16115,
+            "HPRegen": 0.0,
+            "MaxCost": 15969.2724609375,
+            "CostRegenInput": 1996.1650390625
+          },
+          "level_up_delta": {
+            "Strength": 106,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 106,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "48": {
+          "pcinfo_xml_child_ordinal": 2016,
+          "values": {
+            "Strength": 2777,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3223,
+            "AttackPower": 2777,
+            "MaxHP": 16115,
+            "HPRegen": 0.0,
+            "MaxCost": 15969.2724609375,
+            "CostRegenInput": 1996.1650390625
+          },
+          "level_up_delta": {
+            "Strength": 108,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 108,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "49": {
+          "pcinfo_xml_child_ordinal": 2017,
+          "values": {
+            "Strength": 2887,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3223,
+            "AttackPower": 2887,
+            "MaxHP": 16115,
+            "HPRegen": 0.0,
+            "MaxCost": 15969.2724609375,
+            "CostRegenInput": 1996.1650390625
+          },
+          "level_up_delta": {
+            "Strength": 110,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 110,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "50": {
+          "pcinfo_xml_child_ordinal": 2018,
+          "values": {
+            "Strength": 3000,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3223,
+            "AttackPower": 3000,
+            "MaxHP": 16115,
+            "HPRegen": 0.0,
+            "MaxCost": 15969.2724609375,
+            "CostRegenInput": 1996.1650390625
+          },
+          "level_up_delta": {
+            "Strength": 113,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 113,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        }
+      }
+    },
+    "berserker": {
+      "source_class": "BerserkerInfo",
+      "legacy_rows": false,
+      "selected_attack_primary": "strength",
+      "level_45_reference": {
+        "Strength": 2460,
+        "Agility": 0,
+        "Intelligence": 0,
+        "Wisdom": 0,
+        "Vitality": 3062,
+        "AttackPower": 2460,
+        "MaxHP": 15310,
+        "HPRegen": 0.0,
+        "MaxCost": 0.0,
+        "CostRegenInput": 0.0
+      },
+      "levels_46_50": {
+        "46": {
+          "pcinfo_xml_child_ordinal": 2074,
+          "values": {
+            "Strength": 2563,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3062,
+            "AttackPower": 2563,
+            "MaxHP": 15310,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 103,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 103,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "47": {
+          "pcinfo_xml_child_ordinal": 2075,
+          "values": {
+            "Strength": 2669,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3062,
+            "AttackPower": 2669,
+            "MaxHP": 15310,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 106,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 106,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "48": {
+          "pcinfo_xml_child_ordinal": 2076,
+          "values": {
+            "Strength": 2777,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3062,
+            "AttackPower": 2777,
+            "MaxHP": 15310,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 108,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 108,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "49": {
+          "pcinfo_xml_child_ordinal": 2077,
+          "values": {
+            "Strength": 2887,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3062,
+            "AttackPower": 2887,
+            "MaxHP": 15310,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 110,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 110,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "50": {
+          "pcinfo_xml_child_ordinal": 2078,
+          "values": {
+            "Strength": 3000,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 3062,
+            "AttackPower": 3000,
+            "MaxHP": 15310,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 113,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 113,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        }
+      }
+    },
+    "assassin": {
+      "source_class": "AssassinInfo",
+      "legacy_rows": true,
+      "selected_attack_primary": "agility",
+      "level_45_reference": {
+        "Strength": 53,
+        "Agility": 102,
+        "Intelligence": 29,
+        "Wisdom": 29,
+        "Vitality": 119,
+        "AttackPower": 102,
+        "MaxHP": 595,
+        "HPRegen": 17.850000381469727,
+        "MaxCost": 0.0,
+        "CostRegenInput": 0.0
+      },
+      "levels_46_50": {
+        "46": {
+          "pcinfo_xml_child_ordinal": 2494,
+          "values": {
+            "Strength": 54,
+            "Agility": 104,
+            "Intelligence": 29,
+            "Wisdom": 29,
+            "Vitality": 121,
+            "AttackPower": 104,
+            "MaxHP": 605,
+            "HPRegen": 18.149999618530273,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 2,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 2,
+            "AttackPower": 2,
+            "MaxHP": 10,
+            "HPRegen": 0.2999992370605469,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "47": {
+          "pcinfo_xml_child_ordinal": 2495,
+          "values": {
+            "Strength": 55,
+            "Agility": 106,
+            "Intelligence": 30,
+            "Wisdom": 30,
+            "Vitality": 124,
+            "AttackPower": 106,
+            "MaxHP": 620,
+            "HPRegen": 18.600000381469727,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 2,
+            "Intelligence": 1,
+            "Wisdom": 1,
+            "Vitality": 3,
+            "AttackPower": 2,
+            "MaxHP": 15,
+            "HPRegen": 0.4500007629394531,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "48": {
+          "pcinfo_xml_child_ordinal": 2496,
+          "values": {
+            "Strength": 56,
+            "Agility": 108,
+            "Intelligence": 30,
+            "Wisdom": 30,
+            "Vitality": 126,
+            "AttackPower": 108,
+            "MaxHP": 630,
+            "HPRegen": 18.899999618530273,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 2,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 2,
+            "AttackPower": 2,
+            "MaxHP": 10,
+            "HPRegen": 0.2999992370605469,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "49": {
+          "pcinfo_xml_child_ordinal": 2497,
+          "values": {
+            "Strength": 57,
+            "Agility": 110,
+            "Intelligence": 31,
+            "Wisdom": 31,
+            "Vitality": 128,
+            "AttackPower": 110,
+            "MaxHP": 640,
+            "HPRegen": 19.19999885559082,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 2,
+            "Intelligence": 1,
+            "Wisdom": 1,
+            "Vitality": 2,
+            "AttackPower": 2,
+            "MaxHP": 10,
+            "HPRegen": 0.2999992370605469,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "50": {
+          "pcinfo_xml_child_ordinal": 2498,
+          "values": {
+            "Strength": 58,
+            "Agility": 112,
+            "Intelligence": 31,
+            "Wisdom": 31,
+            "Vitality": 130,
+            "AttackPower": 112,
+            "MaxHP": 650,
+            "HPRegen": 19.5,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 2,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 2,
+            "AttackPower": 2,
+            "MaxHP": 10,
+            "HPRegen": 0.3000011444091797,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        }
+      }
+    },
+    "ranger": {
+      "source_class": "RangerInfo",
+      "legacy_rows": false,
+      "selected_attack_primary": "agility",
+      "level_45_reference": {
+        "Strength": 0,
+        "Agility": 2460,
+        "Intelligence": 0,
+        "Wisdom": 0,
+        "Vitality": 2417,
+        "AttackPower": 2460,
+        "MaxHP": 12085,
+        "HPRegen": 0.0,
+        "MaxCost": 0.0,
+        "CostRegenInput": 0.0
+      },
+      "levels_46_50": {
+        "46": {
+          "pcinfo_xml_child_ordinal": 2374,
+          "values": {
+            "Strength": 0,
+            "Agility": 2563,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 2417,
+            "AttackPower": 2563,
+            "MaxHP": 12085,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 103,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 103,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "47": {
+          "pcinfo_xml_child_ordinal": 2375,
+          "values": {
+            "Strength": 0,
+            "Agility": 2669,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 2417,
+            "AttackPower": 2669,
+            "MaxHP": 12085,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 106,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 106,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "48": {
+          "pcinfo_xml_child_ordinal": 2376,
+          "values": {
+            "Strength": 0,
+            "Agility": 2777,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 2417,
+            "AttackPower": 2777,
+            "MaxHP": 12085,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 108,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 108,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "49": {
+          "pcinfo_xml_child_ordinal": 2377,
+          "values": {
+            "Strength": 0,
+            "Agility": 2887,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 2417,
+            "AttackPower": 2887,
+            "MaxHP": 12085,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 110,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 110,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "50": {
+          "pcinfo_xml_child_ordinal": 2378,
+          "values": {
+            "Strength": 0,
+            "Agility": 3000,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 2417,
+            "AttackPower": 3000,
+            "MaxHP": 12085,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 113,
+            "Intelligence": 0,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 113,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.0
+          }
+        }
+      }
+    },
+    "mage": {
+      "source_class": "MageInfo",
+      "legacy_rows": false,
+      "selected_attack_primary": "intelligence",
+      "level_45_reference": {
+        "Strength": 0,
+        "Agility": 0,
+        "Intelligence": 2460,
+        "Wisdom": 0,
+        "Vitality": 2256,
+        "AttackPower": 2460,
+        "MaxHP": 11280,
+        "HPRegen": 0.0,
+        "MaxCost": 34440.0,
+        "CostRegenInput": 0.0
+      },
+      "levels_46_50": {
+        "46": {
+          "pcinfo_xml_child_ordinal": 2194,
+          "values": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 2563,
+            "Wisdom": 0,
+            "Vitality": 2256,
+            "AttackPower": 2563,
+            "MaxHP": 11280,
+            "HPRegen": 0.0,
+            "MaxCost": 35882.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 103,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 103,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 1442.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "47": {
+          "pcinfo_xml_child_ordinal": 2195,
+          "values": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 2669,
+            "Wisdom": 0,
+            "Vitality": 2256,
+            "AttackPower": 2669,
+            "MaxHP": 11280,
+            "HPRegen": 0.0,
+            "MaxCost": 37366.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 106,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 106,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 1484.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "48": {
+          "pcinfo_xml_child_ordinal": 2196,
+          "values": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 2777,
+            "Wisdom": 0,
+            "Vitality": 2256,
+            "AttackPower": 2777,
+            "MaxHP": 11280,
+            "HPRegen": 0.0,
+            "MaxCost": 38878.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 108,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 108,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 1512.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "49": {
+          "pcinfo_xml_child_ordinal": 2197,
+          "values": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 2887,
+            "Wisdom": 0,
+            "Vitality": 2256,
+            "AttackPower": 2887,
+            "MaxHP": 11280,
+            "HPRegen": 0.0,
+            "MaxCost": 40418.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 110,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 110,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 1540.0,
+            "CostRegenInput": 0.0
+          }
+        },
+        "50": {
+          "pcinfo_xml_child_ordinal": 2198,
+          "values": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 3000,
+            "Wisdom": 0,
+            "Vitality": 2256,
+            "AttackPower": 3000,
+            "MaxHP": 11280,
+            "HPRegen": 0.0,
+            "MaxCost": 42000.0,
+            "CostRegenInput": 0.0
+          },
+          "level_up_delta": {
+            "Strength": 0,
+            "Agility": 0,
+            "Intelligence": 113,
+            "Wisdom": 0,
+            "Vitality": 0,
+            "AttackPower": 113,
+            "MaxHP": 0,
+            "HPRegen": 0.0,
+            "MaxCost": 1582.0,
+            "CostRegenInput": 0.0
+          }
+        }
+      }
+    },
+    "paladin": {
+      "source_class": "PaladinInfo",
+      "legacy_rows": true,
+      "selected_attack_primary": "strength",
+      "level_45_reference": {
+        "Strength": 54,
+        "Agility": 29,
+        "Intelligence": 29,
+        "Wisdom": 102,
+        "Vitality": 158,
+        "AttackPower": 54,
+        "MaxHP": 790,
+        "HPRegen": 23.69999885559082,
+        "MaxCost": 406.0,
+        "CostRegenInput": 16.200000762939453
+      },
+      "levels_46_50": {
+        "46": {
+          "pcinfo_xml_child_ordinal": 2314,
+          "values": {
+            "Strength": 55,
+            "Agility": 29,
+            "Intelligence": 29,
+            "Wisdom": 104,
+            "Vitality": 161,
+            "AttackPower": 55,
+            "MaxHP": 805,
+            "HPRegen": 24.149999618530273,
+            "MaxCost": 406.0,
+            "CostRegenInput": 16.5
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 2,
+            "Vitality": 3,
+            "AttackPower": 1,
+            "MaxHP": 15,
+            "HPRegen": 0.4500007629394531,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.2999992370605469
+          }
+        },
+        "47": {
+          "pcinfo_xml_child_ordinal": 2315,
+          "values": {
+            "Strength": 56,
+            "Agility": 30,
+            "Intelligence": 30,
+            "Wisdom": 106,
+            "Vitality": 164,
+            "AttackPower": 56,
+            "MaxHP": 820,
+            "HPRegen": 24.600000381469727,
+            "MaxCost": 420.0,
+            "CostRegenInput": 16.80000114440918
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 1,
+            "Intelligence": 1,
+            "Wisdom": 2,
+            "Vitality": 3,
+            "AttackPower": 1,
+            "MaxHP": 15,
+            "HPRegen": 0.4500007629394531,
+            "MaxCost": 14.0,
+            "CostRegenInput": 0.3000011444091797
+          }
+        },
+        "48": {
+          "pcinfo_xml_child_ordinal": 2316,
+          "values": {
+            "Strength": 57,
+            "Agility": 30,
+            "Intelligence": 30,
+            "Wisdom": 108,
+            "Vitality": 167,
+            "AttackPower": 57,
+            "MaxHP": 835,
+            "HPRegen": 25.049999237060547,
+            "MaxCost": 420.0,
+            "CostRegenInput": 17.100000381469727
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 2,
+            "Vitality": 3,
+            "AttackPower": 1,
+            "MaxHP": 15,
+            "HPRegen": 0.4499988555908203,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.2999992370605469
+          }
+        },
+        "49": {
+          "pcinfo_xml_child_ordinal": 2317,
+          "values": {
+            "Strength": 58,
+            "Agility": 31,
+            "Intelligence": 31,
+            "Wisdom": 110,
+            "Vitality": 170,
+            "AttackPower": 58,
+            "MaxHP": 850,
+            "HPRegen": 25.5,
+            "MaxCost": 434.0,
+            "CostRegenInput": 17.400001525878906
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 1,
+            "Intelligence": 1,
+            "Wisdom": 2,
+            "Vitality": 3,
+            "AttackPower": 1,
+            "MaxHP": 15,
+            "HPRegen": 0.4500007629394531,
+            "MaxCost": 14.0,
+            "CostRegenInput": 0.3000011444091797
+          }
+        },
+        "50": {
+          "pcinfo_xml_child_ordinal": 2318,
+          "values": {
+            "Strength": 59,
+            "Agility": 31,
+            "Intelligence": 31,
+            "Wisdom": 112,
+            "Vitality": 173,
+            "AttackPower": 59,
+            "MaxHP": 865,
+            "HPRegen": 25.94999885559082,
+            "MaxCost": 434.0,
+            "CostRegenInput": 17.700000762939453
+          },
+          "level_up_delta": {
+            "Strength": 1,
+            "Agility": 0,
+            "Intelligence": 0,
+            "Wisdom": 2,
+            "Vitality": 3,
+            "AttackPower": 1,
+            "MaxHP": 15,
+            "HPRegen": 0.4499988555908203,
+            "MaxCost": 0.0,
+            "CostRegenInput": 0.2999992370605469
+          }
+        }
+      }
+    }
+  },
+  "historical_level_delta_comparison": {
+    "summaries_by_class": {
+      "guardian": {
+        "source_rows_by_scope": {
+          "historical_steam": 10
+        },
+        "field_comparison": {
+          "Strength": {
+            "different": 10
+          },
+          "Agility": {
+            "different": 7
+          },
+          "Intelligence": {
+            "different": 6
+          },
+          "Wisdom": {
+            "different": 6
+          },
+          "Vitality": {
+            "different": 10
+          }
+        }
+      },
+      "berserker": {
+        "source_rows_by_scope": {
+          "historical_steam": 10
+        },
+        "field_comparison": {
+          "Strength": {
+            "different": 10
+          },
+          "Agility": {
+            "different": 8
+          },
+          "Intelligence": {
+            "different": 5
+          },
+          "Wisdom": {
+            "different": 5
+          },
+          "Vitality": {
+            "different": 10
+          }
+        }
+      },
+      "assassin": {
+        "source_rows_by_scope": {
+          "historical_steam": 11
+        },
+        "field_comparison": {
+          "Strength": {
+            "equal": 10
+          },
+          "Agility": {
+            "equal": 10
+          },
+          "Intelligence": {
+            "equal": 4
+          },
+          "Wisdom": {
+            "equal": 5
+          },
+          "Vitality": {
+            "equal": 11
+          }
+        }
+      },
+      "ranger": {
+        "source_rows_by_scope": {
+          "historical_steam": 11
+        },
+        "field_comparison": {
+          "Strength": {
+            "different": 8
+          },
+          "Agility": {
+            "different": 11
+          },
+          "Intelligence": {
+            "different": 5
+          },
+          "Wisdom": {
+            "different": 5
+          },
+          "Vitality": {
+            "different": 11
+          }
+        }
+      },
+      "mage": {
+        "source_rows_by_scope": {
+          "historical_steam": 6,
+          "final_steam_public_build_window": 7
+        },
+        "field_comparison": {
+          "Strength": {
+            "different": 5,
+            "equal": 3
+          },
+          "Agility": {
+            "different": 9,
+            "equal": 2
+          },
+          "Intelligence": {
+            "different": 12
+          },
+          "Wisdom": {
+            "different": 13
+          },
+          "Vitality": {
+            "different": 13
+          }
+        }
+      },
+      "paladin": {
+        "source_rows_by_scope": {
+          "final_steam_public_build_window": 19
+        },
+        "field_comparison": {
+          "Strength": {
+            "equal": 15,
+            "different": 4
+          },
+          "Agility": {
+            "equal": 19
+          },
+          "Intelligence": {
+            "equal": 15,
+            "different": 4
+          },
+          "Wisdom": {
+            "equal": 19
+          },
+          "Vitality": {
+            "equal": 19
+          }
+        }
+      }
+    },
+    "observations": [
+      {
+        "class": "guardian",
+        "from": 1,
+        "to": 2,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level1-3-april-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Vitality": 4,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 7,
+          "Agility": 0,
+          "Vitality": 18
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "guardian",
+        "from": 2,
+        "to": 3,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level1-3-april-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3
+        },
+        "donor_delta": {
+          "Strength": 9,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 20
+        },
+        "comparison": {
+          "Strength": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "guardian",
+        "from": 3,
+        "to": 5,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level3-5-and9-10-april-growth.json",
+        "historic_printed_delta": {
+          "Strength": 4,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 6,
+          "Stability": 2
+        },
+        "donor_delta": {
+          "Strength": 25,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 48
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "guardian",
+        "from": 5,
+        "to": 6,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level5-11-april-growth-followup.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Vitality": 3,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 15,
+          "Agility": 0,
+          "Vitality": 27
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "guardian",
+        "from": 6,
+        "to": 7,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level5-11-april-growth-followup.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3
+        },
+        "donor_delta": {
+          "Strength": 18,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 31
+        },
+        "comparison": {
+          "Strength": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "guardian",
+        "from": 7,
+        "to": 8,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level5-11-april-growth-followup.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Vitality": 3,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 20,
+          "Agility": 0,
+          "Vitality": 32
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "guardian",
+        "from": 8,
+        "to": 9,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level5-11-april-growth-followup.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 22,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 35
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "guardian",
+        "from": 9,
+        "to": 10,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level3-5-and9-10-april-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Vitality": 3,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 25,
+          "Agility": 0,
+          "Vitality": 38
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "guardian",
+        "from": 10,
+        "to": 11,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level5-11-april-growth-followup.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3
+        },
+        "donor_delta": {
+          "Strength": 26,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 40
+        },
+        "comparison": {
+          "Strength": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "guardian",
+        "from": 12,
+        "to": 13,
+        "source_scope": "historical_steam",
+        "evidence": "guardian-level12-13-april-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 31,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 45
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 1,
+        "to": 2,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-level1-2-early-access-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 7,
+          "Agility": 0,
+          "Vitality": 17
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 1,
+        "to": 3,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-level1-3-oct2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 4,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 6,
+          "Frenzy": 3
+        },
+        "donor_delta": {
+          "Strength": 16,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 36
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 3,
+        "to": 4,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-level3-4-early-access-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 11,
+          "Agility": 0,
+          "Vitality": 22
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 3,
+        "to": 4,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-late2018-early-base-vitality-reconciliation.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 11,
+          "Agility": 0,
+          "Vitality": 22
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 4,
+        "to": 5,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-level4-5-may2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 2
+        },
+        "donor_delta": {
+          "Strength": 14,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 24
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 4,
+        "to": 5,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-level4-5-april2019-growth-and-level5-panel.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 2
+        },
+        "donor_delta": {
+          "Strength": 14,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 24
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 6,
+        "to": 7,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-level6-7-may2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Frenzy": 2
+        },
+        "donor_delta": {
+          "Strength": 18,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 29
+        },
+        "comparison": {
+          "Strength": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 9,
+        "to": 10,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-level9-10-may2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 25,
+          "Agility": 0,
+          "Vitality": 36
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 9,
+        "to": 10,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-level9-10-dec2018-himari-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 25,
+          "Agility": 0,
+          "Vitality": 36
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "berserker",
+        "from": 14,
+        "to": 15,
+        "source_scope": "historical_steam",
+        "evidence": "berserker-level14-15-may2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 2
+        },
+        "donor_delta": {
+          "Strength": 36,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 47
+        },
+        "comparison": {
+          "Strength": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 1,
+        "to": 2,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level1-2-aug2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 2,
+        "to": 3,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level2-3-aug2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 3,
+        "to": 4,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level3-4-aug2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 4,
+        "to": 5,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level4-7-aug2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 5,
+        "to": 6,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level4-7-aug2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 6,
+        "to": 7,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level6-7-aug2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 7,
+        "to": 8,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level7-8-augsep2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 8,
+        "to": 9,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level8-9-augsep2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 9,
+        "to": 10,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level9-10-augsep2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 10,
+        "to": 11,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level10-11-augsep2018-growth.json",
+        "historic_printed_delta": {
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Wisdom": 1,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "assassin",
+        "from": 11,
+        "to": 12,
+        "source_scope": "historical_steam",
+        "evidence": "assassin-level11-12-sep2018-growth-equipment.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 1,
+        "to": 2,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level1-3-april-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 7,
+          "Vitality": 13
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 2,
+        "to": 3,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level1-3-april-growth.json",
+        "historic_printed_delta": {
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Agility": 9,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 15
+        },
+        "comparison": {
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 3,
+        "to": 4,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level3-4-april-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 3,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 11,
+          "Vitality": 18
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 4,
+        "to": 5,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level4-5-april-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 14,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 18
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 5,
+        "to": 6,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level5-6-june2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 15,
+          "Vitality": 21
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 6,
+        "to": 7,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level6-7-june2018-growth.json",
+        "historic_printed_delta": {
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Agility": 18,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 23
+        },
+        "comparison": {
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 7,
+        "to": 8,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 20,
+          "Vitality": 24
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 8,
+        "to": 9,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 22,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 26
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 9,
+        "to": 10,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 25,
+          "Vitality": 29
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 10,
+        "to": 11,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+        "historic_printed_delta": {
+          "Agility": 2,
+          "Intelligence": 1,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Agility": 26,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 30
+        },
+        "comparison": {
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "ranger",
+        "from": 9,
+        "to": 10,
+        "source_scope": "historical_steam",
+        "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 2,
+          "Vitality": 2,
+          "Stability": 1
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 25,
+          "Vitality": 29
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 1,
+        "to": 2,
+        "source_scope": "historical_steam",
+        "evidence": "mage-level1-3-april-steam-growth.json",
+        "historic_printed_delta": {
+          "Agility": 1,
+          "Intelligence": 2,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Agility": 0,
+          "Intelligence": 7,
+          "Wisdom": 0,
+          "Vitality": 12
+        },
+        "comparison": {
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 2,
+        "to": 3,
+        "source_scope": "historical_steam",
+        "evidence": "mage-level1-3-april-steam-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Intelligence": 2,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 2
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Intelligence": 9,
+          "Wisdom": 0,
+          "Vitality": 15
+        },
+        "comparison": {
+          "Strength": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 1,
+        "to": 3,
+        "source_scope": "historical_steam",
+        "evidence": "mage-level1-3-dec2018-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 4,
+          "Wisdom": 3,
+          "Vitality": 5,
+          "Frenzy": 3
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 16,
+          "Wisdom": 0,
+          "Vitality": 27
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 3,
+        "to": 4,
+        "source_scope": "historical_steam",
+        "evidence": "mage-level4-dec2018-growth.json",
+        "historic_printed_delta": {
+          "Agility": 1,
+          "Intelligence": 2,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Agility": 0,
+          "Intelligence": 11,
+          "Wisdom": 0,
+          "Vitality": 15
+        },
+        "comparison": {
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 5,
+        "to": 6,
+        "source_scope": "historical_steam",
+        "evidence": "mage-level3-6-april-steam-growth-followup.json",
+        "historic_printed_delta": {
+          "Agility": 1,
+          "Intelligence": 2,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Agility": 0,
+          "Intelligence": 15,
+          "Wisdom": 0,
+          "Vitality": 19
+        },
+        "comparison": {
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 6,
+        "to": 7,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "mage-level7-final-steam-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 2,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 2,
+          "Stability": 0,
+          "Knowledge": 0
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 18,
+          "Wisdom": 0,
+          "Vitality": 21
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "equal",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 7,
+        "to": 8,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "mage-level8-final-steam-growth.json",
+        "historic_printed_delta": {
+          "Strength": 0,
+          "Agility": 1,
+          "Intelligence": 2,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Frenzy": 1,
+          "Stability": 0,
+          "Knowledge": 0
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 20,
+          "Wisdom": 0,
+          "Vitality": 23
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 11,
+        "to": 12,
+        "source_scope": "historical_steam",
+        "evidence": "mage-level11-12-may2018-zueljin-growth.json",
+        "historic_printed_delta": {
+          "Agility": 1,
+          "Intelligence": 2,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Frenzy": 1
+        },
+        "donor_delta": {
+          "Agility": 0,
+          "Intelligence": 29,
+          "Wisdom": 0,
+          "Vitality": 30
+        },
+        "comparison": {
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 11,
+        "to": 12,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "mage-level11-12-final-steam-kukusik-growth.json",
+        "historic_printed_delta": {
+          "Strength": 0,
+          "Agility": 1,
+          "Intelligence": 2,
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Frenzy": 1,
+          "Stability": 0,
+          "Knowledge": 0
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 29,
+          "Wisdom": 0,
+          "Vitality": 30
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 12,
+        "to": 13,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "mage-level12-13-final-steam-log-detail.json",
+        "historic_printed_delta": {
+          "Wisdom": 1,
+          "Vitality": 3,
+          "Frenzy": 2,
+          "Stability": 0,
+          "Knowledge": 0
+        },
+        "donor_delta": {
+          "Wisdom": 0,
+          "Vitality": 31
+        },
+        "comparison": {
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 1,
+        "to": 2,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "mage-level1-5-september2019-jony-resources-and-growth.json",
+        "historic_printed_delta": {
+          "Strength": 0,
+          "Agility": 1,
+          "Intelligence": 2,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 1,
+          "Stability": 0,
+          "Knowledge": 0
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 7,
+          "Wisdom": 0,
+          "Vitality": 12
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 2,
+        "to": 3,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "mage-level1-5-september2019-jony-resources-and-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 2,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 2,
+          "Stability": 0,
+          "Knowledge": 0
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 9,
+          "Wisdom": 0,
+          "Vitality": 15
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "equal",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "mage",
+        "from": 4,
+        "to": 5,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "mage-level1-5-september2019-jony-resources-and-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 2,
+          "Wisdom": 1,
+          "Vitality": 2,
+          "Frenzy": 2,
+          "Stability": 0,
+          "Knowledge": 0
+        },
+        "donor_delta": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 14,
+          "Wisdom": 0,
+          "Vitality": 18
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "different",
+          "Intelligence": "different",
+          "Wisdom": "different",
+          "Vitality": "different"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 1,
+        "to": 2,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level1-2-august-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 4,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 4
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 2,
+        "to": 3,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level2-3-august-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 2
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 3,
+        "to": 4,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-amistad-level3-5-july-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 4,
+        "to": 5,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-amistad-level3-5-july-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 2
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 5,
+        "to": 6,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level5-6-august-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 5,
+        "to": 6,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-amistad-level5-6-july-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 6,
+        "to": 7,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level6-9-august-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 2
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 7,
+        "to": 8,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level6-9-august-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 8,
+        "to": 9,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level6-9-august-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 2
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 9,
+        "to": 10,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level9-10-august-growth.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 0,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "equal",
+          "Intelligence": "different",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 10,
+        "to": 11,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level10-11-august-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 2
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 11,
+        "to": 12,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level11-12-august-growth.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 12,
+        "to": 13,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level13-final-armor-wisdom-mana-control.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 1,
+          "Intelligence": 2,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 2
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "equal",
+          "Intelligence": "different",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 13,
+        "to": 14,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level13-final-armor-wisdom-mana-control.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 14,
+        "to": 15,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level13-final-armor-wisdom-mana-control.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 2
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 15,
+        "to": 16,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-final-conditional-intrinsic-level1-12.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 0,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "equal",
+          "Intelligence": "different",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 17,
+        "to": 18,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-final-conditional-intrinsic-level1-12.json",
+        "historic_printed_delta": {
+          "Strength": 2,
+          "Agility": 0,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "different",
+          "Agility": "equal",
+          "Intelligence": "different",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 18,
+        "to": 19,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 2
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 1,
+          "Intelligence": 1,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      },
+      {
+        "class": "paladin",
+        "from": 19,
+        "to": 20,
+        "source_scope": "final_steam_public_build_window",
+        "evidence": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+        "historic_printed_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3,
+          "Frenzy": 0,
+          "Stability": 0,
+          "Knowledge": 1
+        },
+        "donor_delta": {
+          "Strength": 1,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 2,
+          "Vitality": 3
+        },
+        "comparison": {
+          "Strength": "equal",
+          "Agility": "equal",
+          "Intelligence": "equal",
+          "Wisdom": "equal",
+          "Vitality": "equal"
+        }
+      }
+    ],
+    "original_field_name_normalization": {
+      "Stamina": "Vitality",
+      "Technique": "Frenzy",
+      "Balance": "Stability",
+      "Quickness": "Knowledge"
+    }
+  },
+  "conditional_target_anchor_comparison": {
+    "guardian": {
+      "1": {
+        "original_conditional_candidates": {
+          "Strength": 14,
+          "Agility": 9,
+          "Intelligence": 7,
+          "Wisdom": 7,
+          "Vitality": 63
+        },
+        "v3_table_values": {
+          "Strength": 79,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 97
+        },
+        "exact_scalar_match": []
+      },
+      "5": {
+        "original_conditional_candidates": {
+          "Strength": 22,
+          "Agility": 12,
+          "Intelligence": 9,
+          "Wisdom": 9,
+          "Vitality": 76
+        },
+        "v3_table_values": {
+          "Strength": 120,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 183
+        },
+        "exact_scalar_match": []
+      },
+      "10": {
+        "original_conditional_candidates": {
+          "Strength": 32,
+          "Agility": 16,
+          "Intelligence": 11,
+          "Wisdom": 11,
+          "Vitality": 91
+        },
+        "v3_table_values": {
+          "Strength": 220,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 346
+        },
+        "exact_scalar_match": []
+      },
+      "12": {
+        "original_conditional_candidates": {
+          "Strength": 36,
+          "Agility": 17,
+          "Intelligence": 12,
+          "Wisdom": 12,
+          "Vitality": 97
+        },
+        "v3_table_values": {
+          "Strength": 275,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 428
+        },
+        "exact_scalar_match": []
+      }
+    },
+    "berserker": {
+      "1": {
+        "original_conditional_candidates": {
+          "Strength": 14,
+          "Agility": 9,
+          "Intelligence": 7,
+          "Wisdom": 7,
+          "Vitality": 61
+        },
+        "v3_table_values": {
+          "Strength": 79,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 92
+        },
+        "exact_scalar_match": []
+      },
+      "5": {
+        "original_conditional_candidates": {
+          "Strength": 22,
+          "Agility": 12,
+          "Intelligence": 9,
+          "Wisdom": 9,
+          "Vitality": 72
+        },
+        "v3_table_values": {
+          "Strength": 120,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 174
+        },
+        "exact_scalar_match": []
+      },
+      "10": {
+        "original_conditional_candidates": {
+          "Strength": 32,
+          "Agility": 16,
+          "Intelligence": 11,
+          "Wisdom": 11,
+          "Vitality": 86
+        },
+        "v3_table_values": {
+          "Strength": 220,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 329
+        },
+        "exact_scalar_match": []
+      },
+      "12": {
+        "original_conditional_candidates": {
+          "Strength": 36,
+          "Agility": 17,
+          "Intelligence": 12,
+          "Wisdom": 12,
+          "Vitality": 92
+        },
+        "v3_table_values": {
+          "Strength": 275,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 407
+        },
+        "exact_scalar_match": []
+      }
+    },
+    "assassin": {
+      "1": {
+        "original_conditional_candidates": {
+          "Strength": 9,
+          "Agility": 14,
+          "Intelligence": 7,
+          "Wisdom": 7,
+          "Vitality": 58
+        },
+        "v3_table_values": {
+          "Strength": 9,
+          "Agility": 14,
+          "Intelligence": 7,
+          "Wisdom": 7,
+          "Vitality": 18
+        },
+        "exact_scalar_match": [
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom"
+        ]
+      },
+      "5": {
+        "original_conditional_candidates": {
+          "Strength": 13,
+          "Agility": 22,
+          "Intelligence": 9,
+          "Wisdom": 9,
+          "Vitality": 67
+        },
+        "v3_table_values": {
+          "Strength": 13,
+          "Agility": 22,
+          "Intelligence": 9,
+          "Wisdom": 9,
+          "Vitality": 27
+        },
+        "exact_scalar_match": [
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom"
+        ]
+      },
+      "10": {
+        "original_conditional_candidates": {
+          "Strength": 18,
+          "Agility": 32,
+          "Intelligence": 11,
+          "Wisdom": 11,
+          "Vitality": 78
+        },
+        "v3_table_values": {
+          "Strength": 18,
+          "Agility": 32,
+          "Intelligence": 11,
+          "Wisdom": 11,
+          "Vitality": 38
+        },
+        "exact_scalar_match": [
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom"
+        ]
+      },
+      "12": {
+        "original_conditional_candidates": {
+          "Strength": 20,
+          "Agility": 36,
+          "Intelligence": 12,
+          "Wisdom": 12,
+          "Vitality": 83
+        },
+        "v3_table_values": {
+          "Strength": 20,
+          "Agility": 36,
+          "Intelligence": 12,
+          "Wisdom": 12,
+          "Vitality": 43
+        },
+        "exact_scalar_match": [
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom"
+        ]
+      }
+    },
+    "ranger": {
+      "1": {
+        "original_conditional_candidates": {
+          "Strength": 9,
+          "Agility": 14,
+          "Intelligence": 7,
+          "Wisdom": 7,
+          "Vitality": [
+            56,
+            58
+          ]
+        },
+        "v3_table_values": {
+          "Strength": 0,
+          "Agility": 79,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 73
+        },
+        "exact_scalar_match": []
+      },
+      "5": {
+        "original_conditional_candidates": {
+          "Strength": 12,
+          "Agility": 22,
+          "Intelligence": 9,
+          "Wisdom": 9,
+          "Vitality": [
+            65,
+            67
+          ]
+        },
+        "v3_table_values": {
+          "Strength": 0,
+          "Agility": 120,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 137
+        },
+        "exact_scalar_match": []
+      },
+      "10": {
+        "original_conditional_candidates": {
+          "Strength": 16,
+          "Agility": 32,
+          "Intelligence": 11,
+          "Wisdom": 11,
+          "Vitality": [
+            76,
+            78
+          ]
+        },
+        "v3_table_values": {
+          "Strength": 0,
+          "Agility": 220,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 260
+        },
+        "exact_scalar_match": []
+      },
+      "12": {
+        "original_conditional_candidates": {
+          "Strength": 17,
+          "Agility": 36,
+          "Intelligence": 12,
+          "Wisdom": 12,
+          "Vitality": [
+            81,
+            83
+          ]
+        },
+        "v3_table_values": {
+          "Strength": 0,
+          "Agility": 275,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 321
+        },
+        "exact_scalar_match": []
+      }
+    },
+    "mage": {
+      "1": {
+        "original_conditional_candidates": {
+          "Strength": 7,
+          "Agility": 14,
+          "Intelligence": 16,
+          "Wisdom": 11,
+          "Vitality": 57
+        },
+        "v3_table_values": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 79,
+          "Wisdom": 0,
+          "Vitality": 68
+        },
+        "exact_scalar_match": []
+      },
+      "5": {
+        "original_conditional_candidates": {
+          "Strength": 9,
+          "Agility": 16,
+          "Intelligence": 24,
+          "Wisdom": 16,
+          "Vitality": 67
+        },
+        "v3_table_values": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 120,
+          "Wisdom": 0,
+          "Vitality": 128
+        },
+        "exact_scalar_match": []
+      },
+      "10": {
+        "original_conditional_candidates": {
+          "Strength": 11,
+          "Agility": 19,
+          "Intelligence": 34,
+          "Wisdom": 23,
+          "Vitality": 80
+        },
+        "v3_table_values": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 220,
+          "Wisdom": 0,
+          "Vitality": 242
+        },
+        "exact_scalar_match": []
+      },
+      "12": {
+        "original_conditional_candidates": {
+          "Strength": 12,
+          "Agility": 20,
+          "Intelligence": 38,
+          "Wisdom": 25,
+          "Vitality": 85
+        },
+        "v3_table_values": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 275,
+          "Wisdom": 0,
+          "Vitality": 300
+        },
+        "exact_scalar_match": []
+      }
+    },
+    "paladin": {
+      "1": {
+        "original_conditional_candidates": {
+          "Strength": 10,
+          "Agility": 7,
+          "Intelligence": 7,
+          "Wisdom": 14,
+          "Vitality": 63
+        },
+        "v3_table_values": {
+          "Strength": 10,
+          "Agility": 7,
+          "Intelligence": 7,
+          "Wisdom": 14,
+          "Vitality": 23
+        },
+        "exact_scalar_match": [
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom"
+        ]
+      },
+      "5": {
+        "original_conditional_candidates": {
+          "Strength": 14,
+          "Agility": 9,
+          "Intelligence": 9,
+          "Wisdom": 22,
+          "Vitality": 76
+        },
+        "v3_table_values": {
+          "Strength": 14,
+          "Agility": 9,
+          "Intelligence": 9,
+          "Wisdom": 22,
+          "Vitality": 36
+        },
+        "exact_scalar_match": [
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom"
+        ]
+      },
+      "10": {
+        "original_conditional_candidates": {
+          "Strength": 19,
+          "Agility": 11,
+          "Intelligence": 11,
+          "Wisdom": 32,
+          "Vitality": 91
+        },
+        "v3_table_values": {
+          "Strength": 19,
+          "Agility": 11,
+          "Intelligence": 11,
+          "Wisdom": 32,
+          "Vitality": 51
+        },
+        "exact_scalar_match": [
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom"
+        ]
+      },
+      "12": {
+        "original_conditional_candidates": {
+          "Strength": 21,
+          "Agility": 12,
+          "Intelligence": 12,
+          "Wisdom": 36,
+          "Vitality": 97
+        },
+        "v3_table_values": {
+          "Strength": 21,
+          "Agility": 12,
+          "Intelligence": 12,
+          "Wisdom": 36,
+          "Vitality": 57
+        },
+        "exact_scalar_match": [
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom"
+        ]
+      }
+    }
+  },
+  "original_calibrated_legacy_candidates": {
+    "selection": "Выровнять донорскую кривую Выносливости на измеренном старте. Прибавки карты V3 сверены с журналами Steam. До укомплектования остальных характеристик профили предназначены для исследовательской сверки.",
+    "donor_raw_hp": "Необработанные значения 5 × Выносливость хранятся отдельно в classes. Для адаптации использованы значения Original, указанные в сыром сравнении и приложенных кадрах.",
+    "classes": {
+      "assassin": {
+        "status": "Проверенная на доступных точках реконструкция с экстраполяцией.",
+        "vitality_formula": "V3.PCInfo[Class, L].stamina + 40",
+        "max_hp_formula": "25 × Vitality до экипировки, тактики и баффов",
+        "base_stat_sources": {
+          "Strength": "V3 PCInfo",
+          "Agility": "V3 PCInfo",
+          "Intelligence": "V3 PCInfo",
+          "Wisdom": "V3 PCInfo"
+        },
+        "class_stat": {
+          "name": "Frenzy",
+          "formula": "10 + L",
+          "status": "условная реконструкция по соответствующему ряду оригинала"
+        },
+        "conditions": "Абсолюты на 35 и 45 уровне зависят от нормализации снаряжения. Frenzy экстраполируется по +1 за уровень.",
+        "anchor_vitality_checks": [
+          {
+            "level": 1,
+            "original_candidate": 58,
+            "v3": 18,
+            "offset": 40
+          },
+          {
+            "level": 5,
+            "original_candidate": 67,
+            "v3": 27,
+            "offset": 40
+          },
+          {
+            "level": 10,
+            "original_candidate": 78,
+            "v3": 38,
+            "offset": 40
+          },
+          {
+            "level": 12,
+            "original_candidate": 83,
+            "v3": 43,
+            "offset": 40
+          },
+          {
+            "level": 35,
+            "original_candidate": 136,
+            "v3": 96,
+            "offset": 40
+          },
+          {
+            "level": 45,
+            "original_candidate": 159,
+            "v3": 119,
+            "offset": 40
+          }
+        ],
+        "observed_vitality_delta_comparison": {
+          "equal": 11
+        },
+        "source_evidence": [
+          {
+            "file": "assassin-level10-12-historical-hp-normalization.json",
+            "sha256": "73cbc424dae1fd65fcb7c6bf4cb6887011c2b382be7c12375b7d8affbb3c5852"
+          },
+          {
+            "file": "assassin-historical-frenzy-vitality-joint-projection.json",
+            "sha256": "f68c86a277c2de26eba5aa569b5a8fb35f50e76091a73db99d47e4db0582f0b5"
+          }
+        ],
+        "columns": [
+          "level",
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom",
+          "Vitality",
+          "MaxHP",
+          "Frenzy"
+        ],
+        "levels": [
+          [
+            1,
+            9,
+            14,
+            7,
+            7,
+            58,
+            1450,
+            11
+          ],
+          [
+            2,
+            10,
+            16,
+            7,
+            7,
+            60,
+            1500,
+            12
+          ],
+          [
+            3,
+            11,
+            18,
+            8,
+            8,
+            62,
+            1550,
+            13
+          ],
+          [
+            4,
+            12,
+            20,
+            8,
+            8,
+            65,
+            1625,
+            14
+          ],
+          [
+            5,
+            13,
+            22,
+            9,
+            9,
+            67,
+            1675,
+            15
+          ],
+          [
+            6,
+            14,
+            24,
+            9,
+            9,
+            69,
+            1725,
+            16
+          ],
+          [
+            7,
+            15,
+            26,
+            10,
+            10,
+            72,
+            1800,
+            17
+          ],
+          [
+            8,
+            16,
+            28,
+            10,
+            10,
+            74,
+            1850,
+            18
+          ],
+          [
+            9,
+            17,
+            30,
+            11,
+            11,
+            76,
+            1900,
+            19
+          ],
+          [
+            10,
+            18,
+            32,
+            11,
+            11,
+            78,
+            1950,
+            20
+          ],
+          [
+            11,
+            19,
+            34,
+            12,
+            12,
+            81,
+            2025,
+            21
+          ],
+          [
+            12,
+            20,
+            36,
+            12,
+            12,
+            83,
+            2075,
+            22
+          ],
+          [
+            13,
+            21,
+            38,
+            13,
+            13,
+            85,
+            2125,
+            23
+          ],
+          [
+            14,
+            22,
+            40,
+            13,
+            13,
+            88,
+            2200,
+            24
+          ],
+          [
+            15,
+            23,
+            42,
+            14,
+            14,
+            90,
+            2250,
+            25
+          ],
+          [
+            16,
+            24,
+            44,
+            14,
+            14,
+            92,
+            2300,
+            26
+          ],
+          [
+            17,
+            25,
+            46,
+            15,
+            15,
+            95,
+            2375,
+            27
+          ],
+          [
+            18,
+            26,
+            48,
+            15,
+            15,
+            97,
+            2425,
+            28
+          ],
+          [
+            19,
+            27,
+            50,
+            16,
+            16,
+            99,
+            2475,
+            29
+          ],
+          [
+            20,
+            28,
+            52,
+            16,
+            16,
+            101,
+            2525,
+            30
+          ],
+          [
+            21,
+            29,
+            54,
+            17,
+            17,
+            104,
+            2600,
+            31
+          ],
+          [
+            22,
+            30,
+            56,
+            17,
+            17,
+            106,
+            2650,
+            32
+          ],
+          [
+            23,
+            31,
+            58,
+            18,
+            18,
+            108,
+            2700,
+            33
+          ],
+          [
+            24,
+            32,
+            60,
+            18,
+            18,
+            111,
+            2775,
+            34
+          ],
+          [
+            25,
+            33,
+            62,
+            19,
+            19,
+            113,
+            2825,
+            35
+          ],
+          [
+            26,
+            34,
+            64,
+            19,
+            19,
+            115,
+            2875,
+            36
+          ],
+          [
+            27,
+            35,
+            66,
+            20,
+            20,
+            118,
+            2950,
+            37
+          ],
+          [
+            28,
+            36,
+            68,
+            20,
+            20,
+            120,
+            3000,
+            38
+          ],
+          [
+            29,
+            37,
+            70,
+            21,
+            21,
+            122,
+            3050,
+            39
+          ],
+          [
+            30,
+            38,
+            72,
+            21,
+            21,
+            124,
+            3100,
+            40
+          ],
+          [
+            31,
+            39,
+            74,
+            22,
+            22,
+            127,
+            3175,
+            41
+          ],
+          [
+            32,
+            40,
+            76,
+            22,
+            22,
+            129,
+            3225,
+            42
+          ],
+          [
+            33,
+            41,
+            78,
+            23,
+            23,
+            131,
+            3275,
+            43
+          ],
+          [
+            34,
+            42,
+            80,
+            23,
+            23,
+            134,
+            3350,
+            44
+          ],
+          [
+            35,
+            43,
+            82,
+            24,
+            24,
+            136,
+            3400,
+            45
+          ],
+          [
+            36,
+            44,
+            84,
+            24,
+            24,
+            138,
+            3450,
+            46
+          ],
+          [
+            37,
+            45,
+            86,
+            25,
+            25,
+            141,
+            3525,
+            47
+          ],
+          [
+            38,
+            46,
+            88,
+            25,
+            25,
+            143,
+            3575,
+            48
+          ],
+          [
+            39,
+            47,
+            90,
+            26,
+            26,
+            145,
+            3625,
+            49
+          ],
+          [
+            40,
+            48,
+            92,
+            26,
+            26,
+            147,
+            3675,
+            50
+          ],
+          [
+            41,
+            49,
+            94,
+            27,
+            27,
+            150,
+            3750,
+            51
+          ],
+          [
+            42,
+            50,
+            96,
+            27,
+            27,
+            152,
+            3800,
+            52
+          ],
+          [
+            43,
+            51,
+            98,
+            28,
+            28,
+            154,
+            3850,
+            53
+          ],
+          [
+            44,
+            52,
+            100,
+            28,
+            28,
+            157,
+            3925,
+            54
+          ],
+          [
+            45,
+            53,
+            102,
+            29,
+            29,
+            159,
+            3975,
+            55
+          ],
+          [
+            46,
+            54,
+            104,
+            29,
+            29,
+            161,
+            4025,
+            56
+          ],
+          [
+            47,
+            55,
+            106,
+            30,
+            30,
+            164,
+            4100,
+            57
+          ],
+          [
+            48,
+            56,
+            108,
+            30,
+            30,
+            166,
+            4150,
+            58
+          ],
+          [
+            49,
+            57,
+            110,
+            31,
+            31,
+            168,
+            4200,
+            59
+          ],
+          [
+            50,
+            58,
+            112,
+            31,
+            31,
+            170,
+            4250,
+            60
+          ]
+        ]
+      },
+      "paladin": {
+        "status": "Проверенная на доступных точках реконструкция с экстраполяцией.",
+        "vitality_formula": "V3.PCInfo[Class, L].stamina + 40",
+        "max_hp_formula": "25 × Vitality до экипировки, тактики и баффов",
+        "base_stat_sources": {
+          "Strength": "V3 PCInfo",
+          "Agility": "V3 PCInfo",
+          "Intelligence": "V3 PCInfo",
+          "Wisdom": "V3 PCInfo"
+        },
+        "class_stat": {
+          "name": "Knowledge",
+          "formula": "11 + L + floor((L - 1)/2)",
+          "status": "условная реконструкция по соответствующему ряду оригинала"
+        },
+        "conditions": "Четыре наблюдаемых скачка Силы и Интеллекта различаются с базовой кривой. Они перечислены вместе с источниками. Интерпретация как внешние прибавки остаётся гипотезой.",
+        "anchor_vitality_checks": [
+          {
+            "level": 1,
+            "original_candidate": 63,
+            "v3": 23,
+            "offset": 40
+          },
+          {
+            "level": 5,
+            "original_candidate": 76,
+            "v3": 36,
+            "offset": 40
+          },
+          {
+            "level": 10,
+            "original_candidate": 91,
+            "v3": 51,
+            "offset": 40
+          },
+          {
+            "level": 12,
+            "original_candidate": 97,
+            "v3": 57,
+            "offset": 40
+          }
+        ],
+        "observed_vitality_delta_comparison": {
+          "equal": 19
+        },
+        "source_evidence": [
+          {
+            "file": "paladin-final-conditional-intrinsic-level1-12.json",
+            "sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8"
+          },
+          {
+            "file": "paladin-level18-final-steam-power-armor-control.json",
+            "sha256": "a10a07a2efd20d977b21e941e2bc7921e9b1e0343000822c347e029c70e1909e"
+          }
+        ],
+        "columns": [
+          "level",
+          "Strength",
+          "Agility",
+          "Intelligence",
+          "Wisdom",
+          "Vitality",
+          "MaxHP",
+          "Knowledge"
+        ],
+        "levels": [
+          [
+            1,
+            10,
+            7,
+            7,
+            14,
+            63,
+            1575,
+            12
+          ],
+          [
+            2,
+            11,
+            7,
+            7,
+            16,
+            67,
+            1675,
+            13
+          ],
+          [
+            3,
+            12,
+            8,
+            8,
+            18,
+            70,
+            1750,
+            15
+          ],
+          [
+            4,
+            13,
+            8,
+            8,
+            20,
+            73,
+            1825,
+            16
+          ],
+          [
+            5,
+            14,
+            9,
+            9,
+            22,
+            76,
+            1900,
+            18
+          ],
+          [
+            6,
+            15,
+            9,
+            9,
+            24,
+            79,
+            1975,
+            19
+          ],
+          [
+            7,
+            16,
+            10,
+            10,
+            26,
+            82,
+            2050,
+            21
+          ],
+          [
+            8,
+            17,
+            10,
+            10,
+            28,
+            85,
+            2125,
+            22
+          ],
+          [
+            9,
+            18,
+            11,
+            11,
+            30,
+            88,
+            2200,
+            24
+          ],
+          [
+            10,
+            19,
+            11,
+            11,
+            32,
+            91,
+            2275,
+            25
+          ],
+          [
+            11,
+            20,
+            12,
+            12,
+            34,
+            94,
+            2350,
+            27
+          ],
+          [
+            12,
+            21,
+            12,
+            12,
+            36,
+            97,
+            2425,
+            28
+          ],
+          [
+            13,
+            22,
+            13,
+            13,
+            38,
+            100,
+            2500,
+            30
+          ],
+          [
+            14,
+            23,
+            13,
+            13,
+            40,
+            103,
+            2575,
+            31
+          ],
+          [
+            15,
+            24,
+            14,
+            14,
+            42,
+            106,
+            2650,
+            33
+          ],
+          [
+            16,
+            25,
+            14,
+            14,
+            44,
+            109,
+            2725,
+            34
+          ],
+          [
+            17,
+            26,
+            15,
+            15,
+            46,
+            112,
+            2800,
+            36
+          ],
+          [
+            18,
+            27,
+            15,
+            15,
+            48,
+            115,
+            2875,
+            37
+          ],
+          [
+            19,
+            28,
+            16,
+            16,
+            50,
+            118,
+            2950,
+            39
+          ],
+          [
+            20,
+            29,
+            16,
+            16,
+            52,
+            121,
+            3025,
+            40
+          ],
+          [
+            21,
+            30,
+            17,
+            17,
+            54,
+            124,
+            3100,
+            42
+          ],
+          [
+            22,
+            31,
+            17,
+            17,
+            56,
+            128,
+            3200,
+            43
+          ],
+          [
+            23,
+            32,
+            18,
+            18,
+            58,
+            131,
+            3275,
+            45
+          ],
+          [
+            24,
+            33,
+            18,
+            18,
+            60,
+            134,
+            3350,
+            46
+          ],
+          [
+            25,
+            34,
+            19,
+            19,
+            62,
+            137,
+            3425,
+            48
+          ],
+          [
+            26,
+            35,
+            19,
+            19,
+            64,
+            140,
+            3500,
+            49
+          ],
+          [
+            27,
+            36,
+            20,
+            20,
+            66,
+            143,
+            3575,
+            51
+          ],
+          [
+            28,
+            37,
+            20,
+            20,
+            68,
+            146,
+            3650,
+            52
+          ],
+          [
+            29,
+            38,
+            21,
+            21,
+            70,
+            149,
+            3725,
+            54
+          ],
+          [
+            30,
+            39,
+            21,
+            21,
+            72,
+            152,
+            3800,
+            55
+          ],
+          [
+            31,
+            40,
+            22,
+            22,
+            74,
+            155,
+            3875,
+            57
+          ],
+          [
+            32,
+            41,
+            22,
+            22,
+            76,
+            158,
+            3950,
+            58
+          ],
+          [
+            33,
+            42,
+            23,
+            23,
+            78,
+            161,
+            4025,
+            60
+          ],
+          [
+            34,
+            43,
+            23,
+            23,
+            80,
+            164,
+            4100,
+            61
+          ],
+          [
+            35,
+            44,
+            24,
+            24,
+            82,
+            167,
+            4175,
+            63
+          ],
+          [
+            36,
+            45,
+            24,
+            24,
+            84,
+            170,
+            4250,
+            64
+          ],
+          [
+            37,
+            46,
+            25,
+            25,
+            86,
+            173,
+            4325,
+            66
+          ],
+          [
+            38,
+            47,
+            25,
+            25,
+            88,
+            176,
+            4400,
+            67
+          ],
+          [
+            39,
+            48,
+            26,
+            26,
+            90,
+            179,
+            4475,
+            69
+          ],
+          [
+            40,
+            49,
+            26,
+            26,
+            92,
+            182,
+            4550,
+            70
+          ],
+          [
+            41,
+            50,
+            27,
+            27,
+            94,
+            185,
+            4625,
+            72
+          ],
+          [
+            42,
+            51,
+            27,
+            27,
+            96,
+            189,
+            4725,
+            73
+          ],
+          [
+            43,
+            52,
+            28,
+            28,
+            98,
+            192,
+            4800,
+            75
+          ],
+          [
+            44,
+            53,
+            28,
+            28,
+            100,
+            195,
+            4875,
+            76
+          ],
+          [
+            45,
+            54,
+            29,
+            29,
+            102,
+            198,
+            4950,
+            78
+          ],
+          [
+            46,
+            55,
+            29,
+            29,
+            104,
+            201,
+            5025,
+            79
+          ],
+          [
+            47,
+            56,
+            30,
+            30,
+            106,
+            204,
+            5100,
+            81
+          ],
+          [
+            48,
+            57,
+            30,
+            30,
+            108,
+            207,
+            5175,
+            82
+          ],
+          [
+            49,
+            58,
+            31,
+            31,
+            110,
+            210,
+            5250,
+            84
+          ],
+          [
+            50,
+            59,
+            31,
+            31,
+            112,
+            213,
+            5325,
+            85
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "issue": 1013,
+  "source": {
+    "url": "https://bless-source.com/thread/19498-high-damage-rotation/",
+    "post": 8,
+    "post_id": 57903,
+    "author": "Iymurra",
+    "date": "2018-06-09",
+    "kind": "First-person written observation, no retained hit log or video in this post",
+    "region": "Western Steam inferred from thread timing and stance names. Specific region not given for author.",
+    "build": "Early Access, exact build unknown. Not 3910747."
+  },
+  "reported_observations": {
+    "skills_by_name": [
+      "Skull Cleaver",
+      "Bloody Retribution"
+    ],
+    "duration_s": 10,
+    "interval_s": 2,
+    "initial_tick": true,
+    "total_ticks": 6,
+    "refresh_adds_immediate_tick": false,
+    "same_skill_refresh_increases_damage": false
+  },
+  "final_client_comparison": {
+    "status": 1002752,
+    "name": "Berserker_skill_bleeding",
+    "xml_line": 18648,
+    "duration_s": 10,
+    "interval_s": 2,
+    "skill_name_matches": [
+      {
+        "cid": 210140,
+        "name": "Skull Cleaver",
+        "xml_line": 835,
+        "eng_description_line": 2463
+      },
+      {
+        "cid": 210270,
+        "name": "Bloody Retribution",
+        "xml_line": 951,
+        "eng_description_line": 2480
+      }
+    ],
+    "explicit_skill_to_status_link": "not established by these rows"
+  },
+  "conditional_schedule": {
+    "reported_pattern_s": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "delayed_only_pattern_s": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "difference": "One additional tick, 20% more periodic total at a fixed per-tick amount. Illustration only, no retail coefficient inferred."
+  },
+  "confidence": "Agrees with early Steam firsthand report. Final-build first tick, refresh semantics, snapshot inputs and critical tick formula remain unestablished.",
+  "next_control": "Final-window single unrefreshed bleed lasting 10 seconds, then same source reapplied between ticks; record individual HP changes and refresh timestamp. Do not transfer to Mage Burn solely by analogy.",
+  "local_source_hashes": {
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  }
+}

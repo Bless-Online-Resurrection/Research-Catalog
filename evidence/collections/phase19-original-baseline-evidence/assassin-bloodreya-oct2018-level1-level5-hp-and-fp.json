@@ -1,0 +1,239 @@
+{
+  "source": {
+    "title": "BLESS — Assasin Reya — Первые шаги…",
+    "upload_date": "2018-10-24",
+    "game": "Original Bless Online Steam",
+    "character_name": "BloodReya",
+    "class": "Assassin",
+    "race_basis": "Standing model and equipped Lionsgale Chestguard whose tooltip reads Pantera Only.",
+    "capture_dimensions": [
+      1280,
+      720
+    ],
+    "video": "https://www.youtube.com/watch?v=TatsLmW7a0E",
+    "official_release_window_context": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1540535002",
+    "limits": "Exact recording date and build hash are not visible. Timecode is elapsed packet-slice time and approximate."
+  },
+  "observed": {
+    "level1": {
+      "Maximum Health": 1450,
+      "Maximum Malevolence": 100,
+      "Gear Score": 183,
+      "frame": "level1_hud"
+    },
+    "level2": {
+      "Maximum Health": 1500,
+      "Maximum Malevolence": 100,
+      "Gear Score": 183,
+      "frame": "level2_hud"
+    },
+    "level3": {
+      "Maximum Health": 1550,
+      "Maximum Malevolence": 100,
+      "Gear Score": 190,
+      "frame": "level3_hud"
+    },
+    "level4": {
+      "Maximum Health": 1625,
+      "Maximum Malevolence": 100,
+      "Gear Score": 190,
+      "frame": "level4_hud"
+    },
+    "level5": {
+      "Maximum Health": 1675,
+      "Maximum Malevolence": 100,
+      "Gear Score": 190,
+      "Fighting Power": 19,
+      "Ability Power": 0,
+      "Physical Defense": 147,
+      "Magic Defense": 0,
+      "frame": "level5_panel"
+    },
+    "prologue_level4": {
+      "Maximum Health": 1625,
+      "Maximum Malevolence": 100,
+      "Gear Score": 183,
+      "frame": "tutorial_level4_hud",
+      "limits": "Introductory sequence shows level 4 before the later ordinary level 1 world state. This is not treated as a naturally measured 3→4 progression."
+    }
+  },
+  "gear_match": {
+    "state_level5": {
+      "item_ids": [
+        11131001,
+        11131001,
+        460033,
+        21410014,
+        21410017
+      ],
+      "gear_score_terms": [
+        74,
+        74,
+        21,
+        13,
+        8
+      ],
+      "armor_terms": [
+        70,
+        48,
+        29
+      ],
+      "named_card": {
+        "name": "Lionsgale Chestguard",
+        "Gear Score": 21,
+        "Physical Defense": 70
+      },
+      "direct_primary_stat_terms_under_match": {
+        "Strength": 0,
+        "Agility": 0,
+        "Vitality": 0
+      }
+    },
+    "state_level1": {
+      "candidate_item_ids": [
+        11131001,
+        11131001,
+        21410013,
+        21410014,
+        21410017
+      ],
+      "gear_score_terms": [
+        74,
+        74,
+        14,
+        13,
+        8
+      ],
+      "source": "Class starting bundle, Gear Score 183, and avatar gear appearance. Four item names not shown in the Lv1 HUD frame."
+    },
+    "progression_boundary": "The transition from GS183 to GS190 is between the sampled Lv2 and Lv3. The two known chest scores differ by 7, and neither chest curve has Vitality or primary terms. The actual equip action and all tooltips at Lv1–4 are not shown.",
+    "level5_armor_multiplier": {
+      "sum_armor_terms": 147,
+      "reported_defense": 147,
+      "matched_effective_factor": 1,
+      "implication": "A permanent unconditional Assassin factor 1.15 would not fit these identified armor scalars. BlackFox and Ferryn have effective factor 1.15 in their specific later gear states."
+    }
+  },
+  "joint_inference": {
+    "early_HP": {
+      "direct_HUD_difference_1_to_5": 225,
+      "direct_HP_increments_2_through_5": [
+        50,
+        50,
+        75,
+        50
+      ],
+      "independent_historical_Vitality_increments_2_through_5": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "independent_Historical_1_to_5_Vitality_gain": 9,
+      "inferred_Vitality_1_through_5": [
+        58,
+        60,
+        62,
+        65,
+        67
+      ],
+      "HP_per_Vitality_compatible": 25,
+      "inferred_Vitality_1": 58,
+      "inferred_Vitality_5": 67,
+      "at_L10_and_L12_under_known_early_increments": [
+        78,
+        83
+      ],
+      "limits": "Exact HUD totals. Intrinsic values require no HP/VIT stat from unmatched gear or passive effects and the historical 25 HP per Vitality relation."
+    },
+    "early_FP": {
+      "model_level5": "floor(0.75*22 + 0.25*13) = 19",
+      "input_constraint_if_agility_A_starts_at_A1": "19 <= a*(A1+8) + s*13 < 20",
+      "with_BlackFox_and_Ferryn_and_a_0_75": {
+        "allowed_A1": [
+          13,
+          14
+        ],
+        "excluded_A1_after_adding_this_frame": [
+          15
+        ],
+        "reason": "For A1=15, even the lowest compatible s=7/32 gives level-5 raw FP = 643/32 > 20."
+      },
+      "with_BlackFox_and_Ferryn_and_variable_a_and_s": {
+        "allowed_A1": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "limit": "Some nearby weight intervals are smaller but the integer starting range is unchanged."
+      },
+      "limits": "This frame gives the rounded secondary Fighting Power. No open right pane or individually varied Strength. Below Lv10, the documented +40 stat nodes are locked. Three Light slots lack the seven-piece Fighting Power effect under the matched rules."
+    }
+  },
+  "other_effects_boundary": "The stream chat overlay crosses the Character Info panel. The unobstructed HUD repeats level, Gear Score and HP. Party Effects is visible after the panel closes, and the purple navigation/visual effect is unclassified. There is no full active-effect tooltip inventory.",
+  "sources": {
+    "items": {
+      "file": "../phase6-original-equipment-bridge/equipment-source-index.json",
+      "sha256": "384c46b04d1dc40b90637220ce58e1b990875126a25f89870a7007573f40f68e"
+    },
+    "starter_items": {
+      "file": "../phase6-original-equipment-bridge/starting-equipment-scalar-profile.json",
+      "sha256": "71408d43e9e26c0350bfec639d54c7c1fca5a4952fccec88cf6d891e9b63f2d0"
+    },
+    "joint_FP_model": {
+      "file": "assassin-ferryn-level21-fighting-power-primary-calibration.json",
+      "sha256": "e93882499fe0aaa8bc0d6056b8d9e4d30df61e3900302d503414b61e43973c02"
+    },
+    "earlier_HP": {
+      "file": "original-observed-primary-growth-index.json",
+      "sha256": "7ec06ab54fb289c021de1c851cfad221a4786bd57d426049d7519e337234f899"
+    }
+  },
+  "frames": {
+    "level1_hud": {
+      "file": "assassin-bloodreya-oct2018-level1-hud.png",
+      "sha256": "512b4759ffcf5ccba40d1d284eba8e1f7c486a13388c89a8a45e556cb98f8cea",
+      "seconds_approx": 1117,
+      "url": "https://www.youtube.com/watch?v=TatsLmW7a0E&t=1117s"
+    },
+    "level2_hud": {
+      "file": "assassin-bloodreya-oct2018-level2-hud.png",
+      "sha256": "36f660c6927f9a0c4901b6e81e249ea53d505930edf6f57a8e3a7f58bff1ea14",
+      "seconds_approx": 1632,
+      "url": "https://www.youtube.com/watch?v=TatsLmW7a0E&t=1632s"
+    },
+    "level3_hud": {
+      "file": "assassin-bloodreya-oct2018-level3-hud.png",
+      "sha256": "8732a3a4526c5fee89935f33235bc04c3dcccc9ce0e61911c9256e52ed30b53d",
+      "seconds_approx": 1976,
+      "url": "https://www.youtube.com/watch?v=TatsLmW7a0E&t=1976s"
+    },
+    "level4_hud": {
+      "file": "assassin-bloodreya-oct2018-level4-hud.png",
+      "sha256": "4c7f062962d0554870f7bf1f6e1437d2e6e47bc0ce62506ef1ca2245aff5c9f3",
+      "seconds_approx": 2327,
+      "url": "https://www.youtube.com/watch?v=TatsLmW7a0E&t=2327s"
+    },
+    "level5_panel": {
+      "file": "assassin-bloodreya-oct2018-level5-character-info.png",
+      "sha256": "68b4a8749c75f86818f41f332f49f34a0f5a607c9c7a409311eb253feb2a7f8d",
+      "seconds_approx": 4862,
+      "url": "https://www.youtube.com/watch?v=TatsLmW7a0E&t=4862s"
+    },
+    "level5_chest": {
+      "file": "assassin-bloodreya-oct2018-level5-chest.png",
+      "sha256": "b4e3050c5fa74c03c4beaadbf199042e485b45a728048bf809514fbf2d34940d",
+      "seconds_approx": 4864,
+      "url": "https://www.youtube.com/watch?v=TatsLmW7a0E&t=4864s"
+    },
+    "tutorial_level4_hud": {
+      "file": "assassin-bloodreya-oct2018-prologue-level4-hud.png",
+      "sha256": "3787b7cce03048c961498871eb61e90e83176f1c605bf50d2bdc120627110307",
+      "seconds_approx": 524,
+      "url": "https://www.youtube.com/watch?v=TatsLmW7a0E&t=524s"
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "steam_build": 3910747,
+  "issues": [
+    944,
+    975,
+    1013
+  ],
+  "saved_hero": {
+    "name": "MagePedik",
+    "level": 50,
+    "specialization_level": 20,
+    "stance": [
+      502,
+      504
+    ],
+    "node_542151_selected": false
+  },
+  "stored_ability_power": 579,
+  "spell_weapon_mean": 569,
+  "starting_illustration": {
+    "fire": 0,
+    "ice": 950,
+    "air": 0,
+    "mp": 1000,
+    "max_mp": 5000
+  },
+  "cap_comparison": [
+    {
+      "element_capacity": 1000,
+      "after_release": {
+        "fire": 200,
+        "ice": 1000,
+        "air": 200
+      },
+      "after_frost_to_mixed_a": {
+        "fire": 200,
+        "ice": 0,
+        "air": 200
+      },
+      "next_launch": {
+        "541360": {
+          "resource_after_launch": {
+            "fire": 240,
+            "ice": 40,
+            "air": 200
+          },
+          "mana_after_launch": 600
+        },
+        "541390": {
+          "resource_after_launch": {
+            "fire": 200,
+            "ice": 50,
+            "air": 250
+          },
+          "mana_after_launch": 700
+        },
+        "541370": {
+          "resource_after_launch": {
+            "fire": 270,
+            "ice": 0,
+            "air": 270
+          },
+          "mana_after_launch": 525
+        }
+      }
+    },
+    {
+      "element_capacity": 1100,
+      "after_release": {
+        "fire": 200,
+        "ice": 1100,
+        "air": 200
+      },
+      "after_frost_to_mixed_a": {
+        "fire": 200,
+        "ice": 100,
+        "air": 200
+      },
+      "next_launch": {
+        "541360": {
+          "resource_after_launch": {
+            "fire": 240,
+            "ice": 140,
+            "air": 200
+          },
+          "mana_after_launch": 600
+        },
+        "541390": {
+          "resource_after_launch": {
+            "fire": 200,
+            "ice": 150,
+            "air": 250
+          },
+          "mana_after_launch": 700
+        },
+        "541370": {
+          "resource_after_launch": {
+            "fire": 270,
+            "ice": 100,
+            "air": 270
+          },
+          "mana_after_launch": 525
+        }
+      }
+    },
+    {
+      "element_capacity": 1200,
+      "after_release": {
+        "fire": 200,
+        "ice": 1150,
+        "air": 200
+      },
+      "after_frost_to_mixed_a": {
+        "fire": 200,
+        "ice": 150,
+        "air": 200
+      },
+      "next_launch": {
+        "541360": {
+          "resource_after_launch": {
+            "fire": 240,
+            "ice": 190,
+            "air": 200
+          },
+          "mana_after_launch": 600
+        },
+        "541390": {
+          "resource_after_launch": {
+            "fire": 200,
+            "ice": 200,
+            "air": 250
+          },
+          "mana_after_launch": 700
+        },
+        "541370": {
+          "resource_after_launch": {
+            "fire": 270,
+            "ice": 150,
+            "air": 270
+          },
+          "mana_after_launch": 525
+        }
+      }
+    }
+  ],
+  "skills": {
+    "550010": {
+      "name": "Elemental Release",
+      "launch_elements": {
+        "fire": 200,
+        "ice": 200,
+        "air": 200
+      },
+      "mana_cost_at_5000": 150,
+      "consumes_frost_marker_at_launch_under_local_rule": false,
+      "frozen_target_kind": null,
+      "isolated_base_arithmetic": "0",
+      "with_only_frost_switch_boost": "0.0"
+    },
+    "541360": {
+      "name": "Ice Flame",
+      "launch_elements": {
+        "fire": 40,
+        "ice": 40
+      },
+      "mana_cost_at_5000": 250,
+      "consumes_frost_marker_at_launch_under_local_rule": true,
+      "frozen_target_kind": "single",
+      "isolated_base_arithmetic": "495.7726",
+      "with_only_frost_switch_boost": "594.92712"
+    },
+    "541390": {
+      "name": "Chilling Wind",
+      "launch_elements": {
+        "ice": 50,
+        "air": 50
+      },
+      "mana_cost_at_5000": 150,
+      "consumes_frost_marker_at_launch_under_local_rule": true,
+      "frozen_target_kind": "area",
+      "isolated_base_arithmetic": "324.1431",
+      "with_only_frost_switch_boost": "388.97172"
+    },
+    "541370": {
+      "name": "Static Charge",
+      "launch_elements": {
+        "fire": 70,
+        "air": 70
+      },
+      "mana_cost_at_5000": 325,
+      "consumes_frost_marker_at_launch_under_local_rule": false,
+      "frozen_target_kind": null,
+      "isolated_base_arithmetic": "0",
+      "with_only_frost_switch_boost": "0.0"
+    }
+  },
+  "standing_source_frost": {
+    "exit_damage_boost_cid": 450021,
+    "percent": 20,
+    "duration_s": 8,
+    "next_ice_marker": 450022,
+    "marker_duration_s": 8,
+    "single_frozen": [
+      450023,
+      5
+    ],
+    "area_frozen": [
+      450024,
+      3
+    ]
+  },
+  "chilling_wind_in_release": "If admitted through launch, pays MP and recovery, adds elements and consumes the Frozen marker before the later Arena control-profile rejection. No HP or Frozen result is committed on that path.",
+  "cap_publication": "Current skill build save has no SC395 publication for a changed cap. Resource-set path skips SC395 if the amount is unchanged. A variable cap needs its own changed-state publication.",
+  "source_files_sha256": {
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-681d4c7a/database-backups/bless.sqlite3": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90"
+  },
+  "release_files_sha256": {
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "party_view.py": "167718bb3b55f98b71bf68de08fdc9125057ffcc2b43aa88b96c089c7279f6ac",
+    "mage_stance_runtime.py": "be300997e4d5d31aba74e98063e4454c5b3e9aa070f16bf5569d4e528b50b6b8",
+    "skill_resources.py": "c88db56d1b0424ed371acf015dfc90701f887cf9dc6bec2890ed5e7fba9b7c1b",
+    "arena_impacts.py": "9e37a8d98d50ab80482ea9ca83a9555eb1c0c29947ba899988ba64aa14b5ef7d"
+  }
+}

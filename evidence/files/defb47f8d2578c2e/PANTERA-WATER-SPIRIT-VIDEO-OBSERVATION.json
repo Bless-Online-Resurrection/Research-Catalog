@@ -1,0 +1,62 @@
+{
+  "clip": "J:\\Relocated\\Temp\\bless-mob-edit-20261128\\theidiothammer-ep1-5to10.mp4",
+  "clip_sha256": "9c9b6fb78d989a3738cb409e1b8a7f1f9d48477d7314c2edbe69eb77e2b996c0",
+  "original_url_candidate": "https://www.youtube.com/watch?v=-AWBdgCizKw",
+  "original_url_status": "candidate, not independently checked",
+  "observations": [
+    {
+      "offset_s": 255,
+      "frame": "VIDEO-WATER-SPIRIT-QUESTION.png",
+      "fact": "Spirit Bahari asks a riddle; visible choices include fighting, water, and snow."
+    },
+    {
+      "offset_s": 266,
+      "frame": "VIDEO-WATER-SPIRIT-CORRECT.png",
+      "fact": "Spirit acknowledges answer as correct. Exact click must be checked at finer interval if needed."
+    },
+    {
+      "offset_s": 275,
+      "frame": "VIDEO-WATER-SPIRIT-AFTER.png",
+      "fact": "After dialogue, water spirit remains visible and player approaches other spirit; no combat appears in this interval."
+    },
+    {
+      "offset_s": 240,
+      "frame": "VIDEO-SPIRIT-TRACKER-BEFORE.png",
+      "fact": "Before the Bahari dialogue, four trial objectives are visible in tracker; after at offset 275 only three trial objectives are visible. Supports a change after the successful answer, but fine numeric values are not legible."
+    },
+    {
+      "offset_s": "262.0–263.0",
+      "frame": "VIDEO-WATER-SPIRIT-ANSWER-SEQUENCE.png",
+      "fact": "Покадрово: курсор находится на выделенном ответе You are water; непосредственно после этого появляется реплика духа о правильном ответе. Монтажная сетка показывает последовательность с шагом 0,2 секунды."
+    },
+    {
+      "offset_s": 263,
+      "frame": "VIDEO-WATER-SPIRIT-ANSWER-ACCEPTED.png",
+      "fact": "Дух подтверждает правильный ответ; остаётся вариант Thank you."
+    }
+  ],
+  "frame_sha256": {
+    "VIDEO-WATER-SPIRIT-QUESTION.png": "d0005f101c02097af0b017b6934066cf7b588649b22e7b089cdbd6fe13fd330b",
+    "VIDEO-WATER-SPIRIT-CORRECT.png": "5c7255f5846e314b0c7193feead358f2861844381b1b73fc8042f46a1cabea9b",
+    "VIDEO-WATER-SPIRIT-AFTER.png": "705be2c15b4b49a71830545898bab832f151dd37909709390939fc636afc1dd0",
+    "VIDEO-SPIRIT-TRACKER-BEFORE.png": "332507bfb9ec7ee86462f2bd90aa57e5759437443a1769ead502e4d1ae2399a9",
+    "VIDEO-WATER-SPIRIT-ANSWER-SEQUENCE.png": "bb7e9d619caa991380e4258d17e4e337a6233ff2e3dc388cf29d5303f4326a15",
+    "VIDEO-WATER-SPIRIT-ANSWER-ACCEPTED.png": "df1f7c32d9815f511d3f6a7fee216e033d829f6c16d425c95da67467c224d667"
+  },
+  "client_mapping": "Клиент связывает ответ water с incQuestObjectiveCount для индекса 0; видео показывает выбранный ответ и подтверждение духа, но не внутренний ID или серверную реализацию.",
+  "limits": "Виден выбор ответа water и подтверждение, а также исчезновение одной из четырёх целей после диалога; точный числовой счётчик, ID и серверный обработчик не видны. Версия и оригинальная ссылка не подтверждены.",
+  "additional_ranger_video": {
+    "video": "https://www.youtube.com/watch?v=oSWyCURNWIY",
+    "clip_sha256": "d076927ea881524b3c8e0e47a2ac33c6048056ced8a5251c89f29bd97c953650",
+    "clip_seconds": [
+      80,
+      84
+    ],
+    "frames": [
+      "VIDEO-VECTOR-BAHARI-WATER-CHOICE-80.png",
+      "VIDEO-VECTOR-BAHARI-WATER-ACCEPT-84.png"
+    ],
+    "observation": "Ranger selects You are water; Bahari replies the answer is correct. A fight option is displayed but is not selected in this sequence.",
+    "limits": "Original timestamp and exact build not determined; outcome of fight or wrong answer remains unobserved. Client objective index is a source-based mapping, not visible in the video."
+  }
+}

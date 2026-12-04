@@ -1,0 +1,4954 @@
+{
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "steam_build": 3910747,
+  "issues": [
+    975,
+    1013
+  ],
+  "attached_numeric_rows_total": 2007,
+  "combat_numeric_rows": 465,
+  "combat_nodes_with_at_least_one_numeric_row": 267,
+  "combat_row_buckets": {
+    "existing_combat_consumer": 201,
+    "raw_rating_only": 12,
+    "missing_gameplay_effect": 252
+  },
+  "combat_row_fields": {
+    "block_reduce_rating": {
+      "rows": 1,
+      "installed_route": "raw_rating_only"
+    },
+    "critical_power": {
+      "rows": 60,
+      "installed_route": "missing_gameplay_effect"
+    },
+    "deal_amplification": {
+      "rows": 70,
+      "installed_route": "existing_combat_consumer"
+    },
+    "full_run_forward_speed": {
+      "rows": 6,
+      "installed_route": "existing_combat_consumer"
+    },
+    "hp_regen": {
+      "rows": 124,
+      "installed_route": "missing_gameplay_effect"
+    },
+    "parry_amount": {
+      "rows": 1,
+      "installed_route": "existing_combat_consumer"
+    },
+    "parry_rating": {
+      "rows": 11,
+      "installed_route": "raw_rating_only"
+    },
+    "push_block_amount": {
+      "rows": 26,
+      "installed_route": "missing_gameplay_effect"
+    },
+    "pvp_deal_amplification": {
+      "rows": 36,
+      "installed_route": "missing_gameplay_effect"
+    },
+    "pvp_receive_deal_amplification": {
+      "rows": 6,
+      "installed_route": "missing_gameplay_effect"
+    },
+    "receive_deal_amplification": {
+      "rows": 64,
+      "installed_route": "existing_combat_consumer"
+    },
+    "receive_heal_amplification": {
+      "rows": 36,
+      "installed_route": "existing_combat_consumer"
+    },
+    "run_backward_speed": {
+      "rows": 6,
+      "installed_route": "existing_combat_consumer"
+    },
+    "run_forward_speed": {
+      "rows": 6,
+      "installed_route": "existing_combat_consumer"
+    },
+    "walk_backward_speed": {
+      "rows": 6,
+      "installed_route": "existing_combat_consumer"
+    },
+    "walk_forward_speed": {
+      "rows": 6,
+      "installed_route": "existing_combat_consumer"
+    }
+  },
+  "other_rows_outside_combat_stat_consumers": {
+    "alchemy_exp_modifier": 78,
+    "alchemy_time_modifier": 82,
+    "cook_exp_modifier": 78,
+    "cook_time_modifier": 82,
+    "cp_coefficient": 48,
+    "dp_coefficient": 46,
+    "guild_influence_coefficient": 126,
+    "handiwork_exp_modifier": 78,
+    "handiwork_time_modifier": 82,
+    "mount_exp_coefficient": 66,
+    "mount_fatigue_consume": 36,
+    "pet_exp_coefficient": 60,
+    "pet_fatigue_consume": 24,
+    "pve_exp_coefficient": 112,
+    "pve_gold_drop_coefficient": 106,
+    "pvp_exp_coefficient": 76,
+    "repair_cost_modifier": 42,
+    "smelt_exp_modifier": 78,
+    "smelt_time_modifier": 82,
+    "smith_exp_modifier": 78,
+    "smith_time_modifier": 82
+  },
+  "saved_active_builds": [
+    {
+      "name": "Bobby",
+      "pc": 50,
+      "active_build": 0,
+      "active_stance": 400010,
+      "node_cids_by_page": {
+        "0": [
+          401005,
+          401006,
+          401007,
+          401008,
+          401035,
+          401036,
+          401037,
+          401038,
+          401065,
+          401066,
+          401067,
+          401068
+        ],
+        "1": [],
+        "2": []
+      }
+    },
+    {
+      "name": "Hierionguard",
+      "pc": 50,
+      "active_build": 0,
+      "active_stance": 140004,
+      "node_cids_by_page": {
+        "0": [],
+        "1": [
+          102041,
+          102042
+        ],
+        "2": []
+      }
+    },
+    {
+      "name": "MagePedik",
+      "pc": 50,
+      "active_build": 0,
+      "active_stance": 502,
+      "node_cids_by_page": {
+        "0": [],
+        "1": [],
+        "2": []
+      }
+    },
+    {
+      "name": "Paladin",
+      "pc": 50,
+      "active_build": 0,
+      "active_stance": 700010,
+      "node_cids_by_page": {
+        "0": [],
+        "1": [],
+        "2": []
+      }
+    },
+    {
+      "name": "Rrr",
+      "pc": 50,
+      "active_build": 0,
+      "active_stance": 200020,
+      "node_cids_by_page": {
+        "0": [],
+        "1": [],
+        "2": []
+      }
+    },
+    {
+      "name": "atsasin",
+      "pc": 50,
+      "active_build": 0,
+      "active_stance": 300020,
+      "node_cids_by_page": {
+        "0": [],
+        "1": [],
+        "2": []
+      }
+    }
+  ],
+  "controls": {
+    "ranger_452060_general_damage_both_directions": {
+      "base": 1000,
+      "as_attacker": 1030,
+      "as_defender": 970,
+      "conditions": "Compare at individual amplification step after node admission and passive attachment."
+    },
+    "ranger_450110_pvp_vs_paladin_741152": {
+      "base": 1000,
+      "local_after_attachment_only": 1000,
+      "scoped_candidate_before_rounding": 892.5,
+      "conditions": "Attacker +5% PvP outgoing, defender -15% PvP incoming. Isolate from defense and other modifiers. Candidate uses separate outgoing and incoming stages. PvE does not use either PvP field; stacking with general amplification is unverified in native Steam."
+    },
+    "berserker_242151_flat_parry": {
+      "after_attachment_equipped_before": 848,
+      "equipped_after": 1148,
+      "conditions": "Saved Rrr equipment and successful parry. Chance rating and armor ordering are separate."
+    },
+    "mage_542152_move_alternative": {
+      "multiplier": 1.05,
+      "conditions": "All five standard ground speeds use the existing status modifiers. Mutually exclusive with element cap 542151."
+    },
+    "paladin_742151_rating_overlap": {
+      "direct_inc": 500,
+      "attached_inc": 500,
+      "one_source_input_candidate": 500,
+      "conditions": "Do not map raw rating to a percentage. Native duplicate stacking not measured."
+    }
+  },
+  "explicit_scope": "Archived active build selects no parameter node for any of the six PC50 heroes. Values are static probes, not observed game results.",
+  "source_sha256": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\database-backups\\bless.sqlite3": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90"
+  },
+  "combat_nodes": [
+    {
+      "node_cid": 103013,
+      "status_cid": 1440010,
+      "status_source_name": "guardian_parameter_page1_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        },
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103014,
+      "status_cid": 1440011,
+      "status_source_name": "guardian_parameter_page1_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103015,
+      "status_cid": 1440012,
+      "status_source_name": "guardian_parameter_page1_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103016,
+      "status_cid": 1440013,
+      "status_source_name": "guardian_parameter_page1_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103017,
+      "status_cid": 1440014,
+      "status_source_name": "guardian_parameter_page1_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103018,
+      "status_cid": 1440015,
+      "status_source_name": "guardian_parameter_page1_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 12
+        }
+      ]
+    },
+    {
+      "node_cid": 103019,
+      "status_cid": 1440016,
+      "status_source_name": "guardian_parameter_page1_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 15
+        }
+      ]
+    },
+    {
+      "node_cid": 103029,
+      "status_cid": 1440021,
+      "status_source_name": "guardian_parameter_page2_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103030,
+      "status_cid": 1440022,
+      "status_source_name": "guardian_parameter_page2_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103031,
+      "status_cid": 1440023,
+      "status_source_name": "guardian_parameter_page2_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103032,
+      "status_cid": 1440024,
+      "status_source_name": "guardian_parameter_page2_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103033,
+      "status_cid": 1440025,
+      "status_source_name": "guardian_parameter_page2_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103034,
+      "status_cid": 1440026,
+      "status_source_name": "guardian_parameter_page2_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103035,
+      "status_cid": 1440027,
+      "status_source_name": "guardian_parameter_page2_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103036,
+      "status_cid": 1440028,
+      "status_source_name": "guardian_parameter_page2_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103038,
+      "status_cid": 1440030,
+      "status_source_name": "guardian_parameter_page2_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "run_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "full_run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103043,
+      "status_cid": 1440034,
+      "status_source_name": "guardian_parameter_page3_node05_paramgrowth",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 103044,
+      "status_cid": 1440035,
+      "status_source_name": "guardian_parameter_page3_node06_paramgrowth",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103045,
+      "status_cid": 1440036,
+      "status_source_name": "guardian_parameter_page3_node07_paramgrowth",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103048,
+      "status_cid": 1440039,
+      "status_source_name": "guardian_parameter_page3_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103049,
+      "status_cid": 1440040,
+      "status_source_name": "guardian_parameter_page3_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103050,
+      "status_cid": 1440041,
+      "status_source_name": "guardian_parameter_page3_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103051,
+      "status_cid": 1440042,
+      "status_source_name": "guardian_parameter_page3_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103052,
+      "status_cid": 1440043,
+      "status_source_name": "guardian_parameter_page3_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103053,
+      "status_cid": 1440044,
+      "status_source_name": "guardian_parameter_page3_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103054,
+      "status_cid": 1440045,
+      "status_source_name": "guardian_parameter_page3_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103055,
+      "status_cid": 1440046,
+      "status_source_name": "guardian_parameter_page3_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103059,
+      "status_cid": 1440047,
+      "status_source_name": "guardian_parameter_page4_node02_paramgrowth",
+      "pc": 13,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103060,
+      "status_cid": 1440048,
+      "status_source_name": "guardian_parameter_page4_node03_paramgrowth",
+      "pc": 16,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103061,
+      "status_cid": 1440049,
+      "status_source_name": "guardian_parameter_page4_node04_paramgrowth",
+      "pc": 20,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103062,
+      "status_cid": 1440050,
+      "status_source_name": "guardian_parameter_page4_node05_paramgrowth",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103063,
+      "status_cid": 1440051,
+      "status_source_name": "guardian_parameter_page4_node06_paramgrowth",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103064,
+      "status_cid": 1440052,
+      "status_source_name": "guardian_parameter_page4_node07_paramgrowth",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103067,
+      "status_cid": 1440055,
+      "status_source_name": "guardian_parameter_page4_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103068,
+      "status_cid": 1440056,
+      "status_source_name": "guardian_parameter_page4_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 103069,
+      "status_cid": 1440057,
+      "status_source_name": "guardian_parameter_page4_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 103070,
+      "status_cid": 1440058,
+      "status_source_name": "guardian_parameter_page4_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 103071,
+      "status_cid": 1440059,
+      "status_source_name": "guardian_parameter_page4_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 103072,
+      "status_cid": 1440060,
+      "status_source_name": "guardian_parameter_page4_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 103073,
+      "status_cid": 1440061,
+      "status_source_name": "guardian_parameter_page4_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103074,
+      "status_cid": 1440062,
+      "status_source_name": "guardian_parameter_page4_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103075,
+      "status_cid": 1440063,
+      "status_source_name": "guardian_parameter_page4_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 103076,
+      "status_cid": 1440064,
+      "status_source_name": "guardian_parameter_page4_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "node_cid": 241110,
+      "status_cid": 221080,
+      "status_source_name": "berserker_parameter_page1_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 241120,
+      "status_cid": 221090,
+      "status_source_name": "berserker_parameter_page1_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 241130,
+      "status_cid": 221100,
+      "status_source_name": "berserker_parameter_page1_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 241140,
+      "status_cid": 221110,
+      "status_source_name": "berserker_parameter_page1_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 241150,
+      "status_cid": 221120,
+      "status_source_name": "berserker_parameter_page1_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 241151,
+      "status_cid": 221121,
+      "status_source_name": "berserker_parameter_page1_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 241152,
+      "status_cid": 221122,
+      "status_source_name": "berserker_parameter_page1_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "node_cid": 242080,
+      "status_cid": 222050,
+      "status_source_name": "berserker_parameter_page2_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 242090,
+      "status_cid": 222060,
+      "status_source_name": "berserker_parameter_page2_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 242100,
+      "status_cid": 222070,
+      "status_source_name": "berserker_parameter_page2_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 242110,
+      "status_cid": 222080,
+      "status_source_name": "berserker_parameter_page2_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 242120,
+      "status_cid": 222090,
+      "status_source_name": "berserker_parameter_page2_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 242130,
+      "status_cid": 222100,
+      "status_source_name": "berserker_parameter_page2_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 242140,
+      "status_cid": 222110,
+      "status_source_name": "berserker_parameter_page2_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 242150,
+      "status_cid": 222120,
+      "status_source_name": "berserker_parameter_page2_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 242151,
+      "status_cid": 222121,
+      "status_source_name": "berserker_parameter_page2_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "parry_amount",
+          "change": "inc",
+          "value": 300
+        }
+      ]
+    },
+    {
+      "node_cid": 242152,
+      "status_cid": 222122,
+      "status_source_name": "berserker_parameter_page2_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "run_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "full_run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 243050,
+      "status_cid": 223040,
+      "status_source_name": "berserker_parameter_page3_node05_paramgrowth",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 243060,
+      "status_cid": 223050,
+      "status_source_name": "berserker_parameter_page3_node06_paramgrowth",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 243070,
+      "status_cid": 223060,
+      "status_source_name": "berserker_parameter_page3_node07_paramgrowth",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 243080,
+      "status_cid": 223070,
+      "status_source_name": "berserker_parameter_page3_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 243090,
+      "status_cid": 223080,
+      "status_source_name": "berserker_parameter_page3_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 243100,
+      "status_cid": 223090,
+      "status_source_name": "berserker_parameter_page3_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 243110,
+      "status_cid": 223100,
+      "status_source_name": "berserker_parameter_page3_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 243120,
+      "status_cid": 223110,
+      "status_source_name": "berserker_parameter_page3_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 243130,
+      "status_cid": 223120,
+      "status_source_name": "berserker_parameter_page3_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 244020,
+      "status_cid": 224010,
+      "status_source_name": "berserker_parameter_page4_node02_paramgrowth",
+      "pc": 13,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244030,
+      "status_cid": 224020,
+      "status_source_name": "berserker_parameter_page4_node03_paramgrowth",
+      "pc": 16,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244040,
+      "status_cid": 224030,
+      "status_source_name": "berserker_parameter_page4_node04_paramgrowth",
+      "pc": 20,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244050,
+      "status_cid": 224040,
+      "status_source_name": "berserker_parameter_page4_node05_paramgrowth",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244060,
+      "status_cid": 224050,
+      "status_source_name": "berserker_parameter_page4_node06_paramgrowth",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244070,
+      "status_cid": 224060,
+      "status_source_name": "berserker_parameter_page4_node07_paramgrowth",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244080,
+      "status_cid": 224070,
+      "status_source_name": "berserker_parameter_page4_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244090,
+      "status_cid": 224080,
+      "status_source_name": "berserker_parameter_page4_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244100,
+      "status_cid": 224090,
+      "status_source_name": "berserker_parameter_page4_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244110,
+      "status_cid": 224100,
+      "status_source_name": "berserker_parameter_page4_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244120,
+      "status_cid": 224110,
+      "status_source_name": "berserker_parameter_page4_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244130,
+      "status_cid": 224120,
+      "status_source_name": "berserker_parameter_page4_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244140,
+      "status_cid": 224130,
+      "status_source_name": "berserker_parameter_page4_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244150,
+      "status_cid": 224140,
+      "status_source_name": "berserker_parameter_page4_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "parry_rating",
+          "change": "inc",
+          "value": 40
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 244151,
+      "status_cid": 224141,
+      "status_source_name": "berserker_parameter_page4_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "node_cid": 244152,
+      "status_cid": 224142,
+      "status_source_name": "berserker_parameter_page4_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "node_cid": 341080,
+      "status_cid": 321016,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Node_08",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 341090,
+      "status_cid": 321017,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Node_09",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 341100,
+      "status_cid": 321018,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Node_10",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 341110,
+      "status_cid": 321019,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Node_11",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 341120,
+      "status_cid": 321020,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Node_12",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 341130,
+      "status_cid": 321021,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Node_13",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 341140,
+      "status_cid": 321022,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Node_14",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 341150,
+      "status_cid": 321023,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Select_Node_15",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 341151,
+      "status_cid": 321024,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Select_Node_15_Option_01",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 341152,
+      "status_cid": 321025,
+      "status_source_name": "Assassin_Parameter_Growth_Page0_Select_Node_15_Option_02",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "node_cid": 342080,
+      "status_cid": 321032,
+      "status_source_name": "Assassin_Parameter_Growth_Page1_Node_08",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 342090,
+      "status_cid": 321033,
+      "status_source_name": "Assassin_Parameter_Growth_Page1_Node_09",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 342100,
+      "status_cid": 321034,
+      "status_source_name": "Assassin_Parameter_Growth_Page1_Node_10",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 342110,
+      "status_cid": 321035,
+      "status_source_name": "Assassin_Parameter_Growth_Page1_Node_11",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 342120,
+      "status_cid": 321036,
+      "status_source_name": "Assassin_Parameter_Growth_Page1_Node_12",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 342130,
+      "status_cid": 321037,
+      "status_source_name": "Assassin_Parameter_Growth_Page1_Node_13",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 342140,
+      "status_cid": 321038,
+      "status_source_name": "Assassin_Parameter_Growth_Page1_Node_14",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 342150,
+      "status_cid": 321039,
+      "status_source_name": "Assassin_Parameter_Growth_Page1_Select_Node_15",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 342152,
+      "status_cid": 321040,
+      "status_source_name": "Assassin_Parameter_Growth_Page1_Select_Node_15_Option_02",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "run_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "full_run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 343050,
+      "status_cid": 321044,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Node_05",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343060,
+      "status_cid": 321045,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Node_06",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343070,
+      "status_cid": 321046,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Select_Node_07",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343080,
+      "status_cid": 321049,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Node_08",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343090,
+      "status_cid": 321050,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Node_09",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343100,
+      "status_cid": 321051,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Node_10",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343110,
+      "status_cid": 321052,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Node_11",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343120,
+      "status_cid": 321053,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Node_12",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343130,
+      "status_cid": 321054,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Node_13",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343140,
+      "status_cid": 321055,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Node_14",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 343150,
+      "status_cid": 321056,
+      "status_source_name": "Assassin_Parameter_Growth_Page2_Select_Node_15",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 344020,
+      "status_cid": 321057,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_02",
+      "pc": 13,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344030,
+      "status_cid": 321058,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_03",
+      "pc": 16,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344040,
+      "status_cid": 321059,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_04",
+      "pc": 20,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344050,
+      "status_cid": 321060,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_05",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344060,
+      "status_cid": 321061,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_06",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344070,
+      "status_cid": 321062,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Select_Node_07",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344080,
+      "status_cid": 321065,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_08",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344090,
+      "status_cid": 321066,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_09",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344100,
+      "status_cid": 321067,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_10",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344110,
+      "status_cid": 321068,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_11",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344120,
+      "status_cid": 321069,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_12",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344130,
+      "status_cid": 321070,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_13",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344140,
+      "status_cid": 321071,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Node_14",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344150,
+      "status_cid": 321072,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Select_Node_15",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 344151,
+      "status_cid": 321073,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Select_Node_15_Option_01",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "node_cid": 344152,
+      "status_cid": 321074,
+      "status_source_name": "Assassin_Parameter_Growth_Page3_Select_Node_15_Option_02",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "node_cid": 450080,
+      "status_cid": 4500080,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Node_08",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 450090,
+      "status_cid": 4500090,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Node_09",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 450100,
+      "status_cid": 4500100,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Node_10",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 450110,
+      "status_cid": 4500110,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Node_11",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 450120,
+      "status_cid": 4500120,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Node_12",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 450130,
+      "status_cid": 4500130,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Node_13",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 450140,
+      "status_cid": 4500140,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Node_14",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 450150,
+      "status_cid": 4500150,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Select_Node_15",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 450151,
+      "status_cid": 4500151,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Select_Node_15_Option_01",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 450152,
+      "status_cid": 4500152,
+      "status_source_name": "Ranger_Parameter_Growth_Page0_Select_Node_15_Option_02",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "node_cid": 451080,
+      "status_cid": 4501080,
+      "status_source_name": "Ranger_Parameter_Growth_Page1_Node_08",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 451090,
+      "status_cid": 4501090,
+      "status_source_name": "Ranger_Parameter_Growth_Page1_Node_09",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 451100,
+      "status_cid": 4501100,
+      "status_source_name": "Ranger_Parameter_Growth_Page1_Node_10",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 451110,
+      "status_cid": 4501110,
+      "status_source_name": "Ranger_Parameter_Growth_Page1_Node_11",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 451120,
+      "status_cid": 4501120,
+      "status_source_name": "Ranger_Parameter_Growth_Page1_Node_12",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 451130,
+      "status_cid": 4501130,
+      "status_source_name": "Ranger_Parameter_Growth_Page1_Node_13",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 451140,
+      "status_cid": 4501140,
+      "status_source_name": "Ranger_Parameter_Growth_Page1_Node_14",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 451150,
+      "status_cid": 4501150,
+      "status_source_name": "Ranger_Parameter_Growth_Page1_Select_Node_15",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 451152,
+      "status_cid": 4501152,
+      "status_source_name": "Ranger_Parameter_Growth_Page1_Select_Node_15_Option_02",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "run_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "full_run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 452050,
+      "status_cid": 4502050,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Node_05",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452060,
+      "status_cid": 4502060,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Node_06",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452070,
+      "status_cid": 4502070,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Select_Node_07",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452080,
+      "status_cid": 4502080,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Node_08",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452090,
+      "status_cid": 4502090,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Node_09",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452100,
+      "status_cid": 4502100,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Node_10",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452110,
+      "status_cid": 4502110,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Node_11",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452120,
+      "status_cid": 4502120,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Node_12",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452130,
+      "status_cid": 4502130,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Node_13",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452140,
+      "status_cid": 4502140,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Node_14",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 452150,
+      "status_cid": 4502150,
+      "status_source_name": "Ranger_Parameter_Growth_Page2_Select_Node_15",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 453020,
+      "status_cid": 4503020,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_02",
+      "pc": 13,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453030,
+      "status_cid": 4503030,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_03",
+      "pc": 16,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453040,
+      "status_cid": 4503040,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_04",
+      "pc": 20,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453050,
+      "status_cid": 4503050,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_05",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453060,
+      "status_cid": 4503060,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_06",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453070,
+      "status_cid": 4503070,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Select_Node_07",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453080,
+      "status_cid": 4503080,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_08",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453090,
+      "status_cid": 4503090,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_09",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453100,
+      "status_cid": 4503100,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_10",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453110,
+      "status_cid": 4503110,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_11",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453120,
+      "status_cid": 4503120,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_12",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453130,
+      "status_cid": 4503130,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_13",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453140,
+      "status_cid": 4503140,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Node_14",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453150,
+      "status_cid": 4503150,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Select_Node_15",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 453151,
+      "status_cid": 4503151,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Select_Node_15_Option_01",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "node_cid": 453152,
+      "status_cid": 4503152,
+      "status_source_name": "Ranger_Parameter_Growth_Page3_Select_Node_15_Option_02",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "node_cid": 541080,
+      "status_cid": 471050,
+      "status_source_name": "mage_parameter_page1_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 541090,
+      "status_cid": 471060,
+      "status_source_name": "mage_parameter_page1_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 541100,
+      "status_cid": 471070,
+      "status_source_name": "mage_parameter_page1_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "node_cid": 541110,
+      "status_cid": 471080,
+      "status_source_name": "mage_parameter_page1_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        },
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 541120,
+      "status_cid": 471090,
+      "status_source_name": "mage_parameter_page1_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        },
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 541130,
+      "status_cid": 471100,
+      "status_source_name": "mage_parameter_page1_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        },
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 541140,
+      "status_cid": 471110,
+      "status_source_name": "mage_parameter_page1_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        },
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 541150,
+      "status_cid": 471120,
+      "status_source_name": "mage_parameter_page1_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        },
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 541151,
+      "status_cid": 471121,
+      "status_source_name": "mage_parameter_page1_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 541152,
+      "status_cid": 471122,
+      "status_source_name": "mage_parameter_page1_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "node_cid": 542080,
+      "status_cid": 472050,
+      "status_source_name": "mage_parameter_page2_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 542090,
+      "status_cid": 472060,
+      "status_source_name": "mage_parameter_page2_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 542100,
+      "status_cid": 472070,
+      "status_source_name": "mage_parameter_page2_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 542110,
+      "status_cid": 472080,
+      "status_source_name": "mage_parameter_page2_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 542120,
+      "status_cid": 472090,
+      "status_source_name": "mage_parameter_page2_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 542130,
+      "status_cid": 472100,
+      "status_source_name": "mage_parameter_page2_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 542140,
+      "status_cid": 472110,
+      "status_source_name": "mage_parameter_page2_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 542150,
+      "status_cid": 472120,
+      "status_source_name": "mage_parameter_page2_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 542152,
+      "status_cid": 472122,
+      "status_source_name": "mage_parameter_page2_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "run_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "full_run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 543050,
+      "status_cid": 473040,
+      "status_source_name": "mage_parameter_page3_node05_paramgrowth",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 543060,
+      "status_cid": 473050,
+      "status_source_name": "mage_parameter_page3_node06_paramgrowth",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 543070,
+      "status_cid": 473060,
+      "status_source_name": "mage_parameter_page3_node07_paramgrowth",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 543080,
+      "status_cid": 473070,
+      "status_source_name": "mage_parameter_page3_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 543090,
+      "status_cid": 473080,
+      "status_source_name": "mage_parameter_page3_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 543100,
+      "status_cid": 473090,
+      "status_source_name": "mage_parameter_page3_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 543110,
+      "status_cid": 473100,
+      "status_source_name": "mage_parameter_page3_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 543120,
+      "status_cid": 473110,
+      "status_source_name": "mage_parameter_page3_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 543130,
+      "status_cid": 473120,
+      "status_source_name": "mage_parameter_page3_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 543140,
+      "status_cid": 473130,
+      "status_source_name": "mage_parameter_page3_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 543150,
+      "status_cid": 473140,
+      "status_source_name": "mage_parameter_page3_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 3
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 544020,
+      "status_cid": 474010,
+      "status_source_name": "mage_parameter_page4_node02_paramgrowth",
+      "pc": 13,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 544030,
+      "status_cid": 474020,
+      "status_source_name": "mage_parameter_page4_node03_paramgrowth",
+      "pc": 16,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 544040,
+      "status_cid": 474030,
+      "status_source_name": "mage_parameter_page4_node04_paramgrowth",
+      "pc": 20,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 544050,
+      "status_cid": 474040,
+      "status_source_name": "mage_parameter_page4_node05_paramgrowth",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 544060,
+      "status_cid": 474050,
+      "status_source_name": "mage_parameter_page4_node06_paramgrowth",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 544070,
+      "status_cid": 474060,
+      "status_source_name": "mage_parameter_page4_node07_paramgrowth",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 544080,
+      "status_cid": 474070,
+      "status_source_name": "mage_parameter_page4_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 544090,
+      "status_cid": 474080,
+      "status_source_name": "mage_parameter_page4_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 544100,
+      "status_cid": 474090,
+      "status_source_name": "mage_parameter_page4_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "node_cid": 544110,
+      "status_cid": 474100,
+      "status_source_name": "mage_parameter_page4_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "node_cid": 544120,
+      "status_cid": 474110,
+      "status_source_name": "mage_parameter_page4_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "node_cid": 544130,
+      "status_cid": 474120,
+      "status_source_name": "mage_parameter_page4_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "node_cid": 544140,
+      "status_cid": 474130,
+      "status_source_name": "mage_parameter_page4_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 544150,
+      "status_cid": 474140,
+      "status_source_name": "mage_parameter_page4_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 2
+        },
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 544151,
+      "status_cid": 474141,
+      "status_source_name": "mage_parameter_page4_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 544152,
+      "status_cid": 474142,
+      "status_source_name": "mage_parameter_page4_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 13
+        }
+      ]
+    },
+    {
+      "node_cid": 741110,
+      "status_cid": 7510080,
+      "status_source_name": "paladin_parameter_page1_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "push_block_amount",
+          "change": "inc",
+          "value": 1
+        },
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 741120,
+      "status_cid": 7510090,
+      "status_source_name": "paladin_parameter_page1_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 741130,
+      "status_cid": 7510100,
+      "status_source_name": "paladin_parameter_page1_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 741140,
+      "status_cid": 7510110,
+      "status_source_name": "paladin_parameter_page1_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 741150,
+      "status_cid": 7510120,
+      "status_source_name": "paladin_parameter_page1_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 741151,
+      "status_cid": 7510121,
+      "status_source_name": "paladin_parameter_page1_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 12
+        }
+      ]
+    },
+    {
+      "node_cid": 741152,
+      "status_cid": 7510122,
+      "status_source_name": "paladin_parameter_page1_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 15
+        }
+      ]
+    },
+    {
+      "node_cid": 742080,
+      "status_cid": 7511050,
+      "status_source_name": "paladin_parameter_page2_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 742090,
+      "status_cid": 7511060,
+      "status_source_name": "paladin_parameter_page2_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 742100,
+      "status_cid": 7511070,
+      "status_source_name": "paladin_parameter_page2_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 742110,
+      "status_cid": 7511080,
+      "status_source_name": "paladin_parameter_page2_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 742120,
+      "status_cid": 7511090,
+      "status_source_name": "paladin_parameter_page2_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 742130,
+      "status_cid": 7511100,
+      "status_source_name": "paladin_parameter_page2_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 742140,
+      "status_cid": 7511110,
+      "status_source_name": "paladin_parameter_page2_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 742150,
+      "status_cid": 7511120,
+      "status_source_name": "paladin_parameter_page2_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 742151,
+      "status_cid": 7511121,
+      "status_source_name": "paladin_parameter_page2_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "block_reduce_rating",
+          "change": "inc",
+          "value": 500
+        }
+      ]
+    },
+    {
+      "node_cid": 742152,
+      "status_cid": 7511122,
+      "status_source_name": "paladin_parameter_page2_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "run_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "walk_backward_speed",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "full_run_forward_speed",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 743050,
+      "status_cid": 7512040,
+      "status_source_name": "paladin_parameter_page3_node05_paramgrowth",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 743060,
+      "status_cid": 7512050,
+      "status_source_name": "paladin_parameter_page3_node06_paramgrowth",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 743070,
+      "status_cid": 7512060,
+      "status_source_name": "paladin_parameter_page3_node07_paramgrowth",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 743080,
+      "status_cid": 7512070,
+      "status_source_name": "paladin_parameter_page3_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 743090,
+      "status_cid": 7512080,
+      "status_source_name": "paladin_parameter_page3_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 743100,
+      "status_cid": 7512090,
+      "status_source_name": "paladin_parameter_page3_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 743110,
+      "status_cid": 7512100,
+      "status_source_name": "paladin_parameter_page3_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 743120,
+      "status_cid": 7512110,
+      "status_source_name": "paladin_parameter_page3_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 743130,
+      "status_cid": 7512120,
+      "status_source_name": "paladin_parameter_page3_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 743140,
+      "status_cid": 7512130,
+      "status_source_name": "paladin_parameter_page3_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 743150,
+      "status_cid": 7512140,
+      "status_source_name": "paladin_parameter_page3_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "receive_deal_amplification",
+          "change": "percent_dec",
+          "value": 10
+        },
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 744020,
+      "status_cid": 7513010,
+      "status_source_name": "paladin_parameter_page4_node02_paramgrowth",
+      "pc": 13,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 744030,
+      "status_cid": 7513020,
+      "status_source_name": "paladin_parameter_page4_node03_paramgrowth",
+      "pc": 16,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 744040,
+      "status_cid": 7513030,
+      "status_source_name": "paladin_parameter_page4_node04_paramgrowth",
+      "pc": 20,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 744050,
+      "status_cid": 7513040,
+      "status_source_name": "paladin_parameter_page4_node05_paramgrowth",
+      "pc": 23,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 744060,
+      "status_cid": 7513050,
+      "status_source_name": "paladin_parameter_page4_node06_paramgrowth",
+      "pc": 26,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 744070,
+      "status_cid": 7513060,
+      "status_source_name": "paladin_parameter_page4_node07_paramgrowth",
+      "pc": 30,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 744080,
+      "status_cid": 7513070,
+      "status_source_name": "paladin_parameter_page4_node08_paramgrowth",
+      "pc": 34,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 744090,
+      "status_cid": 7513080,
+      "status_source_name": "paladin_parameter_page4_node09_paramgrowth",
+      "pc": 40,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "node_cid": 744100,
+      "status_cid": 7513090,
+      "status_source_name": "paladin_parameter_page4_node10_paramgrowth",
+      "pc": 45,
+      "sp": 0,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 744110,
+      "status_cid": 7513100,
+      "status_source_name": "paladin_parameter_page4_node11_paramgrowth",
+      "pc": 50,
+      "sp": 1,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 744120,
+      "status_cid": 7513110,
+      "status_source_name": "paladin_parameter_page4_node12_paramgrowth",
+      "pc": 50,
+      "sp": 5,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 744130,
+      "status_cid": 7513120,
+      "status_source_name": "paladin_parameter_page4_node13_paramgrowth",
+      "pc": 50,
+      "sp": 10,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "node_cid": 744140,
+      "status_cid": 7513130,
+      "status_source_name": "paladin_parameter_page4_node14_paramgrowth",
+      "pc": 50,
+      "sp": 15,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 744150,
+      "status_cid": 7513140,
+      "status_source_name": "paladin_parameter_page4_node15_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "hp_regen",
+          "change": "percent_inc",
+          "value": 5
+        },
+        {
+          "field": "receive_heal_amplification",
+          "change": "percent_inc",
+          "value": 3
+        },
+        {
+          "field": "critical_power",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 744151,
+      "status_cid": 7513141,
+      "status_source_name": "paladin_parameter_page4_node15_op1_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "deal_amplification",
+          "change": "percent_inc",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "node_cid": 744152,
+      "status_cid": 7513142,
+      "status_source_name": "paladin_parameter_page4_node15_op2_paramgrowth",
+      "pc": 50,
+      "sp": 20,
+      "changes": [
+        {
+          "field": "pvp_deal_amplification",
+          "change": "percent_inc",
+          "value": 13
+        }
+      ]
+    }
+  ]
+}

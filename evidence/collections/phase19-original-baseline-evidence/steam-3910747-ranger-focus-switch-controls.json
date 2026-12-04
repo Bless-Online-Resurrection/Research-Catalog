@@ -1,0 +1,266 @@
+{
+  "issues": [
+    948,
+    975,
+    1013
+  ],
+  "revision": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+  "class": "ranger",
+  "current_hero": {
+    "name": "Bobby",
+    "level": 50,
+    "current_stance": 400010,
+    "first_two_stances": [
+      400010,
+      400020
+    ],
+    "snipe_switch_growth_selected": 0,
+    "local_policy_focus_cap": 100
+  },
+  "retail_client_sources": {
+    "rangers": {
+      "400010": {
+        "name": "Ranged Tactic",
+        "xml_complete_cid": 4101120,
+        "immediate_focus_from_eng_and_kor": 50,
+        "skill_damage_pct": 3,
+        "duration_s": 3,
+        "prudence_finisher": {
+          "threshold_kor": 3,
+          "stacks_consumed": 3,
+          "damage_pct": 20,
+          "stun_s": 1,
+          "removes_on_hit": true
+        }
+      },
+      "400020": {
+        "name": "Snipe Tactic",
+        "xml_complete_cid": 4101220,
+        "immediate_focus_branch_values": 30,
+        "crit_chance_pp": 15,
+        "duration_s": 5,
+        "eng_conjunction": "or",
+        "kor_separator": "/",
+        "branch_selector": "unresolved",
+        "has_effect_side_growth": true
+      }
+    },
+    "prudence": {
+      "combat_stationary_interval_s": 2,
+      "stacks_per_interval": 1,
+      "applies_to_stances": [
+        400010,
+        400020
+      ],
+      "snipe_threshold_kor": "at least 3",
+      "snipe_threshold_eng": "more than 3",
+      "snipe_stack_spend": "unresolved"
+    },
+    "snipe_left_branch": {
+      "cumulative_from_final_eng_and_kor": [
+        30,
+        35,
+        40,
+        45,
+        50,
+        55
+      ],
+      "cumulative_if_xml_description_rank_5_is_additive": [
+        30,
+        35,
+        40,
+        45,
+        50,
+        60
+      ],
+      "rank_5_final_eng_and_kor_step": 5,
+      "rank_5_xml_description_step": 10,
+      "rank_5_runtime": "unresolved",
+      "growth_cids": [
+        400010,
+        400011,
+        400012,
+        400013,
+        400014
+      ]
+    },
+    "snipe_right_branch": [
+      {
+        "rank": 0,
+        "finisher_window_cid": 4101240,
+        "window_s": 5,
+        "armor_down_cid": 4101246,
+        "armor_down_pct": 2,
+        "armor_down_s": 3
+      },
+      {
+        "rank": 1,
+        "finisher_window_cid": 4101241,
+        "window_s": 5,
+        "armor_down_cid": 4101247,
+        "armor_down_pct": 2.5,
+        "armor_down_s": 3
+      },
+      {
+        "rank": 2,
+        "finisher_window_cid": 4101242,
+        "window_s": 5,
+        "armor_down_cid": 4101248,
+        "armor_down_pct": 3,
+        "armor_down_s": 3
+      },
+      {
+        "rank": 3,
+        "finisher_window_cid": 4101243,
+        "window_s": 5,
+        "armor_down_cid": 4101249,
+        "armor_down_pct": 3.5,
+        "armor_down_s": 3
+      },
+      {
+        "rank": 4,
+        "finisher_window_cid": 4101244,
+        "window_s": 5,
+        "armor_down_cid": 4101250,
+        "armor_down_pct": 4,
+        "armor_down_s": 3
+      },
+      {
+        "rank": 5,
+        "finisher_window_cid": 4101245,
+        "window_s": 5,
+        "armor_down_cid": 4101251,
+        "armor_down_pct": 5,
+        "armor_down_s": 3
+      }
+    ],
+    "references": [
+      "PCSkillInfo.xml:23570-23571",
+      "PCSkillInfo.xml:25156-25165",
+      "PCSkillInfo.ENG and PCSkillInfo.KOR:6479-6480,14529-14538",
+      "AbnormalStatusInfo.xml:20408-20411,20439-20442,20472-20501",
+      "AbnormalStatusInfo.ENG:19604,19610"
+    ]
+  },
+  "installed_release": {
+    "transition_owner": "previous/outgoing stance",
+    "saved_status_effects_on_plain_switch": [
+      {
+        "previous": 400010,
+        "target": 400020,
+        "status_cid": 4101120
+      },
+      {
+        "previous": 400020,
+        "target": 400010,
+        "status_cid": 4101220
+      }
+    ],
+    "unused_helpers": [
+      "ranger_stance_focus_gain",
+      "ranger_weakness_status",
+      "stance_exit_effects"
+    ],
+    "switch_focus_gain": 0,
+    "snipe_left_config_step_for_each_rank": 5,
+    "prudence_stacks_applied": false,
+    "snipe_armor_debuff_triggered_on_finish": false,
+    "confirmed_focus_write_locations": [
+      "server/starter_campaign.py:2454",
+      "server/starter_campaign.py:4602",
+      "server/starter_campaign.py:4682",
+      "server/starter_campaign.py:7271"
+    ],
+    "links": [
+      "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L3549",
+      "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L3592",
+      "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/skill_upgrades.py#L697",
+      "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/skill_upgrades.py#L2675",
+      "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/auth_session.py#L100",
+      "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L2738"
+    ]
+  },
+  "controls": {
+    "scope": "offline arithmetic with installed local cap; ticks, on-hit credits and other modifiers excluded; paired directions follow installed status ownership as a working hypothesis",
+    "focus": [
+      {
+        "before": 20,
+        "current_after_either_direction": 20,
+        "ranged_effect_branch": 70,
+        "snipe_focus_branch": 50,
+        "snipe_crit_branch": 20
+      },
+      {
+        "before": 60,
+        "current_after_either_direction": 60,
+        "ranged_effect_branch": 100,
+        "snipe_focus_branch": 90,
+        "snipe_crit_branch": 60
+      },
+      {
+        "before": 85,
+        "current_after_either_direction": 85,
+        "ranged_effect_branch": 100,
+        "snipe_focus_branch": 100,
+        "snipe_crit_branch": 85
+      }
+    ],
+    "base_ranged_three_launches_then_ranged_effect": {
+      "costs": [
+        10,
+        15,
+        15
+      ],
+      "initial": 100,
+      "before_switch": 60,
+      "installed_after": 60,
+      "with_ranged_credit": 100
+    },
+    "base_snipe_three_launches_then_snipe_effect": {
+      "costs": [
+        15,
+        15,
+        10
+      ],
+      "initial": 100,
+      "before_switch": 60,
+      "installed_after": 60,
+      "with_snipe_focus_branch": 90,
+      "with_snipe_crit_branch": 60
+    },
+    "snipe_window_and_debuff": {
+      "qualifying_finisher_s_after_swap": 4.5,
+      "debuff_expiry_s_after_swap": 7.5,
+      "finisher_outside_window_s": 5.1,
+      "base_armor_multiplier": 0.98,
+      "base_spell_armor_multiplier": 1
+    }
+  },
+  "implementation_ready": [
+    "Ranged effect +50 and cap control",
+    "Snipe candidate branch +30 (unconditional ownership open)",
+    "targeted physical armor rank values and two status durations"
+  ],
+  "open_original_runtime": [
+    "confirmed retail transition direction",
+    "Snipe Focus vs critical chance branch and exact enabling condition",
+    "Snipe activation at exactly three Prudence and stack spending",
+    "Snipe left rank 5 conflict, irrelevant to current Bobby"
+  ],
+  "integration_contract": "Once on successful arena-safe stance completion, update via the active RangerFocus session and publish actual amount via sync_rangerfocus, preserve ordinary periodic recovery clock. Keep original ambiguous Snipe conditions explicitly open.",
+  "durable_transition": {
+    "store_link": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/skill_store.py#L205",
+    "guard_link": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/ranger_focus_store.py#L208",
+    "shared_connection_source": [
+      "server/skill_store.py:29",
+      "server/ranger_focus_store.py:84"
+    ],
+    "actual_behavior_of_existing_credit_methods_in_on_complete": "RangerFocusTransactionOwnershipError, aborts entire stance swap",
+    "state_rule": "join the successful stance transaction using the active session ID; publish the committed amount and preserve running recovery deadline for a partial balance",
+    "no_extra_credit_on": [
+      "interrupted/cancelled switch",
+      "stale arena or Focus session",
+      "duplicate completion"
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "steam_build": 3910747,
+  "scope": "Frenzy/Technique status inputs and static release comparison. Rank-to-status links for skill-tree growth are reconstructed from matching source text and tiers.",
+  "sources": {
+    "steam_patch": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1534926582",
+    "pc_skill_xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+    "status_xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml",
+    "steam_skill_description_line": 4434,
+    "release_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "release_source": {
+      "server/starter_campaign.py": [
+        417,
+        4479,
+        4919
+      ],
+      "server/combat_parameters.py": [
+        148,
+        211
+      ],
+      "server/skill_upgrades.py": [
+        1627
+      ]
+    }
+  },
+  "statuses": [
+    {
+      "cid": 321378,
+      "percent": 5,
+      "change": "percent_inc",
+      "parameter": "technique",
+      "duration_seconds": 5
+    },
+    {
+      "cid": 321379,
+      "percent": 10,
+      "change": "percent_inc",
+      "parameter": "technique",
+      "duration_seconds": 5
+    },
+    {
+      "cid": 321380,
+      "percent": 15,
+      "change": "percent_inc",
+      "parameter": "technique",
+      "duration_seconds": 5
+    },
+    {
+      "cid": 321381,
+      "percent": 20,
+      "change": "percent_inc",
+      "parameter": "technique",
+      "duration_seconds": 5
+    },
+    {
+      "cid": 321382,
+      "percent": 25,
+      "change": "percent_inc",
+      "parameter": "technique",
+      "duration_seconds": 5
+    }
+  ],
+  "mark_spend_finisher": {
+    "skill_id": 1310270,
+    "name": "Ankle Attack",
+    "tactic_id": 300020,
+    "tactic_name": "Withstand Tactic",
+    "tier_rule": "0 means no status; 1 to 5 consumed marks correspond to status tiers 1 to 5."
+  },
+  "on_hit_node_candidates": [
+    {
+      "skill_id": 1310480,
+      "name": "Assassinate",
+      "ranks": [
+        {
+          "rank": 1,
+          "status_cid": 321378,
+          "node_id": 323121,
+          "growth_id": 313121,
+          "explicit_status": "nil",
+          "eng_node_text_line": 21764,
+          "minimum_pc_level": 0,
+          "minimum_sp_level": 0
+        },
+        {
+          "rank": 2,
+          "status_cid": 321379,
+          "node_id": 323122,
+          "growth_id": 313122,
+          "explicit_status": "nil",
+          "eng_node_text_line": 21765,
+          "minimum_pc_level": 0,
+          "minimum_sp_level": 0
+        },
+        {
+          "rank": 3,
+          "status_cid": 321380,
+          "node_id": 323123,
+          "growth_id": 313123,
+          "explicit_status": "nil",
+          "eng_node_text_line": 21766,
+          "minimum_pc_level": 0,
+          "minimum_sp_level": 0
+        },
+        {
+          "rank": 4,
+          "status_cid": 321381,
+          "node_id": 323124,
+          "growth_id": 313124,
+          "explicit_status": "nil",
+          "eng_node_text_line": 21767,
+          "minimum_pc_level": 45,
+          "minimum_sp_level": 0
+        },
+        {
+          "rank": 5,
+          "status_cid": 321382,
+          "node_id": 323125,
+          "growth_id": 313125,
+          "explicit_status": "nil",
+          "eng_node_text_line": 21768,
+          "minimum_pc_level": 50,
+          "minimum_sp_level": 40
+        }
+      ]
+    },
+    {
+      "skill_id": 1311040,
+      "name": "Pierce",
+      "ranks": [
+        {
+          "rank": 1,
+          "status_cid": 321378,
+          "node_id": 324821,
+          "growth_id": 314821,
+          "explicit_status": "nil",
+          "eng_node_text_line": 22520,
+          "minimum_pc_level": 0,
+          "minimum_sp_level": 0
+        },
+        {
+          "rank": 2,
+          "status_cid": 321379,
+          "node_id": 324822,
+          "growth_id": 314822,
+          "explicit_status": "nil",
+          "eng_node_text_line": 22521,
+          "minimum_pc_level": 0,
+          "minimum_sp_level": 0
+        },
+        {
+          "rank": 3,
+          "status_cid": 321380,
+          "node_id": 324823,
+          "growth_id": 314823,
+          "explicit_status": "nil",
+          "eng_node_text_line": 22522,
+          "minimum_pc_level": 0,
+          "minimum_sp_level": 0
+        },
+        {
+          "rank": 4,
+          "status_cid": 321381,
+          "node_id": 324824,
+          "growth_id": 314824,
+          "explicit_status": "nil",
+          "eng_node_text_line": 22523,
+          "minimum_pc_level": 45,
+          "minimum_sp_level": 0
+        },
+        {
+          "rank": 5,
+          "status_cid": 321382,
+          "node_id": 324825,
+          "growth_id": 314825,
+          "explicit_status": "nil",
+          "eng_node_text_line": 22524,
+          "minimum_pc_level": 50,
+          "minimum_sp_level": 40
+        }
+      ]
+    }
+  ],
+  "demo_atsasin_calculated": [
+    {
+      "marks_spent": 0,
+      "frenzy": 60,
+      "critical_rating_from_frenzy": 60,
+      "haste_rating_from_frenzy": 30
+    },
+    {
+      "marks_spent": 1,
+      "frenzy": 63,
+      "critical_rating_from_frenzy": 63,
+      "haste_rating_from_frenzy": 31
+    },
+    {
+      "marks_spent": 2,
+      "frenzy": 66,
+      "critical_rating_from_frenzy": 66,
+      "haste_rating_from_frenzy": 33
+    },
+    {
+      "marks_spent": 3,
+      "frenzy": 69,
+      "critical_rating_from_frenzy": 69,
+      "haste_rating_from_frenzy": 34
+    },
+    {
+      "marks_spent": 4,
+      "frenzy": 72,
+      "critical_rating_from_frenzy": 72,
+      "haste_rating_from_frenzy": 36
+    },
+    {
+      "marks_spent": 5,
+      "frenzy": 75,
+      "critical_rating_from_frenzy": 75,
+      "haste_rating_from_frenzy": 37
+    }
+  ],
+  "demo_mixed_case_rank4": {
+    "marks_spent": 4,
+    "frenzy": 72,
+    "haste_rating_from_frenzy": 36,
+    "subsequent_direct_rating_modifier_percent": 12,
+    "combined_rating_before_display": 40.32
+  },
+  "open": [
+    "Steam order/rounding with other gear and status effects",
+    "Same-family collision between mark and on-hit triggers in Steam",
+    "Haste Rating to Haste",
+    "Critical Rating to Critical Chance"
+  ],
+  "release_behavior": "Ankle Attack mark owner applies status. Technique is omitted from normal non-Mage calculation and no active-status key introduces the field. Two more skill-node families do not have the exact-description mapping in installed Assassin growth parser."
+}

@@ -1,0 +1,262 @@
+{
+  "quest_failures": [
+    {
+      "quest_id": "14602",
+      "quest_code": "G09S103",
+      "conditions": {
+        "tag": "quest_failed",
+        "attributes": {},
+        "children": [
+          {
+            "tag": "Death",
+            "attributes": {},
+            "children": []
+          },
+          {
+            "tag": "logout",
+            "attributes": {},
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "14603",
+      "quest_code": "G09S104",
+      "conditions": {
+        "tag": "quest_failed",
+        "attributes": {},
+        "children": [
+          {
+            "tag": "Death",
+            "attributes": {},
+            "children": []
+          },
+          {
+            "tag": "logout",
+            "attributes": {},
+            "children": []
+          },
+          {
+            "tag": "levelOut",
+            "attributes": {
+              "territory_type": "G09_2_CamSlum_ins_01_01"
+            },
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "14607",
+      "quest_code": "G09S108",
+      "conditions": {
+        "tag": "quest_failed",
+        "attributes": {},
+        "children": [
+          {
+            "tag": "Death",
+            "attributes": {},
+            "children": []
+          },
+          {
+            "tag": "logout",
+            "attributes": {},
+            "children": []
+          },
+          {
+            "tag": "levelOut",
+            "attributes": {
+              "territory_type": "G09_2_Natale_ins_01_01"
+            },
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "14611",
+      "quest_code": "G09S112",
+      "conditions": {
+        "tag": "quest_failed",
+        "attributes": {},
+        "children": [
+          {
+            "tag": "Death",
+            "attributes": {},
+            "children": []
+          },
+          {
+            "tag": "logout",
+            "attributes": {},
+            "children": []
+          },
+          {
+            "tag": "levelOut",
+            "attributes": {
+              "territory_type": "G09_2_CityHall_ins_01_01"
+            },
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "14614",
+      "quest_code": "G09S115",
+      "conditions": {
+        "tag": "quest_failed",
+        "attributes": {},
+        "children": [
+          {
+            "tag": "Death",
+            "attributes": {},
+            "children": []
+          },
+          {
+            "tag": "logout",
+            "attributes": {},
+            "children": []
+          },
+          {
+            "tag": "levelOut",
+            "attributes": {
+              "territory_type": "G09_2_CityHall_ins_01_01"
+            },
+            "children": []
+          }
+        ]
+      }
+    }
+  ],
+  "worldinfo_matching_volume": [
+    {
+      "tag": "instantFieldInfo",
+      "attributes": {
+        "instant_field_id": "14052",
+        "code_name": "Bless_Field_G09_IN52",
+        "name_k": "$*instantFieldInfo-Bless_Field_G09_IN52-name_k",
+        "description_k": "$*instantFieldInfo-Bless_Field_G09_IN52-description_k",
+        "worldMap_id": "Bless_P",
+        "volume": "G09_2_CamSlum_ins_01_01",
+        "stage_count": "2"
+      },
+      "children": [
+        {
+          "tag": "transition_FX",
+          "attributes": {
+            "inoutType": "in",
+            "TransitionFX": "2"
+          },
+          "children": []
+        },
+        {
+          "tag": "transition_FX",
+          "attributes": {
+            "inoutType": "out",
+            "TransitionFX": "2"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "instantFieldInfo",
+      "attributes": {
+        "instant_field_id": "14053",
+        "code_name": "Bless_Field_G09_IN53",
+        "name_k": "$*instantFieldInfo-Bless_Field_G09_IN53-name_k",
+        "description_k": "$*instantFieldInfo-Bless_Field_G09_IN53-description_k",
+        "worldMap_id": "Bless_P",
+        "volume": "G09_2_Natale_ins_01_01",
+        "stage_count": "1"
+      },
+      "children": [
+        {
+          "tag": "transition_FX",
+          "attributes": {
+            "inoutType": "in",
+            "TransitionFX": "2"
+          },
+          "children": []
+        },
+        {
+          "tag": "transition_FX",
+          "attributes": {
+            "inoutType": "out",
+            "TransitionFX": "2"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "instantFieldInfo",
+      "attributes": {
+        "instant_field_id": "14054",
+        "code_name": "Bless_Field_G09_IN54",
+        "name_k": "$*instantFieldInfo-Bless_Field_G09_IN54-name_k",
+        "description_k": "$*instantFieldInfo-Bless_Field_G09_IN54-description_k",
+        "worldMap_id": "Bless_P",
+        "volume": "G09_2_CityHall_ins_01_01",
+        "stage_count": "3"
+      },
+      "children": [
+        {
+          "tag": "transition_FX",
+          "attributes": {
+            "inoutType": "in",
+            "TransitionFX": "2"
+          },
+          "children": []
+        },
+        {
+          "tag": "transition_FX",
+          "attributes": {
+            "inoutType": "out",
+            "TransitionFX": "2"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "cinematics": [
+    {
+      "quest_code": "G09S111",
+      "condition": "rewardQuest",
+      "record": {
+        "tag": "CinematicInfo",
+        "attributes": {
+          "cinematic_id": "225",
+          "code_name": "CIN225_G09_ABELARDO",
+          "cinematic_name": "CIN225_G09_ABELARDO",
+          "time": "91",
+          "can_repeat": "false",
+          "hide": "true",
+          "can_skip": "true"
+        },
+        "children": [
+          {
+            "tag": "condition",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "rewardQuest",
+                "attributes": {
+                  "quest_type": "G09S111"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "source_sha256": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\WorldInfo.xml": "68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\CinematicInfo.xml": "917dd4b00bfb6e48412f445e46694495bf82c7a1d9786a780639d19733138651"
+  },
+  "limits": "Условия, сцены и совпадение названий областей — данные клиента; порядок переходов, обработка провала, доставка события и показ сцены сервером не подтверждены."
+}

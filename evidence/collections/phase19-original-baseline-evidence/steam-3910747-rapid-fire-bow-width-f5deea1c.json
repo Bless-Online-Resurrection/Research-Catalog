@@ -1,0 +1,99 @@
+{
+  "bows": 32,
+  "variants": 501,
+  "skipped": [
+    [
+      "213001",
+      "bow_rare_1",
+      "missing item level"
+    ],
+    [
+      "215020",
+      "bow_legendary_01_new_ver1",
+      "missing item level"
+    ]
+  ],
+  "maximum_base_evolution": {
+    "id": "11215008",
+    "name": "WP_2h_bow_legendary_48",
+    "line": 41925,
+    "required_level": "50",
+    "evolution": 0,
+    "stage": 15,
+    "curve": "legendary_2hBow_45",
+    "upgrade": "legendary_bow_01_STEAM",
+    "effective_item_level": 110.0,
+    "lo": 572,
+    "hi": 1189,
+    "width": 617,
+    "rapid_fire_raw_width": "92.55",
+    "minimum_constant_post_base_multiplier_for_97_gap_nearest_rounding": "1.037277147487844408427876823",
+    "display_name": "Loyal Predator's Spine",
+    "upgrade_stage_source_line": 83311
+  },
+  "maximum_all_evolutions": {
+    "id": "11215008",
+    "name": "WP_2h_bow_legendary_48",
+    "line": 41925,
+    "required_level": "50",
+    "evolution": 1,
+    "stage": 15,
+    "curve": "legendary_2hBow_45",
+    "upgrade": "legendary_bow_02_STEAM",
+    "effective_item_level": 148.0,
+    "lo": 765,
+    "hi": 1589,
+    "width": 824,
+    "rapid_fire_raw_width": "123.60",
+    "minimum_constant_post_base_multiplier_for_97_gap_nearest_rounding": "0.7766990291262135922330097087",
+    "display_name": "Loyal Predator's Spine",
+    "upgrade_stage_source_line": 84652
+  },
+  "base_example": {
+    "id": "11211001",
+    "name": "WP_2h_bow_common_10",
+    "line": 39167,
+    "required_level": "1",
+    "evolution": 0,
+    "stage": 0,
+    "curve": "common_2hBow_1",
+    "upgrade": "rare_bow_01",
+    "effective_item_level": 6.0,
+    "lo": 29,
+    "hi": 60,
+    "width": 31,
+    "rapid_fire_raw_width": "4.65",
+    "minimum_constant_post_base_multiplier_for_97_gap_nearest_rounding": "20.64516129032258064516129032"
+  },
+  "issue": 1013,
+  "related_issue": 948,
+  "steam_build": 3910747,
+  "source_xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml",
+  "source_xml_sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+  "coefficient": "0.15",
+  "source_scope": "Authored deterministic weapon bounds for bows available to Ranger by player level 50, all permitted evolutions and known upgrade stages. No random options, equipment or combat effects are folded into the widths.",
+  "observed_white_screen_amounts": [
+    402,
+    499
+  ],
+  "observed_gap": 97,
+  "comparison_scope": "Conditional on the two recorded amounts belonging to identical normal Rapid Fire arrows. All nonweapon inputs are fixed, final mapping has constant slope q, and integer output rounds to nearest. Subtracting two rounded outputs contributes at most one unit of difference. No screenshot equipment or original RNG implementation is established.",
+  "receipt": "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-f5deea1c\\installed-receipt.json",
+  "receipt_sha256": "8cad1f3757162427b4fc5e3655d5deaa2da5d6e5dab53698c1f8cdf4fe31c643",
+  "installed_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "installed_source_sha256": "06afcfbd34768266689f03ed7b05222fb339283b8965aa1533d3cbccd799d32c",
+  "installed_path_lines": {
+    "schedule": 8209,
+    "invoke_per_launch": 8234,
+    "weapon_rng": 8954,
+    "world_damage": 9192,
+    "arena_damage": 271
+  },
+  "variant_cids": [
+    401070,
+    403070,
+    404180,
+    405150
+  ],
+  "verification": "Reviewed source for the exact commit named in the installation receipt. No gameplay measurements."
+}

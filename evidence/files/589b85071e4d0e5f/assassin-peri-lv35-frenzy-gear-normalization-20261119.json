@@ -1,0 +1,552 @@
+{
+  "scope": "Assassin PERI Lv35, оригинальный Steam Bless Online, архивные кадры 2018 года и реконструкция с таблицами последней сборки 3910747. Уровень 35 и наблюдаемые показатели прямые. Идентификация части вещей и стартовая Frenzy условны на совместимость таблиц, формулы и рост.",
+  "observed": {
+    "column_order": [
+      "GS",
+      "STR",
+      "AGI",
+      "VIT",
+      "INT",
+      "WIS",
+      "Frenzy",
+      "HP",
+      "Fighting Power",
+      "Ability Power",
+      "Physical Defense",
+      "Magical Defense",
+      "Hit",
+      "Critical Hit",
+      "Acceleration",
+      "Dodge",
+      "Magic Resistance",
+      "Toughness"
+    ],
+    "high_armor_a": [
+      5650,
+      43,
+      363,
+      329,
+      24,
+      24,
+      115,
+      8225,
+      291,
+      32,
+      1361,
+      363,
+      72,
+      135,
+      57,
+      184,
+      30,
+      504
+    ],
+    "high_armor_b_with_broken_mainhand": [
+      4527,
+      43,
+      297,
+      340,
+      24,
+      24,
+      115,
+      8500,
+      240,
+      32,
+      1576,
+      363,
+      72,
+      135,
+      57,
+      160,
+      30,
+      564
+    ],
+    "green_rings": [
+      5920,
+      43,
+      363,
+      334,
+      24,
+      24,
+      85,
+      8350,
+      291,
+      95,
+      1576,
+      128,
+      72,
+      105,
+      42,
+      184,
+      30,
+      561
+    ],
+    "high_armor_b_inferred_both_working_GS": 5923,
+    "high_armor_b_working_observed": "В предшествующем кадре GS5923 и Tactic 1. Прямая панель в кадре сломанной руки имеет GS4527. У сломанной вещи в подсказке GS1396.",
+    "abilities_high_both": {
+      "STR": 0,
+      "AGI": 80,
+      "VIT": 100,
+      "INT": 0,
+      "WIS": 0,
+      "Frenzy": 40,
+      "Fighting Power": 0,
+      "Physical Defense": 60,
+      "Magical Defense": 50,
+      "Hit": 10,
+      "Critical Hit": 20,
+      "Dodge": 40
+    },
+    "abilities_green_scope": "В зелёном состоянии сохранён кадр Tactic 1 на вкладке Chain. Те же бонусы Abilities реконструируются по совпадению панелей. Прямая сумма +40 Frenzy для этого кадра отсутствует."
+  },
+  "gear": {
+    "daggers": [
+      {
+        "slot": "main",
+        "item_id": 50101103,
+        "stage": 5,
+        "gs": 1396,
+        "agi": 66,
+        "individual_weapon_damage": [
+          178,
+          370
+        ]
+      },
+      {
+        "slot": "off",
+        "item_id": 50101103,
+        "stage": 4,
+        "gs": 1385,
+        "agi": 65,
+        "individual_weapon_damage": [
+          177,
+          367
+        ]
+      }
+    ],
+    "armor_columns": [
+      "slot",
+      "item_id",
+      "enhancement",
+      "Gear Score",
+      "AGI",
+      "VIT",
+      "Physical Defense",
+      "Frenzy",
+      "source"
+    ],
+    "armor": [
+      [
+        "head",
+        21430031,
+        0,
+        260,
+        10,
+        10,
+        183,
+        0,
+        "реконструкция"
+      ],
+      [
+        "shoulders",
+        21430042,
+        0,
+        216,
+        10,
+        6,
+        169,
+        0,
+        "название в списке 3/7 и в чате ремонта"
+      ],
+      [
+        "chest",
+        21430043,
+        0,
+        354,
+        15,
+        15,
+        225,
+        0,
+        "прямая подсказка, Old Tree Pattern пуст"
+      ],
+      [
+        "legs",
+        21430034,
+        0,
+        349,
+        12,
+        18,
+        211,
+        0,
+        "реконструкция"
+      ],
+      [
+        "belt",
+        21430035,
+        0,
+        192,
+        7,
+        8,
+        98,
+        0,
+        "реконструкция"
+      ],
+      [
+        "hands",
+        21430036,
+        0,
+        236,
+        12,
+        8,
+        112,
+        0,
+        "название в чате ремонта"
+      ],
+      [
+        "feet",
+        21430047,
+        0,
+        201,
+        4,
+        11,
+        126,
+        0,
+        "прямая подсказка, Owl Pattern отдельно"
+      ]
+    ],
+    "armor_total": {
+      "gs_before_set": 1808,
+      "agility": 70,
+      "vitality": 76,
+      "raw_physical_defense": 1124,
+      "frenzy": 0
+    },
+    "set": {
+      "id": 400036,
+      "name": "Prudent Armor Set of Immortality",
+      "pieces": 4,
+      "gs": 25,
+      "dodge": 17,
+      "resist": 17
+    },
+    "high_rings": {
+      "icon": 210006,
+      "possible_rare_ids": [
+        31820013,
+        31820015,
+        31820017
+      ],
+      "gs_each": 245,
+      "spell_armor_each": 102,
+      "vit_each": 3,
+      "frenzy_choices": [
+        0,
+        15
+      ],
+      "paired_candidate": [
+        31820015,
+        31820015
+      ],
+      "name": "Crescent Moon Ring of the Seer",
+      "reason": "Вид рамки и рисунок совпадают с рынком, где то же изображение имеют разные редкие кольца Lv35. Обе вещи дают по +15 Frenzy только в общей подгонке двух состояний."
+    },
+    "low_rings": {
+      "possible_ids": [
+        31810013,
+        31810014
+      ],
+      "stages": [
+        0,
+        0
+      ],
+      "gs_each": 107,
+      "frenzy_each": 0,
+      "vit_each": 0,
+      "spell_armor_each": 0,
+      "scope": "Кандидаты при имеющемся рисунке и общей сумме GS, MDEF и AP. Выбор между Max Energy и Energy Regen не требуется для Frenzy."
+    },
+    "rune_columns": [
+      "name",
+      "cooked_row_cid",
+      "item_id",
+      "name_byte_offset_zero_based",
+      "score",
+      "modifiers"
+    ],
+    "runes": [
+      [
+        "Owl Pattern",
+        2601,
+        9950300,
+        3123,
+        273,
+        {
+          "Ability Power": 32,
+          "Hit": 62
+        }
+      ],
+      [
+        "Sea Pattern",
+        11701,
+        9950516,
+        5641,
+        273,
+        {
+          "VIT": 11,
+          "Magical Defense": 62
+        }
+      ],
+      [
+        "Old Tree Pattern",
+        11401,
+        9950480,
+        5266,
+        273,
+        {
+          "VIT": 11,
+          "Physical Defense": 187
+        }
+      ],
+      [
+        "Eagle Pattern",
+        801,
+        9950084,
+        881,
+        273,
+        {
+          "Ability Power": 63
+        }
+      ]
+    ],
+    "pattern_assignment": "Owl прямой в boots, Sea устанавливается по MDEF. Tree нужен в состоянии GS5923 и GS5920. Eagle нужен для GS5920 в модели общего комплекта. Для Sea, Tree и Eagle слоты не определены."
+  },
+  "arithmetic": {
+    "raw_armor_and_flat_defense_scale": "floor(1.15 × сумма целых вкладов), из независимого контроля Ferryn для Physical Defense. На магической защите PERI тот же множитель даёт точные три снимка.",
+    "formulas_common": [
+      "AGI35 = 363−80−66−65−70 = 82",
+      "VIT35 = 329−100−76−6−11 = 136",
+      "HP = 25 × VIT",
+      "Fighting Power = floor(1.03 × (0.75 × AGI + 0.25 × STR)) = 291 с обеими руками и 240 при AGI297",
+      "Hit = 62 + 10 = 72",
+      "Critical Hit = Frenzy + 20",
+      "Acceleration = floor(Frenzy/2)",
+      "Dodge = floor(0.35 × AGI + 40 + 17), даёт 184 при AGI363 и 160 при AGI297",
+      "Toughness = floor(VIT/2 + Physical Defense/4), даёт 504, 564, 561",
+      "Weapon Damage = main + floor(off/2), даёт 266–553 с обеими и 88–183 с одной offhand"
+    ],
+    "GS5650": [
+      "GS = 1396 + 1385 + 1808 + 25 + 2×245 + 2×273 = 5650",
+      "VIT = 136 + 100 + 76 + 2×3 + 11 = 329",
+      "Physical Defense = floor(1.15 × (1124 + 60)) = 1361",
+      "Magical Defense = floor(1.15 × (2×102 + 62 + 50)) = 363",
+      "Ability Power = 32"
+    ],
+    "GS5923": [
+      "GS = 5650 + 273 = 5923",
+      "GS при сломанной руке = 5923−1396 = 4527",
+      "VIT = 329 + 11 = 340",
+      "Physical Defense = floor(1.15 × (1124 + 60 + 187)) = 1576",
+      "Magical Defense и Ability Power остаются 363 и 32"
+    ],
+    "GS5920": [
+      "GS = 5650−2×245+2×107+273+273 = 5920",
+      "VIT = 329−2×3+11 = 334",
+      "Physical Defense = floor(1.15 × (1124 + 60 + 187)) = 1576",
+      "Magical Defense = floor(1.15 × (62 + 50)) = 128",
+      "Ability Power = 32+63 = 95",
+      "Frenzy = 115−2×15 = 85"
+    ]
+  },
+  "uniqueness": {
+    "assumptions": [
+      "Семь редких Light с минимальным уровнем до 35. Исторический кадр прямо маркирует chest и boots Light, ещё два предмета идентифицируются по названиям. Оставшиеся три слота ограничены классом экипировки и реконструкцией контрольных чисел.",
+      "Табличные характеристики каждого предмета сначала усекаются до целых, как в прямых подсказках, включая две руки. Для кривой этапа уровень берётся как int(baseItemLevel) + stageInc, умножение и сложение выполняются в binary32.",
+      "Фиксированы AGI35=82, модель FP и Abilities из кадров, применимы эффекты известных комплектов и 49 стандартных рун. Нет произвольных дополнительных бонусов, скрытых смен экипировки или новых источников Gear Score.",
+      "Синие кольца имеют рисунок 210006, редкое качество и соответствуют трём Lv35 строкам. Применимость финального пула к архивной версии условна."
+    ],
+    "algorithm": [
+      "Кандидаты шлема 21430011/21430021/21430031, ног 21430014/21430024/21430034, пояса 21430015/21430025/21430035. Lv23 Clever для трёх неизвестных слотов исключается видимыми 3/7.",
+      "Перебрать все стадии допустимых строк. Зафиксировать chest и boots +0. Учесть наборы 400025, 400026, 400035 и 400036 по числу предметов.",
+      "В GS5650 сумма из таблицы Magical Defense до множителя 316. Две синие вещи и +50 Abilities оставляют ровно 62. Из стандартных Sea с величинами 16/35/62/75 единственное неотрицательное целое разложение 62 это rare Sea 11701.",
+      "После 2781 GS оружия, 490 колец, 273 Owl и 273 Sea остаётся 1833 для брони, сетов и остальных рун. Минимум голой брони 1551 даёт предел 282 GS дополнительных рун. Допустимо не более четырёх сокетов после chest, Owl и Sea. Проверить целые равенства AGI70, raw Physical Defense1124. AP32 и Hit72 уже исчерпаны Owl и Abilities.",
+      "Перед FP выходят пять решений с Frenzy брони 0, четыре с Frenzy брони 1 и четырнадцать с Frenzy брони 18. Все 22 отличные от выбранного комплекта требуют от одного до четырёх Common Bear с +21 Fighting Power каждый. FP уже исчерпан базовой формулой. Эти 22 варианта также не дают наблюдаемой пары Dodge/Resist +17 от Prudent 4/7.",
+      "Для GS5920 при том же комплекте зелёное кольцо с 49 Spell Armor оставило бы только 13 от Sea, а с 71 превысило бы допустимые 62. Оба кольца из ветки без Spell Armor. Если прочие изменения ограничить рунами, несущими только наблюдаемый остаток AP63, совместный GS даёт редкий Eagle и оба кольца +0."
+    ],
+    "conditional_unique_armor": true,
+    "also_reproduced_without_new_free_coefficients": [
+      "оба измерения PDEF1576",
+      "HP8225/8350/8500",
+      "AP32/95",
+      "Frenzy115/85",
+      "GS5650/5920/5923/4527",
+      "Toughness504/561/564"
+    ],
+    "uncertainty": "Подгонка объясняет все перечисленные числа. Полные карточки шлема, пояса, ног и обоих надетых колец на кадрах отсутствуют. Tactic 1 в GS5920 показан на вкладке Chain, поэтому равенство её Abilities с GS5650 и GS5923 остаётся условием."
+  },
+  "frenzy_boundary": {
+    "high_only": "При уникальной броне с Frenzy0 кольца добавляют максимум +30, значит F35 ≥ 115−40−30 = 45. F1=10 не проходит при +1 за уровень 2–35.",
+    "both": "Низкое состояние при тех же +40 Abilities и зелёных кольцах Frenzy0 даёт F35=85−40=45. Два синих кольца тогда дают ровно +30 и выбирают два 31820015.",
+    "growth": "Если прирост ровно +1 на каждом переходе 1→35, F1=45−34=11. Сам ряд переходов за 13–35 этот материал не наблюдает.",
+    "independent_vit_anchor": "V35=136 в той же реконструкции. V1 и поздняя кривая отдельно сверяются с малыми уровнями Ferryn и BloodReya."
+  },
+  "sources": {
+    "panel_index": {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-oct2018-level35-character-info-and-gear.json",
+      "sha256": "1cdae90e3da75cbbb65d46d1a6b3e3239bc220859ce7977039c9ac35b27f363b"
+    },
+    "fp_control": {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-ferryn-level21-fighting-power-primary-calibration.json",
+      "sha256": "e93882499fe0aaa8bc0d6056b8d9e4d30df61e3900302d503414b61e43973c02"
+    },
+    "paired_daggers_control": {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-vindice-offhand-joint-20261119.json",
+      "sha256": "4562f5e774e1c90ac4809be8a4b0e8c7e56f2cc5a17fda5a1a7230ab96a66acf"
+    },
+    "item_xml": {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+      "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+    },
+    "equipment_source_index": {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase6-original-equipment-bridge/equipment-source-index.json",
+      "sha256": "384c46b04d1dc40b90637220ce58e1b990875126a25f89870a7007573f40f68e"
+    },
+    "cooked_stats": {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase6-original-equipment-bridge/canonical-cooked-stats.json",
+      "sha256": "46f41b3091f190a52dea650b3b90b2fc0e0351a3e71e8118196874e3c23979a2"
+    },
+    "set_effects": {
+      "file": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase17-original-equipment-sets/original-equipment-set-effects.json",
+      "sha256": "8ea8d13f9f2dd7f2b15882a3779b0d45cce6d46d21d1e083e9e4cfc1073ddac5"
+    },
+    "rune_cooked": {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/ClientContent/ClientData/CookedInfo/Item_RuneInfo.blinfo",
+      "sha256": "95ffba80903453e9ba3003a00dea2cfa741adf893aa13b5d10e09eb566fb5c0b"
+    },
+    "item_localization": {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG",
+      "sha256": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b"
+    }
+  },
+  "historical_frames": {
+    "open_info": {
+      "file": "assassin-peri-oct2018-level35-character-info.jpg",
+      "sha256": "501f52dcc6cf3d9bee555a3ff9d7bb05a1c39bc487662c4af16740fda206a91c",
+      "url": "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=6542s",
+      "hls_seek_seconds": 6542,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "level": {
+      "file": "assassin-peri-oct2018-level35-party-level.jpg",
+      "sha256": "6335c4fc1c120fc1d6bde0b452a1be0fb891ab331565ef8f2fc76c66e1bb3ea4",
+      "url": "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=2547s",
+      "hls_seek_seconds": 2547,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "offhand": {
+      "file": "assassin-peri-oct2018-level35-offhand.jpg",
+      "sha256": "87f835d23feec9b73fc10c9382ce27053289f3299508cfdc804583ca2d3ab7f4",
+      "url": "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=6551s",
+      "hls_seek_seconds": 6551,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "boots": {
+      "file": "assassin-peri-oct2018-level35-boots.jpg",
+      "sha256": "87c15607ba40cfb9a54c781d4bfea514362ec990623f6b9d09dab1779e10a870",
+      "url": "https://www.youtube.com/watch?v=QGvo6UfiojY&t=1684s",
+      "hls_seek_seconds": 1684,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "chest": {
+      "file": "assassin-peri-oct2018-level35-chest.jpg",
+      "sha256": "b518bd3c4532e5bb790385d6a74360ead5d4797fd7db7de9e426505a3bc2ceda",
+      "url": "https://www.youtube.com/watch?v=QGvo6UfiojY&t=1688s",
+      "hls_seek_seconds": 1688,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "alternate_rings": {
+      "file": "assassin-peri-oct2018-level35-market-rings.jpg",
+      "sha256": "940f530ef2fbcef41f6dc5d57829852d34f984a00b5ab3693a0191a61a0ca8cd",
+      "url": "https://www.youtube.com/watch?v=m4MsZf-gXdk&t=8845s",
+      "hls_seek_seconds": 8845,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "saved_abilities": {
+      "file": "assassin-peri-oct2018-level35-saved-abilities.jpg",
+      "sha256": "94a09da70369be4a0a1832d431b39c4555e9c74a0fe1a487e7b2304ab2435b53",
+      "url": "https://www.youtube.com/watch?v=QGvo6UfiojY&t=1595s",
+      "hls_seek_seconds": 1595,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "alternate_rings_info": {
+      "file": "assassin-peri-oct2018-level35-alternate-rings-info.jpg",
+      "sha256": "c889cb7f5bd6b9a8a0ea5b6cdfcaca249d36a612ce4090b43ae7ef9f373c81a9",
+      "url": "https://www.youtube.com/watch?v=m4MsZf-gXdk&t=8695s",
+      "hls_seek_seconds": 8695,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "broken_primary_dagger": {
+      "file": "assassin-peri-oct2018-level35-broken-primary-dagger.jpg",
+      "sha256": "385e24e295e805371b1b598f2b6ac33187660b13dafcbce7335a924f6883a552",
+      "url": "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=4902s",
+      "hls_seek_seconds": 4902,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "broken_primary_character_info": {
+      "file": "assassin-peri-oct2018-level35-broken-primary-character-info.jpg",
+      "sha256": "f791a7153d13e5cf7eb1580a9b28d861138134624b7fdb0403a8c92fbef51527",
+      "url": "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=4906s",
+      "hls_seek_seconds": 4906,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "gs5920_tactic1_chain": {
+      "file": "assassin-peri-oct2018-level35-gs5920-tactic1-chain.jpg",
+      "sha256": "e9ca0a838a2cb4473defce70d0cef81e3e8e28535fa7fc730ce5ed86365e832f",
+      "url": "https://www.youtube.com/watch?v=m4MsZf-gXdk&t=8213s",
+      "hls_seek_seconds": 8213,
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    "gs5923_abilities": {
+      "file": "assassin-peri-oct2018-level35-gs5923-abilities.jpg",
+      "sha256": "7344f5712c0e218a55393cb32ae3360a8d0fbc00edb5ff685d11a17c39403cae",
+      "url": "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=4669s",
+      "hls_seek_seconds": 4669,
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  }
+}

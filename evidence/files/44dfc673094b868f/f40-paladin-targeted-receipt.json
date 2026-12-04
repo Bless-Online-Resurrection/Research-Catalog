@@ -1,0 +1,73 @@
+{
+  "sha": "f40fbcb66565fa2bce950d4a4348b928511b3491",
+  "server_pid": 49584,
+  "character_id": 1314,
+  "scope": [
+    "1655",
+    "1620"
+  ],
+  "result": "TARGETED_GAMEPLAY_PASS_WITH_LIMITS",
+  "root_self_target": 1314,
+  "chains": {
+    "2RR": [
+      751200,
+      751210,
+      751230
+    ],
+    "2TT": [
+      751200,
+      751220,
+      751240
+    ]
+  },
+  "chains_evidence": "All three applied; screenshots show 3CHAIN, FINISH not captured",
+  "purification": {
+    "cid": 760020,
+    "target_sid": 1314,
+    "applied_moscow": [
+      "02:50:56.718009",
+      "02:51:16.825154"
+    ],
+    "error": false
+  },
+  "mana": {
+    "entry": "5000/5000",
+    "wrath": {
+      "cid": 760080,
+      "expected_cost": 1110,
+      "before": 3823,
+      "after": 2728,
+      "net_drop": 1095,
+      "note": "consistent with 1110 cost plus 15 natural recovery between fresh UI samples",
+      "applied_moscow": "02:52:55.890488"
+    },
+    "sacred_ground": {
+      "cid": 760070,
+      "expected_cost": 600,
+      "prior_sample": 3488,
+      "after": 2913,
+      "net_drop": 575,
+      "note": "consistent with 600 cost plus 25 recovery over about 5.1 seconds",
+      "applied_moscow": "02:48:01.033900"
+    },
+    "regen": {
+      "before": 2728,
+      "after": 2743,
+      "delta": 15,
+      "interval": "about3.7sec"
+    }
+  },
+  "restored_original_panel": {
+    "4": "Wrath of God",
+    "5": "Endure",
+    "6": "Resurrection",
+    "7": "Sacred Ground",
+    "save_ok_moscow": "02:52:22"
+  },
+  "limits": [
+    "No full class acceptance",
+    "No ranks/group buffs/cleanse effects/real target HP acceptance",
+    "760040 rejection on live dummy is expected; no dead ally"
+  ],
+  "evidence_prefix": "evidence/f40-paladin-"
+}

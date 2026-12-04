@@ -1,0 +1,362 @@
+{
+  "quest": [
+    {
+      "tag": "questInfo",
+      "attributes": {
+        "quest_id": "52553",
+        "name": "M08N102_S",
+        "local_name": "$*questInfo-M08N102_S-local_name",
+        "level_min": "42",
+        "level_recommended": "43",
+        "level_max": "60",
+        "recommended_PC_number": "1",
+        "quest_type": "episode",
+        "location_type": "M08_Hunterbug_Forest",
+        "time_limit": "0",
+        "sequential_Objective": "false",
+        "selective_count": "0",
+        "text_objective_summary": "$*questInfo-M08N102_S-text_objective_summary",
+        "reward_money": "2699",
+        "reward_experience": "4290",
+        "repeatable": "false",
+        "repeatcount": "0",
+        "max_repeatcount": "0",
+        "abandon_possible": "true",
+        "minimum_diameter": "0",
+        "merge_volume_distance": "0",
+        "filter_out": "true",
+        "apply_build": "true",
+        "apply_build_KOR": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "children": [
+        {
+          "tag": "additional_mapinfo",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "TargetPROP",
+              "attributes": {
+                "prop_type": "M08_Flower",
+                "obj_index": "0",
+                "area_type": "Normal"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_giver",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "NPC",
+              "attributes": {
+                "npc_type": "M08_Lamaria_01"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "quest_rewarder",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "NPC",
+              "attributes": {
+                "npc_type": "M08_Lamaria_01"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "accept_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "M08N101_S",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "essencial_objective",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "getitem",
+              "attributes": {
+                "item": "M08_seed",
+                "count": "10",
+                "summary": "$*questInfo-M08N102_S-summary",
+                "navi": "navi_on",
+                "path": "path_on"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "target_prop": [
+    {
+      "tag": "propInfo",
+      "attributes": {
+        "prop_id": "52005",
+        "name": "M08_Flower",
+        "name_k": "$*propInfo-M08_Flower-name_k",
+        "title": "$*propInfo-M08_Flower-title",
+        "title_k": "$*propInfo-M08_Flower-title_k",
+        "prop_category": "interact",
+        "duration": "0",
+        "description_k": "$*propInfo-M08_Flower-description_k",
+        "interact_description": "$*propInfo-M08_Flower-interact_description",
+        "can_target": "true",
+        "interact_type": "gather",
+        "interact_by_type": "action",
+        "interact_casting_time": "2",
+        "gather_data": "nil",
+        "need_acting_point": "0",
+        "collision_cylinder_radius": "5",
+        "collision_cylinder_height": "5",
+        "icon_index": "360002",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true"
+      },
+      "children": [
+        {
+          "tag": "interactCondition",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "quest",
+              "attributes": {
+                "quest_condition_type": "havingNotCompleted",
+                "quest_cid": "M08N102_S",
+                "objective_index": "-1"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "interact_effect",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "loot",
+              "attributes": {},
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "target_placements": [
+    {
+      "ancestors": [
+        {
+          "tag": "FLevelInfoDB",
+          "attributes": {
+            "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+            "version": "1"
+          }
+        },
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "12470010",
+            "name": "M08_field_01",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "M08_Saltus_South",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "true"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "LV_M08_LD_43"
+          }
+        }
+      ],
+      "element": {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "prop",
+          "name": "",
+          "spawnPropType": "M08_Flower",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "20",
+          "respawn_time": "15",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "children": []
+      }
+    }
+  ],
+  "seed_item": [
+    {
+      "tag": "itemInfo",
+      "attributes": {
+        "item_id": "51056",
+        "name": "M08_seed",
+        "name_k": "$*itemInfo-M08_seed-name_k",
+        "description_k": "$*itemInfo-M08_seed-description_k",
+        "item_category": "Quest_collect",
+        "tablet_material_category": "nil",
+        "icon_index": "250275",
+        "grade": "common",
+        "onuse_skill": "nil",
+        "enable_sale": "false",
+        "buy_price": "20",
+        "sell_price": "0",
+        "cinis_bonus_modifier": "0",
+        "gold_bonus_modifier": "0",
+        "destroyable": "false",
+        "bondingType": "OnGet",
+        "stackable": "1000",
+        "max_holding_count": "1000",
+        "equip_category": "none",
+        "usable_realm": "none",
+        "usable_minlv": "0",
+        "usable_maxlv": "0",
+        "legend_optpool": "nil",
+        "max_potential_lv": "0",
+        "item_set_name": "nil",
+        "exchange_auto_fill": "false",
+        "socketset_link": "nil",
+        "rune_link": "nil",
+        "rune_type": "nil",
+        "rune_level": "0",
+        "exchange_limit_price_preset": "nil",
+        "repair_cost": "0",
+        "desynthesizable": "false",
+        "desynthesis_slot_min": "0",
+        "desynthesis_great_success_chance": "0",
+        "max_equip_evolution": "0",
+        "gear_score": "0"
+      },
+      "children": []
+    }
+  ],
+  "navigation": [
+    {
+      "quest_id": "52553",
+      "quest_code": "M08N102_S",
+      "quest_name_en": "La Maria: Oh, Marigold!",
+      "quest_steam_flag": "true",
+      "record_index": "1",
+      "record_type": "QuestGiverLocationInfo",
+      "objective_index": "",
+      "world_map_id": "1",
+      "x": "71690.398438",
+      "y": "-66893.257813",
+      "z": "792.460266",
+      "radius": "",
+      "angle": "",
+      "source_node_json": "{\"tag\":\"QuestGiverLocationInfo\",\"attributes\":{\"QuestId\":\"52553\",\"CID\":\"521011\",\"X\":\"71690.398438\",\"Y\":\"-66893.257813\",\"Z\":\"792.460266\",\"WorldMapCId\":\"1\"},\"children\":[]}",
+      "world_map_code": "Bless_P",
+      "world_map_type": "field",
+      "client_map_asset": "LV_Bless_P",
+      "world_map_candidates_json": "[{\"worldMap_id\":\"1\",\"worldMap_code_name\":\"Bless_P\",\"worldMap_type\":\"field\",\"map_name\":\"LV_Bless_P\"}]",
+      "quest_location_type_hint": "M08_Hunterbug_Forest",
+      "world_map_reference_status": "Matched by ID"
+    },
+    {
+      "quest_id": "52553",
+      "quest_code": "M08N102_S",
+      "quest_name_en": "La Maria: Oh, Marigold!",
+      "quest_steam_flag": "true",
+      "record_index": "2",
+      "record_type": "QuestRewarderLocationInfo",
+      "objective_index": "",
+      "world_map_id": "1",
+      "x": "71690.398438",
+      "y": "-66893.257813",
+      "z": "792.460266",
+      "radius": "",
+      "angle": "",
+      "source_node_json": "{\"tag\":\"QuestRewarderLocationInfo\",\"attributes\":{\"QuestId\":\"52553\",\"CID\":\"521011\",\"X\":\"71690.398438\",\"Y\":\"-66893.257813\",\"Z\":\"792.460266\",\"WorldMapCId\":\"1\"},\"children\":[]}",
+      "world_map_code": "Bless_P",
+      "world_map_type": "field",
+      "client_map_asset": "LV_Bless_P",
+      "world_map_candidates_json": "[{\"worldMap_id\":\"1\",\"worldMap_code_name\":\"Bless_P\",\"worldMap_type\":\"field\",\"map_name\":\"LV_Bless_P\"}]",
+      "quest_location_type_hint": "M08_Hunterbug_Forest",
+      "world_map_reference_status": "Matched by ID"
+    },
+    {
+      "quest_id": "52553",
+      "quest_code": "M08N102_S",
+      "quest_name_en": "La Maria: Oh, Marigold!",
+      "quest_steam_flag": "true",
+      "record_index": "3",
+      "record_type": "ObjectiveQuestAreaInfo",
+      "objective_index": "0",
+      "world_map_id": "1",
+      "x": "70983.273438",
+      "y": "-69573.632813",
+      "z": "1064.411865",
+      "radius": "6415.125977",
+      "angle": "63.523636",
+      "source_node_json": "{\"tag\":\"ObjectiveQuestAreaInfo\",\"attributes\":{\"QuestId\":\"52553\",\"QuestType\":\"0\",\"ObjectiveIndex\":\"0\",\"X\":\"70983.273438\",\"Y\":\"-69573.632813\",\"Z\":\"1064.411865\",\"Radius\":\"6415.125977\",\"Ratio\":\"1.000000\",\"Angle\":\"63.523636\",\"WorldMapCId\":\"1\",\"AreaType\":\"0\"},\"children\":[]}",
+      "world_map_code": "Bless_P",
+      "world_map_type": "field",
+      "client_map_asset": "LV_Bless_P",
+      "world_map_candidates_json": "[{\"worldMap_id\":\"1\",\"worldMap_code_name\":\"Bless_P\",\"worldMap_type\":\"field\",\"map_name\":\"LV_Bless_P\"}]",
+      "quest_location_type_hint": "M08_Hunterbug_Forest",
+      "world_map_reference_status": "Matched by ID"
+    },
+    {
+      "quest_id": "52553",
+      "quest_code": "M08N102_S",
+      "quest_name_en": "La Maria: Oh, Marigold!",
+      "quest_steam_flag": "true",
+      "record_index": "4",
+      "record_type": "QuestObjectiveInfo",
+      "objective_index": "",
+      "world_map_id": "",
+      "x": "",
+      "y": "",
+      "z": "",
+      "radius": "",
+      "angle": "",
+      "source_node_json": "{\"tag\":\"QuestObjectiveInfo\",\"attributes\":{\"ObjectiveType\":\"6\",\"InteractPropCid\":\"-1\",\"UseItemCid\":\"-1\"},\"children\":[]}",
+      "world_map_code": "",
+      "world_map_type": "",
+      "client_map_asset": "",
+      "world_map_candidates_json": "[]",
+      "quest_location_type_hint": "M08_Hunterbug_Forest",
+      "world_map_reference_status": "No WorldMapCId field"
+    }
+  ],
+  "sources_sha256": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PropInfo.xml": "cdf67c9730ed6fbeabf0aa83f305a6b4444d10ecc1480ceab7aca1b563581d35",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Navigation_With_Location_Hints_20261202.csv": "076f7e31c07175563fbcb20c7d12b95c9792b82715b809c9142573b1d9944fb5"
+  },
+  "finding": "QuestInfo указывает TargetPROP M08_Flower для цели getitem M08_seed ×10. PropInfo содержит условие активного незавершённого задания и interact_effect loot без конкретного предмета в этом узле.",
+  "limits": "Совпадение цели и объекта указывает на вероятный источник, но прямого item-to-loot binding, шанса, получаемого количества и работы сервера не установлено. Навигационные координаты не являются координатами спавна."
+}

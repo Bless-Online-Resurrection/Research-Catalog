@@ -1,0 +1,403 @@
+{
+  "scope": "September 2018 Steam archival footage on a training scarecrow, crosschecked against final Steam 3910747 source.",
+  "video": {
+    "id": "ObcI1luEnb0",
+    "title": "Bless -Assassin- PvE Rotation",
+    "channel": "Aeo Aeo",
+    "upload_date": "20180922",
+    "source_url": "https://www.youtube.com/watch?v=ObcI1luEnb0&t=50s",
+    "path": "J:/Relocated/Temp/Assassin-Video-Source-20261117/ObcI1luEnb0.720p.mp4",
+    "sha256": "66ddb7b6f48bfaf6ed9439222f441d73b71a5012d5f4eff047d54ba85473321d"
+  },
+  "source_frame_rate": 30,
+  "context": {
+    "actor": "Aeo",
+    "target": "Training Scarecrow",
+    "chain_root": 1320010,
+    "root_local_name": "Mutilate",
+    "followup": 1310030,
+    "followup_local_name": "Double Slash",
+    "followup_placement": "T after Mutilate in Assassinate Tactic 300010",
+    "followup_mapping_scope": "QTE highlight, same gold icon as named tooltip, chain transition, and 3910747 explicit next_qte and matching two launches"
+  },
+  "events": [
+    {
+      "frame_seen": 1518,
+      "at_seconds": 50.6,
+      "damage": 3054,
+      "outcome": "ordinary",
+      "scope": "previous 1-chain, excluded from ratio"
+    },
+    {
+      "frame_seen": 1524,
+      "at_seconds": 50.8,
+      "damage": 2268,
+      "outcome": "critical",
+      "chain_state": "2CHAIN"
+    },
+    {
+      "frame_seen": 1533,
+      "at_seconds": 51.1,
+      "damage": 1115,
+      "outcome": "ordinary",
+      "chain_state": "2CHAIN"
+    }
+  ],
+  "read_frame_gap_seconds": 0.3,
+  "source_double_slash_impact_gap_seconds": 0.277,
+  "observed_crit_per_normal": 2.034080717488789,
+  "reverse_critical_pre_multiplier": {
+    "1": 2268.0,
+    "1.3": 1744.6153846153845,
+    "2": 1134.0,
+    "2.1": 1080.0
+  },
+  "bounds": [
+    "The two damage rolls can differ. Active build details and raw weapon ranges are not fully established.",
+    "The record predates the 3910747 binary and is a gameplay observation, not a measurement of a naked level-50 base.",
+    "The authored launch moments and visible two damage events do not determine how final coefficients should be apportioned in the server."
+  ],
+  "static_925ee55e": {
+    "one_impact_for_assassin": true,
+    "timing": "skill_impact_moments ignores launchMoment for Assassin and publishes applyMoment only",
+    "assassinate_withstand": {
+      "300010": {
+        "reachable_slots": 21,
+        "multi_rows": [
+          {
+            "stance_skill_cid": 313001,
+            "pc_skill_cid": 1310150,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_01_startskill03_realdata-local_name",
+            "skill_name": "Assassin_stance_01_startskill03_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.04,
+              0.135
+            ],
+            "installed_unhasted_single_impact_ms": 330,
+            "unlock_pc_sp": [
+              19,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.351",
+              "N_sws": "0",
+              "N_sa": "0.144",
+              "N_sps": "0",
+              "N_lv": "0.189",
+              "dealingAmount": "1"
+            },
+            "local_name": "Shadow Slash"
+          },
+          {
+            "stance_skill_cid": 311002,
+            "pc_skill_cid": 1310020,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_01_startskill01_qte01_realdata-local_name",
+            "skill_name": "Assassin_stance_01_startskill01_qte01_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.12,
+              0.36
+            ],
+            "installed_unhasted_single_impact_ms": 200,
+            "unlock_pc_sp": [
+              1,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.189",
+              "N_sws": "0",
+              "N_sa": "0.086",
+              "N_sps": "0",
+              "N_lv": "0.113",
+              "dealingAmount": "1"
+            },
+            "local_name": "Hack"
+          },
+          {
+            "stance_skill_cid": 311003,
+            "pc_skill_cid": 1310030,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_01_startskill01_qte02_realdata-local_name",
+            "skill_name": "Assassin_stance_01_startskill01_qte02_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.18,
+              0.457
+            ],
+            "installed_unhasted_single_impact_ms": 200,
+            "unlock_pc_sp": [
+              5,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.254",
+              "N_sws": "0",
+              "N_sa": "0.108",
+              "N_sps": "0",
+              "N_lv": "0.14",
+              "dealingAmount": "1"
+            },
+            "local_name": "Double Slash"
+          },
+          {
+            "stance_skill_cid": 311004,
+            "pc_skill_cid": 1310040,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_01_startskill01_qte03_realdata-local_name",
+            "skill_name": "Assassin_stance_01_startskill01_qte03_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.12,
+              0.48
+            ],
+            "installed_unhasted_single_impact_ms": 200,
+            "unlock_pc_sp": [
+              8,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.212",
+              "N_sws": "0",
+              "N_sa": "0.09",
+              "N_sps": "0",
+              "N_lv": "0.117",
+              "dealingAmount": "1"
+            },
+            "local_name": "Sordid Strike"
+          },
+          {
+            "stance_skill_cid": 312004,
+            "pc_skill_cid": 1310110,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_01_startskill02_qte03_realdata-local_name",
+            "skill_name": "Assassin_stance_01_startskill02_qte03_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.12,
+              0.36
+            ],
+            "installed_unhasted_single_impact_ms": 200,
+            "unlock_pc_sp": [
+              16,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.189",
+              "N_sws": "0",
+              "N_sa": "0.086",
+              "N_sps": "0",
+              "N_lv": "0.113",
+              "dealingAmount": "1"
+            },
+            "local_name": "Hack"
+          },
+          {
+            "stance_skill_cid": 313002,
+            "pc_skill_cid": 1310160,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_01_startskill03_qte01_realdata-local_name",
+            "skill_name": "Assassin_stance_01_startskill03_qte01_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.18,
+              0.457
+            ],
+            "installed_unhasted_single_impact_ms": 200,
+            "unlock_pc_sp": [
+              19,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.254",
+              "N_sws": "0",
+              "N_sa": "0.108",
+              "N_sps": "0",
+              "N_lv": "0.14",
+              "dealingAmount": "1"
+            },
+            "local_name": "Double Slash"
+          },
+          {
+            "stance_skill_cid": 312006,
+            "pc_skill_cid": 1310130,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_01_startskill02_finish02_realdata-local_name",
+            "skill_name": "Assassin_stance_01_startskill02_finish02_realdata",
+            "firing_type": "multi_hit",
+            "launch_jumps_seconds": [
+              0.078,
+              0.3211,
+              0.5953,
+              0.919,
+              1.2793,
+              2.05
+            ],
+            "installed_unhasted_single_impact_ms": 100,
+            "unlock_pc_sp": [
+              14,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.585",
+              "N_sws": "0",
+              "N_sa": "0.243",
+              "N_sps": "0",
+              "N_lv": "0.315",
+              "dealingAmount": "1"
+            },
+            "local_name": "Shadow Dance"
+          }
+        ]
+      },
+      "300020": {
+        "reachable_slots": 21,
+        "multi_rows": [
+          {
+            "stance_skill_cid": 322001,
+            "pc_skill_cid": 1310290,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_02_startskill02_realdata-local_name",
+            "skill_name": "Assassin_stance_02_startskill02_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.12,
+              0.36
+            ],
+            "installed_unhasted_single_impact_ms": 200,
+            "unlock_pc_sp": [
+              12,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.315",
+              "N_sws": "0",
+              "N_sa": "0.144",
+              "N_sps": "0",
+              "N_lv": "0.189",
+              "dealingAmount": "1"
+            },
+            "local_name": "Hack"
+          },
+          {
+            "stance_skill_cid": 321002,
+            "pc_skill_cid": 1310230,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_02_startskill01_qte01_realdata-local_name",
+            "skill_name": "Assassin_stance_02_startskill01_qte01_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.12,
+              0.48
+            ],
+            "installed_unhasted_single_impact_ms": 200,
+            "unlock_pc_sp": [
+              4,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.212",
+              "N_sws": "0",
+              "N_sa": "0.09",
+              "N_sps": "0",
+              "N_lv": "0.117",
+              "dealingAmount": "1"
+            },
+            "local_name": "Sordid Strike"
+          },
+          {
+            "stance_skill_cid": 322002,
+            "pc_skill_cid": 1310300,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_02_startskill02_qte01_realdata-local_name",
+            "skill_name": "Assassin_stance_02_startskill02_qte01_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.12,
+              0.36
+            ],
+            "installed_unhasted_single_impact_ms": 200,
+            "unlock_pc_sp": [
+              12,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.189",
+              "N_sws": "0",
+              "N_sa": "0.086",
+              "N_sps": "0",
+              "N_lv": "0.113",
+              "dealingAmount": "1"
+            },
+            "local_name": "Hack"
+          },
+          {
+            "stance_skill_cid": 322003,
+            "pc_skill_cid": 1310310,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_02_startskill02_qte02_realdata-local_name",
+            "skill_name": "Assassin_stance_02_startskill02_qte02_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.18,
+              0.457
+            ],
+            "installed_unhasted_single_impact_ms": 200,
+            "unlock_pc_sp": [
+              15,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.254",
+              "N_sws": "0",
+              "N_sa": "0.108",
+              "N_sps": "0",
+              "N_lv": "0.14",
+              "dealingAmount": "1"
+            },
+            "local_name": "Double Slash"
+          },
+          {
+            "stance_skill_cid": 323006,
+            "pc_skill_cid": 1310410,
+            "skill_localization": "$*pcSkillInfo-Assassin_stance_02_startskill03_finish02_realdata-local_name",
+            "skill_name": "Assassin_stance_02_startskill03_finish02_realdata",
+            "firing_type": "multi_strike",
+            "launch_jumps_seconds": [
+              0.04,
+              0.135
+            ],
+            "installed_unhasted_single_impact_ms": 330,
+            "unlock_pc_sp": [
+              22,
+              0
+            ],
+            "coefficients": {
+              "N_sw": "0.491",
+              "N_sws": "0",
+              "N_sa": "0.202",
+              "N_sps": "0",
+              "N_lv": "0.265",
+              "dealingAmount": "1"
+            },
+            "local_name": "Shadow Slash"
+          }
+        ]
+      }
+    },
+    "combat_latest": "Shared loop calls hit implementation for each scheduled impact; default Assassin path enters it once."
+  },
+  "provenance": [
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/server-source.zip",
+      "sha256": "f73d7ede920a5c9c22f81b58f9dfd2a53f2f2c979dbcc88cae053510c1d2f288"
+    },
+    {
+      "path": "J:/Relocated/Temp/Assassin-Video-Source-20261117/ObcI1luEnb0.720p.info.json",
+      "sha256": "09c79acad7a1b02ae3ca9cc1fdb942a45bd0b5a8338c78d004b97dfd217271bc"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-steam-aeo-double-slash-2268-1115.png",
+      "sha256": "7278cdfe7becba8323d1307e6a53bd7cbbb44ab150a1dc0f29e068114e5c31c1"
+    }
+  ]
+}

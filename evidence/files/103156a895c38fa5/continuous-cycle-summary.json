@@ -1,0 +1,76 @@
+[
+  {
+    "finished_utc": "2026-11-11T18:51:56.71525+03:00",
+    "cycle": "console-01",
+    "status": "listening",
+    "client_exit_kind": "terminated_at_authorized_scope_end",
+    "event_kinds": [
+      null
+    ],
+    "versions": null,
+    "started_utc": "2026-11-11T18:49:04.777892+03:00"
+  },
+  {
+    "finished_utc": "2026-11-11T18:54:17.59271+03:00",
+    "cycle": "exec-01",
+    "status": "version_received",
+    "client_exit_kind": "terminated_at_authorized_scope_end",
+    "event_kinds": [
+      null
+    ],
+    "versions": [
+      500113,
+      500113
+    ],
+    "started_utc": "2026-11-11T18:53:07.864711+03:00"
+  },
+  {
+    "finished_utc": "2026-11-11T19:05:14.764995+03:00",
+    "cycle": "auth-01",
+    "status": "auth_receive_timeout",
+    "client_exit_kind": "terminated_at_authorized_scope_end",
+    "event_kinds": [
+      "auth_connected",
+      "auth_sent",
+      "auth_received",
+      "version_received",
+      "auth_received",
+      "login_received",
+      "auth_sent",
+      "auth_received",
+      "server_login_received",
+      "auth_sent",
+      "world_connected",
+      "world_sent",
+      "world_closed",
+      "auth_receive_timeout"
+    ],
+    "versions": null,
+    "started_utc": "2026-11-11T18:59:42.210933+03:00"
+  },
+  {
+    "finished_utc": "2026-11-11T19:08:40.452823+03:00",
+    "cycle": "auth-02",
+    "status": "auth_error",
+    "client_exit_kind": "terminated_at_authorized_scope_end",
+    "event_kinds": [
+      "auth_connected",
+      "auth_sent",
+      "auth_received",
+      "version_received",
+      "auth_received",
+      "login_received",
+      "auth_sent",
+      "auth_received",
+      "server_login_received",
+      "auth_sent",
+      "world_connected",
+      "world_wait_before_version",
+      "world_sent",
+      "world_closed",
+      "auth_error"
+    ],
+    "versions": null,
+    "started_utc": "2026-11-11T19:06:12.044127+03:00"
+  }
+]

@@ -1,0 +1,142 @@
+{
+  "issue": 1013,
+  "target_build": 3910747,
+  "source": {
+    "url": "https://www.youtube.com/watch?v=3Fs18y_FCW0&t=7104s",
+    "uploader": "GhostViz",
+    "recording_date": "2019-04-14",
+    "scope": "Original Steam, April 2019, before build 3910747. Exact executable build is not shown.",
+    "file": "J:/Relocated/Temp/Bless-Final-Source-3910747-20261120/rating-guardian-hits-small-7105.ts",
+    "sha256": "c1c6901045b52f6f22c1940eee74c47b5e4e575706fb610131e8ea3d15f436a9",
+    "sheet": "guardian-april-pause-hp-ticks-control.png",
+    "sheet_sha256": "ba4d1a0e192af53c56a08362cc3594c580b8a2fe5df6b83ed2592681c30aa524"
+  },
+  "character": {
+    "name": "Chardilan",
+    "class": "Guardian",
+    "race": "Mascu",
+    "level": 12,
+    "gear_score": 1225,
+    "location": "Castro's Ranch",
+    "target": "Outlaw Murderer"
+  },
+  "method": {
+    "frame_size": [
+      1280,
+      720
+    ],
+    "analysis_fps": 30,
+    "clip_pts_origin_seconds": 7104.033333,
+    "native_crop": {
+      "x": 538,
+      "y": 650,
+      "width": 250,
+      "height": 8
+    },
+    "pixel_rows_inclusive": [
+      651,
+      656
+    ],
+    "filters_rgb_min_strict": [
+      [
+        135,
+        33,
+        8
+      ],
+      [
+        150,
+        35,
+        8
+      ],
+      [
+        175,
+        40,
+        9
+      ],
+      [
+        140,
+        27,
+        16
+      ],
+      [
+        100,
+        22,
+        6
+      ]
+    ],
+    "column_quorum": 4,
+    "aggregation": "Median rightmost red pixel across five masks. Mask constraints are R, R−G, G−B. Same frame active / inactive comparisons retain source pixels.",
+    "full_health_bar_width_px_approx": 240,
+    "full_width_reference": "Later same-character full bar with same geometry in 3Fs18y_FCW0-007877333.ts. This validates width, not MaxHP.",
+    "excluded": [
+      {
+        "range_seconds": [
+          7106.567,
+          7107.5
+        ],
+        "why": "Skill tooltip overlaps right part of the HUD."
+      }
+    ]
+  },
+  "observations": [
+    {
+      "s": 7104.6,
+      "rightmost_red_x": 731,
+      "event": "First opponent is down."
+    },
+    {
+      "s": 7105.3,
+      "rightmost_red_x": 734,
+      "event": "Pause between opponents."
+    },
+    {
+      "s": 7106.4,
+      "rightmost_red_x": 737,
+      "event": "Pause between opponents, fill not covered."
+    },
+    {
+      "s": 7107.933,
+      "rightmost_red_x": 741,
+      "event": "Approaching the next opponent, before receiving damage."
+    },
+    {
+      "s": 7108.8,
+      "rightmost_red_x": 743,
+      "event": "Next opponent has been engaged."
+    },
+    {
+      "s": 7111.233,
+      "rightmost_red_x": 735,
+      "event": "Stable partial bar after incoming damage."
+    },
+    {
+      "s": 7111.7,
+      "rightmost_red_x": 736,
+      "event": "Rise of one pixel before the next visible loss."
+    },
+    {
+      "s": 7112.267,
+      "rightmost_red_x": 728,
+      "event": "After next incoming hit."
+    }
+  ],
+  "estimate": {
+    "growth_px": 12,
+    "span_seconds": 4.2,
+    "normalized_total_growth_percent": 5,
+    "secant_percentage_points_per_second": 1.1904761904761905,
+    "notes": "The 4.2 s interval has 12 px of net positive motion. The first and last points are samples of plateaus, not boundaries of the first and last ticks. The clean first two visible rises are ~1.07 s apart, and the rise after the overlap at ~7108.63 is ~3.90 s after the first. Five ticks are consistent with this timing, including one hidden by the tooltip. At five ticks the unsaturated gain is ~1% MaxHP per tick."
+  },
+  "scope": {
+    "policy": "Strengthens the 1% MaxHP PvE recovery baseline from numerical Mage, Berserker and Paladin observations. For Guardian this is a percentage control only.",
+    "peace_combat": "The server-side peace/combat flag, exact HP and rounding are unavailable. A one-pixel upward move during visible hostile action is insufficient to establish a combat recovery formula or distinguish animation or a different HP source.",
+    "release_inputs": {
+      "Hierionguard": {
+        "max_hp_snapshot": 14662,
+        "ordinary_tick_candidate": 146,
+        "first_two_tactics_max_hp": 13388,
+        "first_two_tactics_tick_candidate": 133
+      }
+    }
+  }
+}

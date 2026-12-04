@@ -1,0 +1,247 @@
+{
+  "character": {
+    "name": "Lyneaor",
+    "class": "Paladin",
+    "race": "Mascu"
+  },
+  "source": {
+    "episode_4": {
+      "url": "https://www.youtube.com/watch?v=FI503O7wcvs&t=4604s",
+      "upload_date": "2019-08-29",
+      "source_times_seconds_approx": [
+        4260.1,
+        4604.2
+      ]
+    },
+    "episode_5": {
+      "url": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=668s",
+      "upload_date": "2019-08-30",
+      "source_times_seconds_approx": [
+        661.6,
+        668.2,
+        678.1,
+        691.3
+      ]
+    },
+    "version_reference": "steam-3910747-public-release-window.json",
+    "exact_build_hash_visible": false,
+    "level18_open_panel": "paladin-level18-final-steam-stat-panel.json"
+  },
+  "level_up_history": [
+    {
+      "from": 18,
+      "to": 19,
+      "before_gear_score": 2023,
+      "after_gear_score": 2023,
+      "before_maximum_hp": 7750,
+      "after_maximum_hp": 7825,
+      "before_maximum_mp": 574,
+      "after_maximum_mp": 588,
+      "printed_delta": {
+        "Strength": 1,
+        "Agility": 1,
+        "Intelligence": 1,
+        "Wisdom": 2,
+        "Vitality": 3,
+        "Knowledge": 2
+      },
+      "frame": "paladin-level18-20-august-gear-control-1.png"
+    },
+    {
+      "from": 19,
+      "to": 20,
+      "before_gear_score": 2023,
+      "after_gear_score": 2023,
+      "before_maximum_hp": 7825,
+      "after_maximum_hp": 7900,
+      "before_maximum_mp": 588,
+      "after_maximum_mp": 588,
+      "printed_delta": {
+        "Strength": 1,
+        "Wisdom": 2,
+        "Vitality": 3,
+        "Knowledge": 1
+      },
+      "frame": "paladin-level18-20-august-gear-control-2.png"
+    }
+  ],
+  "fixed_level_20_equipment_history": [
+    {
+      "slot": "main_weapon",
+      "new_item": "Serving Mace of Honor",
+      "before_gear_score": 2023,
+      "after_gear_score": 2268,
+      "before_maximum_hp": 7900,
+      "after_maximum_hp": 7900,
+      "before_maximum_mp": 588,
+      "after_maximum_mp": 602,
+      "printed_delta": {
+        "Average Weapon Attack Damage": 36,
+        "Average Weapon Ability Power": 25,
+        "Strength": 4,
+        "Wisdom": 4
+      },
+      "frame": "paladin-level18-20-august-gear-control-3.png"
+    },
+    {
+      "slot": "shield",
+      "new_item": "Tenacious Shield of Steel",
+      "before_gear_score": 2268,
+      "after_gear_score": 2393,
+      "before_maximum_hp": 7900,
+      "after_maximum_hp": 8000,
+      "before_maximum_mp": 602,
+      "after_maximum_mp": 602,
+      "printed_delta": {
+        "Physical Defense": 66,
+        "Vitality": 4,
+        "Block": 13,
+        "Shield Damage Absorption": 7
+      },
+      "frame": "paladin-level18-20-august-gear-control-3.png"
+    }
+  ],
+  "item_reconstruction_from_3910747": {
+    "item_xml_path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml",
+    "item_xml_sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "item_loc_path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\ItemInfo.ENG",
+    "item_loc_sha256": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b",
+    "mace": {
+      "earlier_item": {
+        "name": "Metal Hammer of Training",
+        "xml_row": 39243,
+        "locale_row": 8422,
+        "id": 11112002,
+        "item_level": 16,
+        "gear_score": 490,
+        "strength": 21,
+        "wisdom": 21,
+        "weapon_damage_bounds": [
+          70,
+          95
+        ],
+        "weapon_power_bounds": [
+          52,
+          63
+        ]
+      },
+      "later_item": {
+        "name": "Serving Mace of Honor",
+        "xml_row": 40226,
+        "locale_row": 8501,
+        "id": 11112003,
+        "item_level": 24,
+        "gear_score": 735,
+        "strength": 25,
+        "wisdom": 25,
+        "weapon_damage_bounds": [
+          101,
+          136
+        ],
+        "weapon_power_bounds": [
+          74,
+          91
+        ]
+      },
+      "curve": {
+        "id": 990,
+        "xml_lines": [
+          90826,
+          90833
+        ],
+        "numeric_rule": "truncate individual bounds and primary curve values, then compare arithmetic means of the bounds"
+      },
+      "independent_overlap_with_level18_panel": "The panel at level 18 displays 70–95 Weapon Damage and 52–63 Weapon Power, both matching the old mace."
+    },
+    "shield": {
+      "earlier_item": {
+        "name": "Sturdy Shield of the Apprentice",
+        "xml_row": 39283,
+        "locale_row": 8427,
+        "id": 11222002,
+        "item_level": 16,
+        "gear_score": 248,
+        "vitality": 21,
+        "physical_defense": 151,
+        "block": 29,
+        "absorb": 36
+      },
+      "later_item": {
+        "name": "Tenacious Shield of Steel",
+        "xml_row": 40266,
+        "locale_row": 8506,
+        "id": 11222003,
+        "item_level": 24,
+        "gear_score": 373,
+        "vitality": 25,
+        "physical_defense": 217,
+        "block": 42,
+        "absorb": 43
+      },
+      "curve": {
+        "id": 2093,
+        "xml_lines": [
+          91344,
+          91348
+        ],
+        "numeric_rule": "truncate the individual curve values per item level, then subtract old from new"
+      },
+      "independent_overlap_with_level18_panel": "The absolute 36 Shield Absorption in the level 18 panel matches the old shield option. Other contributors to Block or Physical Defense are not isolated."
+    },
+    "confirmed_level18_equipment_subset_gear_score": {
+      "mace": 490,
+      "shield": 248,
+      "other_known_chest": 240,
+      "subtotal": 978,
+      "total": 2023
+    }
+  },
+  "local_conversion_evidence": {
+    "hp_per_added_vitality": 25,
+    "mp_per_printed_intelligence_level18_to_19": 14,
+    "fixed_level_20_mace_raised_mp_without_direct_item_intelligence_printed": 14,
+    "scope": "The final-period video supplies a fixed-level late-game gear control. The upgrade itself changes both Strength and Wisdom as well as weapon damage and weapon power. Only the independent stat curves of the item establish that the item lists no direct Intelligence or Maximum Mana.",
+    "cross_check": "Earlier May 2018 observations show mana changing with Wisdom-bearing boot and weapon swaps. At lower levels in Lyneaor’s final-period footage, some Wisdom-bearing swaps kept mana unchanged. This series shows a positive mana change in the final period in at least one state."
+  },
+  "conditional_wisdom_model_from_reported_interruption_tactic": {
+    "source": "paladin-june2018-steam-curly-reported-conversions.json",
+    "assumptions": [
+      "Use the tooltip/guide fraction 20% in the indicated state.",
+      "No hidden changes in Wisdom outside the printed level and mace increments.",
+      "Effective Intelligence=Maximum Mana/14 in these snapshots.",
+      "A non-decreasing non-stance Intelligence across these two level gains and unchanged by the mace."
+    ],
+    "displayed_or_propagated_total_wisdom": [
+      130,
+      132,
+      134,
+      138
+    ],
+    "observed_or_mana_inferred_effective_intelligence": [
+      41,
+      42,
+      42,
+      43
+    ],
+    "floor_of_point_two_times_wisdom": [
+      26,
+      26,
+      26,
+      27
+    ],
+    "candidate_intelligence_before_this_passive": [
+      15,
+      16,
+      16,
+      16
+    ],
+    "nearing_rounding_note": "For nearest rounding at 20%, Wisdom 132→134 would increase the rounded transfer by one while effective Intelligence stayed unchanged, requiring a compensating decrease under the other assumptions. The data do not rule out changes in unobserved status or another formula.",
+    "limits": "No second expanded primary pane is present in these frames. Only level 18 Wisdom and Intelligence are directly inspected, and the passive state itself is not directly displayed."
+  },
+  "limits": "No complete list of current gear effects, buff magnitudes or base class/race starting values has been identified in these intervals. Equal Gear Score across levels supports a common item state but is weaker than a full item and status comparison.",
+  "image_sha256": {
+    "paladin-level18-20-august-gear-control-1.png": "49dbd2d3dc373390cee63f8d9a73440e32c9a426c78acc923e8fd93437f6d52b",
+    "paladin-level18-20-august-gear-control-2.png": "6278419744dc2ff10d8b3f0dca59d52b7dc44df1338c43736401248ec874339d",
+    "paladin-level18-20-august-gear-control-3.png": "891c169b42f65c7c1da7116ffa21309975a4df07fcc60416a585bb342f747771"
+  }
+}

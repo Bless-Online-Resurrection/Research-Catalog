@@ -1,0 +1,140 @@
+{
+  "scope": "Direct HUD observations in the final Steam window; recording executable hash is unknown. The linked original skill and tree data come from Steam 3910747.",
+  "sources": {
+    "final_video_level_1": "https://www.youtube.com/watch?v=fJhIiENODO0&t=1893s",
+    "final_video_level_2": "https://www.youtube.com/watch?v=fJhIiENODO0&t=2605s",
+    "progression_context": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\mage-level1-5-september2019-jony-resources-and-growth.json",
+    "skill_xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+    "release": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L270-L291"
+  },
+  "kindle": {
+    "cid": 541080,
+    "internal": "Ma_Ignite_s1",
+    "slot_cid": 512001,
+    "stance": 501,
+    "authored_mana_cost": {
+      "param_type": "cost",
+      "value": "50",
+      "percent": "0.05"
+    },
+    "growth_modifier_types": {
+      "prepareTime": 5,
+      "combatFlairAcquire": 5
+    },
+    "no_own_growth_cost_discount": true
+  },
+  "observations": [
+    {
+      "level": 2,
+      "skill_cid": 541080,
+      "target": "Twisted One of the Void",
+      "video": "fJhIiENODO0",
+      "clip": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\jony-mp-clip-2583.ts",
+      "sha256": "0a550e63eb2b6a7e3c3d18eea71eeb95c1620bcbd46231c2caf2aa526e4a3e9d",
+      "absolute_window": [
+        2605.413,
+        2606.083
+      ],
+      "current_mp": [
+        252,
+        190
+      ],
+      "observed_spend": 62,
+      "max_mp": 252,
+      "expression_value": "62.60",
+      "truncation": 62,
+      "nearest_release": 63
+    },
+    {
+      "level": 2,
+      "skill_cid": 541080,
+      "target": "Twisted One of the Void",
+      "video": "fJhIiENODO0",
+      "clip": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\jony-mp-clip-2583.ts",
+      "sha256": "0a550e63eb2b6a7e3c3d18eea71eeb95c1620bcbd46231c2caf2aa526e4a3e9d",
+      "absolute_window": [
+        2608.553,
+        2608.763
+      ],
+      "current_mp": [
+        196,
+        134
+      ],
+      "observed_spend": 62,
+      "max_mp": 252,
+      "expression_value": "62.60",
+      "truncation": 62,
+      "nearest_release": 63
+    },
+    {
+      "level": 1,
+      "skill_cid": 541080,
+      "target": "Piece of Soul",
+      "video": "fJhIiENODO0",
+      "clip": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\jony-mp-clip-1868.ts",
+      "sha256": "505e16db0b5aa53699fd7ef63331a36b2ae6727fd439710ea15155279ea03ada",
+      "absolute_window": [
+        1893.033,
+        1893.573
+      ],
+      "current_mp": [
+        157,
+        96
+      ],
+      "observed_spend": 61,
+      "max_mp": 224,
+      "expression_value": "61.20",
+      "truncation": 61,
+      "nearest_release": 61
+    }
+  ],
+  "calculated_costs_at_1_5_10_12": {
+    "1": {
+      "max_mp": 224,
+      "expression_value": "61.20",
+      "truncation": 61,
+      "nearest_release": 61
+    },
+    "5": {
+      "max_mp": 336,
+      "expression_value": "66.80",
+      "truncation": 66,
+      "nearest_release": 67
+    },
+    "10": {
+      "max_mp": 476,
+      "expression_value": "73.80",
+      "truncation": 73,
+      "nearest_release": 74
+    },
+    "12": {
+      "max_mp": 532,
+      "expression_value": "76.60",
+      "truncation": 76,
+      "nearest_release": 77
+    }
+  },
+  "calculated_magepedik": {
+    "steam_projection": {
+      "max_mp": 1596,
+      "expression_value": "129.80",
+      "truncation": 129,
+      "nearest_release": 130
+    },
+    "release_cap": {
+      "max_mp": 5000,
+      "expression_value": "300.00",
+      "truncation": 300,
+      "nearest_release": 300
+    }
+  },
+  "limits": [
+    "One authored skill. Scope does not establish a global rounding rule, cost floors, queueing/reservations, or order with discounts on other skills.",
+    "The two level-2 spends at different current mana support using MaxMP. Level 2 distinguishes truncation from current half-up rounding.",
+    "The clip shows the preparation animation before a HUD update. Server-side commitment and cancellation rules cannot be determined from the HUD timing."
+  ],
+  "montage": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-mage-kindle-mana-cost-control.png",
+    "sha256": "ab15bcaf075e39644be24e06d49450b75d1b519c1d6b4a17af1d71704c53b530"
+  }
+}

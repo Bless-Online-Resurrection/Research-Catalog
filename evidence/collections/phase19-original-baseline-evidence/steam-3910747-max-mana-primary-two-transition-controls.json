@@ -1,0 +1,203 @@
+{
+  "issues": [
+    1013,
+    947
+  ],
+  "target_build": "3910747",
+  "scope": "Primary footage and calculations, no game launches. Derived questions are explicit.",
+  "source_sha256": {
+    "mage-level1-5-september2019-jony-resources-and-growth.json": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950",
+    "mage-level31-june2018-elwin-gear-swap-primary-control.json": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb",
+    "paladin-level18-final-steam-stat-panel.json": "a13c586ad44b94955ff028059603edd1dcca178b2da87be4f582ea0c2edbc902",
+    "paladin-level18-20-final-steam-growth-and-gear-control.json": "3c719929856dfc2cb07c126242d83d2d6ca657f79e3b1e9f7beda2fe3658b1ae",
+    "paladin-final-steam-protection-wisdom-transfer-control.json": "3634426857d02377eb993d66954b51f2b4e2ddbbc11ef5239f6adcb18af55952",
+    "paladin-mana-fixed-level-video-edit-controls.json": "0b9c9dd0940238d1c8df6b7d290a1b50c1006ef80c73caa2406a7ebbbcd7750f",
+    "installed-681d4c7a-neutral-progression-300-rows.json": "6952c36c9fb924e57232d8c5564fd3e4fb226935fd12b0f7349804c7078c557e",
+    "installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+    "PCParam.ENG": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  },
+  "mage": {
+    "final_window": "https://www.youtube.com/watch?v=fJhIiENODO0",
+    "final_delta_int_wis_maxmp": [
+      [
+        2,
+        2,
+        28
+      ],
+      [
+        2,
+        1,
+        28
+      ]
+    ],
+    "ordinary_mana": [
+      224,
+      252,
+      280
+    ],
+    "intelligence_slope_under_additive_stable_inputs": 14,
+    "direct_wisdom_slope_under_additive_stable_inputs": 0,
+    "independent_early_access_displayed_int_wis_mp": [
+      [
+        234,
+        49,
+        3276
+      ],
+      [
+        146,
+        137,
+        2044
+      ]
+    ],
+    "joint_interpretation": "The two final-window transitions eliminate the Wisdom term without the 2018 comparison, under a linear model with constant other inputs and no separate level-scaled term. Allowing a linear PC-level term preserves the zero Wisdom effect, but needs the separate same-level comparison to separate Int from level. The fixed-level 2018 gear swap moves both Int and Wisdom, so it alone identifies only the difference of their coefficients.",
+    "intercept_scope": "Zero residual is direct on Ludvik 2018 for the independent Int candidate. Final Mage base rows do not give a simultaneous unmodified Int panel, so a hidden flat term is not globally excluded."
+  },
+  "paladin": {
+    "final_displayed_int_maxmp": [
+      41,
+      574
+    ],
+    "mounted_rounding_intervals": {
+      "floor": {
+        "low": "1/5",
+        "high": "27/134",
+        "low_inclusive": true,
+        "high_inclusive": false,
+        "literal_20_percent_inside": true
+      },
+      "nearest_half_up": {
+        "low": "51/260",
+        "high": "53/268",
+        "low_inclusive": true,
+        "high_inclusive": false,
+        "literal_20_percent_inside": false
+      },
+      "ceil": {
+        "low": "5/26",
+        "high": "13/67",
+        "low_inclusive": false,
+        "high_inclusive": true,
+        "literal_20_percent_inside": false
+      }
+    },
+    "selected_deck_context": {
+      "pc": 10,
+      "stance_active": 700010,
+      "selected": [
+        700010,
+        700020
+      ],
+      "observed_maxmp": 336
+    },
+    "discarded_as_activation_sequence_due_to_video_edits": [
+      {
+        "pc": 7,
+        "mana": [
+          140,
+          308
+        ],
+        "source": "https://www.youtube.com/watch?v=lXdahIvVIHY&t=1036s"
+      },
+      {
+        "pc": 10,
+        "mana": [
+          336,
+          392
+        ],
+        "source": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1211s"
+      }
+    ],
+    "scope": "Positive evidence for an effect with Protection active. Fitting the floor model uses propagated after first frame Wisdom and inferred effective base progression. There is no observed saved-deck removal of Interruption. Active-execution, selected-deck and learned-permanent behavior must remain explicit alternative semantics."
+  },
+  "authored_flat_gain_separate": {
+    "7400881": 44,
+    "7401031": 46,
+    "7401241": 48,
+    "7401441": 50,
+    "7410320": 400
+  },
+  "early_controls": [
+    {
+      "class": "mage",
+      "pc": 1,
+      "raw_intelligence": 16,
+      "wisdom": 11,
+      "installed_cap": 100,
+      "stat_based_cap_without_tactics": 224
+    },
+    {
+      "class": "mage",
+      "pc": 5,
+      "raw_intelligence": 24,
+      "wisdom": 16,
+      "installed_cap": 500,
+      "stat_based_cap_without_tactics": 336
+    },
+    {
+      "class": "mage",
+      "pc": 10,
+      "raw_intelligence": 34,
+      "wisdom": 23,
+      "installed_cap": 1000,
+      "stat_based_cap_without_tactics": 476
+    },
+    {
+      "class": "mage",
+      "pc": 12,
+      "raw_intelligence": 38,
+      "wisdom": 25,
+      "installed_cap": 1200,
+      "stat_based_cap_without_tactics": 532
+    },
+    {
+      "class": "paladin",
+      "pc": 1,
+      "raw_intelligence": 7,
+      "wisdom": 14,
+      "installed_cap": 100,
+      "stat_based_cap_without_tactics": 98
+    },
+    {
+      "class": "paladin",
+      "pc": 5,
+      "raw_intelligence": 9,
+      "wisdom": 22,
+      "installed_cap": 500,
+      "stat_based_cap_without_tactics": 126,
+      "hypothetical_eligible_interruption_cap": 182
+    },
+    {
+      "class": "paladin",
+      "pc": 10,
+      "raw_intelligence": 11,
+      "wisdom": 32,
+      "installed_cap": 1000,
+      "stat_based_cap_without_tactics": 154,
+      "hypothetical_eligible_interruption_cap": 238
+    },
+    {
+      "class": "paladin",
+      "pc": 12,
+      "raw_intelligence": 12,
+      "wisdom": 36,
+      "installed_cap": 1200,
+      "stat_based_cap_without_tactics": 168,
+      "hypothetical_eligible_interruption_cap": 266
+    }
+  ],
+  "equipped_controls": {
+    "MagePedik": {
+      "maxmp_release": 5000,
+      "candidate": 9156,
+      "with_plus_40_intelligence": 9716,
+      "with_inactive_hypothetical_flat_400_only": 9556
+    },
+    "Paladin": {
+      "maxmp_release": 5000,
+      "without_transfer": 434,
+      "with_known_20_percent_candidate": 1876,
+      "with_20_percent_and_plus_10_wisdom": 1904
+    }
+  }
+}

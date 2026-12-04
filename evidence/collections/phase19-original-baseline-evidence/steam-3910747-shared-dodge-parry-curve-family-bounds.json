@@ -1,0 +1,183 @@
+{
+  "issues": [
+    975,
+    1013
+  ],
+  "target_build": 3910747,
+  "source_records": {
+    "steam-3910747-dodge-vindice-second-tooltip-control.json": "2a679118a3da48aa31e11cb5ec8cd3dae2c2dec4d0a377ce31a96a74cde479a6",
+    "steam-3910747-aari-pc45-parry-chance-and-amount.json": "bfe1dc5c63f1c1057750883e8e342d158fa274d272c98c7a18c31f9fe21ad3b1",
+    "steam-3910747-aspen-seven-direct-combat-tooltips.json": "0db63e78fa1aa9a52e0c2d3bbf5c185977d91a32fca9075ad6c13c3b83acaf2a"
+  },
+  "source_points": [
+    {
+      "name": "InFeRNo",
+      "class": "Ranger",
+      "level": 45,
+      "field": "Dodge",
+      "rating": 192,
+      "visible_pct": 5.31,
+      "model_input_pct": 5.31,
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=1409972049"
+    },
+    {
+      "name": "Vindice",
+      "class": "Assassin",
+      "level": 45,
+      "field": "Dodge",
+      "rating": 522,
+      "visible_pct": 11.19,
+      "model_input_pct": 13.19,
+      "source": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=707s",
+      "conditional_normalization": {
+        "displayed_after_pp_change": 11.19,
+        "signed_net_direct_change_pp": -2,
+        "normalized_percent": 13.19,
+        "fraction_bounds": [
+          0.13185000091791152,
+          0.13194999516010283
+        ],
+        "assumption": "The historical stance and armor used the same flat increments as final Steam and there is no other change to the baseline."
+      }
+    },
+    {
+      "name": "Aari",
+      "class": "Berserker",
+      "level": 45,
+      "field": "Parry",
+      "rating": 589,
+      "visible_pct": 14.63,
+      "model_input_pct": 14.63,
+      "source": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=309s"
+    },
+    {
+      "name": "Aspen",
+      "class": "Guardian",
+      "level": 17,
+      "field": "Dodge",
+      "rating": 7,
+      "visible_pct": 0.83,
+      "model_input_pct": 0.83,
+      "source": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2202s"
+    }
+  ],
+  "assumptions": [
+    "Integer displayed ratings are the actual inputs, and percentages use nearest two decimal rounding.",
+    "The observed windows have compatible rating conversions, without any additional unidentified effects.",
+    "Vindice's observed 11.19% includes a net -2 percentage points from -5 Raid and +3 medium armor. The archived trace applied final Steam status magnitudes to an earlier recording conditionally.",
+    "Ranger and Assassin Dodge and Berserker Parry share C and K45 for this fit. This is a restricted model family, not a recovered 3910747 rule."
+  ],
+  "family": "chance = C * R / (R + K(L)); C and chance expressed as fractions",
+  "interval_method": "Set x=1/C and y=K/C. R/p = R*x+y. The upper and lower rounding limits at each point make a strip. Compute exact rational intersections of the six edges. Fractional linear quantities reach extremes at the feasible polygon vertices.",
+  "C_fraction_bounds": [
+    0.9567815702171857,
+    0.9793487640003178
+  ],
+  "K45_bounds": [
+    3264.294665695196,
+    3352.4856303121774
+  ],
+  "PC45_feasible_vertices_C_and_K": [
+    [
+      0.9567815702171857,
+      3264.294665695196
+    ],
+    [
+      0.9603456678700361,
+      3277.169675090253
+    ],
+    [
+      0.972745286519604,
+      3328.586145367841
+    ],
+    [
+      0.9773230558598028,
+      3344.3329682365825
+    ],
+    [
+      0.9793487640003178,
+      3352.4856303121774
+    ]
+  ],
+  "compact_example": {
+    "C": 0.966,
+    "K45": 3300,
+    "three_percent_predictions": [
+      5.311340206185567,
+      13.193406593406593,
+      14.630341990228851
+    ],
+    "K17": 808,
+    "Aspen_pct_prediction": 0.8296932515337423
+  },
+  "linear_same_family_prediction_at_589_from_two_dodge_observations_pct": [
+    14.782848484848484,
+    14.796909090909091
+  ],
+  "shared_ceiling_conditional_K17_bounds": [
+    795.0923343138084,
+    823.9625876366332
+  ],
+  "affine_K_from_pc17_and_pc45_implies_K1_bounds": [
+    -636.5460260804492,
+    -600.6024772505309
+  ],
+  "independent_pc45_comparisons": [
+    {
+      "rating": 414,
+      "three_anchor_flex_ceiling_percent": [
+        10.760381537711671,
+        10.771195623470591
+      ],
+      "full_ceiling_from_inferno_only_percent": [
+        10.777805749517487,
+        10.79694581875404
+      ]
+    },
+    {
+      "rating": 1000,
+      "three_anchor_flex_ceiling_percent": [
+        22.437041649916196,
+        22.500907462618667
+      ],
+      "full_ceiling_from_inferno_only_percent": [
+        22.58750155408823,
+        22.62229660363353
+      ]
+    },
+    {
+      "rating": 1600,
+      "three_anchor_flex_ceiling_percent": [
+        31.47117141450375,
+        31.639829761641046
+      ],
+      "full_ceiling_from_inferno_only_percent": [
+        31.82669002423748,
+        31.86985824958626
+      ]
+    },
+    {
+      "rating": 2000,
+      "three_anchor_flex_ceiling_percent": [
+        36.3498485923312,
+        36.59416695877046
+      ],
+      "full_ceiling_from_inferno_only_percent": [
+        36.851230782482574,
+        36.897525540168665
+      ]
+    },
+    {
+      "rating": 3000,
+      "three_anchor_flex_ceiling_percent": [
+        45.820716678132406,
+        46.25034140937632
+      ],
+      "full_ceiling_from_inferno_only_percent": [
+        46.6764272164484,
+        46.725931969152974
+      ]
+    }
+  ],
+  "unresolved": "C and K estimates depend on class-era compatibility, the Vindice correction, possible raw fractions and a shared family assumption. No low-level or final-build conversion is established."
+}

@@ -1,0 +1,69 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=j-qZUO5JpPk&t=770s",
+    "uploader": "TLS MMO Game",
+    "title": "BLESS ONLINE — Старт Расы: Pantera, Класс: Ranger",
+    "upload_date": "2019-04-15",
+    "scope": "Historical English Steam footage before 3910747. Executable hash and server are not visible.",
+    "continuation_same_character": [
+      "ranger-level3-4-april-growth.json",
+      "ranger-level4-5-april-growth.json"
+    ]
+  },
+  "character": {
+    "class": "Ranger",
+    "race": "Pantera"
+  },
+  "level_up_events": [
+    {
+      "from": 1,
+      "to": 2,
+      "quest": "A Qualified Warrior",
+      "before_seconds_approx": 770.903,
+      "after_seconds_approx": 775.975,
+      "clear_log_seconds_approx": 789.456,
+      "gear_score_before_and_immediately_after": 156,
+      "literal_stat_names_and_increments": {
+        "Strength": 1,
+        "Agility": 2,
+        "Vitality": 2,
+        "Stability": 1
+      },
+      "text": "You are now Level 2. Character Statistics changed by Strength +1 Agility +2 Vitality +2 Stability +1",
+      "reading_note": "The retained level message is fully readable after the separate equipment change moves the chat up."
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "quest": "Missing Assistant",
+      "before_seconds_approx": 923.055,
+      "after_seconds_approx": 926.392,
+      "clear_log_seconds_approx": 943.342,
+      "gear_score_before_and_immediately_after": 163,
+      "literal_stat_names_and_increments": {
+        "Agility": 2,
+        "Intelligence": 1,
+        "Wisdom": 1,
+        "Vitality": 2,
+        "Stability": 1
+      },
+      "text": "You are now Level 3. Character Statistics changed by Agility +2 Intelligence +1 Wisdom +1 Vitality +2 Stability +1",
+      "reading_note": "The whole line is visible after the chat scroll. Strength is unlisted."
+    }
+  ],
+  "separate_equipment_change": {
+    "level": 2,
+    "visible_at_seconds_approx": 789.456,
+    "gear_score_before_and_after": [
+      156,
+      163
+    ],
+    "localized_item": "Lionsgale Chestguard",
+    "item_name_source": "ItemInfo.ENG line 3108; the in-game name is partially covered.",
+    "separately_logged_physical_defense_delta": 19
+  },
+  "limits": "The two immediate HUD pairs have stable Gear Score. Historical unlisted fields are left unassigned. Absolute base stats, complete growth and final-build equivalence remain unresolved.",
+  "image_sha256": {
+    "ranger-level1-3-april-growth.png": "b490f510157f7388365f8937c29d34d146e90a843c34bce6445a0700ad1445bc"
+  }
+}

@@ -1,0 +1,922 @@
+{
+  "issues": [
+    1013,
+    198,
+    197
+  ],
+  "steam_build": 3910747,
+  "local_checked_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "sources": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-native\\Bless.exe": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:\\Relocated\\Temp\\Bless-guardian-197-198-handoff-20261122\\guardian-197-198-source-index.json": "cc5d1ac4461af14162d4a59d08c304e20e41b82d42e7ee56f65e4b7f44fd2406",
+    "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-f5deea1c\\installed-receipt.json": "8cad1f3757162427b4fc5e3655d5deaa2da5d6e5dab53698c1f8cdf4fe31c643"
+  },
+  "configured_pc_level": 50,
+  "configured_skill_point_level": 20,
+  "separate_max_sp_value": 344,
+  "literal_rva": "0x4775de8",
+  "native_vtable": "0x490e4a0",
+  "native_script_lookup": "0x59264d0",
+  "verified_native_slices": {
+    "parse_named_xml_attr": {
+      "start_rva": "0x1a8cb81",
+      "end_rva": "0x1a8cbc0",
+      "bytes_hex": "488d156092ce02488bcdff50184885c0742d488d3d323acd02488bf0b901000000c7833c0200000100000066f3a7740f488bc8ff158eada801898338020000",
+      "instructions": [
+        [
+          "0x1a8cb81",
+          "lea",
+          "rdx, [rip + 0x2ce9260]"
+        ],
+        [
+          "0x1a8cb88",
+          "mov",
+          "rcx, rbp"
+        ],
+        [
+          "0x1a8cb8b",
+          "call",
+          "qword ptr [rax + 0x18]"
+        ],
+        [
+          "0x1a8cb8e",
+          "test",
+          "rax, rax"
+        ],
+        [
+          "0x1a8cb91",
+          "je",
+          "0x141a8cbc0"
+        ],
+        [
+          "0x1a8cb93",
+          "lea",
+          "rdi, [rip + 0x2cd3a32]"
+        ],
+        [
+          "0x1a8cb9a",
+          "mov",
+          "rsi, rax"
+        ],
+        [
+          "0x1a8cb9d",
+          "mov",
+          "ecx, 1"
+        ],
+        [
+          "0x1a8cba2",
+          "mov",
+          "dword ptr [rbx + 0x23c], 1"
+        ],
+        [
+          "0x1a8cbac",
+          "repe cmpsw",
+          "word ptr [rsi], word ptr [rdi]"
+        ],
+        [
+          "0x1a8cbaf",
+          "je",
+          "0x141a8cbc0"
+        ],
+        [
+          "0x1a8cbb1",
+          "mov",
+          "rcx, rax"
+        ],
+        [
+          "0x1a8cbb4",
+          "call",
+          "qword ptr [rip + 0x1a8ad8e]"
+        ],
+        [
+          "0x1a8cbba",
+          "mov",
+          "dword ptr [rbx + 0x238], eax"
+        ]
+      ]
+    },
+    "copy_to_compact_common": {
+      "start_rva": "0x272cc1b",
+      "end_rva": "0x272cc27",
+      "bytes_hex": "8b82380200008941748b8240",
+      "instructions": [
+        [
+          "0x272cc1b",
+          "mov",
+          "eax, dword ptr [rdx + 0x238]"
+        ],
+        [
+          "0x272cc21",
+          "mov",
+          "dword ptr [rcx + 0x74], eax"
+        ]
+      ]
+    },
+    "common_row_lookup": {
+      "start_rva": "0x2739810",
+      "end_rva": "0x2739835",
+      "bytes_hex": "4883ec28488d0dd5547c0333d2e89e2dfeff4885c074094883c0044883c428c34883c428c3",
+      "instructions": [
+        [
+          "0x2739810",
+          "sub",
+          "rsp, 0x28"
+        ],
+        [
+          "0x2739814",
+          "lea",
+          "rcx, [rip + 0x37c54d5]"
+        ],
+        [
+          "0x273981b",
+          "xor",
+          "edx, edx"
+        ],
+        [
+          "0x273981d",
+          "call",
+          "0x14271c5c0"
+        ],
+        [
+          "0x2739822",
+          "test",
+          "rax, rax"
+        ],
+        [
+          "0x2739825",
+          "je",
+          "0x142739830"
+        ],
+        [
+          "0x2739827",
+          "add",
+          "rax, 4"
+        ],
+        [
+          "0x273982b",
+          "add",
+          "rsp, 0x28"
+        ],
+        [
+          "0x273982f",
+          "ret",
+          ""
+        ],
+        [
+          "0x2739830",
+          "add",
+          "rsp, 0x28"
+        ],
+        [
+          "0x2739834",
+          "ret",
+          ""
+        ]
+      ]
+    },
+    "read_common_max_to_manager": {
+      "start_rva": "0x1d3395e",
+      "end_rva": "0x1d33971",
+      "bytes_hex": "e8ad5ea0004885c074098b4074898390000000",
+      "instructions": [
+        [
+          "0x1d3395e",
+          "call",
+          "0x142739810"
+        ],
+        [
+          "0x1d33963",
+          "test",
+          "rax, rax"
+        ],
+        [
+          "0x1d33966",
+          "je",
+          "0x141d33971"
+        ],
+        [
+          "0x1d33968",
+          "mov",
+          "eax, dword ptr [rax + 0x74]"
+        ],
+        [
+          "0x1d3396b",
+          "mov",
+          "dword ptr [rbx + 0x90], eax"
+        ]
+      ]
+    },
+    "compare_equal_to_configured_max": {
+      "start_rva": "0x1d141c0",
+      "end_rva": "0x1d141d2",
+      "bytes_hex": "8b918000000033c03991900000000f94c0c3",
+      "instructions": [
+        [
+          "0x1d141c0",
+          "mov",
+          "edx, dword ptr [rcx + 0x80]"
+        ],
+        [
+          "0x1d141c6",
+          "xor",
+          "eax, eax"
+        ],
+        [
+          "0x1d141c8",
+          "cmp",
+          "dword ptr [rcx + 0x90], edx"
+        ],
+        [
+          "0x1d141ce",
+          "sete",
+          "al"
+        ],
+        [
+          "0x1d141d1",
+          "ret",
+          ""
+        ]
+      ]
+    },
+    "script_exec_virtual_slot": {
+      "start_rva": "0x232fc44",
+      "end_rva": "0x232fc57",
+      "bytes_hex": "488b03488bcbff90d8020000488b5c24308907",
+      "instructions": [
+        [
+          "0x232fc44",
+          "mov",
+          "rax, qword ptr [rbx]"
+        ],
+        [
+          "0x232fc47",
+          "mov",
+          "rcx, rbx"
+        ],
+        [
+          "0x232fc4a",
+          "call",
+          "qword ptr [rax + 0x2d8]"
+        ],
+        [
+          "0x232fc50",
+          "mov",
+          "rbx, qword ptr [rsp + 0x30]"
+        ],
+        [
+          "0x232fc55",
+          "mov",
+          "dword ptr [rdi], eax"
+        ]
+      ]
+    }
+  },
+  "configured_and_authored_sp_bands": {
+    "1": {
+      "exp": 2564051,
+      "skill_points": 0
+    },
+    "2": {
+      "exp": 5128102,
+      "skill_points": 2
+    },
+    "3": {
+      "exp": 7692153,
+      "skill_points": 2
+    },
+    "4": {
+      "exp": 10256204,
+      "skill_points": 2
+    },
+    "5": {
+      "exp": 12820255,
+      "skill_points": 2
+    },
+    "6": {
+      "exp": 15384306,
+      "skill_points": 2
+    },
+    "7": {
+      "exp": 17948357,
+      "skill_points": 2
+    },
+    "8": {
+      "exp": 20512408,
+      "skill_points": 2
+    },
+    "9": {
+      "exp": 23076459,
+      "skill_points": 2
+    },
+    "10": {
+      "exp": 25640510,
+      "skill_points": 6
+    },
+    "11": {
+      "exp": 28204561,
+      "skill_points": 2
+    },
+    "12": {
+      "exp": 30768612,
+      "skill_points": 2
+    },
+    "13": {
+      "exp": 33332663,
+      "skill_points": 2
+    },
+    "14": {
+      "exp": 35896714,
+      "skill_points": 2
+    },
+    "15": {
+      "exp": 38460765,
+      "skill_points": 2
+    },
+    "16": {
+      "exp": 41024816,
+      "skill_points": 2
+    },
+    "17": {
+      "exp": 43588867,
+      "skill_points": 2
+    },
+    "18": {
+      "exp": 46152918,
+      "skill_points": 2
+    },
+    "19": {
+      "exp": 48716969,
+      "skill_points": 2
+    },
+    "20": {
+      "exp": 51281020,
+      "skill_points": 6
+    },
+    "21": {
+      "exp": 53845071,
+      "skill_points": 2
+    },
+    "22": {
+      "exp": 56409122,
+      "skill_points": 2
+    },
+    "23": {
+      "exp": 58973173,
+      "skill_points": 2
+    },
+    "24": {
+      "exp": 61537224,
+      "skill_points": 2
+    },
+    "25": {
+      "exp": 64101275,
+      "skill_points": 2
+    },
+    "26": {
+      "exp": 66665326,
+      "skill_points": 2
+    },
+    "27": {
+      "exp": 69229377,
+      "skill_points": 2
+    },
+    "28": {
+      "exp": 71793428,
+      "skill_points": 2
+    },
+    "29": {
+      "exp": 74357479,
+      "skill_points": 2
+    },
+    "30": {
+      "exp": 76921530,
+      "skill_points": 6
+    },
+    "31": {
+      "exp": 79485581,
+      "skill_points": 2
+    },
+    "32": {
+      "exp": 82049632,
+      "skill_points": 2
+    },
+    "33": {
+      "exp": 84613683,
+      "skill_points": 2
+    },
+    "34": {
+      "exp": 87177734,
+      "skill_points": 2
+    },
+    "35": {
+      "exp": 89741785,
+      "skill_points": 2
+    },
+    "36": {
+      "exp": 92305836,
+      "skill_points": 2
+    },
+    "37": {
+      "exp": 94869887,
+      "skill_points": 2
+    },
+    "38": {
+      "exp": 97433938,
+      "skill_points": 2
+    },
+    "39": {
+      "exp": 99997989,
+      "skill_points": 2
+    },
+    "40": {
+      "exp": 102562040,
+      "skill_points": 6
+    },
+    "41": {
+      "exp": 105126091,
+      "skill_points": 2
+    },
+    "42": {
+      "exp": 107690142,
+      "skill_points": 2
+    },
+    "43": {
+      "exp": 110254193,
+      "skill_points": 2
+    },
+    "44": {
+      "exp": 112818244,
+      "skill_points": 2
+    },
+    "45": {
+      "exp": 115382295,
+      "skill_points": 2
+    },
+    "46": {
+      "exp": 117946346,
+      "skill_points": 2
+    },
+    "47": {
+      "exp": 120510397,
+      "skill_points": 2
+    },
+    "48": {
+      "exp": 123074448,
+      "skill_points": 2
+    },
+    "49": {
+      "exp": 125638499,
+      "skill_points": 2
+    },
+    "50": {
+      "exp": 128202550,
+      "skill_points": 6
+    },
+    "51": {
+      "exp": 130766601,
+      "skill_points": 2
+    },
+    "52": {
+      "exp": 133330652,
+      "skill_points": 2
+    },
+    "53": {
+      "exp": 135894703,
+      "skill_points": 2
+    },
+    "54": {
+      "exp": 138458754,
+      "skill_points": 2
+    },
+    "55": {
+      "exp": 141022805,
+      "skill_points": 2
+    },
+    "56": {
+      "exp": 143586856,
+      "skill_points": 2
+    },
+    "57": {
+      "exp": 146150907,
+      "skill_points": 2
+    },
+    "58": {
+      "exp": 148714958,
+      "skill_points": 2
+    },
+    "59": {
+      "exp": 151279009,
+      "skill_points": 2
+    },
+    "60": {
+      "exp": 153843060,
+      "skill_points": 6
+    },
+    "61": {
+      "exp": 156407111,
+      "skill_points": 2
+    },
+    "62": {
+      "exp": 158971162,
+      "skill_points": 2
+    },
+    "63": {
+      "exp": 161535213,
+      "skill_points": 2
+    },
+    "64": {
+      "exp": 164099264,
+      "skill_points": 2
+    },
+    "65": {
+      "exp": 166663315,
+      "skill_points": 2
+    },
+    "66": {
+      "exp": 169227366,
+      "skill_points": 2
+    },
+    "67": {
+      "exp": 171791417,
+      "skill_points": 2
+    },
+    "68": {
+      "exp": 174355468,
+      "skill_points": 2
+    },
+    "69": {
+      "exp": 176919519,
+      "skill_points": 2
+    },
+    "70": {
+      "exp": 179483570,
+      "skill_points": 6
+    },
+    "71": {
+      "exp": 182047621,
+      "skill_points": 2
+    },
+    "72": {
+      "exp": 184611672,
+      "skill_points": 2
+    },
+    "73": {
+      "exp": 187175723,
+      "skill_points": 2
+    },
+    "74": {
+      "exp": 189739774,
+      "skill_points": 2
+    },
+    "75": {
+      "exp": 192303825,
+      "skill_points": 2
+    },
+    "76": {
+      "exp": 194867876,
+      "skill_points": 2
+    },
+    "77": {
+      "exp": 197431927,
+      "skill_points": 2
+    },
+    "78": {
+      "exp": 199995978,
+      "skill_points": 2
+    },
+    "79": {
+      "exp": 202560029,
+      "skill_points": 2
+    },
+    "80": {
+      "exp": 205124080,
+      "skill_points": 6
+    },
+    "81": {
+      "exp": 207688131,
+      "skill_points": 2
+    },
+    "82": {
+      "exp": 210252182,
+      "skill_points": 2
+    },
+    "83": {
+      "exp": 212816233,
+      "skill_points": 2
+    },
+    "84": {
+      "exp": 215380284,
+      "skill_points": 2
+    },
+    "85": {
+      "exp": 217944335,
+      "skill_points": 2
+    },
+    "86": {
+      "exp": 220508386,
+      "skill_points": 2
+    },
+    "87": {
+      "exp": 223072437,
+      "skill_points": 2
+    },
+    "88": {
+      "exp": 225636488,
+      "skill_points": 2
+    },
+    "89": {
+      "exp": 228200539,
+      "skill_points": 2
+    },
+    "90": {
+      "exp": 230764590,
+      "skill_points": 6
+    },
+    "91": {
+      "exp": 233328641,
+      "skill_points": 2
+    },
+    "92": {
+      "exp": 235892692,
+      "skill_points": 2
+    },
+    "93": {
+      "exp": 238456743,
+      "skill_points": 2
+    },
+    "94": {
+      "exp": 241020794,
+      "skill_points": 2
+    },
+    "95": {
+      "exp": 243584845,
+      "skill_points": 2
+    },
+    "96": {
+      "exp": 246148896,
+      "skill_points": 2
+    },
+    "97": {
+      "exp": 248712947,
+      "skill_points": 2
+    },
+    "98": {
+      "exp": 251276998,
+      "skill_points": 2
+    },
+    "99": {
+      "exp": 253841049,
+      "skill_points": 2
+    },
+    "100": {
+      "exp": 256405100,
+      "skill_points": 6
+    },
+    "101": {
+      "exp": 258969151,
+      "skill_points": 2
+    },
+    "102": {
+      "exp": 261533202,
+      "skill_points": 2
+    },
+    "103": {
+      "exp": 264097253,
+      "skill_points": 2
+    },
+    "104": {
+      "exp": 266661304,
+      "skill_points": 2
+    },
+    "105": {
+      "exp": 269225355,
+      "skill_points": 2
+    },
+    "106": {
+      "exp": 271789406,
+      "skill_points": 2
+    },
+    "107": {
+      "exp": 274353457,
+      "skill_points": 2
+    },
+    "108": {
+      "exp": 276917508,
+      "skill_points": 2
+    },
+    "109": {
+      "exp": 279481559,
+      "skill_points": 2
+    },
+    "110": {
+      "exp": 282045610,
+      "skill_points": 6
+    },
+    "111": {
+      "exp": 284609661,
+      "skill_points": 2
+    },
+    "112": {
+      "exp": 287173712,
+      "skill_points": 2
+    },
+    "113": {
+      "exp": 289737763,
+      "skill_points": 2
+    },
+    "114": {
+      "exp": 292301814,
+      "skill_points": 2
+    },
+    "115": {
+      "exp": 294865865,
+      "skill_points": 2
+    },
+    "116": {
+      "exp": 297429916,
+      "skill_points": 2
+    },
+    "117": {
+      "exp": 299993967,
+      "skill_points": 2
+    },
+    "118": {
+      "exp": 302558018,
+      "skill_points": 2
+    },
+    "119": {
+      "exp": 305122069,
+      "skill_points": 2
+    },
+    "120": {
+      "exp": 307686120,
+      "skill_points": 6
+    },
+    "121": {
+      "exp": 310250171,
+      "skill_points": 2
+    },
+    "122": {
+      "exp": 312814222,
+      "skill_points": 2
+    },
+    "123": {
+      "exp": 315378273,
+      "skill_points": 2
+    },
+    "124": {
+      "exp": 317942324,
+      "skill_points": 2
+    },
+    "125": {
+      "exp": 320506375,
+      "skill_points": 2
+    },
+    "126": {
+      "exp": 323070426,
+      "skill_points": 2
+    },
+    "127": {
+      "exp": 325634477,
+      "skill_points": 2
+    },
+    "128": {
+      "exp": 328198528,
+      "skill_points": 2
+    },
+    "129": {
+      "exp": 330762579,
+      "skill_points": 2
+    },
+    "130": {
+      "exp": 333326630,
+      "skill_points": 6
+    },
+    "131": {
+      "exp": 335890681,
+      "skill_points": 2
+    },
+    "132": {
+      "exp": 338454732,
+      "skill_points": 2
+    },
+    "133": {
+      "exp": 341018783,
+      "skill_points": 2
+    },
+    "134": {
+      "exp": 343582834,
+      "skill_points": 2
+    },
+    "135": {
+      "exp": 346146885,
+      "skill_points": 2
+    },
+    "136": {
+      "exp": 348710936,
+      "skill_points": 2
+    },
+    "137": {
+      "exp": 351274987,
+      "skill_points": 2
+    },
+    "138": {
+      "exp": 353839038,
+      "skill_points": 2
+    },
+    "139": {
+      "exp": 356403089,
+      "skill_points": 2
+    },
+    "140": {
+      "exp": 358967140,
+      "skill_points": 6
+    },
+    "141": {
+      "exp": 361531191,
+      "skill_points": 2
+    },
+    "142": {
+      "exp": 364095242,
+      "skill_points": 2
+    },
+    "143": {
+      "exp": 366659293,
+      "skill_points": 2
+    },
+    "144": {
+      "exp": 369223344,
+      "skill_points": 2
+    },
+    "145": {
+      "exp": 371787395,
+      "skill_points": 2
+    },
+    "146": {
+      "exp": 374351446,
+      "skill_points": 2
+    },
+    "147": {
+      "exp": 376915497,
+      "skill_points": 2
+    },
+    "148": {
+      "exp": 379479548,
+      "skill_points": 2
+    },
+    "149": {
+      "exp": 382043599,
+      "skill_points": 2
+    },
+    "150": {
+      "exp": 384607650,
+      "skill_points": 6
+    }
+  },
+  "authored_node_gate_counts": {
+    "0": 6336,
+    "40": 1512,
+    "1": 24,
+    "5": 24,
+    "10": 24,
+    "15": 24,
+    "20": 72
+  },
+  "guardian_first_two_rank_gates": [
+    {
+      "rank": 1,
+      "pc": 0,
+      "sp": 0,
+      "count": 90
+    },
+    {
+      "rank": 2,
+      "pc": 0,
+      "sp": 0,
+      "count": 90
+    },
+    {
+      "rank": 3,
+      "pc": 0,
+      "sp": 0,
+      "count": 90
+    },
+    {
+      "rank": 4,
+      "pc": 45,
+      "sp": 0,
+      "count": 90
+    },
+    {
+      "rank": 5,
+      "pc": 50,
+      "sp": 40,
+      "count": 90
+    }
+  ],
+  "ui_rule": "Client reads max_sp_level from PCInfo into a live comparator. The subsequent branch checks equality. This is a UI maximum and not a claim that the server cannot send a higher number.",
+  "sp_points_scope": "The source-authored former skill-point field sp adds to 46 over rows1..20. Source PCInfo has no acquire_gem child in any SPLevelInfo row. English system message 1270 denotes skill points. Separate source tooltips describe Sapphire/Rose Stone/Beryl and Gem Fragments.",
+  "limits": "No original server producer linking incoming PC XP to SP XP or validating higher ranks was examined. No game or test was run. Current local quest excess PC XP path is explicitly reconstruction."
+}

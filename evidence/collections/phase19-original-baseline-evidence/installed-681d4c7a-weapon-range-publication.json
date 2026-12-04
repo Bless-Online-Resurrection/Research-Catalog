@@ -1,0 +1,299 @@
+{
+  "installed_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "issue_candidates": [
+    1013,
+    975
+  ],
+  "server_source_archive": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\server-source.zip",
+  "server_member_sha256": {
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "equipment_parameters.py": "b94b788471fbc0a6d7227d481feb18dd02f1169ab535a6105f8413c83fc98783",
+    "equipment_store.py": "0026f0a7d1d45b5d378c8a34e7f7ec651f72eb269eafd43735c590eb781eb68d",
+    "bless_protocol/parameter_updates.py": "4f923d8c05c08d5e135ac9025eaf2176e1e1cc38a8f14b43779968e6a41ff101"
+  },
+  "original_executable": {
+    "build": 3910747,
+    "file": "J:/SteamLibrary/steamapps/common/Bless Online/Binaries/Win64/Bless.exe",
+    "sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284"
+  },
+  "parameter_order": [
+    {
+      "key": "main_weapon_min_damage",
+      "wire_type": 19,
+      "pawn_field": "PawnParam2nd.MainWeaponMinDamage"
+    },
+    {
+      "key": "main_weapon_max_damage",
+      "wire_type": 20,
+      "pawn_field": "PawnParam2nd.MainWeaponMaxDamage"
+    },
+    {
+      "key": "weapon_spell_damage_min",
+      "wire_type": 24,
+      "pawn_field": "PawnParam2nd.WeaponSpellDamageMin"
+    },
+    {
+      "key": "weapon_spell_damage_max",
+      "wire_type": 25,
+      "pawn_field": "PawnParam2nd.WeaponSpellDamageMax"
+    },
+    {
+      "key": "main_weapon_attack_period",
+      "wire_type": 21,
+      "pawn_field": "PawnParam2nd.MainWeaponAttackPeriod"
+    }
+  ],
+  "client_trace": {
+    "local_ack": "SC547/86 updates inventory, conditionally resets pawn equipment, then explicitly requests Character Info UpdateDataProvider(true). BLNetHandler.uc:402–495.",
+    "local_reset": {
+      "native_registration_pair_rva": "0x59210a0",
+      "exec_thunk_rva": "0x231eca0",
+      "exec_call_rva": "0x231ed0b",
+      "body_rva": "0x28b5590",
+      "last_repinfo_call_rva": "0x28b5855",
+      "same_vtable_slot": "0x2f8"
+    },
+    "sc357": {
+      "wrapper_rva": "0x1f0dc00",
+      "native_dispatch_rva": "0x2888c60",
+      "repinfo_call_rva": "0x2888c94",
+      "other_script_event_wrapper_rva": "0x22305d0"
+    },
+    "rep_info": {
+      "register_rva": "0x2625bc0",
+      "class_name_reference_rva": "0x2625c32",
+      "constructor_rva": "0x2624500",
+      "vtable_rva": "0x4d12710",
+      "named_setter_thunk_rva": "0x244d640",
+      "named_setter_virtual_call_rva": "0x244d6f9",
+      "set_item_list_rva": "0x2610ac0",
+      "item_list_offset": "0x3b0",
+      "emitted_event_literal_rva": "0x4cf6298",
+      "emitted_event": "OnUpdateEquipmentList",
+      "native_event_body_rva": "0x25ec720",
+      "forward_to_actor_slot": "0xcd8",
+      "actor_vtable_rva": "0x4e82120",
+      "update_actor_equipment_rva": "0x28b5970",
+      "separate_set_param2nd_thunk_rva": "0x2329c90",
+      "separate_set_param2nd_body_rva": "0x25e4ea0",
+      "param2nd_offset": "0x26c",
+      "param2nd_snapshot_bytes": 76
+    },
+    "conclusion": "Both equipment branches converge on the item-list setter. The mapped setter copies a TArray and dispatches OnUpdateEquipmentList. A public write of the four scalar ranges through this path is not established. The explicit scalar update has its own Steam binding."
+  },
+  "current_server_path": {
+    "seed": "starter_campaign.py:1230–1236 writes available equipment scalars on selection. The constructor retains the entry values in _entry_level_parameters:1317–1320.",
+    "equip_or_takeoff": "The stored equipment transaction recomputes self.equipment:3928–3947. The committed callback publishes item data plus shared parameter sync:3987–3996.",
+    "live_absence": "Types 19/20/24/25 and 21 are missing from the regular CHARACTER_PARAMETER_FIELDS. Equipment/status sync has no regular scalar publication for them.",
+    "level_regression": "level_parameters:2613–2620 clones the entry snapshot and only overwrites a field if the key is present in current self.equipment. For a key missing after removal, the entry value is returned unchanged for both halves of SC748.",
+    "combat_consequence": "Weapon numeric inputs read current equipment with .get(key, 0) at use; this defect is stale PawnParam2nd snapshot/publication. It does not restore a removed weapon or directly restore its combat damage.",
+    "affected_snapshot_only_fields": [
+      "main_weapon_attack_period",
+      "main_weapon_max_damage",
+      "main_weapon_min_damage",
+      "weapon_spell_damage_max",
+      "weapon_spell_damage_min"
+    ],
+    "other_equipment_snapshot_fields_overwritten_by_shared_calculator": [
+      "armor",
+      "block_rating",
+      "block_reduce_rating",
+      "critical_power",
+      "critical_rating",
+      "spell_armor"
+    ]
+  },
+  "roster_controls_source": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-1c0961b6-top-gear-six-heroes-projection.json",
+  "roster_controls": [
+    {
+      "hero": "Hierionguard",
+      "pc": 50,
+      "class": "guardian",
+      "with_slot_zero": [
+        328,
+        547,
+        0,
+        0,
+        1
+      ],
+      "empty_slot_zero_current_calculator_input": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "empty_slot_zero_level_snapshot_if_seeded_at_this_entry": [
+        328,
+        547,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "hero": "Rrr",
+      "pc": 50,
+      "class": "berserker",
+      "with_slot_zero": [
+        427,
+        712,
+        0,
+        0,
+        1
+      ],
+      "empty_slot_zero_current_calculator_input": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "empty_slot_zero_level_snapshot_if_seeded_at_this_entry": [
+        427,
+        712,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "hero": "Paladin",
+      "pc": 50,
+      "class": "paladin",
+      "with_slot_zero": [
+        372,
+        504,
+        276,
+        337,
+        1
+      ],
+      "empty_slot_zero_current_calculator_input": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "empty_slot_zero_level_snapshot_if_seeded_at_this_entry": [
+        372,
+        504,
+        276,
+        337,
+        1
+      ]
+    },
+    {
+      "hero": "Bobby",
+      "pc": 50,
+      "class": "ranger",
+      "with_slot_zero": [
+        370,
+        769,
+        0,
+        0,
+        1
+      ],
+      "empty_slot_zero_current_calculator_input": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "empty_slot_zero_level_snapshot_if_seeded_at_this_entry": [
+        370,
+        769,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "hero": "MagePedik",
+      "pc": 50,
+      "class": "mage",
+      "with_slot_zero": [
+        372,
+        504,
+        455,
+        683,
+        1
+      ],
+      "empty_slot_zero_current_calculator_input": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "empty_slot_zero_level_snapshot_if_seeded_at_this_entry": [
+        372,
+        504,
+        455,
+        683,
+        1
+      ]
+    },
+    {
+      "hero": "atsasin",
+      "pc": 50,
+      "class": "assassin",
+      "with_slot_zero": [
+        284,
+        591,
+        0,
+        0,
+        1
+      ],
+      "empty_slot_zero_current_calculator_input": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "empty_slot_zero_level_snapshot_if_seeded_at_this_entry": [
+        284,
+        591,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "progression_control": {
+    "sequence": "Entered with basic Mage staff. Removed it outside combat while bag had space. Then earned a normal PC level without reconnecting.",
+    "order": "physical min, physical max, spell min, spell max, attack period",
+    "entry_example": [
+      29,
+      39,
+      35,
+      53,
+      1
+    ],
+    "old_sc748_both_halves": [
+      29,
+      39,
+      35,
+      53,
+      1
+    ],
+    "correct_snapshot_when_slot_zero_empty": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "limits": "Illustrative values from a matched starter weapon. The six actual profiles are already level 50 and are only gear-input controls; they cannot serve as actual live level-up cases.",
+    "item_source": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\mage-level5-character-info.json"
+  },
+  "implementation_notes": [
+    "Generate the equipment-owned scalar snapshot from the current committed equipment each time. Explicitly set the missing keys to zero and do not inherit a removed value from entry.",
+    "Use the existing typed scalar mechanism for 19, 20, 24, 25 when data changes so it is independent of visual reloading. Send after successful equipment commit or restore current values on session initialization. Type 21 is the separately declared float period and must be reconciled when exposed.",
+    "Preserve current main-hand policy for this publication fix. The independently proposed half off-hand formula is a different behavior change.",
+    "Compare field values at entry, after equip, after unequip and after SC748 in both old/new halves. Require no duplicate send when values do not change, no writes on failed equip and no stale values on an empty main hand."
+  ],
+  "verification": "Static read of Steam and installed artifacts only. No current player inventories, gameplay, VM, server, or tests were used."
+}

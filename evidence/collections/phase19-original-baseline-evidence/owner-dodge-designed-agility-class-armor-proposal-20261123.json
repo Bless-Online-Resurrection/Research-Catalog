@@ -1,0 +1,2351 @@
+{
+  "status": "owner_approved_design_partly_superseded_by_class_correction_20261124_not_implemented",
+  "owner_instruction": "Unknown original rules may be invented; propose understandable Agility contribution and recalculate six classes in appropriate armor, with and without food.",
+  "agility_formula": "floor(effective_agility * class_coefficient)",
+  "coefficients_per100_agility": {
+    "assassin": 50,
+    "ranger": 35,
+    "berserker": 10,
+    "guardian": 0,
+    "mage": 0,
+    "paladin": 0
+  },
+  "rating_formula": "floor(AGI*k_class)+direct_dodge_from_nodes_runes_items_sets",
+  "M": 1504,
+  "M_basis": "Highest modelled class-appropriate build under this proposed Agility conversion, not an exact proven original global maximum.",
+  "rating_to_chance_percent": "1175*R/(14*R+11*M)",
+  "final_percent": "Class permission first. Eligible classes: min(class_cap,rating_chance+armor_pp+one_food_pp). Ranger/Assassin cap50. Berserker cap10 proposed. Guardian/Mage/Paladin0 even with food.",
+  "calibration_scope": "Permanent build, no temporary skill effects. One-third of shared reference raw rating before direct percentages gives25, full reference47; Assassin full medium armor+3 reaches50 without food. Investment refers to reference rating, not gold or individual-class budget.",
+  "item_scope": "Class-appropriate armor/recommendation; one compatible Wind40 per7 armor parts; no cross-class armor, duplicate Wind, legacy shield rune or legacy+200 stats. Distinct dual-dagger CIDs. Existing static PC50/SP20 item/base/tree inputs retained; no game or acquisition tests.",
+  "source_inputs": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\owner-dodge-class-armor-source-only-20261123.json",
+  "rows": [
+    {
+      "class": "guardian",
+      "factor": 0,
+      "armor_type": "AR_Heavy_",
+      "armor_bonus_pp": 0,
+      "passive_allowed": false,
+      "chosen": {
+        "total_agility": 346,
+        "agi_dodge_rating": 34,
+        "other_dodge_rating": 680,
+        "total_dodge_rating": 714,
+        "armor": [
+          {
+            "cid": 21630011,
+            "name": "Sturdy Headband of the Avenger",
+            "slot": "head",
+            "category": "AR_Heavy_helmet",
+            "recommended": "guardian",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630012,
+            "name": "Sturdy Spaulders of the Avenger",
+            "slot": "shoulder",
+            "category": "AR_Heavy_shoulder",
+            "recommended": "guardian",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630013,
+            "name": "Sturdy Breastplate of the Avenger",
+            "slot": "chest",
+            "category": "AR_Heavy_upper",
+            "recommended": "guardian",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630014,
+            "name": "Sturdy Bottoms of the Avenger",
+            "slot": "legging",
+            "category": "AR_Heavy_lower",
+            "recommended": "guardian",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630015,
+            "name": "Sturdy Sash of the Avenger",
+            "slot": "belt",
+            "category": "AR_Heavy_belt",
+            "recommended": "guardian",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630016,
+            "name": "Sturdy Gauntlets of the Avenger",
+            "slot": "glove",
+            "category": "AR_Heavy_glove",
+            "recommended": "guardian",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630017,
+            "name": "Sturdy Shoes of the Avenger",
+            "slot": "boots",
+            "category": "AR_Heavy_boots",
+            "recommended": "guardian",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          }
+        ],
+        "sets": []
+      },
+      "alternatives": [
+        {
+          "total_agility": 346,
+          "agi_dodge_rating": 34,
+          "other_dodge_rating": 680,
+          "total_dodge_rating": 714,
+          "armor": [
+            {
+              "cid": 21630011,
+              "name": "Sturdy Headband of the Avenger",
+              "slot": "head",
+              "category": "AR_Heavy_helmet",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630012,
+              "name": "Sturdy Spaulders of the Avenger",
+              "slot": "shoulder",
+              "category": "AR_Heavy_shoulder",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630013,
+              "name": "Sturdy Breastplate of the Avenger",
+              "slot": "chest",
+              "category": "AR_Heavy_upper",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630014,
+              "name": "Sturdy Bottoms of the Avenger",
+              "slot": "legging",
+              "category": "AR_Heavy_lower",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630015,
+              "name": "Sturdy Sash of the Avenger",
+              "slot": "belt",
+              "category": "AR_Heavy_belt",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630016,
+              "name": "Sturdy Gauntlets of the Avenger",
+              "slot": "glove",
+              "category": "AR_Heavy_glove",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630017,
+              "name": "Sturdy Shoes of the Avenger",
+              "slot": "boots",
+              "category": "AR_Heavy_boots",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": []
+        }
+      ],
+      "weapons": [
+        {
+          "cid": 11101001,
+          "name": "Blunt Sword",
+          "agility": 0
+        }
+      ],
+      "source_direct_node_dodge": 400,
+      "bracelet_agility": 300,
+      "base_agility": 46,
+      "node_agility": 0,
+      "weapon_agility": 0,
+      "rating_chance_percent": 0,
+      "no_food_chance_percent": 0,
+      "food_scenarios": [
+        {
+          "food_pp": 0,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 3.6,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 5,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 7,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 9.5,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 15.9,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 19.8,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 24.1,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 28.8,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 45,
+          "final_chance_percent": 0
+        }
+      ],
+      "approval_status": "approved2026-11-24",
+      "effective_dodge_rating_for_chance": 0,
+      "raw_source_rating_not_class_permission": true
+    },
+    {
+      "class": "berserker",
+      "factor": 0.1,
+      "armor_type": "AR_Heavy_",
+      "armor_bonus_pp": 0,
+      "passive_allowed": true,
+      "chosen": {
+        "total_agility": 346,
+        "agi_dodge_rating": 34,
+        "other_dodge_rating": 560,
+        "total_dodge_rating": 594,
+        "armor": [
+          {
+            "cid": 21630021,
+            "name": "Valiant Headband of the Avenger",
+            "slot": "head",
+            "category": "AR_Heavy_helmet",
+            "recommended": "berserker",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630022,
+            "name": "Valiant Spaulders of the Avenger",
+            "slot": "shoulder",
+            "category": "AR_Heavy_shoulder",
+            "recommended": "berserker",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630023,
+            "name": "Valiant Chestpiece of the Avenger",
+            "slot": "chest",
+            "category": "AR_Heavy_upper",
+            "recommended": "berserker",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630024,
+            "name": "Valiant Legplates of the Avenger",
+            "slot": "legging",
+            "category": "AR_Heavy_lower",
+            "recommended": "berserker",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630025,
+            "name": "Valiant Belt of the Avenger",
+            "slot": "belt",
+            "category": "AR_Heavy_belt",
+            "recommended": "berserker",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630026,
+            "name": "Valiant Gauntlets of the Avenger",
+            "slot": "glove",
+            "category": "AR_Heavy_glove",
+            "recommended": "berserker",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630027,
+            "name": "Valiant Sabatons of the Avenger",
+            "slot": "boots",
+            "category": "AR_Heavy_boots",
+            "recommended": "berserker",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          }
+        ],
+        "sets": []
+      },
+      "alternatives": [
+        {
+          "total_agility": 346,
+          "agi_dodge_rating": 34,
+          "other_dodge_rating": 560,
+          "total_dodge_rating": 594,
+          "armor": [
+            {
+              "cid": 21630021,
+              "name": "Valiant Headband of the Avenger",
+              "slot": "head",
+              "category": "AR_Heavy_helmet",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630022,
+              "name": "Valiant Spaulders of the Avenger",
+              "slot": "shoulder",
+              "category": "AR_Heavy_shoulder",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630023,
+              "name": "Valiant Chestpiece of the Avenger",
+              "slot": "chest",
+              "category": "AR_Heavy_upper",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630024,
+              "name": "Valiant Legplates of the Avenger",
+              "slot": "legging",
+              "category": "AR_Heavy_lower",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630025,
+              "name": "Valiant Belt of the Avenger",
+              "slot": "belt",
+              "category": "AR_Heavy_belt",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630026,
+              "name": "Valiant Gauntlets of the Avenger",
+              "slot": "glove",
+              "category": "AR_Heavy_glove",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630027,
+              "name": "Valiant Sabatons of the Avenger",
+              "slot": "boots",
+              "category": "AR_Heavy_boots",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": []
+        }
+      ],
+      "weapons": [
+        {
+          "cid": 11141001,
+          "name": "Chipped Axe",
+          "agility": 0
+        }
+      ],
+      "source_direct_node_dodge": 280,
+      "bracelet_agility": 300,
+      "base_agility": 46,
+      "node_agility": 0,
+      "weapon_agility": 0,
+      "rating_chance_percent": 28.075221238938052,
+      "no_food_chance_percent": 10,
+      "food_scenarios": [
+        {
+          "food_pp": 0,
+          "final_chance_percent": 10
+        },
+        {
+          "food_pp": 3.6,
+          "final_chance_percent": 10
+        },
+        {
+          "food_pp": 5,
+          "final_chance_percent": 10
+        },
+        {
+          "food_pp": 7,
+          "final_chance_percent": 10
+        },
+        {
+          "food_pp": 9.5,
+          "final_chance_percent": 10
+        },
+        {
+          "food_pp": 15.9,
+          "final_chance_percent": 10
+        },
+        {
+          "food_pp": 19.8,
+          "final_chance_percent": 10
+        },
+        {
+          "food_pp": 24.1,
+          "final_chance_percent": 10
+        },
+        {
+          "food_pp": 28.8,
+          "final_chance_percent": 10
+        },
+        {
+          "food_pp": 45,
+          "final_chance_percent": 10
+        }
+      ],
+      "approval_status": "approved2026-11-24",
+      "effective_dodge_rating_for_chance": 594,
+      "raw_source_rating_not_class_permission": true
+    },
+    {
+      "class": "ranger",
+      "factor": 0.35,
+      "armor_type": "AR_Medium_",
+      "armor_bonus_pp": 3,
+      "passive_allowed": true,
+      "chosen": {
+        "total_agility": 1915.0,
+        "agi_dodge_rating": 670,
+        "other_dodge_rating": 560,
+        "total_dodge_rating": 1230,
+        "armor": [
+          {
+            "cid": 21550111,
+            "name": "Gran Batar's Helmet",
+            "slot": "head",
+            "category": "AR_Medium_helmet",
+            "recommended": "ranger",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 84,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550132,
+            "name": "Kurst Warrior's Shoulder Pads",
+            "slot": "shoulder",
+            "category": "AR_Medium_shoulder",
+            "recommended": "ranger",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 88,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550133,
+            "name": "Kurst Warrior's Chestpiece",
+            "slot": "chest",
+            "category": "AR_Medium_upper",
+            "recommended": "ranger",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 131,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550134,
+            "name": "Kurst Warrior's Trousers",
+            "slot": "legging",
+            "category": "AR_Medium_lower",
+            "recommended": "ranger",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 103,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550115,
+            "name": "Gran Batar's Belt",
+            "slot": "belt",
+            "category": "AR_Medium_belt",
+            "recommended": "ranger",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 61,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550136,
+            "name": "Kurst Warrior's Handguards",
+            "slot": "glove",
+            "category": "AR_Medium_glove",
+            "recommended": "ranger",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 104,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550117,
+            "name": "Gran Batar's Boots",
+            "slot": "boots",
+            "category": "AR_Medium_boots",
+            "recommended": "ranger",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 39,
+            "wind_slots_current_evo_model": 1
+          }
+        ],
+        "sets": [
+          {
+            "set": 400106,
+            "status": 7410590,
+            "stats": {
+              "agility": 35.0
+            }
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "total_agility": 1580,
+          "agi_dodge_rating": 553,
+          "other_dodge_rating": 634.0,
+          "total_dodge_rating": 1187.0,
+          "armor": [
+            {
+              "cid": 21550071,
+              "name": "Precise Helmet of the Abyss",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 45,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550072,
+              "name": "Precise Shoulder Pads of the Abyss",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 44,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550073,
+              "name": "Precise Armor of the Abyss",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 65,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550074,
+              "name": "Precise Legplates of the Abyss",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 51,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550075,
+              "name": "Precise Belt of the Abyss",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 33,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550076,
+              "name": "Precise Gauntlets of the Abyss",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 51,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550077,
+              "name": "Precise Boots of the Abyss",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 21,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100146,
+              "status": 7410470,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            },
+            {
+              "set": 100146,
+              "status": 7410480,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            }
+          ]
+        },
+        {
+          "total_agility": 1758.0,
+          "agi_dodge_rating": 615,
+          "other_dodge_rating": 597.0,
+          "total_dodge_rating": 1212.0,
+          "armor": [
+            {
+              "cid": 21550071,
+              "name": "Precise Helmet of the Abyss",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 45,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550072,
+              "name": "Precise Shoulder Pads of the Abyss",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 44,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550113,
+              "name": "Gran Batar's Armor",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 120,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550114,
+              "name": "Gran Batar's Legplates",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 95,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550075,
+              "name": "Precise Belt of the Abyss",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 33,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550116,
+              "name": "Gran Batar's Handguards",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 95,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550077,
+              "name": "Precise Boots of the Abyss",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 21,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100146,
+              "status": 7410470,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            },
+            {
+              "set": 400106,
+              "status": 7410590,
+              "stats": {
+                "agility": 35.0
+              }
+            }
+          ]
+        },
+        {
+          "total_agility": 1915.0,
+          "agi_dodge_rating": 670,
+          "other_dodge_rating": 560,
+          "total_dodge_rating": 1230,
+          "armor": [
+            {
+              "cid": 21550111,
+              "name": "Gran Batar's Helmet",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 84,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550132,
+              "name": "Kurst Warrior's Shoulder Pads",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 88,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550133,
+              "name": "Kurst Warrior's Chestpiece",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 131,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550134,
+              "name": "Kurst Warrior's Trousers",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 103,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550115,
+              "name": "Gran Batar's Belt",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 61,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550136,
+              "name": "Kurst Warrior's Handguards",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 104,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550117,
+              "name": "Gran Batar's Boots",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 39,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 400106,
+              "status": 7410590,
+              "stats": {
+                "agility": 35.0
+              }
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "cid": 11215008,
+          "name": "Loyal Predator's Spine",
+          "agility": 618
+        }
+      ],
+      "source_direct_node_dodge": 280,
+      "bracelet_agility": 300,
+      "base_agility": 112,
+      "node_agility": 240,
+      "weapon_agility": 618,
+      "rating_chance_percent": 42.804466295462625,
+      "no_food_chance_percent": 45.804466295462625,
+      "food_scenarios": [
+        {
+          "food_pp": 0,
+          "final_chance_percent": 45.804466295462625
+        },
+        {
+          "food_pp": 3.6,
+          "final_chance_percent": 49.404466295462626
+        },
+        {
+          "food_pp": 5,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 7,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 9.5,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 15.9,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 19.8,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 24.1,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 28.8,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 45,
+          "final_chance_percent": 50
+        }
+      ],
+      "approval_status": "approved2026-11-24",
+      "effective_dodge_rating_for_chance": 1230,
+      "raw_source_rating_not_class_permission": true
+    },
+    {
+      "class": "mage",
+      "factor": 0,
+      "armor_type": "AR_Robe_",
+      "armor_bonus_pp": 0,
+      "passive_allowed": false,
+      "chosen": {
+        "total_agility": 339,
+        "agi_dodge_rating": 84,
+        "other_dodge_rating": 634.0,
+        "total_dodge_rating": 718.0,
+        "armor": [
+          {
+            "cid": 21340031,
+            "name": "Sagacious Crown of Dimensions",
+            "slot": "head",
+            "category": "AR_Robe_helmet",
+            "recommended": "mage",
+            "evolution": 0,
+            "upgrade": 15,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21340032,
+            "name": "Sagacious Mantle of Dimensions",
+            "slot": "shoulder",
+            "category": "AR_Robe_shoulder",
+            "recommended": "mage",
+            "evolution": 0,
+            "upgrade": 15,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21340033,
+            "name": "Sagacious Jacket of Dimensions",
+            "slot": "chest",
+            "category": "AR_Robe_upper",
+            "recommended": "mage",
+            "evolution": 0,
+            "upgrade": 15,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21340034,
+            "name": "Sagacious Bottoms of Dimensions",
+            "slot": "legging",
+            "category": "AR_Robe_lower",
+            "recommended": "mage",
+            "evolution": 0,
+            "upgrade": 15,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21340035,
+            "name": "Sagacious Sash of Dimensions",
+            "slot": "belt",
+            "category": "AR_Robe_belt",
+            "recommended": "mage",
+            "evolution": 0,
+            "upgrade": 15,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21340036,
+            "name": "Sagacious Gloves of Dimensions",
+            "slot": "glove",
+            "category": "AR_Robe_glove",
+            "recommended": "mage",
+            "evolution": 0,
+            "upgrade": 15,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21340037,
+            "name": "Sagacious Footwraps of Dimensions",
+            "slot": "boots",
+            "category": "AR_Robe_boots",
+            "recommended": "mage",
+            "evolution": 0,
+            "upgrade": 15,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          }
+        ],
+        "sets": [
+          {
+            "set": 100071,
+            "status": 7410430,
+            "stats": {
+              "dodge_rating": 37.0
+            }
+          },
+          {
+            "set": 100071,
+            "status": 7410440,
+            "stats": {
+              "dodge_rating": 37.0
+            }
+          }
+        ]
+      },
+      "alternatives": [
+        {
+          "total_agility": 339,
+          "agi_dodge_rating": 84,
+          "other_dodge_rating": 634.0,
+          "total_dodge_rating": 718.0,
+          "armor": [
+            {
+              "cid": 21340031,
+              "name": "Sagacious Crown of Dimensions",
+              "slot": "head",
+              "category": "AR_Robe_helmet",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340032,
+              "name": "Sagacious Mantle of Dimensions",
+              "slot": "shoulder",
+              "category": "AR_Robe_shoulder",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340033,
+              "name": "Sagacious Jacket of Dimensions",
+              "slot": "chest",
+              "category": "AR_Robe_upper",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340034,
+              "name": "Sagacious Bottoms of Dimensions",
+              "slot": "legging",
+              "category": "AR_Robe_lower",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340035,
+              "name": "Sagacious Sash of Dimensions",
+              "slot": "belt",
+              "category": "AR_Robe_belt",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340036,
+              "name": "Sagacious Gloves of Dimensions",
+              "slot": "glove",
+              "category": "AR_Robe_glove",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340037,
+              "name": "Sagacious Footwraps of Dimensions",
+              "slot": "boots",
+              "category": "AR_Robe_boots",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100071,
+              "status": 7410430,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            },
+            {
+              "set": 100071,
+              "status": 7410440,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "cid": 11171001,
+          "name": "Disheveled Staff",
+          "agility": 0
+        }
+      ],
+      "source_direct_node_dodge": 280,
+      "bracelet_agility": 300,
+      "base_agility": 39,
+      "node_agility": 0,
+      "weapon_agility": 0,
+      "rating_chance_percent": 0,
+      "no_food_chance_percent": 0,
+      "food_scenarios": [
+        {
+          "food_pp": 0,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 3.6,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 5,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 7,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 9.5,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 15.9,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 19.8,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 24.1,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 28.8,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 45,
+          "final_chance_percent": 0
+        }
+      ],
+      "approval_status": "approved2026-11-24",
+      "effective_dodge_rating_for_chance": 0,
+      "raw_source_rating_not_class_permission": true
+    },
+    {
+      "class": "paladin",
+      "factor": 0,
+      "armor_type": "AR_Heavy_",
+      "armor_bonus_pp": 0,
+      "passive_allowed": false,
+      "chosen": {
+        "total_agility": 331,
+        "agi_dodge_rating": 0,
+        "other_dodge_rating": 280,
+        "total_dodge_rating": 280,
+        "armor": [
+          {
+            "cid": 21630031,
+            "name": "Sacrificial Headband of the Avenger",
+            "slot": "head",
+            "category": "AR_Heavy_helmet",
+            "recommended": "paladin",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630032,
+            "name": "Sacrificial Spaulders of the Avenger",
+            "slot": "shoulder",
+            "category": "AR_Heavy_shoulder",
+            "recommended": "paladin",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630033,
+            "name": "Sacrificial Breastplate of the Avenger",
+            "slot": "chest",
+            "category": "AR_Heavy_upper",
+            "recommended": "paladin",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630034,
+            "name": "Sacrificial Trousers of the Avenger",
+            "slot": "legging",
+            "category": "AR_Heavy_lower",
+            "recommended": "paladin",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630035,
+            "name": "Sacrificial Girdle of the Avenger",
+            "slot": "belt",
+            "category": "AR_Heavy_belt",
+            "recommended": "paladin",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630036,
+            "name": "Sacrificial Gloves of the Avenger",
+            "slot": "glove",
+            "category": "AR_Heavy_glove",
+            "recommended": "paladin",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21630037,
+            "name": "Sacrificial Sabatons of the Avenger",
+            "slot": "boots",
+            "category": "AR_Heavy_boots",
+            "recommended": "paladin",
+            "evolution": 0,
+            "upgrade": 10,
+            "agility": 0,
+            "wind_slots_current_evo_model": 1
+          }
+        ],
+        "sets": []
+      },
+      "alternatives": [
+        {
+          "total_agility": 331,
+          "agi_dodge_rating": 0,
+          "other_dodge_rating": 280,
+          "total_dodge_rating": 280,
+          "armor": [
+            {
+              "cid": 21630031,
+              "name": "Sacrificial Headband of the Avenger",
+              "slot": "head",
+              "category": "AR_Heavy_helmet",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630032,
+              "name": "Sacrificial Spaulders of the Avenger",
+              "slot": "shoulder",
+              "category": "AR_Heavy_shoulder",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630033,
+              "name": "Sacrificial Breastplate of the Avenger",
+              "slot": "chest",
+              "category": "AR_Heavy_upper",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630034,
+              "name": "Sacrificial Trousers of the Avenger",
+              "slot": "legging",
+              "category": "AR_Heavy_lower",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630035,
+              "name": "Sacrificial Girdle of the Avenger",
+              "slot": "belt",
+              "category": "AR_Heavy_belt",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630036,
+              "name": "Sacrificial Gloves of the Avenger",
+              "slot": "glove",
+              "category": "AR_Heavy_glove",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630037,
+              "name": "Sacrificial Sabatons of the Avenger",
+              "slot": "boots",
+              "category": "AR_Heavy_boots",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": []
+        }
+      ],
+      "weapons": [
+        {
+          "cid": 11111001,
+          "name": "Curved Mace",
+          "agility": 0
+        }
+      ],
+      "source_direct_node_dodge": 0,
+      "bracelet_agility": 300,
+      "base_agility": 31,
+      "node_agility": 0,
+      "weapon_agility": 0,
+      "rating_chance_percent": 0,
+      "no_food_chance_percent": 0,
+      "food_scenarios": [
+        {
+          "food_pp": 0,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 3.6,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 5,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 7,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 9.5,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 15.9,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 19.8,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 24.1,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 28.8,
+          "final_chance_percent": 0
+        },
+        {
+          "food_pp": 45,
+          "final_chance_percent": 0
+        }
+      ],
+      "approval_status": "approved2026-11-24",
+      "effective_dodge_rating_for_chance": 0,
+      "raw_source_rating_not_class_permission": true
+    },
+    {
+      "class": "assassin",
+      "factor": 0.5,
+      "armor_type": "AR_Medium_",
+      "armor_bonus_pp": 3,
+      "passive_allowed": true,
+      "chosen": {
+        "total_agility": 1889,
+        "agi_dodge_rating": 944,
+        "other_dodge_rating": 560,
+        "total_dodge_rating": 1504,
+        "armor": [
+          {
+            "cid": 21550141,
+            "name": "Liberator of Hell's Helmet",
+            "slot": "head",
+            "category": "AR_Medium_helmet",
+            "recommended": "assassin",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 91,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550142,
+            "name": "Liberator of Hell's Shoulder Pads",
+            "slot": "shoulder",
+            "category": "AR_Medium_shoulder",
+            "recommended": "assassin",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 88,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550143,
+            "name": "Liberator of Hell's Chestpiece",
+            "slot": "chest",
+            "category": "AR_Medium_upper",
+            "recommended": "assassin",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 131,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550144,
+            "name": "Liberator of Hell's Trousers",
+            "slot": "legging",
+            "category": "AR_Medium_lower",
+            "recommended": "assassin",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 103,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550145,
+            "name": "Liberator of Hell's Waistband",
+            "slot": "belt",
+            "category": "AR_Medium_belt",
+            "recommended": "assassin",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 67,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550146,
+            "name": "Liberator of Hell's Handguards",
+            "slot": "glove",
+            "category": "AR_Medium_glove",
+            "recommended": "assassin",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 104,
+            "wind_slots_current_evo_model": 1
+          },
+          {
+            "cid": 21550147,
+            "name": "Liberator of Hell's Boots",
+            "slot": "boots",
+            "category": "AR_Medium_boots",
+            "recommended": "assassin",
+            "evolution": 1,
+            "upgrade": 15,
+            "agility": 42,
+            "wind_slots_current_evo_model": 1
+          }
+        ],
+        "sets": []
+      },
+      "alternatives": [
+        {
+          "total_agility": 1573,
+          "agi_dodge_rating": 786,
+          "other_dodge_rating": 634.0,
+          "total_dodge_rating": 1420.0,
+          "armor": [
+            {
+              "cid": 21550081,
+              "name": "Subtle Helm of the Abyss",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 45,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550082,
+              "name": "Subtle Shoulder Pads of the Abyss",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 44,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550083,
+              "name": "Subtle Cuirass of the Abyss",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 65,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550084,
+              "name": "Subtle Trousers of the Abyss",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 51,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550085,
+              "name": "Subtle Waistband of the Abyss",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 33,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550086,
+              "name": "Subtle Gauntlets of the Abyss",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 51,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550087,
+              "name": "Subtle Boots of the Abyss",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 21,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100145,
+              "status": 7410410,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            },
+            {
+              "set": 100145,
+              "status": 7410420,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            }
+          ]
+        },
+        {
+          "total_agility": 1744,
+          "agi_dodge_rating": 872,
+          "other_dodge_rating": 597.0,
+          "total_dodge_rating": 1469.0,
+          "armor": [
+            {
+              "cid": 21550081,
+              "name": "Subtle Helm of the Abyss",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 45,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550082,
+              "name": "Subtle Shoulder Pads of the Abyss",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 44,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550143,
+              "name": "Liberator of Hell's Chestpiece",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 131,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550144,
+              "name": "Liberator of Hell's Trousers",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 103,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550085,
+              "name": "Subtle Waistband of the Abyss",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 33,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550146,
+              "name": "Liberator of Hell's Handguards",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 104,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550087,
+              "name": "Subtle Boots of the Abyss",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 21,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100145,
+              "status": 7410410,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            }
+          ]
+        },
+        {
+          "total_agility": 1889,
+          "agi_dodge_rating": 944,
+          "other_dodge_rating": 560,
+          "total_dodge_rating": 1504,
+          "armor": [
+            {
+              "cid": 21550141,
+              "name": "Liberator of Hell's Helmet",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 91,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550142,
+              "name": "Liberator of Hell's Shoulder Pads",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 88,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550143,
+              "name": "Liberator of Hell's Chestpiece",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 131,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550144,
+              "name": "Liberator of Hell's Trousers",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 103,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550145,
+              "name": "Liberator of Hell's Waistband",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 67,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550146,
+              "name": "Liberator of Hell's Handguards",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 104,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550147,
+              "name": "Liberator of Hell's Boots",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 42,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": []
+        }
+      ],
+      "weapons": [
+        {
+          "cid": 11135008,
+          "name": "Mamutoo's Second Blade",
+          "agility": 309
+        },
+        {
+          "cid": 11135005,
+          "name": "Shadow Hustle",
+          "agility": 302
+        }
+      ],
+      "source_direct_node_dodge": 280,
+      "bracelet_agility": 300,
+      "base_agility": 112,
+      "node_agility": 240,
+      "weapon_agility": 611,
+      "rating_chance_percent": 47.0,
+      "no_food_chance_percent": 50,
+      "food_scenarios": [
+        {
+          "food_pp": 0,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 3.6,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 5,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 7,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 9.5,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 15.9,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 19.8,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 24.1,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 28.8,
+          "final_chance_percent": 50
+        },
+        {
+          "food_pp": 45,
+          "final_chance_percent": 50
+        }
+      ],
+      "approval_status": "approved2026-11-24",
+      "effective_dodge_rating_for_chance": 1504,
+      "raw_source_rating_not_class_permission": true
+    }
+  ],
+  "shape_anchors": [
+    {
+      "reference_fraction": 0,
+      "rating": 0,
+      "rating_chance_percent": 0.0
+    },
+    {
+      "reference_fraction": 0.16666666666666666,
+      "rating": 250.66666666666666,
+      "rating_chance_percent": 14.6875
+    },
+    {
+      "reference_fraction": 0.3333333333333333,
+      "rating": 501.3333333333333,
+      "rating_chance_percent": 25.0
+    },
+    {
+      "reference_fraction": 0.5,
+      "rating": 752.0,
+      "rating_chance_percent": 32.638888888888886
+    },
+    {
+      "reference_fraction": 0.6666666666666666,
+      "rating": 1002.6666666666666,
+      "rating_chance_percent": 38.52459016393443
+    },
+    {
+      "reference_fraction": 1,
+      "rating": 1504,
+      "rating_chance_percent": 47.0
+    }
+  ],
+  "food_cost_and_scope": "Food keeps original direct pp; one dish at a time, no food-stacking rule selected. No new prices, drops or acquisition changes.",
+  "changes_to_runtime": false,
+  "previous_proposal_superseded_by_class_restriction": {
+    "coefficients_per100_agility": {
+      "guardian": 10.0,
+      "berserker": 10.0,
+      "ranger": 35.0,
+      "mage": 25.0,
+      "assassin": 50.0,
+      "paladin": 0
+    },
+    "reason": "New direct owner instruction excludes Guardian/Mage/Paladin passive Dodge; Berserker only tentative."
+  },
+  "human_class_policy": {
+    "source": "Direct liardy message in research chat, 2026-11-23",
+    "quote": "Уклонение может быть только у лучника, ассасина и может не много берсерка. Но не у мага, стража и паладина!",
+    "enabled": [
+      "ranger",
+      "assassin",
+      "berserker"
+    ],
+    "excluded": [
+      "guardian",
+      "mage",
+      "paladin"
+    ],
+    "tentative": [],
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\owner-dodge-class-policy-human-20261123.json",
+    "latest_approval_receipt": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\owner-dodge-approval-human-20261124.json"
+  },
+  "class_caps_percent_proposal": {
+    "assassin": 50,
+    "ranger": 50,
+    "berserker": 10,
+    "guardian": 0,
+    "mage": 0,
+    "paladin": 0
+  },
+  "berserker_policy": "Approved2026-11-24: passive Dodge enabled, total maximum10% including food. Active evasive movement/immunity remains separate.",
+  "runtime_changed": false,
+  "all_food_forecasts": [
+    {
+      "item_cid": 9910206,
+      "name": "Saffron Pancake",
+      "bonus_pp": 5.0,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9910221,
+      "name": "Saffron Chocolate Cake",
+      "bonus_pp": 7.0,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9910233,
+      "name": "Saffron Pudding",
+      "bonus_pp": 9.5,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9910242,
+      "name": "Fluffy Saffron Pancake",
+      "bonus_pp": 15.9,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9910257,
+      "name": "Sweet Saffron Chocolate Cake",
+      "bonus_pp": 19.8,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9910269,
+      "name": "Sweet Saffron Pudding",
+      "bonus_pp": 24.1,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9910278,
+      "name": "Fluffy Special Saffron Pancake",
+      "bonus_pp": 19.8,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9910293,
+      "name": "Sweet Special Saffron Chocolate Cake",
+      "bonus_pp": 24.1,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9910305,
+      "name": "Sweet Special Saffron Pudding",
+      "bonus_pp": 28.8,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9911061,
+      "name": "Tasty Light Mushroom Pie",
+      "bonus_pp": 3.6,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 49.404466295462626,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9911062,
+      "name": "Tasty Light Monster Leg",
+      "bonus_pp": 15.9,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9911063,
+      "name": "Tasty Light Meat Pie",
+      "bonus_pp": 3.6,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 49.404466295462626,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9911085,
+      "name": "Great Light Mushroom Pie",
+      "bonus_pp": 7.0,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9911086,
+      "name": "Excellent Light Monster Leg",
+      "bonus_pp": 24.1,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9911087,
+      "name": "Excellent Light Meat Pie",
+      "bonus_pp": 5.0,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9911109,
+      "name": "Succulent Light Mushroom Pie",
+      "bonus_pp": 15.9,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9911110,
+      "name": "Succulent Light Monster Leg",
+      "bonus_pp": 45.0,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 9911111,
+      "name": "Succulent Light Meat Pie",
+      "bonus_pp": 9.5,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 50,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    },
+    {
+      "item_cid": 50000039,
+      "name": "Tasty Light Meat Pie",
+      "bonus_pp": 3.6,
+      "duration_seconds": 1800,
+      "class_dodge_percent": {
+        "guardian": 0,
+        "berserker": 10,
+        "ranger": 49.404466295462626,
+        "mage": 0,
+        "paladin": 0,
+        "assassin": 50
+      }
+    }
+  ],
+  "owner_review_status": "Accepted by liardy2026-11-24; includes Berserker10% maximum with food. See exact human receipt.",
+  "owner_approval_receipt": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\owner-dodge-approval-human-20261124.json",
+  "owner_approval_quote": "Хорошо, фиксируем этот вариант. Берсерку оставляем максимум 10% с учётом еды. Переходим к следующему пункту — что ещё осталось согласовать?",
+  "class_caps_percent": {
+    "assassin": 50,
+    "ranger": 50,
+    "berserker": 10,
+    "guardian": 0,
+    "mage": 0,
+    "paladin": 0
+  },
+  "historical_key_note": "class_caps_percent_proposal retained for old links; these values are now owner-approved.",
+  "remaining_author_decision_queue": [
+    {
+      "id": "parry",
+      "topic_ru": "Парирование",
+      "choices": [
+        "Классовый допуск и вклад характеристик в рейтинг",
+        "Рейтинг→шанс и предел",
+        "Сколько урона снимается: плоско или доля; сочетание с бронёй"
+      ],
+      "status": "proposal_prepared_for_owner_review_not_approved",
+      "proposal_reference": "J:/Relocated/Artifacts/Bless-Parry-Design-20261124/PARRY-SOURCE-AND-PROPOSAL.json"
+    },
+    {
+      "id": "block",
+      "topic_ru": "Блок и поглощение щитом",
+      "choices": [
+        "Шанс блока и вклад Силы/щита",
+        "Перевод Shield Absorption в реально снятый урон",
+        "Сочетание блока с критом и магическим каналом"
+      ]
+    },
+    {
+      "id": "critical",
+      "topic_ru": "Крит и защита от крита",
+      "choices": [
+        "Базовый шанс и кривая критического рейтинга",
+        "Сила крита и её предел",
+        "Влияние Toughness/антикрита"
+      ]
+    },
+    {
+      "id": "resistance",
+      "topic_ru": "Сопротивление магии и контролю",
+      "choices": [
+        "Полное сопротивление магическому попаданию отдельно от SpellArmor",
+        "Сопротивление контролю и сокращение длительности"
+      ]
+    },
+    {
+      "id": "haste",
+      "topic_ru": "Ускорение",
+      "choices": [
+        "Рейтинг→процент",
+        "Влияние на подготовку, выпуск, заряды и перезарядку"
+      ]
+    },
+    {
+      "id": "resources_and_shields",
+      "topic_ru": "Мана, классовые ресурсы и защитные барьеры",
+      "choices": [
+        "Объём и восстановление ресурсов в бою/вне боя",
+        "Mana Shield: доля защиты и расход MP",
+        "Protective Shield: запас, расход и повторное наложение"
+      ]
+    },
+    {
+      "id": "periodic",
+      "topic_ru": "Периодический урон и лечение",
+      "choices": [
+        "Момент первого тика и повторное наложение",
+        "Крит/неуспешный исход каждого тика",
+        "Фиксация параметров при наложении или перерасчёт каждого тика"
+      ]
+    },
+    {
+      "id": "scales_and_resolution",
+      "topic_ru": "Общие шкалы и совместимость",
+      "choices": [
+        "Масштабирование рейтингов и защиты по уровням вне примераPC50",
+        "Порядок MISS/DODGE/RESIST/PARRY/BLOCK/CRIT и совместимые исходы",
+        "Совместимость еды и временных прибавок; два оружия и точный порядок округления там, где нет действующего решения"
+      ]
+    }
+  ],
+  "latest_class_correction": {
+    "receipt": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/owner-defense-class-correction-human-20261124.json",
+    "berserker_passive_dodge_percent": 0,
+    "mage": "Owner now allowed Mage Dodge; see latest_mage_dodge_decision_and_forecast. Old excluded rows are historical.",
+    "warning": "Earlier rows, coefficients, caps, forecasts and approval quote are historical where they grant Berserker Dodge; do not implement those values. Ranger/Assassin numbers unchanged."
+  },
+  "latest_mage_dodge_decision_and_forecast": {
+    "receipt": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/owner-mage-dodge-and-forecast-20261124.json",
+    "passive_dodge_allowed": true,
+    "coefficient_for_forecast": 0.25,
+    "coefficient_status": "owner_approved_project_design_20261124_not_original",
+    "no_food_percent": 31.720935479019403,
+    "cap_percent": 50
+  }
+}

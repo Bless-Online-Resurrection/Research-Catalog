@@ -1,0 +1,117 @@
+{
+  "archive": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\context\\steam-news-response.json",
+  "archive_sha256": "4f56a3fbfe5fd0896e6c67f87fd36fe54ccead6d1c20435d0c1c284213a6c45c",
+  "blood_frenzy": {
+    "pc50_hero": "Rrr",
+    "max_hp": 12674,
+    "skills": {
+      "210220": 649.94,
+      "210010": 284.2
+    },
+    "before_1_2_0_0_historical_damage_multiplier": "1 + 0.00025 * missing_hp",
+    "since_1_2_0_0_historical_damage_multiplier": "1 + 0.5 * missing_hp / max_hp",
+    "algebra_with_final_unrounded_cost": "1 + 20 * unrounded_cost/max_hp only if 2018 multiplier still applies",
+    "steam_3910747_unrounded_cost": "missing_hp/40",
+    "cost_rounding": null,
+    "lethal_guard": null,
+    "cost_phase": null,
+    "same_coefficient_in_final_proven": false,
+    "activation_direction_original_proven": false,
+    "june_source": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1530162478",
+    "july_source": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1532395699",
+    "base_damage_matrix": "installed-1c0961b6-top-gear-damage-matrix.json",
+    "base_damage_matrix_sha256": "5c1375faf0e404a09c95da24cf9b576cdba00c89d95883ccd7d898bb61687833",
+    "controls": [
+      {
+        "hp_before": 12674,
+        "missing": 0,
+        "cost_before_rounding": 0.0,
+        "june_candidate_damage_multiplier_from_hp_before_spend": 1.0,
+        "candidate_multiplier_if_same_law_reads_hp_after_exact_spend": 1.0,
+        "mean_raw_examples_before_spend": {
+          "210220": 649.94,
+          "210010": 284.2
+        },
+        "self_spend_could_exceed_remaining_hp": false
+      },
+      {
+        "hp_before": 9505,
+        "missing": 3169,
+        "cost_before_rounding": 79.225,
+        "june_candidate_damage_multiplier_from_hp_before_spend": 1.1250197254221241,
+        "candidate_multiplier_if_same_law_reads_hp_after_exact_spend": 1.1281452185576772,
+        "mean_raw_examples_before_spend": {
+          "210220": 731.1953203408553,
+          "210010": 319.73060596496765
+        },
+        "self_spend_could_exceed_remaining_hp": false
+      },
+      {
+        "hp_before": 6337,
+        "missing": 6337,
+        "cost_before_rounding": 158.425,
+        "june_candidate_damage_multiplier_from_hp_before_spend": 1.25,
+        "candidate_multiplier_if_same_law_reads_hp_after_exact_spend": 1.25625,
+        "mean_raw_examples_before_spend": {
+          "210220": 812.425,
+          "210010": 355.25
+        },
+        "self_spend_could_exceed_remaining_hp": false
+      },
+      {
+        "hp_before": 3169,
+        "missing": 9505,
+        "cost_before_rounding": 237.625,
+        "june_candidate_damage_multiplier_from_hp_before_spend": 1.3749802745778759,
+        "candidate_multiplier_if_same_law_reads_hp_after_exact_spend": 1.384354781442323,
+        "mean_raw_examples_before_spend": {
+          "210220": 893.6546796591447,
+          "210010": 390.76939403503235
+        },
+        "self_spend_could_exceed_remaining_hp": false
+      },
+      {
+        "hp_before": 159,
+        "missing": 12515,
+        "cost_before_rounding": 312.875,
+        "june_candidate_damage_multiplier_from_hp_before_spend": 1.4937273157645574,
+        "candidate_multiplier_if_same_law_reads_hp_after_exact_spend": null,
+        "mean_raw_examples_before_spend": {
+          "210220": 970.8331316080164,
+          "210010": 424.5173031402872
+        },
+        "self_spend_could_exceed_remaining_hp": true
+      },
+      {
+        "hp_before": 1,
+        "missing": 12673,
+        "cost_before_rounding": 316.825,
+        "june_candidate_damage_multiplier_from_hp_before_spend": 1.499960549155752,
+        "candidate_multiplier_if_same_law_reads_hp_after_exact_spend": null,
+        "mean_raw_examples_before_spend": {
+          "210220": 974.8843593182894,
+          "210010": 426.2887880700647
+        },
+        "self_spend_could_exceed_remaining_hp": true
+      }
+    ]
+  },
+  "dodge": {
+    "panel": "InFeRNo PC45 June 12 2018",
+    "photo_sha256": "fdd64414f7f70b3979bfae4410021e433ab153aa96b8de0f0d4011160e6e8114",
+    "photo_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1409972049",
+    "published_class_armor_start": "2018-06-21",
+    "class_armor_source": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1530162478",
+    "new_class_armor_direct_bonus_applies_to_this_frame": false,
+    "unknown_modifiers_remain": true,
+    "effective_k_if_no_other_modifiers": 3423.8192090395482,
+    "effective_k_if_display_rounds_to_nearest_centipercent": [
+      3420.41768579492,
+      3427.2271442035817
+    ],
+    "armor_model_predicted_percent": 5.968293441094187,
+    "needed_flat_addition_pp_for_armor_model": -0.6582934410941871,
+    "needed_relative_modifier_pct_for_armor_model": -11.02984375,
+    "counterfactual_1_3_relative_bracelet_only_percent": 5.890705626359963
+  }
+}

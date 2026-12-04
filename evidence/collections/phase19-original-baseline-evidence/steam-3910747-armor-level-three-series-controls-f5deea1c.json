@@ -1,0 +1,277 @@
+{
+  "steam_build": 3910747,
+  "installed_release": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "source_hashes": {
+    "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  },
+  "inputs": [
+    {
+      "cid": 31840019,
+      "min_pc": 45,
+      "stage": 0,
+      "ilvl": 60,
+      "item": "The Immortal Being's Verdict",
+      "gear_score": 461,
+      "stat": "armor",
+      "value": 315,
+      "slot": "EE_etc_ring",
+      "xml_line": 58959,
+      "curve_line": 91454
+    },
+    {
+      "cid": 31840020,
+      "min_pc": 45,
+      "stage": 0,
+      "ilvl": 60,
+      "item": "King's Ground",
+      "gear_score": 461,
+      "stat": "stamina",
+      "value": 145,
+      "slot": "EE_etc_ring",
+      "xml_line": 58965,
+      "curve_line": 91457
+    },
+    {
+      "cid": 31840000,
+      "min_pc": 1,
+      "stage": 12,
+      "ilvl": 67,
+      "item": "Tarasos Prairie Hawk Necklace",
+      "gear_score": 761,
+      "stat": "spell_armor",
+      "value": 487,
+      "slot": "EE_etc_necklace",
+      "xml_line": 58863,
+      "curve_line": 91424,
+      "upgrade_line": 75076
+    },
+    {
+      "cid": 31840001,
+      "min_pc": 1,
+      "stage": 11,
+      "ilvl": 62,
+      "item": "Tarasos Prairie Hawk Link",
+      "gear_score": 761,
+      "stat": "max_energy",
+      "value": 63,
+      "slot": "EE_etc_ring",
+      "xml_line": 58868,
+      "curve_line": 91427,
+      "upgrade_line": 75491
+    }
+  ],
+  "percent_status": {
+    "skill": 1320060,
+    "cid": 321156,
+    "values": {
+      "armor": -20,
+      "spell_armor": -20
+    },
+    "seconds": 6,
+    "xml_line": 43099
+  },
+  "archive": {
+    "name": "Shayan",
+    "faction": "Union",
+    "class": "Guardian",
+    "pc": 14,
+    "upload_date": "2018-07-12",
+    "build": "exact build unknown, 2018 Steam",
+    "sources": [
+      "https://www.youtube.com/watch?v=C7MYZyuifXo&t=691s",
+      "https://www.youtube.com/watch?v=C7MYZyuifXo&t=693s"
+    ],
+    "armor": [
+      720,
+      746
+    ],
+    "gear_score": [
+      1691,
+      1744
+    ],
+    "percent": null,
+    "paired_pvp_hp": null
+  },
+  "candidate": {
+    "hp_order": [
+      "baseline",
+      "flat",
+      "percent",
+      "both_percent_on_sum",
+      "both_flat_after_percent"
+    ],
+    "scenarios": [
+      {
+        "F": 487,
+        "A": 1400,
+        "X": 1000,
+        "m": 0.8,
+        "K": 3350,
+        "ratings": [
+          1400,
+          1887,
+          1120,
+          1509.6000000000001,
+          1607
+        ],
+        "raw": [
+          705.2631578947369,
+          639.6792056520909,
+          749.4407158836689,
+          689.3571487365215,
+          675.8119830542666
+        ],
+        "hp": [
+          705,
+          640,
+          749,
+          689,
+          676
+        ],
+        "estimate": {
+          "K": 3386.6431138954495,
+          "A": 1408.4338091814739
+        },
+        "interval": [
+          3302.1700173853305,
+          3473.847429233462
+        ]
+      },
+      {
+        "F": 487,
+        "A": 1400,
+        "X": 1000,
+        "m": 0.8,
+        "K": 3025,
+        "ratings": [
+          1400,
+          1887,
+          1120,
+          1509.6000000000001,
+          1607
+        ],
+        "raw": [
+          683.6158192090395,
+          615.8387622149837,
+          729.794933655006,
+          667.0930181272879,
+          653.0656303972366
+        ],
+        "hp": [
+          684,
+          616,
+          730,
+          667,
+          653
+        ],
+        "estimate": {
+          "K": 3021.676067687347,
+          "A": 1389.9709911361788
+        },
+        "interval": [
+          2946.669082125601,
+          3099.010971530288
+        ]
+      },
+      {
+        "F": 315,
+        "A": 1400,
+        "X": 1000,
+        "m": 0.8,
+        "K": 3350,
+        "ratings": [
+          1400,
+          1715,
+          1120,
+          1372,
+          1435
+        ],
+        "raw": [
+          705.2631578947369,
+          661.4017769002961,
+          749.4407158836689,
+          709.4451503600169,
+          700.1044932079415
+        ],
+        "hp": [
+          705,
+          661,
+          749,
+          709,
+          700
+        ],
+        "estimate": {
+          "K": 3342.2058198810532,
+          "A": 1389.953271028039
+        },
+        "interval": [
+          3235.5246831220834,
+          3453.9382252877863
+        ]
+      },
+      {
+        "F": 315,
+        "A": 1400,
+        "X": 1000,
+        "m": 0.8,
+        "K": 3025,
+        "ratings": [
+          1400,
+          1715,
+          1120,
+          1372,
+          1435
+        ],
+        "raw": [
+          683.6158192090395,
+          638.1856540084389,
+          729.794933655006,
+          687.969069820332,
+          678.2511210762332
+        ],
+        "hp": [
+          684,
+          638,
+          730,
+          688,
+          678
+        ],
+        "estimate": {
+          "K": 2992.406194163191,
+          "A": 1376.506849315067
+        },
+        "interval": [
+          2898.1197300013105,
+          3090.9701850582574
+        ]
+      }
+    ],
+    "level_predictions_order": [
+      "50_to_45",
+      "45_to_50"
+    ],
+    "level_predictions": {
+      "attacker": [
+        3350,
+        3025
+      ],
+      "target": [
+        3025,
+        3350
+      ],
+      "lower": [
+        3025,
+        3025
+      ]
+    },
+    "ratios": {
+      "S": "F / (D0 / Df - 1)",
+      "A": "S * (1 - D0 / Dp) / (1 - m)",
+      "K": "S - A",
+      "both": "1 / Dp + m * (1 / Df - 1 / D0)"
+    },
+    "local_effective_rating": "float32 then truncate before armor multiplier, same HP in these examples"
+  },
+  "retail_verified": false
+}

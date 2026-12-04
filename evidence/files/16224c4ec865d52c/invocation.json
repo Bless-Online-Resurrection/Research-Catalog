@@ -1,0 +1,41 @@
+{
+  "authorization": "Explicit author reply: one direct Bless.exe and one VERSION handler",
+  "started_utc": "2026-11-11T14:03:50.007469+00:00",
+  "client_launches": 1,
+  "handler_launches": 1,
+  "client_executable": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\Binaries\\Win64\\Bless.exe",
+  "client_arguments": [],
+  "client_working_directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\Binaries\\Win64",
+  "version_first_is_hypothesis": true,
+  "raw_protocol_payload_logging": false,
+  "status": "completed",
+  "client_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+  "appid_file_preexisting": true,
+  "appid_file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\Binaries\\Win64\\steam_appid.txt",
+  "handler_command": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\server\\version_session.py",
+    "--key-file",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-native\\local-original-auth-key.json",
+    "--result-file",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\evidence\\runtime-direct-20261111-01\\result.json",
+    "--ready-file",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\evidence\\runtime-direct-20261111-01\\ready.json"
+  ],
+  "handler_pid": 7908,
+  "client_started_utc": "2026-11-11T14:03:50.328279+00:00",
+  "client_pid": 50448,
+  "handler_result": {
+    "scope": "one loopback connection, original VERSION only",
+    "bind": "127.0.0.1:9993",
+    "started_utc": "2026-11-11T14:03:50.287368+00:00",
+    "status": "connection_timeout",
+    "raw_payloads_saved": false,
+    "finished_utc": "2026-11-11T14:06:50.295994+00:00"
+  },
+  "client_exit_kind": "terminated_at_authorized_scope_end",
+  "client_exit_code": 1,
+  "client_exit_code_hex": "0x00000001",
+  "handler_exit_code": 0,
+  "finished_utc": "2026-11-11T14:06:50.667382+00:00"
+}

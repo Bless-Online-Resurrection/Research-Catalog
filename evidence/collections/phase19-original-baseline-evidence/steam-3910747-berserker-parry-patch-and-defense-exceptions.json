@@ -1,0 +1,392 @@
+{
+  "source_build": 3910747,
+  "issues": [
+    87,
+    975,
+    1013
+  ],
+  "sources": {
+    "PCSkillInfo.xml": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    "AbnormalStatusInfo.xml": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    "steam-news-response.json": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/context/steam-news-response.json",
+      "sha256": "4f56a3fbfe5fd0896e6c67f87fd36fe54ccead6d1c20435d0c1c284213a6c45c"
+    },
+    "steam-3910747-aari-pc45-parry-chance-and-amount.json": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-aari-pc45-parry-chance-and-amount.json",
+      "sha256": "bfe1dc5c63f1c1057750883e8e342d158fa274d272c98c7a18c31f9fe21ad3b1"
+    },
+    "PCSkillInfo.ENG": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    "PCSkillInfo.GER": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/GER/PCSkillInfo.GER",
+      "sha256": "d6c3544007595c5f7869ee1ac936705af452512591e689a6754891ea8a3b2e53"
+    },
+    "PCSkillInfo.KOR": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/KOR/PCSkillInfo.KOR",
+      "sha256": "3cd89f61f8a304e411d20299704c305887fbe4bf055cef9f2c01e13c087a66ca"
+    }
+  },
+  "official_veteran_change": {
+    "id": "2465065785293736627",
+    "published_utc": "2019-03-27T09:04:08+00:00",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2465065785293736627",
+    "base_parry_inc": 0.3,
+    "branch_2_increment_over_base": 0.1,
+    "branch_1_removes_base_parry": true,
+    "base_cooldown_old_s": 40,
+    "base_cooldown_new_s": 60,
+    "scope": "Official March 2019 announcement documents the first +40% Crowd Control branch value. The final status data separately documents +50% for variant 261057."
+  },
+  "veteran_final_statuses": [
+    {
+      "cid": 261053,
+      "line": 1754,
+      "name": "berserker_nonstanceskill_04_ParryChance",
+      "modifiers": [
+        {
+          "parameter": "parry_chance",
+          "operation": "inc",
+          "value": 0.3,
+          "line": 1755
+        }
+      ]
+    },
+    {
+      "cid": 261054,
+      "line": 1757,
+      "name": "berserker_nonstanceskill_04_node1_AttackPower_01",
+      "modifiers": [
+        {
+          "parameter": "attack_power",
+          "operation": "percent_inc",
+          "value": 15.0,
+          "line": 1758
+        }
+      ]
+    },
+    {
+      "cid": 261055,
+      "line": 1760,
+      "name": "berserker_nonstanceskill_04_node1_AttackPower_05",
+      "modifiers": [
+        {
+          "parameter": "attack_power",
+          "operation": "percent_inc",
+          "value": 25.0,
+          "line": 1761
+        }
+      ]
+    },
+    {
+      "cid": 261056,
+      "line": 1763,
+      "name": "berserker_nonstanceskill_04_node2_ParryChance_01",
+      "modifiers": [
+        {
+          "parameter": "parry_chance",
+          "operation": "inc",
+          "value": 0.4,
+          "line": 1764
+        }
+      ]
+    },
+    {
+      "cid": 261057,
+      "line": 1766,
+      "name": "berserker_nonstanceskill_04_node2_ParryChance_05",
+      "modifiers": [
+        {
+          "parameter": "parry_chance",
+          "operation": "inc",
+          "value": 0.5,
+          "line": 1767
+        }
+      ]
+    }
+  ],
+  "aari_panel_crosscheck": {
+    "early_video": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=302s",
+    "same_rating": 589,
+    "with_buff_percent": 54.63,
+    "after_reopen_percent": 14.63,
+    "observed_delta_percentage_points": 40
+  },
+  "four_physical_skill_description_exceptions": [
+    {
+      "cid": 12541,
+      "class": "berserker",
+      "code": "Berserker_skill_new010",
+      "line": 179,
+      "pc_level_field": 30,
+      "damage_type": "physical",
+      "english_name": "Counterattack",
+      "tooltip_lines": {
+        "ENG": 2329,
+        "GER": 2329,
+        "KOR": 2329
+      },
+      "defense_outcomes_excluded_in_tooltip": [
+        "dodge",
+        "parry",
+        "block"
+      ]
+    },
+    {
+      "cid": 210470,
+      "class": "berserker",
+      "code": "berserker_stance_03_startskill01_finish01_realdata",
+      "line": 1144,
+      "pc_level_field": 1,
+      "damage_type": "physical",
+      "english_name": "Weapon Break",
+      "tooltip_lines": {
+        "ENG": 2507,
+        "GER": 2507,
+        "KOR": 2507
+      },
+      "defense_outcomes_excluded_in_tooltip": [
+        "dodge",
+        "parry",
+        "block"
+      ],
+      "tactic": [
+        200030,
+        "Slaughter Tactic",
+        23584
+      ],
+      "stance_skill": [
+        231005,
+        24704
+      ]
+    },
+    {
+      "cid": 210930,
+      "class": "berserker",
+      "code": "berserker_stance_04_startskill02_qte01_realdata_change",
+      "line": 1617,
+      "pc_level_field": 1,
+      "damage_type": "physical",
+      "english_name": "Weapon Break",
+      "tooltip_lines": {
+        "ENG": 2574,
+        "GER": 2574,
+        "KOR": 2574
+      },
+      "defense_outcomes_excluded_in_tooltip": [
+        "dodge",
+        "parry",
+        "block"
+      ],
+      "tactic": [
+        200040,
+        "Rampage Tactic",
+        23585
+      ],
+      "stance_skill": [
+        242002,
+        24763
+      ]
+    },
+    {
+      "cid": 210990,
+      "class": "berserker",
+      "code": "berserker_stance_05_startskill01_realdata",
+      "line": 1659,
+      "pc_level_field": 1,
+      "damage_type": "physical",
+      "english_name": "Weapon Break",
+      "tooltip_lines": {
+        "ENG": 2580,
+        "GER": 2580,
+        "KOR": 2580
+      },
+      "defense_outcomes_excluded_in_tooltip": [
+        "dodge",
+        "parry",
+        "block"
+      ],
+      "tactic": [
+        200050,
+        "Charge Tactic",
+        23586
+      ],
+      "stance_skill": [
+        251001,
+        24792
+      ]
+    }
+  ],
+  "hit_result_preconditions": {
+    "counts_by_result": {
+      "block": 7,
+      "parry": 1,
+      "dodge": 2,
+      "critical_hit": 5,
+      "resist": 4
+    },
+    "rows": [
+      {
+        "cid": 11751,
+        "result": "block",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "guardian",
+        "line": 38
+      },
+      {
+        "cid": 12541,
+        "result": "parry",
+        "direction": "incoming",
+        "duration_s": 4,
+        "class": "berserker",
+        "line": 181
+      },
+      {
+        "cid": 122280,
+        "result": "block",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "guardian",
+        "line": 2371
+      },
+      {
+        "cid": 122281,
+        "result": "block",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "guardian",
+        "line": 2378
+      },
+      {
+        "cid": 122282,
+        "result": "block",
+        "direction": "incoming",
+        "duration_s": 4,
+        "class": "guardian",
+        "line": 2385
+      },
+      {
+        "cid": 422450,
+        "result": "dodge",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "ranger",
+        "line": 5248
+      },
+      {
+        "cid": 422460,
+        "result": "dodge",
+        "direction": "incoming",
+        "duration_s": 5,
+        "class": "ranger",
+        "line": 5258
+      },
+      {
+        "cid": 422470,
+        "result": "critical_hit",
+        "direction": "outgoing",
+        "duration_s": 3,
+        "class": "ranger",
+        "line": 5265
+      },
+      {
+        "cid": 522220,
+        "result": "critical_hit",
+        "direction": "outgoing",
+        "duration_s": 3,
+        "class": "mage",
+        "line": 5706
+      },
+      {
+        "cid": 522230,
+        "result": "critical_hit",
+        "direction": "outgoing",
+        "duration_s": 3,
+        "class": "mage",
+        "line": 5719
+      },
+      {
+        "cid": 522240,
+        "result": "critical_hit",
+        "direction": "outgoing",
+        "duration_s": 3,
+        "class": "mage",
+        "line": 5732
+      },
+      {
+        "cid": 722270,
+        "result": "resist",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "paladin",
+        "line": 7792
+      },
+      {
+        "cid": 722280,
+        "result": "resist",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "paladin",
+        "line": 7799
+      },
+      {
+        "cid": 830010,
+        "result": "resist",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "mystic",
+        "line": 8889
+      },
+      {
+        "cid": 830020,
+        "result": "critical_hit",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "mystic",
+        "line": 8896
+      },
+      {
+        "cid": 830030,
+        "result": "resist",
+        "direction": "outgoing",
+        "duration_s": 3,
+        "class": "mystic",
+        "line": 8903
+      },
+      {
+        "cid": 160005,
+        "result": "block",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "guardian",
+        "line": 12472
+      },
+      {
+        "cid": 160021,
+        "result": "block",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "guardian",
+        "line": 12608
+      },
+      {
+        "cid": 160022,
+        "result": "block",
+        "direction": "incoming",
+        "duration_s": 3,
+        "class": "guardian",
+        "line": 12621
+      }
+    ]
+  },
+  "scope_boundary": "Native skill descriptions in English, German and Korean and exact final source records. They do not resolve level gap MISS, immunity, raw-defense formulas, the source field used to enforce the exception on original server, or the handling of simultaneous defenses."
+}

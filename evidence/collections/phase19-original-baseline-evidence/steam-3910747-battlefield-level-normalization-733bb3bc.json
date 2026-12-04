@@ -1,0 +1,131 @@
+{
+  "issues": [
+    1013,
+    975
+  ],
+  "steam_final_build": 3910747,
+  "official_news": [
+    {
+      "gid": "2423394805992398777",
+      "date": "2018-11-07",
+      "title": "Bless Online v.3.0.0.0 Patch Note",
+      "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1541664109"
+    },
+    {
+      "gid": "2423394806001475320",
+      "date": "2018-11-09",
+      "title": "Hotfix Update: Exploit Fixes, Reparations, and Clarifications",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2423394806001475320"
+    }
+  ],
+  "official_news_cache": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/context/steam-news-response.json",
+  "official_news_cache_coverage": {
+    "entries": 329,
+    "later_entries": 131,
+    "later_pvp_scaling_candidates": [],
+    "limit": "Checked only the locally cached announcements."
+  },
+  "modes": [
+    {
+      "mode": "Siege of Castra",
+      "steam_3910747_minimum_admission_level": 25,
+      "announced_battle_level_since_2018_11_07": 50,
+      "world_info_line": 2944
+    },
+    {
+      "mode": "Certanon Arena",
+      "steam_3910747_minimum_admission_level": 45,
+      "announced_battle_level_since_2018_11_07": 50,
+      "world_info_line": 2955
+    },
+    {
+      "mode": "Peninsula War",
+      "steam_3910747_minimum_admission_level": 30,
+      "announced_battle_level_since_2018_11_07": 50,
+      "world_info_line": 3902
+    }
+  ],
+  "recording_limits": {
+    "scope": "Display during Castra. The nominal PvP level was normalized to 50 by the announced Steam rule. Persistent PC level and actual getter used in the original Armor formula are unproven.",
+    "battlefield": "Castra Grandis",
+    "original_patch": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1541664109",
+    "clarification": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2423394806001475320"
+  },
+  "affected_artifacts": [
+    "steam-castra-syao-critical-hp-witness.json",
+    "steam-castra-shadow-dance-attribution-b9701713.json",
+    "steam-castra-syao-ordinary-hp-chain-3cd6215f.json",
+    "steam-castra-smuggle-ordinary-hp-witness.json"
+  ],
+  "live_release": {
+    "commit": "733bb3bc80bd70d3388a54dd1760f89b82e87eaf",
+    "receipt": "J:/Relocated/Artifacts/Bless-Trap-948-Native-20261119/release-733bb3bc/installed-receipt.json",
+    "queue_reads_saved_level": "server/arena_protocol.py:181",
+    "impact_uses_saved_attacker_level": "server/arena_impacts.py:272",
+    "spell_armor_uses_saved_attacker_level": "server/arena_impacts.py:295"
+  },
+  "sterile_damage_examples": {
+    "pre_defense": 1000,
+    "k_45": 3025,
+    "k_50": 3350,
+    "physical_armor_2838": [
+      516,
+      541
+    ],
+    "spell_armor_1400": [
+      684,
+      705
+    ]
+  },
+  "morale_improvement": {
+    "status_cid": 9999926,
+    "duration_seconds": 120,
+    "modifiers": [
+      {
+        "param_type": "attack_power",
+        "param_change_type": "percent_inc",
+        "value": "50",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "spell_power",
+        "param_change_type": "percent_inc",
+        "value": "50",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "run_forward_speed",
+        "param_change_type": "percent_inc",
+        "value": "20",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "run_backward_speed",
+        "param_change_type": "percent_inc",
+        "value": "20",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "walk_forward_speed",
+        "param_change_type": "percent_inc",
+        "value": "20",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "walk_backward_speed",
+        "param_change_type": "percent_inc",
+        "value": "20",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "full_run_forward_speed",
+        "param_change_type": "percent_inc",
+        "value": "20",
+        "modifyHPorMP": "true"
+      }
+    ],
+    "icon_index": 230064,
+    "total_XML_statuses_with_same_icon": 15,
+    "historical_activation_at_hit_time": null
+  }
+}

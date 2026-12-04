@@ -1,0 +1,101 @@
+{
+  "scope": "local original auth and world-arrival observation",
+  "started_utc": "2026-11-11T16:06:12.501382+00:00",
+  "bind": "127.0.0.1:9993",
+  "world_bind": "127.0.0.1:9994",
+  "status": "auth_error",
+  "events": [
+    {
+      "utc": "2026-11-11T16:07:10.633370+00:00",
+      "kind": "auth_connected"
+    },
+    {
+      "utc": "2026-11-11T16:07:10.634344+00:00",
+      "kind": "auth_sent",
+      "message": "AC_VERSION_REQ",
+      "opcode": 0,
+      "body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:07:10.717088+00:00",
+      "kind": "auth_received",
+      "opcode": 0,
+      "body_length": 12
+    },
+    {
+      "utc": "2026-11-11T16:07:10.717883+00:00",
+      "kind": "version_received",
+      "versions": [
+        500113,
+        500113
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:07:11.100772+00:00",
+      "kind": "auth_received",
+      "opcode": 11,
+      "body_length": 996
+    },
+    {
+      "utc": "2026-11-11T16:07:11.103237+00:00",
+      "kind": "login_received",
+      "field_utf16_bytes": [
+        0,
+        0,
+        988
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:07:11.104398+00:00",
+      "kind": "auth_sent",
+      "message": "AC_LOGIN_ACK",
+      "opcode": 11,
+      "body_length": 65
+    },
+    {
+      "utc": "2026-11-11T16:07:11.121824+00:00",
+      "kind": "auth_received",
+      "opcode": 8,
+      "body_length": 8
+    },
+    {
+      "utc": "2026-11-11T16:07:11.123057+00:00",
+      "kind": "server_login_received",
+      "server_id": 1
+    },
+    {
+      "utc": "2026-11-11T16:07:11.123952+00:00",
+      "kind": "auth_sent",
+      "message": "AC_SERVER_LOGIN_ACK",
+      "opcode": 8,
+      "body_length": 82
+    },
+    {
+      "utc": "2026-11-11T16:07:11.135797+00:00",
+      "kind": "world_connected"
+    },
+    {
+      "utc": "2026-11-11T16:07:11.136829+00:00",
+      "kind": "world_wait_before_version",
+      "delay_seconds": 2.0
+    },
+    {
+      "utc": "2026-11-11T16:07:13.141455+00:00",
+      "kind": "world_sent",
+      "message": "SC_VERSION_REQ",
+      "opcode": 0,
+      "body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:07:13.143967+00:00",
+      "kind": "world_closed",
+      "incomplete_field_bytes": 0
+    },
+    {
+      "utc": "2026-11-11T16:08:39.739251+00:00",
+      "kind": "auth_error",
+      "error_type": "ConnectionResetError"
+    }
+  ],
+  "raw_payloads_saved": false
+}

@@ -1,0 +1,11 @@
+# B08: Furious Cry
+
+SOURCE CLEAR; ACTIVATION HOLD. HEAD d4a96f0a899d4c0ce54b6c3ad2fb11c0fd4b94ab; parent/BASE 44d3542475b2933c868999f6e86d56eddc2bcbc4 (B04); TREE 26630a89649bb63907c73a0fa17846b4d9feed7b. Рабочая копия чистая. Четыре файла 428+/1−, runtime дельта 23+/1−. P1/P2 в заявленной дельте не обнаружены.
+
+Полностью прочитан diff и непосредственные self_status/apply_self_skill/attack/status-owner consumers. B04 ранее проверен отдельно, повторного полного ревью нет. Два CID210730/211090 добавляются в прежний self-buff handler без изменения существующих210380/210420. Highest learned left rank выбирается из tree.nodes action_wire=1, не выдаётся автоматически; exact growth->skill CID и отсутствие attach/children проверяются. Self effect source = -8000000-baseCID; apply_many commit заменяет прежний собственный tier до публикации, использует существующие expiry/modifier/removal owners. Применение происходит на прежней apply границе после live interrupt/death/arena checks; damage hit не требуется для self-умения.
+
+Независимо прочитан PCSkillInfo.xml: оба instant/self/zero-damage, Fight+3 launch100%, apply0.8/firing0.81, cooldown0/30. Growth214191..195 и215111..115 имеют exact source skill/attach=nil/zero children. Nodes224191..195/225111..115 связаны последовательными prerequisites; rank4PC45, rank5PC50/SP40. При текущем SP cap20 пятый ранг не становится доступным.
+
+Прочитаны AbnormalStatusInfo.xml 241154..159 и241207..212: attack_power percent_inc30/33/36/39/42/45, duration5s, icons804/877. ENG обоих умений подтверждает30%/5s, каждый left node ENG добавляет3%; старые KOR growth строки расходятся и не скрыты. Same-name skill->status binding остаётся обозначенной реконструкцией, исходной server attach-связи не найдено. Не выдаю выбранный современный источник за доказательство исторического поведения сервера.
+
+Новые видимые статусы/значки не имеют точного авторского макетного согласования: активация HOLD. Общая геометрия charged/B04 и будущий B15 composition не приняты этим заключением. При композиции сохранить existing self dictionaries (B13 и другие), не потерять B08 entries при последнем writer. Тесты/import/compile/игра/CU/БД/сервер/merge/install не запускались; SOURCE CLEAR не является игровым PASS или разрешением слияния.

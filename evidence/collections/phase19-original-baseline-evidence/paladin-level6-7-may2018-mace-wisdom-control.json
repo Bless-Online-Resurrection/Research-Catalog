@@ -1,0 +1,203 @@
+{
+  "source": {
+    "title": "Bless Online Day One Gameplay & First Impressions - Paladin (NA/EU Steam Release)",
+    "url": "https://www.youtube.com/watch?v=QfzzNtZ903s&t=25867s",
+    "uploader": "DoctorDDub",
+    "upload_date": "2018-05-29",
+    "build_scope": "Steam Early Access. Exact executable unavailable."
+  },
+  "character": {
+    "name": "Leonna",
+    "class": "Paladin"
+  },
+  "level6_equipped_anchor": {
+    "time_seconds_approx": 23588,
+    "url": "https://www.youtube.com/watch?v=QfzzNtZ903s&t=23588s",
+    "gear_score": 155,
+    "maximum_health": 975,
+    "maximum_mana": 182,
+    "fighting_power": 23,
+    "ability_power": 30,
+    "physical_defense": 231,
+    "magical_defense": 0,
+    "old_boots": {
+      "name": "Crude Treads of the Novice",
+      "gear_score": 8,
+      "Physical Defense": 33,
+      "primary_options_printed": false
+    },
+    "compared_inventory_boots": {
+      "name": "Novice's Footwraps of Faithfulness",
+      "gear_score": 62,
+      "Physical Defense": 54,
+      "Strength": 2,
+      "Wisdom": 2,
+      "Vitality": 6
+    },
+    "scope": "The comparison shows the new boots in Inventory. The 975 HP reading is with the old pair equipped. Current armor, mace and shield plus chest quest replacement agree with the same four untouched beginner item curves and totals in the final-client data; only boots are directly identified here."
+  },
+  "level6_boot_swap_control": {
+    "url": "https://www.youtube.com/watch?v=QfzzNtZ903s&t=23845s",
+    "level": 6,
+    "new_footwear": "Novice’s Footwraps of Faithfulness",
+    "explicit_item_change": {
+      "Strength": 2,
+      "Wisdom": 2,
+      "Vitality": 6,
+      "Physical Defense": 21,
+      "Gear Score": 54
+    },
+    "before": {
+      "time_seconds_approx": 23845,
+      "gear_score": 155,
+      "maximum_health": 975,
+      "maximum_mana": 182,
+      "fighting_power": 23,
+      "ability_power": 30,
+      "physical_defense": 231,
+      "magical_defense": 0
+    },
+    "after": {
+      "time_seconds_approx": 23881,
+      "gear_score": 209,
+      "maximum_health": 1125,
+      "maximum_mana": 196,
+      "fighting_power": 26,
+      "ability_power": 33,
+      "physical_defense": 252,
+      "magical_defense": 0
+    },
+    "stat_increments": {
+      "maximum_health": 150,
+      "maximum_mana": 14,
+      "fighting_power": 3,
+      "ability_power": 3,
+      "physical_defense": 21,
+      "magical_defense": 0
+    },
+    "interpretation": "An additional controlled +25 HP per point of item Vitality. A direct +2 Wisdom item option accompanies +14 Mana on this Early Access character. With 14 MP per Intelligence and 20% Wisdom-to-Intelligence, a single effective integer step across a rounding threshold can explain the observed +1 equivalent Intelligence. The active icon is the same blue one at both points. The action slots stay the same. The expanded primary pane and configured passive are not shown.",
+    "final_window_boot_swap": "paladin-level5-august-boots-delta.json",
+    "version_discrimination": "Lyneaor in the final Steam window shows the same +6 Vitality and +150 HP with these boots, but 126 Mana remains unchanged at level 5. No claim about the source of the activation difference is supported by this comparison."
+  },
+  "level7_repeated_mace_control": {
+    "states": [
+      {
+        "time_seconds_approx": 25871,
+        "mace": "Curved Mace",
+        "gear_score": 212,
+        "maximum_health": 1200,
+        "maximum_mana": 210,
+        "fighting_power": 28,
+        "ability_power": 35,
+        "physical_defense": 226,
+        "magical_defense": 7
+      },
+      {
+        "time_seconds_approx": 25873,
+        "mace": "Club of Training",
+        "gear_score": 420,
+        "maximum_health": 1200,
+        "maximum_mana": 266,
+        "fighting_power": 50,
+        "ability_power": 55,
+        "physical_defense": 226,
+        "magical_defense": 7
+      },
+      {
+        "time_seconds_approx": 25877,
+        "mace": "Curved Mace",
+        "gear_score": 212,
+        "maximum_health": 1200,
+        "maximum_mana": 210,
+        "fighting_power": 28,
+        "ability_power": 35,
+        "physical_defense": 226,
+        "magical_defense": 7
+      },
+      {
+        "time_seconds_approx": 25880,
+        "mace": "Club of Training",
+        "gear_score": 420,
+        "maximum_health": 1200,
+        "maximum_mana": 266,
+        "fighting_power": 50,
+        "ability_power": 55,
+        "physical_defense": 226,
+        "magical_defense": 7
+      }
+    ],
+    "mace_tooltip_time_seconds_approx": 25853,
+    "item_delta": {
+      "Strength": 18,
+      "Wisdom": 18,
+      "Average Weapon Attack Damage": 21,
+      "Average Weapon Ability Power": 16,
+      "Gear Score": 208
+    },
+    "resource_and_power_delta": {
+      "Maximum Health": 0,
+      "Maximum Mana": 56,
+      "Fighting Power": 22,
+      "Ability Power": 20,
+      "Physical Defense": 0,
+      "Magical Defense": 0
+    },
+    "stance_context": "The same gold-colored icon and the same four visible action slots surround all four states. The level-6 frame has the earlier blue icon and a different hotbar. No Tactic menu or tooltip identifies the configured passive during the repeated weapon changes.",
+    "interpretation": "No direct Intelligence or maximum mana option is printed on the new weapon. If the published 14 MP per effective Intelligence applies here, +56 MP corresponds to +4 effective Intelligence. The historical player guide reports that Interruption Tactic adds 20% of Wisdom to Strength and Intelligence. Rounding the difference in the two totals can account for approximately 3.6 becoming +4 each. Under the guide rates, an effective +22 Strength and +4 Intelligence with +18 Wisdom match the observed +22 Fighting Power and +20 Ability Power. The snapshots do not establish which rounding, the exact passive behavior, or equivalence to 3910747.",
+    "comparison_sources": [
+      "paladin-june2018-steam-curly-reported-conversions.json",
+      "paladin-level18-final-steam-stat-panel.json",
+      "paladin-level7-august-equipment-vitality-control.json"
+    ],
+    "version_discrimination": "The same final-window character has a visibly unchanged Mana maximum during the Lv7 initial +18 Strength/+18 Wisdom mace event, followed later by a separate Mana change. Some effect or timing differs; the historical controlled swap alone does not establish that the final-client conversion uses the same activation conditions."
+  },
+  "cross_period_matching_level_and_gear_score": {
+    "rows": [
+      {
+        "level": 6,
+        "matching_gear_score": 209,
+        "may2018_recorded_hp_and_mp": [
+          1125,
+          196
+        ],
+        "aug2019_recorded_hp_and_mp": [
+          2125,
+          126
+        ],
+        "final_minus_early_hp_and_mp": [
+          1000,
+          -70
+        ],
+        "aug2019_source": "paladin-level5-6-august-growth.json",
+        "aug2019_source_sha256": "e3a3cd8d09f8240fc4a951a40250eeecd0e4657e8a6efca91bfedf235a8a3271"
+      },
+      {
+        "level": 7,
+        "matching_gear_score": 212,
+        "may2018_recorded_hp_and_mp": [
+          1200,
+          210
+        ],
+        "aug2019_recorded_hp_and_mp": [
+          2200,
+          140
+        ],
+        "final_minus_early_hp_and_mp": [
+          1000,
+          -70
+        ],
+        "aug2019_source": "paladin-level7-august-equipment-vitality-control.json",
+        "aug2019_source_sha256": "ce8ace20587bffffe86e65cfc78f0dca03321873822b5078b673cf1f0cb72c7b"
+      }
+    ],
+    "scope": "Two different Paladins with comparable recorded progression and exactly equal Gear Score at each sampled level. At both levels the final-window character has +1000 displayed HP and -70 displayed MP. This comparison cannot isolate permanent effects, racial differences, gear variants, or version. Equal Gear Score does not identify individual equipment options."
+  },
+  "image_sha256": {
+    "paladin-level7-may2018-mace-comparison-tooltip.png": "f99fca601e3663b2cca0644be5bd20245c947c9c3354897476470478afe3ebaf",
+    "paladin-level6-may2018-character-info-boots.png": "3f59a2121bce9a3072bdbfc202fc0f257e5fe0896f65c063a6f3bc497f371776",
+    "paladin-level7-may2018-mace-controlled-swap-crops.png": "b88e05f1e807bd3910472319fa75dd6455917590a17bb5bf1af1d8eadb10371b",
+    "paladin-level7-may2018-mace-tactic-and-stat-control.jpg": "271723f11d0623acd7751514e6626fea53545dafae95ceea9c282670a87fdf11",
+    "paladin-level6-may2018-boots-before.png": "74e5c6449ef3e6b4526cbb857669df3478960febee8b1d0fa5642ac14ec1dfa8",
+    "paladin-level6-may2018-boots-after.png": "a2e6fc293780c5d077f2443ef10124a1cfac8cbd56921f92de04a35b8961f4a4"
+  }
+}

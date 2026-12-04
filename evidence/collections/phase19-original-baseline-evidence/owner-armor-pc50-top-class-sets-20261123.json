@@ -1,0 +1,823 @@
+{
+  "scope": "Owner review calculation; highest authored class-recommended Steam3910747 armor sets, highest evolution, +15; not runtime measurement and not all-modifier character maxima",
+  "source_build": 3910747,
+  "source_iteminfo": {
+    "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml",
+    "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+  },
+  "source_math": "server/item_stats.py: calculate_item_stats; noise=0/period=1, separate float32 multiply/add, truncate per item",
+  "owner_approved": "Physical armor reduction A/(A+K); owner retained the presented PC50 vs PC50 K=3350 calculation provisionally pending later tests. K=8000 alternative not selected. Other level scaling not separately resolved.",
+  "preview_settings": {
+    "attacker_level": 50,
+    "defender_level": 50,
+    "K": 3350,
+    "K_origin": "Existing local 100+65*attacker_level; K=3350 calculation at PC50 provisionally retained by owner. Not claimed as recovered retail rule.",
+    "incoming_physical_damage": 1000,
+    "penetration": 0,
+    "integer_rounding": "not applied; table values approximate"
+  },
+  "excluded": "Stances, talents, buffs, runes, named-set special effects, weight/class modifiers, PvP modifiers, block/parry/dodge and critical outcomes; shield intrinsic armor included",
+  "upgrade_effects": [
+    {
+      "attributes": {
+        "abnormal_status_id": "999841",
+        "name": "Test_Weapon_Effect_612",
+        "name_k": "$*abnormalStatusInfo-Test_Weapon_Effect_612-name_k",
+        "description_k": "$*abnormalStatusInfo-Test_Weapon_Effect_612-description_k",
+        "icon_index": "0",
+        "cool_time": "0",
+        "buff_debuff_type": "system",
+        "group_code": "nil",
+        "duration": "0",
+        "period": "0",
+        "is_target_unconscious": "false",
+        "icon_show_type": "none",
+        "show_in_RaidFrame": "show"
+      },
+      "children": []
+    },
+    {
+      "attributes": {
+        "abnormal_status_id": "999857",
+        "name": "Test_Armor_Effect_12",
+        "name_k": "$*abnormalStatusInfo-Test_Armor_Effect_12-name_k",
+        "description_k": "$*abnormalStatusInfo-Test_Armor_Effect_12-description_k",
+        "icon_index": "0",
+        "cool_time": "0",
+        "buff_debuff_type": "system",
+        "group_code": "nil",
+        "duration": "0",
+        "period": "0",
+        "is_target_unconscious": "false",
+        "icon_show_type": "none",
+        "show_in_RaidFrame": "show"
+      },
+      "children": []
+    }
+  ],
+  "rows": [
+    {
+      "class": "guardian",
+      "class_ru": "Страж",
+      "set_name": "Commander of Splendor Set",
+      "set_cid": 400164,
+      "pieces": [
+        {
+          "cid": 21650191,
+          "category": "AR_Heavy_helmet",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1667
+          },
+          "curve": "legendary_heavyHelmet_45_guardian",
+          "upgrade_table": "legendary_helmet_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650192,
+          "category": "AR_Heavy_shoulder",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1539
+          },
+          "curve": "legendary_heavyShoulder_45_guardian",
+          "upgrade_table": "legendary_shoulder_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650193,
+          "category": "AR_Heavy_upper",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 2052
+          },
+          "curve": "legendary_heavyUpper_45_guardian",
+          "upgrade_table": "legendary_upper_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650194,
+          "category": "AR_Heavy_lower",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1923
+          },
+          "curve": "legendary_heavyLower_45_guardian",
+          "upgrade_table": "legendary_lower_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650195,
+          "category": "AR_Heavy_belt",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 897
+          },
+          "curve": "legendary_heavyBelt_45_guardian",
+          "upgrade_table": "legendary_belt_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650196,
+          "category": "AR_Heavy_glove",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1026
+          },
+          "curve": "legendary_heavyGlove_45_guardian",
+          "upgrade_table": "legendary_glove_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650197,
+          "category": "AR_Heavy_boots",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1154
+          },
+          "curve": "legendary_heavyBoots_45_guardian",
+          "upgrade_table": "legendary_boots_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 11225008,
+          "category": "WP_1h_shield",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 108.0,
+          "effective_item_level": 148.0,
+          "stats": {
+            "armor": 2314
+          },
+          "curve": "legendary_1hShield_45",
+          "upgrade_table": "legendary_shield_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Weapon_Effect_612"
+        }
+      ],
+      "armor_without_shield": 10258,
+      "shield_armor": 2314,
+      "total_equipment_armor": 12572,
+      "spell_armor_not_used_in_this_calculation": 0,
+      "reduction_percent": 78.95992965707825,
+      "prevented_from_1000_before_integer_rounding": 789.5992965707825,
+      "received_from_1000_before_integer_rounding": 210.40070342921746
+    },
+    {
+      "class": "berserker",
+      "class_ru": "Берсерк",
+      "set_name": "Draken Warrior Set",
+      "set_cid": 400165,
+      "pieces": [
+        {
+          "cid": 21650201,
+          "category": "AR_Heavy_helmet",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1667
+          },
+          "curve": "legendary_heavyHelmet_45_berserker",
+          "upgrade_table": "legendary_helmet_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650202,
+          "category": "AR_Heavy_shoulder",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1539
+          },
+          "curve": "legendary_heavyShoulder_45_berserker",
+          "upgrade_table": "legendary_shoulder_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650203,
+          "category": "AR_Heavy_upper",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 2052
+          },
+          "curve": "legendary_heavyUpper_45_berserker",
+          "upgrade_table": "legendary_upper_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650204,
+          "category": "AR_Heavy_lower",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1923
+          },
+          "curve": "legendary_heavyLower_45_berserker",
+          "upgrade_table": "legendary_lower_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650205,
+          "category": "AR_Heavy_belt",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 897
+          },
+          "curve": "legendary_heavyBelt_45_berserker",
+          "upgrade_table": "legendary_belt_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650206,
+          "category": "AR_Heavy_glove",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1026
+          },
+          "curve": "legendary_heavyGlove_45_berserker",
+          "upgrade_table": "legendary_glove_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650207,
+          "category": "AR_Heavy_boots",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1154
+          },
+          "curve": "legendary_heavyBoots_45_berserker",
+          "upgrade_table": "legendary_boots_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        }
+      ],
+      "armor_without_shield": 10258,
+      "shield_armor": 0,
+      "total_equipment_armor": 10258,
+      "spell_armor_not_used_in_this_calculation": 0,
+      "reduction_percent": 75.38212815990593,
+      "prevented_from_1000_before_integer_rounding": 753.8212815990594,
+      "received_from_1000_before_integer_rounding": 246.17871840094062
+    },
+    {
+      "class": "paladin",
+      "class_ru": "Паладин",
+      "set_name": "Skipio Brotherhood Set",
+      "set_cid": 400166,
+      "pieces": [
+        {
+          "cid": 21650211,
+          "category": "AR_Heavy_helmet",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1667
+          },
+          "curve": "legendary_heavyHelmet_45_paladin",
+          "upgrade_table": "legendary_helmet_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650212,
+          "category": "AR_Heavy_shoulder",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1539
+          },
+          "curve": "legendary_heavyShoulder_45_paladin",
+          "upgrade_table": "legendary_shoulder_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650213,
+          "category": "AR_Heavy_upper",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 2052
+          },
+          "curve": "legendary_heavyUpper_45_paladin",
+          "upgrade_table": "legendary_upper_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650214,
+          "category": "AR_Heavy_lower",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1923
+          },
+          "curve": "legendary_heavyLower_45_paladin",
+          "upgrade_table": "legendary_lower_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650215,
+          "category": "AR_Heavy_belt",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 897
+          },
+          "curve": "legendary_heavyBelt_45_paladin",
+          "upgrade_table": "legendary_belt_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650216,
+          "category": "AR_Heavy_glove",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1026
+          },
+          "curve": "legendary_heavyGlove_45_paladin",
+          "upgrade_table": "legendary_glove_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21650217,
+          "category": "AR_Heavy_boots",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1154
+          },
+          "curve": "legendary_heavyBoots_45_paladin",
+          "upgrade_table": "legendary_boots_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 11225018,
+          "category": "WP_1h_shield",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 108.0,
+          "effective_item_level": 148.0,
+          "stats": {
+            "armor": 2314
+          },
+          "curve": "legendary_1hShield_45",
+          "upgrade_table": "legendary_shield_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Weapon_Effect_612"
+        }
+      ],
+      "armor_without_shield": 10258,
+      "shield_armor": 2314,
+      "total_equipment_armor": 12572,
+      "spell_armor_not_used_in_this_calculation": 0,
+      "reduction_percent": 78.95992965707825,
+      "prevented_from_1000_before_integer_rounding": 789.5992965707825,
+      "received_from_1000_before_integer_rounding": 210.40070342921746
+    },
+    {
+      "class": "ranger",
+      "class_ru": "Лучник",
+      "set_name": "Kurst Warrior' Set",
+      "set_cid": 400162,
+      "pieces": [
+        {
+          "cid": 21550131,
+          "category": "AR_Medium_helmet",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1190
+          },
+          "curve": "legendary_mediumHelmet_45_ranger",
+          "upgrade_table": "legendary_helmet_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550132,
+          "category": "AR_Medium_shoulder",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1099
+          },
+          "curve": "legendary_mediumShoulder_45_ranger",
+          "upgrade_table": "legendary_shoulder_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550133,
+          "category": "AR_Medium_upper",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1465
+          },
+          "curve": "legendary_mediumUpper_45_ranger",
+          "upgrade_table": "legendary_upper_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550134,
+          "category": "AR_Medium_lower",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1374
+          },
+          "curve": "legendary_mediumLower_45_ranger",
+          "upgrade_table": "legendary_lower_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550135,
+          "category": "AR_Medium_belt",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 641
+          },
+          "curve": "legendary_mediumBelt_45_ranger",
+          "upgrade_table": "legendary_belt_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550136,
+          "category": "AR_Medium_glove",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 732
+          },
+          "curve": "legendary_mediumGlove_45_ranger",
+          "upgrade_table": "legendary_glove_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550137,
+          "category": "AR_Medium_boots",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 824
+          },
+          "curve": "legendary_mediumBoots_45_ranger",
+          "upgrade_table": "legendary_boots_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        }
+      ],
+      "armor_without_shield": 7325,
+      "shield_armor": 0,
+      "total_equipment_armor": 7325,
+      "spell_armor_not_used_in_this_calculation": 0,
+      "reduction_percent": 68.61826697892272,
+      "prevented_from_1000_before_integer_rounding": 686.1826697892271,
+      "received_from_1000_before_integer_rounding": 313.81733021077287
+    },
+    {
+      "class": "mage",
+      "class_ru": "Маг",
+      "set_name": "Cold-Blooded Lord Commander Set",
+      "set_cid": 400160,
+      "pieces": [
+        {
+          "cid": 21350131,
+          "category": "AR_Robe_helmet",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "spell_armor": 98,
+            "armor": 739
+          },
+          "curve": "legendary_robeHelmet_45_mage",
+          "upgrade_table": "legendary_helmet_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21350132,
+          "category": "AR_Robe_shoulder",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "spell_armor": 91,
+            "armor": 682
+          },
+          "curve": "legendary_robeShoulder_45_mage",
+          "upgrade_table": "legendary_shoulder_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21350133,
+          "category": "AR_Robe_upper",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "spell_armor": 121,
+            "armor": 910
+          },
+          "curve": "legendary_robeUpper_45_mage",
+          "upgrade_table": "legendary_upper_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21350134,
+          "category": "AR_Robe_lower",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "spell_armor": 113,
+            "armor": 853
+          },
+          "curve": "legendary_robeLower_45_mage",
+          "upgrade_table": "legendary_lower_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21350135,
+          "category": "AR_Robe_belt",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "spell_armor": 53,
+            "armor": 398
+          },
+          "curve": "legendary_robeBelt_45_mage",
+          "upgrade_table": "legendary_belt_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21350136,
+          "category": "AR_Robe_glove",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "spell_armor": 60,
+            "armor": 455
+          },
+          "curve": "legendary_robeGlove_45_mage",
+          "upgrade_table": "legendary_glove_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21350137,
+          "category": "AR_Robe_boots",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "spell_armor": 68,
+            "armor": 512
+          },
+          "curve": "legendary_robeBoots_45_mage",
+          "upgrade_table": "legendary_boots_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        }
+      ],
+      "armor_without_shield": 4549,
+      "shield_armor": 0,
+      "total_equipment_armor": 4549,
+      "spell_armor_not_used_in_this_calculation": 604,
+      "reduction_percent": 57.58956829978479,
+      "prevented_from_1000_before_integer_rounding": 575.8956829978479,
+      "received_from_1000_before_integer_rounding": 424.10431700215213
+    },
+    {
+      "class": "assassin",
+      "class_ru": "Ассасин",
+      "set_name": "Liberator of Hell Set",
+      "set_cid": 400163,
+      "pieces": [
+        {
+          "cid": 21550141,
+          "category": "AR_Medium_helmet",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1190
+          },
+          "curve": "legendary_mediumHelmet_45_assassin",
+          "upgrade_table": "legendary_helmet_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550142,
+          "category": "AR_Medium_shoulder",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1099
+          },
+          "curve": "legendary_mediumShoulder_45_assassin",
+          "upgrade_table": "legendary_shoulder_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550143,
+          "category": "AR_Medium_upper",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1465
+          },
+          "curve": "legendary_mediumUpper_45_assassin",
+          "upgrade_table": "legendary_upper_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550144,
+          "category": "AR_Medium_lower",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 1374
+          },
+          "curve": "legendary_mediumLower_45_assassin",
+          "upgrade_table": "legendary_lower_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550145,
+          "category": "AR_Medium_belt",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 641
+          },
+          "curve": "legendary_mediumBelt_45_assassin",
+          "upgrade_table": "legendary_belt_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550146,
+          "category": "AR_Medium_glove",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 732
+          },
+          "curve": "legendary_mediumGlove_45_assassin",
+          "upgrade_table": "legendary_glove_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        },
+        {
+          "cid": 21550147,
+          "category": "AR_Medium_boots",
+          "evolution": 1,
+          "upgrade": 15,
+          "authored_base_item_level": 100.0,
+          "effective_item_level": 140.0,
+          "stats": {
+            "armor": 824
+          },
+          "curve": "legendary_mediumBoots_45_assassin",
+          "upgrade_table": "legendary_boots_02_STEAM",
+          "upgrade_abnormal": "nil",
+          "effect_abnormal": "Test_Armor_Effect_12"
+        }
+      ],
+      "armor_without_shield": 7325,
+      "shield_armor": 0,
+      "total_equipment_armor": 7325,
+      "spell_armor_not_used_in_this_calculation": 0,
+      "reduction_percent": 68.61826697892272,
+      "prevented_from_1000_before_integer_rounding": 686.1826697892271,
+      "received_from_1000_before_integer_rounding": 313.81733021077287
+    }
+  ],
+  "owner_retention_decision": {
+    "date": "2026-11-23",
+    "source": "codex://threads/01a1f057-a1b7-7822-943d-ade350b5ca44",
+    "status": "provisionally_retained_pending_later_test_results",
+    "does_not_record_implementation": true
+  }
+}

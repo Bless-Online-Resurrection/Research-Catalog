@@ -1,0 +1,137 @@
+{
+  "sha": "24b19928030b37a49e99d2f07bb27db8fe65b00d",
+  "server_pid": 7336,
+  "runtime": "J:/Relocated/Workspaces/BlessOnlineResurrection/runtime/20261118-041912-a0f630ec",
+  "client_pid": 41780,
+  "character": "Hierionguard",
+  "character_id": 4,
+  "connection_id": "d8ab0a2c6434f8bb",
+  "scope": "Two ordinary out-of-combat Guardian cases only; no NPC fight",
+  "original": {
+    "primary": 140004,
+    "common": {
+      "4": 160002,
+      "5": 160017,
+      "6": 160001,
+      "7": 160004
+    },
+    "evidence": [
+      "24b-guardian-VP-original-panel.jpg",
+      "24b-guardian-VP-original-stance.jpg"
+    ]
+  },
+  "vanguard": {
+    "cid": 160007,
+    "status": "PARTIAL_ONE_APPLIED_COST2_CLIENT_REPEAT_WITHHELD",
+    "equipped_slot": 7,
+    "root_cid": 141081,
+    "root_applied_utc": "2026-11-18T05:00:49.812725+00:00",
+    "root_target_sid": 0,
+    "root_hit_targets": [],
+    "before_bravery": 2,
+    "applied_utc": "2026-11-18T05:00:51.771655+00:00",
+    "after_bravery": 0,
+    "repeat_input": "one ordinary7 during active cooldown; no second decoded/request/applied observed; Bravery remained0",
+    "not_accepted": [
+      "Server-side reject/replay protection: second input never reached server",
+      "Exact cooldown reduction0.2s: UNMEASURED; screenshots do not establish sufficiently precise elapsed time"
+    ],
+    "evidence": [
+      "24b-guardian-Vanguard-equipped.jpg",
+      "24b-guardian-Vanguard-before.jpg",
+      "24b-guardian-Vanguard-after.jpg",
+      "24b-guardian-Vanguard-repeat-cooldown.jpg"
+    ]
+  },
+  "potential": {
+    "cid": 160008,
+    "status": "BLOCKED_BY_HP_CONDITION",
+    "tooltip": "Can only be used when your HP falls below15%",
+    "actual_hp": "Full bar observed; not deliberately reduced",
+    "equipped": false,
+    "activated": false,
+    "effects_expiry": "UNVERIFIED",
+    "source_owner_correction": "Guardian confirmed HP<15% in exact ENG and existing runtime gate before launch; previous short handoff omitted condition",
+    "evidence": "24b-guardian-Potential-availability.jpg"
+  },
+  "restored": {
+    "slot7": 160004,
+    "other_common_and_primary_unchanged": true,
+    "saved_utc": "2026-11-18T05:02:30.209724+00:00",
+    "evidence": "24b-guardian-VP-original-restored-save.jpg"
+  },
+  "exit": {
+    "normal": true,
+    "disconnected_utc": "2026-11-18T05:03:00.241200+00:00",
+    "fresh_guard": "2026-11-18T08:03:12.4212979+03:00",
+    "BlessCount": 0,
+    "server7336alive": true
+  },
+  "events": [
+    {
+      "utc": "2026-11-18T05:00:17.460955+00:00",
+      "kind": "combat_build_saved",
+      "character_id": 4
+    },
+    {
+      "utc": "2026-11-18T05:00:49.184584+00:00",
+      "kind": "starter_skill_request_decoded",
+      "character_id": 4,
+      "opcode": 95,
+      "connection_id": "d8ab0a2c6434f8bb",
+      "original_skill_id": 100102
+    },
+    {
+      "utc": "2026-11-18T05:00:49.185375+00:00",
+      "kind": "starter_skill_request_normalized",
+      "character_id": 4,
+      "opcode": 95,
+      "connection_id": "d8ab0a2c6434f8bb",
+      "original_skill_id": 100102,
+      "normalized_skill_id": 141081
+    },
+    {
+      "utc": "2026-11-18T05:00:49.812725+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 4,
+      "skill_cid": 141081,
+      "target_sid": 0,
+      "valor": 2
+    },
+    {
+      "utc": "2026-11-18T05:00:51.095667+00:00",
+      "kind": "starter_skill_request_decoded",
+      "character_id": 4,
+      "opcode": 95,
+      "connection_id": "d8ab0a2c6434f8bb",
+      "original_skill_id": 130007
+    },
+    {
+      "utc": "2026-11-18T05:00:51.096722+00:00",
+      "kind": "starter_skill_request_normalized",
+      "character_id": 4,
+      "opcode": 95,
+      "connection_id": "d8ab0a2c6434f8bb",
+      "original_skill_id": 130007,
+      "normalized_skill_id": 160007
+    },
+    {
+      "utc": "2026-11-18T05:00:51.771655+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 4,
+      "skill_cid": 160007,
+      "target_sid": 0,
+      "valor": 0
+    },
+    {
+      "utc": "2026-11-18T05:02:30.209724+00:00",
+      "kind": "combat_build_saved",
+      "character_id": 4
+    },
+    {
+      "utc": "2026-11-18T05:03:00.241200+00:00",
+      "kind": "world_disconnected",
+      "connection_id": "d8ab0a2c6434f8bb"
+    }
+  ]
+}

@@ -1,0 +1,5464 @@
+{
+  "steam_build": 3910747,
+  "server_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "sha256": {
+    "equipment_backup": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98",
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "PCSkillInfo.ENG": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+  },
+  "extracted_skill_conditions": {
+    "210760": {
+      "cid": 210760,
+      "internal_name": "berserker_stance_04_startskill02_finish02_realdata",
+      "class": "berserker",
+      "tooltip": "<font color='#8cd512'>Last Chain Skill</font><br><br>Deals CT_damage damage to enemies in front of you and generates <Skill:$skill.ClassResourceAcquire.0.Count> Anger.<br><br>Increases your Critical Hit rate by 0.1% for each 1% of lost HP.",
+      "name": "Finishing Strike",
+      "skill_info": [
+        {
+          "targeting_type": "non_target",
+          "damage_type": "physical",
+          "applyingType": "self_area"
+        }
+      ]
+    },
+    "522014": {
+      "cid": 522014,
+      "internal_name": "Ma_NormalAttack4",
+      "class": "mage",
+      "tooltip": "Deals CT_damage damage to the enemy and increases the duration of <skillname:Ma_AirShield> by 1 second.<br><br>Restores 5% of maximum Mana when hit by Magic Absorption.",
+      "name": "Lightning Bolt",
+      "skill_info": [
+        {
+          "targeting_type": "object",
+          "damage_type": "magical",
+          "applyingType": "object"
+        }
+      ]
+    },
+    "522160": {
+      "cid": 522160,
+      "internal_name": "Ma_ChainLightning",
+      "class": "mage",
+      "tooltip": "Inflicts CT_damage damage to enemies, then jumping to chained attack against additional nearby enemies. It is linked up to 4 times to inflict damage, and reduces Attack Power by 10% each time it is linked.",
+      "name": "Chain Lightning",
+      "skill_info": [
+        {
+          "targeting_type": "object",
+          "damage_type": "magical",
+          "applyingType": "linked_object"
+        }
+      ]
+    },
+    "522280": {
+      "cid": 522280,
+      "internal_name": "Ma_ThunderBolt",
+      "class": "mage",
+      "tooltip": "Inflicts CT_damage damage in the target area. Applies higher damage as the closer to the central area of range.",
+      "name": "Thunder and Lightning",
+      "skill_info": [
+        {
+          "targeting_type": "point",
+          "damage_type": "magical",
+          "applyingType": "area"
+        }
+      ]
+    },
+    "532010": {
+      "cid": 532010,
+      "internal_name": "Ma_PassiveSkill_01",
+      "class": "mage",
+      "tooltip": "Increases the Critical Hit Rate for Fire Affinity Skills by 3%. It does not apply Passive and additional damage.",
+      "name": "Mastery for Fire Critical Hit",
+      "skill_info": [
+        {
+          "targeting_type": "object",
+          "damage_type": "magical",
+          "applyingType": "object"
+        }
+      ]
+    },
+    "532070": {
+      "cid": 532070,
+      "internal_name": "Ma_PassiveSkill_07",
+      "class": "mage",
+      "tooltip": "Causes enemies to become Electrocuted for 15 seconds with a 100% chance when using <skillname:Ma_ChainLightning> and <skillname:Ma_ThunderBolt>, and with a 50% chance when using <skillname:Ma_NormalAttack4>. Increases Critical Hit rate of the next Ice Affinity skill by 30% for targets that became Electrocuted. This effect only applies to the following single-target Ice Affinity skills.<br><br>Electric Shock can be stacked up to 3 times, and will stun the target for 3 seconds if stacked 3 times.",
+      "name": "Electric Discharge",
+      "skill_info": [
+        {
+          "targeting_type": "object",
+          "damage_type": "magical",
+          "applyingType": "object"
+        }
+      ]
+    },
+    "751140": {
+      "cid": 751140,
+      "internal_name": "paladin_stance_01_startskill03_qte03_realdata",
+      "class": "paladin",
+      "tooltip": "<font color='#8cd512'>Last Chain Skill</font><br><br>Increases your Magic Critical Hit rate by 40% for 5 seconds.",
+      "name": "Fanaticism",
+      "skill_info": [
+        {
+          "targeting_type": "non_target",
+          "damage_type": "magical",
+          "applyingType": "self"
+        }
+      ]
+    },
+    "751430": {
+      "cid": 751430,
+      "internal_name": "paladin_stance_03_startskill03_qte03_realdata",
+      "class": "paladin",
+      "tooltip": "<font color='#8cd512'>Last Chain Skill</font><br><br>Increases your Magic Critical Hit rate by 40% for 5 seconds.",
+      "name": "Fanaticism",
+      "skill_info": [
+        {
+          "targeting_type": "non_target",
+          "damage_type": "magical",
+          "applyingType": "self"
+        }
+      ]
+    },
+    "1310480": {
+      "cid": 1310480,
+      "internal_name": "Assassin_stance_03_startskill01_finish02_realdata",
+      "class": "assassin",
+      "tooltip": "<font color='#8cd512'>Last Chain Skill</font><br><br>Deals CT_damage damage to the enemy, and consumes all Mark of Death to increase skill Critical Hit rate.<br><br>The amount of Mark of Death consumed increases Critical Hit rate by 20% each.<br><br>If there is more than 50 Malevolence or if the Last Chain Skill is used, the amount of Mark of Death consumed will be regained.<br><br>The Euphoria status is applied if 5 Mark of Death is consumed, but the amount of Mark of Death consumed can't be regained.",
+      "name": "Assassinate",
+      "skill_info": [
+        {
+          "targeting_type": "object",
+          "damage_type": "physical",
+          "applyingType": "object"
+        }
+      ]
+    },
+    "1310610": {
+      "cid": 1310610,
+      "internal_name": "Assassin_stance_03_startskill03_finish01_realdata",
+      "class": "assassin",
+      "tooltip": "<font color='#8cd512'>Last Chain Skill</font><br><br>Deals CT_damage damage to the enemy, and consumes all Mark of Death to increase skill Critical Hit rate.<br><br>The amount of Mark of Death consumed increases Critical Hit rate by 20% each.<br><br>If there is more than 50 Malevolence or if the Last Chain Skill is used, the amount of Mark of Death consumed will be regained.<br><br>The Euphoria status is applied if 5 Mark of Death is consumed, but the amount of Mark of Death consumed can't be regained.",
+      "name": "Assassinate",
+      "skill_info": [
+        {
+          "targeting_type": "object",
+          "damage_type": "physical",
+          "applyingType": "object"
+        }
+      ]
+    },
+    "1310970": {
+      "cid": 1310970,
+      "internal_name": "Assassin_stance_05_startskill02_finish02_realdata",
+      "class": "assassin",
+      "tooltip": "<font color='#8cd512'>Last Chain Skill</font><br><br>Deals CT_damage damage to the enemy and consumes all [Mark of Death] to increase Skill Critical Hit rate. Critical Hit rate is increased by 20% for each [Mark of Death] consumed.<br><br>If Malevolence is greater than 50 or if the Last Chain Skill is used, the amount of [Mark of Death] consumed will be regained.<br><br>If 5 [Mark of Death] are consumed, you will gain the [Euphoria] status, but the consumed [Mark of Death] cannot be regained.",
+      "name": "Assassinate",
+      "skill_info": [
+        {
+          "targeting_type": "object",
+          "damage_type": "physical",
+          "applyingType": "object"
+        }
+      ]
+    }
+  },
+  "critical_status_modifiers": [
+    {
+      "cid": 222050,
+      "name": "berserker_parameter_page2_node08_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 222060,
+      "name": "berserker_parameter_page2_node09_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 222070,
+      "name": "berserker_parameter_page2_node10_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 222080,
+      "name": "berserker_parameter_page2_node11_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 222090,
+      "name": "berserker_parameter_page2_node12_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 222100,
+      "name": "berserker_parameter_page2_node13_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 222110,
+      "name": "berserker_parameter_page2_node14_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 222120,
+      "name": "berserker_parameter_page2_node15_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 224130,
+      "name": "berserker_parameter_page4_node14_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 224140,
+      "name": "berserker_parameter_page4_node15_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 233120,
+      "name": "berserker_stance_02_stance_change_complete",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 233121,
+      "name": "berserker_stance_02_stance_change_complete_right_01",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.06",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 233122,
+      "name": "berserker_stance_02_stance_change_complete_right_02",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 233123,
+      "name": "berserker_stance_02_stance_change_complete_right_03",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.08",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 233124,
+      "name": "berserker_stance_02_stance_change_complete_right_04",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.09",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 233125,
+      "name": "berserker_stance_02_stance_change_complete_right_05",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 241010,
+      "name": "berserker_stance_01_startskill01_finish01_realdata_critical",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 241160,
+      "name": "berserker_stance_04_startskill03_finish03_right",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 241161,
+      "name": "berserker_stance_04_startskill03_finish03_right_01",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.125",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 241162,
+      "name": "berserker_stance_04_startskill03_finish03_right_02",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 241163,
+      "name": "berserker_stance_04_startskill03_finish03_right_03",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.175",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 241164,
+      "name": "berserker_stance_04_startskill03_finish03_right_04",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 241165,
+      "name": "berserker_stance_04_startskill03_finish03_right_05",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 250004,
+      "name": "berserker_Tornado_Critical_UP",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 310012,
+      "name": "Assassin_Keyskill_cunning_passive",
+      "duration": "20",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 310013,
+      "name": "Assassin_Keyskill_cripower",
+      "duration": "8",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 350070,
+      "name": "assassin_light_armor_bonus_07",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 350070,
+      "name": "assassin_light_armor_bonus_07",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 350080,
+      "name": "assassin_light_armor_bonus_08",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 350170,
+      "name": "assassin_medium_armor_bonus_07",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 350170,
+      "name": "assassin_medium_armor_bonus_07",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 350180,
+      "name": "assassin_medium_armor_bonus_08",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 413070,
+      "name": "CB1_ranger_abnormalstatus_new0081",
+      "duration": "99",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "200",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 413100,
+      "name": "CB1_ranger_abnormalstatus_new0111",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.015",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 413116,
+      "name": "CB2_ranger_equipment_bonus_07",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 413126,
+      "name": "CB2_ranger_equipment_bonus_17",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 450011,
+      "name": "Mage_stance01_stance_change_complete",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 451110,
+      "name": "Mage_stance01_stance_change_complete_node1",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.24",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 451111,
+      "name": "Mage_stance01_stance_change_complete_node2",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.28",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 451112,
+      "name": "Mage_stance01_stance_change_complete_node3",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.32",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 451113,
+      "name": "Mage_stance01_stance_change_complete_node4",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.36",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 451114,
+      "name": "Mage_stance01_stance_change_complete_node5",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 472050,
+      "name": "mage_parameter_page2_node08_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 472060,
+      "name": "mage_parameter_page2_node09_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 472070,
+      "name": "mage_parameter_page2_node10_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 472080,
+      "name": "mage_parameter_page2_node11_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 472090,
+      "name": "mage_parameter_page2_node12_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 472100,
+      "name": "mage_parameter_page2_node13_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 472110,
+      "name": "mage_parameter_page2_node14_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 472120,
+      "name": "mage_parameter_page2_node15_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 474130,
+      "name": "mage_parameter_page4_node14_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 474140,
+      "name": "mage_parameter_page4_node15_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 600004,
+      "name": "Food_effect_Misc_4",
+      "duration": "1200",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 600004,
+      "name": "Food_effect_Misc_4",
+      "duration": "1200",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 600008,
+      "name": "Food_effect_Misc_8",
+      "duration": "1200",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 600008,
+      "name": "Food_effect_Misc_8",
+      "duration": "1200",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610002,
+      "name": "Food_effect_Meat_2",
+      "duration": "1200",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610002,
+      "name": "Food_effect_Meat_2",
+      "duration": "1200",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610006,
+      "name": "Food_effect_Meat_6",
+      "duration": "1200",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610006,
+      "name": "Food_effect_Meat_6",
+      "duration": "1200",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610010,
+      "name": "Food_effect_Meat_10",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610010,
+      "name": "Food_effect_Meat_10",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610013,
+      "name": "Food_effect_Meat_13",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610013,
+      "name": "Food_effect_Meat_13",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610014,
+      "name": "Food_effect_Meat_14",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610014,
+      "name": "Food_effect_Meat_14",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610015,
+      "name": "Food_effect_Meat_15",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610015,
+      "name": "Food_effect_Meat_15",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610016,
+      "name": "Food_effect_Meat_16",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 610016,
+      "name": "Food_effect_Meat_16",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 620002,
+      "name": "Food_effect_Bread_2",
+      "duration": "1200",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 620002,
+      "name": "Food_effect_Bread_2",
+      "duration": "1200",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 620006,
+      "name": "Food_effect_Bread_6",
+      "duration": "1200",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 620006,
+      "name": "Food_effect_Bread_6",
+      "duration": "1200",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 620010,
+      "name": "Food_effect_Bread_10",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 620010,
+      "name": "Food_effect_Bread_10",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 620014,
+      "name": "Food_effect_Bread_14",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 620014,
+      "name": "Food_effect_Bread_14",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640001,
+      "name": "Food_effect_Special_1",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640001,
+      "name": "Food_effect_Special_1",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640004,
+      "name": "Food_effect_Special_4",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640004,
+      "name": "Food_effect_Special_4",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640012,
+      "name": "Food_effect_Special_12",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640012,
+      "name": "Food_effect_Special_12",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640024,
+      "name": "food_effect_eggmuffin_chilly",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640024,
+      "name": "food_effect_eggmuffin_chilly",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640039,
+      "name": "food_effect_steak_chilly",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640039,
+      "name": "food_effect_steak_chilly",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640051,
+      "name": "food_effect_sherbet_chilly",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640051,
+      "name": "food_effect_sherbet_chilly",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640060,
+      "name": "food_effect_eggmuffin_chilly_lv2",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640060,
+      "name": "food_effect_eggmuffin_chilly_lv2",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640075,
+      "name": "food_effect_steak_chilly_lv2",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.055",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640075,
+      "name": "food_effect_steak_chilly_lv2",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.055",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640087,
+      "name": "food_effect_sherbet_chilly_lv2",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640087,
+      "name": "food_effect_sherbet_chilly_lv2",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640096,
+      "name": "food_effect_eggmuffin_chilly_lv3",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640096,
+      "name": "food_effect_eggmuffin_chilly_lv3",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640111,
+      "name": "food_effect_steak_chilly_lv3",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.055",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640111,
+      "name": "food_effect_steak_chilly_lv3",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.055",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640123,
+      "name": "food_effect_sherbet_chilly_lv3",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640123,
+      "name": "food_effect_sherbet_chilly_lv3",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640137,
+      "name": "food_effect_beefpate_chilly_uncommon",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640137,
+      "name": "food_effect_beefpate_chilly_uncommon",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640161,
+      "name": "food_effect_beefpate_chilly_uncommon_lv2",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640161,
+      "name": "food_effect_beefpate_chilly_uncommon_lv2",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640185,
+      "name": "food_effect_beefpate_chilly_uncommon_lv3",
+      "duration": "1800",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 640185,
+      "name": "food_effect_beefpate_chilly_uncommon_lv3",
+      "duration": "1800",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700106,
+      "name": "item_Lgnd_opt_106",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700107,
+      "name": "item_Lgnd_opt_107",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "1.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700108,
+      "name": "item_Lgnd_opt_108",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700109,
+      "name": "item_Lgnd_opt_109",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "2.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700110,
+      "name": "item_Lgnd_opt_110",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700137,
+      "name": "item_Lgnd_opt_137",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700138,
+      "name": "item_Lgnd_opt_138",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700139,
+      "name": "item_Lgnd_opt_139",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700140,
+      "name": "item_Lgnd_opt_140",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700141,
+      "name": "item_Lgnd_opt_141",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.06",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700142,
+      "name": "item_Lgnd_opt_142",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700143,
+      "name": "item_Lgnd_opt_143",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "1.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700144,
+      "name": "item_Lgnd_opt_144",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700145,
+      "name": "item_Lgnd_opt_145",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "2.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 700146,
+      "name": "item_Lgnd_opt_146",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 710063,
+      "name": "item_Lgnd_opt_necklace_balance",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "inc",
+      "value": "2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 710064,
+      "name": "item_Lgnd_opt_ring_balance",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "inc",
+      "value": "2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 710065,
+      "name": "item_Lgnd_opt_necklace_critical",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 710066,
+      "name": "item_Lgnd_opt_ring_critical",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7400121,
+      "name": "item_Set_opt_Paladin_02_001_active",
+      "duration": "7",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7400261,
+      "name": "item_Set_opt_Paladin_02_002_active",
+      "duration": "7",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7400401,
+      "name": "item_Set_opt_Paladin_02_003_active",
+      "duration": "7",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7400541,
+      "name": "item_Set_opt_Paladin_02_004_active",
+      "duration": "9",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7400681,
+      "name": "item_Set_opt_Paladin_02_005_active",
+      "duration": "9",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7400871,
+      "name": "item_Set_opt_Paladin_02_006_active",
+      "duration": "11",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7401021,
+      "name": "item_Set_opt_Paladin_02_007_active",
+      "duration": "11",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7410090,
+      "name": "item_Set_opt_Assassin_A_003",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7410210,
+      "name": "item_Set_opt_Assassin_A_005",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7410300,
+      "name": "item_Set_opt_Assassin_B_006",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "inc",
+      "value": "37",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7410360,
+      "name": "item_Set_opt_Ranger_B_006",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "inc",
+      "value": "37",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7410410,
+      "name": "item_Set_opt_Assassin_A_007",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7500030,
+      "name": "item_Set_opt_AccessoryLv45_01_003",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7500490,
+      "name": "item_Set_opt_AccessoryLv45_06_003",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600080,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_001",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.005",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600080,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_001",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.005",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600080,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_001",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600081,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_002",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600081,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_002",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600081,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_002",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600082,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_003",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.015",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600082,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_003",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.015",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600082,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_003",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600083,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_004",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600083,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_004",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600083,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_004",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600084,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_005",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.025",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600084,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_005",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.025",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600084,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_005",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600085,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_006",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600085,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_006",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600085,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_006",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600086,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_007",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.035",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600086,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_007",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.035",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600086,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_007",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600087,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_008",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600087,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_008",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600087,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_008",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "7",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600088,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_009",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.045",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600088,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_009",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.045",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600088,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_009",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "8",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600089,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_010",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600089,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_010",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600089,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_010",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "9",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600090,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_011",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.06",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600090,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_011",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.06",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600090,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_011",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600091,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_012",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600091,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_012",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600091,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_012",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "11",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600092,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_013",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.08",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600092,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_013",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.08",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600092,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_013",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "12",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600093,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_014",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.09",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600093,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_014",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.09",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600093,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_014",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "14",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600094,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_015",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600094,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_015",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600094,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_015",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "16",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600095,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_016",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.12",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600095,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_016",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.12",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7600095,
+      "name": "item_opt_ACC_Bracelet_rare_H_07_016",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601280,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_001",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.001",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601281,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_002",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.003",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601282,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_003",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.005",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601283,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_004",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.007",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601284,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_005",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.009",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601285,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_006",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.012",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601286,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_007",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.015",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601287,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_008",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.018",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601288,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_009",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.022",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601289,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_010",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.026",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601290,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_011",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601291,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_012",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.035",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601292,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_013",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601293,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_014",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.045",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601294,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_015",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7601295,
+      "name": "item_opt_ACC_Bracelet_rare_H_25_016",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.06",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4120300,
+      "name": "Ra_Keyskill3#1",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4320500,
+      "name": "Ra_CriticalAmplification#1",
+      "duration": "0",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4321230,
+      "name": "Ra_Secure_Position",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4321230,
+      "name": "Ra_Secure_Position",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101220,
+      "name": "Ranger_Long_Charge_Stance_B_Change",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101221,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Left_01",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101222,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Left_02",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101223,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Left_03",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101224,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Left_04",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101225,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Left_05",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101226,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Right_01",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101227,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Right_02",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101228,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Right_03",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101229,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Right_04",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4101230,
+      "name": "Ranger_Long_Charge_Stance_B_Change_Right_05",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002035,
+      "name": "Stance_B_StanceSkill_01_QTESkill_02_Mark_RightNode_01",
+      "duration": "0.35",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002036,
+      "name": "Stance_B_StanceSkill_01_QTESkill_02_Mark_RightNode_02",
+      "duration": "0.35",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002037,
+      "name": "Stance_B_StanceSkill_01_QTESkill_02_Mark_RightNode_03",
+      "duration": "0.35",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "7",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002038,
+      "name": "Stance_B_StanceSkill_01_QTESkill_02_Mark_RightNode_04",
+      "duration": "0.35",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "8",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002039,
+      "name": "Stance_B_StanceSkill_01_QTESkill_02_Mark_RightNode_05",
+      "duration": "0.35",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002055,
+      "name": "Stance_B_StanceSkill_01_QTESkill_04_TakeAimShooting_charging_RightNode_01",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002056,
+      "name": "Stance_B_StanceSkill_01_QTESkill_04_TakeAimShooting_charging_RightNode_02",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002057,
+      "name": "Stance_B_StanceSkill_01_QTESkill_04_TakeAimShooting_charging_RightNode_03",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002058,
+      "name": "Stance_B_StanceSkill_01_QTESkill_04_TakeAimShooting_charging_RightNode_04",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002059,
+      "name": "Stance_B_StanceSkill_01_QTESkill_04_TakeAimShooting_charging_RightNode_05",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002110,
+      "name": "Stance_B_StanceSkill_02_TakeAimShooting_charging_LeftNode_01",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002111,
+      "name": "Stance_B_StanceSkill_02_TakeAimShooting_charging_LeftNode_02",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002112,
+      "name": "Stance_B_StanceSkill_02_TakeAimShooting_charging_LeftNode_03",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002113,
+      "name": "Stance_B_StanceSkill_02_TakeAimShooting_charging_LeftNode_04",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4002114,
+      "name": "Stance_B_StanceSkill_02_TakeAimShooting_charging_LeftNode_05",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003045,
+      "name": "Stance_C_StanceSkill_01_QTESkill_03_MovingShot_RightNode_01",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003046,
+      "name": "Stance_C_StanceSkill_01_QTESkill_03_MovingShot_RightNode_02",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.075",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003047,
+      "name": "Stance_C_StanceSkill_01_QTESkill_03_MovingShot_RightNode_03",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003048,
+      "name": "Stance_C_StanceSkill_01_QTESkill_03_MovingShot_RightNode_04",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.125",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003049,
+      "name": "Stance_C_StanceSkill_01_QTESkill_03_MovingShot_RightNode_05",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003215,
+      "name": "Stance_C_StanceSkill_03_PushAndExhaust_RightNode_01",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003216,
+      "name": "Stance_C_StanceSkill_03_PushAndExhaust_RightNode_02",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.06",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003217,
+      "name": "Stance_C_StanceSkill_03_PushAndExhaust_RightNode_03",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.09",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003218,
+      "name": "Stance_C_StanceSkill_03_PushAndExhaust_RightNode_04",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.12",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4003219,
+      "name": "Stance_C_StanceSkill_03_PushAndExhaust_RightNode_05",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004110,
+      "name": "Stance_D_StanceSkill_02_Sniping_charging_LeftNode_01",
+      "duration": "3",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004111,
+      "name": "Stance_D_StanceSkill_02_Sniping_charging_LeftNode_02",
+      "duration": "3",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "12",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004112,
+      "name": "Stance_D_StanceSkill_02_Sniping_charging_LeftNode_03",
+      "duration": "3",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "14",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004113,
+      "name": "Stance_D_StanceSkill_02_Sniping_charging_LeftNode_04",
+      "duration": "3",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "16",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004114,
+      "name": "Stance_D_StanceSkill_02_Sniping_charging_LeftNode_05",
+      "duration": "3",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "18",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004209,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_CriticalUP",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004210,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_LeftNode_01",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004211,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_LeftNode_02",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.35",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004212,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_LeftNode_03",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004213,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_LeftNode_04",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.45",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004214,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_LeftNode_05",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004215,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_RightNode_01",
+      "duration": "6",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004216,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_RightNode_02",
+      "duration": "7",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004217,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_RightNode_03",
+      "duration": "8",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004218,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_RightNode_04",
+      "duration": "9",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004219,
+      "name": "Stance_D_StanceSkill_03_VictoryContract_RightNode_05",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004250,
+      "name": "Stance_D_StanceSkill_03_QTESkill_04_VictoryShot_CriticalPower",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004251,
+      "name": "Stance_D_StanceSkill_03_QTESkill_04_VictoryShot_RightNode_01",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004252,
+      "name": "Stance_D_StanceSkill_03_QTESkill_04_VictoryShot_RightNode_02",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004253,
+      "name": "Stance_D_StanceSkill_03_QTESkill_04_VictoryShot_RightNode_03",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.35",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004254,
+      "name": "Stance_D_StanceSkill_03_QTESkill_04_VictoryShot_RightNode_04",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.35",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004255,
+      "name": "Stance_D_StanceSkill_03_QTESkill_04_VictoryShot_RightNode_05",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.35",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004312,
+      "name": "Stance_D_StanceSkill_03_QTESkill_06_FortuneCookie_Critical_Hit",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004313,
+      "name": "Stance_D_StanceSkill_03_QTESkill_06_FortuneCookie_Ordinary_Hit",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004360,
+      "name": "Stance_E_StanceSkill_03_Hideout_CriticalChance_RightNode_01",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004361,
+      "name": "Stance_E_StanceSkill_03_Hideout_CriticalChance_RightNode_02",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.08",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004362,
+      "name": "Stance_E_StanceSkill_03_Hideout_CriticalChance_RightNode_03",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.12",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004363,
+      "name": "Stance_E_StanceSkill_03_Hideout_CriticalChance_RightNode_04",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.16",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4004364,
+      "name": "Stance_E_StanceSkill_03_Hideout_CriticalChance_RightNode_05",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040030,
+      "name": "NonStance_A_DodgeMove_CriticalPower_Middle_01",
+      "duration": "1",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.80",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040031,
+      "name": "NonStance_A_DodgeMove_CriticalPower_Middle_02",
+      "duration": "1",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.85",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040032,
+      "name": "NonStance_A_DodgeMove_CriticalPower_Middle_03",
+      "duration": "1.5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.85",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040033,
+      "name": "NonStance_A_DodgeMove_CriticalPower_Middle_04",
+      "duration": "2",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.85",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040034,
+      "name": "NonStance_A_DodgeMove_CriticalPower_Middle_05",
+      "duration": "2",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.90",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040140,
+      "name": "NonStance_B_Charging_Focus_CriticalPower_Bottom_01",
+      "duration": "2",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.60",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040141,
+      "name": "NonStance_B_Charging_Focus_CriticalPower_Bottom_02",
+      "duration": "2",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.70",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040142,
+      "name": "NonStance_B_Charging_Focus_CriticalPower_Bottom_03",
+      "duration": "2.5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.70",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040143,
+      "name": "NonStance_B_Charging_Focus_CriticalPower_Bottom_04",
+      "duration": "2.5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.80",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040144,
+      "name": "NonStance_B_Charging_Focus_CriticalPower_Bottom_05",
+      "duration": "2.5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040620,
+      "name": "NonStance_G_SmokeBomb_CriticalPower_Top_01",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040621,
+      "name": "NonStance_G_SmokeBomb_CriticalPower_Top_02",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040622,
+      "name": "NonStance_G_SmokeBomb_CriticalPower_Top_03",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040623,
+      "name": "NonStance_G_SmokeBomb_CriticalPower_Top_04",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4040624,
+      "name": "NonStance_G_SmokeBomb_CriticalPower_Top_05",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4501080,
+      "name": "Ranger_Parameter_Growth_Page1_Node_08",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4501090,
+      "name": "Ranger_Parameter_Growth_Page1_Node_09",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4501100,
+      "name": "Ranger_Parameter_Growth_Page1_Node_10",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4501110,
+      "name": "Ranger_Parameter_Growth_Page1_Node_11",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4501120,
+      "name": "Ranger_Parameter_Growth_Page1_Node_12",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4501130,
+      "name": "Ranger_Parameter_Growth_Page1_Node_13",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4501140,
+      "name": "Ranger_Parameter_Growth_Page1_Node_14",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4501150,
+      "name": "Ranger_Parameter_Growth_Page1_Select_Node_15",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4503140,
+      "name": "Ranger_Parameter_Growth_Page3_Node_14",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 4503150,
+      "name": "Ranger_Parameter_Growth_Page3_Select_Node_15",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7000761,
+      "name": "item_Lgnd_opt_076_1",
+      "duration": "2",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7000771,
+      "name": "item_Lgnd_opt_077_1",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7000781,
+      "name": "item_Lgnd_opt_078_1",
+      "duration": "4",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7000791,
+      "name": "item_Lgnd_opt_079_1",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7000801,
+      "name": "item_Lgnd_opt_080_1",
+      "duration": "6",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7511050,
+      "name": "paladin_parameter_page2_node08_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7511060,
+      "name": "paladin_parameter_page2_node09_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7511070,
+      "name": "paladin_parameter_page2_node10_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7511080,
+      "name": "paladin_parameter_page2_node11_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7511090,
+      "name": "paladin_parameter_page2_node12_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7511100,
+      "name": "paladin_parameter_page2_node13_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7511110,
+      "name": "paladin_parameter_page2_node14_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7511120,
+      "name": "paladin_parameter_page2_node15_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7513130,
+      "name": "paladin_parameter_page4_node14_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7513140,
+      "name": "paladin_parameter_page4_node15_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541006,
+      "name": "paladin_stance_01_startskill03_qte03_abnormal",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541007,
+      "name": "paladin_stance_01_startskill03_qte03_left1",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.45",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541008,
+      "name": "paladin_stance_01_startskill03_qte03_left2",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541009,
+      "name": "paladin_stance_01_startskill03_qte03_left3",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.55",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541010,
+      "name": "paladin_stance_01_startskill03_qte03_left4",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541011,
+      "name": "paladin_stance_01_startskill03_qte03_left5",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.65",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7521063,
+      "name": "paladin_stance_03_startskill03_qte03_abnormal",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541024,
+      "name": "paladin_stance_03_startskill03_qte03_left1",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.45",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541025,
+      "name": "paladin_stance_03_startskill03_qte03_left2",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541026,
+      "name": "paladin_stance_03_startskill03_qte03_left3",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.55",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541027,
+      "name": "paladin_stance_03_startskill03_qte03_left4",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 7541028,
+      "name": "paladin_stance_03_startskill03_qte03_left5",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.65",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 8500211,
+      "name": "mystic_water_blossom_2",
+      "duration": "2.5",
+      "param_type": "critical_rating",
+      "param_change_type": "percent_inc",
+      "value": "30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 24300014,
+      "name": "J11_TreeKill_Buff_01",
+      "duration": "60",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 24300014,
+      "name": "J11_TreeKill_Buff_01",
+      "duration": "60",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 24300015,
+      "name": "J11_TreeKill_Buff_02",
+      "duration": "60",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 24300015,
+      "name": "J11_TreeKill_Buff_02",
+      "duration": "60",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 24300016,
+      "name": "J11_TreeKill_Buff_03",
+      "duration": "60",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 24300016,
+      "name": "J11_TreeKill_Buff_03",
+      "duration": "60",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 91002312,
+      "name": "K08_Ghost_Deer_01",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 91002338,
+      "name": "Col_FMach_Buff_MS",
+      "duration": "60",
+      "param_type": "critical_chance",
+      "param_change_type": "percent_inc",
+      "value": "20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 91002341,
+      "name": "Col_Monkey_Pup",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 91002344,
+      "name": "Col_Monkey_EverybodyCoconut",
+      "duration": "30",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 91002355,
+      "name": "Col_02_FMach_Buff_MS",
+      "duration": "60",
+      "param_type": "critical_chance",
+      "param_change_type": "percent_inc",
+      "value": "20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 91002404,
+      "name": "H09_BossBandit_Elite_SK_04",
+      "duration": "30",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 99300004,
+      "name": "K11_0LevelTeaser_guardian_skill_Special",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 99300087,
+      "name": "K11_0LevelTeaser_LongSelfBuff",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 99300088,
+      "name": "K11_0LevelTeaser_SelfBuff",
+      "duration": "20",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 99300096,
+      "name": "K11_0LevelTeaser_DungeonDealer",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 99300098,
+      "name": "K11_0LevelTeaser_Defence_Critical_inc",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 99399395,
+      "name": "DG_C1_OptimizationBuff_A",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 99399396,
+      "name": "DG_C1_StatBuff_Long",
+      "duration": "600",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 80000990,
+      "name": "item_PvE_armor_epic_45_set_02_5piece",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 80001050,
+      "name": "item_PvE_armor_epic_45_set_04_5piece",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 80001080,
+      "name": "item_PvE_armor_epic_45_set_05_5piece",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 80001110,
+      "name": "item_PvE_armor_epic_45_set_06_5piece",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 9999984,
+      "name": "RO_Reward_buff_01",
+      "duration": "7200",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 9999984,
+      "name": "RO_Reward_buff_01",
+      "duration": "7200",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 9999985,
+      "name": "RO_Reward_buff_02",
+      "duration": "7200",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 9999985,
+      "name": "RO_Reward_buff_02",
+      "duration": "7200",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001007,
+      "name": "partyeffect_combat_class_mage",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001007,
+      "name": "partyeffect_combat_class_mage",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001015,
+      "name": "partyeffect_combat_2class_range_power",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001015,
+      "name": "partyeffect_combat_2class_range_power",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001024,
+      "name": "partyeffect_combat_2class_attack_critical_attach",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001024,
+      "name": "partyeffect_combat_2class_attack_critical_attach",
+      "duration": "3",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001042,
+      "name": "partyeffect_combat_all_critical_01",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.017",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001042,
+      "name": "partyeffect_combat_all_critical_01",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.017",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001043,
+      "name": "partyeffect_combat_all_critical_02",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.025",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001043,
+      "name": "partyeffect_combat_all_critical_02",
+      "duration": "0",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.025",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 120001043,
+      "name": "partyeffect_combat_all_critical_02",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1410003,
+      "name": "guardian_stance01_stance_change_complete",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1410021,
+      "name": "guardian_stance01_stance_change_complete_01",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.22",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1410022,
+      "name": "guardian_stance01_stance_change_complete_02",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.24",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1410023,
+      "name": "guardian_stance01_stance_change_complete_03",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.26",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1410024,
+      "name": "guardian_stance01_stance_change_complete_04",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.28",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1410025,
+      "name": "guardian_stance01_stance_change_complete_05",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440021,
+      "name": "guardian_parameter_page2_node08_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440022,
+      "name": "guardian_parameter_page2_node09_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440023,
+      "name": "guardian_parameter_page2_node10_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440024,
+      "name": "guardian_parameter_page2_node11_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440025,
+      "name": "guardian_parameter_page2_node12_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440026,
+      "name": "guardian_parameter_page2_node13_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440027,
+      "name": "guardian_parameter_page2_node14_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440028,
+      "name": "guardian_parameter_page2_node15_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440061,
+      "name": "guardian_parameter_page4_node14_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1440062,
+      "name": "guardian_parameter_page4_node15_paramgrowth",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1420103,
+      "name": "Guardian_Stance_02_QTE_11A_realdata_right1",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1420104,
+      "name": "Guardian_Stance_02_QTE_11A_realdata_right2",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1420105,
+      "name": "Guardian_Stance_02_QTE_11A_realdata_right3",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1420106,
+      "name": "Guardian_Stance_02_QTE_11A_realdata_right4",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1420107,
+      "name": "Guardian_Stance_02_QTE_11A_realdata_right5",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350016,
+      "name": "Assassin_stance01_stance_change_complete",
+      "duration": "7",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350017,
+      "name": "Assassin_stance01_stance_change_complete_node1",
+      "duration": "7",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.18",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350018,
+      "name": "Assassin_stance01_stance_change_complete_node2",
+      "duration": "7",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.21",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350019,
+      "name": "Assassin_stance01_stance_change_complete_node3",
+      "duration": "7",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.24",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350020,
+      "name": "Assassin_stance01_stance_change_complete_node4",
+      "duration": "7",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.27",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350021,
+      "name": "Assassin_stance01_stance_change_complete_node5",
+      "duration": "7",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350050,
+      "name": "Assassin_stance02_passive_abnormal",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "dec",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350051,
+      "name": "Assassin_stance02_passive_abnormal_node1",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "dec",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350052,
+      "name": "Assassin_stance02_passive_abnormal_node2",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "dec",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350053,
+      "name": "Assassin_stance02_passive_abnormal_node3",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "dec",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350054,
+      "name": "Assassin_stance02_passive_abnormal_node4",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "dec",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350055,
+      "name": "Assassin_stance02_passive_abnormal_node5",
+      "duration": "0",
+      "param_type": "critical_chance",
+      "param_change_type": "dec",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350106,
+      "name": "Assassin_stance03_stance_change_complete",
+      "duration": "7",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350107,
+      "name": "Assassin_stance03_stance_change_complete_node1",
+      "duration": "7",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "8",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350108,
+      "name": "Assassin_stance03_stance_change_complete_node2",
+      "duration": "7",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "11",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350109,
+      "name": "Assassin_stance03_stance_change_complete_node3",
+      "duration": "7",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "14",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350110,
+      "name": "Assassin_stance03_stance_change_complete_node4",
+      "duration": "7",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "17",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350111,
+      "name": "Assassin_stance03_stance_change_complete_node5",
+      "duration": "7",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350256,
+      "name": "Assassin_stance06_stance_change_complete",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350257,
+      "name": "Assassin_stance06_stance_change_complete_node1",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.24",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350258,
+      "name": "Assassin_stance06_stance_change_complete_node2",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.28",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350259,
+      "name": "Assassin_stance06_stance_change_complete_node3",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.32",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350260,
+      "name": "Assassin_stance06_stance_change_complete_node4",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.36",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350261,
+      "name": "Assassin_stance06_stance_change_complete_node5",
+      "duration": "8",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "0.4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321032,
+      "name": "Assassin_Parameter_Growth_Page1_Node_08",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321033,
+      "name": "Assassin_Parameter_Growth_Page1_Node_09",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321034,
+      "name": "Assassin_Parameter_Growth_Page1_Node_10",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321035,
+      "name": "Assassin_Parameter_Growth_Page1_Node_11",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321036,
+      "name": "Assassin_Parameter_Growth_Page1_Node_12",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321037,
+      "name": "Assassin_Parameter_Growth_Page1_Node_13",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321038,
+      "name": "Assassin_Parameter_Growth_Page1_Node_14",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321039,
+      "name": "Assassin_Parameter_Growth_Page1_Select_Node_15",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321071,
+      "name": "Assassin_Parameter_Growth_Page3_Node_14",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321072,
+      "name": "Assassin_Parameter_Growth_Page3_Select_Node_15",
+      "duration": "0",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321080,
+      "name": "Assassin_NonStance_01_Node02_Upgrade_01",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321081,
+      "name": "Assassin_NonStance_01_Node02_Upgrade_02",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321082,
+      "name": "Assassin_NonStance_01_Node02_Upgrade_03",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321083,
+      "name": "Assassin_NonStance_01_Node02_Upgrade_04",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321084,
+      "name": "Assassin_NonStance_01_Node02_Upgrade_05",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.40",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321136,
+      "name": "Assassin_NonStance_04_Node02_Upgrade_01_1",
+      "duration": "2",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321137,
+      "name": "Assassin_NonStance_04_Node02_Upgrade_02_1",
+      "duration": "3",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321138,
+      "name": "Assassin_NonStance_04_Node02_Upgrade_03_1",
+      "duration": "4",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321139,
+      "name": "Assassin_NonStance_04_Node02_Upgrade_04_1",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321185,
+      "name": "Assassin_NonStance_08_Node02_Upgrade_01",
+      "duration": "6",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321186,
+      "name": "Assassin_NonStance_08_Node02_Upgrade_02",
+      "duration": "6",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.40",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321187,
+      "name": "Assassin_NonStance_08_Node02_Upgrade_03",
+      "duration": "6",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.40",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321188,
+      "name": "Assassin_NonStance_08_Node02_Upgrade_04",
+      "duration": "6",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.40",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321189,
+      "name": "Assassin_NonStance_08_Node02_Upgrade_05",
+      "duration": "9",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.40",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321195,
+      "name": "Assassin_passive_Cri",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321196,
+      "name": "Assassin_passive_node1_Cri",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.17",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321197,
+      "name": "Assassin_passive_node2_Cri",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.19",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321198,
+      "name": "Assassin_passive_node3_Cri",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.21",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321199,
+      "name": "Assassin_passive_node4_Cri",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.23",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321200,
+      "name": "Assassin_passive_node5_Cri",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350310,
+      "name": "Assassin_stance01_change_reinforce",
+      "duration": "10",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "50",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 1350314,
+      "name": "Assassin_stance05_change_reinforce",
+      "duration": "10",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321362,
+      "name": "Assassin_passive_Hide_Cri",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321383,
+      "name": "Assassin_stance_node_critical_chance_common_01",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321384,
+      "name": "Assassin_stance_node_critical_chance_common_02",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.06",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321385,
+      "name": "Assassin_stance_node_critical_chance_common_03",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.09",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321386,
+      "name": "Assassin_stance_node_critical_chance_common_04",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.12",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321387,
+      "name": "Assassin_stance_node_critical_chance_common_05",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321388,
+      "name": "Assassin_stance_node_critical_power_common_01",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321389,
+      "name": "Assassin_stance_node_critical_power_common_02",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321390,
+      "name": "Assassin_stance_node_critical_power_common_03",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321391,
+      "name": "Assassin_stance_node_critical_power_common_04",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 321392,
+      "name": "Assassin_stance_node_critical_power_common_05",
+      "duration": "5",
+      "param_type": "critical_power",
+      "param_change_type": "percent_inc",
+      "value": "25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 991010,
+      "name": "dungeon_reward_specialpotion_4",
+      "duration": "5",
+      "param_type": "spell_critical_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "cid": 991010,
+      "name": "dungeon_reward_specialpotion_4",
+      "duration": "5",
+      "param_type": "critical_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    }
+  ],
+  "status_groups_by_field": {
+    "critical_chance": {
+      "inc": 219,
+      "percent_inc": 2,
+      "dec": 6
+    },
+    "critical_modifier": {},
+    "critical_power": {
+      "percent_inc": 94,
+      "inc": 35
+    },
+    "critical_rating": {
+      "percent_inc": 13,
+      "inc": 6
+    },
+    "spell_critical_chance": {
+      "inc": 80
+    }
+  },
+  "key_statuses": {
+    "233120": {
+      "cid": 233120,
+      "name": "berserker_stance_02_stance_change_complete",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "critical_chance",
+          "param_change_type": "inc",
+          "value": "0.05",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "350170": {
+      "cid": 350170,
+      "name": "assassin_medium_armor_bonus_07",
+      "duration": "0",
+      "modifiers": [
+        {
+          "param_type": "critical_power",
+          "param_change_type": "inc",
+          "value": "0.1",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "critical_chance",
+          "param_change_type": "inc",
+          "value": "0.02",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "450011": {
+      "cid": 450011,
+      "name": "Mage_stance01_stance_change_complete",
+      "duration": "8",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.2",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "4101220": {
+      "cid": 4101220,
+      "name": "Ranger_Long_Charge_Stance_B_Change",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "critical_chance",
+          "param_change_type": "inc",
+          "value": "0.15",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541006": {
+      "cid": 7541006,
+      "name": "paladin_stance_01_startskill03_qte03_abnormal",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.4",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541007": {
+      "cid": 7541007,
+      "name": "paladin_stance_01_startskill03_qte03_left1",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.45",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541008": {
+      "cid": 7541008,
+      "name": "paladin_stance_01_startskill03_qte03_left2",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.5",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541009": {
+      "cid": 7541009,
+      "name": "paladin_stance_01_startskill03_qte03_left3",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.55",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541010": {
+      "cid": 7541010,
+      "name": "paladin_stance_01_startskill03_qte03_left4",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.6",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541011": {
+      "cid": 7541011,
+      "name": "paladin_stance_01_startskill03_qte03_left5",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.65",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7521063": {
+      "cid": 7521063,
+      "name": "paladin_stance_03_startskill03_qte03_abnormal",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.4",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541024": {
+      "cid": 7541024,
+      "name": "paladin_stance_03_startskill03_qte03_left1",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.45",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541025": {
+      "cid": 7541025,
+      "name": "paladin_stance_03_startskill03_qte03_left2",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.5",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541026": {
+      "cid": 7541026,
+      "name": "paladin_stance_03_startskill03_qte03_left3",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.55",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541027": {
+      "cid": 7541027,
+      "name": "paladin_stance_03_startskill03_qte03_left4",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.6",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7541028": {
+      "cid": 7541028,
+      "name": "paladin_stance_03_startskill03_qte03_left5",
+      "duration": "5",
+      "modifiers": [
+        {
+          "param_type": "spell_critical_chance",
+          "param_change_type": "inc",
+          "value": "0.65",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "1410003": {
+      "cid": 1410003,
+      "name": "guardian_stance01_stance_change_complete",
+      "duration": "10",
+      "modifiers": [
+        {
+          "param_type": "critical_chance",
+          "param_change_type": "inc",
+          "value": "0.2",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "1350016": {
+      "cid": 1350016,
+      "name": "Assassin_stance01_stance_change_complete",
+      "duration": "7",
+      "modifiers": [
+        {
+          "param_type": "critical_chance",
+          "param_change_type": "inc",
+          "value": "0.15",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "1350050": {
+      "cid": 1350050,
+      "name": "Assassin_stance02_passive_abnormal",
+      "duration": "0",
+      "modifiers": [
+        {
+          "param_type": "critical_chance",
+          "param_change_type": "dec",
+          "value": "0.05",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "1350310": {
+      "cid": 1350310,
+      "name": "Assassin_stance01_change_reinforce",
+      "duration": "10",
+      "modifiers": [
+        {
+          "param_type": "critical_power",
+          "param_change_type": "percent_inc",
+          "value": "50",
+          "modifyHPorMP": "true"
+        }
+      ]
+    }
+  },
+  "live_hero_offline_gear": {
+    "Hierionguard": {
+      "item_count": 9,
+      "direct_critical_item_fields": []
+    },
+    "Rrr": {
+      "item_count": 4,
+      "direct_critical_item_fields": []
+    },
+    "Bobby": {
+      "item_count": 4,
+      "direct_critical_item_fields": []
+    },
+    "Paladin": {
+      "item_count": 8,
+      "direct_critical_item_fields": []
+    },
+    "MagePedik": {
+      "item_count": 4,
+      "direct_critical_item_fields": []
+    },
+    "atsasin": {
+      "item_count": 5,
+      "direct_critical_item_fields": []
+    }
+  },
+  "historical_control": {
+    "class": "assassin",
+    "level": 45,
+    "rating": 270,
+    "tooltip_chance_share": 0.0928,
+    "tooltip_damage_multiplier": 2.3,
+    "conditional_known_modifier_from_3910747_status_350170": {
+      "critical_chance_inc": 0.02,
+      "critical_power_inc": 0.1
+    },
+    "remaining_chance_percentage_points_if_same_set_modifier_and_additive": 7.28,
+    "unexplained_after_v3_one_percent_and_conditional_set_chance_pp": 6.28,
+    "qualification": "Older recording. Equality of status numeric values across Steam revisions and absence of other effects remain unproven."
+  },
+  "critical_power_units": {
+    "input_sha256": {
+      "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+      "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+      "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+      "WorldInfo.xml": "68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa",
+      "PCSkillInfo.ENG": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f",
+      "PCSkillInfo.KOR": "3cd89f61f8a304e411d20299704c305887fbe4bf055cef9f2c01e13c087a66ca",
+      "AbnormalStatusInfo.ENG": "9547cfc5ef2218136f4204d9f2c32412d1631d6cbad3bfeac9f83fefbed4a6d4",
+      "ItemInfo.ENG": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b"
+    },
+    "range_counts": {
+      "fractional_inc": 30,
+      "integral_inc": 5,
+      "percent_inc": 94,
+      "smallest_fractional_inc": "0.01",
+      "largest_fractional_inc": "0.5"
+    },
+    "legend_calibration": [
+      {
+        "legend_id": 1136,
+        "status_id": 700137,
+        "link_name": "item_Lgnd_opt_137",
+        "operation": "inc",
+        "input_to_critical_power": "0.02",
+        "item_english": {
+          "line": 21690,
+          "description": "Increases Critical Hit Damage by 2%"
+        },
+        "status_line": 5326
+      },
+      {
+        "legend_id": 1137,
+        "status_id": 700138,
+        "link_name": "item_Lgnd_opt_138",
+        "operation": "inc",
+        "input_to_critical_power": "0.03",
+        "item_english": {
+          "line": 21691,
+          "description": "Increases Critical Hit Damage by 3%"
+        },
+        "status_line": 5329
+      },
+      {
+        "legend_id": 1138,
+        "status_id": 700139,
+        "link_name": "item_Lgnd_opt_139",
+        "operation": "inc",
+        "input_to_critical_power": "0.04",
+        "item_english": {
+          "line": 21692,
+          "description": "Increases Critical Hit Damage by 4%"
+        },
+        "status_line": 5332
+      },
+      {
+        "legend_id": 1139,
+        "status_id": 700140,
+        "link_name": "item_Lgnd_opt_140",
+        "operation": "inc",
+        "input_to_critical_power": "0.05",
+        "item_english": {
+          "line": 21693,
+          "description": "Increases Critical Hit Damage by 5%"
+        },
+        "status_line": 5335
+      },
+      {
+        "legend_id": 1140,
+        "status_id": 700141,
+        "link_name": "item_Lgnd_opt_141",
+        "operation": "inc",
+        "input_to_critical_power": "0.06",
+        "item_english": {
+          "line": 21694,
+          "description": "Increases Critical Hit Damage by 6%"
+        },
+        "status_line": 5338
+      }
+    ],
+    "legacy_class_stat_id_by_class": {
+      "berserker": 200002,
+      "assassin": 300002,
+      "ranger": 400002,
+      "mage": 500002
+    },
+    "legacy_class_stat_deltas": [
+      "0.05",
+      "0.1",
+      "0.15",
+      "0.2",
+      "0.25"
+    ],
+    "temporary_ranger_conditions": {
+      "node_rows": [
+        {
+          "node_cid": 402035,
+          "skill_cid": 402030,
+          "temporary_status_cid": 4002035,
+          "status_critical_power_inc_raw": "5",
+          "status_duration_s": "0.35",
+          "growth_description": "기술 치명 피해량 5% 증가",
+          "attach_abnormal": "nil",
+          "final_node_eng": {
+            "line": 14824,
+            "description": "· Increases skill Critical Hit rate by 4%"
+          },
+          "final_node_kor": {
+            "line": 14824,
+            "description": "· 기술 치명 확률 4% 증가"
+          },
+          "raw_status_line": 20962,
+          "node_growth_line": 28464
+        },
+        {
+          "node_cid": 402036,
+          "skill_cid": 402030,
+          "temporary_status_cid": 4002036,
+          "status_critical_power_inc_raw": "6",
+          "status_duration_s": "0.35",
+          "growth_description": "기술 치명 피해량 6% 증가",
+          "attach_abnormal": "nil",
+          "final_node_eng": {
+            "line": 14825,
+            "description": "· Increases skill Critical Hit rate by 4%"
+          },
+          "final_node_kor": {
+            "line": 14825,
+            "description": "· 기술 치명 확률 4% 증가"
+          },
+          "raw_status_line": 20965,
+          "node_growth_line": 28465
+        },
+        {
+          "node_cid": 402037,
+          "skill_cid": 402030,
+          "temporary_status_cid": 4002037,
+          "status_critical_power_inc_raw": "7",
+          "status_duration_s": "0.35",
+          "growth_description": "기술 치명 피해량 7% 증가",
+          "attach_abnormal": "nil",
+          "final_node_eng": {
+            "line": 14826,
+            "description": "· Increases skill Critical Hit rate by 4%"
+          },
+          "final_node_kor": {
+            "line": 14826,
+            "description": "· 기술 치명 확률 4% 증가"
+          },
+          "raw_status_line": 20968,
+          "node_growth_line": 28466
+        },
+        {
+          "node_cid": 402038,
+          "skill_cid": 402030,
+          "temporary_status_cid": 4002038,
+          "status_critical_power_inc_raw": "8",
+          "status_duration_s": "0.35",
+          "growth_description": "기술 치명 피해량 8% 증가",
+          "attach_abnormal": "nil",
+          "final_node_eng": {
+            "line": 14827,
+            "description": "· Increases skill Critical Hit rate by 4%"
+          },
+          "final_node_kor": {
+            "line": 14827,
+            "description": "· 기술 치명 확률 4% 증가"
+          },
+          "raw_status_line": 20971,
+          "node_growth_line": 28467
+        },
+        {
+          "node_cid": 402039,
+          "skill_cid": 402030,
+          "temporary_status_cid": 4002039,
+          "status_critical_power_inc_raw": "10",
+          "status_duration_s": "0.35",
+          "growth_description": "기술 치명 피해량 10% 증가",
+          "attach_abnormal": "nil",
+          "final_node_eng": {
+            "line": 14828,
+            "description": "· Increases skill Critical Hit rate by 4%"
+          },
+          "final_node_kor": {
+            "line": 14828,
+            "description": "· 기술 치명 확률 4% 증가"
+          },
+          "raw_status_line": 20974,
+          "node_growth_line": 28468
+        }
+      ],
+      "damage_type": "physical",
+      "scope": "Final bilingual node localization is critical chance. Older growth label says Critical Damage and no attach_abnormal points to 4002035..4002039."
+    },
+    "six_class_parameter_node_statuses": {
+      "guardian": [
+        {
+          "node_cid": 103029,
+          "growth_cid": 100029,
+          "status_cid": 1440021,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 103030,
+          "growth_cid": 100030,
+          "status_cid": 1440022,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 103031,
+          "growth_cid": 100031,
+          "status_cid": 1440023,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 103032,
+          "growth_cid": 100032,
+          "status_cid": 1440024,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 103033,
+          "growth_cid": 100033,
+          "status_cid": 1440025,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 103034,
+          "growth_cid": 100034,
+          "status_cid": 1440026,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 103035,
+          "growth_cid": 100035,
+          "status_cid": 1440027,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 103036,
+          "growth_cid": 100036,
+          "status_cid": 1440028,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 103073,
+          "growth_cid": 100073,
+          "status_cid": 1440061,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 103074,
+          "growth_cid": 100074,
+          "status_cid": 1440062,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        }
+      ],
+      "berserker": [
+        {
+          "node_cid": 242080,
+          "growth_cid": 220080,
+          "status_cid": 222050,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 242090,
+          "growth_cid": 220090,
+          "status_cid": 222060,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 242100,
+          "growth_cid": 220100,
+          "status_cid": 222070,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 242110,
+          "growth_cid": 220110,
+          "status_cid": 222080,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 242120,
+          "growth_cid": 220120,
+          "status_cid": 222090,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 242130,
+          "growth_cid": 220130,
+          "status_cid": 222100,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 242140,
+          "growth_cid": 220140,
+          "status_cid": 222110,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 242150,
+          "growth_cid": 220150,
+          "status_cid": 222120,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 244140,
+          "growth_cid": 240140,
+          "status_cid": 224130,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 244150,
+          "growth_cid": 240150,
+          "status_cid": 224140,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        }
+      ],
+      "ranger": [
+        {
+          "node_cid": 451080,
+          "growth_cid": 451080,
+          "status_cid": 4501080,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 451090,
+          "growth_cid": 451090,
+          "status_cid": 4501090,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 451100,
+          "growth_cid": 451100,
+          "status_cid": 4501100,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 451110,
+          "growth_cid": 451110,
+          "status_cid": 4501110,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 451120,
+          "growth_cid": 451120,
+          "status_cid": 4501120,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 451130,
+          "growth_cid": 451130,
+          "status_cid": 4501130,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 451140,
+          "growth_cid": 451140,
+          "status_cid": 4501140,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 451150,
+          "growth_cid": 451150,
+          "status_cid": 4501150,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 453140,
+          "growth_cid": 453140,
+          "status_cid": 4503140,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 453150,
+          "growth_cid": 453150,
+          "status_cid": 4503150,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        }
+      ],
+      "paladin": [
+        {
+          "node_cid": 742080,
+          "growth_cid": 720080,
+          "status_cid": 7511050,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 742090,
+          "growth_cid": 720090,
+          "status_cid": 7511060,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 742100,
+          "growth_cid": 720100,
+          "status_cid": 7511070,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 742110,
+          "growth_cid": 720110,
+          "status_cid": 7511080,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 742120,
+          "growth_cid": 720120,
+          "status_cid": 7511090,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 742130,
+          "growth_cid": 720130,
+          "status_cid": 7511100,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 742140,
+          "growth_cid": 720140,
+          "status_cid": 7511110,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 742150,
+          "growth_cid": 720150,
+          "status_cid": 7511120,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 744140,
+          "growth_cid": 740140,
+          "status_cid": 7513130,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 744150,
+          "growth_cid": 740150,
+          "status_cid": 7513140,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        }
+      ],
+      "mage": [
+        {
+          "node_cid": 542080,
+          "growth_cid": 520080,
+          "status_cid": 472050,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 542090,
+          "growth_cid": 520090,
+          "status_cid": 472060,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 542100,
+          "growth_cid": 520100,
+          "status_cid": 472070,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 542110,
+          "growth_cid": 520110,
+          "status_cid": 472080,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 542120,
+          "growth_cid": 520120,
+          "status_cid": 472090,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 542130,
+          "growth_cid": 520130,
+          "status_cid": 472100,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 542140,
+          "growth_cid": 520140,
+          "status_cid": 472110,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 542150,
+          "growth_cid": 520150,
+          "status_cid": 472120,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 544140,
+          "growth_cid": 540140,
+          "status_cid": 474130,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 544150,
+          "growth_cid": 540150,
+          "status_cid": 474140,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        }
+      ],
+      "assassin": [
+        {
+          "node_cid": 342080,
+          "growth_cid": 320080,
+          "status_cid": 321032,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 342090,
+          "growth_cid": 320090,
+          "status_cid": 321033,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 342100,
+          "growth_cid": 320100,
+          "status_cid": 321034,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 342110,
+          "growth_cid": 320110,
+          "status_cid": 321035,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 342120,
+          "growth_cid": 320120,
+          "status_cid": 321036,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 342130,
+          "growth_cid": 320130,
+          "status_cid": 321037,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 342140,
+          "growth_cid": 320140,
+          "status_cid": 321038,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 342150,
+          "growth_cid": 320150,
+          "status_cid": 321039,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 344140,
+          "growth_cid": 340140,
+          "status_cid": 321071,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        },
+        {
+          "node_cid": 344150,
+          "growth_cid": 340150,
+          "status_cid": 321072,
+          "operation": "percent_inc",
+          "raw_value": "10"
+        }
+      ]
+    },
+    "actual_selected_critical_power_nodes": {
+      "atsasin": {
+        "deck": 0,
+        "critical_power_node_cids": []
+      },
+      "Hierionguard": {
+        "deck": 0,
+        "critical_power_node_cids": []
+      },
+      "Bobby": {
+        "deck": 0,
+        "critical_power_node_cids": []
+      },
+      "MagePedik": {
+        "deck": 0,
+        "critical_power_node_cids": []
+      },
+      "Rrr": {
+        "deck": 0,
+        "critical_power_node_cids": []
+      },
+      "Paladin": {
+        "deck": 0,
+        "critical_power_node_cids": []
+      }
+    },
+    "offline_db_sha256": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98",
+    "normalized_dungeon_slot_rows": {
+      "0": 840
+    }
+  },
+  "current_critical_pipeline_and_hero_ratings": {
+    "release_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "backup_sha256": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98",
+    "wire": {
+      "critical_rating": 34,
+      "critical_power": 35,
+      "critical_chance": 48,
+      "critical_modifier": 49,
+      "spell_critical_chance": 50
+    },
+    "effect_scope": "Saved stances, passive armor-piece conditions and no transient status. Source profile growth is the existing Steam-based reconstruction.",
+    "publication": {
+      "server_entry_line": 5030,
+      "live_delta_line": 5053,
+      "critical_choice_line": 8354,
+      "critical_multiplier_read_line": 8369,
+      "arena_direct_forward_line": 277,
+      "pvp_incoming_critical_line": 1719,
+      "pve_direct_critical_line": 8562
+    },
+    "v3_pc_anti_critical": {
+      "binary_sha256": "553d835063b8c9ea1dc38b6a04879a67194c5d400bdc49ce9db39e55bb11a609",
+      "chance_target_rva": "0x8532a0",
+      "power_target_rva": "0x8533c0",
+      "base_collector_rva": "0xcbf200",
+      "target_collector_rva": "0xcc0710",
+      "chance_target_param": 80,
+      "power_target_param": 81,
+      "target_input_before_modifiers": 0,
+      "steam_corresponding_enum_fields": [],
+      "neutral_transfer_target_adjustment": 0
+    },
+    "heroes": {
+      "guardian": {
+        "hero": "Hierionguard",
+        "level": 50,
+        "attribute": "Stability",
+        "base_attribute": 46,
+        "from_gear": 32,
+        "effective_attribute": 78,
+        "equipment_count": 9,
+        "raw_equipment_critical_fields": [],
+        "installed_base_critical_rating": 0,
+        "projected_critical_rating": 58,
+        "installed_chance_physical": 0,
+        "installed_chance_magical": 0,
+        "installed_critical_multiplier": 1.3,
+        "v3_neutral_critical_chance": 0.01,
+        "v3_chance_after_saved_stance": 0.01
+      },
+      "berserker": {
+        "hero": "Rrr",
+        "level": 50,
+        "attribute": "Frenzy",
+        "base_attribute": 85,
+        "from_gear": 0,
+        "effective_attribute": 85,
+        "equipment_count": 4,
+        "raw_equipment_critical_fields": [],
+        "installed_base_critical_rating": 0,
+        "projected_critical_rating": 85,
+        "installed_chance_physical": 0,
+        "installed_chance_magical": 0,
+        "installed_critical_multiplier": 1.0,
+        "v3_neutral_critical_chance": 0.01,
+        "v3_chance_after_saved_stance": 0.01
+      },
+      "ranger": {
+        "hero": "Bobby",
+        "level": 50,
+        "attribute": "Stability",
+        "base_attribute": 60,
+        "from_gear": 0,
+        "effective_attribute": 60,
+        "equipment_count": 4,
+        "raw_equipment_critical_fields": [],
+        "installed_base_critical_rating": 0,
+        "projected_critical_rating": 45,
+        "installed_chance_physical": 0,
+        "installed_chance_magical": 0,
+        "installed_critical_multiplier": 1.0,
+        "v3_neutral_critical_chance": 0.01,
+        "v3_chance_after_saved_stance": 0.01
+      },
+      "paladin": {
+        "hero": "Paladin",
+        "level": 50,
+        "attribute": "Knowledge",
+        "base_attribute": 85,
+        "from_gear": 0,
+        "effective_attribute": 85,
+        "equipment_count": 8,
+        "raw_equipment_critical_fields": [],
+        "installed_base_critical_rating": 0,
+        "projected_critical_rating": 42,
+        "installed_chance_physical": 0,
+        "installed_chance_magical": 0,
+        "installed_critical_multiplier": 1.0,
+        "v3_neutral_critical_chance": 0.01,
+        "v3_chance_after_saved_stance": 0.01
+      },
+      "mage": {
+        "hero": "MagePedik",
+        "level": 50,
+        "attribute": "Frenzy",
+        "base_attribute": 87,
+        "from_gear": 0,
+        "effective_attribute": 87,
+        "equipment_count": 4,
+        "raw_equipment_critical_fields": [],
+        "installed_base_critical_rating": 0,
+        "projected_critical_rating": 87,
+        "installed_chance_physical": 0,
+        "installed_chance_magical": 0,
+        "installed_critical_multiplier": 1.0,
+        "v3_neutral_critical_chance": 0.01,
+        "v3_chance_after_saved_stance": 0.01
+      },
+      "assassin": {
+        "hero": "atsasin",
+        "level": 50,
+        "attribute": "Frenzy",
+        "base_attribute": 60,
+        "from_gear": 0,
+        "effective_attribute": 60,
+        "equipment_count": 5,
+        "raw_equipment_critical_fields": [],
+        "installed_base_critical_rating": 0,
+        "projected_critical_rating": 60,
+        "installed_chance_physical": 0,
+        "installed_chance_magical": 0,
+        "installed_critical_multiplier": 1.0,
+        "v3_neutral_critical_chance": 0.01,
+        "v3_chance_after_saved_stance": 0
+      }
+    }
+  },
+  "direct_self_heal_scope": {
+    "adaptation_source": "Bless Unleashed V3 server CL63683",
+    "donor_server_sha256": "553d835063b8c9ea1dc38b6a04879a67194c5d400bdc49ce9db39e55bb11a609",
+    "self_relation_gate": {
+      "rva": "0xCEA725",
+      "returns_critical_enabled": false
+    },
+    "direct_result": {
+      "rva": "0xE1BF80",
+      "critical_context_input_call": "0xE1C31A",
+      "factory_rva": "0x2185D0",
+      "ordinary_evaluator_rva": "0x218100",
+      "ordinary_result": 1
+    },
+    "current_local_example": {
+      "commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+      "mode": "Certanon 1v1",
+      "skill_cid": 751200,
+      "allowed_heal_target": "self",
+      "raw_amount_unmodified": 597.975,
+      "hp_restored_if_enough_missing": 598,
+      "steam_result_212_damage_amount": -598,
+      "steam_result_212_chance_wire": 6,
+      "requires_attempt_critical_roll": false
+    },
+    "open": "Final Steam rules for critical healing other friendly targets and donor world/group exceptions."
+  },
+  "snipe_mark_402030_final_validation": {
+    "steam_news": {
+      "gid": "2465065785293832356",
+      "date": "2019-03-27",
+      "archive": "../context/steam-news-response.json",
+      "archive_sha256": "4f56a3fbfe5fd0896e6c67f87fd36fe54ccead6d1c20435d0c1c284213a6c45c",
+      "previous_bonus_per_node_fraction": 0.01,
+      "final_bonus_per_node_fraction": 0.04
+    },
+    "skill_cid": 402030,
+    "right_branch_nodes": [
+      402035,
+      402036,
+      402037,
+      402038,
+      402039
+    ],
+    "cumulative_skill_chance_fractions": [
+      0.04,
+      0.08,
+      0.12,
+      0.16,
+      0.2
+    ],
+    "pc_level_min_for_each_node": [
+      0,
+      0,
+      0,
+      45,
+      50
+    ],
+    "sp_level_min_for_each_node": [
+      0,
+      0,
+      0,
+      0,
+      40
+    ],
+    "current_sp_cap": 20,
+    "max_bonus_fraction_with_current_cap": 0.16,
+    "saved_bobby_has_these_nodes": false,
+    "implementation": "925ee55e generic English per-skill chance reader; actual use requires this locale present. The locale is absent from release-manifest.json/server-source.zip, its live presence was not verified.",
+    "legacy_status_cids": [
+      4002035,
+      4002036,
+      4002037,
+      4002038,
+      4002039
+    ],
+    "count_legacy_status_as_second_bonus": false
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "issues": [
+    87,
+    975,
+    1013
+  ],
+  "target_steam_build": 3910747,
+  "release_ref": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+  "observation": {
+    "source": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=93s",
+    "window": "Steam build v1.2.0.1 по названию записи, 1 июля 2018. Для 3910747 это исторический контроль.",
+    "level": 45,
+    "paired_tooltips": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-rating-hit-ablove-controlled-tooltips.png",
+      "sha256": "c10e6995b795f0f87b0ddadaaabe426dee8355b3d771687fca506e01d0a3f61d"
+    },
+    "rows": [
+      {
+        "video_second_approx": 94,
+        "gear_score": 9648,
+        "hit_rating": 134,
+        "displayed_accuracy_percent": 100.0,
+        "tooltip_observed": true
+      },
+      {
+        "video_second_approx": 97,
+        "hit_rating": 72,
+        "displayed_accuracy_percent": null,
+        "tooltip_observed": false
+      },
+      {
+        "video_second_approx": 102,
+        "gear_score": 8317,
+        "hit_rating": 10,
+        "displayed_accuracy_percent": 96.99,
+        "tooltip_observed": true
+      }
+    ],
+    "equipment_rating_steps": {
+      "rating_per_removed_wolf_pattern": 62,
+      "removed_wolf_patterns": 2,
+      "total_observed_delta": -124
+    },
+    "assumption": "Same direct hit-chance modifiers across the two different equipment states. The footage does not inventory all chance modifiers."
+  },
+  "rounding": {
+    "nearest_at_10": [
+      0.96985,
+      0.96995
+    ],
+    "nearest_at_134_min": 0.99995,
+    "truncate_at_10_upper_exclusive": 0.97
+  },
+  "ruled_out_if_fixed_modifiers": {
+    "formula": "H(R)=1-A/(K+R), K>=0, A>=0, no final hard cap",
+    "reason": "(1-H134)/(1-H10)=(K+10)/(K+134) >= 10/134; unrounded H10 <= 0.9700 under nearest or truncation.",
+    "conservative_max_hit_at_134": 0.9977611940298508
+  },
+  "hard_capped_linear": {
+    "formula": "min(1, B+s*R), s>=0",
+    "sample_B": 0.9674725806451613,
+    "sample_s_per_point": 0.00024274193548387096,
+    "largest_B_nearest_rounding": 0.9675306451612903,
+    "largest_B_truncating_display": 0.9675806451612903
+  },
+  "hard_capped_additive_ratio": {
+    "formula": "min(1, B+R/(R+K))",
+    "illustrative_K": 3025,
+    "sample_B": 0.9666051070840198
+  },
+  "examples_order": [
+    "hard_capped_linear",
+    "hard_capped_additive_ratio"
+  ],
+  "examples": [
+    {
+      "rating": 0,
+      "chance_with_hard_cap": [
+        0.9674725806451613,
+        0.9666051070840198
+      ],
+      "uncapped_candidate_chance": [
+        0.9674725806451613,
+        0.9666051070840198
+      ],
+      "enervation_40pct_cap_before_status": [
+        0.5804835483870968,
+        0.5799630642504119
+      ],
+      "enervation_40pct_cap_after_status": [
+        0.5804835483870968,
+        0.5799630642504119
+      ]
+    },
+    {
+      "rating": 10,
+      "chance_with_hard_cap": [
+        0.9699,
+        0.9699
+      ],
+      "uncapped_candidate_chance": [
+        0.9699,
+        0.9699
+      ],
+      "enervation_40pct_cap_before_status": [
+        0.58194,
+        0.58194
+      ],
+      "enervation_40pct_cap_after_status": [
+        0.58194,
+        0.58194
+      ]
+    },
+    {
+      "rating": 72,
+      "chance_with_hard_cap": [
+        0.98495,
+        0.9898534118951273
+      ],
+      "uncapped_candidate_chance": [
+        0.98495,
+        0.9898534118951273
+      ],
+      "enervation_40pct_cap_before_status": [
+        0.59097,
+        0.5939120471370763
+      ],
+      "enervation_40pct_cap_after_status": [
+        0.59097,
+        0.5939120471370763
+      ]
+    },
+    {
+      "rating": 134,
+      "chance_with_hard_cap": [
+        1.0,
+        1.0
+      ],
+      "uncapped_candidate_chance": [
+        1.0,
+        1.0090235939469512
+      ],
+      "enervation_40pct_cap_before_status": [
+        0.6,
+        0.6
+      ],
+      "enervation_40pct_cap_after_status": [
+        0.6,
+        0.6054141563681706
+      ]
+    },
+    {
+      "rating": 196,
+      "chance_with_hard_cap": [
+        1.0,
+        1.0
+      ],
+      "uncapped_candidate_chance": [
+        1.01505,
+        1.0274557745785866
+      ],
+      "enervation_40pct_cap_before_status": [
+        0.6,
+        0.6
+      ],
+      "enervation_40pct_cap_after_status": [
+        0.60903,
+        0.616473464747152
+      ]
+    }
+  ],
+  "certanon": {
+    "level_min": 45,
+    "level_max_in_control": 50,
+    "pairs": [
+      {
+        "attacker_level": 45,
+        "target_level": 45,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 45,
+        "target_level": 46,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 45,
+        "target_level": 47,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 45,
+        "target_level": 48,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 45,
+        "target_level": 49,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 45,
+        "target_level": 50,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 46,
+        "target_level": 45,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 46,
+        "target_level": 46,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 46,
+        "target_level": 47,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 46,
+        "target_level": 48,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 46,
+        "target_level": 49,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 46,
+        "target_level": 50,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 47,
+        "target_level": 45,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 47,
+        "target_level": 46,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 47,
+        "target_level": 47,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 47,
+        "target_level": 48,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 47,
+        "target_level": 49,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 47,
+        "target_level": 50,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 48,
+        "target_level": 45,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 48,
+        "target_level": 46,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 48,
+        "target_level": 47,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 48,
+        "target_level": 48,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 48,
+        "target_level": 49,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 48,
+        "target_level": 50,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 49,
+        "target_level": 45,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 49,
+        "target_level": 46,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 49,
+        "target_level": 47,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 49,
+        "target_level": 48,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 49,
+        "target_level": 49,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 49,
+        "target_level": 50,
+        "level_gap_miss": 0.0
+      },
+      {
+        "attacker_level": 50,
+        "target_level": 45,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 50,
+        "target_level": 46,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 50,
+        "target_level": 47,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 50,
+        "target_level": 48,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 50,
+        "target_level": 49,
+        "level_gap_miss": 0
+      },
+      {
+        "attacker_level": 50,
+        "target_level": 50,
+        "level_gap_miss": 0
+      }
+    ],
+    "pc_info": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml",
+    "pc_info_sha256": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "notes": "The installed level-gap roll does not supply a base hit rate in any of these pairs. Adding reconstructed HitChance affects the right path if selected separately."
+  },
+  "boundary": "Historical physical hit tooltip for one Berserker. Base HitChance, SpellHitChance, cap order under debuffs, and Steam 3910747 applicability remain open.",
+  "texasranger_level45_same_guide_controls": {
+    "character": {
+      "name": "TexasRanger",
+      "class": "Ranger",
+      "level": 45,
+      "gear_score": 10050
+    },
+    "published": "2018-06-24",
+    "observed_equipped": {
+      "percent": 100.0,
+      "hit_rating": 196,
+      "text_source": "Visible Character Info Hit tooltip",
+      "source": "https://www.youtube.com/watch?v=ojkzD2HTHX4&t=528s",
+      "additional_tooltip_time_s": [
+        606.988305,
+        610.036178
+      ],
+      "stated_hit_contributions": {
+        "blue_wolf_patterns": 3,
+        "hit_per_pattern": 62,
+        "ability": 10
+      },
+      "visible_wolf_chest_tooltip": "https://www.youtube.com/watch?v=ojkzD2HTHX4&t=557s"
+    },
+    "author_reported_alternate_loadout": {
+      "percent": 99.91,
+      "hit_rating": 169,
+      "source": "https://www.youtube.com/watch?v=ojkzD2HTHX4&t=591s",
+      "report_at_s": [
+        600,
+        610.04
+      ],
+      "stated_hit_contributions": {
+        "blue_wolf_patterns": 2,
+        "hit_per_blue_pattern": 62,
+        "green_wolf_patterns": 1,
+        "hit_per_green_pattern": 35,
+        "ability": 10
+      },
+      "qualifier": "The narrator describes the alternative and quotes the percentage. In the checked frames it remains equipped with 196 and displayed 100.00. No live display of 169 and 99.91 was seen."
+    },
+    "author_approximate_threshold": {
+      "hit_rating_about": 172,
+      "overcap_report": 24,
+      "source": "https://www.youtube.com/watch?v=ojkzD2HTHX4&t=518s",
+      "qualifier": "The author says about 172 or a little less, adds a safety margin. This is not an observed threshold."
+    },
+    "final_wolf_pattern_controls": {
+      "source": "steam-3910747-original-rune-pattern-stats.json",
+      "hit_rating_by_cid": {
+        "1601": 35,
+        "1701": 62
+      }
+    },
+    "cross_class_consequence_if_report_is_accurate": {
+      "berserker_rating": 134,
+      "berserker_min_rounded_fraction": 0.99995,
+      "ranger_rating": 169,
+      "ranger_max_rounded_fraction": 0.99915,
+      "minimum_separation_percentage_points": 0.08,
+      "reason": "134 is lower than 169, but the corresponding percentage intervals are disjoint and ordered the other way. A single nondecreasing function of rating alone cannot fit both under identical conditions.",
+      "limits": "The alternative Ranger point is verbal. Different classes, modifiers, exact build or narration accuracy can explain the discrepancy. The evidence cannot isolate one cause."
+    },
+    "separate_level_gap_table": {
+      "steam_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCInfo.xml:4333",
+      "steam_positive_gaps": {
+        "1-5": 0,
+        "6-10": 0.1,
+        "11-99": 0.25
+      },
+      "v3_source": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/unleashed/raw/Server/Content/ServerData_pc/PCInfo.xml:10938",
+      "v3_positive_gaps": {
+        "1-99": 0
+      },
+      "scope": "These rows describe level difference. They supply no conversion from raw Hit Rating to Hit Chance."
+    }
+  }
+}

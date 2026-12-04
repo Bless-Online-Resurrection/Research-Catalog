@@ -1,0 +1,568 @@
+{
+  "source": {
+    "episode_4": "https://www.youtube.com/watch?v=FI503O7wcvs",
+    "character": "Lyneaor",
+    "class": "Paladin",
+    "race": "Mascu",
+    "target_period": "Final public Steam service window. Exact running build ID is not visible."
+  },
+  "primary_order": [
+    "Strength",
+    "Agility",
+    "Intelligence",
+    "Wisdom",
+    "Vitality",
+    "Frenzy",
+    "Stability",
+    "Knowledge"
+  ],
+  "candidate_intrinsic_target_rows": {
+    "1": [
+      10,
+      7,
+      7,
+      14,
+      63,
+      null,
+      null,
+      12
+    ],
+    "5": [
+      14,
+      9,
+      9,
+      22,
+      76,
+      null,
+      null,
+      18
+    ],
+    "10": [
+      19,
+      11,
+      11,
+      32,
+      91,
+      null,
+      null,
+      25
+    ],
+    "12": [
+      21,
+      12,
+      12,
+      36,
+      97,
+      null,
+      null,
+      28
+    ],
+    "13": [
+      22,
+      13,
+      13,
+      38,
+      100,
+      null,
+      null,
+      30
+    ],
+    "18": [
+      27,
+      15,
+      15,
+      48,
+      115,
+      null,
+      null,
+      37
+    ]
+  },
+  "scope": "Conditional reconstruction for this observed Mascu Paladin path. It is an exact numerical fit of the observed six-field panel and resource traces under the stated extra modifiers. Hidden primaries, race invariance, and unobserved actions remain unresolved.",
+  "candidate_intrinsic_growth": {
+    "Strength": "10 + L - 1",
+    "Agility": "7 + floor((L - 1) / 2)",
+    "Intelligence": "7 + floor((L - 1) / 2)",
+    "Wisdom": "14 + 2 * (L - 1)",
+    "Vitality": "63 + 3 * (L - 1) + (1 if L >= 2 else 0)",
+    "Knowledge": "12 + (L - 1) + floor((L - 1) / 2)",
+    "Frenzy": null,
+    "Stability": null,
+    "range": "Candidate on observed early trajectory through level 20. No extrapolation is established."
+  },
+  "candidate_resource_and_transfer_rules": {
+    "health": "Maximum Health = 25 * effective Vitality",
+    "mana": "Maximum Mana = 14 * effective Intelligence",
+    "when_transfer_is_active": "floor(effective Wisdom / 5) is added to intrinsic-plus-item Intelligence and Strength",
+    "transfer_activation": "Off in the early level 5–7 states, on after the one-level-7 mana crossfade. The triggering action is not recorded.",
+    "node_choice_hypotheses": [
+      {
+        "visible_jump_level": 10,
+        "observed_mp_delta": 56,
+        "candidate_flat_strength": 10,
+        "candidate_flat_wisdom": 20,
+        "client_alternative_node_cids": [
+          741010,
+          744010
+        ]
+      },
+      {
+        "visible_jump_level": 13,
+        "observed_hp_delta": 3000,
+        "candidate_flat_vitality": 120,
+        "client_independent_node_cids": [
+          742010,
+          743010
+        ],
+        "each_vitality": 60
+      }
+    ],
+    "client_table": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase7-original-node-cache/original-parameter-growth-cooked-inputs.json",
+    "limits": "Both non-level changes cross video edits. The two available node patterns match their magnitudes but the purchases and the active stance selection are not visible. Alternative persistent modifiers could yield the same endpoints."
+  },
+  "equipment_trace_after_level13_hp_crossfade": {
+    "first_seven_items_record": "paladin-level13-final-armor-wisdom-mana-control.json",
+    "next_items": [
+      {
+        "seconds": 1964,
+        "item": "Enduring Breastplate of the Traitor",
+        "gear_scores": [
+          1691,
+          1744
+        ],
+        "physical_defense": 32,
+        "strength": 2,
+        "wisdom": 2,
+        "vitality": 2,
+        "max_hp": [
+          7350,
+          7400
+        ],
+        "max_mp": [
+          532,
+          532
+        ]
+      },
+      {
+        "seconds": 2233,
+        "item": "Crude Gauntlets of the Traitor",
+        "gear_scores": [
+          1744,
+          1780
+        ],
+        "physical_defense": 16,
+        "strength": 1,
+        "wisdom": -8,
+        "vitality": 1,
+        "frenzy": 2,
+        "max_hp": [
+          7400,
+          7425
+        ],
+        "max_mp": [
+          532,
+          518
+        ]
+      },
+      {
+        "seconds": 2686,
+        "item": "Enduring Waistband of the Traitor",
+        "gear_scores": [
+          1780,
+          1809
+        ],
+        "physical_defense": 14,
+        "strength": 1,
+        "wisdom": 1,
+        "vitality": 1,
+        "knowledge": 2,
+        "max_hp": [
+          7500,
+          7525
+        ],
+        "max_mp": [
+          532,
+          532
+        ]
+      },
+      {
+        "seconds": 2737,
+        "items": [
+          "Yuventas Sigil of the Apprentice",
+          "Yuventas Ring of the Novice"
+        ],
+        "gear_scores": [
+          1809,
+          2023
+        ],
+        "printed_deltas": {
+          "Max Energy": 8,
+          "Energy recovery rate": 600
+        },
+        "max_hp": [
+          7600,
+          7600
+        ],
+        "max_mp": [
+          546,
+          546
+        ]
+      }
+    ],
+    "proof": {
+      "file": "paladin-final-level14-16-equipment-trace.jpg",
+      "sha256": "0df5b9d3b0e7810f998cdbc0c68b4330bb8a0abb81c9ccc7e0ce86f4919db2ee"
+    },
+    "score_accounting": "1018 + 673 + 53 + 36 + 29 + 214 = 2023",
+    "cumulative_gear_deltas_from_level13_to_level18": {
+      "Strength": 34,
+      "Wisdom": 25,
+      "Vitality": 31,
+      "Frenzy": 2,
+      "Knowledge": 2
+    },
+    "level18_traced_equip_deltas_above_starter": {
+      "Strength": 71,
+      "Wisdom": 62,
+      "Vitality": 75,
+      "Frenzy": 2,
+      "Knowledge": 2
+    },
+    "frenzy_observed_on_item": "Crude Gauntlets gives +2 even though the Paladin right pane omits the Frenzy row."
+  },
+  "level_proof": {
+    "file": "paladin-final-level15-18-growth-and-cuts.jpg",
+    "sha256": "20211e19e3bd942cc9a2d4241395075552723adcc68d15ef6da9986e228ebdaf"
+  },
+  "additional_level_observations": [
+    {
+      "from": 15,
+      "to": 16,
+      "before_seconds": 2686,
+      "after_seconds": 2730,
+      "gear_score": 1809,
+      "health": [
+        7525,
+        7600
+      ],
+      "mana": [
+        532,
+        546
+      ],
+      "log": {
+        "Strength": 2,
+        "Intelligence": 1,
+        "Wisdom": 2,
+        "Vitality": 3,
+        "Knowledge": 1
+      }
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "before_seconds": 2942.5,
+      "after_seconds": 2944,
+      "gear_score": 2023,
+      "health": [
+        7600,
+        7675
+      ],
+      "mana": [
+        546,
+        560
+      ],
+      "log": null,
+      "limit": "Video crossfade omits the actual level-up log and any intervening actions."
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "before_seconds": 3868.6,
+      "after_seconds": 3869,
+      "gear_score": 2023,
+      "health": [
+        7675,
+        7750
+      ],
+      "mana": [
+        560,
+        574
+      ],
+      "log": {
+        "Strength": 2,
+        "Intelligence": 1,
+        "Wisdom": 2,
+        "Vitality": 3,
+        "Knowledge": 1
+      }
+    }
+  ],
+  "level18_exact_panel": "paladin-level18-final-steam-stat-panel.json",
+  "other_compared_sources": [
+    "paladin-mana-fixed-level-video-edit-controls.json",
+    "paladin-level18-20-final-steam-growth-and-gear-control.json",
+    "paladin-level5-august-starter-gear-reconciliation.json"
+  ],
+  "snapshot_mana_controls": [
+    {
+      "level": 5,
+      "candidate_gear_wisdom": 0,
+      "candidate_node_wisdom": 0,
+      "candidate_transfer_active": false,
+      "candidate_effective_wisdom": 22,
+      "observed_hp": 1900,
+      "observed_mp": 126,
+      "modeled_mp": 126,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 0
+    },
+    {
+      "level": 6,
+      "candidate_gear_wisdom": 2,
+      "candidate_node_wisdom": 0,
+      "candidate_transfer_active": false,
+      "candidate_effective_wisdom": 26,
+      "observed_hp": 2125,
+      "observed_mp": 126,
+      "modeled_mp": 126,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 6
+    },
+    {
+      "level": 7,
+      "candidate_gear_wisdom": 34,
+      "candidate_node_wisdom": 0,
+      "candidate_transfer_active": false,
+      "candidate_effective_wisdom": 60,
+      "observed_hp": 3075,
+      "observed_mp": 140,
+      "modeled_mp": 140,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 41
+    },
+    {
+      "level": 7,
+      "candidate_gear_wisdom": 34,
+      "candidate_node_wisdom": 0,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 60,
+      "observed_hp": 3075,
+      "observed_mp": 308,
+      "modeled_mp": 308,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 41
+    },
+    {
+      "level": 8,
+      "candidate_gear_wisdom": 34,
+      "candidate_node_wisdom": 0,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 62,
+      "observed_hp": 3150,
+      "observed_mp": 308,
+      "modeled_mp": 308,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 41
+    },
+    {
+      "level": 9,
+      "candidate_gear_wisdom": 34,
+      "candidate_node_wisdom": 0,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 64,
+      "observed_hp": 3225,
+      "observed_mp": 322,
+      "modeled_mp": 322,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 41
+    },
+    {
+      "level": 10,
+      "candidate_gear_wisdom": 34,
+      "candidate_node_wisdom": 0,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 66,
+      "observed_hp": 3300,
+      "observed_mp": 336,
+      "modeled_mp": 336,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 41
+    },
+    {
+      "level": 10,
+      "candidate_gear_wisdom": 34,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 86,
+      "observed_hp": 3300,
+      "observed_mp": 392,
+      "modeled_mp": 392,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 41
+    },
+    {
+      "level": 12,
+      "candidate_gear_wisdom": 37,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 93,
+      "observed_hp": 3525,
+      "observed_mp": 420,
+      "modeled_mp": 420,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 44
+    },
+    {
+      "level": 13,
+      "candidate_gear_wisdom": 37,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 95,
+      "observed_hp": 3600,
+      "observed_mp": 448,
+      "modeled_mp": 448,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 44
+    },
+    {
+      "level": 13,
+      "candidate_gear_wisdom": 37,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 95,
+      "observed_hp": 6600,
+      "observed_mp": 448,
+      "modeled_mp": 448,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 164
+    },
+    {
+      "level": 13,
+      "candidate_gear_wisdom": 67,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 125,
+      "observed_hp": 7275,
+      "observed_mp": 532,
+      "modeled_mp": 532,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 191
+    },
+    {
+      "level": 14,
+      "candidate_gear_wisdom": 69,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 129,
+      "observed_hp": 7400,
+      "observed_mp": 532,
+      "modeled_mp": 532,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 193
+    },
+    {
+      "level": 14,
+      "candidate_gear_wisdom": 61,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 121,
+      "observed_hp": 7425,
+      "observed_mp": 518,
+      "modeled_mp": 518,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 194
+    },
+    {
+      "level": 15,
+      "candidate_gear_wisdom": 62,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 124,
+      "observed_hp": 7525,
+      "observed_mp": 532,
+      "modeled_mp": 532,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 195
+    },
+    {
+      "level": 16,
+      "candidate_gear_wisdom": 62,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 126,
+      "observed_hp": 7600,
+      "observed_mp": 546,
+      "modeled_mp": 546,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 195
+    },
+    {
+      "level": 17,
+      "candidate_gear_wisdom": 62,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 128,
+      "observed_hp": 7675,
+      "observed_mp": 560,
+      "modeled_mp": 560,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 195
+    },
+    {
+      "level": 18,
+      "candidate_gear_wisdom": 62,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 130,
+      "observed_hp": 7750,
+      "observed_mp": 574,
+      "modeled_mp": 574,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 195
+    },
+    {
+      "level": 19,
+      "candidate_gear_wisdom": 62,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 132,
+      "observed_hp": 7825,
+      "observed_mp": 588,
+      "modeled_mp": 588,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 195
+    },
+    {
+      "level": 20,
+      "candidate_gear_wisdom": 62,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 134,
+      "observed_hp": 7900,
+      "observed_mp": 588,
+      "modeled_mp": 588,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 195
+    },
+    {
+      "level": 20,
+      "candidate_gear_wisdom": 66,
+      "candidate_node_wisdom": 20,
+      "candidate_transfer_active": true,
+      "candidate_effective_wisdom": 138,
+      "observed_hp": 7900,
+      "observed_mp": 602,
+      "modeled_mp": 602,
+      "hp_equivalent_vitality_above_candidate_intrinsic": 195
+    }
+  ],
+  "cross_checks": {
+    "initial_vitality_from_level5": {
+      "hp_after_gear": 1900,
+      "minus_observed_level_gain": 13,
+      "candidate": 63
+    },
+    "initial_vitality_from_level18": {
+      "displayed_vitality": 310,
+      "traced_gear": 75,
+      "candidate_hidden_equivalent": 120,
+      "candidate_level_growth": 52,
+      "candidate": 63
+    },
+    "level18_displayed_six_fields_reproduced": {
+      "Strength": 134,
+      "Agility": 15,
+      "Intelligence": 41,
+      "Wisdom": 130,
+      "Vitality": 310,
+      "Knowledge": 39
+    },
+    "unknowns": [
+      "16 to 17 printed vector hidden by an edit",
+      "Repeated node activations across edits unavailable",
+      "Frenzy and Stability absolute values invisible",
+      "Early 3 to 5 uses the logged Amistad sequence to resolve the Mascu edit",
+      "No evidence for all races or later levels"
+    ]
+  }
+}

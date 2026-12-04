@@ -1,0 +1,79 @@
+{
+  "release_id": "bless-20261118-berserker-four-75a38518",
+  "main_sha": "75a38518c7267f530a01e904d1c5aef01880b325",
+  "tree": "9752befd0d5bddc3d07a35a33745046a04bf0e1e",
+  "previous_main": "24b19928030b37a49e99d2f07bb27db8fe65b00d",
+  "previous_pid": 7336,
+  "pid": 38168,
+  "runtime": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261118-060851-9e414a6a",
+  "started_utc": "2026-11-18T09:08:51.548343+03:00",
+  "ready": true,
+  "ports": [
+    {
+      "LocalPort": 9994,
+      "OwningProcess": 38168
+    },
+    {
+      "LocalPort": 9993,
+      "OwningProcess": 38168
+    }
+  ],
+  "stderr_bytes": 0,
+  "verified_tracked_files": 174,
+  "file_hash_mismatches": [],
+  "private_file_hash_mismatches": [],
+  "verified_helpers": [
+    {
+      "path": "server/paladin_mana.py",
+      "git_blob": "23064682ee835bd09c4fc3cf843ed50235859053",
+      "sha256": "D0E2E52ACA7382C793ECB37C888B2CE9977F8D464252945A1092513EC3296F44",
+      "bytes": 514
+    },
+    {
+      "path": "server/ranger_skill_resources.py",
+      "git_blob": "9a75ec3386bbfaf4c54bf139e34f749830bc2339",
+      "sha256": "C130BDD7AA8F3F4984AEC6DAB668DA2BAC4751A4FD4CDC639171962D6E2A40AE",
+      "bytes": 3206
+    }
+  ],
+  "manifest": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-75a38518\\release-manifest.json",
+  "backup": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-75a38518\\database-backups",
+  "order": "J:\\Relocated\\Artifacts\\Bless-App-Coordinator-Activation-20261118\\berserker-four-75a38518-final-deploy-order.json",
+  "order_sha256": "AC9C30D78362B5F81220ACF774907C7884F5A292B4D1FCBBBA673F8010135554",
+  "migrations": "NONE",
+  "admin_operations": "NONE",
+  "gameplay": "Sole QA targeted PASS75a: all4previously blocked Berserker predecessors hit; all4fullholds released, firing applied and hit at least one target. Combined with4previous24b release/apply proofs,8/8chargeprofiles have evidence across2builds. Three existing4..8.5m charged finals omit near3m scarecrow; their geometry unchanged, aggregate damage not proof of real HP. Mage505root3 original553001->541112 applied on target200931, no prior unavailable_chain_step. No fullclass/gain/geometry claim; original panels restored, Bless0 guard09:37:12.",
+  "installed_utc": "2026-11-18T09:09:44.8444398+03:00",
+  "b04_scoped_result": {
+    "status": "4_PREVIOUSLY_BLOCKED_ROUTES_PASS",
+    "tested_on": "75a38518c7267f530a01e904d1c5aef01880b325",
+    "routes": [
+      "C1YY:210460->210490->210493",
+      "C2TT:210520->210550->210553",
+      "D1YY:210670->210700->210704",
+      "D2YY:210740->210770->210773"
+    ],
+    "predecessor_hits": 4,
+    "full_releases_applied": 4,
+    "firing_hits_at_least_one_target": 4,
+    "overall_charge_evidence": "8of8 release/apply across75a+24b, not8newtests on75a",
+    "limits": [
+      "charged final geometry unchanged",
+      "three4..8.5m finals omit near scarecrow",
+      "no fullclass/gain/realHP acceptance"
+    ],
+    "evidence": "J:\\Relocated\\Artifacts\\Bless-QA-20261117\\evidence\\75a-bsr-four-1698-receipt.json"
+  },
+  "mage_root_scoped_result": {
+    "status": "PASS_ROOT_ONLY",
+    "stance": 505,
+    "original_skill_id": 553001,
+    "normalized_skill_id": 541112,
+    "applied": true,
+    "evidence": "J:\\Relocated\\Artifacts\\Bless-QA-20261117\\evidence\\75a-mage-505-root3-receipt.json"
+  },
+  "qa_evidence": [
+    "J:\\Relocated\\Artifacts\\Bless-QA-20261117\\evidence\\75a-bsr-four-1698-receipt.json",
+    "J:\\Relocated\\Artifacts\\Bless-QA-20261117\\evidence\\75a-mage-505-root3-receipt.json"
+  ]
+}

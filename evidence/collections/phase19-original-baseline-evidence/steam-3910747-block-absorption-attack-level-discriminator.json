@@ -1,0 +1,589 @@
+{
+  "issues": [
+    947,
+    975,
+    1013
+  ],
+  "build_under_reconstruction": 3910747,
+  "scope": "Late Steam August 2019 PvE. Executable hash and server result IDs are not visible in footage.",
+  "sources": {
+    "clip": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\paladin-mp-ch5-700.ts",
+    "clip_sha256": "de86e78a00b89f4dacbd795128983647624b6e72c72ed5db74821aee4b7d7aef",
+    "clip_url": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=704s",
+    "proof": "paladin-steam-level20-captain-and-guard-block-attribution.jpg",
+    "proof_sha256": "3af7fdf472fa308fe62c607c5c7d9586e8181236445e776dd5fa2c16b9d9be0e",
+    "npc_info": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml",
+    "npc_info_sha256": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+    "npc_info_first_lines": [
+      33852,
+      34155,
+      37936,
+      37102,
+      37110,
+      37118,
+      37098,
+      37194,
+      37198
+    ],
+    "previous_paired_sources": [
+      "steam-3910747-paladin-level9-attendant-block-control.json",
+      "steam-3910747-paladin-shield36-block-control.json",
+      "steam-3910747-paladin-block-absorption-hud-control.json"
+    ]
+  },
+  "cave_attribution": {
+    "guard_ordinary_on_proof_pts_seconds": [
+      710,
+      712,
+      714
+    ],
+    "guard_alone_after_captain_defeated": true,
+    "guard_candidate_block_18_and_ordinary_100_on_proof_pts_seconds": [
+      706,
+      707.833333
+    ],
+    "captain_candidate_block_46_and_ordinary_264_on_proof_pts_seconds": [
+      704.666667,
+      706.666667
+    ],
+    "basis": "Both candidate pairs maintain alternating cadence. The lower stream continues after the Captain dies. Captain and Guard share close positions before this, so pair attribution remains visual."
+  },
+  "pairs": [
+    {
+      "defender_level": 9,
+      "attacker_level": 10,
+      "rating": 32,
+      "ordinary_loss": 138,
+      "block_loss": 25,
+      "attacker": "Grandezza Attendant",
+      "npc_ids": [
+        241027,
+        241096
+      ],
+      "nearest_k_exact": [
+        "392/57",
+        "51/7"
+      ],
+      "floor_k_exact": [
+        "400/57",
+        "52/7"
+      ]
+    },
+    {
+      "defender_level": 18,
+      "attacker_level": 17,
+      "rating": 36,
+      "ordinary_loss": 264,
+      "block_loss": 52,
+      "attacker": "Orc Giant Axeman",
+      "npc_ids": [
+        210014
+      ],
+      "nearest_k_exact": [
+        "618/71",
+        "1890/211"
+      ],
+      "floor_k_exact": [
+        "624/71",
+        "1908/211"
+      ]
+    },
+    {
+      "defender_level": 20,
+      "attacker_level": 18,
+      "rating": 43,
+      "ordinary_loss": 199,
+      "block_loss": 35,
+      "attacker": "Plagued Beast",
+      "npc_ids": [
+        220005,
+        220006,
+        220007
+      ],
+      "nearest_k_exact": [
+        "989/110",
+        "3053/326"
+      ],
+      "floor_k_exact": [
+        "301/33",
+        "1548/163"
+      ]
+    },
+    {
+      "defender_level": 20,
+      "attacker_level": 19,
+      "rating": 43,
+      "ordinary_loss": 264,
+      "block_loss": 46,
+      "attacker": "Blood Alliance Captain",
+      "npc_ids": [
+        220004
+      ],
+      "nearest_k_exact": [
+        "3913/438",
+        "129/14"
+      ],
+      "floor_k_exact": [
+        "1978/219",
+        "2021/217"
+      ]
+    },
+    {
+      "defender_level": 20,
+      "attacker_level": 18,
+      "rating": 43,
+      "ordinary_loss": 100,
+      "block_loss": 18,
+      "attacker": "Underground Cave Guard",
+      "npc_ids": [
+        220019,
+        220020
+      ],
+      "nearest_k_exact": [
+        "1505/166",
+        "1591/162"
+      ],
+      "floor_k_exact": [
+        "774/83",
+        "817/81"
+      ]
+    }
+  ],
+  "model": "BlockReduce=R/(R+K); K=a*L+b; slope a>=0; ordinary and Block of each pair share hidden pre-block damage; either both integers nearest or both floor.",
+  "fits": {
+    "nearest_3_pairs": {
+      "defender": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "235/1491",
+            "2916/497"
+          ],
+          [
+            "823/4431",
+            "8292/1477"
+          ],
+          [
+            "7394/36423",
+            "20438/4047"
+          ],
+          [
+            "28043/137572",
+            "363753/68786"
+          ],
+          [
+            "46229/204402",
+            "989651/204402"
+          ]
+        ],
+        "k50_interval": [
+          13.747820254862509,
+          16.150042563184314
+        ],
+        "rating129_absorption_percent": [
+          88.87355299523654,
+          90.36915573889878
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          33.3023619680936,
+          38.47398582365566
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          33,
+          38
+        ]
+      },
+      "attacker": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "1313/6160",
+            "3175/616"
+          ],
+          [
+            "2469/10339",
+            "50637/10339"
+          ],
+          [
+            "13253/50160",
+            "7081/1672"
+          ],
+          [
+            "3574/12027",
+            "46972/12027"
+          ]
+        ],
+        "k50_interval": [
+          15.811688311688311,
+          18.7637814916438
+        ],
+        "rating129_absorption_percent": [
+          87.30150155726427,
+          89.08120712075691
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          37.755941520916934,
+          43.90996055239953
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          38,
+          44
+        ]
+      },
+      "min": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "1313/6930",
+            "4297/770"
+          ],
+          [
+            "2469/11816",
+            "63867/11816"
+          ],
+          [
+            "13253/56430",
+            "29867/6270"
+          ],
+          [
+            "12509/48108",
+            "218267/48108"
+          ]
+        ],
+        "k50_interval": [
+          15.053823953823954,
+          17.537977051633824
+        ],
+        "rating129_absorption_percent": [
+          88.03178711450741,
+          89.54986161377471
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          36.13538768977571,
+          41.38471631544199
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          36,
+          41
+        ]
+      },
+      "max": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "705/3976",
+            "10959/1988"
+          ],
+          [
+            "949/4564",
+            "11881/2282"
+          ],
+          [
+            "3697/16188",
+            "12393/2698"
+          ],
+          [
+            "46229/185820",
+            "81563/18582"
+          ]
+        ],
+        "k50_interval": [
+          14.378269617706238,
+          16.82854375201808
+        ],
+        "rating129_absorption_percent": [
+          88.46004813664253,
+          89.97179303666906
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          34.67639691077485,
+          39.90383850355857
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          35,
+          40
+        ]
+      }
+    },
+    "nearest_5_pairs": {
+      "defender": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "2069/12782",
+            "74505/12782"
+          ],
+          [
+            "27/154",
+            "879/154"
+          ],
+          [
+            "4267/23572",
+            "64185/11786"
+          ],
+          [
+            "7394/36423",
+            "20438/4047"
+          ],
+          [
+            "1865/8778",
+            "43583/8778"
+          ]
+        ],
+        "k50_interval": [
+          13.922312627131904,
+          15.588174982911825
+        ],
+        "rating129_absorption_percent": [
+          89.21891435122262,
+          90.25882497195967
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          33.68387318738141,
+          37.279765610450255
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          34,
+          37
+        ]
+      },
+      "attacker": {
+        "fits": false
+      },
+      "min": {
+        "fits": false
+      },
+      "max": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "2069/11620",
+            "6397/1162"
+          ],
+          [
+            "4267/23572",
+            "64185/11786"
+          ],
+          [
+            "27/140",
+            "75/14"
+          ],
+          [
+            "3697/16188",
+            "12393/2698"
+          ],
+          [
+            "373/1596",
+            "3623/798"
+          ]
+        ],
+        "k50_interval": [
+          14.407917383820998,
+          16.225563909774436
+        ],
+        "rating129_absorption_percent": [
+          88.82733626714989,
+          89.95319251080173
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          34.74071540959353,
+          38.633798002733165
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          35,
+          39
+        ]
+      }
+    },
+    "floor_3_pairs": {
+      "defender": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "391/2541",
+            "5119/847"
+          ],
+          [
+            "779/4686",
+            "4527/781"
+          ],
+          [
+            "2384/13293",
+            "8588/1477"
+          ],
+          [
+            "7168/36423",
+            "21232/4047"
+          ],
+          [
+            "24356/108243",
+            "60044/12027"
+          ]
+        ],
+        "k50_interval": [
+          13.7375049193231,
+          16.243045739678315
+        ],
+        "rating129_absorption_percent": [
+          88.81664477844191,
+          90.37568652535457
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          33.279779252747936,
+          38.67076795233236
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          33,
+          39
+        ]
+      },
+      "attacker": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "391/1848",
+            "4909/924"
+          ],
+          [
+            "2384/10339",
+            "52964/10339"
+          ],
+          [
+            "1319/5016",
+            "11005/2508"
+          ],
+          [
+            "24356/84189",
+            "347240/84189"
+          ]
+        ],
+        "k50_interval": [
+          15.891774891774892,
+          18.589601967002814
+        ],
+        "rating129_absorption_percent": [
+          87.40453140380515,
+          89.03196892739767
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          37.926201582594764,
+          43.55369508386947
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          38,
+          44
+        ]
+      },
+      "min": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "391/2079",
+            "1325/231"
+          ],
+          [
+            "298/1477",
+            "8290/1477"
+          ],
+          [
+            "1319/5643",
+            "1027/209"
+          ],
+          [
+            "6089/24054",
+            "113999/24054"
+          ]
+        ],
+        "k50_interval": [
+          15.139490139490139,
+          17.396233474681967
+        ],
+        "rating129_absorption_percent": [
+          88.11702114064943,
+          89.49663959207918
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          36.319423375861625,
+          41.08998676592116
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          36,
+          41
+        ]
+      },
+      "max": {
+        "fits": true,
+        "vertices_a_b_exact": [
+          [
+            "169/994",
+            "2847/497"
+          ],
+          [
+            "298/1477",
+            "7992/1477"
+          ],
+          [
+            "896/4047",
+            "6480/1349"
+          ],
+          [
+            "7812/34393",
+            "170388/34393"
+          ],
+          [
+            "11518/46455",
+            "42164/9291"
+          ]
+        ],
+        "k50_interval": [
+          14.229376257545272,
+          16.935098482402324
+        ],
+        "rating129_absorption_percent": [
+          88.39545890021485,
+          90.06532275057948
+        ],
+        "stated_incoming_hp_loss_before_final_rounding": [
+          34.352981818289386,
+          40.12718072283266
+        ],
+        "stated_incoming_hp_loss_after_nearest_integer": [
+          34,
+          40
+        ]
+      }
+    },
+    "floor_5_pairs": {
+      "defender": {
+        "fits": false
+      },
+      "attacker": {
+        "fits": false
+      },
+      "min": {
+        "fits": false
+      },
+      "max": {
+        "fits": false
+      }
+    }
+  },
+  "paired_attacker_level_slope_conflict_if_nearest": {
+    "guard_18_vs_captain_19_slope_upper": "86/581",
+    "attendant_10_vs_guard_18_slope_lower": "2069/9296",
+    "min_level_attendant_9_vs_guard_18_slope_lower": "2069/10458"
+  },
+  "pc50_sensitivity_only": {
+    "cast_input_before_armor": 1000,
+    "target_armor": 6338,
+    "shield_rating": 129,
+    "pre_block_hp_loss_exact": "418750/1211",
+    "release_result_nearest": 346,
+    "arena_release": "4dfa85e32f81f5ac0b4b44b3b63628f60d37b1fa",
+    "heroes": [
+      "Hierionguard",
+      "Paladin"
+    ],
+    "scope": "Conditional PC50 extrapolation. This is not a measured PvP parameter or a V3 formula."
+  }
+}

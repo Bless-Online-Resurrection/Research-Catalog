@@ -1,0 +1,1113 @@
+{
+  "issues": [
+    88,
+    975,
+    1013
+  ],
+  "steam_build": 3910747,
+  "release_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "scope": "Archived release, final Steam client records, authorized V3 donor and a 2018 HUD observation.",
+  "sources": {
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-core-progression-1-50.json": "3df05a47aae8da0ade06c7741c30dbb88bf445aaba2e384b1d0ec02b62f1e5db",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\donor-conversions\\formula-catalog.json": "2f61cc41019afd227df6e6248ae10b7e8f6360e31fdc0a773b44580833d09e43",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\unleashed\\raw\\Server\\Content\\ServerData_pc\\PCInfo.xml": "a90496608da7913a2ebbdd70dc4ca605146a89d509d393a14a10075e2516da22",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-defensive-rating-reconstruction.json": "4864dc0927a1262e69790ce802e84de76167dc53d051616dbbd3a0f12c27a609",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\assassin-level45-aug2018-vindice-character-info-20261119-panel-hud.png": "f1705ef6a6e4d9a1b57002abea7a5aad5a938a07c8d1ca5af9e0561da8eeff34",
+    "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\GameResource\\DataPackage\\IconSheet.upk": "5e8a472a83026f599c6336ff5802eacecfbf454372469115d43be5d296231164",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\ItemInfo.ENG": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b",
+    "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCSkillInfo.ENG": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+  },
+  "fields": {
+    "steam_wire": {
+      "rating": 34,
+      "power": 35,
+      "physical_chance": 48,
+      "damage_multiplier": 49,
+      "spell_chance": 50
+    },
+    "v3_internal": {
+      "chance_output": 49,
+      "multiplier_output": 50
+    },
+    "scope": "Different enums. Carry over semantic values. Final Steam sharing of the rating conversion between damage types remains unverified."
+  },
+  "v3_donor": {
+    "constants": {
+      "effect_critical_rate": 0.05,
+      "effect_critical_power": 1.5,
+      "min_critical_rating": 0.01,
+      "min_critical_power": 1.3
+    },
+    "item_lv": {
+      "1": 80,
+      "5": 120,
+      "10": 208,
+      "12": 256,
+      "45": 4936,
+      "50": 4936
+    },
+    "base_floor": "max(float32(float32(0.05/item_lv)*rating),0.01)",
+    "post_generic_modifier_floor": "Separate one-percent lower bound in cbc260; cbc220 independently floors multiplier at 1.30.",
+    "source_functions": [
+      "0xcbc5a0",
+      "0xcbc260",
+      "0xcbc500",
+      "0xcbc220"
+    ],
+    "neutral_rows": 300,
+    "neutral_rows_at_donor_floor": 300,
+    "max_neutral_unfloored": {
+      "class": "mage",
+      "pc": 3,
+      "rating": 17,
+      "item_lv": 96,
+      "raw_v3_percent": 0.885417,
+      "donor_base_percent": 1.0
+    },
+    "neutral_requested_levels": [
+      {
+        "class": "guardian",
+        "pc": 1,
+        "rating": 6,
+        "item_lv": 80,
+        "raw_v3_percent": 0.375,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "guardian",
+        "pc": 5,
+        "rating": 9,
+        "item_lv": 120,
+        "raw_v3_percent": 0.375,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "guardian",
+        "pc": 10,
+        "rating": 12,
+        "item_lv": 208,
+        "raw_v3_percent": 0.288462,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "guardian",
+        "pc": 12,
+        "rating": 12,
+        "item_lv": 256,
+        "raw_v3_percent": 0.234375,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "berserker",
+        "pc": 1,
+        "rating": 12,
+        "item_lv": 80,
+        "raw_v3_percent": 0.75,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "berserker",
+        "pc": 5,
+        "rating": 18,
+        "item_lv": 120,
+        "raw_v3_percent": 0.75,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "berserker",
+        "pc": 10,
+        "rating": 25,
+        "item_lv": 208,
+        "raw_v3_percent": 0.600962,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "berserker",
+        "pc": 12,
+        "rating": 28,
+        "item_lv": 256,
+        "raw_v3_percent": 0.546875,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "assassin",
+        "pc": 1,
+        "rating": 11,
+        "item_lv": 80,
+        "raw_v3_percent": 0.6875,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "assassin",
+        "pc": 5,
+        "rating": 15,
+        "item_lv": 120,
+        "raw_v3_percent": 0.625,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "assassin",
+        "pc": 10,
+        "rating": 20,
+        "item_lv": 208,
+        "raw_v3_percent": 0.480769,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "assassin",
+        "pc": 12,
+        "rating": 22,
+        "item_lv": 256,
+        "raw_v3_percent": 0.429688,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "ranger",
+        "pc": 1,
+        "rating": 8,
+        "item_lv": 80,
+        "raw_v3_percent": 0.5,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "ranger",
+        "pc": 5,
+        "rating": 11,
+        "item_lv": 120,
+        "raw_v3_percent": 0.458333,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "ranger",
+        "pc": 10,
+        "rating": 15,
+        "item_lv": 208,
+        "raw_v3_percent": 0.360577,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "ranger",
+        "pc": 12,
+        "rating": 16,
+        "item_lv": 256,
+        "raw_v3_percent": 0.3125,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "mage",
+        "pc": 1,
+        "rating": 14,
+        "item_lv": 80,
+        "raw_v3_percent": 0.875,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "mage",
+        "pc": 5,
+        "rating": 20,
+        "item_lv": 120,
+        "raw_v3_percent": 0.833333,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "mage",
+        "pc": 10,
+        "rating": 27,
+        "item_lv": 208,
+        "raw_v3_percent": 0.649038,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "mage",
+        "pc": 12,
+        "rating": 30,
+        "item_lv": 256,
+        "raw_v3_percent": 0.585938,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "paladin",
+        "pc": 1,
+        "rating": 6,
+        "item_lv": 80,
+        "raw_v3_percent": 0.375,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "paladin",
+        "pc": 5,
+        "rating": 9,
+        "item_lv": 120,
+        "raw_v3_percent": 0.375,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "paladin",
+        "pc": 10,
+        "rating": 12,
+        "item_lv": 208,
+        "raw_v3_percent": 0.288462,
+        "donor_base_percent": 1.0
+      },
+      {
+        "class": "paladin",
+        "pc": 12,
+        "rating": 14,
+        "item_lv": 256,
+        "raw_v3_percent": 0.273437,
+        "donor_base_percent": 1.0
+      }
+    ],
+    "top_gear_pc50": [
+      {
+        "hero": "Hierionguard",
+        "class": "guardian",
+        "pc": 50,
+        "stance": 140004,
+        "release_type_34": 0,
+        "release_type_48_percent": 0,
+        "release_type_50_percent": 0,
+        "release_type_49": 1.3,
+        "reconstructed_rating": 58,
+        "v3_raw_percent": 0.058752,
+        "v3_base_percent": 1.0
+      },
+      {
+        "hero": "Rrr",
+        "class": "berserker",
+        "pc": 50,
+        "stance": 200020,
+        "release_type_34": 0,
+        "release_type_48_percent": 0,
+        "release_type_50_percent": 0,
+        "release_type_49": 1,
+        "reconstructed_rating": 117,
+        "v3_raw_percent": 0.118517,
+        "v3_base_percent": 1.0
+      },
+      {
+        "hero": "Paladin",
+        "class": "paladin",
+        "pc": 50,
+        "stance": 700010,
+        "release_type_34": 0,
+        "release_type_48_percent": 0,
+        "release_type_50_percent": 0,
+        "release_type_49": 1,
+        "reconstructed_rating": 58,
+        "v3_raw_percent": 0.058752,
+        "v3_base_percent": 1.0
+      },
+      {
+        "hero": "Bobby",
+        "class": "ranger",
+        "pc": 50,
+        "stance": 400010,
+        "release_type_34": 0,
+        "release_type_48_percent": 2.0,
+        "release_type_50_percent": 0,
+        "release_type_49": 1,
+        "reconstructed_rating": 69,
+        "v3_raw_percent": 0.069895,
+        "v3_base_percent": 1.0
+      },
+      {
+        "hero": "MagePedik",
+        "class": "mage",
+        "pc": 50,
+        "stance": 502,
+        "release_type_34": 0,
+        "release_type_48_percent": 0,
+        "release_type_50_percent": 0,
+        "release_type_49": 1,
+        "reconstructed_rating": 119,
+        "v3_raw_percent": 0.120543,
+        "v3_base_percent": 1.0
+      },
+      {
+        "hero": "atsasin",
+        "class": "assassin",
+        "pc": 50,
+        "stance": 300020,
+        "release_type_34": 0,
+        "release_type_48_percent": 0,
+        "release_type_50_percent": 0,
+        "release_type_49": 1,
+        "reconstructed_rating": 92,
+        "v3_raw_percent": 0.093193,
+        "v3_base_percent": 1.0
+      }
+    ],
+    "scope": "Input Steam class ratings are reconstructed. Formula and floors are the authorized V3 donor subformulas."
+  },
+  "source_statuses": {
+    "operation_counts": [
+      {
+        "parameter": "critical_chance",
+        "operation": "dec",
+        "count": 6
+      },
+      {
+        "parameter": "critical_chance",
+        "operation": "inc",
+        "count": 219
+      },
+      {
+        "parameter": "critical_chance",
+        "operation": "percent_inc",
+        "count": 2
+      },
+      {
+        "parameter": "spell_critical_chance",
+        "operation": "inc",
+        "count": 80
+      }
+    ],
+    "physical_critical_chance_deductions": [
+      {
+        "cid": 1350050,
+        "name": "Assassin_stance02_passive_abnormal",
+        "op": "dec",
+        "value": 0.05
+      },
+      {
+        "cid": 1350051,
+        "name": "Assassin_stance02_passive_abnormal_node1",
+        "op": "dec",
+        "value": 0.05
+      },
+      {
+        "cid": 1350052,
+        "name": "Assassin_stance02_passive_abnormal_node2",
+        "op": "dec",
+        "value": 0.05
+      },
+      {
+        "cid": 1350053,
+        "name": "Assassin_stance02_passive_abnormal_node3",
+        "op": "dec",
+        "value": 0.05
+      },
+      {
+        "cid": 1350054,
+        "name": "Assassin_stance02_passive_abnormal_node4",
+        "op": "dec",
+        "value": 0.05
+      },
+      {
+        "cid": 1350055,
+        "name": "Assassin_stance02_passive_abnormal_node5",
+        "op": "dec",
+        "value": 0.05
+      }
+    ]
+  },
+  "withstand_control": {
+    "hero": "atsasin",
+    "pc": 50,
+    "stance": 300020,
+    "passive_cid": 1350050,
+    "medium_weight_cid": 350170,
+    "factors": {
+      "stance_physical_crit_pp": -5,
+      "candidate_armor_physical_crit_pp": 2,
+      "finisher_physical_crit_pp": 10
+    },
+    "skills": [
+      {
+        "name": "Massacre",
+        "cid": 1310280,
+        "source_localization_line": 4435
+      },
+      {
+        "name": "Pierce",
+        "cid": 1310330,
+        "source_localization_line": 4440
+      }
+    ],
+    "target": {
+      "name": "MagePedik",
+      "pc": 50,
+      "ordinary_hit_probability": 0.94,
+      "scope": "Equal levels, Frost direct Dodge 6%, supported physical direct hit, no block or parry."
+    },
+    "cases": [
+      {
+        "case": "release_actual",
+        "base_percent": 0,
+        "flat_pp": -5.0,
+        "signed_before_skill_percent": -5.0,
+        "panel_percent": 0,
+        "conditional_crit_on_ordinary_hit_percent": 10.0,
+        "overall_crit_after_magepedik_dodge_percent": 9.4
+      },
+      {
+        "case": "only_enable_350170",
+        "base_percent": 0,
+        "flat_pp": -3.0,
+        "signed_before_skill_percent": -3.0,
+        "panel_percent": 0,
+        "conditional_crit_on_ordinary_hit_percent": 10.0,
+        "overall_crit_after_magepedik_dodge_percent": 9.4
+      },
+      {
+        "case": "donor_base_only_plus_full_medium_keep_release_order",
+        "base_percent": 1.0,
+        "flat_pp": -3.0,
+        "signed_before_skill_percent": -2.0,
+        "panel_percent": 0,
+        "conditional_crit_on_ordinary_hit_percent": 10.0,
+        "overall_crit_after_magepedik_dodge_percent": 9.4
+      },
+      {
+        "case": "donor_post_status_1_percent_floor_plus_steam_skill_overlay",
+        "base_percent": 1.0,
+        "flat_pp": -3.0,
+        "signed_before_skill_percent": -2.0,
+        "panel_percent": 1.0,
+        "conditional_crit_on_ordinary_hit_percent": 11.0,
+        "overall_crit_after_magepedik_dodge_percent": 10.34
+      },
+      {
+        "case": "donor_base_plus_full_medium_carry_signed_until_skill",
+        "base_percent": 1.0,
+        "flat_pp": -3.0,
+        "signed_before_skill_percent": -2.0,
+        "panel_percent": 0,
+        "conditional_crit_on_ordinary_hit_percent": 8.0,
+        "overall_crit_after_magepedik_dodge_percent": 7.52
+      },
+      {
+        "case": "zero_base_plus_full_medium_carry_signed_until_skill",
+        "base_percent": 0,
+        "flat_pp": -3.0,
+        "signed_before_skill_percent": -3.0,
+        "panel_percent": 0,
+        "conditional_crit_on_ordinary_hit_percent": 7.0,
+        "overall_crit_after_magepedik_dodge_percent": 6.58
+      }
+    ],
+    "scope": "Positive direct damage, no extra skill nodes or temporary critical buff. Actual Steam clamp order unobserved."
+  },
+  "historical_tooltip": {
+    "source": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=196s",
+    "pc": 45,
+    "rating": 270,
+    "chance_percent": 9.28,
+    "damage_multiplier": 2.3,
+    "armor_status_by_archived_hud": 350170,
+    "atlas_icon": 230144,
+    "v3_plus_sole_known_weight_bonus_percent": 3.0,
+    "difference_pp": 6.28,
+    "scope": "The persistent Medium badge is supported by matching archived HUD exposures at GS16187 and known worn items. Known final-client +2pp leaves 7.28pp residual with possibly other active effects.",
+    "visible_icon_controls": [
+      {
+        "icon_index": 230144,
+        "atlas": "icon_sheet_576",
+        "atlas_tile_one_based": 144,
+        "template_score": 0.926,
+        "matching_final_status_count": 7,
+        "unique_final_status": null,
+        "candidate_statuses_with_critical_stat_or_chance": [
+          {
+            "cid": 350170,
+            "name": "assassin_medium_armor_bonus_07",
+            "param_count": 2
+          },
+          {
+            "cid": 350180,
+            "name": "assassin_medium_armor_bonus_08",
+            "param_count": 1
+          },
+          {
+            "cid": 1420103,
+            "name": "Guardian_Stance_02_QTE_11A_realdata_right1",
+            "param_count": 1
+          },
+          {
+            "cid": 1420104,
+            "name": "Guardian_Stance_02_QTE_11A_realdata_right2",
+            "param_count": 1
+          },
+          {
+            "cid": 1420105,
+            "name": "Guardian_Stance_02_QTE_11A_realdata_right3",
+            "param_count": 1
+          },
+          {
+            "cid": 1420106,
+            "name": "Guardian_Stance_02_QTE_11A_realdata_right4",
+            "param_count": 1
+          },
+          {
+            "cid": 1420107,
+            "name": "Guardian_Stance_02_QTE_11A_realdata_right5",
+            "param_count": 1
+          }
+        ]
+      },
+      {
+        "icon_index": 360024,
+        "atlas": "icon_sheet_901",
+        "atlas_tile_one_based": 24,
+        "template_score": 0.903,
+        "matching_final_status_count": 1,
+        "unique_final_status": [
+          100009,
+          "Premium_Membership_Buff"
+        ],
+        "candidate_statuses_with_critical_stat_or_chance": []
+      },
+      {
+        "icon_index": 230238,
+        "atlas": "icon_sheet_576",
+        "atlas_tile_one_based": 238,
+        "template_score": 0.864,
+        "matching_final_status_count": 170,
+        "unique_final_status": null,
+        "candidate_statuses_with_critical_stat_or_chance": []
+      },
+      {
+        "icon_index": 230202,
+        "atlas": "icon_sheet_576",
+        "atlas_tile_one_based": 202,
+        "template_score": null,
+        "matching_final_status_count": 1,
+        "unique_final_status": [
+          820006,
+          "guild_skill_lv6"
+        ],
+        "candidate_statuses_with_critical_stat_or_chance": []
+      },
+      {
+        "icon_index": 360101,
+        "atlas": "icon_sheet_901",
+        "atlas_tile_one_based": 101,
+        "template_score": 0.865,
+        "matching_final_status_count": 1,
+        "unique_final_status": [
+          100000251,
+          "Event_ST_level_Up_Assasin"
+        ],
+        "candidate_statuses_with_critical_stat_or_chance": []
+      }
+    ],
+    "visible_stance_control": {
+      "hud_enable_icon_index": 5664,
+      "asset": "icon_sheet_015",
+      "atlas_tile_one_based": 64,
+      "template_score": 0.957,
+      "stance_id": 300040,
+      "name": "Envenom Tactic",
+      "persistent_status_cids": [
+        1350150,
+        1350151,
+        1350152,
+        1350153,
+        1350154,
+        1350155
+      ],
+      "persistent_status_critical_chance_rows": 0,
+      "scope": "HUD icon identifies the active stance independently of the currently previewed stance in the editor."
+    },
+    "attribution_scope": "All four other visible HUD badges have no critical or concept-stat modifier in final-client rows. Known Envenom passive and four/seven named Medium set rows do not add direct critical chance. Unknown hidden/item/historical effects prevent isolation of the chance curve."
+  },
+  "release_source": {
+    "generic_floor": "server/combat_parameters.py:64-77",
+    "panel_cap": "server/combat_parameters.py:233-240",
+    "critical_odds": "server/starter_campaign.py:8364-8379",
+    "pvp": "server/starter_campaign.py:1718-1723",
+    "pve": "server/starter_campaign.py:8545-8574",
+    "arena_shared_callers": "server/arena_impacts.py:241,696"
+  },
+  "source_controls_for_an_independent_critical_calibration": {
+    "candidate_historical_context": {
+      "vindice_source": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=187s",
+      "remarks": "The speaker approximates a total around 15%, without known food tier, before/after rating or an in-combat panel readout. Both 7pp foods share one icon and can fit the spoken name. His informal total is not a second calibration point.",
+      "baseline_observed_rating": 270,
+      "baseline_displayed_percent": 9.28,
+      "projected_same_state_frenzy_126_with_lv2_or_lv3": [
+        128,
+        130
+      ],
+      "projected_same_state_rating_unchanged_gear": [
+        272,
+        274
+      ],
+      "minimum_percent_after_7pp_if_same_baseline_and_nondecreasing_rating_curve": 16.28
+    },
+    "food_controls": {
+      "item_and_status": {
+        "9910229": {
+          "item_cid": 9910229,
+          "item_name": "V2craft_food_sherbet_chilly",
+          "status": "food_effect_sherbet_chilly",
+          "icon": 410115,
+          "source_status": {
+            "name": "food_effect_sherbet_chilly",
+            "cid": 640051,
+            "duration_s": 1800,
+            "group": "nil",
+            "mods": [
+              {
+                "param": "critical_chance",
+                "op": "inc",
+                "value": 0.04
+              },
+              {
+                "param": "spell_critical_chance",
+                "op": "inc",
+                "value": 0.04
+              }
+            ]
+          },
+          "direct_crit_pp": 4,
+          "concept_stat_percent": 0
+        },
+        "9910265": {
+          "item_cid": 9910265,
+          "item_name": "V2craft_food_sherbet_chilly_lv2",
+          "status": "food_effect_sherbet_chilly_lv2",
+          "icon": 410115,
+          "source_status": {
+            "name": "food_effect_sherbet_chilly_lv2",
+            "cid": 640087,
+            "duration_s": 1800,
+            "group": "nil",
+            "mods": [
+              {
+                "param": "critical_chance",
+                "op": "inc",
+                "value": 0.07
+              },
+              {
+                "param": "spell_critical_chance",
+                "op": "inc",
+                "value": 0.07
+              },
+              {
+                "param": "technique",
+                "op": "percent_inc",
+                "value": 2.0
+              },
+              {
+                "param": "balance",
+                "op": "percent_inc",
+                "value": 2.0
+              },
+              {
+                "param": "quickness",
+                "op": "percent_inc",
+                "value": 2.0
+              }
+            ]
+          },
+          "direct_crit_pp": 7,
+          "concept_stat_percent": 2.0
+        },
+        "9910301": {
+          "item_cid": 9910301,
+          "item_name": "V2craft_food_sherbet_chilly_lv3",
+          "status": "food_effect_sherbet_chilly_lv3",
+          "icon": 410115,
+          "source_status": {
+            "name": "food_effect_sherbet_chilly_lv3",
+            "cid": 640123,
+            "duration_s": 1800,
+            "group": "nil",
+            "mods": [
+              {
+                "param": "critical_chance",
+                "op": "inc",
+                "value": 0.07
+              },
+              {
+                "param": "spell_critical_chance",
+                "op": "inc",
+                "value": 0.07
+              },
+              {
+                "param": "technique",
+                "op": "percent_inc",
+                "value": 3.9
+              },
+              {
+                "param": "balance",
+                "op": "percent_inc",
+                "value": 3.9
+              },
+              {
+                "param": "quickness",
+                "op": "percent_inc",
+                "value": 3.9
+              }
+            ]
+          },
+          "direct_crit_pp": 7,
+          "concept_stat_percent": 3.9
+        }
+      },
+      "examples_current_heroes": [
+        {
+          "hero": "Hierionguard",
+          "pc": 50,
+          "concept_field": "balance",
+          "baseline_concept": 78,
+          "baseline_rating": 58,
+          "candidate_by_food_cid": {
+            "9910229": {
+              "concept_stat": 78,
+              "rating": 58,
+              "added_physical_and_spell_direct_crit_pp": 4
+            },
+            "9910265": {
+              "concept_stat": 79,
+              "rating": 59,
+              "added_physical_and_spell_direct_crit_pp": 7
+            },
+            "9910301": {
+              "concept_stat": 81,
+              "rating": 60,
+              "added_physical_and_spell_direct_crit_pp": 7
+            }
+          }
+        },
+        {
+          "hero": "Rrr",
+          "pc": 50,
+          "concept_field": "technique",
+          "baseline_concept": 117,
+          "baseline_rating": 117,
+          "candidate_by_food_cid": {
+            "9910229": {
+              "concept_stat": 117,
+              "rating": 117,
+              "added_physical_and_spell_direct_crit_pp": 4
+            },
+            "9910265": {
+              "concept_stat": 119,
+              "rating": 119,
+              "added_physical_and_spell_direct_crit_pp": 7
+            },
+            "9910301": {
+              "concept_stat": 121,
+              "rating": 121,
+              "added_physical_and_spell_direct_crit_pp": 7
+            }
+          }
+        },
+        {
+          "hero": "Paladin",
+          "pc": 50,
+          "concept_field": "quickness",
+          "baseline_concept": 117,
+          "baseline_rating": 58,
+          "candidate_by_food_cid": {
+            "9910229": {
+              "concept_stat": 117,
+              "rating": 58,
+              "added_physical_and_spell_direct_crit_pp": 4
+            },
+            "9910265": {
+              "concept_stat": 119,
+              "rating": 59,
+              "added_physical_and_spell_direct_crit_pp": 7
+            },
+            "9910301": {
+              "concept_stat": 121,
+              "rating": 60,
+              "added_physical_and_spell_direct_crit_pp": 7
+            }
+          }
+        },
+        {
+          "hero": "Bobby",
+          "pc": 50,
+          "concept_field": "balance",
+          "baseline_concept": 92,
+          "baseline_rating": 69,
+          "candidate_by_food_cid": {
+            "9910229": {
+              "concept_stat": 92,
+              "rating": 69,
+              "added_physical_and_spell_direct_crit_pp": 4
+            },
+            "9910265": {
+              "concept_stat": 93,
+              "rating": 69,
+              "added_physical_and_spell_direct_crit_pp": 7
+            },
+            "9910301": {
+              "concept_stat": 95,
+              "rating": 71,
+              "added_physical_and_spell_direct_crit_pp": 7
+            }
+          }
+        },
+        {
+          "hero": "MagePedik",
+          "pc": 50,
+          "concept_field": "technique",
+          "baseline_concept": 119,
+          "baseline_rating": 119,
+          "candidate_by_food_cid": {
+            "9910229": {
+              "concept_stat": 119,
+              "rating": 119,
+              "added_physical_and_spell_direct_crit_pp": 4
+            },
+            "9910265": {
+              "concept_stat": 121,
+              "rating": 121,
+              "added_physical_and_spell_direct_crit_pp": 7
+            },
+            "9910301": {
+              "concept_stat": 123,
+              "rating": 123,
+              "added_physical_and_spell_direct_crit_pp": 7
+            }
+          }
+        },
+        {
+          "hero": "atsasin",
+          "pc": 50,
+          "concept_field": "technique",
+          "baseline_concept": 92,
+          "baseline_rating": 92,
+          "candidate_by_food_cid": {
+            "9910229": {
+              "concept_stat": 92,
+              "rating": 92,
+              "added_physical_and_spell_direct_crit_pp": 4
+            },
+            "9910265": {
+              "concept_stat": 93,
+              "rating": 93,
+              "added_physical_and_spell_direct_crit_pp": 7
+            },
+            "9910301": {
+              "concept_stat": 95,
+              "rating": 95,
+              "added_physical_and_spell_direct_crit_pp": 7
+            }
+          }
+        }
+      ],
+      "rounding_assumption": "Stage one casts the modified class stat to a wire integer as already used in the six-hero reconstruction. Contribution is truncated independently.",
+      "experimental_discriminants": {
+        "basic_vs_none": "An isolated +4pp to both chance fields. It has no authored change to raw Critical Rating or Critical Power.",
+        "higher_tiers_pair": "Both give +7pp to both chance fields, but their different concept-stat percentage changes alter raw rating for a matched character.",
+        "expiry_or_replacement": "The original tooltips limit to one Food effect. Food disappears from the neutral baseline when removed or expired."
+      },
+      "scope": "Derived calculations for a controlled source comparison. No food applied and no changes to roster stats. No assertion that the reconstructed release has a general Food use path."
+    },
+    "acrobat_direct_control": {
+      "video": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=727s",
+      "base_skill_cid": 1320080,
+      "rank_branch_skill_cid": 1320082,
+      "node_cids": [
+        330821,
+        330822,
+        330823,
+        330824,
+        330825
+      ],
+      "base_status": {
+        "name": "Assassin_NonStance_08_Normal",
+        "cid": 321179,
+        "duration_s": 6,
+        "group": "nil",
+        "mods": [
+          {
+            "param": "dodge_chance",
+            "op": "inc",
+            "value": 0.5
+          }
+        ]
+      },
+      "middle_tiers": [
+        {
+          "name": "Assassin_NonStance_08_Node02_Upgrade_01",
+          "cid": 321185,
+          "duration_s": 6,
+          "group": "nil",
+          "mods": [
+            {
+              "param": "dodge_chance",
+              "op": "inc",
+              "value": 0.1
+            },
+            {
+              "param": "receive_deal_amplification",
+              "op": "percent_inc",
+              "value": 10.0
+            },
+            {
+              "param": "critical_chance",
+              "op": "inc",
+              "value": 0.3
+            }
+          ]
+        },
+        {
+          "name": "Assassin_NonStance_08_Node02_Upgrade_02",
+          "cid": 321186,
+          "duration_s": 6,
+          "group": "nil",
+          "mods": [
+            {
+              "param": "dodge_chance",
+              "op": "inc",
+              "value": 0.1
+            },
+            {
+              "param": "receive_deal_amplification",
+              "op": "percent_inc",
+              "value": 10.0
+            },
+            {
+              "param": "critical_chance",
+              "op": "inc",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "name": "Assassin_NonStance_08_Node02_Upgrade_03",
+          "cid": 321187,
+          "duration_s": 6,
+          "group": "nil",
+          "mods": [
+            {
+              "param": "dodge_chance",
+              "op": "inc",
+              "value": 0.1
+            },
+            {
+              "param": "receive_deal_amplification",
+              "op": "percent_inc",
+              "value": 10.0
+            },
+            {
+              "param": "critical_chance",
+              "op": "inc",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "name": "Assassin_NonStance_08_Node02_Upgrade_04",
+          "cid": 321188,
+          "duration_s": 6,
+          "group": "nil",
+          "mods": [
+            {
+              "param": "dodge_chance",
+              "op": "inc",
+              "value": 0.1
+            },
+            {
+              "param": "receive_deal_amplification",
+              "op": "percent_inc",
+              "value": 10.0
+            },
+            {
+              "param": "critical_chance",
+              "op": "inc",
+              "value": 0.4
+            }
+          ]
+        },
+        {
+          "name": "Assassin_NonStance_08_Node02_Upgrade_05",
+          "cid": 321189,
+          "duration_s": 9,
+          "group": "nil",
+          "mods": [
+            {
+              "param": "dodge_chance",
+              "op": "inc",
+              "value": 0.1
+            },
+            {
+              "param": "receive_deal_amplification",
+              "op": "percent_inc",
+              "value": 10.0
+            },
+            {
+              "param": "critical_chance",
+              "op": "inc",
+              "value": 0.4
+            }
+          ]
+        }
+      ],
+      "temporary_critical_rating_change": 0,
+      "scope": "One replacement status. The tooltip decrease of 40 points is relative to the base +50pp Dodge grant. Rank 1 itself is +10pp Dodge, +30pp physical Crit, +10% damage taken for 6s. Historical skill not selected on the current showcase roster.",
+      "release_reference": [
+        "server/starter_campaign.py:389-400",
+        "server/starter_campaign.py:6002-6007",
+        "server/skill_upgrades.py:2563-2564"
+      ]
+    },
+    "archive_search": {
+      "clip_filenames": [
+        "rating-ablove-75.ts",
+        "rating-ablove-extension-120.ts",
+        "rating-ablove-extension-194.ts",
+        "rating-ablove-extension-278.ts",
+        "rating-aspen-block.mp4",
+        "rating-guardian-hits-small-7105.ts",
+        "rating-paladin-block.mp4",
+        "rating-paladin-shield-swap.mp4"
+      ],
+      "matching_candidates": [
+        {
+          "clip": "rating-ablove-extension-194.ts",
+          "time_in_clip_s": 60.6,
+          "template_score": 0.781
+        },
+        {
+          "clip": "rating-ablove-extension-278.ts",
+          "time_in_clip_s": 63.0,
+          "template_score": 0.783
+        },
+        {
+          "clip": "rating-ablove-extension-278.ts",
+          "time_in_clip_s": 63.8,
+          "template_score": 0.783
+        },
+        {
+          "clip": "rating-guardian-hits-small-7105.ts",
+          "time_in_clip_s": 2.6,
+          "template_score": 0.789
+        },
+        {
+          "clip": "rating-guardian-hits-small-7105.ts",
+          "time_in_clip_s": 3.4,
+          "template_score": 0.779
+        },
+        {
+          "clip": "rating-paladin-block.mp4",
+          "time_in_clip_s": 12.2,
+          "template_score": 0.664
+        },
+        {
+          "clip": "rating-paladin-block.mp4",
+          "time_in_clip_s": 11.4,
+          "template_score": 0.664
+        }
+      ],
+      "visible_false_positives": [
+        "ABLove Anger Tactic description around 4:13 and 5:37",
+        "Guardian Leap tip near 1:58:27",
+        "Paladin gear comparisons"
+      ],
+      "outcome": "No independently read second Steam rating/chance pair from the sampled footage. Templates are a search heuristic, not proof of absence across whole videos."
+    }
+  }
+}

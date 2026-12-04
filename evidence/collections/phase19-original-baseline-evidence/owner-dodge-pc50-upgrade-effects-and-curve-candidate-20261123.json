@@ -1,0 +1,1951 @@
+{
+  "status": "research_calculation_candidate_not_owner_approved_not_implemented",
+  "build": 3910747,
+  "scope": "Selected authored PC50/SP20 high-Dodge builds. This extends earlier subset optimization with the +300 Agility upgrade status and a legacy Wind-compatible shield. Not a global maximum proof. No gameplay/tests.",
+  "coefficient_warning": "All are model candidates except Paladin passive exclusion, not exact recovered six-class native formulas. Assassin .35 floor fits three archived panels conditional on flat sources. Ranger .2822 is merely one fitting point in an interval.",
+  "bracelet_stage15_sources": [
+    {
+      "cid": 70000000,
+      "name": "ACC_Bracelet_common_A_01",
+      "max_upgrade_stage": "15",
+      "effects": [
+        {
+          "field": "upgrade_abnormal",
+          "status_name": "item_opt_ACC_Bracelet_common_A_01_016",
+          "status_id": "7600015",
+          "params": [
+            {
+              "param_type": "agility",
+              "param_change_type": "inc",
+              "value": "300",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cid": 70000003,
+      "name": "ACC_Bracelet_legendary_H_01",
+      "max_upgrade_stage": "15",
+      "effects": [
+        {
+          "field": "upgrade_abnormal",
+          "status_name": "item_opt_ACC_Bracelet_legendary_H_01_016",
+          "status_id": "7600047",
+          "params": [
+            {
+              "param_type": "agility",
+              "param_change_type": "inc",
+              "value": "120",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "cid": 70000024,
+      "name": "ACC_Bracelet_uncommon_J_01",
+      "max_upgrade_stage": "15",
+      "effects": [
+        {
+          "field": "upgrade_abnormal",
+          "status_name": "item_opt_ACC_Bracelet_uncommon_J_01_016",
+          "status_id": "7600755",
+          "params": [
+            {
+              "param_type": "agility",
+              "param_change_type": "inc",
+              "value": "200",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bracelet_reward": {
+    "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml",
+    "quest_id": 70504,
+    "quest_name": "Challenge_01",
+    "pc_min_level": 45,
+    "apply_build_STEAM": true,
+    "reward_item": 70000000,
+    "upgrade_max": 15,
+    "upgrade_abnormal_agility": 300
+  },
+  "socket_models": {
+    "wind_slots_current_evo_model": "One Wind rune on each of 7 armor pieces, plus 1 legacy shield for Guardian/Paladin. This also assumes Wind can be selected.",
+    "wind_slots_cumulative_model": "Two Wind runes per armor piece, plus 1 legacy shield for Guardian/Paladin. Two patterns on armor are pictured; duplicate Wind and complete acquisition are not proven."
+  },
+  "node_scope": "PC50, SP20, enough stones; modern parameter trees only. Legacy +200 Abilities is not added.",
+  "extra_class_caveat": "Paladin raw item rating is not evidence it grants passive dodge. Original tooltip excludes Paladin; no class rule is changed.",
+  "rows": [
+    {
+      "class": "guardian",
+      "agi_coefficient_candidate": 0.25,
+      "rounding_candidate": "nearest_half_up",
+      "socket_model": "wind_slots_current_evo_model",
+      "base_agi_pc50": 46,
+      "node_agi": 0,
+      "gear_agi_including_set_bonus": 945.0,
+      "total_agi": 991.0,
+      "dodge_from_agi_candidate": 248,
+      "node_dodge": 400.0,
+      "wind_rune_count_modelled": 8,
+      "wind_rune_dodge": 320,
+      "gear_and_set_dodge_plus_runes": 320,
+      "total_dodge_rating_conditional": 968.0,
+      "equipped": [
+        {
+          "cid": 21550111,
+          "name": "Gran Batar's Helmet",
+          "slot": "head",
+          "agility": 84,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550132,
+          "name": "Kurst Warrior's Shoulder Pads",
+          "slot": "shoulder",
+          "agility": 88,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550133,
+          "name": "Kurst Warrior's Chestpiece",
+          "slot": "chest",
+          "agility": 131,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550134,
+          "name": "Kurst Warrior's Trousers",
+          "slot": "legging",
+          "agility": 103,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550115,
+          "name": "Gran Batar's Belt",
+          "slot": "belt",
+          "agility": 61,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550136,
+          "name": "Kurst Warrior's Handguards",
+          "slot": "glove",
+          "agility": 104,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550117,
+          "name": "Gran Batar's Boots",
+          "slot": "boots",
+          "agility": 39,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 11101001,
+          "name": "Blunt Sword",
+          "slot": "one_hand",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 0,
+          "wind_slots_current_evo_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        },
+        {
+          "cid": 225025,
+          "name": "Majestic Shield of Faith",
+          "slot": "off_hand",
+          "wind_slots": 1,
+          "legacy_item_obtainability_unverified": true
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 400106,
+          "status": 7410590,
+          "pieces": 3,
+          "stats": {
+            "agility": 35.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    },
+    {
+      "class": "guardian",
+      "agi_coefficient_candidate": 0.25,
+      "rounding_candidate": "nearest_half_up",
+      "socket_model": "wind_slots_cumulative_model",
+      "base_agi_pc50": 46,
+      "node_agi": 0,
+      "gear_agi_including_set_bonus": 945.0,
+      "total_agi": 991.0,
+      "dodge_from_agi_candidate": 248,
+      "node_dodge": 400.0,
+      "wind_rune_count_modelled": 15,
+      "wind_rune_dodge": 600,
+      "gear_and_set_dodge_plus_runes": 600,
+      "total_dodge_rating_conditional": 1248.0,
+      "equipped": [
+        {
+          "cid": 21550111,
+          "name": "Gran Batar's Helmet",
+          "slot": "head",
+          "agility": 84,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550132,
+          "name": "Kurst Warrior's Shoulder Pads",
+          "slot": "shoulder",
+          "agility": 88,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550133,
+          "name": "Kurst Warrior's Chestpiece",
+          "slot": "chest",
+          "agility": 131,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550134,
+          "name": "Kurst Warrior's Trousers",
+          "slot": "legging",
+          "agility": 103,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550115,
+          "name": "Gran Batar's Belt",
+          "slot": "belt",
+          "agility": 61,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550136,
+          "name": "Kurst Warrior's Handguards",
+          "slot": "glove",
+          "agility": 104,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550117,
+          "name": "Gran Batar's Boots",
+          "slot": "boots",
+          "agility": 39,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 11101001,
+          "name": "Blunt Sword",
+          "slot": "one_hand",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 0,
+          "wind_slots_cumulative_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        },
+        {
+          "cid": 225025,
+          "name": "Majestic Shield of Faith",
+          "slot": "off_hand",
+          "wind_slots": 1,
+          "legacy_item_obtainability_unverified": true
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 400106,
+          "status": 7410590,
+          "pieces": 3,
+          "stats": {
+            "agility": 35.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    },
+    {
+      "class": "berserker",
+      "agi_coefficient_candidate": 0.25,
+      "rounding_candidate": "nearest_half_up",
+      "socket_model": "wind_slots_current_evo_model",
+      "base_agi_pc50": 46,
+      "node_agi": 0,
+      "gear_agi_including_set_bonus": 945.0,
+      "total_agi": 991.0,
+      "dodge_from_agi_candidate": 248,
+      "node_dodge": 280.0,
+      "wind_rune_count_modelled": 7,
+      "wind_rune_dodge": 280,
+      "gear_and_set_dodge_plus_runes": 280,
+      "total_dodge_rating_conditional": 808.0,
+      "equipped": [
+        {
+          "cid": 21550111,
+          "name": "Gran Batar's Helmet",
+          "slot": "head",
+          "agility": 84,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550132,
+          "name": "Kurst Warrior's Shoulder Pads",
+          "slot": "shoulder",
+          "agility": 88,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550133,
+          "name": "Kurst Warrior's Chestpiece",
+          "slot": "chest",
+          "agility": 131,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550134,
+          "name": "Kurst Warrior's Trousers",
+          "slot": "legging",
+          "agility": 103,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550115,
+          "name": "Gran Batar's Belt",
+          "slot": "belt",
+          "agility": 61,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550136,
+          "name": "Kurst Warrior's Handguards",
+          "slot": "glove",
+          "agility": 104,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550117,
+          "name": "Gran Batar's Boots",
+          "slot": "boots",
+          "agility": 39,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 11141001,
+          "name": "Chipped Axe",
+          "slot": "both_hand",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 0,
+          "wind_slots_current_evo_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 400106,
+          "status": 7410590,
+          "pieces": 3,
+          "stats": {
+            "agility": 35.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    },
+    {
+      "class": "berserker",
+      "agi_coefficient_candidate": 0.25,
+      "rounding_candidate": "nearest_half_up",
+      "socket_model": "wind_slots_cumulative_model",
+      "base_agi_pc50": 46,
+      "node_agi": 0,
+      "gear_agi_including_set_bonus": 945.0,
+      "total_agi": 991.0,
+      "dodge_from_agi_candidate": 248,
+      "node_dodge": 280.0,
+      "wind_rune_count_modelled": 14,
+      "wind_rune_dodge": 560,
+      "gear_and_set_dodge_plus_runes": 560,
+      "total_dodge_rating_conditional": 1088.0,
+      "equipped": [
+        {
+          "cid": 21550111,
+          "name": "Gran Batar's Helmet",
+          "slot": "head",
+          "agility": 84,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550132,
+          "name": "Kurst Warrior's Shoulder Pads",
+          "slot": "shoulder",
+          "agility": 88,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550133,
+          "name": "Kurst Warrior's Chestpiece",
+          "slot": "chest",
+          "agility": 131,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550134,
+          "name": "Kurst Warrior's Trousers",
+          "slot": "legging",
+          "agility": 103,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550115,
+          "name": "Gran Batar's Belt",
+          "slot": "belt",
+          "agility": 61,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550136,
+          "name": "Kurst Warrior's Handguards",
+          "slot": "glove",
+          "agility": 104,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550117,
+          "name": "Gran Batar's Boots",
+          "slot": "boots",
+          "agility": 39,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 11141001,
+          "name": "Chipped Axe",
+          "slot": "both_hand",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 0,
+          "wind_slots_cumulative_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 400106,
+          "status": 7410590,
+          "pieces": 3,
+          "stats": {
+            "agility": 35.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    },
+    {
+      "class": "ranger",
+      "agi_coefficient_candidate": 0.2822,
+      "rounding_candidate": "floor",
+      "socket_model": "wind_slots_current_evo_model",
+      "base_agi_pc50": 112,
+      "node_agi": 240.0,
+      "gear_agi_including_set_bonus": 1563.0,
+      "total_agi": 1915.0,
+      "dodge_from_agi_candidate": 540,
+      "node_dodge": 280.0,
+      "wind_rune_count_modelled": 7,
+      "wind_rune_dodge": 280,
+      "gear_and_set_dodge_plus_runes": 280,
+      "total_dodge_rating_conditional": 1100.0,
+      "equipped": [
+        {
+          "cid": 21550111,
+          "name": "Gran Batar's Helmet",
+          "slot": "head",
+          "agility": 84,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550132,
+          "name": "Kurst Warrior's Shoulder Pads",
+          "slot": "shoulder",
+          "agility": 88,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550133,
+          "name": "Kurst Warrior's Chestpiece",
+          "slot": "chest",
+          "agility": 131,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550134,
+          "name": "Kurst Warrior's Trousers",
+          "slot": "legging",
+          "agility": 103,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550115,
+          "name": "Gran Batar's Belt",
+          "slot": "belt",
+          "agility": 61,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550136,
+          "name": "Kurst Warrior's Handguards",
+          "slot": "glove",
+          "agility": 104,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550117,
+          "name": "Gran Batar's Boots",
+          "slot": "boots",
+          "agility": 39,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 11215008,
+          "name": "Loyal Predator's Spine",
+          "slot": "both_hand",
+          "agility": 618,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 400106,
+          "status": 7410590,
+          "pieces": 3,
+          "stats": {
+            "agility": 35.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield",
+      "dodge_from_agi_bounds_conditional_floor": [
+        540,
+        542
+      ],
+      "total_rating_bounds_for_this_floor_model": [
+        1100,
+        1102
+      ]
+    },
+    {
+      "class": "ranger",
+      "agi_coefficient_candidate": 0.2822,
+      "rounding_candidate": "floor",
+      "socket_model": "wind_slots_cumulative_model",
+      "base_agi_pc50": 112,
+      "node_agi": 240.0,
+      "gear_agi_including_set_bonus": 1563.0,
+      "total_agi": 1915.0,
+      "dodge_from_agi_candidate": 540,
+      "node_dodge": 280.0,
+      "wind_rune_count_modelled": 14,
+      "wind_rune_dodge": 560,
+      "gear_and_set_dodge_plus_runes": 560,
+      "total_dodge_rating_conditional": 1380.0,
+      "equipped": [
+        {
+          "cid": 21550111,
+          "name": "Gran Batar's Helmet",
+          "slot": "head",
+          "agility": 84,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550132,
+          "name": "Kurst Warrior's Shoulder Pads",
+          "slot": "shoulder",
+          "agility": 88,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550133,
+          "name": "Kurst Warrior's Chestpiece",
+          "slot": "chest",
+          "agility": 131,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550134,
+          "name": "Kurst Warrior's Trousers",
+          "slot": "legging",
+          "agility": 103,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550115,
+          "name": "Gran Batar's Belt",
+          "slot": "belt",
+          "agility": 61,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550136,
+          "name": "Kurst Warrior's Handguards",
+          "slot": "glove",
+          "agility": 104,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550117,
+          "name": "Gran Batar's Boots",
+          "slot": "boots",
+          "agility": 39,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 11215008,
+          "name": "Loyal Predator's Spine",
+          "slot": "both_hand",
+          "agility": 618,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 400106,
+          "status": 7410590,
+          "pieces": 3,
+          "stats": {
+            "agility": 35.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield",
+      "dodge_from_agi_bounds_conditional_floor": [
+        540,
+        542
+      ],
+      "total_rating_bounds_for_this_floor_model": [
+        1380,
+        1382
+      ]
+    },
+    {
+      "class": "mage",
+      "agi_coefficient_candidate": 0.125,
+      "rounding_candidate": "nearest_half_up",
+      "socket_model": "wind_slots_current_evo_model",
+      "base_agi_pc50": 39,
+      "node_agi": 0,
+      "gear_agi_including_set_bonus": 610,
+      "total_agi": 649,
+      "dodge_from_agi_candidate": 81,
+      "node_dodge": 280.0,
+      "wind_rune_count_modelled": 7,
+      "wind_rune_dodge": 280,
+      "gear_and_set_dodge_plus_runes": 354.0,
+      "total_dodge_rating_conditional": 715.0,
+      "equipped": [
+        {
+          "cid": 21550081,
+          "name": "Subtle Helm of the Abyss",
+          "slot": "head",
+          "agility": 45,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550082,
+          "name": "Subtle Shoulder Pads of the Abyss",
+          "slot": "shoulder",
+          "agility": 44,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550083,
+          "name": "Subtle Cuirass of the Abyss",
+          "slot": "chest",
+          "agility": 65,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550084,
+          "name": "Subtle Trousers of the Abyss",
+          "slot": "legging",
+          "agility": 51,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550085,
+          "name": "Subtle Waistband of the Abyss",
+          "slot": "belt",
+          "agility": 33,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550086,
+          "name": "Subtle Gauntlets of the Abyss",
+          "slot": "glove",
+          "agility": 51,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550087,
+          "name": "Subtle Boots of the Abyss",
+          "slot": "boots",
+          "agility": 21,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 11171001,
+          "name": "Disheveled Staff",
+          "slot": "both_hand",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 0,
+          "wind_slots_current_evo_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 100145,
+          "status": 7410410,
+          "pieces": 4,
+          "stats": {
+            "dodge_rating": 37.0
+          }
+        },
+        {
+          "set": 100145,
+          "status": 7410420,
+          "pieces": 7,
+          "stats": {
+            "dodge_rating": 37.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    },
+    {
+      "class": "mage",
+      "agi_coefficient_candidate": 0.125,
+      "rounding_candidate": "nearest_half_up",
+      "socket_model": "wind_slots_cumulative_model",
+      "base_agi_pc50": 39,
+      "node_agi": 0,
+      "gear_agi_including_set_bonus": 610,
+      "total_agi": 649,
+      "dodge_from_agi_candidate": 81,
+      "node_dodge": 280.0,
+      "wind_rune_count_modelled": 14,
+      "wind_rune_dodge": 560,
+      "gear_and_set_dodge_plus_runes": 634.0,
+      "total_dodge_rating_conditional": 995.0,
+      "equipped": [
+        {
+          "cid": 21550081,
+          "name": "Subtle Helm of the Abyss",
+          "slot": "head",
+          "agility": 45,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550082,
+          "name": "Subtle Shoulder Pads of the Abyss",
+          "slot": "shoulder",
+          "agility": 44,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550083,
+          "name": "Subtle Cuirass of the Abyss",
+          "slot": "chest",
+          "agility": 65,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550084,
+          "name": "Subtle Trousers of the Abyss",
+          "slot": "legging",
+          "agility": 51,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550085,
+          "name": "Subtle Waistband of the Abyss",
+          "slot": "belt",
+          "agility": 33,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550086,
+          "name": "Subtle Gauntlets of the Abyss",
+          "slot": "glove",
+          "agility": 51,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550087,
+          "name": "Subtle Boots of the Abyss",
+          "slot": "boots",
+          "agility": 21,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 11171001,
+          "name": "Disheveled Staff",
+          "slot": "both_hand",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 0,
+          "wind_slots_cumulative_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 100145,
+          "status": 7410410,
+          "pieces": 4,
+          "stats": {
+            "dodge_rating": 37.0
+          }
+        },
+        {
+          "set": 100145,
+          "status": 7410420,
+          "pieces": 7,
+          "stats": {
+            "dodge_rating": 37.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    },
+    {
+      "class": "paladin",
+      "agi_coefficient_candidate": 0,
+      "rounding_candidate": "zero",
+      "socket_model": "wind_slots_current_evo_model",
+      "base_agi_pc50": 31,
+      "node_agi": 0,
+      "gear_agi_including_set_bonus": 300,
+      "total_agi": 331,
+      "dodge_from_agi_candidate": 0,
+      "node_dodge": 0,
+      "wind_rune_count_modelled": 8,
+      "wind_rune_dodge": 320,
+      "gear_and_set_dodge_plus_runes": 394.0,
+      "total_dodge_rating_conditional": 394.0,
+      "equipped": [
+        {
+          "cid": 21340031,
+          "name": "Sagacious Crown of Dimensions",
+          "slot": "head",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21340032,
+          "name": "Sagacious Mantle of Dimensions",
+          "slot": "shoulder",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21340033,
+          "name": "Sagacious Jacket of Dimensions",
+          "slot": "chest",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21340034,
+          "name": "Sagacious Bottoms of Dimensions",
+          "slot": "legging",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21340035,
+          "name": "Sagacious Sash of Dimensions",
+          "slot": "belt",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21340036,
+          "name": "Sagacious Gloves of Dimensions",
+          "slot": "glove",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21340037,
+          "name": "Sagacious Footwraps of Dimensions",
+          "slot": "boots",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 11111001,
+          "name": "Curved Mace",
+          "slot": "one_hand",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 0,
+          "wind_slots_current_evo_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        },
+        {
+          "cid": 225025,
+          "name": "Majestic Shield of Faith",
+          "slot": "off_hand",
+          "wind_slots": 1,
+          "legacy_item_obtainability_unverified": true
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 100071,
+          "status": 7410430,
+          "pieces": 4,
+          "stats": {
+            "dodge_rating": 37.0
+          }
+        },
+        {
+          "set": 100071,
+          "status": 7410440,
+          "pieces": 7,
+          "stats": {
+            "dodge_rating": 37.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    },
+    {
+      "class": "paladin",
+      "agi_coefficient_candidate": 0,
+      "rounding_candidate": "zero",
+      "socket_model": "wind_slots_cumulative_model",
+      "base_agi_pc50": 31,
+      "node_agi": 0,
+      "gear_agi_including_set_bonus": 300,
+      "total_agi": 331,
+      "dodge_from_agi_candidate": 0,
+      "node_dodge": 0,
+      "wind_rune_count_modelled": 15,
+      "wind_rune_dodge": 600,
+      "gear_and_set_dodge_plus_runes": 674.0,
+      "total_dodge_rating_conditional": 674.0,
+      "equipped": [
+        {
+          "cid": 21340031,
+          "name": "Sagacious Crown of Dimensions",
+          "slot": "head",
+          "agility": 0,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21340032,
+          "name": "Sagacious Mantle of Dimensions",
+          "slot": "shoulder",
+          "agility": 0,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21340033,
+          "name": "Sagacious Jacket of Dimensions",
+          "slot": "chest",
+          "agility": 0,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21340034,
+          "name": "Sagacious Bottoms of Dimensions",
+          "slot": "legging",
+          "agility": 0,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21340035,
+          "name": "Sagacious Sash of Dimensions",
+          "slot": "belt",
+          "agility": 0,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21340036,
+          "name": "Sagacious Gloves of Dimensions",
+          "slot": "glove",
+          "agility": 0,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21340037,
+          "name": "Sagacious Footwraps of Dimensions",
+          "slot": "boots",
+          "agility": 0,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 11111001,
+          "name": "Curved Mace",
+          "slot": "one_hand",
+          "agility": 0,
+          "evolution": 0,
+          "upgrade": 0,
+          "wind_slots_cumulative_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        },
+        {
+          "cid": 225025,
+          "name": "Majestic Shield of Faith",
+          "slot": "off_hand",
+          "wind_slots": 1,
+          "legacy_item_obtainability_unverified": true
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 100071,
+          "status": 7410430,
+          "pieces": 4,
+          "stats": {
+            "dodge_rating": 37.0
+          }
+        },
+        {
+          "set": 100071,
+          "status": 7410440,
+          "pieces": 7,
+          "stats": {
+            "dodge_rating": 37.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    },
+    {
+      "class": "assassin",
+      "agi_coefficient_candidate": 0.35,
+      "rounding_candidate": "floor",
+      "socket_model": "wind_slots_current_evo_model",
+      "base_agi_pc50": 112,
+      "node_agi": 240.0,
+      "gear_agi_including_set_bonus": 1563.0,
+      "total_agi": 1915.0,
+      "dodge_from_agi_candidate": 670,
+      "node_dodge": 280.0,
+      "wind_rune_count_modelled": 7,
+      "wind_rune_dodge": 280,
+      "gear_and_set_dodge_plus_runes": 280,
+      "total_dodge_rating_conditional": 1230.0,
+      "equipped": [
+        {
+          "cid": 21550111,
+          "name": "Gran Batar's Helmet",
+          "slot": "head",
+          "agility": 84,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550132,
+          "name": "Kurst Warrior's Shoulder Pads",
+          "slot": "shoulder",
+          "agility": 88,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550133,
+          "name": "Kurst Warrior's Chestpiece",
+          "slot": "chest",
+          "agility": 131,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550134,
+          "name": "Kurst Warrior's Trousers",
+          "slot": "legging",
+          "agility": 103,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550115,
+          "name": "Gran Batar's Belt",
+          "slot": "belt",
+          "agility": 61,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550136,
+          "name": "Kurst Warrior's Handguards",
+          "slot": "glove",
+          "agility": 104,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 21550117,
+          "name": "Gran Batar's Boots",
+          "slot": "boots",
+          "agility": 39,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 1
+        },
+        {
+          "cid": 11135008,
+          "name": "Mamutoo's Second Blade",
+          "slot": "one_hand",
+          "agility": 309,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 0
+        },
+        {
+          "cid": 11135008,
+          "name": "Mamutoo's Second Blade",
+          "slot": "one_hand",
+          "agility": 309,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_current_evo_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 400106,
+          "status": 7410590,
+          "pieces": 3,
+          "stats": {
+            "agility": 35.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    },
+    {
+      "class": "assassin",
+      "agi_coefficient_candidate": 0.35,
+      "rounding_candidate": "floor",
+      "socket_model": "wind_slots_cumulative_model",
+      "base_agi_pc50": 112,
+      "node_agi": 240.0,
+      "gear_agi_including_set_bonus": 1563.0,
+      "total_agi": 1915.0,
+      "dodge_from_agi_candidate": 670,
+      "node_dodge": 280.0,
+      "wind_rune_count_modelled": 14,
+      "wind_rune_dodge": 560,
+      "gear_and_set_dodge_plus_runes": 560,
+      "total_dodge_rating_conditional": 1510.0,
+      "equipped": [
+        {
+          "cid": 21550111,
+          "name": "Gran Batar's Helmet",
+          "slot": "head",
+          "agility": 84,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550132,
+          "name": "Kurst Warrior's Shoulder Pads",
+          "slot": "shoulder",
+          "agility": 88,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550133,
+          "name": "Kurst Warrior's Chestpiece",
+          "slot": "chest",
+          "agility": 131,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550134,
+          "name": "Kurst Warrior's Trousers",
+          "slot": "legging",
+          "agility": 103,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550115,
+          "name": "Gran Batar's Belt",
+          "slot": "belt",
+          "agility": 61,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550136,
+          "name": "Kurst Warrior's Handguards",
+          "slot": "glove",
+          "agility": 104,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 21550117,
+          "name": "Gran Batar's Boots",
+          "slot": "boots",
+          "agility": 39,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 2
+        },
+        {
+          "cid": 11135008,
+          "name": "Mamutoo's Second Blade",
+          "slot": "one_hand",
+          "agility": 309,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 0
+        },
+        {
+          "cid": 11135008,
+          "name": "Mamutoo's Second Blade",
+          "slot": "one_hand",
+          "agility": 309,
+          "evolution": 1,
+          "upgrade": 15,
+          "wind_slots_cumulative_model": 0
+        },
+        {
+          "cid": 70000000,
+          "name": "Old Iron Bracelet",
+          "slot": "Bracelet",
+          "upgrade": 15,
+          "agility_from_upgrade_abnormal": 300
+        }
+      ],
+      "active_named_set_effects": [
+        {
+          "set": 400106,
+          "status": 7410590,
+          "pieces": 3,
+          "stats": {
+            "agility": 35.0
+          }
+        }
+      ],
+      "modern_stat_level_legacy_200_not_added": true,
+      "class_eligibility_for_passive_dodge_not_overridden": true,
+      "bracelet_agility_from_upgrade_abnormal": 300,
+      "claim": "Selected high-rating source-based build, not a proven global obtainable maximum; old subset optimizer did not include upgrade_abnormal or curveless legacy shield"
+    }
+  ],
+  "curve_candidate": {
+    "status": "withdrawn_numeric_calibration_pending_class_appropriate_builds_and_agility_conversion",
+    "owner_request": "Так 50% достигаются слишком легко. Пересчитай кривую: без еды даже максимальная сборка не должна упираться в потолок кроме ассасина. При этом сохрани ориентир — треть вложений даёт 25% уклонения.",
+    "M": 1510,
+    "M_status": "unchanged provisional maximum of modelled builds, not a proven original global maximum",
+    "rating_formula_percent": "1175*R/(14*R+11*M)",
+    "total_formula_percent": "min(50,rating_chance_percent + unchanged_direct_bonus_pp + unchanged_food_pp)",
+    "calibration": {
+      "rating_at_M_over_3": 25,
+      "rating_at_M": 47,
+      "assassin_full_medium_armor_pp": 3,
+      "assassin_total_at_M_no_food": 50
+    },
+    "investment_definition": "Same as previous candidate: fraction of common reference raw rating before direct bonuses and food, not gold cost or fraction of each class individual maximum. At M/3 armor+3 yields total28, not25.",
+    "build_scope": "Same modelled selected PC50/SP20 builds, two Wind per armor piece assumed. Static item/tree bonuses and class-compatible medium armor bonus. Temporary combat skill buffs not included. Other class/legal builds are not proven globally optimized for total chance.",
+    "samples": [
+      {
+        "reference_fraction": 0,
+        "rating": 0,
+        "rating_dodge_percent": 0.0
+      },
+      {
+        "reference_fraction": 0.16666666666666666,
+        "rating": 251.66666666666666,
+        "rating_dodge_percent": 14.6875
+      },
+      {
+        "reference_fraction": 0.3333333333333333,
+        "rating": 503.3333333333333,
+        "rating_dodge_percent": 25.0
+      },
+      {
+        "reference_fraction": 0.5,
+        "rating": 755.0,
+        "rating_dodge_percent": 32.638888888888886
+      },
+      {
+        "reference_fraction": 0.6666666666666666,
+        "rating": 1006.6666666666666,
+        "rating_dodge_percent": 38.52459016393443
+      },
+      {
+        "reference_fraction": 1,
+        "rating": 1510,
+        "rating_dodge_percent": 47.0
+      }
+    ],
+    "class_food_rows": [
+      {
+        "class": "guardian",
+        "rating": 1248.0,
+        "rating_dodge_percent": 43.025644034974476,
+        "direct_armor_bonus_pp": 0,
+        "no_food_dodge_percent": 43.025644034974476,
+        "food_forecasts": [
+          {
+            "food_bonus_pp": 0,
+            "final_dodge_percent": 43.025644034974476
+          },
+          {
+            "food_bonus_pp": 3.6,
+            "final_dodge_percent": 46.62564403497448
+          },
+          {
+            "food_bonus_pp": 5,
+            "final_dodge_percent": 48.025644034974476
+          },
+          {
+            "food_bonus_pp": 7,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 9.5,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 15.9,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 19.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 24.1,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 28.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 45,
+            "final_dodge_percent": 50
+          }
+        ],
+        "paladin_math_only_not_passive_eligibility": false,
+        "rating_breakdown": {
+          "from_991_agility_with_candidate_factor_and_rounding": 248,
+          "modern_parameter_tree": 400,
+          "wind_runes_conditional_15_times_40": 600,
+          "total": 1248
+        },
+        "build_warning": "Deliberate Dodge-rating model: cross-class medium armor, +300 Agility bracelet, 14 Wind on armor plus one legacy shield socket. Not a standard class-recommended heavy-armor build. Socket duplication, acquisition and original Agility factor remain conditional.",
+        "chance_warning": "43.03% is the proposed common curve applied to this raw rating, not recovered original Guardian passive probability or a statement that its passive roll is implemented. No class eligibility is established by the rating alone."
+      },
+      {
+        "class": "berserker",
+        "rating": 1088.0,
+        "rating_dodge_percent": 40.14823189498147,
+        "direct_armor_bonus_pp": 0,
+        "no_food_dodge_percent": 40.14823189498147,
+        "food_forecasts": [
+          {
+            "food_bonus_pp": 0,
+            "final_dodge_percent": 40.14823189498147
+          },
+          {
+            "food_bonus_pp": 3.6,
+            "final_dodge_percent": 43.74823189498147
+          },
+          {
+            "food_bonus_pp": 5,
+            "final_dodge_percent": 45.14823189498147
+          },
+          {
+            "food_bonus_pp": 7,
+            "final_dodge_percent": 47.14823189498147
+          },
+          {
+            "food_bonus_pp": 9.5,
+            "final_dodge_percent": 49.64823189498147
+          },
+          {
+            "food_bonus_pp": 15.9,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 19.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 24.1,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 28.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 45,
+            "final_dodge_percent": 50
+          }
+        ],
+        "paladin_math_only_not_passive_eligibility": false
+      },
+      {
+        "class": "ranger",
+        "rating": 1380.0,
+        "rating_dodge_percent": 45.12941831338714,
+        "direct_armor_bonus_pp": 3,
+        "no_food_dodge_percent": 48.12941831338714,
+        "food_forecasts": [
+          {
+            "food_bonus_pp": 0,
+            "final_dodge_percent": 48.12941831338714
+          },
+          {
+            "food_bonus_pp": 3.6,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 5,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 7,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 9.5,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 15.9,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 19.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 24.1,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 28.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 45,
+            "final_dodge_percent": 50
+          }
+        ],
+        "paladin_math_only_not_passive_eligibility": false
+      },
+      {
+        "class": "mage",
+        "rating": 995.0,
+        "rating_dodge_percent": 38.281761624099545,
+        "direct_armor_bonus_pp": 0,
+        "no_food_dodge_percent": 38.281761624099545,
+        "food_forecasts": [
+          {
+            "food_bonus_pp": 0,
+            "final_dodge_percent": 38.281761624099545
+          },
+          {
+            "food_bonus_pp": 3.6,
+            "final_dodge_percent": 41.881761624099546
+          },
+          {
+            "food_bonus_pp": 5,
+            "final_dodge_percent": 43.281761624099545
+          },
+          {
+            "food_bonus_pp": 7,
+            "final_dodge_percent": 45.281761624099545
+          },
+          {
+            "food_bonus_pp": 9.5,
+            "final_dodge_percent": 47.781761624099545
+          },
+          {
+            "food_bonus_pp": 15.9,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 19.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 24.1,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 28.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 45,
+            "final_dodge_percent": 50
+          }
+        ],
+        "paladin_math_only_not_passive_eligibility": false
+      },
+      {
+        "class": "paladin",
+        "rating": 674.0,
+        "rating_dodge_percent": 30.405820471473547,
+        "direct_armor_bonus_pp": 0,
+        "no_food_dodge_percent": null,
+        "food_forecasts": [
+          {
+            "food_bonus_pp": 0,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 30.405820471473547
+          },
+          {
+            "food_bonus_pp": 3.6,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 34.00582047147355
+          },
+          {
+            "food_bonus_pp": 5,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 35.40582047147355
+          },
+          {
+            "food_bonus_pp": 7,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 37.40582047147355
+          },
+          {
+            "food_bonus_pp": 9.5,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 39.90582047147355
+          },
+          {
+            "food_bonus_pp": 15.9,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 46.305820471473545
+          },
+          {
+            "food_bonus_pp": 19.8,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 50
+          },
+          {
+            "food_bonus_pp": 24.1,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 50
+          },
+          {
+            "food_bonus_pp": 28.8,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 50
+          },
+          {
+            "food_bonus_pp": 45,
+            "final_dodge_percent": null,
+            "hypothetical_curve_percent_not_gameplay": 50
+          }
+        ],
+        "paladin_math_only_not_passive_eligibility": true,
+        "passive_dodge_eligibility": "excluded_by_original_tooltip_no_change_approved",
+        "hypothetical_curve_percent_not_gameplay": 30.405820471473547,
+        "display": "Not applicable: passive Dodge unavailable under original class rule"
+      },
+      {
+        "class": "assassin",
+        "rating": 1510.0,
+        "rating_dodge_percent": 47.0,
+        "direct_armor_bonus_pp": 3,
+        "no_food_dodge_percent": 50,
+        "food_forecasts": [
+          {
+            "food_bonus_pp": 0,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 3.6,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 5,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 7,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 9.5,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 15.9,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 19.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 24.1,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 28.8,
+            "final_dodge_percent": 50
+          },
+          {
+            "food_bonus_pp": 45,
+            "final_dodge_percent": 50
+          }
+        ],
+        "paladin_math_only_not_passive_eligibility": false
+      }
+    ],
+    "food_note": "Direct food pp remain unchanged. Full Ranger model still reaches50 with+3.6 food. This proposal enforces the requested no-food distinction for the selected permanent builds, not a claim that reaching50 with food requires max gear.",
+    "correction_after_owner_question": "Paladin raw gear rating must not be presented as passive Dodge chance. Guardian figures require the exceptional source-based Dodge build and a separate distinction between rating, original passive eligibility, proposed conversion and implementation.",
+    "withdrawal_reason": "Owner requested class-appropriate armor without unsupported build assumptions. Original M1510 depends on cross-class armor, duplicate Wind and legacy shield; these rows are not the revised maximum table. See owner-dodge-class-armor-source-only-20261123.json."
+  },
+  "open_exactness": [
+    "Native Agility->Dodge formula per class and PC-level dependence/rounding.",
+    "Wind socket retention/duplicate-Wind rule.",
+    "Complete acquisition and legacy shield availability.",
+    "A complete attainable optimization including all item effects, modern tree costs and allowed armor rules, rather than the selected source subset.",
+    "Explicit owner acceptance of numerical M and class passive eligibility if changed."
+  ],
+  "curve_candidate_history": [
+    {
+      "status": "superseded_after_owner_requested_lower_no_food_chances",
+      "candidate": {
+        "M": 1510.0,
+        "M_status": "provisional maximum of these modelled builds, not an original or proven global maximum",
+        "rating_formula_percent": "min(50,100*R/(R+M))",
+        "total_formula_percent": "min(50,rating_chance_percent + source_direct_dodge_pp + food_pp)",
+        "investment_definition": "Fraction of reference raw rating, not economic cost and not after food",
+        "samples": [
+          {
+            "fraction": 0,
+            "rating": 0.0,
+            "chance_percent": 0.0,
+            "with_food_5": 5.0,
+            "with_food_45": 45.0
+          },
+          {
+            "fraction": 0.16666666666666666,
+            "rating": 251.66666666666666,
+            "chance_percent": 14.285714285714283,
+            "with_food_5": 19.285714285714285,
+            "with_food_45": 50
+          },
+          {
+            "fraction": 0.3333333333333333,
+            "rating": 503.3333333333333,
+            "chance_percent": 24.999999999999996,
+            "with_food_5": 29.999999999999996,
+            "with_food_45": 50
+          },
+          {
+            "fraction": 0.5,
+            "rating": 755.0,
+            "chance_percent": 33.333333333333336,
+            "with_food_5": 38.333333333333336,
+            "with_food_45": 50
+          },
+          {
+            "fraction": 0.6666666666666666,
+            "rating": 1006.6666666666666,
+            "chance_percent": 40.0,
+            "with_food_5": 45.0,
+            "with_food_45": 50
+          },
+          {
+            "fraction": 1,
+            "rating": 1510.0,
+            "chance_percent": 50.0,
+            "with_food_5": 50,
+            "with_food_45": 50
+          }
+        ],
+        "food_note": "+45 pp reaches cap when rating chance reaches 5%, R=M/19. This is the accepted direct-food effect, not a claim that 50% requires maxing every gear slot."
+      }
+    }
+  ],
+  "strict_recalculation_reference": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\owner-dodge-class-armor-source-only-20261123.json"
+}

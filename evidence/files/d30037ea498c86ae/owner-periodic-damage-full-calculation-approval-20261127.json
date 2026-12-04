@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-27",
+  "issue": 1013,
+  "status": "OWNER_APPROVED_PROJECT_RULE_NOT_IMPLEMENTED",
+  "source": "Direct owner response: “1. Да … 6. Да” to the six-part periodic-damage rule package.",
+  "accepted_rule": {
+    "attacker_snapshot": "At application, snapshot all source-side parameters and bonuses that determine the periodic effect strength, including the source critical chance. Later source changes apply only after a valid reapplication.",
+    "same_owner_refresh": "Previously accepted rule remains: valid same-owner reapplication refreshes the source-strength snapshot of all permitted layers of that same effect; skill-specific stack limits remain.",
+    "critical": "Each tick independently rolls against the snapshotted critical chance; a critical tick uses the already accepted ×2 multiplier.",
+    "target_state": "Read target-side defenses and vulnerabilities at each tick, using their current values. Apply accepted healing reduction per tick where relevant.",
+    "avoidance": "No new dodge, block, or parry roll per periodic tick. Those may prevent the initial application where applicable, not each later tick.",
+    "resolution_order": [
+      "Compute tick from snapshotted source strength",
+      "Make independent critical roll for this tick",
+      "Apply current target defenses and applicable vulnerabilities",
+      "Apply barriers",
+      "Subtract only actual HP lost",
+      "Apply source-specific eligible effects such as lifesteal from actual HP lost, respecting existing caps and overkill rules"
+    ],
+    "lifesteal": "A periodic tick triggers lifesteal or other on-damage effects only when that source is already eligible under its own rule; this does not enable universal lifesteal for all periodic effects."
+  },
+  "boundaries": [
+    "Project rule; not asserted as a confirmed universal retail Bless Online/Unleashed formula.",
+    "No server, source code, DB, build, merge, release, game, or tests changed or authorized."
+  ]
+}

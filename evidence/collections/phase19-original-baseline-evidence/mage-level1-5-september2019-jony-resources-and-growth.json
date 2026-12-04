@@ -1,0 +1,222 @@
+{
+  "scope": "Ordinary early Mage progression recorded in the final public Steam release window.",
+  "recording": {
+    "url": "https://www.youtube.com/watch?v=fJhIiENODO0",
+    "uploader": "Jony TheSwiftie",
+    "video_id": "fJhIiENODO0",
+    "published": "2019-09-09",
+    "recording_date_basis": "The uploader says this was their first character, made on the Saturday two days before the September 9 shutdown (September 7). The recording precedes that shutdown. It is a final-window recording, with no executable hash shown.",
+    "public_build_window": "steam-3910747-public-release-window.json",
+    "class_and_race": "Mage (class selection at 66s), Aqua Elf. Same avatar as the level 8 Character Info in the uploader’s second recording: mage-level8-final-steam-gear-reconciliation.json.",
+    "character_name": "Masterbaiter"
+  },
+  "observed_resources": [
+    {
+      "level": 1,
+      "video_second": 1780,
+      "gear_score": 156,
+      "maximum_health": 1311,
+      "maximum_mana": 224,
+      "context": "Ordinary Aqua Elf progression after the boosted training sequence."
+    },
+    {
+      "level": 2,
+      "video_second": 2465,
+      "gear_score": 156,
+      "maximum_health": 1380,
+      "maximum_mana": 252
+    },
+    {
+      "level": 3,
+      "video_second": 2777,
+      "gear_score": 156,
+      "maximum_health": 1426,
+      "maximum_mana": 280
+    },
+    {
+      "level": 3,
+      "video_second": 2848,
+      "gear_score": 161,
+      "maximum_health": 1426,
+      "maximum_mana": 280,
+      "context": "Equipped Shadow Patrol’s Robe. Chat shows Physical Defense +8 and Magical Defense +2. HP and mana are unchanged in the two states."
+    }
+  ],
+  "observed_level_gains": [
+    {
+      "from": 1,
+      "to": 2,
+      "quest": "Joining the Patrol",
+      "video_second": 2465,
+      "gear_score": 156,
+      "gains": {
+        "Strength": 0,
+        "Agility": 1,
+        "Intelligence": 2,
+        "Wisdom": 2,
+        "Stamina": 3,
+        "Technique": 1,
+        "Balance": 0,
+        "Quickness": 0
+      }
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "quest": "Suspicious Guest",
+      "video_second": 2777,
+      "gear_score": 156,
+      "gains": {
+        "Strength": 1,
+        "Agility": 0,
+        "Intelligence": 2,
+        "Wisdom": 1,
+        "Stamina": 2,
+        "Technique": 2,
+        "Balance": 0,
+        "Quickness": 0
+      }
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "quest": "Into the World",
+      "video_second": 2921.5,
+      "gear_score": 161,
+      "gains": {
+        "Strength": 1,
+        "Agility": 1,
+        "Intelligence": 2,
+        "Wisdom": 1,
+        "Stamina": 2,
+        "Technique": 2,
+        "Balance": 0,
+        "Quickness": 0
+      }
+    }
+  ],
+  "ordinary_level_4_limits": "Chat resets at an edit between 2864 and 2865s. The first section uses a boosted level 4 tutorial. Its visible maxima 1495 HP and 308 MP at 1416s are excluded from the ordinary level 3→4 transition.",
+  "ordinary_level_5_limits": "The Into the World completion, level 5 message, and primary gains are legible. The bars at this level do not have readable numerical maxima in the retained frames.",
+  "marginal_conversions": [
+    {
+      "transition": "1→2",
+      "hp_change": 69,
+      "vitality_change": 3,
+      "hp_per_vitality": 23,
+      "mp_change": 28,
+      "intelligence_change": 2,
+      "mp_per_intelligence": 14
+    },
+    {
+      "transition": "2→3",
+      "hp_change": 46,
+      "vitality_change": 2,
+      "hp_per_vitality": 23,
+      "mp_change": 28,
+      "intelligence_change": 2,
+      "mp_per_intelligence": 14
+    }
+  ],
+  "conclusions_and_limits": [
+    "Both early transitions at Gear Score 156 independently support the same observed conversion ratios. A constant modifier or separate intercept cannot be excluded by differences alone.",
+    "Final-window level 1 exact HUD maxima equal the historical Sylvan Elf Mage’s level 1 values. The complete level-1 equipment and primary-info panels are not shown, so these are live maxima rather than certified naked base primaries.",
+    "The level-5 gain of +1 Agility contradicts the previous simple Mage Agility curve 14 + floor(L/2), which predicts zero for L4→5. The new footage does not supply an absolute Agility anchor or the full intermediate level history.",
+    "Frenzy net increases of +1, +2 and +2 at the displayed transitions establish the growth increments only. Their conversion to Critical Hit or Acceleration remains open."
+  ],
+  "evidence_page": {
+    "file": "mage-level1-5-september2019-jony-evidence.png",
+    "sha256": "a6657b24dad34652c27b0503023dfebf1239e113293dc9c31262478f7a7f1619",
+    "frames": [
+      {
+        "second_approx": 66,
+        "recording_url": "https://www.youtube.com/watch?v=fJhIiENODO0&t=66s",
+        "source_frame_sha256": "76c9720487db71738ac7162bd4b571f141fe128c218f83fb0caecbc2505269df",
+        "original_frame_size": [
+          1920,
+          1080
+        ],
+        "crop_xyxy": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      {
+        "second_approx": 1780,
+        "recording_url": "https://www.youtube.com/watch?v=fJhIiENODO0&t=1780s",
+        "source_frame_sha256": "101e7e7af0c117ff0770c822133cc6187d8de3eb921be21d4e8cb437ddabcc5b",
+        "original_frame_size": [
+          1920,
+          1080
+        ],
+        "crop_xyxy": [
+          0,
+          750,
+          1200,
+          1053
+        ]
+      },
+      {
+        "second_approx": 2465,
+        "recording_url": "https://www.youtube.com/watch?v=fJhIiENODO0&t=2465s",
+        "source_frame_sha256": "9fcc98f1d007ee4bd9a13381363e5e873b80cf4dd865115c12a8c584b0875f89",
+        "original_frame_size": [
+          1920,
+          1080
+        ],
+        "crop_xyxy": [
+          0,
+          746,
+          1200,
+          1054
+        ]
+      },
+      {
+        "second_approx": 2777,
+        "recording_url": "https://www.youtube.com/watch?v=fJhIiENODO0&t=2777s",
+        "source_frame_sha256": "9e66d4960d6eeb8c8cacf89f92eefbc1cfd0dda8197ef669086ad425b6476d3f",
+        "original_frame_size": [
+          1920,
+          1080
+        ],
+        "crop_xyxy": [
+          0,
+          746,
+          1200,
+          1054
+        ]
+      },
+      {
+        "second_approx": 2848,
+        "recording_url": "https://www.youtube.com/watch?v=fJhIiENODO0&t=2848s",
+        "source_frame_sha256": "9b89d143a09244adbd3e9cd6f9523390f0fed2111ce4591a482f17be56035390",
+        "original_frame_size": [
+          1920,
+          1080
+        ],
+        "crop_xyxy": [
+          0,
+          746,
+          1200,
+          1054
+        ]
+      },
+      {
+        "second_approx": 2921.5,
+        "recording_url": "https://www.youtube.com/watch?v=fJhIiENODO0&t=2921s",
+        "source_frame_sha256": "ddda580d01d029d032e577d4ea541a8e5ca2abee779c2eaa8c66dad79ad0ae47",
+        "original_frame_size": [
+          1920,
+          1080
+        ],
+        "crop_xyxy": [
+          0,
+          746,
+          1200,
+          1054
+        ]
+      }
+    ]
+  }
+}

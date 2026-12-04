@@ -1,0 +1,73 @@
+{
+  "release_id": "bless-20261118-b04-world-24b19928",
+  "main_sha": "24b19928030b37a49e99d2f07bb27db8fe65b00d",
+  "tree": "0f53f3f88efbc615e2e6a33df7faa36a49d9aadc",
+  "previous_main": "50c11b5f394f29687dd2c8c8fd8b79e03e2628e1",
+  "previous_pid": 14556,
+  "pid": 7336,
+  "runtime": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261118-041912-a0f630ec",
+  "started_utc": "2026-11-18T07:19:12.682252+03:00",
+  "ready": true,
+  "ports": [
+    {
+      "LocalPort": 9994,
+      "OwningProcess": 7336
+    },
+    {
+      "LocalPort": 9993,
+      "OwningProcess": 7336
+    }
+  ],
+  "stderr_bytes": 0,
+  "verified_tracked_files": 174,
+  "file_hash_mismatches": [],
+  "private_file_hash_mismatches": [],
+  "verified_helpers": [
+    {
+      "path": "server/paladin_mana.py",
+      "git_blob": "23064682ee835bd09c4fc3cf843ed50235859053",
+      "sha256": "D0E2E52ACA7382C793ECB37C888B2CE9977F8D464252945A1092513EC3296F44",
+      "bytes": 514
+    },
+    {
+      "path": "server/ranger_skill_resources.py",
+      "git_blob": "9a75ec3386bbfaf4c54bf139e34f749830bc2339",
+      "sha256": "C130BDD7AA8F3F4984AEC6DAB668DA2BAC4751A4FD4CDC639171962D6E2A40AE",
+      "bytes": 3206
+    }
+  ],
+  "manifest": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-24b19928\\release-manifest.json",
+  "backup": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-24b19928\\database-backups",
+  "order": "J:\\Relocated\\Artifacts\\Bless-App-Coordinator-Activation-20261118\\b04-24b19928-final-deploy-order-v2.json",
+  "order_sha256": "68CE32903696C432F9EDB83635004B84A6B22FEE272F17C30939665317B43F6C",
+  "migrations": "NONE",
+  "admin_operations": "NONE",
+  "gameplay": "Sole QA B04 partial:4/8fullcharge release->applied210504/210712/210752/211044. D2RRfreshAnger60->71(+11); otherpost25/35/98 do not confirm allgain/begin-vs-firing; D2root30baseline not measured. Other4blocked before charge:210460/C1YY,210520/C2TT,210670/D1YY,210740/D2YY unsupported_target_cone, not charge failures. Source triage referred to shared owner and Bsr; no full B04/class PASS. Originalprimary200010 restored, client closed.",
+  "installed_utc": "2026-11-18T07:19:58.0865645+03:00",
+  "qa_evidence": [
+    "J:\\Relocated\\Artifacts\\Bless-QA-20261117\\evidence\\24b-bsr-B04-receipt.json"
+  ],
+  "b04_scoped_result": {
+    "status": "4_FULL_RELEASE_APPLIED_4_BLOCKED_BEFORE_CHARGE",
+    "passed": [
+      210504,
+      210712,
+      210752,
+      211044
+    ],
+    "blocked_predecessors": [
+      210460,
+      210520,
+      210670,
+      210740
+    ],
+    "blocker": "unsupported_target_cone",
+    "fresh_D2RR_gain": "60->71(+11)",
+    "unconfirmed": [
+      "isolated D2root+5",
+      "begin-vs-firing gain policy",
+      "full B04/class"
+    ],
+    "evidence": "J:\\Relocated\\Artifacts\\Bless-QA-20261117\\evidence\\24b-bsr-B04-receipt.json"
+  }
+}

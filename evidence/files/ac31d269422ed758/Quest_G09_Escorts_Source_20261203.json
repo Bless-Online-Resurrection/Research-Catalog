@@ -1,0 +1,508 @@
+{
+  "scope": "Два этапа сопровождения, данные QuestInfo/LevelInfo/WorldInfo",
+  "quests": [
+    {
+      "ID": "14103",
+      "код": "G09S004",
+      "название_RU": "Гнездо грязевых медведок",
+      "цели_клиент_JSON": "[{\"тип\":\"escort\",\"количество\":\"\",\"атрибуты\":{\"npc\":\"G09_Vetino's_Assistant_Cosma_01\",\"summary\":\"$*questInfo-G09S004-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"ссылки\":[{\"field\":\"npc\",\"code\":\"G09_Vetino's_Assistant_Cosma_01\",\"target\":\"npc\",\"matches\":[{\"id\":\"141156\",\"code\":\"G09_Vetino's_Assistant_Cosma_01\"}]}]}]",
+      "все_узлы_клиент_JSON": "[{\"tag\":\"additional_mapinfo\",\"attributes\":{},\"children\":[{\"tag\":\"Territory\",\"attributes\":{\"territory_type\":\"G09_SoilRoof_terr_001_01\",\"obj_index\":\"0\",\"area_type\":\"DropZone\"},\"children\":[]}]},{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"escort\",\"attributes\":{\"npc\":\"G09_Vetino's_Assistant_Cosma_01\",\"summary\":\"$*questInfo-G09S004-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]},{\"tag\":\"quest_failed\",\"attributes\":{},\"children\":[{\"tag\":\"Death\",\"attributes\":{},\"children\":[]},{\"tag\":\"logout\",\"attributes\":{},\"children\":[]},{\"tag\":\"levelOut\",\"attributes\":{\"territory_type\":\"G09_SoilRoof_ins_01\"},\"children\":[]}]}]"
+    },
+    {
+      "ID": "14112",
+      "код": "G09S013",
+      "название_RU": "Механизм хаоса",
+      "цели_клиент_JSON": "[{\"тип\":\"escort\",\"количество\":\"\",\"атрибуты\":{\"npc\":\"G09_Prof_Adelina_02\",\"summary\":\"$*questInfo-G09S013-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"ссылки\":[{\"field\":\"npc\",\"code\":\"G09_Prof_Adelina_02\",\"target\":\"npc\",\"matches\":[{\"id\":\"141178\",\"code\":\"G09_Prof_Adelina_02\"}]}]}]",
+      "все_узлы_клиент_JSON": "[{\"tag\":\"additional_mapinfo\",\"attributes\":{},\"children\":[{\"tag\":\"Territory\",\"attributes\":{\"territory_type\":\"G09_Fortress_npc_002_01\",\"obj_index\":\"0\",\"area_type\":\"DropZone\"},\"children\":[]}]},{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"offer_list\",\"attributes\":{},\"children\":[{\"tag\":\"item\",\"attributes\":{\"item\":\"Low_Red_Potion_2\",\"count\":\"5\",\"pcclass\":\"none\"},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"escort\",\"attributes\":{\"npc\":\"G09_Prof_Adelina_02\",\"summary\":\"$*questInfo-G09S013-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]},{\"tag\":\"quest_failed\",\"attributes\":{},\"children\":[{\"tag\":\"Death\",\"attributes\":{},\"children\":[]},{\"tag\":\"logout\",\"attributes\":{},\"children\":[]},{\"tag\":\"levelOut\",\"attributes\":{\"territory_type\":\"G09_Fortress_ins_02\"},\"children\":[]}]}]"
+    }
+  ],
+  "npc_placement": {
+    "G09_Vetino's_Assistant_Cosma_01": {
+      "quest_objective_references": [
+        {
+          "quest_id": "14109",
+          "objective_type": "talkSelection",
+          "npc_matches": [
+            {
+              "id": "141156",
+              "code": "G09_Vetino's_Assistant_Cosma_01"
+            }
+          ]
+        },
+        {
+          "quest_id": "14103",
+          "objective_type": "escort",
+          "npc_matches": [
+            {
+              "id": "141156",
+              "code": "G09_Vetino's_Assistant_Cosma_01"
+            }
+          ]
+        }
+      ],
+      "levelinfo_records": [
+        {
+          "matched_field": "spawnNpcType",
+          "ancestors": [
+            {
+              "tag": "FLevelInfoDB",
+              "attributes": {
+                "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+                "version": "1"
+              }
+            },
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11280030",
+                "name": "G09_SoilRoof",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G09_Campagna_Plain",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "true",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G09_SoilRoof_npc_001_01"
+              }
+            }
+          ],
+          "element": {
+            "tag": "spawnDataInfo",
+            "attributes": {
+              "objectType": "npc",
+              "name": "",
+              "spawnNpcType": "G09_Vetino's_Assistant_Cosma_01",
+              "except_from_allspawn": "false",
+              "pos_type": "fixed",
+              "pos": "G09_SoilRoof_npc_001_01_01",
+              "count": "1",
+              "respawn_time": "120",
+              "hide_in_instance_field_spawn": "false",
+              "hide_in_phase_field_spawn": "false",
+              "share_HP": "false",
+              "HP_sharing_group_name": ""
+            }
+          }
+        },
+        {
+          "matched_field": "spawnNpcType",
+          "ancestors": [
+            {
+              "tag": "FLevelInfoDB",
+              "attributes": {
+                "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+                "version": "1"
+              }
+            },
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11280031",
+                "name": "G09_SoilRoof_InFi",
+                "worldMap_type": "instantField",
+                "instant_field_code_name": "Bless_Field_G09_IN1",
+                "volume_field_code_name": "G09_Campagna_Plain",
+                "instant_field_stage_index": "1",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G09_SoilRoof_npc_001_01"
+              }
+            }
+          ],
+          "element": {
+            "tag": "spawnDataInfo",
+            "attributes": {
+              "objectType": "npc",
+              "name": "G09_AI_Cosma",
+              "spawnNpcType": "G09_Vetino's_Assistant_Cosma_01",
+              "except_from_allspawn": "false",
+              "pos_type": "fixed",
+              "pos": "G09_SoilRoof_npc_001_01_01",
+              "count": "1",
+              "respawn_time": "30",
+              "hide_in_instance_field_spawn": "false",
+              "hide_in_phase_field_spawn": "false",
+              "share_HP": "false",
+              "HP_sharing_group_name": ""
+            }
+          }
+        }
+      ]
+    },
+    "G09_Prof_Adelina_02": {
+      "quest_objective_references": [
+        {
+          "quest_id": "14106",
+          "objective_type": "talkSelection",
+          "npc_matches": [
+            {
+              "id": "141178",
+              "code": "G09_Prof_Adelina_02"
+            }
+          ]
+        },
+        {
+          "quest_id": "14112",
+          "objective_type": "escort",
+          "npc_matches": [
+            {
+              "id": "141178",
+              "code": "G09_Prof_Adelina_02"
+            }
+          ]
+        }
+      ],
+      "levelinfo_records": [
+        {
+          "matched_field": "spawnNpcType",
+          "ancestors": [
+            {
+              "tag": "FLevelInfoDB",
+              "attributes": {
+                "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+                "version": "1"
+              }
+            },
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11280019",
+                "name": "G09_Fortress",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G09_Campagna_Plain",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "true",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G09_Fortress_npc_001_01"
+              }
+            }
+          ],
+          "element": {
+            "tag": "spawnDataInfo",
+            "attributes": {
+              "objectType": "npc",
+              "name": "G09_AdelinaFinal",
+              "spawnNpcType": "G09_Prof_Adelina_02",
+              "except_from_allspawn": "false",
+              "pos_type": "fixed",
+              "pos": "G09_Fortress_npc_001_01_01",
+              "count": "1",
+              "respawn_time": "30",
+              "hide_in_instance_field_spawn": "false",
+              "hide_in_phase_field_spawn": "false",
+              "share_HP": "false",
+              "HP_sharing_group_name": ""
+            }
+          }
+        },
+        {
+          "matched_field": "spawnNpcType",
+          "ancestors": [
+            {
+              "tag": "FLevelInfoDB",
+              "attributes": {
+                "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+                "version": "1"
+              }
+            },
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11280041",
+                "name": "G09_Fortress2",
+                "worldMap_type": "instantField",
+                "instant_field_code_name": "Bless_Field_G09_IN5",
+                "volume_field_code_name": "G09_Campagna_Plain",
+                "instant_field_stage_index": "2",
+                "allspawn": "true",
+                "respawn": "false",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G09_Fortress_npc_001_01"
+              }
+            }
+          ],
+          "element": {
+            "tag": "spawnDataInfo",
+            "attributes": {
+              "objectType": "npc",
+              "name": "G09_AdelinaFinal",
+              "spawnNpcType": "G09_Prof_Adelina_02",
+              "except_from_allspawn": "false",
+              "pos_type": "fixed",
+              "pos": "G09_Fortress_npc_001_01_01",
+              "count": "1",
+              "respawn_time": "30",
+              "hide_in_instance_field_spawn": "false",
+              "hide_in_phase_field_spawn": "false",
+              "share_HP": "false",
+              "HP_sharing_group_name": ""
+            }
+          }
+        },
+        {
+          "matched_field": "spawnNpcType",
+          "ancestors": [
+            {
+              "tag": "FLevelInfoDB",
+              "attributes": {
+                "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+                "version": "1"
+              }
+            },
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11280140",
+                "name": "G09_Fortress2_2",
+                "worldMap_type": "instantField",
+                "instant_field_code_name": "Bless_Field_G09_IN5",
+                "volume_field_code_name": "G09_Campagna_Plain",
+                "instant_field_stage_index": "1",
+                "allspawn": "true",
+                "respawn": "false",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G09_Fortress_npc_001_01"
+              }
+            }
+          ],
+          "element": {
+            "tag": "spawnDataInfo",
+            "attributes": {
+              "objectType": "npc",
+              "name": "G09_AdelinaFinal",
+              "spawnNpcType": "G09_Prof_Adelina_02",
+              "except_from_allspawn": "false",
+              "pos_type": "fixed",
+              "pos": "G09_Fortress_npc_001_01_01",
+              "count": "1",
+              "respawn_time": "30",
+              "hide_in_instance_field_spawn": "false",
+              "hide_in_phase_field_spawn": "false",
+              "share_HP": "false",
+              "HP_sharing_group_name": ""
+            }
+          }
+        }
+      ]
+    }
+  },
+  "instant_fields": [
+    {
+      "attributes": {
+        "instant_field_id": "14000",
+        "code_name": "Bless_Field_G09_IN1",
+        "name_k": "$*instantFieldInfo-Bless_Field_G09_IN1-name_k",
+        "description_k": "$*instantFieldInfo-Bless_Field_G09_IN1-description_k",
+        "worldMap_id": "Bless_P",
+        "volume": "G09_SoilRoof_ins_01",
+        "stage_count": "1"
+      },
+      "xml": "<ns0:instantFieldInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:instant_field_id=\"14000\" ns0:code_name=\"Bless_Field_G09_IN1\" ns0:name_k=\"$*instantFieldInfo-Bless_Field_G09_IN1-name_k\" ns0:description_k=\"$*instantFieldInfo-Bless_Field_G09_IN1-description_k\" ns0:worldMap_id=\"Bless_P\" ns0:volume=\"G09_SoilRoof_ins_01\" ns0:stage_count=\"1\">\n    <ns0:transition_FX ns0:inoutType=\"in\" ns0:TransitionFX=\"2\" />\n    <ns0:transition_FX ns0:inoutType=\"out\" ns0:TransitionFX=\"2\" />\n  </ns0:instantFieldInfo>\n  "
+    },
+    {
+      "attributes": {
+        "instant_field_id": "14004",
+        "code_name": "Bless_Field_G09_IN5",
+        "name_k": "$*instantFieldInfo-Bless_Field_G09_IN5-name_k",
+        "description_k": "$*instantFieldInfo-Bless_Field_G09_IN5-description_k",
+        "worldMap_id": "Bless_P",
+        "volume": "G09_Fortress_ins_02",
+        "stage_count": "2"
+      },
+      "xml": "<ns0:instantFieldInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:instant_field_id=\"14004\" ns0:code_name=\"Bless_Field_G09_IN5\" ns0:name_k=\"$*instantFieldInfo-Bless_Field_G09_IN5-name_k\" ns0:description_k=\"$*instantFieldInfo-Bless_Field_G09_IN5-description_k\" ns0:worldMap_id=\"Bless_P\" ns0:volume=\"G09_Fortress_ins_02\" ns0:stage_count=\"2\">\n    <ns0:transition_FX ns0:inoutType=\"in\" ns0:TransitionFX=\"2\" />\n    <ns0:transition_FX ns0:inoutType=\"out\" ns0:TransitionFX=\"2\" />\n  </ns0:instantFieldInfo>\n  "
+    }
+  ],
+  "worldinfo_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\WorldInfo.xml",
+  "worldinfo_sha256": "68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa",
+  "levelinfo_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+  "levelinfo_sha256": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2",
+  "limits": "Зона levelOut совпадает по имени с volume; это сопоставление источников. Неизвестны маршрут, точная логика сопровождения и условия активации. Death, logout, levelOut — исходные признаки провала; субъект смерти и реакция сервера отдельно не установлены.",
+  "npcinfo_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml",
+  "npcinfo_sha256": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+  "npcinfo": [
+    {
+      "tag": "npcInfo",
+      "attributes": {
+        "npc_id": "141156",
+        "code_name": "G09_Vetino's_Assistant_Cosma_01",
+        "local_name": "$*npcInfo-G09_Vetino's_Assistant_Cosma_01-local_name",
+        "npc_category": "civilian",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Normal",
+        "npc_production_category": "Lego_NC",
+        "faction": "Union_NPC",
+        "lego_npc_race": "amistad",
+        "lego_npc_gender": "male",
+        "collision_cylinder_radius": "4",
+        "collision_cylinder_height": "21",
+        "show_condition_phase": "all",
+        "audible_range": "6",
+        "require_lumena_add_looting": "0",
+        "aggressive_type": "defensive",
+        "level": "12",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "nil",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true"
+      },
+      "children": [
+        {
+          "tag": "npcMovePhysicsInfo",
+          "attributes": {
+            "base_run_forward_speed": "6.3",
+            "run_forward_speed": "7",
+            "base_run_backward_speed": "0",
+            "base_walk_forward_speed": "1.575",
+            "walk_forward_speed": "1.575",
+            "max_step_height": "10"
+          },
+          "children": []
+        },
+        {
+          "tag": "hide_condition",
+          "attributes": {
+            "quest_condition_type": "havingCompleted",
+            "quest_cid": "G09S004",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "hide_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "G09S004",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "paramInfo",
+          "attributes": {
+            "weapon_attackperiod": "2"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "npcInfo",
+      "attributes": {
+        "npc_id": "141178",
+        "code_name": "G09_Prof_Adelina_02",
+        "local_name": "$*npcInfo-G09_Prof_Adelina_02-local_name",
+        "description": "$*npcInfo-G09_Prof_Adelina_02-description",
+        "npc_category": "civilian",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Elite",
+        "npc_production_category": "Lego_C",
+        "faction": "G09_QuestAdelina",
+        "lego_npc_race": "aquaElf",
+        "lego_npc_gender": "female",
+        "collision_cylinder_radius": "4",
+        "collision_cylinder_height": "20.5",
+        "show_condition_phase": "all",
+        "audible_range": "6",
+        "require_lumena_add_looting": "0",
+        "aggressive_type": "aggressive",
+        "level": "11",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "nil",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true"
+      },
+      "children": [
+        {
+          "tag": "npcMovePhysicsInfo",
+          "attributes": {
+            "base_run_forward_speed": "6.3",
+            "run_forward_speed": "5",
+            "base_run_backward_speed": "0",
+            "base_walk_forward_speed": "1.575",
+            "walk_forward_speed": "1.575",
+            "max_step_height": "10"
+          },
+          "children": []
+        },
+        {
+          "tag": "hide_condition",
+          "attributes": {
+            "quest_condition_type": "notResolved",
+            "quest_cid": "G09S006",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "hide_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "G09S018",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "paramInfo",
+          "attributes": {
+            "weapon_attackperiod": "2"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "npcinfo_limits": "hide_condition и параметры скорости приведены как клиентские поля; частота, единицы и логика применения не установлены. Маршрут в этих двух узлах не указан."
+}

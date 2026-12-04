@@ -1,0 +1,782 @@
+{
+  "quest_id": 11064,
+  "quest_code": "G08N204",
+  "quest_client": [
+    {
+      "quest_id": "11064",
+      "quest_code": "G08N204",
+      "name_en": "Information Collection 2",
+      "name_rus_file": "Сбор информации 2",
+      "quest_type": "episode",
+      "location": "G08_Narbarra",
+      "level_min": "13",
+      "level_recommended": "15",
+      "level_max": "60",
+      "acceptable_races": "amistad aquaElf pantera iblis mascu_U",
+      "repeatable": "false",
+      "reward_experience_client": "640",
+      "reward_money_client": "360",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "You met <font color='#8ff21a'><npcName:G08_Joaquin_Outlaw></font> in the Outlaws' Nest who claimed that the outlaws are actually a rebel faction that rose up in Navarra in the past. <font color='#8ff21a'><npcName:G08_Joaquin_Outlaw></font> asked for your assistance once again, stating that the public won't believe that the Outlaws' Nest is situated somewhere so close. <font color='#8ff21a'><npcName:G08_Joaquin_Outlaw></font> said that there are bodies of scouts who were abducted and murdered all over the Outlaws' Nest, and asked you to search the <font color='#01b6b8'><propName:G08_Scouters_DeadBody_1>s</font> for their <font color='#01b6b8'><itemName:G08_Number_Chain>s</font>.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"G08S042\",\"objective_index\":\"-1\"},\"children\":[]}]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"G08_Number_Chain\",\"count\":\"3\",\"summary\":\"$*questInfo-G08N204-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Joaquin_Outlaw\"},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Joaquin_Outlaw\"},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11064\",\"name\":\"G08N204\",\"local_name\":\"$*questInfo-G08N204-local_name\",\"level_min\":\"13\",\"level_recommended\":\"15\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"episode\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"acceptable_race_list\":\"amistad aquaElf pantera iblis mascu_U\",\"text_objective_summary\":\"$*questInfo-G08N204-text_objective_summary\",\"reward_money\":\"360\",\"reward_experience\":\"640\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"true\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"additional_mapinfo\",\"attributes\":{},\"children\":[{\"tag\":\"TargetPROP\",\"attributes\":{\"prop_type\":\"G08_Scouters_DeadBody_1\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]},{\"tag\":\"TargetPROP\",\"attributes\":{\"prop_type\":\"G08_Scouters_DeadBody_2\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]}]},{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Joaquin_Outlaw\"},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Joaquin_Outlaw\"},\"children\":[]}]},{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"G08S042\",\"objective_index\":\"-1\"},\"children\":[]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"G08_Number_Chain\",\"count\":\"3\",\"summary\":\"$*questInfo-G08N204-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    }
+  ],
+  "objective": [
+    {
+      "quest_id": "11064",
+      "quest_code": "G08N204",
+      "quest_name_en": "Information Collection 2",
+      "quest_name_rus_file": "Сбор информации 2",
+      "quest_type": "episode",
+      "location": "G08_Narbarra",
+      "steam_flag": "true",
+      "objective_path": "essencial_objective/getitem[1]",
+      "objective_type": "getitem",
+      "count": "3",
+      "attributes_json": "{\"item\":\"G08_Number_Chain\",\"count\":\"3\",\"summary\":\"$*questInfo-G08N204-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+      "resolved_references_json": "[{\"field\":\"item\",\"code\":\"G08_Number_Chain\",\"target\":\"item\",\"matches\":[{\"id\":\"50091\",\"code\":\"G08_Number_Chain\"}]}]"
+    }
+  ],
+  "props": [
+    {
+      "prop_id": "11013",
+      "prop_code": "G08_Scouters_DeadBody_1",
+      "prop_category": "interact",
+      "interaction_type": "gather",
+      "interaction_method": "action",
+      "casting_time_raw": "3",
+      "steam_flag": "true",
+      "quest_links_json": "[{\"quest_id\":\"11064\",\"quest_code\":\"G08N204\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"}]",
+      "condition_nodes_json": "[{\"tag\":\"interactCondition\",\"attributes\":{},\"children\":[{\"tag\":\"quest\",\"attributes\":{\"quest_condition_type\":\"havingNotCompleted\",\"quest_cid\":\"G08N204\",\"objective_index\":\"-1\"},\"children\":[]}]}]",
+      "effect_nodes_json": "[{\"tag\":\"interact_effect\",\"attributes\":{},\"children\":[{\"tag\":\"loot\",\"attributes\":{},\"children\":[]}]}]",
+      "quest_condition_refs_json": "[{\"node\":\"quest\",\"code\":\"G08N204\",\"candidates\":[{\"id\":\"11064\",\"code\":\"G08N204\"}]}]",
+      "source_attributes_json": "{\"prop_id\":\"11013\",\"name\":\"G08_Scouters_DeadBody_1\",\"name_k\":\"$*propInfo-G08_Scouters_DeadBody_1-name_k\",\"title\":\"$*propInfo-G08_Scouters_DeadBody_1-title\",\"title_k\":\"$*propInfo-G08_Scouters_DeadBody_1-title_k\",\"prop_category\":\"interact\",\"duration\":\"0\",\"description_k\":\"$*propInfo-G08_Scouters_DeadBody_1-description_k\",\"interact_description\":\"$*propInfo-G08_Scouters_DeadBody_1-interact_description\",\"can_target\":\"true\",\"interact_type\":\"gather\",\"interact_by_type\":\"action\",\"interact_casting_time\":\"3\",\"gather_data\":\"nil\",\"need_acting_point\":\"0\",\"collision_cylinder_radius\":\"5\",\"collision_cylinder_height\":\"15\",\"icon_index\":\"360002\",\"apply_build\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}"
+    },
+    {
+      "prop_id": "11014",
+      "prop_code": "G08_Scouters_DeadBody_2",
+      "prop_category": "interact",
+      "interaction_type": "gather",
+      "interaction_method": "action",
+      "casting_time_raw": "3",
+      "steam_flag": "true",
+      "quest_links_json": "[{\"quest_id\":\"11064\",\"quest_code\":\"G08N204\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"}]",
+      "condition_nodes_json": "[{\"tag\":\"interactCondition\",\"attributes\":{},\"children\":[{\"tag\":\"quest\",\"attributes\":{\"quest_condition_type\":\"havingNotCompleted\",\"quest_cid\":\"G08N204\",\"objective_index\":\"-1\"},\"children\":[]}]}]",
+      "effect_nodes_json": "[{\"tag\":\"interact_effect\",\"attributes\":{},\"children\":[{\"tag\":\"loot\",\"attributes\":{},\"children\":[]}]}]",
+      "quest_condition_refs_json": "[{\"node\":\"quest\",\"code\":\"G08N204\",\"candidates\":[{\"id\":\"11064\",\"code\":\"G08N204\"}]}]",
+      "source_attributes_json": "{\"prop_id\":\"11014\",\"name\":\"G08_Scouters_DeadBody_2\",\"name_k\":\"$*propInfo-G08_Scouters_DeadBody_2-name_k\",\"title\":\"$*propInfo-G08_Scouters_DeadBody_2-title\",\"title_k\":\"$*propInfo-G08_Scouters_DeadBody_2-title_k\",\"prop_category\":\"interact\",\"duration\":\"0\",\"description_k\":\"$*propInfo-G08_Scouters_DeadBody_2-description_k\",\"interact_description\":\"$*propInfo-G08_Scouters_DeadBody_2-interact_description\",\"can_target\":\"true\",\"interact_type\":\"gather\",\"interact_by_type\":\"action\",\"interact_casting_time\":\"3\",\"gather_data\":\"nil\",\"need_acting_point\":\"0\",\"collision_cylinder_radius\":\"5\",\"collision_cylinder_height\":\"15\",\"icon_index\":\"360002\",\"apply_build\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}"
+    }
+  ],
+  "placement": [
+    {
+      "prop_id": "11013",
+      "prop_code": "G08_Scouters_DeadBody_1",
+      "steam_flag": "true",
+      "quest_links_json": "[{\"quest_id\":\"11064\",\"quest_code\":\"G08N204\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"}]",
+      "source_levelinfo_count": "6",
+      "levelinfo_references_json": "[[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_01\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_1\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_03\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_1\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_04\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_1\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_05\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_1\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_09\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_1\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_11\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_1\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}]]"
+    },
+    {
+      "prop_id": "11014",
+      "prop_code": "G08_Scouters_DeadBody_2",
+      "steam_flag": "true",
+      "quest_links_json": "[{\"quest_id\":\"11064\",\"quest_code\":\"G08N204\",\"source\":\"BlessOnline_Quest_Additional_Map_Refs_20261202.csv\"}]",
+      "source_levelinfo_count": "6",
+      "levelinfo_references_json": "[[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_02\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_2\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_06\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_2\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_07\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_2\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_08\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_2\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_10\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_2\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}],[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270081\",\"name\":\"G08_BarrLanWesO_prop_001\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_BarrLanWesO_prop_001_12\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Scouters_DeadBody_2\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}]]"
+    }
+  ],
+  "source_sha256": {
+    "Quest_Prop_LevelInfo_References_20261202.csv": "c25edf1448f5f28d355894304c26616f9915a3668592ed2075d6b1c22b027c10",
+    "Quest_Prop_Interaction_Conditions_20261202.csv": "6f029cf0ed1eb1c7d8e0280b83dd16a05da18707fc3ef6a3aeb103350153dff2",
+    "BlessOnline_Quest_Objectives_20261202.csv": "f45ed785dae68a8454c9f6fa345cb10be8df9b37c982ea80995065e7d8bc0d9e",
+    "BlessOnline_Quest_Client_Reference_20261202.csv": "d8cabbd068914b1c0568db52353fbb084d57f58d0336b4009a77ce823d4e84b6"
+  },
+  "limits": "Все значения из клиента: видеоподтверждение этого задания, фактическое появление, правила случайных позиций, содержимое добычи, шанс выдачи и выплата не подтверждены. Сырое casting_time=3 не трактуется без доказанной единицы времени; havingNotCompleted не подменяется предполагаемой серверной логикой.",
+  "matched_factory_volumes": [
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 1945,
+      "volume_name": "G08_BarrLanWesO_prop_001_07",
+      "volume_location": [
+        -79408.0,
+        -74112.0,
+        2308.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11014",
+          "prop_code": "G08_Scouters_DeadBody_2",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_07"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_2",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2413,
+      "volume_name": "G08_BarrLanWesO_prop_001_02",
+      "volume_location": [
+        -79560.0,
+        -74408.0,
+        2308.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11014",
+          "prop_code": "G08_Scouters_DeadBody_2",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_02"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_2",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2414,
+      "volume_name": "G08_BarrLanWesO_prop_001_12",
+      "volume_location": [
+        -80248.0,
+        -74852.0,
+        2308.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11014",
+          "prop_code": "G08_Scouters_DeadBody_2",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_12"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_2",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2433,
+      "volume_name": "G08_BarrLanWesO_prop_001_03",
+      "volume_location": [
+        -80148.0,
+        -74252.0,
+        2292.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11013",
+          "prop_code": "G08_Scouters_DeadBody_1",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_03"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_1",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2435,
+      "volume_name": "G08_BarrLanWesO_prop_001_05",
+      "volume_location": [
+        -78972.0,
+        -74400.0,
+        2336.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11013",
+          "prop_code": "G08_Scouters_DeadBody_1",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_05"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_1",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2574,
+      "volume_name": "G08_BarrLanWesO_prop_001_08",
+      "volume_location": [
+        -79788.0,
+        -73020.0,
+        2308.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11014",
+          "prop_code": "G08_Scouters_DeadBody_2",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_08"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_2",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2576,
+      "volume_name": "G08_BarrLanWesO_prop_001_01",
+      "volume_location": [
+        -79324.0,
+        -73956.0,
+        2336.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11013",
+          "prop_code": "G08_Scouters_DeadBody_1",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_01"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_1",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2577,
+      "volume_name": "G08_BarrLanWesO_prop_001_06",
+      "volume_location": [
+        -80316.0,
+        -74308.0,
+        2308.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11014",
+          "prop_code": "G08_Scouters_DeadBody_2",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_06"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_2",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2578,
+      "volume_name": "G08_BarrLanWesO_prop_001_10",
+      "volume_location": [
+        -80340.0,
+        -73724.0,
+        2308.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11014",
+          "prop_code": "G08_Scouters_DeadBody_2",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_10"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_2",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2579,
+      "volume_name": "G08_BarrLanWesO_prop_001_11",
+      "volume_location": [
+        -80820.0,
+        -74324.0,
+        2308.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11013",
+          "prop_code": "G08_Scouters_DeadBody_1",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_11"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_1",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2672,
+      "volume_name": "G08_BarrLanWesO_prop_001_09",
+      "volume_location": [
+        -79704.0,
+        -72840.0,
+        2380.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11013",
+          "prop_code": "G08_Scouters_DeadBody_1",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_09"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_1",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": 2755,
+      "volume_name": "G08_BarrLanWesO_prop_001_04",
+      "volume_location": [
+        -79812.0,
+        -75040.0,
+        2300.0
+      ],
+      "prop_references": [
+        {
+          "prop_id": "11013",
+          "prop_code": "G08_Scouters_DeadBody_1",
+          "steam_flag": "true",
+          "ancestors": [
+            {
+              "tag": "levelInfo",
+              "attributes": {
+                "level_id": "11270081",
+                "name": "G08_BarrLanWesO_prop_001",
+                "worldMap_type": "field",
+                "field_code_name": "Bless_Field_Default",
+                "volume_field_code_name": "G08_Narbarra",
+                "allspawn": "true",
+                "respawn": "true",
+                "hide_all_in_instance_field": "false",
+                "hide_all_in_phase_field": "false"
+              }
+            },
+            {
+              "tag": "territorySpawnDataInfo",
+              "attributes": {
+                "territory": "G08_BarrLanWesO_prop_001_04"
+              }
+            },
+            {
+              "tag": "spawnDataInfo",
+              "attributes": {
+                "objectType": "prop",
+                "name": "",
+                "spawnPropType": "G08_Scouters_DeadBody_1",
+                "except_from_allspawn": "false",
+                "pos_type": "random",
+                "count": "1",
+                "respawn_time": "30",
+                "hide_in_instance_field_spawn": "false",
+                "hide_in_phase_field_spawn": "false",
+                "share_HP": "false",
+                "HP_sharing_group_name": ""
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "matched_factory_volumes_source": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Prop_Client_Factory_Volumes_20261202.json",
+    "sha256": "1fb0073cca7b66d122eae8b1f28175b48ebdcc24859d1c7dca62be60dfc4af6c",
+    "limits": "Местоположения принадлежат областям карты; LevelInfo описывает случайные позиции, поэтому центры нельзя выдавать за фиксированные точки появления. Загрузка и работа сервера не подтверждены."
+  }
+}

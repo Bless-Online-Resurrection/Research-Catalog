@@ -1,0 +1,3090 @@
+{
+  "steam_build": 3910747,
+  "source_sha256": {
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "PCSkillInfo.ENG": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+  },
+  "explicit_resist_marker_rows": [
+    {
+      "skill_cid": 722270,
+      "class": "paladin",
+      "name": "Magic Absorption",
+      "internal_name": "CB1_paladin_skill_new030",
+      "source_rules": [
+        {
+          "direction_tag": "takehit",
+          "AttackChance": "resist",
+          "DurationSeconds": "3"
+        }
+      ],
+      "eng_description": "Absorbs the enemy's spell to restore Paladin's vital by CT_heal. Additionally, restores Mana by 10%.<br><br>Allows to only use when resisted the spell used by the enemy."
+    },
+    {
+      "skill_cid": 722280,
+      "class": "paladin",
+      "name": "Flash of Penitence",
+      "internal_name": "CB1_paladin_skill_new031",
+      "source_rules": [
+        {
+          "direction_tag": "takehit",
+          "AttackChance": "resist",
+          "DurationSeconds": "3"
+        }
+      ],
+      "eng_description": "Attacks enemies to inflict CT_damage damage and reduces Movement Speed by 30% for 10 seconds. increases more damage when Paladin's Magical Defense is higher.<br><br>Allows to only use when resisted the spell used by the enemy."
+    },
+    {
+      "skill_cid": 732090,
+      "class": "paladin",
+      "name": "Token of the Disciple",
+      "internal_name": "CB1_paladin_passiveskill_new009",
+      "source_rules": [],
+      "eng_description": "When struck by a magic attack, you have a 10% chance that the following magic attack will be afflicted with Token of the Disciple effect, resisting 100%. Token of the Disciple will be dismissed when the Paladin resists a magic attack."
+    },
+    {
+      "skill_cid": 732091,
+      "class": "paladin",
+      "name": "[Temporary] Activate the sign of the apostle",
+      "internal_name": "CB1_paladin_passiveskill_new009_1",
+      "source_rules": [],
+      "eng_description": "When struck by a magic attack, there is a 10% chance of the next magic attack will take 100% Passive resistance. When resisted, this Passive will be dismissed"
+    },
+    {
+      "skill_cid": 830010,
+      "class": "mystic",
+      "name": "Regeneration",
+      "internal_name": "mystic_resist_QTE",
+      "source_rules": [
+        {
+          "direction_tag": "takehit",
+          "AttackChance": "resist",
+          "DurationSeconds": "3"
+        }
+      ],
+      "eng_description": "Restores Mystic's Vitality every second for 6 seconds. Additionally, increases Mystic's movement speed and Acceleration by 15%.<br><br>Allows to use only when resists enemies' spells."
+    },
+    {
+      "skill_cid": 830030,
+      "class": "mystic",
+      "name": "Hidden Claw",
+      "internal_name": "mystic_DoT_QTE",
+      "source_rules": [
+        {
+          "direction_tag": "hit",
+          "AttackChance": "resist",
+          "DurationSeconds": "3"
+        }
+      ],
+      "eng_description": "Attacks the enemy to inflict CT_damage damage. Not allow to resist this attack.<br><br>Allows to use only when resisting Mystic's magic attack."
+    }
+  ],
+  "direct_rating_or_chance_modifiers": [
+    {
+      "status_cid": 213100,
+      "status_name": "CB1_berserker_abnormalstatus_new011",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213291,
+      "status_name": "CB2_berserker_equipment_bonus_02",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213292,
+      "status_name": "CB2_berserker_equipment_bonus_03",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213293,
+      "status_name": "CB2_berserker_equipment_bonus_04",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213294,
+      "status_name": "CB2_berserker_equipment_bonus_05",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213295,
+      "status_name": "CB2_berserker_equipment_bonus_06",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213296,
+      "status_name": "CB2_berserker_equipment_bonus_07",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213297,
+      "status_name": "CB2_berserker_equipment_bonus_08",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213321,
+      "status_name": "CB2_berserker_equipment_bonus_12",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213322,
+      "status_name": "CB2_berserker_equipment_bonus_13",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213323,
+      "status_name": "CB2_berserker_equipment_bonus_14",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213324,
+      "status_name": "CB2_berserker_equipment_bonus_15",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213325,
+      "status_name": "CB2_berserker_equipment_bonus_16",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213326,
+      "status_name": "CB2_berserker_equipment_bonus_17",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 213327,
+      "status_name": "CB2_berserker_equipment_bonus_18",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440010,
+      "status_name": "Mage_equipment_bonus_01_1",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.005",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440011,
+      "status_name": "Mage_equipment_bonus_01_2",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.005",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440012,
+      "status_name": "Mage_equipment_bonus_01_3",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440013,
+      "status_name": "Mage_equipment_bonus_01_4",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440014,
+      "status_name": "Mage_equipment_bonus_01_5",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440015,
+      "status_name": "Mage_equipment_bonus_01_6",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.015",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440016,
+      "status_name": "Mage_equipment_bonus_01_7",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440020,
+      "status_name": "Mage_equipment_bonus_02_1",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.005",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440021,
+      "status_name": "Mage_equipment_bonus_02_2",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.005",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440022,
+      "status_name": "Mage_equipment_bonus_02_3",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440023,
+      "status_name": "Mage_equipment_bonus_02_4",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440024,
+      "status_name": "Mage_equipment_bonus_02_5",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440025,
+      "status_name": "Mage_equipment_bonus_02_6",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.015",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 440026,
+      "status_name": "Mage_equipment_bonus_02_7",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 650001,
+      "status_name": "pvp_potion_1",
+      "status_duration": "7",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700071,
+      "status_name": "item_Lgnd_opt_071",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700072,
+      "status_name": "item_Lgnd_opt_072",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "3.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700073,
+      "status_name": "item_Lgnd_opt_073",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700074,
+      "status_name": "item_Lgnd_opt_074",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "4.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700075,
+      "status_name": "item_Lgnd_opt_075",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700254,
+      "status_name": "item_Lgnd_opt_254",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.006",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700255,
+      "status_name": "item_Lgnd_opt_255",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.007",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700256,
+      "status_name": "item_Lgnd_opt_256",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.008",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700257,
+      "status_name": "item_Lgnd_opt_257",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.009",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 700258,
+      "status_name": "item_Lgnd_opt_258",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710000,
+      "status_name": "item_Lgnd_opt_sword_1h",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710001,
+      "status_name": "item_Lgnd_opt_mace_1h",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710002,
+      "status_name": "item_Lgnd_opt_dagger",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710003,
+      "status_name": "item_Lgnd_opt_axe_2h",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710004,
+      "status_name": "item_Lgnd_opt_staff",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710005,
+      "status_name": "item_Lgnd_opt_bow",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710008,
+      "status_name": "item_Lgnd_opt_robe1_shoulder",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710009,
+      "status_name": "item_Lgnd_opt_robe1_upper",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710010,
+      "status_name": "item_Lgnd_opt_robe1_lower",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710015,
+      "status_name": "item_Lgnd_opt_robe2_shoulder",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710016,
+      "status_name": "item_Lgnd_opt_robe2_upper",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710017,
+      "status_name": "item_Lgnd_opt_robe2_lower",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710022,
+      "status_name": "item_Lgnd_opt_robe3_shoulder",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710023,
+      "status_name": "item_Lgnd_opt_robe3_upper",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710024,
+      "status_name": "item_Lgnd_opt_robe3_lower",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710057,
+      "status_name": "item_Lgnd_opt_heavy3_shoulder",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710058,
+      "status_name": "item_Lgnd_opt_heavy3_upper",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710059,
+      "status_name": "item_Lgnd_opt_heavy3_lower",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710064,
+      "status_name": "item_Lgnd_opt_ring_balance",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710066,
+      "status_name": "item_Lgnd_opt_ring_critical",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710068,
+      "status_name": "item_Lgnd_opt_ring_quickness",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710069,
+      "status_name": "item_Lgnd_opt_sword_1h_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710070,
+      "status_name": "item_Lgnd_opt_mace_1h_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710071,
+      "status_name": "item_Lgnd_opt_dagger_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710072,
+      "status_name": "item_Lgnd_opt_axe_2h_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710073,
+      "status_name": "item_Lgnd_opt_staff_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710074,
+      "status_name": "item_Lgnd_opt_bow_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710077,
+      "status_name": "item_Lgnd_opt_robe1_shoulder_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710078,
+      "status_name": "item_Lgnd_opt_robe1_upper_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710079,
+      "status_name": "item_Lgnd_opt_robe1_lower_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710112,
+      "status_name": "item_Lgnd_opt_heavy3_shoulder_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710113,
+      "status_name": "item_Lgnd_opt_heavy3_upper_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710114,
+      "status_name": "item_Lgnd_opt_heavy3_lower_RUS",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710118,
+      "status_name": "item_HitRating_opt_sword_1h",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710119,
+      "status_name": "item_HitRating_opt_mace_1h",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "6",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710120,
+      "status_name": "item_HitRating_opt_dagger",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710121,
+      "status_name": "item_HitRating_opt_axe_2h",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "9",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710122,
+      "status_name": "item_HitRating_opt_staff",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "9",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710123,
+      "status_name": "item_HitRating_opt_bow",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "16",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 710124,
+      "status_name": "item_HitRating_opt_shield",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 730014,
+      "status_name": "item_Set_opt_PvE_0014_A",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "inc",
+      "value": "112",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7410100,
+      "status_name": "item_Set_opt_Mage_A_003",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "17",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7410120,
+      "status_name": "item_Set_opt_Ranger_A_003",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "17",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7410220,
+      "status_name": "item_Set_opt_Mage_A_005",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "27",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7410240,
+      "status_name": "item_Set_opt_Ranger_A_005",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "27",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7410430,
+      "status_name": "item_Set_opt_Mage_A_007",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7410470,
+      "status_name": "item_Set_opt_Ranger_A_007",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "inc",
+      "value": "37",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7500350,
+      "status_name": "item_Set_opt_AccessoryLv45_04_005",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "91",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7500430,
+      "status_name": "item_Set_opt_AccessoryLv45_05_003",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "inc",
+      "value": "102",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600540,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_001",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600541,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_002",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600542,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_003",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600543,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_004",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.04",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600544,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_005",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600545,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_006",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.07",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600546,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_007",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.09",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600547,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_008",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.12",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600548,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_009",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600549,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_010",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.18",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600550,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_011",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.22",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600551,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_012",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.26",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600552,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_013",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600553,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_014",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.35",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600554,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_015",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.4",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600555,
+      "status_name": "item_opt_ACC_Bracelet_rare_E_01_016",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.45",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600860,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_001",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600861,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_002",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600862,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_003",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600863,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_004",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "40",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600864,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_005",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "60",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600865,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_006",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "80",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600866,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_007",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "100",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600867,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_008",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "130",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600868,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_009",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "160",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600869,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_010",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "200",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600870,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_011",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "240",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600871,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_012",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "280",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600872,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_013",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "320",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600873,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_014",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "380",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600874,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_015",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "440",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7600875,
+      "status_name": "item_opt_ACC_Bracelet_uncommon_H_20_016",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_rating",
+      "param_change_type": "inc",
+      "value": "500",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1002454,
+      "status_name": "Voluntary_Ranger#3",
+      "status_duration": "3",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1102772,
+      "status_name": "CB2_guardian_abnormalstatus_003_1",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.05",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1102901,
+      "status_name": "guardian_skill_3th_08",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_dec",
+      "value": "50",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4120100,
+      "status_name": "Ra_Keyskill1#1",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4220800,
+      "status_name": "Ra_Siege#1",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4321030,
+      "status_name": "Ra_unable_Hiding",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_dec",
+      "value": "20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4040240,
+      "status_name": "NonStance_C_HidingAlert_Reinforce_Bottom_01",
+      "status_duration": "3",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_dec",
+      "value": "40",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4040241,
+      "status_name": "NonStance_C_HidingAlert_Reinforce_Bottom_02",
+      "status_duration": "3",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_dec",
+      "value": "50",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4040243,
+      "status_name": "NonStance_C_HidingAlert_Reinforce_Bottom_04",
+      "status_duration": "3",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_dec",
+      "value": "60",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4040244,
+      "status_name": "NonStance_C_HidingAlert_Reinforce_Bottom_05",
+      "status_duration": "3",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_dec",
+      "value": "70",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4040720,
+      "status_name": "NonStance_H_High_Angle_Reinforce_Top_01",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.2",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4040721,
+      "status_name": "NonStance_H_High_Angle_Reinforce_Top_02",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4040722,
+      "status_name": "NonStance_H_High_Angle_Reinforce_Top_03",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4040723,
+      "status_name": "NonStance_H_High_Angle_Reinforce_Top_04",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 4040724,
+      "status_name": "NonStance_H_High_Angle_Reinforce_Top_05",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.3",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7001111,
+      "status_name": "item_Lgnd_opt_111_1",
+      "status_duration": "3",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "100",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7001121,
+      "status_name": "item_Lgnd_opt_112_1",
+      "status_duration": "3.5",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "100",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7001131,
+      "status_name": "item_Lgnd_opt_113_1",
+      "status_duration": "4",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "100",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7001141,
+      "status_name": "item_Lgnd_opt_114_1",
+      "status_duration": "4.5",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "100",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7001151,
+      "status_name": "item_Lgnd_opt_115_1",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "100",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002741,
+      "status_name": "item_Lgnd_opt_274_1",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002751,
+      "status_name": "item_Lgnd_opt_275_1",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.015",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002761,
+      "status_name": "item_Lgnd_opt_276_1",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002771,
+      "status_name": "item_Lgnd_opt_277_1",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.025",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002781,
+      "status_name": "item_Lgnd_opt_278_1",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002892,
+      "status_name": "item_Lgnd_opt_289_2",
+      "status_duration": "9",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.006",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002902,
+      "status_name": "item_Lgnd_opt_290_2",
+      "status_duration": "9",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.007",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002912,
+      "status_name": "item_Lgnd_opt_291_2",
+      "status_duration": "9",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.008",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002922,
+      "status_name": "item_Lgnd_opt_292_2",
+      "status_duration": "9",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.009",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7002932,
+      "status_name": "item_Lgnd_opt_293_2",
+      "status_duration": "9",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7120301,
+      "status_name": "CB1_paladin_abnormalstatus_new025",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7220260,
+      "status_name": "CB1_paladin_skill_new025",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7320501,
+      "status_name": "CB1_paladin_abnormalstatus_new016_1",
+      "status_duration": "4",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7320601,
+      "status_name": "CB1_paladin_abnormalstatus_new018",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "100",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7320711,
+      "status_name": "CB1_paladin_abnormalstatus_new027_1",
+      "status_duration": "20",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7320740,
+      "status_name": "CB1_paladin_skill_new021",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420020,
+      "status_name": "Paladin_Heavy_armor_bonus_2",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420030,
+      "status_name": "Paladin_Heavy_armor_bonus_3",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420040,
+      "status_name": "Paladin_Heavy_armor_bonus_4",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420050,
+      "status_name": "Paladin_Heavy_armor_bonus_5",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420060,
+      "status_name": "Paladin_Heavy_armor_bonus_6",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420070,
+      "status_name": "Paladin_Heavy_armor_bonus_7",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420090,
+      "status_name": "Paladin_Medium_armor_bonus_2",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420100,
+      "status_name": "Paladin_Medium_armor_bonus_3",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420110,
+      "status_name": "Paladin_Medium_armor_bonus_4",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.01",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420120,
+      "status_name": "Paladin_Medium_armor_bonus_5",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420130,
+      "status_name": "Paladin_Medium_armor_bonus_6",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.02",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420140,
+      "status_name": "Paladin_Medium_armor_bonus_7",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420150,
+      "status_name": "Paladin_Heavy_armor_bonus_8",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7420160,
+      "status_name": "Paladin_Medium_armor_bonus_8",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.03",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7520161,
+      "status_name": "paladin_stance02_passive_abnormal_protection",
+      "status_duration": "4",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7520162,
+      "status_name": "paladin_stance02_passive_abnormal_protection_01",
+      "status_duration": "4",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7520163,
+      "status_name": "paladin_stance02_passive_abnormal_protection_02",
+      "status_duration": "4",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7520164,
+      "status_name": "paladin_stance02_passive_abnormal_protection_03",
+      "status_duration": "4",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7520165,
+      "status_name": "paladin_stance02_passive_abnormal_protection_04",
+      "status_duration": "4",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 7520166,
+      "status_name": "paladin_stance02_passive_abnormal_protection_05",
+      "status_duration": "4",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 8700033,
+      "status_name": "mystic_passive_3_4",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "50",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 8880010,
+      "status_name": "mystic_equipment_bonus_01_1",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.007",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 8880011,
+      "status_name": "mystic_equipment_bonus_01_2",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.014",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 8880012,
+      "status_name": "mystic_equipment_bonus_01_3",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.021",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 8880013,
+      "status_name": "mystic_equipment_bonus_01_4",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.028",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 8880014,
+      "status_name": "mystic_equipment_bonus_01_5",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.035",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 8880015,
+      "status_name": "mystic_equipment_bonus_01_6",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.042",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 8880016,
+      "status_name": "mystic_equipment_bonus_01_7",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.049",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 9301013,
+      "status_name": "Penalty_MeleeRange#1",
+      "status_duration": "300",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_dec",
+      "value": "50",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 9301014,
+      "status_name": "Penalty_Spell#1",
+      "status_duration": "300",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_hit_chance",
+      "param_change_type": "percent_dec",
+      "value": "50",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 23401511,
+      "status_name": "F07_Herodion_SK_03",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 99300006,
+      "status_name": "K11_0LevelTeaser_Stun",
+      "status_duration": "20",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_dec",
+      "value": "100",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 99300100,
+      "status_name": "GM_H_abnormalstatus_ShowLight",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 99300101,
+      "status_name": "GM_U_abnormalstatus_ShowLight",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 900342,
+      "status_name": "DG_PatalaRuins_N_LowerRCRate",
+      "status_duration": "30",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_dec",
+      "value": "1000",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 900542,
+      "status_name": "DG_PatalaRuins_H_LowerRCRate",
+      "status_duration": "30",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_dec",
+      "value": "1000",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 900592,
+      "status_name": "DG_PatalaRuins_T_LowerRCRate",
+      "status_duration": "30",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_dec",
+      "value": "1000",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 901141,
+      "status_name": "DG_PatalaRuins_Raid_LowerRCRate",
+      "status_duration": "30",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_dec",
+      "value": "1000",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 9930121,
+      "status_name": "DG_C1_CantResistRC_60s",
+      "status_duration": "60",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "dec",
+      "value": "10000000",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 999115,
+      "status_name": "DG_playtime_buff_guiscard",
+      "status_duration": "900",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 999115,
+      "status_name": "DG_playtime_buff_guiscard",
+      "status_duration": "900",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_hit_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 999116,
+      "status_name": "DG_playtime_buff_sleeping",
+      "status_duration": "900",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 999116,
+      "status_name": "DG_playtime_buff_sleeping",
+      "status_duration": "900",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_hit_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 999117,
+      "status_name": "DG_playtime_buff_deadmine",
+      "status_duration": "900",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 999117,
+      "status_name": "DG_playtime_buff_deadmine",
+      "status_duration": "900",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_hit_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 999118,
+      "status_name": "DG_playtime_buff_kobold",
+      "status_duration": "900",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 999118,
+      "status_name": "DG_playtime_buff_kobold",
+      "status_duration": "900",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_hit_chance",
+      "param_change_type": "inc",
+      "value": "0.1",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1410004,
+      "status_name": "guardian_stance02_passive_abnormal",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "40",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1410026,
+      "status_name": "guardian_stance02_passive_abnormal_01",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "41",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1410027,
+      "status_name": "guardian_stance02_passive_abnormal_02",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "41",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1410028,
+      "status_name": "guardian_stance02_passive_abnormal_03",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "42",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1410029,
+      "status_name": "guardian_stance02_passive_abnormal_04",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "42",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1410030,
+      "status_name": "guardian_stance02_passive_abnormal_05",
+      "status_duration": "0",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_rating",
+      "param_change_type": "percent_inc",
+      "value": "43",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1430610,
+      "status_name": "Guardian_NonStance_Skill_basic06_1st_change_Node_01",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.7",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1430611,
+      "status_name": "Guardian_NonStance_Skill_basic06_1st_change_Node_02",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.7",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1430612,
+      "status_name": "Guardian_NonStance_Skill_basic06_1st_change_Node_03",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.7",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1430613,
+      "status_name": "Guardian_NonStance_Skill_basic06_1st_change_Node_04",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.7",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 1430614,
+      "status_name": "Guardian_NonStance_Skill_basic06_1st_change_Node_05",
+      "status_duration": "10",
+      "tag": "ParamChangeInfo",
+      "param_type": "rc_resist_chance",
+      "param_change_type": "inc",
+      "value": "0.7",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 321393,
+      "status_name": "Assassin_stance_node_hit_chance_common_01",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_inc",
+      "value": "5",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 321394,
+      "status_name": "Assassin_stance_node_hit_chance_common_02",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_inc",
+      "value": "10",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 321395,
+      "status_name": "Assassin_stance_node_hit_chance_common_03",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_inc",
+      "value": "15",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 321396,
+      "status_name": "Assassin_stance_node_hit_chance_common_04",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_inc",
+      "value": "20",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 321397,
+      "status_name": "Assassin_stance_node_hit_chance_common_05",
+      "status_duration": "5",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_inc",
+      "value": "25",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 991015,
+      "status_name": "dungeon_reward_specialpotion_9",
+      "status_duration": "7",
+      "tag": "ParamChangeInfo",
+      "param_type": "hit_chance",
+      "param_change_type": "percent_dec",
+      "value": "30",
+      "modifyHPorMP": "true"
+    },
+    {
+      "status_cid": 991015,
+      "status_name": "dungeon_reward_specialpotion_9",
+      "status_duration": "7",
+      "tag": "ParamChangeInfo",
+      "param_type": "spell_hit_chance",
+      "param_change_type": "percent_dec",
+      "value": "30",
+      "modifyHPorMP": "true"
+    }
+  ],
+  "counts_by_field_operation": {
+    "hit_chance": {
+      "percent_dec": 7,
+      "inc": 4,
+      "percent_inc": 5
+    },
+    "hit_rating": {
+      "inc": 39
+    },
+    "rc_resist_chance": {
+      "inc": 41
+    },
+    "rc_resist_rating": {
+      "percent_inc": 16,
+      "inc": 2,
+      "percent_dec": 6,
+      "dec": 1
+    },
+    "resist_rating": {
+      "inc": 24,
+      "percent_inc": 2
+    },
+    "spell_hit_chance": {
+      "percent_dec": 2,
+      "inc": 4
+    },
+    "spell_resist_chance": {
+      "percent_inc": 1,
+      "inc": 68
+    }
+  },
+  "selected_status_source": {
+    "440012": {
+      "cid": 440012,
+      "name": "Mage_equipment_bonus_01_3",
+      "duration": "0",
+      "children": [
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "dodge_chance",
+          "param_change_type": "inc",
+          "value": "0.01",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "spell_resist_chance",
+          "param_change_type": "inc",
+          "value": "0.01",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "4040420": {
+      "cid": 4040420,
+      "name": "NonStance_E_AfterResist_Top_01",
+      "duration": "4",
+      "children": []
+    },
+    "4040421": {
+      "cid": 4040421,
+      "name": "NonStance_E_AfterResist_Top_02",
+      "duration": "4",
+      "children": []
+    },
+    "4040422": {
+      "cid": 4040422,
+      "name": "NonStance_E_AfterResist_Top_03",
+      "duration": "5",
+      "children": []
+    },
+    "4040423": {
+      "cid": 4040423,
+      "name": "NonStance_E_AfterResist_Top_04",
+      "duration": "6",
+      "children": []
+    },
+    "4040424": {
+      "cid": 4040424,
+      "name": "NonStance_E_AfterResist_Top_05",
+      "duration": "6",
+      "children": []
+    },
+    "7320710": {
+      "cid": 7320710,
+      "name": "CB1_paladin_abnormalstatus_new027",
+      "duration": "0",
+      "children": []
+    },
+    "7320711": {
+      "cid": 7320711,
+      "name": "CB1_paladin_abnormalstatus_new027_1",
+      "duration": "20",
+      "children": [
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "spell_resist_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7420130": {
+      "cid": 7420130,
+      "name": "Paladin_Medium_armor_bonus_6",
+      "duration": "0",
+      "children": [
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "block_chance",
+          "param_change_type": "inc",
+          "value": "0.04",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "spell_resist_chance",
+          "param_change_type": "inc",
+          "value": "0.02",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7520161": {
+      "cid": 7520161,
+      "name": "paladin_stance02_passive_abnormal_protection",
+      "duration": "4",
+      "children": [
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "heal_amplification",
+          "param_change_type": "percent_inc",
+          "value": "100",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "spell_resist_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "block_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7520162": {
+      "cid": 7520162,
+      "name": "paladin_stance02_passive_abnormal_protection_01",
+      "duration": "4",
+      "children": [
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "heal_amplification",
+          "param_change_type": "percent_inc",
+          "value": "100",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "spell_resist_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "block_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7520163": {
+      "cid": 7520163,
+      "name": "paladin_stance02_passive_abnormal_protection_02",
+      "duration": "4",
+      "children": [
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "heal_amplification",
+          "param_change_type": "percent_inc",
+          "value": "100",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "spell_resist_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "block_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7520164": {
+      "cid": 7520164,
+      "name": "paladin_stance02_passive_abnormal_protection_03",
+      "duration": "4",
+      "children": [
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "heal_amplification",
+          "param_change_type": "percent_inc",
+          "value": "100",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "spell_resist_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "block_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7520165": {
+      "cid": 7520165,
+      "name": "paladin_stance02_passive_abnormal_protection_04",
+      "duration": "4",
+      "children": [
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "heal_amplification",
+          "param_change_type": "percent_inc",
+          "value": "100",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "spell_resist_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "block_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    "7520166": {
+      "cid": 7520166,
+      "name": "paladin_stance02_passive_abnormal_protection_05",
+      "duration": "4",
+      "children": [
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "heal_amplification",
+          "param_change_type": "percent_inc",
+          "value": "100",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "spell_resist_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        },
+        {
+          "tag": "ParamChangeInfo",
+          "param_type": "block_chance",
+          "param_change_type": "inc",
+          "value": "1",
+          "modifyHPorMP": "true"
+        }
+      ]
+    }
+  },
+  "ranger_magic_barrier": {
+    "slot": {
+      "nonstanceskill_cid": "4401400",
+      "nonstanceskill_codename": "Ranger_NonStance_Skill_E",
+      "skill_code_name": "NonStance_E_ArrowShield",
+      "start_node_01": "NonStance_E_AfterResist_Top_01",
+      "start_node_02": "NonStance_E_ArrowShield_Reinforce_Middle_01",
+      "start_node_03": "NonStance_E_ArrowShield_Reinforce_Bottom_01"
+    },
+    "slot_unlock": [
+      {
+        "class": "ranger",
+        "pc_level": "18",
+        "sp_level": "0",
+        "nonstanceskill_list": "Ranger_NonStance_Skill_E"
+      }
+    ],
+    "replacement": {
+      "skillchange_id": "440420",
+      "skillchange_code_name": "NonStance_E_AfterResist_Top_ChangeNode_01",
+      "skillchange_description": "주문 방어막",
+      "before_skill_code_name": "NonStance_E_ArrowShield",
+      "change_skill_code_name": "NonStance_E_AfterResist"
+    },
+    "skill_source": {
+      "NonStance_E_ArrowShield": {
+        "skill_cid": 440410,
+        "name": "Barrage",
+        "eng_description": "<font color='#8cd512'>Non-Chain Skill</font><br><br>Creates a Protective Shield that grants immunity to projectile attacks for 1 second.",
+        "recovered_rows": [
+          {
+            "tag": "pcSkillInfo",
+            "skill_id": "440410",
+            "code_name": "NonStance_E_ArrowShield",
+            "skill_group": "nil",
+            "skill_grade": "common",
+            "local_name": "$*pcSkillInfo-NonStance_E_ArrowShield-local_name",
+            "description": "$*pcSkillInfo-NonStance_E_ArrowShield-description",
+            "pc_level": "1",
+            "class_type": "ranger",
+            "tooltip_template": "Ranger_Stance_Action_NonTargetting",
+            "need_install": "true",
+            "invokable_caster_RC_state": "none",
+            "invokable_equipslot_type": "main_hand",
+            "invokable_target_RC_state": "none",
+            "invokable_water_state": "false",
+            "mobilityType": "movecast_null_movefiring_unable",
+            "showQTEType": "null",
+            "coolTime": "25",
+            "applyGCD": "false",
+            "category_type": "active",
+            "auto_firable": "false",
+            "use_QTE": "true",
+            "fast_invokable_skill_list": "Stance_C_StanceSkill_01_ShowerofArrow_Activate Stance_A_StanceSkill_01_QTESkill_06_Fusillade_Activate Stance_C_StanceSkill_01_QTESkill_06_Fusillade_Activate Stance_A_StanceSkill_03_QTESkill_06_ShowerofArrow_Activate Stance_E_StanceSkill_02_QTESkill_04_Fusillade_Activate Stance_D_StanceSkill_02_Fusillade_Activate Stance_A_StanceSkill_03_QTESkill_06_ShowerofArrow_Activate",
+            "is_normal_attack": "true",
+            "max_stack_count": "0",
+            "usable_back": "false",
+            "consume_acting_point": "0",
+            "affected_by_haste": "true",
+            "able_reset_cooltime": "true",
+            "second_icon_index": "2056",
+            "dec_durability": "0.0099",
+            "enable_autofiring": "true",
+            "stance_action_skill_check": "gauge",
+            "invokable_caster_cc_state": "false"
+          },
+          {
+            "tag": "skillInfo",
+            "icon_index": "1656",
+            "prepare_type": "instant",
+            "need_acquire": "false",
+            "firing_type": "shooting",
+            "rush_type": "none",
+            "targeting_type": "non_target",
+            "damage_type": "physical",
+            "distance_type": "short",
+            "is_projectile": "false",
+            "proj_velocity": "0",
+            "invokable_relationship_type": "all",
+            "invokable_distance_lower_limit": "0",
+            "invokable_distance_upper_limit": "0",
+            "invokable_height": "0",
+            "invokable_angle": "45",
+            "invoke_alive_condition": "alive",
+            "usable_in_combat": "true",
+            "prepare_time": "0",
+            "firing_time": "0.6",
+            "applyMoment": "0.19",
+            "applyingType": "self",
+            "N_sw": "0",
+            "N_sws": "0",
+            "N_sa": "0",
+            "N_sps": "0",
+            "N_lv": "0",
+            "shape_radius_min": "0",
+            "shape_radius_max": "0",
+            "dealingAmount": "0",
+            "healingAmount": "0",
+            "energyDealingAmount": "0",
+            "energyHealingAmount": "0"
+          }
+        ]
+      },
+      "NonStance_E_AfterResist": {
+        "skill_cid": 440420,
+        "name": "Barrage: Enhancement Ⅰ",
+        "eng_description": "<font color='#8cd512'>Non-Chain Skill</font><br><br>Absorbs all damage from the next magical attack within 4 seconds.",
+        "recovered_rows": [
+          {
+            "tag": "pcSkillInfo",
+            "skill_id": "440420",
+            "code_name": "NonStance_E_AfterResist",
+            "skill_group": "nil",
+            "skill_grade": "common",
+            "local_name": "$*pcSkillInfo-NonStance_E_AfterResist-local_name",
+            "description": "$*pcSkillInfo-NonStance_E_AfterResist-description",
+            "pc_level": "1",
+            "class_type": "ranger",
+            "tooltip_template": "Ranger_Stance_Action_NonTargetting",
+            "need_install": "true",
+            "invokable_caster_RC_state": "none",
+            "invokable_equipslot_type": "main_hand",
+            "invokable_target_RC_state": "none",
+            "invokable_water_state": "false",
+            "mobilityType": "movecast_null_movefiring_able",
+            "showQTEType": "null",
+            "coolTime": "25",
+            "applyGCD": "false",
+            "category_type": "active",
+            "auto_firable": "false",
+            "use_QTE": "true",
+            "fast_invokable_skill_list": "Stance_C_StanceSkill_01_ShowerofArrow_Activate Stance_A_StanceSkill_01_QTESkill_06_Fusillade_Activate Stance_C_StanceSkill_01_QTESkill_06_Fusillade_Activate Stance_A_StanceSkill_03_QTESkill_06_ShowerofArrow_Activate Stance_E_StanceSkill_02_QTESkill_04_Fusillade_Activate Stance_D_StanceSkill_02_Fusillade_Activate Stance_A_StanceSkill_03_QTESkill_06_ShowerofArrow_Activate",
+            "is_normal_attack": "true",
+            "max_stack_count": "0",
+            "usable_back": "false",
+            "consume_acting_point": "0",
+            "affected_by_haste": "true",
+            "able_reset_cooltime": "true",
+            "second_icon_index": "2062",
+            "dec_durability": "0.0099",
+            "enable_autofiring": "true",
+            "stance_action_skill_check": "gauge",
+            "invokable_caster_cc_state": "false"
+          },
+          {
+            "tag": "skillInfo",
+            "icon_index": "1662",
+            "prepare_type": "instant",
+            "need_acquire": "false",
+            "firing_type": "shooting",
+            "rush_type": "none",
+            "targeting_type": "non_target",
+            "damage_type": "physical",
+            "distance_type": "long",
+            "is_projectile": "false",
+            "proj_velocity": "0",
+            "invokable_relationship_type": "all",
+            "invokable_distance_lower_limit": "0",
+            "invokable_distance_upper_limit": "0",
+            "invokable_height": "0",
+            "invokable_angle": "135",
+            "invoke_alive_condition": "alive",
+            "usable_in_combat": "true",
+            "prepare_time": "0",
+            "firing_time": "0.6",
+            "applyMoment": "0.19",
+            "applyingType": "self",
+            "N_sw": "0",
+            "N_sws": "0",
+            "N_sa": "0",
+            "N_sps": "0",
+            "N_lv": "0",
+            "shape_radius_min": "0",
+            "shape_radius_max": "0",
+            "dealingAmount": "0",
+            "healingAmount": "0",
+            "energyDealingAmount": "0",
+            "energyHealingAmount": "0"
+          }
+        ]
+      }
+    },
+    "ranks": [
+      {
+        "rank": 1,
+        "node_cid": 440420,
+        "status_cid": 4040420,
+        "duration": 4,
+        "absorptions": 1,
+        "node_min_pc": 0,
+        "node_min_sp": 0,
+        "source_node_text": "· Additional Effects: Absorbs Magical damage taken during 4 seconds once<br>· Effects Removed: Immunity to projectiles"
+      },
+      {
+        "rank": 2,
+        "node_cid": 440421,
+        "status_cid": 4040421,
+        "duration": 4,
+        "absorptions": 2,
+        "node_min_pc": 0,
+        "node_min_sp": 0,
+        "source_node_text": "· Increases the Magical damage absorption count by 1"
+      },
+      {
+        "rank": 3,
+        "node_cid": 440422,
+        "status_cid": 4040422,
+        "duration": 5,
+        "absorptions": 2,
+        "node_min_pc": 0,
+        "node_min_sp": 0,
+        "source_node_text": "· Increases duration by 1 second"
+      },
+      {
+        "rank": 4,
+        "node_cid": 440423,
+        "status_cid": 4040423,
+        "duration": 6,
+        "absorptions": 2,
+        "node_min_pc": 45,
+        "node_min_sp": 0,
+        "source_node_text": "· Increases duration by 1 second"
+      },
+      {
+        "rank": 5,
+        "node_cid": 440424,
+        "status_cid": 4040424,
+        "duration": 6,
+        "absorptions": 3,
+        "node_min_pc": 50,
+        "node_min_sp": 40,
+        "source_node_text": "· Increases the Magical damage absorption count by 1"
+      }
+    ]
+  },
+  "boundary": "Sources confirm chance types and reaction gates. No recovered generalized RESIST HP amount formula or active availability of legacy Paladin skills.",
+  "skill_resist_exceptions_and_oracle": {
+    "installed_source_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "source_sha256": {
+      "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+      "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+      "PCSkillInfo.ENG": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f",
+      "PCSkillInfo.KOR": "3cd89f61f8a304e411d20299704c305887fbe4bf055cef9f2c01e13c087a66ca"
+    },
+    "frigid_spear": [
+      {
+        "before_cid": 541220,
+        "effective_cid": 541221,
+        "replacement_id": 510030,
+        "stance_cid": 502,
+        "node_cid": 522385,
+        "inner_skill_info_identical": true,
+        "bypass_spell_resist": true,
+        "generic_magic_armor_bypass_proven": false,
+        "critical_scaling_uses_target_missing_hp": true,
+        "critical_scaling_coefficient": null
+      },
+      {
+        "before_cid": 541222,
+        "effective_cid": 541223,
+        "replacement_id": 510040,
+        "stance_cid": 504,
+        "node_cid": 524265,
+        "inner_skill_info_identical": true,
+        "bypass_spell_resist": true,
+        "generic_magic_armor_bypass_proven": false,
+        "critical_scaling_uses_target_missing_hp": true,
+        "critical_scaling_coefficient": null
+      }
+    ],
+    "sleep": [
+      {
+        "skill_cid": 550040,
+        "internal_name": "Ma_Sleep_n4",
+        "replacement_id": null,
+        "bypass_spell_resist": true,
+        "pc_duration_s": 10,
+        "pve_duration_s": 30
+      },
+      {
+        "skill_cid": 550041,
+        "internal_name": "Ma_Sleep_n4_1",
+        "replacement_id": 524010,
+        "bypass_spell_resist": true,
+        "pc_duration_s": 8,
+        "pve_duration_s": 20
+      },
+      {
+        "skill_cid": 550042,
+        "internal_name": "Ma_Sleep_n4_2",
+        "replacement_id": 524020,
+        "bypass_spell_resist": true,
+        "pc_duration_s": 12,
+        "pve_duration_s": 45
+      },
+      {
+        "skill_cid": 550043,
+        "internal_name": "Ma_Sleep_1_n4_3",
+        "replacement_id": 524030,
+        "bypass_spell_resist": true,
+        "pc_duration_s": 10,
+        "pve_duration_s": 30,
+        "localized_max_charges": 3
+      }
+    ],
+    "oracle": {
+      "skill_cid": 751410,
+      "stance_alias": 733101,
+      "stance_cid": 700030,
+      "base_skill_cooldown_s": 15.0,
+      "duration_extension_s": 2,
+      "minimum_interval_between_extensions_s": 3,
+      "trigger_outcomes": [
+        "BLOCK",
+        "RESIST"
+      ],
+      "localized_nonstacking": true,
+      "rank_source_rows": [
+        {
+          "rank": 0,
+          "status_cid": 7521057,
+          "duration_s": 4.0,
+          "damage_taken_reduction_percent": 20.0
+        },
+        {
+          "rank": 1,
+          "status_cid": 7521058,
+          "duration_s": 4.0,
+          "damage_taken_reduction_percent": 21.0,
+          "left_node_cid": 723251,
+          "right_node_cid": 723261,
+          "right_node_cooldown_reduction_percent": 5.0
+        },
+        {
+          "rank": 2,
+          "status_cid": 7521059,
+          "duration_s": 4.0,
+          "damage_taken_reduction_percent": 22.0,
+          "left_node_cid": 723252,
+          "right_node_cid": 723262,
+          "right_node_cooldown_reduction_percent": 5.0
+        },
+        {
+          "rank": 3,
+          "status_cid": 7521060,
+          "duration_s": 4.0,
+          "damage_taken_reduction_percent": 23.0,
+          "left_node_cid": 723253,
+          "right_node_cid": 723263,
+          "right_node_cooldown_reduction_percent": 5.0
+        },
+        {
+          "rank": 4,
+          "status_cid": 7521061,
+          "duration_s": 4.0,
+          "damage_taken_reduction_percent": 24.0,
+          "left_node_cid": 723254,
+          "right_node_cid": 723264,
+          "right_node_cooldown_reduction_percent": 5.0
+        },
+        {
+          "rank": 5,
+          "status_cid": 7521062,
+          "duration_s": 4.0,
+          "damage_taken_reduction_percent": 25.0,
+          "left_node_cid": 723255,
+          "right_node_cid": 723265,
+          "right_node_cooldown_reduction_percent": 5.0
+        }
+      ],
+      "source_scope": "Duration extension and trigger outcomes are game tooltip claims. The corresponding event owner is not identified in the static client tables."
+    },
+    "source_coordinates": {
+      "skill_xml": {
+        "541220": [
+          6780
+        ],
+        "541221": [
+          6790
+        ],
+        "541222": [
+          6800
+        ],
+        "541223": [
+          6810
+        ],
+        "550040": [
+          7455
+        ],
+        "550041": [
+          7462
+        ],
+        "550042": [
+          7469
+        ],
+        "550043": [
+          7476
+        ],
+        "751410": [
+          8187
+        ]
+      },
+      "replacement_xml": {
+        "510030": [
+          27102
+        ],
+        "510040": [
+          27103
+        ],
+        "524010": [
+          27117
+        ],
+        "524020": [
+          27118
+        ],
+        "524030": [
+          27119
+        ]
+      },
+      "abnormal_xml": {
+        "7521057": [
+          24941
+        ],
+        "7521058": [
+          24944
+        ],
+        "7521059": [
+          24947
+        ],
+        "7521060": [
+          24950
+        ],
+        "7521061": [
+          24953
+        ],
+        "7521062": [
+          24956
+        ]
+      },
+      "eng": {
+        "Ma_LimitSpear_s2_1-description": [
+          3248
+        ],
+        "Ma_LimitSpear_s4_1-description": [
+          3250
+        ],
+        "Ma_Sleep_n4-description": [
+          3318
+        ],
+        "Ma_Sleep_n4_1-description": [
+          3319
+        ],
+        "Ma_Sleep_n4_2-description": [
+          3320
+        ],
+        "Ma_Sleep_1_n4_3-description": [
+          3321
+        ],
+        "paladin_stance_03_startskill03_qte01_realdata-description": [
+          3452
+        ]
+      },
+      "kor": {
+        "Ma_LimitSpear_s2_1-description": [
+          3248
+        ],
+        "Ma_LimitSpear_s4_1-description": [
+          3250
+        ],
+        "Ma_Sleep_n4-description": [
+          3318
+        ],
+        "paladin_stance_03_startskill03_qte01_realdata-description": [
+          3452
+        ]
+      }
+    },
+    "explicit_id_occurrences_in_installed_python": {
+      "751410": [],
+      "7521057": [],
+      "541221": [],
+      "541223": []
+    },
+    "historic_official_armor_bonus_announcement": "https://steamcommunity.com/games/681660/announcements/detail/1684791781097199072",
+    "demo_mage_saved_build": {
+      "hero": "MagePedik",
+      "selected_deck": 0,
+      "current_stance": 504,
+      "candidate_stance": 502,
+      "selected_node_count": 0,
+      "offline_db_sha256": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98"
+    }
+  }
+}

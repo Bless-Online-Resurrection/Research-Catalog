@@ -1,0 +1,520 @@
+{
+  "issues": [
+    947,
+    975,
+    1013
+  ],
+  "commit": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+  "database_snapshot": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-1c0961b6\\database-backups-final\\bless.sqlite3",
+  "database_sha256": "8120afe33e297c28568c214233fdb0998869a81cae2aaf62cddfbf5903c4720b",
+  "steam_abnormal_status_sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+  "status_rows": {
+    "213292": [
+      {
+        "param_type": "parry_chance",
+        "param_change_type": "inc",
+        "value": "0.02",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "rc_resist_chance",
+        "param_change_type": "inc",
+        "value": "0.01",
+        "modifyHPorMP": "true"
+      }
+    ],
+    "233030": [
+      {
+        "param_type": "parry_amount",
+        "param_change_type": "percent_inc",
+        "value": "5",
+        "modifyHPorMP": "true"
+      }
+    ],
+    "233048": [
+      {
+        "param_type": "parry_chance",
+        "param_change_type": "inc",
+        "value": "0.02",
+        "modifyHPorMP": "true"
+      }
+    ],
+    "1400070": [
+      {
+        "param_type": "block_chance",
+        "param_change_type": "inc",
+        "value": "0.04",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "max_hp",
+        "param_change_type": "percent_inc",
+        "value": "5",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "attack_power",
+        "param_change_type": "percent_inc",
+        "value": "2",
+        "modifyHPorMP": "true"
+      }
+    ],
+    "7420140": [
+      {
+        "param_type": "block_chance",
+        "param_change_type": "inc",
+        "value": "0.05",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "spell_resist_chance",
+        "param_change_type": "inc",
+        "value": "0.03",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "attack_power",
+        "param_change_type": "percent_inc",
+        "value": "3",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "spell_power",
+        "param_change_type": "percent_inc",
+        "value": "3",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "cost_regen",
+        "param_change_type": "percent_inc",
+        "value": "5",
+        "modifyHPorMP": "true"
+      }
+    ],
+    "7520161": [
+      {
+        "param_type": "heal_amplification",
+        "param_change_type": "percent_inc",
+        "value": "100",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "spell_resist_chance",
+        "param_change_type": "inc",
+        "value": "1",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "block_chance",
+        "param_change_type": "inc",
+        "value": "1",
+        "modifyHPorMP": "true"
+      }
+    ]
+  },
+  "ordinary_armor_conversion_excluded_by_archived_blocks": [
+    {
+      "defender_level": 9,
+      "rating": 32,
+      "ordinary": 138,
+      "blocked": 25,
+      "k_bounds": [
+        6.87719298245614,
+        7.285714285714286
+      ],
+      "blocked_if_ordinary_armor_formula": 132,
+      "raw_if_ordinary_armor_formula": 131.84100418410043,
+      "min_loss_if_armor_formula_for_any_nonnegative_level": 104.54545454545455
+    },
+    {
+      "defender_level": 18,
+      "rating": 36,
+      "ordinary": 264,
+      "blocked": 52,
+      "k_bounds": [
+        8.704225352112676,
+        8.957345971563981
+      ],
+      "blocked_if_ordinary_armor_formula": 257,
+      "raw_if_ordinary_armor_formula": 256.72281776416537,
+      "min_loss_if_armor_formula_for_any_nonnegative_level": 194.11764705882354
+    },
+    {
+      "defender_level": 20,
+      "rating": 43,
+      "ordinary": 199,
+      "blocked": 35,
+      "k_bounds": [
+        8.99090909090909,
+        9.365030674846626
+      ],
+      "blocked_if_ordinary_armor_formula": 193,
+      "raw_if_ordinary_armor_formula": 193.06999306999307,
+      "min_loss_if_armor_formula_for_any_nonnegative_level": 139.16083916083917
+    }
+  ],
+  "affine_family_K_source": "steam-3910747-paladin-level9-attendant-block-control.json",
+  "rating_24_arithmetic_sensitivity_by_level": [
+    {
+      "level": 1,
+      "k_range_exact": [
+        "27260/5379",
+        "8983/1491"
+      ],
+      "ratio_for_rating_24": [
+        0.7993387986686622,
+        0.8256542761390673
+      ],
+      "ratio_for_rating_24_exact": [
+        "35784/44767",
+        "32274/39089"
+      ],
+      "source_level_span_9_to_20": false
+    },
+    {
+      "level": 5,
+      "k_range_exact": [
+        "203466/34067",
+        "9923/1491"
+      ],
+      "ratio_for_rating_24": [
+        0.7828997746515851,
+        0.800733345477409
+      ],
+      "ratio_for_rating_24_exact": [
+        "35784/45707",
+        "136268/170179"
+      ],
+      "source_level_span_9_to_20": false
+    },
+    {
+      "level": 9,
+      "k_range_exact": [
+        "392/57",
+        "51/7"
+      ],
+      "ratio_for_rating_24": [
+        0.7671232876712328,
+        0.7772727272727272
+      ],
+      "ratio_for_rating_24_exact": [
+        "56/73",
+        "171/220"
+      ],
+      "source_level_span_9_to_20": true
+    },
+    {
+      "level": 10,
+      "k_range_exact": [
+        "257882/36423",
+        "33106/4431"
+      ],
+      "ratio_for_rating_24": [
+        0.7625959125134457,
+        0.7721958881093678
+      ],
+      "ratio_for_rating_24_exact": [
+        "53172/69725",
+        "437076/566017"
+      ],
+      "source_level_span_9_to_20": true
+    },
+    {
+      "level": 12,
+      "k_range_exact": [
+        "90890/12141",
+        "11584/1477"
+      ],
+      "ratio_for_rating_24": [
+        0.7536996087770029,
+        0.7622386037240304
+      ],
+      "ratio_for_rating_24_exact": [
+        "4431/5879",
+        "145692/191137"
+      ],
+      "source_level_span_9_to_20": true
+    },
+    {
+      "level": 18,
+      "k_range_exact": [
+        "618/71",
+        "1890/211"
+      ],
+      "ratio_for_rating_24": [
+        0.728213977566868,
+        0.7338501291989664
+      ],
+      "ratio_for_rating_24_exact": [
+        "844/1159",
+        "284/387"
+      ],
+      "source_level_span_9_to_20": true
+    },
+    {
+      "level": 20,
+      "k_range_exact": [
+        "13448/1491",
+        "3053/326"
+      ],
+      "ratio_for_rating_24": [
+        0.7193159878643008,
+        0.7268443288917777
+      ],
+      "ratio_for_rating_24_exact": [
+        "7824/10877",
+        "4473/6154"
+      ],
+      "source_level_span_9_to_20": true
+    },
+    {
+      "level": 50,
+      "k_range_exact": [
+        "20498/1491",
+        "1100367/68134"
+      ],
+      "ratio_for_rating_24": [
+        0.5977577722920489,
+        0.635798301410753
+      ],
+      "ratio_for_rating_24_exact": [
+        "545072/911861",
+        "17892/28141"
+      ],
+      "source_level_span_9_to_20": false
+    }
+  ],
+  "current_profiles": {
+    "Hierionguard": {
+      "equipment": {
+        "block_rating": 12,
+        "block_reduce_rating": 24,
+        "block_chance": 0,
+        "block_reduce": 0,
+        "parry_rating": 0,
+        "parry_amount": 0,
+        "parry_chance": 0
+      },
+      "armor_weight_status_cid": 1400070,
+      "direct_block_fraction": 0.04,
+      "direct_parry_fraction": 0.0,
+      "published_block_rating": 12,
+      "published_block_reduce_rating": 24,
+      "published_block_reduce_fraction": 0
+    },
+    "Rrr": {
+      "equipment": {
+        "block_rating": 0,
+        "block_reduce_rating": 0,
+        "block_chance": 0,
+        "block_reduce": 0,
+        "parry_rating": 0,
+        "parry_amount": 50,
+        "parry_chance": 0
+      },
+      "armor_weight_status_cid": 213292,
+      "direct_block_fraction": 0.0,
+      "direct_parry_fraction": 0.02,
+      "published_block_rating": 0,
+      "published_block_reduce_rating": 0,
+      "published_block_reduce_fraction": 0
+    },
+    "Bobby": {
+      "equipment": {
+        "block_rating": 0,
+        "block_reduce_rating": 0,
+        "block_chance": 0,
+        "block_reduce": 0,
+        "parry_rating": 0,
+        "parry_amount": 0,
+        "parry_chance": 0
+      },
+      "armor_weight_status_cid": null,
+      "direct_block_fraction": 0.0,
+      "direct_parry_fraction": 0.0,
+      "published_block_rating": 0,
+      "published_block_reduce_rating": 0,
+      "published_block_reduce_fraction": 0
+    },
+    "Paladin": {
+      "equipment": {
+        "block_rating": 12,
+        "block_reduce_rating": 24,
+        "block_chance": 0,
+        "block_reduce": 0,
+        "parry_rating": 0,
+        "parry_amount": 0,
+        "parry_chance": 0
+      },
+      "armor_weight_status_cid": 7420140,
+      "direct_block_fraction": 0.05,
+      "direct_parry_fraction": 0.0,
+      "published_block_rating": 12,
+      "published_block_reduce_rating": 24,
+      "published_block_reduce_fraction": 0
+    },
+    "MagePedik": {
+      "equipment": {
+        "block_rating": 0,
+        "block_reduce_rating": 0,
+        "block_chance": 0,
+        "block_reduce": 0,
+        "parry_rating": 0,
+        "parry_amount": 0,
+        "parry_chance": 0
+      },
+      "armor_weight_status_cid": null,
+      "direct_block_fraction": 0.0,
+      "direct_parry_fraction": 0.0,
+      "published_block_rating": 0,
+      "published_block_reduce_rating": 0,
+      "published_block_reduce_fraction": 0
+    },
+    "atsasin": {
+      "equipment": {
+        "block_rating": 0,
+        "block_reduce_rating": 0,
+        "block_chance": 0,
+        "block_reduce": 0,
+        "parry_rating": 0,
+        "parry_amount": 0,
+        "parry_chance": 0
+      },
+      "armor_weight_status_cid": null,
+      "direct_block_fraction": 0.0,
+      "direct_parry_fraction": 0.0,
+      "published_block_rating": 0,
+      "published_block_reduce_rating": 0,
+      "published_block_reduce_fraction": 0
+    }
+  },
+  "per_tactic_fixed_physical_input_1000": [
+    {
+      "hero": "Hierionguard",
+      "tactic_cid": 140001,
+      "tactic": "Gladiatorial",
+      "armor": 5281,
+      "neutral_physical_unrounded_after_armor": 388.1357895956436,
+      "ordinary": 388,
+      "passive_block_installed_loss": 388,
+      "passive_block_with_pve_model_extrapolated_loss_range": [
+        141,
+        156
+      ]
+    },
+    {
+      "hero": "Hierionguard",
+      "tactic_cid": 140002,
+      "tactic": "Charge",
+      "armor": 4752,
+      "neutral_physical_unrounded_after_armor": 413.47815354233524,
+      "ordinary": 413,
+      "passive_block_installed_loss": 413,
+      "passive_block_with_pve_model_extrapolated_loss_range": [
+        151,
+        166
+      ]
+    },
+    {
+      "hero": "Rrr",
+      "tactic_cid": 200010,
+      "tactic": "Gale",
+      "armor": 147,
+      "neutral_physical_unrounded_after_armor": 957.9639691163854,
+      "ordinary": 958,
+      "parry_after_armor_installed_loss": 908,
+      "parry_after_armor_and_switch_effect_installed_loss": 906
+    },
+    {
+      "hero": "Rrr",
+      "tactic_cid": 200020,
+      "tactic": "Anger",
+      "armor": 147,
+      "neutral_physical_unrounded_after_armor": 957.9639691163854,
+      "ordinary": 958,
+      "parry_after_armor_installed_loss": 908,
+      "parry_after_armor_and_switch_effect_installed_loss": 906
+    },
+    {
+      "hero": "Paladin",
+      "tactic_cid": 700010,
+      "tactic": "Protection",
+      "armor": 357,
+      "neutral_physical_unrounded_after_armor": 903.6957108173725,
+      "ordinary": 904,
+      "passive_block_installed_loss": 904,
+      "passive_block_with_pve_model_extrapolated_loss_range": [
+        329,
+        364
+      ]
+    },
+    {
+      "hero": "Paladin",
+      "tactic_cid": 700020,
+      "tactic": "Interruption",
+      "armor": 357,
+      "neutral_physical_unrounded_after_armor": 903.6957108173725,
+      "ordinary": 904,
+      "passive_block_installed_loss": 904,
+      "passive_block_with_pve_model_extrapolated_loss_range": [
+        329,
+        364
+      ]
+    },
+    {
+      "hero": "Bobby",
+      "tactic_cid": 400010,
+      "tactic": "Ranged",
+      "armor": 128,
+      "neutral_physical_unrounded_after_armor": 963.1972397929844,
+      "ordinary": 963
+    },
+    {
+      "hero": "Bobby",
+      "tactic_cid": 400020,
+      "tactic": "Snipe",
+      "armor": 128,
+      "neutral_physical_unrounded_after_armor": 963.1972397929844,
+      "ordinary": 963
+    },
+    {
+      "hero": "MagePedik",
+      "tactic_cid": 501,
+      "tactic": "Flame",
+      "armor": 91,
+      "neutral_physical_unrounded_after_armor": 973.554199360651,
+      "ordinary": 974
+    },
+    {
+      "hero": "MagePedik",
+      "tactic_cid": 504,
+      "tactic": "Mixed Elements Tactic A",
+      "armor": 91,
+      "neutral_physical_unrounded_after_armor": 973.554199360651,
+      "ordinary": 974
+    },
+    {
+      "hero": "atsasin",
+      "tactic_cid": 300010,
+      "tactic": "Assassinate",
+      "armor": 128,
+      "neutral_physical_unrounded_after_armor": 963.1972397929844,
+      "ordinary": 963
+    },
+    {
+      "hero": "atsasin",
+      "tactic_cid": 300020,
+      "tactic": "Withstand",
+      "armor": 147,
+      "neutral_physical_unrounded_after_armor": 957.9639691163854,
+      "ordinary": 958
+    }
+  ],
+  "assumptions": [
+    "Direct physical impact passes the level and dodge stages. No crit, HP cap, other status, absorption pool, reflection or periodic damage.",
+    "The shield PvE pairs assume each normal and blocked hit has identical input to the Shield Absorption stage and approximate nearest HUD rounding.",
+    "Use of level-dependent affine K is conditional. PC50 data are outside the PC9-20 source span. PvP observations, zero-rating behavior, and the actual original formula remain open.",
+    "The current direct block rates and parry amounts are separate from the illustrated shield capacity.",
+    "For Gale switch amount 52 the calculation is conditional on status 233030 being active. The same input is shown across the fixed Armor rows without asserting availability in both stances."
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "target": "Bless Online Steam 3910747",
+  "sources": {
+    "BLGame.u": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\Script\\BLGame.u",
+      "sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e"
+    },
+    "Bless.exe": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-native\\Bless.exe",
+      "sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284"
+    },
+    "PCData_layout": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\character-list\\stage04-pcdata-layout.json",
+      "sha256": "4df8f16c427c07d91e70f7c80b53951504be67ea602d8fa15594c3f61f9d156f"
+    },
+    "select_reader_order": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\character-list\\stage04-select-encoding-order.json",
+      "sha256": "6f24a1592438c3dd5dc296ad0a85c598e69c47195421b475168e2b4dd8de9c5e"
+    },
+    "earlier_first_world_entry_proof": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\evidence\\original-first-world-entry-static.md",
+    "later_level_live_state_proof": "original-3910747-levelup-stat-chat-contract.json"
+  },
+  "exports": {
+    "NETHandler.SC_SELECT_PC_ACK": {
+      "package_export_index": 28700,
+      "serialized_offset": 8094946,
+      "serialized_size": 66
+    },
+    "ABLSDLTypes.PCData": {
+      "package_export_index": 6045,
+      "serialized_offset": 6109584,
+      "serialized_size": 4180
+    },
+    "PCData.PawnParam1st": {
+      "package_export_index": 6037,
+      "serialized_offset": 6109244,
+      "serialized_size": 44
+    },
+    "ABLSDLTypes.PawnParam1st": {
+      "package_export_index": 5824,
+      "serialized_offset": 6093668,
+      "serialized_size": 284
+    },
+    "BLNetHandler.SC_CREATE_PC_ACK": {
+      "package_export_index": 28754,
+      "serialized_offset": 8107891,
+      "serialized_size": 407
+    },
+    "ABLUtils.LocalizePCParam": {
+      "package_export_index": 7092,
+      "serialized_offset": 6186971,
+      "serialized_size": 80
+    },
+    "GFxUI_CharInfo.UpdateDataProvider": {
+      "package_export_index": 50875,
+      "serialized_offset": 10037380,
+      "serialized_size": 2634
+    },
+    "LobbyCharacterStateBase.CreateLobbyPawn": {
+      "package_export_index": 53121,
+      "serialized_offset": 10351054,
+      "serialized_size": 100
+    },
+    "LobbyManager.SetRaceGenderJobForCharacterCreating": {
+      "package_export_index": 53299,
+      "serialized_offset": 10362883,
+      "serialized_size": 80
+    }
+  },
+  "select_reply": {
+    "name": "SC_SELECT_PC_ACK",
+    "event_export": 28700,
+    "decoder_range_rva": [
+      "0x1f2a490",
+      "0x1f2ba25"
+    ],
+    "typed_input": "Full PCData InPCData in the successful reply, with PawnParamData, PawnParam1st, PawnParam2nd and PawnParam3rd.",
+    "PawnParam1st_memory_range_in_PCData": [
+      "0x80",
+      "0xa0"
+    ],
+    "primary_block_wire_read_order": [
+      {
+        "field": "Strength",
+        "reader": "0x1f2b4ed",
+        "PCData_memory_offset": "0x80",
+        "type": "int32",
+        "decoder_site": {
+          "start_rva": "0x1f2b4e9",
+          "end_rva_exclusive": "0x1f2b4f0",
+          "file_offset": 32680169,
+          "bytes_hex": "488d5560ff5048"
+        }
+      },
+      {
+        "field": "Quickness",
+        "reader": "0x1f2b50c",
+        "PCData_memory_offset": "0x9c",
+        "type": "int32",
+        "decoder_site": {
+          "start_rva": "0x1f2b508",
+          "end_rva_exclusive": "0x1f2b50f",
+          "file_offset": 32680200,
+          "bytes_hex": "488d557cff5048"
+        }
+      },
+      {
+        "field": "Technique",
+        "reader": "0x1f2b52b",
+        "PCData_memory_offset": "0x94",
+        "type": "int32",
+        "decoder_site": {
+          "start_rva": "0x1f2b527",
+          "end_rva_exclusive": "0x1f2b52e",
+          "file_offset": 32680231,
+          "bytes_hex": "488d5574ff5048"
+        }
+      },
+      {
+        "field": "Stamina",
+        "reader": "0x1f2b54a",
+        "PCData_memory_offset": "0x90",
+        "type": "int32",
+        "decoder_site": {
+          "start_rva": "0x1f2b546",
+          "end_rva_exclusive": "0x1f2b54d",
+          "file_offset": 32680262,
+          "bytes_hex": "488d5570ff5048"
+        }
+      },
+      {
+        "field": "Balance",
+        "reader": "0x1f2b569",
+        "PCData_memory_offset": "0x98",
+        "type": "int32",
+        "decoder_site": {
+          "start_rva": "0x1f2b565",
+          "end_rva_exclusive": "0x1f2b56c",
+          "file_offset": 32680293,
+          "bytes_hex": "488d5578ff5048"
+        }
+      },
+      {
+        "field": "Wisdom",
+        "reader": "0x1f2b588",
+        "PCData_memory_offset": "0x8c",
+        "type": "int32",
+        "decoder_site": {
+          "start_rva": "0x1f2b584",
+          "end_rva_exclusive": "0x1f2b58b",
+          "file_offset": 32680324,
+          "bytes_hex": "488d556cff5048"
+        }
+      },
+      {
+        "field": "Intelligence",
+        "reader": "0x1f2b5a7",
+        "PCData_memory_offset": "0x88",
+        "type": "int32",
+        "decoder_site": {
+          "start_rva": "0x1f2b5a3",
+          "end_rva_exclusive": "0x1f2b5aa",
+          "file_offset": 32680355,
+          "bytes_hex": "488d5568ff5048"
+        }
+      },
+      {
+        "field": "Agility",
+        "reader": "0x1f2b5c6",
+        "PCData_memory_offset": "0x84",
+        "type": "int32",
+        "decoder_site": {
+          "start_rva": "0x1f2b5c2",
+          "end_rva_exclusive": "0x1f2b5c9",
+          "file_offset": 32680386,
+          "bytes_hex": "488d5564ff5048"
+        }
+      }
+    ],
+    "offset_note": "Offsets 0x80..0x9c are decoded packed4 PCData destinations, not fixed payload byte offsets. Earlier variable-length strings and lists make a fixed wire displacement unavailable.",
+    "source_limit": "The client decoder proves where the absolute live values first arrive at selection. No captured original 3910747 payload is included or inferred here.",
+    "decoder_PCData_stack_base": "rbp - 0x20 per original first-world proof, making destination LEA [rbp+0x60..0x7c] the PCData +0x80..0x9c block."
+  },
+  "before_select": {
+    "create_reply": "BLNetHandler.SC_CREATE_PC_ACK receives the lobby list, updates Outer.CharactersOfPlayer and UI, then either shows lobby confirmation or requests selection. It does not derive primary stats.",
+    "lobby_preview": "CreateLobbyPawn receives rendering/setup flags and a pawn output. SetRaceGenderJobForCharacterCreating receives the race/gender/class choices; neither script signature publishes a primary-stat vector.",
+    "found_getter": "No exact GetParam1st function in the canonical BLGame.u export enumeration, or exact literal in the audited executable. This does not establish the absence of every unnamed native consumer.",
+    "struct_default": "All eight primary fields in canonical PawnParam1st and PCData struct defaults read zero. These are serialization/object defaults, not class-level values.",
+    "ui_movies": [
+      {
+        "movie": "BLUICreateCharacter",
+        "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\GameResource\\BLUICreateCharacter.upk",
+        "sha256": "824b9ee8296c05f68c14e6b0e9b3e36af623f3027b6b4328d174769ff96a489b",
+        "gfx_start": 2140,
+        "gfx_bytes": 1404224,
+        "literal_strength_matches": [
+          {
+            "offset_in_movie": "0xec3c5",
+            "context": "lFilter|_propNames|quality|initFilter|API|strength|blurY|blurX|shadowAlpha|shadowColor|highlightAlp"
+          },
+          {
+            "offset_in_movie": "0xf00d8",
+            "context": "ect|knockout|inner|quality|initFilter|API|strength|blurY|blurX|alpha|color|angle|distance|ASSetProp"
+          },
+          {
+            "offset_in_movie": "0xf08f6",
+            "context": "wFilter|_propNames|knockout|inner|quality|strength|initFilter|API|blurY|blurX|alpha|color|ASSetProp"
+          }
+        ]
+      },
+      {
+        "movie": "BLUICharacterSelectControl",
+        "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\GameResource\\BLUICharacterSelectControl.upk",
+        "sha256": "2a768adc0bbe6e6412b9ede309ab422334675bebf8a3ab2745edd7616e7891e7",
+        "gfx_start": 1773,
+        "gfx_bytes": 357541,
+        "literal_strength_matches": [
+          {
+            "offset_in_movie": "0x2c05f",
+            "context": "r|_propNames|value|quality|initFilter|API|strength|blurY|blurX|shadowAlpha|shadowColor|highlightAlp"
+          },
+          {
+            "offset_in_movie": "0x30aa1",
+            "context": "ect|knockout|inner|quality|initFilter|API|strength|blurY|blurX|alpha|color|angle|distance|ASSetProp"
+          },
+          {
+            "offset_in_movie": "0x31419",
+            "context": "r|_propNames|value|knockout|inner|quality|strength|initFilter|API|blurY|blurX|alpha|color|ASSetProp"
+          }
+        ]
+      },
+      {
+        "movie": "BLUICharacterSelectList",
+        "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\GameResource\\BLUICharacterSelectList.upk",
+        "sha256": "f25906b257aa731a3a7c3a8e12c986d42a2be709fb8e99e6dd3626dcb694bee4",
+        "gfx_start": 1654,
+        "gfx_bytes": 333210,
+        "literal_strength_matches": [
+          {
+            "offset_in_movie": "0x2e6f0",
+            "context": "r|_propNames|value|quality|initFilter|API|strength|blurY|blurX|shadowAlpha|shadowColor|highlightAlp"
+          },
+          {
+            "offset_in_movie": "0x33132",
+            "context": "ect|knockout|inner|quality|initFilter|API|strength|blurY|blurX|alpha|color|angle|distance|ASSetProp"
+          },
+          {
+            "offset_in_movie": "0x33aaa",
+            "context": "r|_propNames|value|knockout|inner|quality|strength|initFilter|API|blurY|blurX|alpha|color|ASSetProp"
+          }
+        ]
+      }
+    ],
+    "movie_scope": "Searched the addressed GFX bodies for primary-stat markers. The only strength literals in these creation/selection movies are Flash filter properties. No numeric character primary row was located in this path."
+  },
+  "character_info": {
+    "lookup": "GFxUI_CharInfo.GetToolTipString calls ABLUtils.LocalizePCParam. Native wrapper 0x23c8670 calls 0x1bd8ae0, which formats class/section keys and reads PCParam; when lookup fails, it tries class Default.",
+    "numeric_source": "PCParam.ENG Value entries hold <PC:Param1st.X/> tags. Resolving the tag reads the active local PlayerRepInfo properties, as proved by the existing display/level-up evidence.",
+    "native_lookup_sites": [
+      {
+        "start_rva": "0x23c873d",
+        "end_rva_exclusive": "0x23c8742",
+        "file_offset": 37518141,
+        "bytes_hex": "e89e0381ff"
+      },
+      {
+        "start_rva": "0x1bd8b36",
+        "end_rva_exclusive": "0x1bd8b46",
+        "file_offset": 29196086,
+        "bytes_hex": "488d154344c202488d4dc8e86ad987fe"
+      },
+      {
+        "start_rva": "0x1bd8bb8",
+        "end_rva_exclusive": "0x1bd8bcf",
+        "file_offset": 29196216,
+        "bytes_hex": "4c8d0dd143c202488d15da43c202488d4de8e821a899fe"
+      },
+      {
+        "start_rva": "0x1bd8c46",
+        "end_rva_exclusive": "0x1bd8c59",
+        "file_offset": 29196358,
+        "bytes_hex": "4c8d056343c202488b0d74e2d803e887eb8bfe"
+      },
+      {
+        "start_rva": "0x1bd8c6f",
+        "end_rva_exclusive": "0x1bd8c89",
+        "file_offset": 29196399,
+        "bytes_hex": "4c8d0d4a43c2024c8bc6488d155043c202488d4de8e867a799fe"
+      }
+    ]
+  },
+  "bounds": "This proves a client-server boundary, not an absolute unequipped baseline. The decoder schema and client defaults cannot supply the values that the original server populated. No 2017 prototype sample is used as data."
+}

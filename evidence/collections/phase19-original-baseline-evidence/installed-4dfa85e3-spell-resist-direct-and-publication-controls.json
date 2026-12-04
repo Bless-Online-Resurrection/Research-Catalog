@@ -1,0 +1,360 @@
+{
+  "issues": [
+    975,
+    1013
+  ],
+  "target_steam_build": 3910747,
+  "server": "4dfa85e32f81f5ac0b4b44b3b63628f60d37b1fa",
+  "client": "v9-certanon-24x7-submit",
+  "receipt": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\arena-1459-certanon-v9\\installed-receipt.json",
+    "sha256": "246f46e64b639e21879499145cb2010a9aab4319768fd45c92689de322a525bd"
+  },
+  "sources": {
+    "source_statuses": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    "source_selection": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml",
+      "sha256": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f"
+    },
+    "saved_hero_inputs": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json",
+      "sha256": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163"
+    }
+  },
+  "active_six": [
+    {
+      "hero": "Hierionguard",
+      "stance": 140004,
+      "sources_spell_resist": [],
+      "spell_resist_combined_direct_bonus_pp": 0.0,
+      "spell_resist_current_published_chance": 0,
+      "spell_resist_candidate_raw_rating": 0,
+      "position_control_direct_bonus_pp": 0.0,
+      "position_control_sources": []
+    },
+    {
+      "hero": "Rrr",
+      "stance": 200020,
+      "sources_spell_resist": [],
+      "spell_resist_combined_direct_bonus_pp": 0.0,
+      "spell_resist_current_published_chance": 0,
+      "spell_resist_candidate_raw_rating": 0,
+      "position_control_direct_bonus_pp": 3.0,
+      "position_control_sources": [
+        {
+          "cid": 213326,
+          "name": "CB2_berserker_equipment_bonus_17",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.03",
+          "line": 229
+        }
+      ]
+    },
+    {
+      "hero": "Paladin",
+      "stance": 700010,
+      "sources_spell_resist": [
+        {
+          "cid": 7420070,
+          "name": "Paladin_Heavy_armor_bonus_7",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.03",
+          "line": 23900
+        }
+      ],
+      "spell_resist_combined_direct_bonus_pp": 3.0,
+      "spell_resist_current_published_chance": 0,
+      "spell_resist_candidate_raw_rating": 183,
+      "position_control_direct_bonus_pp": 0.0,
+      "position_control_sources": []
+    },
+    {
+      "hero": "Bobby",
+      "stance": 400010,
+      "sources_spell_resist": [],
+      "spell_resist_combined_direct_bonus_pp": 0.0,
+      "spell_resist_current_published_chance": 0,
+      "spell_resist_candidate_raw_rating": 17,
+      "position_control_direct_bonus_pp": 0.0,
+      "position_control_sources": []
+    },
+    {
+      "hero": "MagePedik",
+      "stance": 502,
+      "sources_spell_resist": [
+        {
+          "cid": 440016,
+          "name": "Mage_equipment_bonus_01_7",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.02",
+          "line": 2639
+        },
+        {
+          "cid": 440026,
+          "name": "Mage_equipment_bonus_02_7",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.02",
+          "line": 2669
+        }
+      ],
+      "spell_resist_combined_direct_bonus_pp": 4.0,
+      "spell_resist_current_published_chance": 0,
+      "spell_resist_candidate_raw_rating": 204,
+      "position_control_direct_bonus_pp": 0.0,
+      "position_control_sources": []
+    },
+    {
+      "hero": "atsasin",
+      "stance": 300020,
+      "sources_spell_resist": [],
+      "spell_resist_combined_direct_bonus_pp": 0.0,
+      "spell_resist_current_published_chance": 0,
+      "spell_resist_candidate_raw_rating": 17,
+      "position_control_direct_bonus_pp": 0.0,
+      "position_control_sources": []
+    }
+  ],
+  "mage_robe_thresholds": [
+    {
+      "count": 1,
+      "spell_resist_steam_active_record_pp": 0.5,
+      "spell_resist_with_local_Insight_pp": 1.0,
+      "dodge_steam_active_record_pp": 0.5,
+      "dodge_with_local_Insight_pp": 1.0,
+      "status_records": [
+        {
+          "cid": 440010,
+          "name": "Mage_equipment_bonus_01_1",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.005",
+          "line": 2615
+        },
+        {
+          "cid": 440020,
+          "name": "Mage_equipment_bonus_02_1",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.005",
+          "line": 2645
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "spell_resist_steam_active_record_pp": 0.5,
+      "spell_resist_with_local_Insight_pp": 1.0,
+      "dodge_steam_active_record_pp": 1.0,
+      "dodge_with_local_Insight_pp": 2.0,
+      "status_records": [
+        {
+          "cid": 440011,
+          "name": "Mage_equipment_bonus_01_2",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.005",
+          "line": 2619
+        },
+        {
+          "cid": 440021,
+          "name": "Mage_equipment_bonus_02_2",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.005",
+          "line": 2649
+        }
+      ]
+    },
+    {
+      "count": 3,
+      "spell_resist_steam_active_record_pp": 1.0,
+      "spell_resist_with_local_Insight_pp": 2.0,
+      "dodge_steam_active_record_pp": 1.0,
+      "dodge_with_local_Insight_pp": 2.0,
+      "status_records": [
+        {
+          "cid": 440012,
+          "name": "Mage_equipment_bonus_01_3",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.01",
+          "line": 2623
+        },
+        {
+          "cid": 440022,
+          "name": "Mage_equipment_bonus_02_3",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.01",
+          "line": 2653
+        }
+      ]
+    },
+    {
+      "count": 4,
+      "spell_resist_steam_active_record_pp": 1.0,
+      "spell_resist_with_local_Insight_pp": 2.0,
+      "dodge_steam_active_record_pp": 1.5,
+      "dodge_with_local_Insight_pp": 3.0,
+      "status_records": [
+        {
+          "cid": 440013,
+          "name": "Mage_equipment_bonus_01_4",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.01",
+          "line": 2627
+        },
+        {
+          "cid": 440023,
+          "name": "Mage_equipment_bonus_02_4",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.01",
+          "line": 2657
+        }
+      ]
+    },
+    {
+      "count": 5,
+      "spell_resist_steam_active_record_pp": 1.0,
+      "spell_resist_with_local_Insight_pp": 2.0,
+      "dodge_steam_active_record_pp": 2.0,
+      "dodge_with_local_Insight_pp": 4.0,
+      "status_records": [
+        {
+          "cid": 440014,
+          "name": "Mage_equipment_bonus_01_5",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.01",
+          "line": 2631
+        },
+        {
+          "cid": 440024,
+          "name": "Mage_equipment_bonus_02_5",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.01",
+          "line": 2661
+        }
+      ]
+    },
+    {
+      "count": 6,
+      "spell_resist_steam_active_record_pp": 1.5,
+      "spell_resist_with_local_Insight_pp": 3.0,
+      "dodge_steam_active_record_pp": 2.0,
+      "dodge_with_local_Insight_pp": 4.0,
+      "status_records": [
+        {
+          "cid": 440015,
+          "name": "Mage_equipment_bonus_01_6",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.015",
+          "line": 2635
+        },
+        {
+          "cid": 440025,
+          "name": "Mage_equipment_bonus_02_6",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.015",
+          "line": 2665
+        }
+      ]
+    },
+    {
+      "count": 7,
+      "spell_resist_steam_active_record_pp": 2.0,
+      "spell_resist_with_local_Insight_pp": 4.0,
+      "dodge_steam_active_record_pp": 3.0,
+      "dodge_with_local_Insight_pp": 6.0,
+      "status_records": [
+        {
+          "cid": 440016,
+          "name": "Mage_equipment_bonus_01_7",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.02",
+          "line": 2639
+        },
+        {
+          "cid": 440026,
+          "name": "Mage_equipment_bonus_02_7",
+          "group_code": "nil",
+          "operation": "inc",
+          "chance_delta": "0.02",
+          "line": 2669
+        }
+      ]
+    }
+  ],
+  "release_gap": {
+    "loaded_status_rows": "server/combat_status.py:64",
+    "selected_mage_local_insight": "server/armor_bonuses.py:54",
+    "has_wire_fields": {
+      "world_entry": "PawnParam3rd.SpellResistChance",
+      "delta_id": 46,
+      "level_update": "InpawnParam.PawnParam3rd.SpellResistChance"
+    },
+    "effective_parameter_missing_from_fields": "server/combat_parameters.py:115",
+    "delta_publisher": "server/starter_campaign.py:5063",
+    "expected_fixed_delta_7_to_6": "Subtract one percentage point from combined direct spell chance and two points from combined Dodge. Spell chance with both families 4% → 3% of direct contribution only.",
+    "above_scope": "Original base rating conversion and any negative/overflow policy are not established. Shared Spell Resist outcome has no current producer."
+  },
+  "resist_footage_supplement": {
+    "clips": [
+      {
+        "clip": "mage-l7-final-785",
+        "frames": 329
+      },
+      {
+        "clip": "mage-l7-final-851",
+        "frames": 203
+      },
+      {
+        "clip": "mage-l7-final-929",
+        "frames": 329
+      },
+      {
+        "clip": "paladin-effect130-4500",
+        "frames": 228
+      },
+      {
+        "clip": "paladin-mp-ch4-1650",
+        "frames": 253
+      },
+      {
+        "clip": "paladin-mp-ch5-600",
+        "frames": 228
+      },
+      {
+        "clip": "paladin-mp-ch5-700",
+        "frames": 228
+      },
+      {
+        "clip": "paladin-mp-ch5-780",
+        "frames": 228
+      },
+      {
+        "clip": "paladin-mp-clip-1068",
+        "frames": 304
+      },
+      {
+        "clip": "paladin-mp-next-1292",
+        "frames": 177
+      }
+    ],
+    "frames_checked_with_OCR": 2507,
+    "boundary": "No candidates recognized in sampled crops. This does not exclude on-screen events or establish HP loss after Resist."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "issues": [
+    1013,
+    975,
+    1619
+  ],
+  "steam_build": 3910747,
+  "repository_snapshot": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "source": {
+    "arena": {
+      "battle_detection": 999900000,
+      "prohibit_hp_recovery": 999900001,
+      "status_visibility": "none",
+      "duration": 0,
+      "period": 0,
+      "modifiers": [
+        {
+          "field": "hp_regen",
+          "kind": "percent_dec",
+          "value": 100
+        }
+      ],
+      "attachment_and_removal_rules": "not recovered"
+    },
+    "peace_food": {
+      "effect_cids": [
+        640205,
+        640206,
+        640207,
+        640208
+      ],
+      "duration_seconds": 1800,
+      "modifiers": [
+        {
+          "field": "hp_regen",
+          "kind": "percent_inc",
+          "value": 400
+        }
+      ],
+      "scope": "Peace Mode in original English description."
+    },
+    "non_arena_heal_prevention": {
+      "cid": 99920042,
+      "field": "receive_heal_amplification",
+      "kind": "percent_dec",
+      "value": 100,
+      "duration_seconds": 10
+    },
+    "current": {
+      "generic_modifier": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/combat_parameters.py#L64",
+      "arena_round_state": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/arena_match.py#L164",
+      "arena_damage_and_heal_target_gate": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/arena_world.py#L698",
+      "round_health_restore": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/arena_world.py#L646",
+      "individual_combat_flag": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L7335"
+    }
+  },
+  "adaptation": {
+    "illustrative_base": "effective_MaxHP / 100 before rounding",
+    "additive_status_counterexample": "Substituting +400% and -100% together into modified_parameter yields 4 × base, despite the source effect stating health recovery is prohibited.",
+    "selected_policy": "For Certanon queue match only, a passive HP tick is zero while round combat is in effect; gate on the owning round scope before applying or saving the tick. This is a local adaptation of the prohibition, not a recovered retail start or removal rule.",
+    "scope_boundary": "Keep active recovery and between-round restoration on their existing action and life owners. No inferred behavior for private same-location duels or exact original combat flags.",
+    "different_pve_flag": "At 925ee55e hostile action marks caster in_combat; NPC loss paths recalculate from PvE NPC engagement. It is not an authoritative both-participant fighting-round gate."
+  },
+  "examples": [
+    {
+      "name": "Hierionguard",
+      "snapshot_example_max_hp": 13388,
+      "peace_tick_neutral": 133,
+      "additive_food_plus_prohibit_tick": 535,
+      "blocked_passive_tick": 0
+    },
+    {
+      "name": "Rrr",
+      "snapshot_example_max_hp": 4950,
+      "peace_tick_neutral": 49,
+      "additive_food_plus_prohibit_tick": 198,
+      "blocked_passive_tick": 0
+    },
+    {
+      "name": "Bobby",
+      "snapshot_example_max_hp": 3910,
+      "peace_tick_neutral": 39,
+      "additive_food_plus_prohibit_tick": 156,
+      "blocked_passive_tick": 0
+    },
+    {
+      "name": "Paladin",
+      "snapshot_example_max_hp": 5325,
+      "peace_tick_neutral": 53,
+      "additive_food_plus_prohibit_tick": 213,
+      "blocked_passive_tick": 0
+    },
+    {
+      "name": "MagePedik",
+      "snapshot_example_max_hp": 5000,
+      "peace_tick_neutral": 50,
+      "additive_food_plus_prohibit_tick": 200,
+      "blocked_passive_tick": 0
+    },
+    {
+      "name": "atsasin",
+      "snapshot_example_max_hp": 4250,
+      "peace_tick_neutral": 42,
+      "additive_food_plus_prohibit_tick": 170,
+      "blocked_passive_tick": 0
+    }
+  ],
+  "limits": "Hypothetical application to chosen snapshot HP values; these are calculations from static current source, not measured Arena effects. Food presence in the active arena is not implied."
+}

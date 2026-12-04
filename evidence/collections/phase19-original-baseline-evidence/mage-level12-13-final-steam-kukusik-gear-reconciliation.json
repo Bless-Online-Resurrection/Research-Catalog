@@ -1,0 +1,464 @@
+{
+  "scope": "Static calibration against public final Steam service Mage footage. Candidate loadout and conditional resource residuals.",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=VfgJMGfzIaM&t=1080s",
+    "recording_date": "2019-09-09",
+    "character": "Kukusik",
+    "level": 13,
+    "gear_score": 1301,
+    "same_gear_score_at_level12": true,
+    "release_window_ref": "steam-3910747-public-release-window.json",
+    "observed_snapshot": "mage-level12-13-final-steam-observation.json",
+    "observed_snapshot_sha256": "e82b5eedd69651066cdfe23be62a63c717c38d45fdb131bf3176df2659cf0845",
+    "growth_file": "mage-level12-13-final-steam-log-detail.json",
+    "pixel_health_estimate_file": "mage-level12-final-steam-repeat-hp-estimate.json"
+  },
+  "direct_controls": {
+    "occupied_slots": "One green staff and seven green robe armor items. Accessory slots appear empty.",
+    "panel_totals": {
+      "gear_score": 1301,
+      "physical_defense": 298,
+      "magical_defense": 36,
+      "max_hp": 5267,
+      "max_mana": 2786,
+      "ability_power": 170
+    },
+    "equipped_chest_tooltip": {
+      "cid": 21320023,
+      "gear_score": 110,
+      "physical_defense": 60,
+      "magical_defense": 7,
+      "intelligence": 8,
+      "vitality": 8
+    }
+  },
+  "candidate_equipment": [
+    {
+      "source_name": "AR_robe_helmet_uncommon_11",
+      "display_name": "Arbitrator's Hat of the Apprentice",
+      "cid": 21320021,
+      "icon_index": 130006,
+      "equipment_score": 81,
+      "item_xml_line": 42227,
+      "item_level": 10,
+      "required_level": 1,
+      "curve_cid": 141,
+      "curve_xml_line": 86440,
+      "named_set": null,
+      "socketset": null,
+      "scalars": {
+        "spell_armor": {
+          "axis_xml": "1.3",
+          "slope_xml": "0.52",
+          "period_xml": "1",
+          "float32_result": 6.5,
+          "integer_candidate": 6
+        },
+        "armor": {
+          "axis_xml": "9.75",
+          "slope_xml": "3.9",
+          "period_xml": "1",
+          "float32_result": 48.75,
+          "integer_candidate": 48
+        },
+        "intelligence": {
+          "axis_xml": "4.33333333333333",
+          "slope_xml": "0.166666666666667",
+          "period_xml": "1",
+          "float32_result": 6.0,
+          "integer_candidate": 6
+        },
+        "stamina": {
+          "axis_xml": "4.33333333333333",
+          "slope_xml": "0.166666666666667",
+          "period_xml": "1",
+          "float32_result": 6.0,
+          "integer_candidate": 6
+        }
+      }
+    },
+    {
+      "source_name": "AR_robe_shoulder_uncommon_11",
+      "display_name": "Arbitrator's Mantle of the Apprentice",
+      "cid": 21320022,
+      "icon_index": 170006,
+      "equipment_score": 67,
+      "item_xml_line": 42235,
+      "item_level": 10,
+      "required_level": 1,
+      "curve_cid": 145,
+      "curve_xml_line": 86464,
+      "named_set": null,
+      "socketset": null,
+      "scalars": {
+        "spell_armor": {
+          "axis_xml": "1.2",
+          "slope_xml": "0.48",
+          "period_xml": "1",
+          "float32_result": 6.0,
+          "integer_candidate": 6
+        },
+        "armor": {
+          "axis_xml": "9",
+          "slope_xml": "3.6",
+          "period_xml": "1",
+          "float32_result": 45.0,
+          "integer_candidate": 45
+        },
+        "intelligence": {
+          "axis_xml": "4.10200854178015",
+          "slope_xml": "0.157769559299237",
+          "period_xml": "1",
+          "float32_result": 5.679703712463379,
+          "integer_candidate": 5
+        },
+        "stamina": {
+          "axis_xml": "2.73467236118677",
+          "slope_xml": "0.105179706199491",
+          "period_xml": "1",
+          "float32_result": 3.7864694595336914,
+          "integer_candidate": 3
+        }
+      }
+    },
+    {
+      "source_name": "AR_robe_upper_uncommon_11",
+      "display_name": "Arbitrator's Jacket of the Apprentice",
+      "cid": 21320023,
+      "icon_index": 190006,
+      "equipment_score": 110,
+      "item_xml_line": 42243,
+      "item_level": 10,
+      "required_level": 1,
+      "curve_cid": 142,
+      "curve_xml_line": 86446,
+      "named_set": null,
+      "socketset": null,
+      "scalars": {
+        "spell_armor": {
+          "axis_xml": "1.6",
+          "slope_xml": "0.64",
+          "period_xml": "1",
+          "float32_result": 7.999999523162842,
+          "integer_candidate": 7
+        },
+        "armor": {
+          "axis_xml": "12",
+          "slope_xml": "4.8",
+          "period_xml": "1",
+          "float32_result": 60.0,
+          "integer_candidate": 60
+        },
+        "intelligence": {
+          "axis_xml": "6.06666666666667",
+          "slope_xml": "0.233333333333333",
+          "period_xml": "1",
+          "float32_result": 8.399999618530273,
+          "integer_candidate": 8
+        },
+        "stamina": {
+          "axis_xml": "6.06666666666667",
+          "slope_xml": "0.233333333333333",
+          "period_xml": "1",
+          "float32_result": 8.399999618530273,
+          "integer_candidate": 8
+        }
+      }
+    },
+    {
+      "source_name": "AR_robe_lower_uncommon_11",
+      "display_name": "Arbitrator's Greaves of the Apprentice",
+      "cid": 21320024,
+      "icon_index": 150006,
+      "equipment_score": 108,
+      "item_xml_line": 42251,
+      "item_level": 10,
+      "required_level": 1,
+      "curve_cid": 143,
+      "curve_xml_line": 86452,
+      "named_set": null,
+      "socketset": null,
+      "scalars": {
+        "spell_armor": {
+          "axis_xml": "1.5",
+          "slope_xml": "0.6",
+          "period_xml": "1",
+          "float32_result": 7.5,
+          "integer_candidate": 7
+        },
+        "armor": {
+          "axis_xml": "11.25",
+          "slope_xml": "4.5",
+          "period_xml": "1",
+          "float32_result": 56.25,
+          "integer_candidate": 56
+        },
+        "intelligence": {
+          "axis_xml": "4.78567663207685",
+          "slope_xml": "0.184064485849109",
+          "period_xml": "1",
+          "float32_result": 6.626321315765381,
+          "integer_candidate": 6
+        },
+        "stamina": {
+          "axis_xml": "7.17851494811527",
+          "slope_xml": "0.276096728773664",
+          "period_xml": "1",
+          "float32_result": 9.939481735229492,
+          "integer_candidate": 9
+        }
+      }
+    },
+    {
+      "source_name": "AR_robe_belt_uncommon_11",
+      "display_name": "Arbitrator's Girdle of the Apprentice",
+      "cid": 21320025,
+      "icon_index": 70006,
+      "equipment_score": 59,
+      "item_xml_line": 42259,
+      "item_level": 10,
+      "required_level": 1,
+      "curve_cid": 144,
+      "curve_xml_line": 86458,
+      "named_set": null,
+      "socketset": null,
+      "scalars": {
+        "spell_armor": {
+          "axis_xml": "0.7",
+          "slope_xml": "0.28",
+          "period_xml": "1",
+          "float32_result": 3.5,
+          "integer_candidate": 3
+        },
+        "armor": {
+          "axis_xml": "5.25",
+          "slope_xml": "2.1",
+          "period_xml": "1",
+          "float32_result": 26.25,
+          "integer_candidate": 26
+        },
+        "intelligence": {
+          "axis_xml": "3.25874620308057",
+          "slope_xml": "0.125336392426176",
+          "period_xml": "1",
+          "float32_result": 4.512110233306885,
+          "integer_candidate": 4
+        },
+        "stamina": {
+          "axis_xml": "3.66608947846564",
+          "slope_xml": "0.141003441479448",
+          "period_xml": "1",
+          "float32_result": 5.07612419128418,
+          "integer_candidate": 5
+        }
+      }
+    },
+    {
+      "source_name": "AR_robe_glove_uncommon_11",
+      "display_name": "Arbitrator's Gauntlets of the Apprentice",
+      "cid": 21320026,
+      "icon_index": 110006,
+      "equipment_score": 73,
+      "item_xml_line": 42267,
+      "item_level": 10,
+      "required_level": 1,
+      "curve_cid": 146,
+      "curve_xml_line": 86470,
+      "named_set": null,
+      "socketset": null,
+      "scalars": {
+        "spell_armor": {
+          "axis_xml": "0.8",
+          "slope_xml": "0.32",
+          "period_xml": "1",
+          "float32_result": 3.999999761581421,
+          "integer_candidate": 3
+        },
+        "armor": {
+          "axis_xml": "6",
+          "slope_xml": "2.4",
+          "period_xml": "1",
+          "float32_result": 30.0,
+          "integer_candidate": 30
+        },
+        "intelligence": {
+          "axis_xml": "5.0424932018646",
+          "slope_xml": "0.193942046225562",
+          "period_xml": "1",
+          "float32_result": 6.9819135665893555,
+          "integer_candidate": 6
+        },
+        "stamina": {
+          "axis_xml": "3.52974524130522",
+          "slope_xml": "0.135759432357893",
+          "period_xml": "1",
+          "float32_result": 4.8873395919799805,
+          "integer_candidate": 4
+        }
+      }
+    },
+    {
+      "source_name": "AR_robe_boots_uncommon_11",
+      "display_name": "Arbitrator's Boots of the Apprentice",
+      "cid": 21320027,
+      "icon_index": 90006,
+      "equipment_score": 62,
+      "item_xml_line": 42275,
+      "item_level": 10,
+      "required_level": 1,
+      "curve_cid": 147,
+      "curve_xml_line": 86476,
+      "named_set": null,
+      "socketset": null,
+      "scalars": {
+        "spell_armor": {
+          "axis_xml": "0.9",
+          "slope_xml": "0.36",
+          "period_xml": "1",
+          "float32_result": 4.5,
+          "integer_candidate": 4
+        },
+        "armor": {
+          "axis_xml": "6.75",
+          "slope_xml": "2.7",
+          "period_xml": "1",
+          "float32_result": 33.75,
+          "integer_candidate": 33
+        },
+        "intelligence": {
+          "axis_xml": "1.96978628065514",
+          "slope_xml": "0.0757610107944284",
+          "period_xml": "1",
+          "float32_result": 2.7273964881896973,
+          "integer_candidate": 2
+        },
+        "stamina": {
+          "axis_xml": "4.59616798819532",
+          "slope_xml": "0.176775691853666",
+          "period_xml": "1",
+          "float32_result": 6.363924980163574,
+          "integer_candidate": 6
+        }
+      }
+    },
+    {
+      "source_name": "WP_2h_staff_uncommon_20",
+      "display_name": "Magic Staff of the Trainee",
+      "cid": 11172002,
+      "icon_index": 30015,
+      "equipment_score": 741,
+      "item_xml_line": 39267,
+      "item_level": 16,
+      "required_level": 11,
+      "curve_cid": 994,
+      "curve_xml_line": 90854,
+      "named_set": null,
+      "socketset": null,
+      "scalars": {
+        "main_weapon_min_damage": {
+          "axis_xml": "9.35",
+          "slope_xml": "3.825",
+          "period_xml": "1",
+          "float32_result": 70.55000305175781,
+          "integer_candidate": 70
+        },
+        "main_weapon_max_damage": {
+          "axis_xml": "12.65",
+          "slope_xml": "5.175",
+          "period_xml": "1",
+          "float32_result": 95.45000457763672,
+          "integer_candidate": 95
+        },
+        "weapon_spell_damage_min": {
+          "axis_xml": "11.44",
+          "slope_xml": "4.68",
+          "period_xml": "1",
+          "float32_result": 86.31999969482422,
+          "integer_candidate": 86
+        },
+        "weapon_spell_damage_max": {
+          "axis_xml": "17.16",
+          "slope_xml": "7.02",
+          "period_xml": "1",
+          "float32_result": 129.47999572753906,
+          "integer_candidate": 129
+        },
+        "main_weapon_attack_period": {
+          "axis_xml": "1",
+          "slope_xml": "0",
+          "period_xml": "1",
+          "float32_result": 1.0,
+          "integer_candidate": 1
+        },
+        "intelligence": {
+          "axis_xml": "26",
+          "slope_xml": "1",
+          "period_xml": "1",
+          "float32_result": 42.0,
+          "integer_candidate": 42
+        }
+      }
+    }
+  ],
+  "candidate_gear_totals": {
+    "gear_score": 1301,
+    "physical_defense": 298,
+    "magical_defense": 36,
+    "vitality": 41,
+    "intelligence": 79
+  },
+  "float32_observation": {
+    "expression": "f32(f32(axis) + f32(f32(slope) * f32(item_level))); truncate toward zero per scalar",
+    "observed_chest": "Gear spell armor computes to 7.999999523162842 with intermediate f32 rounding. The tooltip reports 7.",
+    "candidate_glove": "Spell armor computes to 3.999999761581421, truncates to 3.",
+    "contrast_if_binary64_coefficients_and_addition_used_then_truncated": {
+      "physical_defense": 298,
+      "magical_defense": 38
+    },
+    "alternative_glove_21320016": {
+      "physical_defense": 37,
+      "panel_pd_if_other_items_unchanged": 305
+    },
+    "limits": "The f32 hypothesis fits the directly observed chest and aggregate defenses. Other evaluation schemes are not excluded in all item paths."
+  },
+  "seven_robe_weight_bonus": {
+    "source": "PCInfo.xml lines 4051 and 4058, AbnormalStatusInfo.xml lines 2639-2643",
+    "status": "Mage_equipment_bonus_01_7",
+    "cid": 440016,
+    "reported_changes": {
+      "dodge_chance_inc": 0.03,
+      "spell_resist_chance_inc": 0.02,
+      "spell_power_percent_inc": 5,
+      "cost_regen_percent_inc": 400
+    },
+    "limits": "This identified passive supplies no max health, max mana, Intelligence or Vitality change. Other modifiers are not ruled out."
+  },
+  "resource_residuals": {
+    "assuming_zero_offsets_23_hp_per_vitality_14_mana_per_intelligence": {
+      "level13_effective_vitality": 229,
+      "level13_effective_intelligence": 199,
+      "level13_hp_less_gear_if_loadout_correct": 4324,
+      "level13_mana_less_gear_if_loadout_correct": 1680
+    },
+    "assuming_same_gear_and_other_effects_between_12_and_13": {
+      "level12_hp_if_23_per_vitality_and_observed_3_vit_growth": 5198,
+      "level12_hp_less_candidate_gear": 4255
+    }
+  },
+  "limits": [
+    "The named chest is directly identified. Remaining CIDs represent a candidate fit of icon families, level gates and aggregate scores/defenses.",
+    "A matching gear score at level 12 does not ensure the same state or identical items.",
+    "Level 12 candidate 5198 HP is below the nominal pixel interval 5256-5523 and inside the documented 4505-6444 sensitivity interval. The pixel estimate does not independently confirm it.",
+    "The subtractions do not establish absolute intrinsic primaries. No exact right Character Info pane was recovered for level 12."
+  ],
+  "static_source_sha256": {
+    "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "ItemInfo.ENG": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b"
+  },
+  "image_sha256": {
+    "mage-level13-final-steam-panel.png": "969e16c672e545230194c82c70573d4a29970ca074137e791ff5c1b0b4247b43",
+    "mage-level13-final-steam-jacket.png": "c358a976894c73ef6f2dcefeea1a2081b9b8841f3848659d7e8b87357ebbb688"
+  }
+}

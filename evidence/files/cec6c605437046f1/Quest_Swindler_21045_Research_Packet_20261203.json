@@ -1,0 +1,348 @@
+{
+  "quest_id": 21045,
+  "code": "L09N015",
+  "quest_name": "Мошенники среди разбойников",
+  "source_records": {
+    "BlessOnline_Quest_Client_Reference_20261202.csv": {
+      "sha256": "d8cabbd068914b1c0568db52353fbb084d57f58d0336b4009a77ce823d4e84b6",
+      "records": [
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "name_en": "Swindler Above an Outlaw",
+          "name_rus_file": "Мошенники среди разбойников",
+          "quest_type": "episode",
+          "location": "L09_Marta",
+          "level_min": "11",
+          "level_recommended": "13",
+          "level_max": "60",
+          "acceptable_races": "habichts sylvanElf lupus fedayin mascu_H",
+          "repeatable": "false",
+          "reward_experience_client": "590",
+          "reward_money_client": "300",
+          "apply_build_STEAM": "true",
+          "apply_build_RUS": "true",
+          "apply_build_KOR": "true",
+          "apply_build_JPN": "true",
+          "summary_en": "A gambler, <font color='#8ff21a'><npcName:L09_Stranger02></font>, was furious, claiming that <font color='#ffd200'><npcName:L09_Gambler01>s</font> have cheated him to win the game. <font color='#8ff21a'><npcName:L09_Stranger02></font> asked you to interrogate <font color='#ffd200'><npcName:L09_Gambler01>s</font> in the Rockfox Outlaw's Hideout to find evidence of their fraud.",
+          "reward_nodes_json": "[]",
+          "condition_nodes_json": "[{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"L09S005\",\"objective_index\":\"-1\"},\"children\":[]}]",
+          "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_FakeCard\",\"count\":\"1\",\"summary\":\"$*questInfo-L09N015-summary\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]},{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_FakeDice\",\"count\":\"1\",\"summary\":\"$*questInfo-L09N015-summary-0\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]},{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_FakeCoin\",\"count\":\"1\",\"summary\":\"$*questInfo-L09N015-summary-1\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]}]}]",
+          "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L09_Stranger02\"},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L09_Stranger02\"},\"children\":[]}]}]",
+          "all_attributes_json": "{\"quest_id\":\"21045\",\"name\":\"L09N015\",\"local_name\":\"$*questInfo-L09N015-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"episode\",\"location_type\":\"L09_Marta\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"acceptable_race_list\":\"habichts sylvanElf lupus fedayin mascu_H\",\"text_objective_summary\":\"$*questInfo-L09N015-text_objective_summary\",\"reward_money\":\"300\",\"reward_experience\":\"590\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"true\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+          "all_children_json": "[{\"tag\":\"additional_mapinfo\",\"attributes\":{},\"children\":[{\"tag\":\"TargetNPC\",\"attributes\":{\"npc_type\":\"L09_Gambler01\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]},{\"tag\":\"TargetNPC\",\"attributes\":{\"npc_type\":\"L09_Gambler02\",\"obj_index\":\"1\",\"area_type\":\"Normal\"},\"children\":[]},{\"tag\":\"TargetNPC\",\"attributes\":{\"npc_type\":\"L09_Gambler03\",\"obj_index\":\"2\",\"area_type\":\"Normal\"},\"children\":[]}]},{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L09_Stranger02\"},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L09_Stranger02\"},\"children\":[]}]},{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"L09S005\",\"objective_index\":\"-1\"},\"children\":[]},{\"tag\":\"drop_item_list\",\"attributes\":{\"npc\":\"L09_Gambler01\",\"item\":\"L09_FakeCard\",\"count\":\"1\",\"rate\":\"100\"},\"children\":[]},{\"tag\":\"drop_item_list\",\"attributes\":{\"npc\":\"L09_Gambler02\",\"item\":\"L09_FakeDice\",\"count\":\"1\",\"rate\":\"100\"},\"children\":[]},{\"tag\":\"drop_item_list\",\"attributes\":{\"npc\":\"L09_Gambler03\",\"item\":\"L09_FakeCoin\",\"count\":\"1\",\"rate\":\"100\"},\"children\":[]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_FakeCard\",\"count\":\"1\",\"summary\":\"$*questInfo-L09N015-summary\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]},{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_FakeDice\",\"count\":\"1\",\"summary\":\"$*questInfo-L09N015-summary-0\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]},{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L09_FakeCoin\",\"count\":\"1\",\"summary\":\"$*questInfo-L09N015-summary-1\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]}]}]"
+        }
+      ]
+    },
+    "BlessOnline_Quest_Prerequisites_20261202.csv": {
+      "sha256": "02f7136e963d27c9119e31a5c57e7fc37102f472959d7abf107b3a7f1bb618ca",
+      "records": [
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "quest_name_en": "Swindler Above an Outlaw",
+          "quest_steam_flag": "true",
+          "condition_path": "accept_condition",
+          "condition_type": "resolved",
+          "required_code": "L09S005",
+          "required_quest_id": "21005",
+          "required_name_en": "Into the Rocky Prison",
+          "required_steam_flag": "true",
+          "matches_json": "[{\"quest_id\":\"21005\",\"quest_code\":\"L09S005\",\"name_en\":\"Into the Rocky Prison\",\"steam_flag\":\"true\"}]",
+          "condition_attributes_json": "{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"L09S005\",\"objective_index\":\"-1\"}"
+        }
+      ]
+    },
+    "BlessOnline_Quest_Giver_Rewarder_20261202.csv": {
+      "sha256": "f75b6d9f0f6c4b9b7498304c32e54f26d8f4f02db107c93300062bb83bf7535a",
+      "records": [
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "quest_name_en": "Swindler Above an Outlaw",
+          "quest_steam_flag": "true",
+          "role": "quest_giver",
+          "source_type": "NPC",
+          "npc_code": "L09_Stranger02",
+          "npc_id": "212013",
+          "npc_name_en": "Outlaw Kaper",
+          "npc_matches_json": "[{\"npc_id\":\"212013\",\"code\":\"L09_Stranger02\",\"name_en\":\"Outlaw Kaper\",\"steam_flag\":\"true\",\"category\":\"civilian\"}]",
+          "source_attributes_json": "{\"npc_type\":\"L09_Stranger02\"}"
+        },
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "quest_name_en": "Swindler Above an Outlaw",
+          "quest_steam_flag": "true",
+          "role": "quest_rewarder",
+          "source_type": "NPC",
+          "npc_code": "L09_Stranger02",
+          "npc_id": "212013",
+          "npc_name_en": "Outlaw Kaper",
+          "npc_matches_json": "[{\"npc_id\":\"212013\",\"code\":\"L09_Stranger02\",\"name_en\":\"Outlaw Kaper\",\"steam_flag\":\"true\",\"category\":\"civilian\"}]",
+          "source_attributes_json": "{\"npc_type\":\"L09_Stranger02\"}"
+        }
+      ]
+    },
+    "BlessOnline_Quest_Objectives_20261202.csv": {
+      "sha256": "f45ed785dae68a8454c9f6fa345cb10be8df9b37c982ea80995065e7d8bc0d9e",
+      "records": [
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "quest_name_en": "Swindler Above an Outlaw",
+          "quest_name_rus_file": "Мошенники среди разбойников",
+          "quest_type": "episode",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/getitem[1]",
+          "objective_type": "getitem",
+          "count": "1",
+          "attributes_json": "{\"item\":\"L09_FakeCard\",\"count\":\"1\",\"summary\":\"$*questInfo-L09N015-summary\",\"navi\":\"navi_on\",\"path\":\"path_off\"}",
+          "resolved_references_json": "[{\"field\":\"item\",\"code\":\"L09_FakeCard\",\"target\":\"item\",\"matches\":[{\"id\":\"50335\",\"code\":\"L09_FakeCard\"}]}]"
+        },
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "quest_name_en": "Swindler Above an Outlaw",
+          "quest_name_rus_file": "Мошенники среди разбойников",
+          "quest_type": "episode",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/getitem[2]",
+          "objective_type": "getitem",
+          "count": "1",
+          "attributes_json": "{\"item\":\"L09_FakeDice\",\"count\":\"1\",\"summary\":\"$*questInfo-L09N015-summary-0\",\"navi\":\"navi_on\",\"path\":\"path_off\"}",
+          "resolved_references_json": "[{\"field\":\"item\",\"code\":\"L09_FakeDice\",\"target\":\"item\",\"matches\":[{\"id\":\"50336\",\"code\":\"L09_FakeDice\"}]}]"
+        },
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "quest_name_en": "Swindler Above an Outlaw",
+          "quest_name_rus_file": "Мошенники среди разбойников",
+          "quest_type": "episode",
+          "location": "L09_Marta",
+          "steam_flag": "true",
+          "objective_path": "essencial_objective/getitem[3]",
+          "objective_type": "getitem",
+          "count": "1",
+          "attributes_json": "{\"item\":\"L09_FakeCoin\",\"count\":\"1\",\"summary\":\"$*questInfo-L09N015-summary-1\",\"navi\":\"navi_on\",\"path\":\"path_off\"}",
+          "resolved_references_json": "[{\"field\":\"item\",\"code\":\"L09_FakeCoin\",\"target\":\"item\",\"matches\":[{\"id\":\"50337\",\"code\":\"L09_FakeCoin\"}]}]"
+        }
+      ]
+    },
+    "BlessOnline_Quest_Item_Drop_Named_20261202.csv": {
+      "sha256": "38678b47ba13bf0d77e5835e5d247d0471b462c3138cd85568027e84406f08a9",
+      "records": [
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "quest_name_en": "Swindler Above an Outlaw",
+          "quest_steam_flag": "true",
+          "npc_code": "L09_Gambler01",
+          "npc_id": "213017",
+          "npc_matches_json": "[{\"id\":\"213017\",\"code\":\"L09_Gambler01\",\"steam_flag\":\"true\"}]",
+          "item_code": "L09_FakeCard",
+          "item_id": "50335",
+          "item_matches_json": "[{\"id\":\"50335\",\"code\":\"L09_FakeCard\",\"steam_flag\":\"\"}]",
+          "count_raw": "1",
+          "rate_raw": "100",
+          "source_attributes_json": "{\"npc\":\"L09_Gambler01\",\"item\":\"L09_FakeCard\",\"count\":\"1\",\"rate\":\"100\"}",
+          "npc_name_en": "Black Market Gambler",
+          "npc_name_rus_file": "Игрок с черного рынка",
+          "item_name_en": "Mottled Fake Letter",
+          "item_name_rus_file": "Цветная фальшивая карта"
+        },
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "quest_name_en": "Swindler Above an Outlaw",
+          "quest_steam_flag": "true",
+          "npc_code": "L09_Gambler02",
+          "npc_id": "213018",
+          "npc_matches_json": "[{\"id\":\"213018\",\"code\":\"L09_Gambler02\",\"steam_flag\":\"true\"}]",
+          "item_code": "L09_FakeDice",
+          "item_id": "50336",
+          "item_matches_json": "[{\"id\":\"50336\",\"code\":\"L09_FakeDice\",\"steam_flag\":\"\"}]",
+          "count_raw": "1",
+          "rate_raw": "100",
+          "source_attributes_json": "{\"npc\":\"L09_Gambler02\",\"item\":\"L09_FakeDice\",\"count\":\"1\",\"rate\":\"100\"}",
+          "npc_name_en": "Black Market Gambler",
+          "npc_name_rus_file": "Игрок с черного рынка",
+          "item_name_en": "Loaded Dice",
+          "item_name_rus_file": "Игральные кости мошенника"
+        },
+        {
+          "quest_id": "21045",
+          "quest_code": "L09N015",
+          "quest_name_en": "Swindler Above an Outlaw",
+          "quest_steam_flag": "true",
+          "npc_code": "L09_Gambler03",
+          "npc_id": "213019",
+          "npc_matches_json": "[{\"id\":\"213019\",\"code\":\"L09_Gambler03\",\"steam_flag\":\"true\"}]",
+          "item_code": "L09_FakeCoin",
+          "item_id": "50337",
+          "item_matches_json": "[{\"id\":\"50337\",\"code\":\"L09_FakeCoin\",\"steam_flag\":\"\"}]",
+          "count_raw": "1",
+          "rate_raw": "100",
+          "source_attributes_json": "{\"npc\":\"L09_Gambler03\",\"item\":\"L09_FakeCoin\",\"count\":\"1\",\"rate\":\"100\"}",
+          "npc_name_en": "Black Market Gambler",
+          "npc_name_rus_file": "Игрок с черного рынка",
+          "item_name_en": "Coin with Identical Surface",
+          "item_name_rus_file": "Фальшивая медная монета"
+        }
+      ]
+    },
+    "BlessOnline_Quest_Dialogue_Links_20261202.csv": {
+      "sha256": "38f18eca9eb0ed114355ed467e88f52592d0738ee9ff3ffef5f54e2d4a8cad1b",
+      "records": [
+        {
+          "dialog_id": "217082",
+          "dialog_code": "L09_Stranger02_N015_QA1",
+          "npc_code": "L09_Stranger02",
+          "npc_candidates_json": "[{\"id\":\"212013\",\"code\":\"L09_Stranger02\",\"steam\":\"true\"}]",
+          "quest_code": "L09N015",
+          "quest_id": "21045",
+          "quest_matches_json": "[{\"id\":\"21045\",\"code\":\"L09N015\",\"name_en\":\"Swindler Above an Outlaw\",\"steam\":\"true\"}]",
+          "link_function": "questAdd",
+          "link_attributes_json": "{\"quest\":\"L09N015\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Stranger02\",\"key\":\"$*dialogInfo-L09_Stranger02_N015_QA1-text-L09_Stranger02\",\"english\":\"It's no big deal, but I think the guys who just won the game\",\"rus_file\":\"Ну не прям все. Ребята, которые только что обыграли меня,\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Stranger02\",\"key\":\"$*dialogInfo-L09_Stranger02_N015_QA1-text-L09_Stranger02-0\",\"english\":\"might have cheated me somehow.\",\"rus_file\":\"кажется, затевают какую-то злую шутку.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Stranger02\",\"key\":\"$*dialogInfo-L09_Stranger02_N015_QA1-text-L09_Stranger02-1\",\"english\":\"There's a reward in it for you if you can find out how they cheated.\",\"rus_file\":\"Если раскроешь их замысел, вознагражу. Узнай, в чем заключается подкол.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Stranger02_N015_QA1-selection_text-L09_Stranger02\",\"english\":\"Let me see.\",\"rus_file\":\"Я разузнаю.\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"217082\",\"code_name\":\"L09_Stranger02_N015_QA1\",\"npc_codename\":\"L09_Stranger02\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Stranger02\",\"text\":\"$*dialogInfo-L09_Stranger02_N015_QA1-text-L09_Stranger02\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Stranger02\",\"text\":\"$*dialogInfo-L09_Stranger02_N015_QA1-text-L09_Stranger02-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Stranger02\",\"text\":\"$*dialogInfo-L09_Stranger02_N015_QA1-text-L09_Stranger02-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Stranger02_N015_QA1-selection_text-L09_Stranger02\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"questAdd\",\"attributes\":{\"quest\":\"L09N015\"},\"children\":[]}]}]}]}"
+        },
+        {
+          "dialog_id": "215058",
+          "dialog_code": "L09_Stranger02_N015_QC",
+          "npc_code": "L09_Stranger02",
+          "npc_candidates_json": "[{\"id\":\"212013\",\"code\":\"L09_Stranger02\",\"steam\":\"true\"}]",
+          "quest_code": "L09N015",
+          "quest_id": "21045",
+          "quest_matches_json": "[{\"id\":\"21045\",\"code\":\"L09N015\",\"name_en\":\"Swindler Above an Outlaw\",\"steam\":\"true\"}]",
+          "link_function": "questReward",
+          "link_attributes_json": "{\"quest\":\"L09N015\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Stranger02\",\"key\":\"$*dialogInfo-L09_Stranger02_N015_QC-text-L09_Stranger02\",\"english\":\"Are these guys all cheating? I'll have to make them pay the price.\",\"rus_file\":\"Говоришь, они тут всех дурачат? Они мастера - запросто надуют.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Stranger02\",\"key\":\"$*dialogInfo-L09_Stranger02_N015_QC-text-L09_Stranger02-0\",\"english\":\"Thank you, my friend. A brilliant friend like you will not get caught by this scammer.\",\"rus_file\":\"Спасибо тебе. Такой умный товарищ, как ты, не смог купиться на обман.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Stranger02_N015_QC-selection_text-L09_Stranger02\",\"english\":\"I will not gamble...\",\"rus_file\":\"Да, их получилось раскусить.\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"215058\",\"code_name\":\"L09_Stranger02_N015_QC\",\"npc_codename\":\"L09_Stranger02\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Stranger02\",\"text\":\"$*dialogInfo-L09_Stranger02_N015_QC-text-L09_Stranger02\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Stranger02\",\"text\":\"$*dialogInfo-L09_Stranger02_N015_QC-text-L09_Stranger02-0\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Stranger02_N015_QC-selection_text-L09_Stranger02\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"questReward\",\"attributes\":{\"quest\":\"L09N015\"},\"children\":[]}]}]}]}"
+        },
+        {
+          "dialog_id": "217009",
+          "dialog_code": "L09_Gambler01_N015_QP1",
+          "npc_code": "L09_Gambler01",
+          "npc_candidates_json": "[{\"id\":\"213017\",\"code\":\"L09_Gambler01\",\"steam\":\"true\"}]",
+          "quest_code": "L09N015",
+          "quest_id": "21045",
+          "quest_matches_json": "[{\"id\":\"21045\",\"code\":\"L09N015\",\"name_en\":\"Swindler Above an Outlaw\",\"steam\":\"true\"}]",
+          "link_function": "changeRelationTarget",
+          "link_attributes_json": "{\"relationship\":\"enemy\",\"quest\":\"L09N015\",\"objectiveidx\":\"1\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gambler01\",\"key\":\"$*dialogInfo-L09_Gambler01_N015_QP1-text-L09_Gambler01\",\"english\":\"What do you mean? Are you telling me that I cheated? What an insult!\",\"rus_file\":\"О чем ты? Говоришь, что я мошенничал в игре? Это просто возмутительно!\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Gambler01_N015_QP1-selection_text-L09_Gambler01\",\"english\":\"You've been exposed!\",\"rus_file\":\"Но есть свидетели.\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"217009\",\"code_name\":\"L09_Gambler01_N015_QP1\",\"npc_codename\":\"L09_Gambler01\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gambler01\",\"text\":\"$*dialogInfo-L09_Gambler01_N015_QP1-text-L09_Gambler01\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Gambler01_N015_QP1-selection_text-L09_Gambler01\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"changeRelationTarget\",\"attributes\":{\"relationship\":\"enemy\",\"quest\":\"L09N015\",\"objectiveidx\":\"1\"},\"children\":[]}]}]}]}"
+        },
+        {
+          "dialog_id": "217011",
+          "dialog_code": "L09_Gambler02_N015_QP1",
+          "npc_code": "L09_Gambler02",
+          "npc_candidates_json": "[{\"id\":\"213018\",\"code\":\"L09_Gambler02\",\"steam\":\"true\"}]",
+          "quest_code": "L09N015",
+          "quest_id": "21045",
+          "quest_matches_json": "[{\"id\":\"21045\",\"code\":\"L09N015\",\"name_en\":\"Swindler Above an Outlaw\",\"steam\":\"true\"}]",
+          "link_function": "changeRelationTarget",
+          "link_attributes_json": "{\"relationship\":\"enemy\",\"quest\":\"L09N015\",\"objectiveidx\":\"2\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gambler02\",\"key\":\"$*dialogInfo-L09_Gambler02_N015_QP1-text-L09_Gambler02\",\"english\":\"It was just one time. Just once. Please, have mercy on me... That's it! Take it!\",\"rus_file\":\"Это было всего лишь раз. Всего разочек. Пожалуйста, не надо...\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Gambler02_N015_QP1-selection_text-L09_Gambler02\",\"english\":\"You have no right to be angry.\",\"rus_file\":\"Нельзя жульничать!\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"217011\",\"code_name\":\"L09_Gambler02_N015_QP1\",\"npc_codename\":\"L09_Gambler02\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gambler02\",\"text\":\"$*dialogInfo-L09_Gambler02_N015_QP1-text-L09_Gambler02\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Gambler02_N015_QP1-selection_text-L09_Gambler02\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"changeRelationTarget\",\"attributes\":{\"relationship\":\"enemy\",\"quest\":\"L09N015\",\"objectiveidx\":\"2\"},\"children\":[]}]}]}]}"
+        },
+        {
+          "dialog_id": "217013",
+          "dialog_code": "L09_Gambler03_N015_QP1",
+          "npc_code": "L09_Gambler03",
+          "npc_candidates_json": "[{\"id\":\"213019\",\"code\":\"L09_Gambler03\",\"steam\":\"true\"}]",
+          "quest_code": "L09N015",
+          "quest_id": "21045",
+          "quest_matches_json": "[{\"id\":\"21045\",\"code\":\"L09N015\",\"name_en\":\"Swindler Above an Outlaw\",\"steam\":\"true\"}]",
+          "link_function": "changeRelationTarget",
+          "link_attributes_json": "{\"relationship\":\"enemy\",\"quest\":\"L09N015\",\"objectiveidx\":\"3\"}",
+          "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"L09_Gambler03\",\"key\":\"$*dialogInfo-L09_Gambler03_N015_QP1-text-L09_Gambler03\",\"english\":\"What are you talking about? Die!\",\"rus_file\":\"Раз мы все равно оказались в одинаковом положении, как насчет тебя? Умри!\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-L09_Gambler03_N015_QP1-selection_text-L09_Gambler03\",\"english\":\"That's right, you won't be fooling anyone else.\",\"rus_file\":\"Нет, спасибо. Обойдешься.\"}]",
+          "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"217013\",\"code_name\":\"L09_Gambler03_N015_QP1\",\"npc_codename\":\"L09_Gambler03\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"L09_Gambler03\",\"text\":\"$*dialogInfo-L09_Gambler03_N015_QP1-text-L09_Gambler03\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-L09_Gambler03_N015_QP1-selection_text-L09_Gambler03\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"changeRelationTarget\",\"attributes\":{\"relationship\":\"enemy\",\"quest\":\"L09N015\",\"objectiveidx\":\"3\"},\"children\":[]}]}]}]}"
+        }
+      ]
+    }
+  },
+  "placement_table": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Swindler_21045_Source_Placements_20261203.csv",
+  "video_observation": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Swindler_Start_Observation_20261203.json",
+  "interpretation": {
+    "prerequisite_id": 21005,
+    "giver_rewarder_id": 212013,
+    "objective_item_ids": [
+      50335,
+      50336,
+      50337
+    ],
+    "npc_ids": [
+      213017,
+      213018,
+      213019
+    ],
+    "client_reward_xp": 590,
+    "client_reward_money_raw": 300,
+    "client_dialogue_actions": "212013: questAdd и questReward; три игрока: changeRelationTarget enemy",
+    "limits": "Пакет показывает записи клиента; фактические серверные начисления и логика changeRelationTarget по видео не подтверждены. Разрешённость по версиям и условиям мира требует применения source-gates."
+  },
+  "giver_placement": {
+    "npc_id": 212013,
+    "source": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_NPC_Client_Factory_Volumes_20261202.csv",
+    "source_sha256": "0dcc5a6112395ff2aa9c6debd96c1cb77cf79131928aab9699ba97bdb74c648c",
+    "records": [
+      {
+        "npc_id": "212013",
+        "npc_code": "L09_Stranger02",
+        "map_file": "LV_L09_LD.umap",
+        "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+        "volume_export": "2045",
+        "volume_name": "L09_StoneFox_npc_001_05",
+        "volume_x": "29777.123046875",
+        "volume_y": "-34203.37109375",
+        "volume_z": "588.9891357421875",
+        "source_kind": "spawnDataInfo",
+        "levelinfo_ancestors_json": "[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"12280039\",\"name\":\"L09_StoneFox_Ins1\",\"worldMap_type\":\"phaseField\",\"phase_field_code_name\":\"Bless_Field_L09_PH1\",\"volume_field_code_name\":\"\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"L09_StoneFox_npc_001_05\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"npc\",\"name\":\"\",\"spawnNpcType\":\"L09_Stranger02\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}]"
+      },
+      {
+        "npc_id": "212013",
+        "npc_code": "L09_Stranger02",
+        "map_file": "LV_L09_LD.umap",
+        "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+        "volume_export": "2045",
+        "volume_name": "L09_StoneFox_npc_001_05",
+        "volume_x": "29777.123046875",
+        "volume_y": "-34203.37109375",
+        "volume_z": "588.9891357421875",
+        "source_kind": "spawnDataInfo",
+        "levelinfo_ancestors_json": "[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"12280069\",\"name\":\"L09_StoneFox_Ins03\",\"worldMap_type\":\"instantField\",\"instant_field_code_name\":\"Bless_Field_L09_IN8\",\"volume_field_code_name\":\"L09_Marta\",\"instant_field_stage_index\":\"1 2\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"false\",\"hide_all_in_phase_field\":\"false\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"L09_StoneFox_npc_001_05\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"npc\",\"name\":\"\",\"spawnNpcType\":\"L09_Stranger02\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}]"
+      },
+      {
+        "npc_id": "212013",
+        "npc_code": "L09_Stranger02",
+        "map_file": "LV_L09_LD.umap",
+        "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+        "volume_export": "2045",
+        "volume_name": "L09_StoneFox_npc_001_05",
+        "volume_x": "29777.123046875",
+        "volume_y": "-34203.37109375",
+        "volume_z": "588.9891357421875",
+        "source_kind": "spawnDataInfo",
+        "levelinfo_ancestors_json": "[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"12280168\",\"name\":\"L09_StoneFox_npc_001_05\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"L09_Marta\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"true\",\"hide_all_in_phase_field\":\"true\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"L09_StoneFox_npc_001_05\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"npc\",\"name\":\"\",\"spawnNpcType\":\"L09_Stranger02\",\"except_from_allspawn\":\"false\",\"pos_type\":\"random\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}]"
+      }
+    ],
+    "volume_export": 2045,
+    "volume_origin": [
+      29777.123046875,
+      -34203.37109375,
+      588.9891357421875
+    ],
+    "actor_ref": 1140,
+    "actor_location": [
+      29767.123046875,
+      -34202.8515625,
+      661.9998168945312
+    ],
+    "map_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\CookedContent\\GameResource\\LV_L09_LD.umap",
+    "map_sha256": "b0f6c056187fdb66393df2af7a91328726ba28d0c3e9079f628e20a4f186c579",
+    "limits": "Позиция фабрики не доказывает фактический случайный спавн. У каждого режима свои исходные условия; дополнительные условия видимости сохраняются."
+  }
+}

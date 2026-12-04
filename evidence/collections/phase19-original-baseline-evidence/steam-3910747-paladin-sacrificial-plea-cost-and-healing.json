@@ -1,0 +1,678 @@
+{
+  "scope": "Original Steam 3910747 declarative data and static comparison with 925ee55e. No live original cost/tick measurement.",
+  "sources": {
+    "skills": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+    "states": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml",
+    "localization": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCSkillInfo.ENG",
+    "immutable_release_snapshot": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-925ee55e\\database-backups\\bless.sqlite3"
+  },
+  "skills": [
+    {
+      "cid": 722210,
+      "symbol": "CB1_paladin_skill_new024",
+      "tooltip_line": 3375,
+      "display_name": "Sacrificial Plea",
+      "variant": "legacy standalone",
+      "usable_stances": [],
+      "level_source": "pc_level=29 and older SkillTreeInfo entries; no modern stance acquisition entry",
+      "mobility_type": "movecast_null_movefiring_unable",
+      "use_qte": "false",
+      "channel_time_seconds": 7.0,
+      "launch_moments": [
+        1.0,
+        1.9,
+        2.8,
+        3.7,
+        4.6,
+        5.5
+      ],
+      "apply_moment": 0.5,
+      "cost_for_launch": [
+        {
+          "param_type": "HP",
+          "value": "0",
+          "percent": "0.1"
+        }
+      ],
+      "mechanics": {
+        "targeting_type": "non_target",
+        "invokable_relationship_type": "all",
+        "applyingType": "self_area",
+        "shape_radius_max": "20",
+        "N_sw": "0",
+        "N_sws": "7",
+        "N_sa": "0",
+        "N_sps": "2.5",
+        "N_lv": "7",
+        "healingAmount": "1",
+        "dealingAmount": "0"
+      }
+    },
+    {
+      "cid": 751330,
+      "symbol": "paladin_stance_03_startskill01_finish02_realdata",
+      "tooltip_line": 3444,
+      "display_name": "Sacrificial Plea",
+      "variant": "Healing Tactic QTE finisher",
+      "slot_id": 731102,
+      "usable_stances": [
+        700030
+      ],
+      "modern_acquisition_pc": 29,
+      "mobility_type": "movecast_null_movefiring_unable",
+      "use_qte": "true",
+      "channel_time_seconds": 7.0,
+      "launch_moments": [
+        1.0,
+        1.9,
+        2.8,
+        3.7,
+        4.6,
+        5.5
+      ],
+      "apply_moment": 0.5,
+      "cost_for_launch": [
+        {
+          "param_type": "HP",
+          "value": "0",
+          "percent": "0.15"
+        }
+      ],
+      "mechanics": {
+        "targeting_type": "non_target",
+        "invokable_relationship_type": "all",
+        "applyingType": "self_area",
+        "shape_radius_max": "20",
+        "N_sw": "0",
+        "N_sws": "7.378",
+        "N_sa": "0",
+        "N_sps": "2.6316",
+        "N_lv": "7.378",
+        "healingAmount": "1",
+        "dealingAmount": "0"
+      }
+    },
+    {
+      "cid": 751440,
+      "symbol": "paladin_stance_04_startskill01_realdata",
+      "tooltip_line": 3455,
+      "display_name": "Sacrificial Plea",
+      "variant": "Sacrifice and Mixed Tactic chain starter",
+      "slot_id": 741001,
+      "usable_stances": [
+        700040,
+        700060
+      ],
+      "modern_acquisition_pc": 27,
+      "mixed_gate": {
+        "pc": 50,
+        "sp": 40
+      },
+      "mobility_type": "movecast_null_movefiring_unable",
+      "use_qte": "true",
+      "channel_time_seconds": 7.0,
+      "launch_moments": [
+        1.0,
+        1.9,
+        2.8,
+        3.7,
+        4.6,
+        5.5
+      ],
+      "apply_moment": 0.5,
+      "cost_for_launch": [
+        {
+          "param_type": "HP",
+          "value": "0",
+          "percent": "0.15"
+        }
+      ],
+      "mechanics": {
+        "targeting_type": "non_target",
+        "invokable_relationship_type": "all",
+        "applyingType": "self_area",
+        "shape_radius_max": "20",
+        "N_sw": "0",
+        "N_sws": "7.378",
+        "N_sa": "0",
+        "N_sps": "2.6316",
+        "N_lv": "7.378",
+        "healingAmount": "1",
+        "dealingAmount": "0"
+      }
+    }
+  ],
+  "growth_rows": {
+    "paladin_stance_03_startskill01_finish02_realdata": [
+      {
+        "growth_id": 713091,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_left_01_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 713092,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_left_02_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 713093,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_left_03_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 713094,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_left_04_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 713095,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_left_05_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 713101,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_right_01_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "growth_id": 713102,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_right_02_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "growth_id": 713103,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_right_03_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "growth_id": 713104,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_right_04_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "growth_id": 713105,
+        "growth_symbol": "paladin_stance_03_startskill01_finish02_right_05_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "paladin_stance_04_startskill01_realdata": [
+      {
+        "growth_id": 714011,
+        "growth_symbol": "paladin_stance_04_startskill01_left_01_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 714012,
+        "growth_symbol": "paladin_stance_04_startskill01_left_02_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 714013,
+        "growth_symbol": "paladin_stance_04_startskill01_left_03_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 714014,
+        "growth_symbol": "paladin_stance_04_startskill01_left_04_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 714015,
+        "growth_symbol": "paladin_stance_04_startskill01_left_05_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "nSw",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSws",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSa",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "nSps",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          },
+          {
+            "param_type": "healingAmount",
+            "param_change_type": "percent_inc",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "growth_id": 714021,
+        "growth_symbol": "paladin_stance_04_startskill01_right_01_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "growth_id": 714022,
+        "growth_symbol": "paladin_stance_04_startskill01_right_02_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "growth_id": 714023,
+        "growth_symbol": "paladin_stance_04_startskill01_right_03_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "growth_id": 714024,
+        "growth_symbol": "paladin_stance_04_startskill01_right_04_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "growth_id": 714025,
+        "growth_symbol": "paladin_stance_04_startskill01_right_05_skillgrowth",
+        "modifiers": [
+          {
+            "param_type": "areaShapeRadiusMax",
+            "param_change_type": "inc",
+            "value": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "candidate_self_suppression_statuses": [
+    {
+      "cid": 7220250,
+      "symbol": "CB1_paladin_skill_new024",
+      "duration_seconds": 0,
+      "interrupting_lifetime": "The source status duration is zero, which does not establish original server attachment and cleanup rules.",
+      "native_immunity": "AllHeal",
+      "eng_line": 20493,
+      "parameter_changes": []
+    },
+    {
+      "cid": 7521046,
+      "symbol": "paladin_stance_03_startskill01_finish02_abnormal",
+      "duration_seconds": 0,
+      "interrupting_lifetime": "The source status duration is zero, which does not establish original server attachment and cleanup rules.",
+      "native_immunity": null,
+      "eng_line": 20770,
+      "parameter_changes": [
+        {
+          "param_type": "receive_heal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "100",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "receive_heal_amplification",
+          "param_change_type": "dec",
+          "value": "10000000",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    {
+      "cid": 7521064,
+      "symbol": "paladin_stance_04_startskill01_abnormal",
+      "duration_seconds": 0,
+      "interrupting_lifetime": "The source status duration is zero, which does not establish original server attachment and cleanup rules.",
+      "native_immunity": null,
+      "eng_line": 20798,
+      "parameter_changes": [
+        {
+          "param_type": "receive_heal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "100",
+          "modifyHPorMP": "true"
+        },
+        {
+          "param_type": "receive_heal_amplification",
+          "param_change_type": "dec",
+          "value": "10000000",
+          "modifyHPorMP": "true"
+        }
+      ]
+    }
+  ],
+  "legacy_level_copy": {
+    "skill_level_id": 600460,
+    "duplicates_skill_cid": 722210,
+    "resource": "HP",
+    "fraction": 0.1
+  },
+  "release": {
+    "commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "generic_parser": "server/skill_resources.py:92-110 visits nested skillCost and rejects any type except cost. HP yields unsupported_skill_cost_type.",
+    "action_catches_error": "server/starter_campaign.py:6718-6729",
+    "impact_timing": "server/starter_campaign.py:305-321 uses single applyMoment for ordinary Paladin; default channel path does not use six launch moments.",
+    "healing_receivers": "server/starter_campaign.py:1866-1893 and server/paladin_arena_healing.py:90-96 already consume receive_heal_amplification and AllHeal for accepted received healing.",
+    "current_demo_character": [
+      [
+        "Paladin",
+        50
+      ]
+    ]
+  },
+  "hypothetical_arithmetic_controls": {
+    "722210": {
+      "max_hp": 5325,
+      "hypothetical_single_cost_if_max_hp_basis": "532.5",
+      "hypothetical_six_cost_if_max_hp_basis": "3195.0",
+      "release_raw_formula_at_published_power_127_before_outgoing_or_incoming_healing": "833.0",
+      "release_raw_formula_at_candidate_power_138_before_outgoing_or_incoming_healing": "860.5"
+    },
+    "751330": {
+      "max_hp": 5325,
+      "hypothetical_single_cost_if_max_hp_basis": "798.75",
+      "hypothetical_six_cost_if_max_hp_basis": "4792.50",
+      "release_raw_formula_at_published_power_127_before_outgoing_or_incoming_healing": "877.4962",
+      "release_raw_formula_at_candidate_power_138_before_outgoing_or_incoming_healing": "906.4438"
+    },
+    "751440": {
+      "max_hp": 5325,
+      "hypothetical_single_cost_if_max_hp_basis": "798.75",
+      "hypothetical_six_cost_if_max_hp_basis": "4792.50",
+      "release_raw_formula_at_published_power_127_before_outgoing_or_incoming_healing": "877.4962",
+      "release_raw_formula_at_candidate_power_138_before_outgoing_or_incoming_healing": "906.4438"
+    }
+  },
+  "unresolved": [
+    "HP basis (current, maximum or another) and rounding",
+    "one debit vs repeat at launch moments",
+    "lethal cost threshold and exact death transition",
+    "who is healed on a partial channel",
+    "group targeting and clock when terminated",
+    "scope of healing lock across effects including passive regeneration",
+    "whether six launch moments are six actual independent heals",
+    "scope of Haste effect on channel and resource payments"
+  ]
+}

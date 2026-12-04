@@ -1,0 +1,326 @@
+{
+  "scope": "Direct original Steam Early Access archival readings. Seven hovered tooltips from the same PC17 Guardian sheet. Reconstruction checks below are conditional; no current server or runtime was used.",
+  "recording": {
+    "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ",
+    "uploader": "DoctorDDub",
+    "upload_date": "2018-06-02",
+    "revision_scope": "Before 2018-06-21 armor-weight update. Exact running build not visible.",
+    "official_patch": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1530162478"
+  },
+  "character": {
+    "name": "Aspen",
+    "class": "guardian",
+    "pc": 17,
+    "gear_score": 2023,
+    "strength": 111,
+    "agility": 27,
+    "vitality": 248,
+    "stability": 45
+  },
+  "toolbar_context": "Displayed ratings stayed the same across hovering sequence. Weapon visible, Sturdy Shield candidate from archived catalog reconciliation. Other carried effects are not entirely identified; no neutral or PvP assumption in the actual readings.",
+  "observed_tooltips": [
+    {
+      "field": "Dodge",
+      "rating": 7,
+      "displayed_percent": "0.83",
+      "rating_wire_id": 30,
+      "derived_wire_id": 41,
+      "time_s": 2202,
+      "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2202s",
+      "extra": null
+    },
+    {
+      "field": "Block",
+      "rating": 126,
+      "displayed_percent": "13.94",
+      "rating_wire_id": 32,
+      "derived_wire_id": 44,
+      "time_s": 2232,
+      "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2232s",
+      "extra": null
+    },
+    {
+      "field": "Shield Absorption",
+      "rating": 36,
+      "displayed_percent": "80.00",
+      "rating_wire_id": 33,
+      "derived_wire_id": 45,
+      "time_s": 2240,
+      "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2240s",
+      "extra": null
+    },
+    {
+      "field": "Toughness",
+      "rating": 613,
+      "displayed_percent": "25.18",
+      "rating_wire_id": 37,
+      "derived_wire_id": 47,
+      "time_s": 2274,
+      "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2274s",
+      "extra": null
+    },
+    {
+      "field": "Hit",
+      "rating": 10,
+      "displayed_percent": "98.60",
+      "rating_wire_id": 29,
+      "derived_wire_id": 39,
+      "time_s": 2300.316666,
+      "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2300s",
+      "extra": null
+    },
+    {
+      "field": "Critical Hit",
+      "rating": 33,
+      "displayed_percent": "3.57",
+      "rating_wire_id": 34,
+      "derived_wire_id": 48,
+      "time_s": 2302.549999,
+      "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2302s",
+      "extra": {
+        "critical_damage_percent": "200.00",
+        "separate_wire_field": 49
+      }
+    },
+    {
+      "field": "Acceleration",
+      "rating": 33,
+      "displayed_percent": "1.69",
+      "rating_wire_id": 38,
+      "derived_wire_id": 53,
+      "time_s": 2310.066665,
+      "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2310s",
+      "extra": null
+    }
+  ],
+  "if_ratio_r_over_r_plus_k_and_integer_displayed_rating": {
+    "k_ranges_if_two_decimal_nearest_percent": {
+      "Dodge": [
+        831.3233532934132,
+        841.4848484848485
+      ],
+      "Block": [
+        777.5496593761204,
+        778.1980624327233
+      ],
+      "Shield Absorption": [
+        8.997187675770265,
+        9.002812675792237
+      ],
+      "Toughness": [
+        1820.9884852094501,
+        1821.9553128103278
+      ],
+      "Critical Hit": [
+        890.0769230769231,
+        892.6661991584853
+      ],
+      "Acceleration": [
+        1913.9026548672566,
+        1925.4569732937684
+      ]
+    },
+    "would_require_unpublished_fractional_dodge_rating_at_block_k": [
+      6.468146901792784,
+      6.552668604157959
+    ],
+    "notes": "Disjoint K for same-context Block and Dodge using displayed integers. It does not establish whether native conversion used precisely those integers.",
+    "one_common_affine_k_with_inferno_pc45": {
+      "second_source": "https://steamcommunity.com/sharedfiles/filedetails/?id=1409972049",
+      "condition": "Assume both archival Dodge tooltip readings are pure rating terms with common curve across classes and same revision arithmetic.",
+      "k_pc45_range": [
+        3420.41768579492,
+        3427.2271442035817
+      ],
+      "largest_k_pc1": -632.1910585494782,
+      "conclusion": "A nonnegative K at PC1 and an affine K in level cannot reproduce both controls under these inputs."
+    }
+  },
+  "block_absorption_conflict": {
+    "compared_paladin_pve_pair": {
+      "defender_level": 18,
+      "attacker_level": 17,
+      "rating": 36,
+      "ordinary_loss": 264,
+      "block_loss": 52,
+      "attacker": "Orc Giant Axeman",
+      "npc_ids": [
+        210014
+      ],
+      "nearest_k_exact": [
+        "618/71",
+        "1890/211"
+      ],
+      "floor_k_exact": [
+        "624/71",
+        "1908/211"
+      ]
+    },
+    "round_nearest_implied_paladin_absorption_percent": [
+      80.07590132827325,
+      80.52930056710775
+    ],
+    "round_nearest_pc18_k_max": 8.957345971563981,
+    "point_aspen_pc17_k_bounds": [
+      8.997187675770265,
+      9.002812675792237
+    ],
+    "monotone_non_decreasing_in_defender_level_if_shared_no_other_context": false,
+    "minimum_conflict_k": 0.039841704206283315,
+    "flooring_damage_pair_k_bounds": [
+      8.788732394366198,
+      9.042654028436019
+    ],
+    "limits": "Different class and release windows. The absorbed and normal attacks may have different pre-block rolls. Floored displayed losses allow interval overlap. The conflict rules out only the shared nondecreasing defender-level model fitted using the nearest assumption and those paired attacks."
+  },
+  "same_hit_rating_separate_readings": {
+    "guardian_pc17": 98.6,
+    "berserker_pc45": 96.99,
+    "rating": 10,
+    "delta_pp_midpoints": 1.61,
+    "delta_pp_rounding_window": [
+      1.6,
+      1.62
+    ],
+    "comparison_source": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=93s",
+    "limits": "Different classes, levels and release dates. Excludes one rating-only percent for these conditions. Does not set the separate magic channel."
+  },
+  "small_dodge_rating_rounding": {
+    "points": [
+      [
+        27,
+        7
+      ],
+      [
+        28,
+        7
+      ],
+      [
+        22,
+        6
+      ],
+      [
+        42,
+        11
+      ]
+    ],
+    "compatible_slope_windows_if_no_direct_rating": {
+      "floor": {
+        "candidate_slope": [
+          "3/11",
+          "2/7"
+        ],
+        "strict_endpoint": "high"
+      },
+      "nearest_half_up": {
+        "candidate_slope": [
+          "1/4",
+          "15/56"
+        ],
+        "strict_endpoint": "high"
+      },
+      "ceil": {
+        "candidate_slope": [
+          "5/21",
+          "1/4"
+        ],
+        "strict_endpoint": "low"
+      }
+    },
+    "qualified_examples": [
+      {
+        "model": "nearest_quarter",
+        "coefficient": "1/4",
+        "early_intrinsic_if_transferred": [
+          {
+            "level": 1,
+            "agility": 9,
+            "dodge_from_agility_only": 2
+          },
+          {
+            "level": 5,
+            "agility": 12,
+            "dodge_from_agility_only": 3
+          },
+          {
+            "level": 10,
+            "agility": 16,
+            "dodge_from_agility_only": 4
+          },
+          {
+            "level": 12,
+            "agility": 17,
+            "dodge_from_agility_only": 4
+          }
+        ],
+        "level50_agility46_intrinsic": 12,
+        "kurama_conditional_remainder": 40
+      },
+      {
+        "model": "ceiling_quarter",
+        "coefficient": "1/4",
+        "early_intrinsic_if_transferred": [
+          {
+            "level": 1,
+            "agility": 9,
+            "dodge_from_agility_only": 3
+          },
+          {
+            "level": 5,
+            "agility": 12,
+            "dodge_from_agility_only": 3
+          },
+          {
+            "level": 10,
+            "agility": 16,
+            "dodge_from_agility_only": 4
+          },
+          {
+            "level": 12,
+            "agility": 17,
+            "dodge_from_agility_only": 5
+          }
+        ],
+        "level50_agility46_intrinsic": 12,
+        "kurama_conditional_remainder": 40
+      },
+      {
+        "model": "floor_point28",
+        "coefficient": "7/25",
+        "early_intrinsic_if_transferred": [
+          {
+            "level": 1,
+            "agility": 9,
+            "dodge_from_agility_only": 2
+          },
+          {
+            "level": 5,
+            "agility": 12,
+            "dodge_from_agility_only": 3
+          },
+          {
+            "level": 10,
+            "agility": 16,
+            "dodge_from_agility_only": 4
+          },
+          {
+            "level": 12,
+            "agility": 17,
+            "dodge_from_agility_only": 4
+          }
+        ],
+        "level50_agility46_intrinsic": 12,
+        "kurama_conditional_remainder": 40
+      }
+    ],
+    "kurama_source": "https://www.youtube.com/watch?v=5b0UGloB9aE&t=208s",
+    "scope": "PC50 Kurama rating52 at Agility46 fits +40 in the listed examples. +40 can come from 242050 or Mysterious Wind Spirit, among alternatives. Neither source is identified in Kurama's frame."
+  },
+  "input_sha256": {
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level17-18-jun2018-aspen-expanded-info.json": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-block-absorption-attack-level-discriminator.json": "dec3381cb37b9a8adf7066c60859bc77b5a2ec955e42cd5e14faff6953049474",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-hit-chance-curve-bounds.json": "4b497f40517b9490f8c64eb170a272522b43f10bcd2f448eca4f838bf459a63d",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-2018-06-21-dodge-and-blood-frenzy-patch-boundaries.json": "e2e26c1cfeb1751e520001dce412b9343ea71b0315c2ae5b81d9c7c3ef605cbe",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-bracelet-september-delta.json": "f989300fbd8e03b76db50818b8192278bb7e7dc56fec0021472c0cf52b775ea2"
+  }
+}

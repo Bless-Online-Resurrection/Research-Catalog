@@ -1,0 +1,2725 @@
+{
+  "story_block": "G08_S01_P05",
+  "client_story_list": [
+    "G08S056",
+    "G08S052",
+    "G08S053",
+    "G08S054",
+    "G08S055",
+    "G08S057"
+  ],
+  "quests": [
+    {
+      "quest_id": "11021",
+      "quest_code": "G08S056",
+      "name_en": "Fellowship of the King",
+      "name_rus_file": "Король степей",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "15",
+      "level_recommended": "17",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "0",
+      "reward_money_client": "0",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "When you told King <font color='#8ff21a'><npcName:G08_Rodrigo></font> that the rebels are conspiring with the Red Masks to subvert Navarra, he said he could not pull back his troops due to the war against the Gnolls. You bid <font color='#8ff21a'><npcName:G08_Rodrigo></font>farewell and was about to leave when a familiar voice called your name. It was <font color='#8ff21a'><npcName:G08_MarcoMorte_02></font>, who said you should talk to <font color='#8ff21a'><npcName:G08_MarcoMorte_02></font> at the Navarra camp to find out what's going on.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_MarcoMorte_02\",\"summary\":\"$*questInfo-G08S056-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11021\",\"name\":\"G08S056\",\"local_name\":\"$*questInfo-G08S056-local_name\",\"level_min\":\"15\",\"level_recommended\":\"17\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S056-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_MarcoMorte_02\",\"summary\":\"$*questInfo-G08S056-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    },
+    {
+      "quest_id": "11022",
+      "quest_code": "G08S052",
+      "name_en": "Fellowship of the King",
+      "name_rus_file": "Король степей",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "15",
+      "level_recommended": "17",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "0",
+      "reward_money_client": "0",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "<font color='#8ff21a'><npcName:G08_MarcoMorte_02></font> said that lighting the beacon would send up a plume of red smoke and make the Gnolls attack blindly, so you should tell King <font color='#8ff21a'><npcName:G08_Rodrigo></font> to lie in ambush and annihilate them when they come charging in. For this plan to work, you must first enter the Gnoll territory and defeat a leader as <font color='#8ff21a'><npcName:G08_MarcoMorte_02></font> said, to get the <font color='#01b6b8'><itemName:G08_Red_Powder></font>. <br>There are three Gnoll territories. You only need to enter one of the territories and defeat the <font color='#ffd200'><npcName:G08_Roughclaw_Gnoll_Boss></font> or the <font color='#ffd200'><npcName:G08_Angrymane_Gnoll_Boss></font> or the <font color='#ffd200'><npcName:G08_Angrymane_Gnoll_Fighter_minimi></font> to get the <font color='#01b6b8'><itemName:G08_Red_Powder></font>.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"G08_Red_Powder\",\"count\":\"1\",\"summary\":\"$*questInfo-G08S052-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11022\",\"name\":\"G08S052\",\"local_name\":\"$*questInfo-G08S052-local_name\",\"level_min\":\"15\",\"level_recommended\":\"17\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S052-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"additional_mapinfo\",\"attributes\":{},\"children\":[{\"tag\":\"TargetNPC\",\"attributes\":{\"npc_type\":\"G08_Angrymane_Gnoll_Fighter_minimi\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]},{\"tag\":\"TargetNPC\",\"attributes\":{\"npc_type\":\"G08_Roughclaw_Gnoll_Boss\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]},{\"tag\":\"TargetNPC\",\"attributes\":{\"npc_type\":\"G08_Angrymane_Gnoll_Boss\",\"obj_index\":\"0\",\"area_type\":\"Normal\"},\"children\":[]}]},{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"drop_item_list\",\"attributes\":{\"npc\":\"G08_Angrymane_Gnoll_Fighter_minimi\",\"item\":\"G08_Red_Powder\",\"count\":\"1\",\"rate\":\"100\"},\"children\":[]},{\"tag\":\"drop_item_list\",\"attributes\":{\"npc\":\"G08_Roughclaw_Gnoll_Boss\",\"item\":\"G08_Red_Powder\",\"count\":\"1\",\"rate\":\"100\"},\"children\":[]},{\"tag\":\"drop_item_list\",\"attributes\":{\"npc\":\"G08_Angrymane_Gnoll_Boss\",\"item\":\"G08_Red_Powder\",\"count\":\"1\",\"rate\":\"100\"},\"children\":[]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"G08_Red_Powder\",\"count\":\"1\",\"summary\":\"$*questInfo-G08S052-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    },
+    {
+      "quest_id": "11023",
+      "quest_code": "G08S053",
+      "name_en": "Fellowship of the King",
+      "name_rus_file": "Король степей",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "15",
+      "level_recommended": "17",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "0",
+      "reward_money_client": "0",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "<font color='#8ff21a'><npcName:G08_MarcoMorte_02></font> told you about a great plan to destroy the Gnoll troops in a single battle. <font color='#8ff21a'><npcName:G08_MarcoMorte_02></font> said that lighting the beacon and sending up a plume of red smoke would make the Gnolls attack blindly, so you should tell King <font color='#8ff21a'><npcName:G08_Rodrigo></font>to lie in ambush and annihilate them when they come charging in. But before that, you did as <font color='#8ff21a'><npcName:G08_MarcoMorte_02></font> said and got the <font color='#01b6b8'><itemName:G08_Red_Powder></font>. Now you need to explain the plan to King <font color='#8ff21a'><npcName:G08_Rodrigo></font> at the Navarra Military Camp.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Rodrigo\",\"summary\":\"$*questInfo-G08S053-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11023\",\"name\":\"G08S053\",\"local_name\":\"$*questInfo-G08S053-local_name\",\"level_min\":\"15\",\"level_recommended\":\"17\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S053-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Rodrigo\",\"summary\":\"$*questInfo-G08S053-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    },
+    {
+      "quest_id": "11024",
+      "quest_code": "G08S054",
+      "name_en": "Fellowship of the King",
+      "name_rus_file": "Король степей",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "16",
+      "level_recommended": "18",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "0",
+      "reward_money_client": "0",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "<font color='#8ff21a'><npcName:G08_MarcoMorte_02></font> wanted to light the beacon, to create a plume of red smoke and provoke the Gnolls, and King <font color='#8ff21a'><npcName:G08_Rodrigo></font> agreed to the plan. To make the Gnolls come together, you must go to the beacon mound at the Navarra Military Camp and set off the red smoke.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"interact\",\"attributes\":{\"prop\":\"G08_Beacon\",\"count\":\"1\",\"summary\":\"$*questInfo-G08S054-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11024\",\"name\":\"G08S054\",\"local_name\":\"$*questInfo-G08S054-local_name\",\"level_min\":\"16\",\"level_recommended\":\"18\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S054-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"offer_list\",\"attributes\":{},\"children\":[{\"tag\":\"item\",\"attributes\":{\"item\":\"G08_Red_Powder_use\",\"count\":\"1\",\"pcclass\":\"none\"},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"interact\",\"attributes\":{\"prop\":\"G08_Beacon\",\"count\":\"1\",\"summary\":\"$*questInfo-G08S054-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    },
+    {
+      "quest_id": "11025",
+      "quest_code": "G08S055",
+      "name_en": "Fellowship of the King",
+      "name_rus_file": "Король степей",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "16",
+      "level_recommended": "18",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "0",
+      "reward_money_client": "0",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "Shortly after, you lit the beacon to create the red smoke, and the Gnolls attacked the camp just like <font color='#8ff21a'><npcName:G08_MarcoMorte_02></font> said. To win the battle, you must defeat the allied forces of Gnolls and Goblins that are swarming into the Navarra Military Camp.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"factionKill\",\"attributes\":{\"count\":\"10\",\"summary\":\"$*questInfo-G08S055-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\",\"faction1\":\"G08_FinalGnolls\",\"faction2\":\"nil\",\"faction3\":\"nil\",\"faction4\":\"nil\",\"faction5\":\"nil\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11025\",\"name\":\"G08S055\",\"local_name\":\"$*questInfo-G08S055-local_name\",\"level_min\":\"16\",\"level_recommended\":\"18\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S055-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"offer_list\",\"attributes\":{},\"children\":[{\"tag\":\"item\",\"attributes\":{\"item\":\"Low_Red_Potion_2\",\"count\":\"5\",\"pcclass\":\"none\"},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"factionKill\",\"attributes\":{\"count\":\"10\",\"summary\":\"$*questInfo-G08S055-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\",\"faction1\":\"G08_FinalGnolls\",\"faction2\":\"nil\",\"faction3\":\"nil\",\"faction4\":\"nil\",\"faction5\":\"nil\"},\"children\":[]}]}]"
+    },
+    {
+      "quest_id": "11026",
+      "quest_code": "G08S057",
+      "name_en": "Fellowship of the King",
+      "name_rus_file": "Король степей",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "16",
+      "level_recommended": "18",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "7330",
+      "reward_money_client": "3258",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "You have annihilated the allied forces of Gnolls and Goblins that attacked the Navarra Military Camp. You must speak to King <font color='#8ff21a'><npcName:G08_Rodrigo></font> at the Navarra Military Camp to bring him the news of victory.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Rodrigo\",\"summary\":\"$*questInfo-G08S057-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Rodrigo\"},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11026\",\"name\":\"G08S057\",\"local_name\":\"$*questInfo-G08S057-local_name\",\"level_min\":\"16\",\"level_recommended\":\"18\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S057-text_objective_summary\",\"reward_money\":\"3258\",\"reward_experience\":\"7330\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Rodrigo\"},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Rodrigo\",\"summary\":\"$*questInfo-G08S057-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    }
+  ],
+  "drops_for_11022": [
+    {
+      "quest_id": "11022",
+      "quest_code": "G08S052",
+      "quest_name_en": "Fellowship of the King",
+      "quest_steam_flag": "true",
+      "npc_code": "G08_Angrymane_Gnoll_Fighter_minimi",
+      "npc_id": "111130",
+      "npc_matches_json": "[{\"id\":\"111130\",\"code\":\"G08_Angrymane_Gnoll_Fighter_minimi\",\"steam_flag\":\"true\"}]",
+      "item_code": "G08_Red_Powder",
+      "item_id": "50124",
+      "item_matches_json": "[{\"id\":\"50124\",\"code\":\"G08_Red_Powder\",\"steam_flag\":\"\"}]",
+      "count_raw": "1",
+      "rate_raw": "100",
+      "source_attributes_json": "{\"npc\":\"G08_Angrymane_Gnoll_Fighter_minimi\",\"item\":\"G08_Red_Powder\",\"count\":\"1\",\"rate\":\"100\"}",
+      "npc_name_en": "Chief of Roughclaw Alliance",
+      "npc_name_rus_file": "Вождь Крепкого Когтя",
+      "item_name_en": "Red Sand",
+      "item_name_rus_file": "Красный песок"
+    },
+    {
+      "quest_id": "11022",
+      "quest_code": "G08S052",
+      "quest_name_en": "Fellowship of the King",
+      "quest_steam_flag": "true",
+      "npc_code": "G08_Roughclaw_Gnoll_Boss",
+      "npc_id": "110044",
+      "npc_matches_json": "[{\"id\":\"110044\",\"code\":\"G08_Roughclaw_Gnoll_Boss\",\"steam_flag\":\"true\"}]",
+      "item_code": "G08_Red_Powder",
+      "item_id": "50124",
+      "item_matches_json": "[{\"id\":\"50124\",\"code\":\"G08_Red_Powder\",\"steam_flag\":\"\"}]",
+      "count_raw": "1",
+      "rate_raw": "100",
+      "source_attributes_json": "{\"npc\":\"G08_Roughclaw_Gnoll_Boss\",\"item\":\"G08_Red_Powder\",\"count\":\"1\",\"rate\":\"100\"}",
+      "npc_name_en": "Roughclaw Leader",
+      "npc_name_rus_file": "Вождь Крепкого Когтя",
+      "item_name_en": "Red Sand",
+      "item_name_rus_file": "Красный песок"
+    },
+    {
+      "quest_id": "11022",
+      "quest_code": "G08S052",
+      "quest_name_en": "Fellowship of the King",
+      "quest_steam_flag": "true",
+      "npc_code": "G08_Angrymane_Gnoll_Boss",
+      "npc_id": "110047",
+      "npc_matches_json": "[{\"id\":\"110047\",\"code\":\"G08_Angrymane_Gnoll_Boss\",\"steam_flag\":\"true\"}]",
+      "item_code": "G08_Red_Powder",
+      "item_id": "50124",
+      "item_matches_json": "[{\"id\":\"50124\",\"code\":\"G08_Red_Powder\",\"steam_flag\":\"\"}]",
+      "count_raw": "1",
+      "rate_raw": "100",
+      "source_attributes_json": "{\"npc\":\"G08_Angrymane_Gnoll_Boss\",\"item\":\"G08_Red_Powder\",\"count\":\"1\",\"rate\":\"100\"}",
+      "npc_name_en": "Angrymane Boss",
+      "npc_name_rus_file": "Вождь Гневной Гривы",
+      "item_name_en": "Red Sand",
+      "item_name_rus_file": "Красный песок"
+    }
+  ],
+  "beacon_prop": [
+    {
+      "prop_id": "11027",
+      "prop_code": "G08_Beacon",
+      "prop_category": "interact",
+      "interaction_type": "gather",
+      "interaction_method": "item",
+      "casting_time_raw": "5",
+      "steam_flag": "true",
+      "quest_links_json": "[{\"quest_id\":\"11024\",\"quest_code\":\"G08S054\",\"source\":\"BlessOnline_Quest_Objective_Props_Factions_20261202.csv\"},{\"quest_id\":\"11024\",\"quest_code\":\"G08S054\",\"source\":\"BlessOnline_Quest_Additional_Objective_IDs_20261202.csv\"}]",
+      "condition_nodes_json": "[{\"tag\":\"interactCondition\",\"attributes\":{},\"children\":[{\"tag\":\"item\",\"attributes\":{\"item_name\":\"G08_Red_Powder_use\",\"count\":\"1\",\"remove\":\"true\"},\"children\":[]},{\"tag\":\"quest\",\"attributes\":{\"quest_condition_type\":\"having\",\"quest_cid\":\"G08S054\",\"objective_index\":\"-1\"},\"children\":[]}]}]",
+      "effect_nodes_json": "[]",
+      "quest_condition_refs_json": "[{\"node\":\"quest\",\"code\":\"G08S054\",\"candidates\":[{\"id\":\"11024\",\"code\":\"G08S054\"}]}]",
+      "source_attributes_json": "{\"prop_id\":\"11027\",\"name\":\"G08_Beacon\",\"name_k\":\"$*propInfo-G08_Beacon-name_k\",\"title\":\"$*propInfo-G08_Beacon-title\",\"title_k\":\"$*propInfo-G08_Beacon-title_k\",\"prop_category\":\"interact\",\"duration\":\"0\",\"description_k\":\"$*propInfo-G08_Beacon-description_k\",\"interact_description\":\"$*propInfo-G08_Beacon-interact_description\",\"can_target\":\"true\",\"interact_type\":\"gather\",\"interact_by_type\":\"item\",\"interact_casting_time\":\"5\",\"gather_data\":\"nil\",\"need_acting_point\":\"0\",\"collision_cylinder_radius\":\"5\",\"collision_cylinder_height\":\"15\",\"icon_index\":\"360002\",\"apply_build\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}"
+    }
+  ],
+  "sources_sha256": {
+    "BlessOnline_Quests_Summary_Expanded_20261202.csv": "fbe086c27774836d48989413cce7460722360490bad0a4c81244f876b9270586",
+    "BlessOnline_Quest_Objectives_20261202.csv": "f45ed785dae68a8454c9f6fa345cb10be8df9b37c982ea80995065e7d8bc0d9e",
+    "BlessOnline_Quest_Client_Reference_20261202.csv": "d8cabbd068914b1c0568db52353fbb084d57f58d0336b4009a77ce823d4e84b6",
+    "BlessOnline_Quest_Item_Drop_Named_20261202.csv": "38678b47ba13bf0d77e5835e5d247d0471b462c3138cd85568027e84406f08a9",
+    "Quest_Prop_Interaction_Conditions_20261202.csv": "6f029cf0ed1eb1c7d8e0280b83dd16a05da18707fc3ef6a3aeb103350153dff2"
+  },
+  "limits": "Порядок — клиентский сюжетный список, не доказанный переход сервера. G08_Red_Powder 50124 и G08_Red_Powder_use 50125 — разные предметы; offer_list этапа 11024 содержит второй. PropCondition указан item remove=true; реальная выдача, расход, шанс и поведение не подтверждены. Rate=100 — исходное поле, его единицы и вероятность не установлены. FactionKill count10 относится к G08_FinalGnolls; серверный зачёт не проверен.",
+  "beacon_fixed_actor_candidates": [
+    {
+      "prop_id": "11027",
+      "prop_code": "G08_Beacon",
+      "prop_steam_flag": "true",
+      "map_file": "LV_G08_LD.umap",
+      "map_sha256": "880c9836f2622cc80d9792eaff24b2a67dade30f0e4d0ba2f07f26d2849b53fd",
+      "volume_export": "1852",
+      "territory": "G08_WesternPrairieNBArmy_prop_001_01",
+      "levelinfo_pos_type": "fixed",
+      "levelinfo_pos": "G08_WesternPrairieNBArmy_prop_001_01_01",
+      "candidate_actor_count": "1",
+      "actor_candidates_json": "[{\"actor_ref\":1303,\"name\":\"G08_WesternPrairieNBArmy_prop_001_01_01\",\"location\":[-93863.8203125,-65651.0234375,1911.8114013671875],\"rotation\":[0,17248,0],\"parent_ref\":1852,\"payload_end\":306,\"payload_size\":306}]",
+      "levelinfo_ancestors_json": "[{\"tag\":\"levelInfo\",\"attributes\":{\"level_id\":\"11270053\",\"name\":\"G08_WesternPrairieNBArmy_prop\",\"worldMap_type\":\"field\",\"field_code_name\":\"Bless_Field_Default\",\"volume_field_code_name\":\"G08_Narbarra\",\"allspawn\":\"true\",\"respawn\":\"true\",\"hide_all_in_instance_field\":\"true\",\"hide_all_in_phase_field\":\"true\"}},{\"tag\":\"territorySpawnDataInfo\",\"attributes\":{\"territory\":\"G08_WesternPrairieNBArmy_prop_001_01\"}},{\"tag\":\"spawnDataInfo\",\"attributes\":{\"objectType\":\"prop\",\"name\":\"\",\"spawnPropType\":\"G08_Beacon\",\"except_from_allspawn\":\"false\",\"pos_type\":\"fixed\",\"pos\":\"G08_WesternPrairieNBArmy_prop_001_01_01\",\"count\":\"1\",\"respawn_time\":\"30\",\"hide_in_instance_field_spawn\":\"false\",\"hide_in_phase_field_spawn\":\"false\",\"share_HP\":\"false\",\"HP_sharing_group_name\":\"\"}}]"
+    }
+  ],
+  "final_gnoll_faction_npc_attributes": [
+    {
+      "npc_id": "110157",
+      "code_name": "G08_Angrymane_Gnoll_Boss_final",
+      "local_name": "$*npcInfo-G08_Angrymane_Gnoll_Boss_final-local_name",
+      "description": "$*npcInfo-G08_Angrymane_Gnoll_Boss_final-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Skilled",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "9",
+      "collision_cylinder_height": "26",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Angrymane_Gnoll_Boss_SK_Firing_02_Lv18",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110158",
+      "code_name": "G08_Roughclaw_Gnoll_Boss_final",
+      "local_name": "$*npcInfo-G08_Roughclaw_Gnoll_Boss_final-local_name",
+      "description": "$*npcInfo-G08_Roughclaw_Gnoll_Boss_final-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Skilled",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "9",
+      "collision_cylinder_height": "23",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Gnoll_A01_SK_03",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110160",
+      "code_name": "G08_Gnoll_Dropout_2_final",
+      "local_name": "$*npcInfo-G08_Gnoll_Dropout_2_final-local_name",
+      "description": "$*npcInfo-G08_Gnoll_Dropout_2_final-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Weak",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "9",
+      "collision_cylinder_height": "21",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Gnoll_Dropout_2_ATK_04_Lv16",
+      "aggressive_type": "defensive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110318",
+      "code_name": "G08_Angrymane_Gnoll_Shaman_last",
+      "local_name": "$*npcInfo-G08_Angrymane_Gnoll_Shaman_last-local_name",
+      "description": "$*npcInfo-G08_Angrymane_Gnoll_Shaman_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Normal",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "9",
+      "collision_cylinder_height": "23",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Angrymane_Gnoll_Shaman_SK_Firing_04_Lv17",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110320",
+      "code_name": "G08_Angrymane_Gnoll_Hunter_last",
+      "local_name": "$*npcInfo-G08_Angrymane_Gnoll_Hunter_last-local_name",
+      "description": "$*npcInfo-G08_Angrymane_Gnoll_Hunter_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Poor",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "10",
+      "collision_cylinder_height": "24",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Angrymane_Gnoll_Hunter_ATK_06_Lv17",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110321",
+      "code_name": "G08_Angrymane_Gnoll_Thief_last",
+      "local_name": "$*npcInfo-G08_Angrymane_Gnoll_Thief_last-local_name",
+      "description": "$*npcInfo-G08_Angrymane_Gnoll_Thief_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Normal",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "10",
+      "collision_cylinder_height": "24",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Angrymane_Gnoll_Thief_ATK_04_Lv17",
+      "aggressive_type": "defensive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110322",
+      "code_name": "G08_Drysand_Slinger_last",
+      "local_name": "$*npcInfo-G08_Drysand_Slinger_last-local_name",
+      "description": "$*npcInfo-G08_Drysand_Slinger_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Weak",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "4",
+      "collision_cylinder_height": "10",
+      "show_condition_phase": "all",
+      "audible_range": "8",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Drysand_Slinger_ATK_01_Lv16 G08_Drysand_Slinger_SK_Firing_01_Lv16",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110323",
+      "code_name": "G08_Drysand_Combat_Soldier_last",
+      "local_name": "$*npcInfo-G08_Drysand_Combat_Soldier_last-local_name",
+      "description": "$*npcInfo-G08_Drysand_Combat_Soldier_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Normal",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "8",
+      "collision_cylinder_height": "18",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Drysand_Combat_Soldier_Lv16",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110325",
+      "code_name": "G08_Roughclaw_Gnoll_Supporter_last",
+      "local_name": "$*npcInfo-G08_Roughclaw_Gnoll_Supporter_last-local_name",
+      "description": "$*npcInfo-G08_Roughclaw_Gnoll_Supporter_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Normal",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "9",
+      "collision_cylinder_height": "23",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Roughclaw_Gnoll_Supporter_C01_SK_05_Lv17",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110326",
+      "code_name": "G08_Drysand_Goblin_Fighter_last",
+      "local_name": "$*npcInfo-G08_Drysand_Goblin_Fighter_last-local_name",
+      "description": "$*npcInfo-G08_Drysand_Goblin_Fighter_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Poor",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "8",
+      "collision_cylinder_height": "18",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Drysand_Goblin_Fighter_Lv16",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110327",
+      "code_name": "G08_Roughclaw_Berserker_last",
+      "local_name": "$*npcInfo-G08_Roughclaw_Berserker_last-local_name",
+      "description": "$*npcInfo-G08_Roughclaw_Berserker_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Normal",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "10",
+      "collision_cylinder_height": "24",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Roughclaw_Berserker_SK_Firing_02_Lv16",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110328",
+      "code_name": "G08_Gnoll_Dropout_2_last",
+      "local_name": "$*npcInfo-G08_Gnoll_Dropout_2_last-local_name",
+      "description": "$*npcInfo-G08_Gnoll_Dropout_2_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Weak",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "9",
+      "collision_cylinder_height": "21",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Gnoll_Dropout_2_ATK_04_Lv16",
+      "aggressive_type": "defensive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110329",
+      "code_name": "G08_Roughclaw_Gnoll_Hunter_last",
+      "local_name": "$*npcInfo-G08_Roughclaw_Gnoll_Hunter_last-local_name",
+      "description": "$*npcInfo-G08_Roughclaw_Gnoll_Hunter_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Poor",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "10",
+      "collision_cylinder_height": "24",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Roughclaw_Gnoll_Hunter_SK_Firing_01_Lv17",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110330",
+      "code_name": "G08_Roughclaw_Gnoll_Fighter_last",
+      "local_name": "$*npcInfo-G08_Roughclaw_Gnoll_Fighter_last-local_name",
+      "description": "$*npcInfo-G08_Roughclaw_Gnoll_Fighter_last-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Normal",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "10",
+      "collision_cylinder_height": "24",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Roughclaw_Gnoll_Fighter_SK_Firing_02_Lv17",
+      "aggressive_type": "defensive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    },
+    {
+      "npc_id": "110341",
+      "code_name": "G08_Roughclaw_Gnoll_Supporter_fight",
+      "local_name": "$*npcInfo-G08_Roughclaw_Gnoll_Supporter_fight-local_name",
+      "description": "$*npcInfo-G08_Roughclaw_Gnoll_Supporter_fight-description",
+      "npc_category": "monster",
+      "merchant_category": "etc",
+      "hate_pvp": "false",
+      "npc_grade": "Normal",
+      "npc_production_category": "Mob_C",
+      "faction": "G08_FinalGnolls",
+      "lego_npc_race": "none",
+      "lego_npc_gender": "none",
+      "collision_cylinder_radius": "9",
+      "collision_cylinder_height": "23",
+      "show_condition_phase": "all",
+      "audible_range": "6",
+      "require_lumena_add_looting": "0",
+      "skill_list": "G08_Roughclaw_Gnoll_Supporter_C01_SK_05_Lv17",
+      "aggressive_type": "aggressive",
+      "level": "18",
+      "validation_check": "true",
+      "hide_category": "0",
+      "taming_chance_in_HP": "nil",
+      "apply_build": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true",
+      "occupation_aggrolist": "false",
+      "mesh_loading": "default",
+      "attack_message": "true"
+    }
+  ],
+  "final_gnoll_levelinfo_refs": [
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_06"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Slinger_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "15",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_06path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_09"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Supporter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_12"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Supporter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_15"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Supporter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_16"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Berserker_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "10",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_40"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Gnoll_Dropout_2_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "15",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_40path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_41"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Gnoll_Dropout_2_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_41path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_50"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Boss_final",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_51"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Fighter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_52"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Supporter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_53"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Supporter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_54"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Supporter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "5",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_55"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Fighter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_56"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Hunter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "3",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_56path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_57"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Gnoll_Dropout_2_final",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "4",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_57path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_58"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Shaman_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "2",
+          "respawn_time": "15",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_58path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_59"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Gnoll_Dropout_2_final",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "10",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_60"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Goblin_Fighter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_61"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Goblin_Fighter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_62"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Goblin_Fighter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_63"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Goblin_Fighter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_64"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Shaman_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "3",
+          "respawn_time": "20",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_85path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_65"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Slinger_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_WestPra_mob_005_65path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_66"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Goblin_Fighter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_WestPra_mob_005_66path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_67"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Goblin_Fighter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_68"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Combat_Soldier_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "7",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_69"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Slinger_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_69path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_70"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Slinger_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_70path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_71"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Supporter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_74"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Drysand_Goblin_Fighter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_80"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Boss_final",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_81"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Thief_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_82"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Thief_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_84"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Thief_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "10",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_005_86"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Shaman_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": "",
+          "pathway_name": "G08_In4westNBarmy_mob_005_86path"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_WesternPrairieNBArmy_NPC_014_60"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Hunter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "1",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_WesternPrairieNBArmy_NPC_014_61"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Hunter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "1",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_WesternPrairieNBArmy_NPC_014_65"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Hunter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "1",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "In4_G08_WestPra_NPC_005_09"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Gnoll_Dropout_2_final",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "In4_G08_WestPra_NPC_005_10"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Gnoll_Dropout_2_final",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "In4_G08_WestPra_NPC_005_11"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Supporter_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "In4_G08_WestPra_NPC_005_12"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Gnoll_Dropout_2_final",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270052",
+          "name": "G08_In4westNBarmy_mob",
+          "worldMap_type": "phaseField",
+          "phase_field_code_name": "Bless_Field_G08_PH4",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "false",
+          "hide_all_in_phase_field": "false"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "In4_G08_WestPra_NPC_005_14"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Angrymane_Gnoll_Thief_last",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    [
+      {
+        "tag": "levelInfo",
+        "attributes": {
+          "level_id": "11270059",
+          "name": "G08_In4westNBarmy_mob_001",
+          "worldMap_type": "field",
+          "field_code_name": "Bless_Field_Default",
+          "volume_field_code_name": "G08_Narbarra",
+          "allspawn": "true",
+          "respawn": "true",
+          "hide_all_in_instance_field": "true",
+          "hide_all_in_phase_field": "true"
+        }
+      },
+      {
+        "tag": "territorySpawnDataInfo",
+        "attributes": {
+          "territory": "G08_In4westNBarmy_mob_001_06"
+        }
+      },
+      {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Roughclaw_Gnoll_Supporter_fight",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "60",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ]
+  ],
+  "additional_sources_sha256": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2",
+    "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Prop_Fixed_Actor_Candidates_20261202.csv": "a84a0e65b0b5f0a4249eb2eafebdfe70b3c17b356cf285dcb67b5e054fb2b7bc"
+  },
+  "additional_limits": "Список по полю faction в NPCInfo — кандидаты, а не доказательство, что все виды реально появляются и засчитываются; LevelInfo содержит исходные области/условия. Fixed актор костра — исходная карта, координаты без подтверждённого world-transform; игровая активация не проверена.",
+  "faction_placement_world_breakdown": {
+    "phase_info_xml": [
+      "<ns0:phaseFieldInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:phase_field_id=\"11003\" ns0:code_name=\"Bless_Field_G08_PH4\" ns0:name_k=\"$*phaseFieldInfo-Bless_Field_G08_PH4-name_k\" ns0:description_k=\"$*phaseFieldInfo-Bless_Field_G08_PH4-description_k\" ns0:worldMap_id=\"Bless_P\" ns0:volume=\"G08_WesternPrairieNBArmy_INS04\">\n    <ns0:transition_FX ns0:inoutType=\"in\" ns0:TransitionFX=\"2\" />\n    <ns0:transition_FX ns0:inoutType=\"out\" ns0:TransitionFX=\"2\" />\n  </ns0:phaseFieldInfo>\n  "
+    ],
+    "worldinfo_path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\WorldInfo.xml",
+    "sha256": "68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa",
+    "records": [
+      {
+        "world_type": "phaseField",
+        "phase": "Bless_Field_G08_PH4",
+        "count": 43
+      },
+      {
+        "world_type": "field",
+        "phase": "",
+        "count": 1
+      }
+    ],
+    "limits": "Число — записи источника, не число одновременно живых NPC. Реализация выбора мира и активации фазы неизвестна. Нельзя выдавать фазовые записи за обычные полевые точки."
+  },
+  "beacon_cinematic": {
+    "cinematic_id": 220,
+    "code": "CIN220_G08_Battle",
+    "condition": "completeQuest G08S054 / 11024",
+    "time_raw": 52,
+    "xml": [
+      "<ns0:CinematicInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:cinematic_id=\"220\" ns0:code_name=\"CIN220_G08_Battle\" ns0:cinematic_name=\"CIN220_G08_Battle\" ns0:time=\"52\" ns0:can_repeat=\"false\" ns0:hide=\"true\" ns0:can_skip=\"true\">\n    <ns0:condition>\n      <ns0:completeQuest ns0:quest_type=\"G08S054\" />\n    </ns0:condition>\n  </ns0:CinematicInfo>\n  "
+    ],
+    "source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\CinematicInfo.xml",
+    "sha256": "917dd4b00bfb6e48412f445e46694495bf82c7a1d9786a780639d19733138651",
+    "limitations": "Клиентская настройка заставки не доказывает автоматическое включение фазы PH4, доставку события, длительность в секундах или её успешное воспроизведение."
+  },
+  "phase_link_search": {
+    "scope": "Поиск имён Bless_Field_G08_PH4 и G08_WesternPrairieNBArmy_INS04 по выгруженным clientdata-xml",
+    "found_in": [
+      "WorldInfo.xml",
+      "LevelInfo.xml"
+    ],
+    "limits": "Это не исключает условия в других ресурсах или на сервере; явная связь completion костра с фазой не найдена."
+  },
+  "red_sand_gnoll_placement": {
+    "source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+    "sha256": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2",
+    "records": [
+      [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270005",
+            "name": "G08_BarrLanSouBH_mob_008",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanSouBH_mob_008_10"
+          }
+        },
+        {
+          "tag": "spawnDataInfo",
+          "attributes": {
+            "objectType": "npc",
+            "name": "",
+            "spawnNpcType": "G08_Roughclaw_Gnoll_Boss",
+            "except_from_allspawn": "false",
+            "pos_type": "random",
+            "count": "3",
+            "respawn_time": "30",
+            "hide_in_instance_field_spawn": "false",
+            "hide_in_phase_field_spawn": "false",
+            "share_HP": "false",
+            "HP_sharing_group_name": ""
+          }
+        }
+      ],
+      [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270005",
+            "name": "G08_BarrLanSouBH_mob_008",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanSouWLH_mob_009_01"
+          }
+        },
+        {
+          "tag": "spawnDataInfo",
+          "attributes": {
+            "objectType": "npc",
+            "name": "",
+            "spawnNpcType": "G08_Angrymane_Gnoll_Boss",
+            "except_from_allspawn": "false",
+            "pos_type": "random",
+            "count": "3",
+            "respawn_time": "30",
+            "hide_in_instance_field_spawn": "false",
+            "hide_in_phase_field_spawn": "false",
+            "share_HP": "false",
+            "HP_sharing_group_name": ""
+          }
+        }
+      ],
+      [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270006",
+            "name": "G08_BarrLanSouGo_mob_007",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "true"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanSouGo_mob_007_15"
+          }
+        },
+        {
+          "tag": "spawnDataInfo",
+          "attributes": {
+            "objectType": "npc",
+            "name": "",
+            "spawnNpcType": "G08_Angrymane_Gnoll_Fighter_minimi",
+            "except_from_allspawn": "false",
+            "pos_type": "random",
+            "count": "3",
+            "respawn_time": "30",
+            "hide_in_instance_field_spawn": "false",
+            "hide_in_phase_field_spawn": "false",
+            "share_HP": "false",
+            "HP_sharing_group_name": ""
+          }
+        }
+      ],
+      [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270061",
+            "name": "G08_In5BarrLanSouGo_prop_007",
+            "worldMap_type": "instantField",
+            "instant_field_code_name": "Bless_Field_G08_IN11",
+            "volume_field_code_name": "G08_Narbarra",
+            "instant_field_stage_index": "1",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanSouGo_mob_007_15"
+          }
+        },
+        {
+          "tag": "spawnDataInfo",
+          "attributes": {
+            "objectType": "npc",
+            "name": "",
+            "spawnNpcType": "G08_Angrymane_Gnoll_Fighter_minimi",
+            "except_from_allspawn": "false",
+            "pos_type": "random",
+            "count": "3",
+            "respawn_time": "30",
+            "hide_in_instance_field_spawn": "false",
+            "hide_in_phase_field_spawn": "false",
+            "share_HP": "false",
+            "HP_sharing_group_name": ""
+          }
+        }
+      ],
+      [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270064",
+            "name": "G08_In5BarrLanSouGo_mob_007",
+            "worldMap_type": "phaseField",
+            "phase_field_code_name": "Bless_Field_G08_PH5",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "false",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanSouGo_mob_007_15"
+          }
+        },
+        {
+          "tag": "spawnDataInfo",
+          "attributes": {
+            "objectType": "npc",
+            "name": "",
+            "spawnNpcType": "G08_Angrymane_Gnoll_Fighter_minimi",
+            "except_from_allspawn": "false",
+            "pos_type": "random",
+            "count": "3",
+            "respawn_time": "30",
+            "hide_in_instance_field_spawn": "false",
+            "hide_in_phase_field_spawn": "false",
+            "share_HP": "false",
+            "HP_sharing_group_name": ""
+          }
+        }
+      ]
+    ],
+    "limits": "Записи размещения не доказывают одновременный спавн или доступность; клиентские drop rate сырые, единицы неизвестны. Реальная добыча, фаза, координаты и серверный зачёт не подтверждены."
+  }
+}

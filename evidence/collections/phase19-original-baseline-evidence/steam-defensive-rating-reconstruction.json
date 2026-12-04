@@ -1,0 +1,2831 @@
+{
+  "target": "Bless Online Steam 3910747",
+  "scope": "Контрольные расчёты сырых рейтингов защиты и набора вторичных полей по исходным панелям.",
+  "pinned_sources": [
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase7-original-node-cache/original-parameter-growth-cooked-inputs.json",
+      "sha256": "2fdd8b16e6b941648edd6e58faa9ae43873e491b629f5594d7d4a50ee6076f8e"
+    }
+  ],
+  "toughness": {
+    "base_formula": "Raw = Armor/4 + class_vitality_factor × Vitality. Armor и Vitality эффективные.",
+    "overlay_candidate": "floor((Raw + direct_rating) × (1 + percent_rating/100)). Общий порядок проверен в представленных состояниях.",
+    "guardian_original_effect": {
+      "stance_id": 140002,
+      "status_id": 1410004,
+      "xml_line": 38570,
+      "rc_resist_rating_percent": 40,
+      "armor_percent": -10
+    },
+    "class_cases": {
+      "guardian": {
+        "vitality_factor": [
+          1,
+          1
+        ],
+        "cases": [
+          {
+            "level": 17,
+            "armor": 760,
+            "vitality": 248,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 40,
+            "observed": 613,
+            "predicted": 613,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level17-18-jun2018-aspen-expanded-info.json",
+              "sha256": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718"
+            }
+          },
+          {
+            "level": 18,
+            "armor": 831,
+            "vitality": 246,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 40,
+            "observed": 635,
+            "predicted": 635,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level17-18-jun2018-aspen-expanded-info.json",
+              "sha256": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718"
+            }
+          },
+          {
+            "level": 18,
+            "armor": 921,
+            "vitality": 255,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 40,
+            "observed": 679,
+            "predicted": 679,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level17-18-jun2018-aspen-expanded-info.json",
+              "sha256": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718"
+            }
+          }
+        ],
+        "condition": "Все три кадра сходятся с +40% к Toughness. В оригинале Combat Stance CID140002 даёт этот процент вместе с −10% Physical Defense. Выбор данной стойки в кадре остаётся выводом по совпадению, а не прочитанной подписью. Модель использует отображаемый Armor после его собственных изменений."
+      },
+      "berserker": {
+        "vitality_factor": [
+          1,
+          2
+        ],
+        "cases": [
+          {
+            "level": 45,
+            "armor": 2982,
+            "vitality": 445,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 968,
+            "predicted": 968,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-expanded-info-before-after.png",
+              "sha256": "0bd1df931d15e3f3ae7266ed5bd5b21f24a52398299dc72f89cba9fef09bb3ee"
+            }
+          },
+          {
+            "level": 45,
+            "armor": 2222,
+            "vitality": 420,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 765,
+            "predicted": 765,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-expanded-info-before-after.png",
+              "sha256": "0bd1df931d15e3f3ae7266ed5bd5b21f24a52398299dc72f89cba9fef09bb3ee"
+            }
+          },
+          {
+            "level": 50,
+            "armor": 9598,
+            "vitality": 1029,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 2954,
+            "predicted": 2914,
+            "remaining_direct_or_other": 40,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-bracelet-september-delta.json",
+              "sha256": "f989300fbd8e03b76db50818b8192278bb7e7dc56fec0021472c0cf52b775ea2"
+            }
+          }
+        ],
+        "condition": "Два снимка ABLove сходятся напрямую. На финальном Narg остаётся +40, точный источник не показан. В исходном дереве существуют узлы такой величины."
+      },
+      "assassin": {
+        "vitality_factor": [
+          1,
+          2
+        ],
+        "cases": [
+          {
+            "level": 35,
+            "armor": 1361,
+            "vitality": 329,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 504,
+            "predicted": 504,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-lv35-frenzy-gear-normalization-20261119.json",
+              "sha256": "05de094608ea673cd64012f99f249cdb70b668723dbc37ae3e1d8325f32094e8"
+            }
+          },
+          {
+            "level": 35,
+            "armor": 1576,
+            "vitality": 340,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 564,
+            "predicted": 564,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-lv35-frenzy-gear-normalization-20261119.json",
+              "sha256": "05de094608ea673cd64012f99f249cdb70b668723dbc37ae3e1d8325f32094e8"
+            }
+          },
+          {
+            "level": 35,
+            "armor": 1576,
+            "vitality": 334,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 561,
+            "predicted": 561,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-lv35-frenzy-gear-normalization-20261119.json",
+              "sha256": "05de094608ea673cd64012f99f249cdb70b668723dbc37ae3e1d8325f32094e8"
+            }
+          }
+        ],
+        "condition": "Три состояния PERI, включая сломанную основную руку и другие кольца, дают те же коэффициенты."
+      },
+      "ranger": {
+        "vitality_factor": [
+          1,
+          2
+        ],
+        "cases": [
+          {
+            "level": 45,
+            "armor": 2190,
+            "vitality": 409,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 752,
+            "predicted": 752,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level45-june2018-steam-info-hp-conversion.json",
+              "sha256": "dce0014ff1213c07bed978b91750b50e1b2e22dc61bd07d055958b04a4ffb7b1"
+            }
+          },
+          {
+            "level": 45,
+            "armor": 1656,
+            "vitality": 415,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 621,
+            "predicted": 621,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level45-june2018-steam-info-hp-conversion.json",
+              "sha256": "dce0014ff1213c07bed978b91750b50e1b2e22dc61bd07d055958b04a4ffb7b1"
+            }
+          },
+          {
+            "level": 50,
+            "armor": 4985,
+            "vitality": 727,
+            "known_or_candidate_flat": 40,
+            "known_or_candidate_percent": 0,
+            "observed": 1649,
+            "predicted": 1649,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-character-info.json",
+              "sha256": "cb59aac63cdadb01f77c75825c9fbe9cf7c66ba3c6bd0ae48f190a86ce2d3ab1"
+            }
+          }
+        ],
+        "condition": "Две исторические панели и финальный кадр Hirundo сходятся. У Hirundo на Abilities видны +40 Toughness."
+      },
+      "mage": {
+        "vitality_factor": [
+          0,
+          1
+        ],
+        "cases": [
+          {
+            "level": 31,
+            "armor": 1018,
+            "vitality": 229,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 254,
+            "predicted": 254,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level31-june2018-elwin-gear-swap-primary-control.json",
+              "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+            }
+          },
+          {
+            "level": 31,
+            "armor": 2295,
+            "vitality": 229,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 573,
+            "predicted": 573,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level31-june2018-elwin-gear-swap-primary-control.json",
+              "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+            }
+          }
+        ],
+        "condition": "Смена всех семи доспехов оставляет Vitality=229. Оба значения совпадают с четвертью Armor. Отдельный вклад меняющейся Vitality этим опытом не проверен. Armor в обоих состояниях восстановлен по вещам."
+      },
+      "paladin": {
+        "vitality_factor": [
+          1,
+          1
+        ],
+        "cases": [
+          {
+            "level": 18,
+            "armor": 1043,
+            "vitality": 310,
+            "known_or_candidate_flat": 0,
+            "known_or_candidate_percent": 0,
+            "observed": 570,
+            "predicted": 570,
+            "remaining_direct_or_other": 0,
+            "snapshot": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-final-steam-stat-panel.json",
+              "sha256": "a13c586ad44b94955ff028059603edd1dcca178b2da87be4f582ea0c2edbc902"
+            }
+          }
+        ],
+        "condition": "Точка Lv18 даёт 570. Это одна абсолютная панель с известным комплектом."
+      }
+    },
+    "rounding_evidence": "У ABLove 2982/4 + 445/2 = 968. По отдельности усечённые вклады дали бы 967.",
+    "output_boundary": "RCResistChance отдельно. Разбор рейтинга не задаёт перевод в шанс сопротивления."
+  },
+  "ranger_level50_secondary_control": {
+    "source_scope": "Hirundo, Lv50, Gear Score 23742, видео опубликовано 26.06.2019 в финальном окне Steam",
+    "refs": [
+      {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-character-info.json",
+        "sha256": "cb59aac63cdadb01f77c75825c9fbe9cf7c66ba3c6bd0ae48f190a86ce2d3ab1"
+      },
+      {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-tactic-abilities.png",
+        "sha256": "0c429cf562dc4180f278767de1ba1e5fe72925a74f35bbe60e0c51c510979c4d"
+      },
+      {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-equipment-tooltip-frames.png",
+        "sha256": "5dae405fca49f1967db576c678f4b03016798fabf8988ff80c219c94f0075bf2"
+      },
+      {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-equipment-reconciliation.json",
+        "sha256": "3bfb0cb20b51839b166b17765adf506cf0573637196ede06617829a9e681c032"
+      }
+    ],
+    "stability": 143,
+    "buildup": [
+      {
+        "field": "CriticalRating",
+        "derived": 107,
+        "inputs": [
+          91,
+          62,
+          20
+        ],
+        "labels": [
+          "Lion Pattern",
+          "Crow Pattern",
+          "Abilities"
+        ],
+        "observed": 280,
+        "predicted": 280
+      },
+      {
+        "field": "HasteRating",
+        "derived": 107,
+        "inputs": [
+          60,
+          91,
+          91,
+          80
+        ],
+        "labels": [
+          "Bracelet of Fury +4",
+          "Tarasos stage 10",
+          "Tarasos stage 40",
+          "Abilities"
+        ],
+        "observed": 429,
+        "predicted": 429
+      },
+      {
+        "field": "HitRating",
+        "derived": 0,
+        "inputs": [
+          62,
+          30
+        ],
+        "labels": [
+          "Wolf Pattern",
+          "Abilities"
+        ],
+        "observed": 92,
+        "predicted": 92
+      },
+      {
+        "field": "BlockRating",
+        "derived": 0,
+        "inputs": [
+          60
+        ],
+        "labels": [
+          "Rock Pattern"
+        ],
+        "observed": 60,
+        "predicted": 60
+      },
+      {
+        "field": "RCResistRating",
+        "derived": 1609,
+        "inputs": [
+          40
+        ],
+        "labels": [
+          "Abilities"
+        ],
+        "observed": 1649,
+        "predicted": 1649
+      }
+    ],
+    "note": "Рейтинги и фактические шансы раздельны. BlockRating от вещи отображается у Лучника, а исходное описание пассивного блока остаётся классовым."
+  },
+  "spell_resist_rating_candidate": {
+    "expression": "floor(9 × (Intelligence + Wisdom) / 32) + direct_resist_rating",
+    "compatible_coefficient_interval_if_listed_direct_bonuses_complete": {
+      "lower_inclusive": "16/57",
+      "upper_exclusive": "80/283"
+    },
+    "status": "Кандидат реконструкции отдельных классов. Данные о полном наборе прямых бонусов и иных модификаторах нужны для утверждения универсальности.",
+    "cases": [
+      {
+        "class": "ranger",
+        "level": 50,
+        "intelligence": 31,
+        "wisdom": 31,
+        "conditional_direct_rating": 237,
+        "observed": 254,
+        "predicted": 254,
+        "condition": "+200 Resistance в Abilities, +37 от четырёх вещей. Совпадение вида рейтинга +200 с Magic Resistance входит в модель.",
+        "source": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-character-info.json",
+          "sha256": "cb59aac63cdadb01f77c75825c9fbe9cf7c66ba3c6bd0ae48f190a86ce2d3ab1"
+        }
+      },
+      {
+        "class": "assassin",
+        "level": 35,
+        "intelligence": 24,
+        "wisdom": 24,
+        "conditional_direct_rating": 17,
+        "observed": 30,
+        "predicted": 30,
+        "condition": "+17 от Prudent 4/7 в восстановленном комплекте.",
+        "source": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-lv35-frenzy-gear-normalization-20261119.json",
+          "sha256": "05de094608ea673cd64012f99f249cdb70b668723dbc37ae3e1d8325f32094e8"
+        }
+      },
+      {
+        "class": "mage",
+        "level": 31,
+        "intelligence": 234,
+        "wisdom": 49,
+        "conditional_direct_rating": 0,
+        "observed": 79,
+        "predicted": 79,
+        "condition": "Состояние с робой. Прямых прибавок к рейтингу в модели нет.",
+        "source": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level31-june2018-elwin-gear-swap-primary-control.json",
+          "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+        }
+      },
+      {
+        "class": "mage",
+        "level": 31,
+        "intelligence": 146,
+        "wisdom": 137,
+        "conditional_direct_rating": 0,
+        "observed": 79,
+        "predicted": 79,
+        "condition": "Смена роб на тяжёлые доспехи перераспределяет INT и WIS при той же сумме.",
+        "source": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level31-june2018-elwin-gear-swap-primary-control.json",
+          "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+        }
+      },
+      {
+        "class": "paladin",
+        "level": 18,
+        "intelligence": 41,
+        "wisdom": 130,
+        "conditional_direct_rating": 0,
+        "observed": 48,
+        "predicted": 48,
+        "condition": "Нет числовой контрольной пары со снятием прямого бонуса.",
+        "source": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-final-steam-stat-panel.json",
+          "sha256": "a13c586ad44b94955ff028059603edd1dcca178b2da87be4f582ea0c2edbc902"
+        }
+      }
+    ],
+    "class_boundary": "PCParam 236–237 выделяет Стража и Берсерка по Magic Resistance. Их нельзя включать в этот числовой ряд по остальным четырём."
+  },
+  "physical_parry_rating_candidate": {
+    "class": "berserker",
+    "expression": "floor(19 × effective Strength / 16) + direct ParryRating",
+    "perturbations": [
+      {
+        "source": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-expanded-info-before-after.png",
+          "sha256": "0bd1df931d15e3f3ae7266ed5bd5b21f24a52398299dc72f89cba9fef09bb3ee"
+        },
+        "strength": [
+          406,
+          443
+        ],
+        "observed_parry": [
+          644,
+          688
+        ],
+        "inferred_invariant_flat": [
+          162,
+          162
+        ],
+        "predicted_delta": 44,
+        "observed_delta": 44,
+        "known_kept_rating": {
+          "retained_Breastplate_Waterfall_pattern": 60,
+          "retained_4_worn_pieces": 27,
+          "Abilities": 40
+        },
+        "conditions": "Сняты плечи и перчатки. В их подсказках +37 Strength суммарно. Предметы не добавляют Parry напрямую, порог 4 частей сохраняется."
+      },
+      {
+        "source": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-bracelet-september-delta.json",
+          "sha256": "f989300fbd8e03b76db50818b8192278bb7e7dc56fec0021472c0cf52b775ea2"
+        },
+        "strength": [
+          1372,
+          1422
+        ],
+        "observed_parry": [
+          2078,
+          2137
+        ],
+        "inferred_invariant_flat": [
+          449,
+          449
+        ],
+        "predicted_delta": 59,
+        "observed_delta": 59,
+        "known_kept_rating": {},
+        "conditions": "Браслет меняет Strength на +50. Raw ParryRating отсутствует в его разобранных параметрах."
+      }
+    ],
+    "older_equipment_source": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-armor-tooltips-1.png",
+      "sha256": "286cab409f6a984169ec7d8511c96dd6ee783e2fa1c7523fe547a4bfbc90ce2c"
+    },
+    "status": "19/16 даёт одинаковый остаток для крайних кадров обеих пар. Третья панель ABLove исключает этот точный коэффициент при усечении. Уточнённый диапазон дан в parry_three_point_and_secondary_control."
+  },
+  "parry_three_point_and_secondary_control": {
+    "character": "Berserker ABLove, level 45, three consecutive gear configurations",
+    "points": [
+      {
+        "strength": 443,
+        "hit_rating": 134,
+        "parry_rating": 688,
+        "vitality": 445,
+        "armor": 2982,
+        "toughness": 968
+      },
+      {
+        "strength": 426,
+        "hit_rating": 72,
+        "parry_rating": 668,
+        "vitality": 434,
+        "armor": 2526,
+        "toughness": 848
+      },
+      {
+        "strength": 406,
+        "hit_rating": 10,
+        "parry_rating": 644,
+        "vitality": 420,
+        "armor": 2222,
+        "toughness": 765
+      }
+    ],
+    "middle_frame": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-intermediate-hit-and-parry.png",
+      "sha256": "0d26d5246e61eb381db0fba7a6c66644533df9d2c41e72a4432e0579b9f70d6a",
+      "observed": "6/7 Valiant armor, hand remains equipped, tooltip +62 Hit and active four-piece +27 Parry. No HitChance tooltip."
+    },
+    "source_media": {
+      "path": "J:/Relocated/Temp/Bless-Final-Source-3910747-20261120/rating-ablove-75.ts",
+      "sha256": "5bd7ec999e64950039511dc5f972cf11c822bd1633143c7dc0110f3a1c808b4c",
+      "generated_frame": "20-second input seek, 3 fps, select post-decimation index 18, crop 978:850:3:68"
+    },
+    "known_advanced_armor_weight_effects": {
+      "213324": "heavy 5 pieces, direct ParryChance +3 percentage points and RCResistChance +2",
+      "213325": "heavy 6 pieces, direct ParryChance +4 percentage points and RCResistChance +2",
+      "213326": "heavy 7 pieces, direct ParryChance +5 percentage points, RCResistChance +3 and HP/AttackPower modifiers"
+    },
+    "joint_models": {
+      "earlier_endpoint_only_expression": "floor(19×Strength/16)+162 yields 667 in the middle state, observed 668",
+      "nearest_at_19_over_16": "fits ABLove, misses upper Kurama by 1 with constant within-pair offset",
+      "example_shared_coefficient": 1.187,
+      "strength_112_candidates_truncation": [
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "strength_112_candidates_nearest": [
+        131,
+        132,
+        133,
+        134
+      ],
+      "limits": "The selected coefficients assume that the flat bonus is unchanged within each series and can differ across characters. The effect of levels and absolute base remain unresolved."
+    },
+    "report": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/STEAM-3910747-PARRY-RATING-CHANCE-AND-AMOUNT.md"
+  },
+  "passive_dodge_rating_candidates": {
+    "status": "Предварительные коэффициенты по группам. Показаны точки, где модель сходится; другие классы требуют отдельных измерений.",
+    "guardian_and_berserker": {
+      "expression": "round_half_up(Agility/4) + direct DodgeRating",
+      "guardian_points": [
+        [
+          27,
+          7
+        ],
+        [
+          28,
+          7
+        ],
+        [
+          22,
+          6
+        ]
+      ],
+      "berserker_points": [
+        [
+          42,
+          11
+        ],
+        [
+          42,
+          11
+        ]
+      ],
+      "sources": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level17-18-jun2018-aspen-expanded-info.json",
+          "sha256": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718"
+        },
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-aari-june2018-expanded-info-and-tactic.png",
+          "sha256": "75b995c28f373bf7d29e1902ba60486654d9e45c761180d8f1e800de154a18a2"
+        },
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-expanded-info-before-after.png",
+          "sha256": "0bd1df931d15e3f3ae7266ed5bd5b21f24a52398299dc72f89cba9fef09bb3ee"
+        }
+      ],
+      "rounding_boundary": "Эти случаи допускают как ближайшее целое с половиной вверх, так и округление вверх. В ABLove и Aari Agility одинаковая."
+    },
+    "mage": {
+      "expression": "round_half_up(Agility/8) + direct DodgeRating",
+      "points": [
+        [
+          29,
+          4
+        ],
+        [
+          29,
+          4
+        ]
+      ],
+      "source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level31-june2018-elwin-gear-swap-primary-control.json",
+        "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+      },
+      "limits": "Два кадра одного персонажа. Значение Agility не меняется."
+    },
+    "paladin": {
+      "intrinsic_passive_dodge": 0,
+      "support": "ENG PCParam, подпись Dodge для Паладина, и показание 0 на финальной панели."
+    }
+  },
+  "critical_rating_to_displayed_chance_control": {
+    "class": "Assassin",
+    "level": 45,
+    "gear_score": 16187,
+    "source": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=197s",
+    "stat_panel_capture": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-character-info-20261119.json",
+      "sha256": "ff43719a0802abf17af8695748b6d6a0e478e20b4fe76203f003f1d766085f19"
+    },
+    "tooltip": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-character-info-20261119-critical-hit-tooltip.png",
+      "sha256": "2ed39e751f53bee61148e47300bf4484c6e157da7f8d4230569b0ddb90f364a8"
+    },
+    "displayed_rating": 270,
+    "displayed_chance_percent": 9.28,
+    "displayed_damage_multiplier": 2.3,
+    "steam_window": "Оригинальная Steam-версия, август 2018. Хеш клиента в кадре отсутствует.",
+    "rounding_interval_before_ui_render": [
+      0.09275,
+      0.09285
+    ],
+    "rounding_scope": "При двух десятичных знаках наблюдаемые 9,28% дают интервал для доли. Точное поведение форматтера на границе интервала отдельно не установлено.",
+    "equipment_scope": "Семь средних доспехов подтверждаются шестью индивидуальными карточками и видимым счётчиком 7/7. Исходные строки 3910747 показывают прямые прибавки экипировки. Другая экипировка, временные эффекты и равенство этих чисел августовской ревизии остаются неопределёнными.",
+    "unleashed_control": {
+      "source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/donor-conversions/formula-catalog.json",
+        "sha256": "2f61cc41019afd227df6e6248ae10b7e8f6360e31fdc0a773b44580833d09e43"
+      },
+      "formula_id": "pc_critical_rating_modifier_base",
+      "original_xml_translation": "Уровень 45 V3 имеет item_lv=4936. При подстановке Rating=270, max(0.05 × 270 / 4936, 0.01) = 0.01.",
+      "scope": "1% — донорская база до модификаторов. Снимок Original 9,28% отражает экипированного персонажа. Эти два значения нельзя сравнивать как одинаковые состояния."
+    },
+    "limits": "Числовой контроль применим к итоговому значению, показанному в панели. Для восстановления формулы нужны независимые точки со сменой Rating при известном наборе прямых прибавок к CriticalChance.",
+    "identified_medium_armor_control": {
+      "set_id": 400095,
+      "item_ids": [
+        21540141,
+        21540142,
+        21540143,
+        21540144,
+        21540145,
+        21540146,
+        21540147
+      ],
+      "iteminfo_lines": [
+        54967,
+        54983,
+        54999,
+        55015,
+        55031,
+        55047,
+        55063
+      ],
+      "source_six_scrolls": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-vindice-six-armor-pieces-identifiability-20261119.json",
+        "sha256": "5875764a5841dd1af7f852a2d4ac307c876050aed5420f345c0c592093ec9d22"
+      },
+      "source_belt": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-vindice-icon-aliases-belt-pool-control-20261119.json",
+        "sha256": "d194683d824cb073b5ebba1fcd9508295add79aa1e1a8b6602253d287e6a1695"
+      },
+      "source_original_sets": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase17-original-equipment-sets/original-equipment-set-effects.json",
+        "sha256": "8ea8d13f9f2dd7f2b15882a3779b0d45cce6d46d21d1e083e9e4cfc1073ddac5"
+      },
+      "source_weight_condition": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase2-source-reconciliation/class-constant-effect-links.json",
+        "sha256": "158eb0e49f475bae784425347dacc26834b1654c0718da8f6d8ff73cbb5b753b"
+      },
+      "source_release_notes": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1533880904",
+      "known_conditionals_3910747": [
+        {
+          "source": "PCInfo.xml:4019, AbnormalStatusInfo.xml:2267–2271",
+          "condition": "advanced, seven medium pieces",
+          "cid": 350170,
+          "critical_chance_additive": 0.02,
+          "critical_power_additive": 0.1
+        },
+        {
+          "source": "4-piece set400095, AbnormalStatusInfo.xml:8277",
+          "condition": "four-piece set effect active",
+          "cid": 7410410,
+          "critical_power_additive": 0.1,
+          "dodge_rating_additive": 37
+        },
+        {
+          "source": "7-piece set400095, AbnormalStatusInfo.xml:8281",
+          "condition": "seven-piece set effect active",
+          "cid": 7410420,
+          "dodge_rating_additive": 37
+        }
+      ],
+      "conditional_critical_chance_residual_percent": 7.28,
+      "conditional_critical_chance_residual_fraction_interval": [
+        0.07275,
+        0.07285
+      ],
+      "conditional_critical_multiplier_residual_with_both_effects": 2.1,
+      "scope": "Остатки рассчитаны при применении названных строк из 3910747 к историческому снимку. 7,28% пока включает базовую функцию рейтинга и любые другие прямые прибавки. 2,10 включает остальные источники множителя. Активность в кадре отдельных эффектов комплекта и суммирование весового бонуса с комплектом не изолированы."
+    }
+  },
+  "hit_rating_to_displayed_accuracy_control": {
+    "target_field": "PawnParam3rd.HitChance",
+    "class": "Berserker",
+    "character": "ABLove",
+    "level": 45,
+    "source": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=93s",
+    "source_window": "Steam build v1.2.0.1 по названию записи, 1 июля 2018. Для 3910747 это исторический контроль.",
+    "segment": {
+      "video_id": "Hgh_hv6Yeig",
+      "start_seconds": 70.933,
+      "end_seconds": 126.667,
+      "sha256": "5bd7ec999e64950039511dc5f972cf11c822bd1633143c7dc0110f3a1c808b4c"
+    },
+    "observations": [
+      {
+        "video_second_approx": 94,
+        "gear_score": 9648,
+        "hit_rating": 134,
+        "displayed_accuracy_percent": 100.0,
+        "tooltip_observed": true
+      },
+      {
+        "video_second_approx": 97,
+        "hit_rating": 72,
+        "displayed_accuracy_percent": null,
+        "tooltip_observed": false
+      },
+      {
+        "video_second_approx": 102,
+        "gear_score": 8317,
+        "hit_rating": 10,
+        "displayed_accuracy_percent": 96.99,
+        "tooltip_observed": true
+      }
+    ],
+    "low_reading_before_display_interval_fraction": [
+      0.96985,
+      0.96995
+    ],
+    "100_percent_boundary": "100,00% — показание интерфейса. Без сырого float даже оно не различает точные 1,0 и округлённые близкие значения.",
+    "equipment_delta": {
+      "rating_per_removed_wolf_pattern": 62,
+      "removed_wolf_patterns": 2,
+      "total_observed_delta": -124
+    },
+    "remaining_10_source": "Панель Tactic содержит +10 Hit. Сумма учтённых источников 2×62+10 воспроизводит стартовые 134. После снятия обеих вещей осталось 10.",
+    "scope": "Числовая пара от одного героя с неизменным уровнем, оружием и тактикой. Промежуточный рейтинг 72 читается, но процент на нём не открыт. Из двух крайних точек нельзя получить начальную вероятность, коэффициент, нижний порог или формулу магической точности. Пара точно фиксирует наблюдаемое уменьшение на 3,01 процентного пункта.",
+    "independent_ranger_100_percent_check": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level45-june2018-steam-info-hp-conversion.json",
+      "sha256": "dce0014ff1213c07bed978b91750b50e1b2e22dc61bd07d055958b04a4ffb7b1"
+    },
+    "stat_and_item_provenance": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-original-primary-growth-july-lv45-reconciliation.json",
+      "sha256": "50f762fd51888c84eac1a1cf7894db425ed35fca4955b54f5dd30b9bb8ab4707"
+    },
+    "paired_tooltips": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-rating-hit-ablove-controlled-tooltips.png",
+      "sha256": "c10e6995b795f0f87b0ddadaaabe426dee8355b3d771687fca506e01d0a3f61d"
+    },
+    "original_behavior_sources": {
+      "developer_explanation": {
+        "date": "2018-06-04",
+        "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1528354981",
+        "section": "Future Update Plan §3",
+        "fact": "Издатель связывает рост HitRating с уменьшением MISS. DODGE, RESIST и IMMUNE отнесены к защите цели."
+      },
+      "published_patch": {
+        "date": "2018-06-08",
+        "build_label": "v1.0.1.0",
+        "url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1528967817",
+        "fact": "В опубликованном изменении из четырёх исходов MISS, DODGE, RESIST и IMMUNE цепочку прерывает MISS."
+      },
+      "original_direct_effect": {
+        "skill": "Locate, нижняя ветка",
+        "status_ids": [
+          4040240,
+          4040241,
+          4040243,
+          4040244
+        ],
+        "lines": [
+          22264,
+          22267,
+          22270,
+          22273
+        ],
+        "parameter": "hit_chance",
+        "operation": "percent_dec",
+        "values": [
+          40,
+          50,
+          60,
+          70
+        ],
+        "duration_seconds": 3,
+        "source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+          "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+        },
+        "scope": "Изменяется итоговый параметр HitChance. Коэффициент перевода рейтинга и обычная вероятность MISS из этой записи не следуют."
+      }
+    }
+  },
+  "haste_rating_to_displayed_rate_control": {
+    "character": "ABLove",
+    "class": "Berserker",
+    "level": 45,
+    "historical_client": "Steam v1.2.0.1 according to uploader",
+    "observations": [
+      {
+        "around_seconds": 100,
+        "gear_score": 8317,
+        "frenzy": 126,
+        "rating": 125,
+        "displayed_percent": 4.38,
+        "source": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=100s",
+        "screenshot": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-expanded-info-before-after.png",
+          "sha256": "0bd1df931d15e3f3ae7266ed5bd5b21f24a52398299dc72f89cba9fef09bb3ee"
+        }
+      },
+      {
+        "around_seconds": 168.7,
+        "gear_score": 9648,
+        "frenzy": 132,
+        "rating": 128,
+        "displayed_percent": 4.44,
+        "source": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=168s"
+      }
+    ],
+    "paired_image": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-rating-haste-ablove-controlled-tooltips.png",
+      "sha256": "024b13483be61fb6c0a81258d712c80688a103b00b4075ad9c06bdedd47a694d"
+    },
+    "observed_percentage_point_delta": 0.06,
+    "interval_from_two_decimal_display_percentage_points": [
+      0.05,
+      0.07
+    ],
+    "observed_per_rating_delta_percentage_points": 0.02,
+    "different_equipment": {
+      "removed": [
+        "Valiant Spaulders of the Rider +10",
+        "Valiant Gauntlets of the Rider +10"
+      ],
+      "direct_haste_removed": 0,
+      "raw_haste_from_unchanged_helmet": 62,
+      "frenzy_delta_on_removal": -6,
+      "two_canonical_armor_conditions": [
+        {
+          "status_id": 213324,
+          "pieces": 5,
+          "param_types": [
+            "parry_chance",
+            "rc_resist_chance"
+          ]
+        },
+        {
+          "status_id": 213326,
+          "pieces": 7,
+          "param_types": [
+            "parry_chance",
+            "rc_resist_chance",
+            "max_hp",
+            "attack_power"
+          ]
+        }
+      ],
+      "canonical_condition_source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase2-source-reconciliation/class-constant-effect-links.json",
+        "sha256": "158eb0e49f475bae784425347dacc26834b1654c0718da8f6d8ff73cbb5b753b"
+      },
+      "gear_source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-original-primary-growth-july-lv45-reconciliation.json",
+        "sha256": "50f762fd51888c84eac1a1cf7894db425ed35fca4955b54f5dd30b9bb8ab4707"
+      }
+    },
+    "local_curve_comparison": {
+      "expression": "100 × R / (R + 100 + 65 × L)",
+      "level": 45,
+      "source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_parameters.py#L148",
+      "predictions_pct": [
+        3.9682539682539684,
+        4.059625753250872
+      ],
+      "delta_percentage_points": 0.09137178499690357,
+      "same_additive_offset_matches_both": false,
+      "scope": "Разница локальной кривой превышает возможный интервал округления пары, даже при одном и том же прямом сдвиге. Это контроль переносимости временной формулы за пределы её текущего узкого применения к Магу. Временные эффекты в видео не исчерпаны."
+    },
+    "boundary": "Пара при одном уровне ограничивает локальный наклон. Функция по уровням, абсолютный базовый сдвиг и применение Haste к времени навыка требуют собственных источников.",
+    "fixed_level_zero_offset_family_check": {
+      "formula": "Haste_percent = 100 × R / (R + S), с тем же S для обеих точек и без отдельного процентного вклада",
+      "S_for_R125_display_4_38": [
+        2725.627138,
+        2732.142857
+      ],
+      "S_for_R128_display_4_44": [
+        2751.640045,
+        2758.133033
+      ],
+      "intervals_overlap": false,
+      "scope": "Обе точки не объясняются изменением только S в этой семье. Если набор прямых модификаторов одинаков, нужен ненулевой сдвиг, иная форма, дополнительный вход или пересмотр основы сравнения."
+    }
+  },
+  "battle_probability_inputs_audit": {
+    "project_main": "eab67277d40d9e7c451508085bb5d41863a20663",
+    "original_steam_sources": {
+      "presentation": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase5-original-stat-presentation/stat-presentation.json",
+        "sha256": "05f5ea82d5d10104e9feb16f8e78f32b9c170f28fb1a78579f7ae2c7dda89c92"
+      },
+      "miss_by_level_gap": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase4-original-miss-xp/miss-chance-source-table.json",
+        "sha256": "a6f6facdaef50b64a2545a43d59cfc8b8a65166efc9dfcae23c0200c98d28066"
+      },
+      "haste_timing": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase8-original-haste-consumer/timing-contract.json",
+        "sha256": "74923d95f2c0c69d7ea652e96b575885cdf19f1da501b787a7f3aa1135c4898d"
+      },
+      "class_direct_effects": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase2-source-reconciliation/class-constant-effect-links.json",
+        "sha256": "158eb0e49f475bae784425347dacc26834b1654c0718da8f6d8ff73cbb5b753b"
+      }
+    },
+    "allowed_donor_scope_reconciliation": {
+      "donor": "Bless Unleashed July/V3 same addressed game binary",
+      "exact_descriptor_source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase5-donor-intrinsic-map/intrinsic-parameter-map.json",
+        "sha256": "b2afcd02cd6771f49a78b954e3085e7d87c878fdfb4b2b7b2af99cc44ac4507a"
+      },
+      "exact_conversion_source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/donor-conversions/formula-catalog.json",
+        "sha256": "2f61cc41019afd227df6e6248ae10b7e8f6360e31fdc0a773b44580833d09e43"
+      },
+      "directly_comparable_for_calibration_only": [
+        "critical_rating_modifier",
+        "critical_power_modifier",
+        "physical armor reduction input/output"
+      ],
+      "different_active_mechanic": [
+        "GUARD_RATE is an active-guard coefficient",
+        "ATTACK_SPEED_MODIFIER is a multiplier"
+      ],
+      "lacking_equivalent_named_donor_conversions": [
+        "HitRating→HitChance",
+        "HitRating→SpellHitChance",
+        "DodgeRating→DodgeChance",
+        "ParryRating→ParryChance/ParryAmount",
+        "BlockRating→BlockChance",
+        "BlockReduceRating→BlockReduce",
+        "ResistRating→SpellResistChance",
+        "RCResistRating→RCResistChance",
+        "HasteRating→Haste"
+      ],
+      "scope": "Отрицательный вывод ограничен точным дескриптором и разобранными ветвями Unleashed. Допуск автора использовать донор не превращает активную защиту в пассивный шанс."
+    },
+    "published_project_consumer_findings": [
+      {
+        "fields": [
+          "HitChance",
+          "SpellHitChance",
+          "SpellResistChance"
+        ],
+        "fact": "В точном eab поля есть в wire-ID item_stat_types. В character_parameters их нет. По соответствующим именам в server нет потребителя этих итоговых шансов. MISS в просмотренной кампании принимает отдельную таблицу разницы уровней.",
+        "sections": [
+          "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/bless_protocol/item_stat_types.json#L36",
+          "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_parameters.py#L107",
+          "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L1613",
+          "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_accuracy.py#L11"
+        ]
+      },
+      {
+        "fields": [
+          "HitRating",
+          "DodgeRating",
+          "ResistRating",
+          "HasteRating"
+        ],
+        "fact": "В генераторе character_parameters эти целые входы входят в MAGE_PARAMETER_FIELDS и фильтруются для остальных классов. Это конкретное препятствие для общей публикации параметров шести классов.",
+        "sections": [
+          "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_parameters.py#L139",
+          "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_parameters.py#L190"
+        ]
+      },
+      {
+        "fields": [
+          "BlockChance",
+          "ParryChance",
+          "DodgeChance",
+          "RCResistChance"
+        ],
+        "fact": "В исходных таблицах есть прямые бонусы к шансам. В просмотренной ветви NPC входящий физический урон использует BlockChance и ParryChance, а прямое уклонение допущено текущим кодом Мага и Ассасина. Для RC доступны отдельные прямые модификаторы. Эти пути не вычисляют вклад рейтингов.",
+        "sections": [
+          "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L1613",
+          "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_status.py#L550"
+        ]
+      }
+    ],
+    "github_dependencies": [
+      {
+        "number": 87,
+        "url": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/87",
+        "state": "OPEN",
+        "scope": "COMBAT-04, точность и уклонение, известные отдельные пути MISS и DODGE; карточка освобождена после пробела в оригинальном источнике.",
+        "last_source_assessment": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/87#issuecomment-6982926829",
+        "release_receipt": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/87#issuecomment-6982984800"
+      },
+      {
+        "number": 975,
+        "url": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/975",
+        "state": "OPEN",
+        "scope": "Полный бой PvE/PvP: точность, крит, уклонение, блок и сопротивления."
+      },
+      {
+        "number": 121,
+        "url": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/121",
+        "state": "OPEN",
+        "scope": "Пересчёт экипировки. Принят промежуточный расчёт базы. Общие эффективные модификаторы, постановка нулей и публикация требуют согласования смежной интеграции.",
+        "scope_evidence": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/121#issuecomment-6931282571"
+      },
+      {
+        "number": 123,
+        "url": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/123",
+        "state": "OPEN",
+        "scope": "Внешняя синхронизация панели и экипировки. Незавершённая зависимость публикации статов, PR №1475 открыт.",
+        "pr": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/pull/1475"
+      }
+    ],
+    "direct_armor_statuses_and_consumers": {
+      "source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase6-original-equipment-bridge/original-worn-bonus-cooked-status.json",
+        "sha256": "3e3ce7a068fe7c2318e8cbae961c4767b3570fe8a14066ea9e614d6b5af8d483"
+      },
+      "condition_count": 119,
+      "distinct_status_cids": 77,
+      "covered_scope": "Данные оригинала задают equality по количеству брони данного веса. Каждый статус уже содержит итоговую прибавку своего количества. Строки 1–6 для того же веса не складываются со строкой 7. Разрешены отдельные веса; уровень перехода в локальном коде 30 по историческому описанию. Нативное условие точно на границе и совместное наложение разных весов не установлены.",
+      "project_sources": {
+        "class_registry": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L661-L668",
+        "weight_selection": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/armor_bonuses.py#L37-L60",
+        "passive_equipment_path": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L1552-L1577",
+        "incoming_attack": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L1613-L1646",
+        "published_probability_fields": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_parameters.py#L107-L143",
+        "position_control": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_status.py#L541-L554",
+        "critical_channel": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L8292-L8309"
+      },
+      "classes": {
+        "guardian": {
+          "class_issue": 943,
+          "source_condition_count": 21,
+          "seven_piece_rows": [
+            {
+              "selection_branch": "default",
+              "weight": "medium",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 1400210,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[1]/abnormal_status_in_equip_state_default[7]",
+                "line": 3959,
+                "byte_offset": 408268
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[5625]",
+                "line": 18963,
+                "byte_offset": 3762222
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "block_chance",
+                  "param_change_type": "inc",
+                  "value": "0.04",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "max_hp",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "2",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "medium",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 1400210,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[1]/abnormal_status_in_equip_state_advanced[7]",
+                "line": 3966,
+                "byte_offset": 409436
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[5625]",
+                "line": 18963,
+                "byte_offset": 3762222
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "block_chance",
+                  "param_change_type": "inc",
+                  "value": "0.04",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "max_hp",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "2",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "heavy",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 1400070,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[1]/abnormal_status_in_equip_state_advanced[14]",
+                "line": 3973,
+                "byte_offset": 410593
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[5611]",
+                "line": 18914,
+                "byte_offset": 3752811
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "block_chance",
+                  "param_change_type": "inc",
+                  "value": "0.04",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "max_hp",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "2",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            }
+          ],
+          "runtime_scope": "BlockChance получает прямые прибавки от выбранных статусов и используется при пассивном физическом блоке. Базовая функция от BlockRating и величина BlockReduce из рейтинга отсутствуют."
+        },
+        "berserker": {
+          "class_issue": 942,
+          "source_condition_count": 21,
+          "seven_piece_rows": [
+            {
+              "selection_branch": "default",
+              "weight": "medium",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 213296,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[2]/abnormal_status_in_equip_state_default[7]",
+                "line": 3982,
+                "byte_offset": 412085
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[60]",
+                "line": 181,
+                "byte_offset": 38248
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "parry_chance",
+                  "param_change_type": "inc",
+                  "value": "0.05",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "rc_resist_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "max_hp",
+                  "param_change_type": "percent_inc",
+                  "value": "2",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "medium",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 213296,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[2]/abnormal_status_in_equip_state_advanced[7]",
+                "line": 3989,
+                "byte_offset": 413274
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[60]",
+                "line": 181,
+                "byte_offset": 38248
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "parry_chance",
+                  "param_change_type": "inc",
+                  "value": "0.05",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "rc_resist_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "max_hp",
+                  "param_change_type": "percent_inc",
+                  "value": "2",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "heavy",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 213326,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[2]/abnormal_status_in_equip_state_advanced[14]",
+                "line": 3996,
+                "byte_offset": 414458
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[70]",
+                "line": 229,
+                "byte_offset": 46760
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "parry_chance",
+                  "param_change_type": "inc",
+                  "value": "0.05",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "rc_resist_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "max_hp",
+                  "param_change_type": "percent_inc",
+                  "value": "2",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            }
+          ],
+          "runtime_scope": "ParryChance применяется к физическому попаданию Берсерка. RCResistChance используется отдельной проверкой позиционного контроля. Парирование и сопротивление контролю проходят независимые каналы."
+        },
+        "assassin": {
+          "class_issue": 941,
+          "source_condition_count": 21,
+          "seven_piece_rows": [
+            {
+              "selection_branch": "default",
+              "weight": "light",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 350070,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[3]/abnormal_status_in_equip_state_default[7]",
+                "line": 4005,
+                "byte_offset": 415917
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[597]",
+                "line": 2240,
+                "byte_offset": 451488
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "dodge_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "critical_power",
+                  "param_change_type": "inc",
+                  "value": "0.1",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "critical_chance",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "light",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 350070,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[3]/abnormal_status_in_equip_state_advanced[7]",
+                "line": 4012,
+                "byte_offset": 417078
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[597]",
+                "line": 2240,
+                "byte_offset": 451488
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "dodge_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "critical_power",
+                  "param_change_type": "inc",
+                  "value": "0.1",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "critical_chance",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "medium",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 350170,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[3]/abnormal_status_in_equip_state_advanced[14]",
+                "line": 4019,
+                "byte_offset": 418252
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[605]",
+                "line": 2267,
+                "byte_offset": 456758
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "dodge_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "critical_power",
+                  "param_change_type": "inc",
+                  "value": "0.1",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "critical_chance",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            }
+          ],
+          "runtime_scope": "В class_armor_bonuses зарегистрирован None. Общий путь экипировки не добавляет оригинальные 350070/350170. Дополнительные статусы дерева Ассасина имеют свой отдельный путь. Прямой DodgeChance от других источников проверяется."
+        },
+        "ranger": {
+          "class_issue": 948,
+          "source_condition_count": 21,
+          "seven_piece_rows": [
+            {
+              "selection_branch": "default",
+              "weight": "light",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 413116,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[4]/abnormal_status_in_equip_state_default[7]",
+                "line": 4028,
+                "byte_offset": 419770
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[641]",
+                "line": 2398,
+                "byte_offset": 480411
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "dodge_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "haste",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "critical_chance",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "light",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 413116,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[4]/abnormal_status_in_equip_state_advanced[7]",
+                "line": 4035,
+                "byte_offset": 420931
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[641]",
+                "line": 2398,
+                "byte_offset": 480411
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "dodge_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "haste",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "critical_chance",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "medium",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 413126,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[4]/abnormal_status_in_equip_state_advanced[14]",
+                "line": 4042,
+                "byte_offset": 422099
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[649]",
+                "line": 2425,
+                "byte_offset": 485652
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "dodge_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "haste",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "critical_chance",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            }
+          ],
+          "runtime_scope": "Статус комплекта есть. Проверка пассивного DodgeChance ограничена Магом и Ассасином. Прямой бонус CriticalChance учитывается в соответствующей ветке физического крита. В обработке времени навыка Лучника нет общего потребителя Haste; +0.02 из семи частей не ускоряет этот путь."
+        },
+        "mage": {
+          "class_issue": 944,
+          "source_condition_count": 14,
+          "seven_piece_rows": [
+            {
+              "selection_branch": "default",
+              "weight": "robe",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 440016,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[5]/abnormal_status_in_equip_state_default[7]",
+                "line": 4051,
+                "byte_offset": 423561
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[722]",
+                "line": 2639,
+                "byte_offset": 528402
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "dodge_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_resist_chance",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_power",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "cost_regen",
+                  "param_change_type": "percent_inc",
+                  "value": "400",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "robe",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 440016,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[5]/abnormal_status_in_equip_state_advanced[7]",
+                "line": 4058,
+                "byte_offset": 424687
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[722]",
+                "line": 2639,
+                "byte_offset": 528402
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "dodge_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_resist_chance",
+                  "param_change_type": "inc",
+                  "value": "0.02",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_power",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "cost_regen",
+                  "param_change_type": "percent_inc",
+                  "value": "400",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            }
+          ],
+          "runtime_scope": "Проверка DodgeChance есть. SpellResistChance из того же статуса не выводится общим расчётом и не участвует в рассмотренной ветке исходов. Для CostRegen отдельная калибровка и пока фиксированное расписание по имени."
+        },
+        "paladin": {
+          "class_issue": 947,
+          "source_condition_count": 21,
+          "seven_piece_rows": [
+            {
+              "selection_branch": "default",
+              "weight": "medium",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 7420140,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[7]/abnormal_status_in_equip_state_default[7]",
+                "line": 4069,
+                "byte_offset": 426450
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[7078]",
+                "line": 23930,
+                "byte_offset": 4777016
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "block_chance",
+                  "param_change_type": "inc",
+                  "value": "0.05",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_resist_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "cost_regen",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "medium",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 7420140,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[7]/abnormal_status_in_equip_state_advanced[7]",
+                "line": 4076,
+                "byte_offset": 427611
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[7078]",
+                "line": 23930,
+                "byte_offset": 4777016
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "block_chance",
+                  "param_change_type": "inc",
+                  "value": "0.05",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_resist_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "cost_regen",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "selection_branch": "advanced",
+              "weight": "heavy",
+              "operator": "equalTo",
+              "armor_piece_count": 7,
+              "CID": 7420070,
+              "condition_source": {
+                "source_id": "PCInfo.xml",
+                "xpath": "/FPCInfoDB[1]/pcClassConstantValue[7]/abnormal_status_in_equip_state_advanced[14]",
+                "line": 4083,
+                "byte_offset": 428761
+              },
+              "effect_source": {
+                "source_id": "AbnormalStatusInfo.xml",
+                "xpath": "/FAbnormalStatusInfoDB[1]/abnormalStatusInfo[7071]",
+                "line": 23900,
+                "byte_offset": 4771616
+              },
+              "parameter_ops": [
+                {
+                  "param_type": "block_chance",
+                  "param_change_type": "inc",
+                  "value": "0.05",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_resist_chance",
+                  "param_change_type": "inc",
+                  "value": "0.03",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "attack_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "spell_power",
+                  "param_change_type": "percent_inc",
+                  "value": "3",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "cost_regen",
+                  "param_change_type": "percent_inc",
+                  "value": "5",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            }
+          ],
+          "runtime_scope": "Бонус BlockChance применяется на физический удар. Прямой SpellResistChance из полного комплекта не участвует в рассмотренной ветке исходов. Для CostRegen отдельная калибровка и пока фиксированное расписание по имени."
+        }
+      },
+      "followup_issues": [
+        87,
+        121,
+        123,
+        941,
+        948,
+        975
+      ],
+      "boundary": "Прямые модификаторы заданных вероятностей подтверждены независимо от неизвестного перевода рейтинга. Неподдерживаемые статусы не следует добавлять к целому рейтингу или заменять процентом другого поля."
+    },
+    "skill_haste_source_and_runtime_scope": {
+      "source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/online/ability_records.json",
+        "sha256": "fd5d6189817d8ca8bf5891648e5b3eebcd4a01e97c5b10b1e3faae0e0af712d1"
+      },
+      "canonical_consumer_evidence": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase8-original-haste-consumer/canonical-timing-evidence.json",
+        "sha256": "34dd260aa833034359e492015b8a1feda38ce4a7d0a99535aabb3fa5f93edc8e"
+      },
+      "summary": {
+        "marked_active_key_qte": 1273,
+        "marked_with_positive_base_cooldown_or_prepare": 769,
+        "positive_timing_rows_in_four_unconnected_classes": 467
+      },
+      "classes": {
+        "guardian": {
+          "source_active_key_qte_records": 218,
+          "marked_affected_by_haste": 218,
+          "marked_and_positive_base_cooldown_or_prepare": 117,
+          "example": {
+            "CID": 11531,
+            "code_name": "guardian_keyskill_new003",
+            "category_type": "key",
+            "affected_by_haste": "true",
+            "coolTime": "45",
+            "prepare_time": "0",
+            "damage_type": "physical",
+            "source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/pcSkillInfo[1]",
+              "line": 3,
+              "byte_offset": 263
+            }
+          },
+          "project_generic_skill_launch": "no_haste_application"
+        },
+        "berserker": {
+          "source_active_key_qte_records": 219,
+          "marked_affected_by_haste": 219,
+          "marked_and_positive_base_cooldown_or_prepare": 111,
+          "example": {
+            "CID": 12011,
+            "code_name": "LeafAttack",
+            "category_type": "active",
+            "affected_by_haste": "true",
+            "coolTime": "16",
+            "prepare_time": "0",
+            "damage_type": "physical",
+            "source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/pcSkillInfo[12]",
+              "line": 62,
+              "byte_offset": 21116
+            }
+          },
+          "project_generic_skill_launch": "no_haste_application"
+        },
+        "assassin": {
+          "source_active_key_qte_records": 195,
+          "marked_affected_by_haste": 195,
+          "marked_and_positive_base_cooldown_or_prepare": 110,
+          "example": {
+            "CID": 300010,
+            "code_name": "Assassin_NormalATK_A",
+            "category_type": "active",
+            "affected_by_haste": "true",
+            "coolTime": "1",
+            "prepare_time": "0",
+            "damage_type": "physical",
+            "source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/pcSkillInfo[413]",
+              "line": 2510,
+              "byte_offset": 819450
+            }
+          },
+          "project_generic_skill_launch": "direct_haste_only"
+        },
+        "ranger": {
+          "source_active_key_qte_records": 224,
+          "marked_affected_by_haste": 224,
+          "marked_and_positive_base_cooldown_or_prepare": 118,
+          "example": {
+            "CID": 401110,
+            "code_name": "Stance_A_StanceSkill_02_TakeAimShooting_charging_Activate",
+            "category_type": "active",
+            "affected_by_haste": "true",
+            "coolTime": "5",
+            "prepare_time": "0.9",
+            "damage_type": "physical",
+            "source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/pcSkillInfo[495]",
+              "line": 2969,
+              "byte_offset": 983594
+            }
+          },
+          "project_generic_skill_launch": "no_haste_application"
+        },
+        "mage": {
+          "source_active_key_qte_records": 262,
+          "marked_affected_by_haste": 262,
+          "marked_and_positive_base_cooldown_or_prepare": 192,
+          "example": {
+            "CID": 15011,
+            "code_name": "SpearOfThunder",
+            "category_type": "active",
+            "affected_by_haste": "true",
+            "coolTime": "3",
+            "prepare_time": "1.5",
+            "damage_type": "magical",
+            "source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/pcSkillInfo[95]",
+              "line": 433,
+              "byte_offset": 175925
+            }
+          },
+          "project_generic_skill_launch": "rating_candidate_plus_direct_haste"
+        },
+        "paladin": {
+          "source_active_key_qte_records": 155,
+          "marked_affected_by_haste": 155,
+          "marked_and_positive_base_cooldown_or_prepare": 121,
+          "example": {
+            "CID": 722011,
+            "code_name": "CB1_paladin_skill_new001A",
+            "category_type": "active",
+            "affected_by_haste": "true",
+            "coolTime": "1.45",
+            "prepare_time": "0",
+            "damage_type": "physical",
+            "source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/pcSkillInfo[1053]",
+              "line": 7604,
+              "byte_offset": 2244484
+            }
+          },
+          "project_generic_skill_launch": "no_haste_application"
+        }
+      },
+      "scope": "Число исходных строк, включая возможные варианты и недостижимые записи. Оно ограничивает объём сверки, но не означает это число действующих механик. Оригинал связывает ускорение с перезарядкой и использованием, а подготовка/зарядка имеют классовый контекст. Связь позиции CD с анимацией и область временного множителя требуют проверки.",
+      "published_runtime": {
+        "scale_formula": "T/(1+Haste)",
+        "fields": [
+          "coolTime",
+          "prepare_time",
+          "firing_time",
+          "applyMoment",
+          "launchMoment for multi_hit/multi_strike/channeling/chain_shooting"
+        ],
+        "source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_parameters.py#L162-L178",
+        "launch": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L6467-L6485",
+        "assassin_direct_case": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L4908-L4921"
+      },
+      "cross_check": "Текущий T/(1+Haste) является локальной политикой. Две оригинальные точки Берсерка исключают перенос текущей формулы рейтинга Мага в этот класс без дополнительного источника."
+    },
+    "arena_magical_defense_consumer": {
+      "class_issue": 947,
+      "common_issue": 975,
+      "sample_original_paladin_magical_skill": {
+        "CID": 751020,
+        "code_name": "paladin_stance_01_startskill01_qte01_realdata",
+        "category_type": "active",
+        "affected_by_haste": "true",
+        "coolTime": "0",
+        "prepare_time": "0",
+        "damage_type": "magical",
+        "source": {
+          "source_id": "PCSkillInfo.xml",
+          "xpath": "/FPCSkillInfoDB[1]/pcSkillInfo[1122]",
+          "line": 7940,
+          "byte_offset": 2373496
+        }
+      },
+      "sample_spell_power_damage_coefficient": "0.49",
+      "direct_path": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/arena_impacts.py#L266-L281",
+      "periodic_path": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/arena_impacts.py#L1162-L1176",
+      "shared_resolve": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L1686-L1702",
+      "observed_static_scope": "В общем прямом пути арены отдельная SpellArmor применяется только если caster.class_name == mage и тип magical. Паладин имеет исходные магические атаки, например 751020. Для такого вызова общего пути броня цели не учитывается, хотя другие магические защитные эффекты в общем resolve остаются. Периодический путь в отмеченной ветке также фильтрует применение SpellArmor по классу Мага.",
+      "limit": "Это вывод об указанных ветках опубликованного кода. Для исходного процента снижения и возможных отдельных бойцовских путей сохраняется отдельная проверка."
+    },
+    "parameter_node_runtime_reconciliation": {
+      "purpose": "Доказанные прибавки Тактики должны входить в тот же снимок параметров, из которого читают панель и бой. У каждого числового значения отделены выбор узла, статус от него и величина поля.",
+      "commit": "eab67277d40d9e7c451508085bb5d41863a20663",
+      "exact_steam_cooked_source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase7-original-node-cache/original-parameter-growth-cooked-inputs.json",
+        "sha256": "2fdd8b16e6b941648edd6e58faa9ae43873e491b629f5594d7d4a50ee6076f8e"
+      },
+      "description_source": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/online/ability_records.json",
+        "sha256": "fd5d6189817d8ca8bf5891648e5b3eebcd4a01e97c5b10b1e3faae0e0af712d1"
+      },
+      "scope": "Статическая проверка опубликованного main и исходных XML/cooked. Требования уровней не означают изучения узлов на живом персонаже. Количество исходных строк включает статусные эффекты и варианты выбора.",
+      "published_paths": {
+        "node_source_join": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/skill_upgrades.py#L577-L600",
+        "assassin_numeric_branch": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/skill_upgrades.py#L1070-L1097",
+        "mage_numeric_branch_and_else": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/skill_upgrades.py#L1098-L1134",
+        "build_rejects_unsupported": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/skill_upgrades.py#L2284-L2290",
+        "build_save": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/skill_store.py#L162-L177",
+        "active_build_init": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L1527-L1533",
+        "effective_parameters": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L4906-L4921"
+      },
+      "per_class": {
+        "guardian": {
+          "issue": 943,
+          "parameter_growth_source_rows": 76,
+          "rows_with_numeric_base_changes": 30,
+          "rows_with_numeric_base_changes_and_no_attached_status": 12,
+          "example": {
+            "node_CID": 103027,
+            "growth_CID": 100027,
+            "explicit_effect": [
+              [
+                "block_rating",
+                160
+              ]
+            ],
+            "explicit_display": [
+              [
+                "block_rating",
+                160
+              ]
+            ],
+            "text_label": "· 방패 방어 160 증가",
+            "attached_status": "nil",
+            "minimum_PC_level": 30,
+            "minimum_SP_level": 0,
+            "prerequisite": -1,
+            "selection_parent": 103026,
+            "typed_XML_source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/parameterGrowthInfo[179]/base_param_growth_change[1]",
+              "line": 26068,
+              "byte_offset": 6286171
+            },
+            "crosschecked_fields": {
+              "name": true,
+              "base": true,
+              "display": true,
+              "abnormal": true
+            },
+            "published_consumer": "В обработке этого числового узла общий guard после ветки Мага помечает parameterGrowthInfo как неподдержанную таблицу. require_supported() прерывает сохранение."
+          }
+        },
+        "berserker": {
+          "issue": 942,
+          "parameter_growth_source_rows": 76,
+          "rows_with_numeric_base_changes": 29,
+          "rows_with_numeric_base_changes_and_no_attached_status": 12,
+          "example": {
+            "node_CID": 242071,
+            "growth_CID": 220071,
+            "explicit_effect": [
+              [
+                "parry_rating",
+                160
+              ]
+            ],
+            "explicit_display": [
+              [
+                "parry_rating",
+                160
+              ]
+            ],
+            "text_label": "· 무기 막기 160증가",
+            "attached_status": "nil",
+            "minimum_PC_level": 30,
+            "minimum_SP_level": 0,
+            "prerequisite": -1,
+            "selection_parent": 242070,
+            "typed_XML_source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/parameterGrowthInfo[255]/base_param_growth_change[1]",
+              "line": 26314,
+              "byte_offset": 6314485
+            },
+            "crosschecked_fields": {
+              "name": true,
+              "base": true,
+              "display": true,
+              "abnormal": true
+            },
+            "published_consumer": "В обработке этого числового узла общий guard после ветки Мага помечает parameterGrowthInfo как неподдержанную таблицу. require_supported() прерывает сохранение."
+          }
+        },
+        "assassin": {
+          "issue": 941,
+          "parameter_growth_source_rows": 76,
+          "rows_with_numeric_base_changes": 29,
+          "rows_with_numeric_base_changes_and_no_attached_status": 11,
+          "example": {
+            "node_CID": 343120,
+            "growth_CID": 330120,
+            "explicit_effect": [
+              [
+                "resist_rating",
+                80
+              ]
+            ],
+            "explicit_display": [
+              [
+                "resist_rating",
+                80
+              ]
+            ],
+            "text_label": "· 저항 40 증가",
+            "attached_status": "Assassin_Parameter_Growth_Page2_Node_12",
+            "minimum_PC_level": 50,
+            "minimum_SP_level": 5,
+            "prerequisite": 343110,
+            "selection_parent": -1,
+            "typed_XML_source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/parameterGrowthInfo[432]/base_param_growth_change[1]",
+              "line": 26894,
+              "byte_offset": 6381795
+            },
+            "crosschecked_fields": {
+              "name": true,
+              "base": true,
+              "display": true,
+              "abnormal": true
+            },
+            "published_consumer": "Допустимый числовой эффект записывается в parameter_growth. Ветка Мага пропускается. Затем общий guard помечает parameterGrowthInfo как неподдержанную таблицу, потому что после обработки Ассасина отсутствует выход из прохода по записи. require_supported() прерывает сохранение."
+          }
+        },
+        "ranger": {
+          "issue": 948,
+          "parameter_growth_source_rows": 76,
+          "rows_with_numeric_base_changes": 29,
+          "rows_with_numeric_base_changes_and_no_attached_status": 11,
+          "example": {
+            "node_CID": 452120,
+            "growth_CID": 452120,
+            "explicit_effect": [
+              [
+                "resist_rating",
+                80
+              ]
+            ],
+            "explicit_display": [
+              [
+                "resist_rating",
+                80
+              ]
+            ],
+            "text_label": "· 저항 40 증가",
+            "attached_status": "Ranger_Parameter_Growth_Page2_Node_12",
+            "minimum_PC_level": 50,
+            "minimum_SP_level": 5,
+            "prerequisite": 452110,
+            "selection_parent": -1,
+            "typed_XML_source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/parameterGrowthInfo[52]/base_param_growth_change[1]",
+              "line": 25662,
+              "byte_offset": 6239331
+            },
+            "crosschecked_fields": {
+              "name": true,
+              "base": true,
+              "display": true,
+              "abnormal": true
+            },
+            "published_consumer": "В обработке этого числового узла общий guard после ветки Мага помечает parameterGrowthInfo как неподдержанную таблицу. require_supported() прерывает сохранение."
+          }
+        },
+        "mage": {
+          "issue": 944,
+          "parameter_growth_source_rows": 76,
+          "rows_with_numeric_base_changes": 28,
+          "rows_with_numeric_base_changes_and_no_attached_status": 12,
+          "example": {
+            "node_CID": 543120,
+            "growth_CID": 530120,
+            "explicit_effect": [
+              [
+                "resist_rating",
+                80
+              ]
+            ],
+            "explicit_display": [
+              [
+                "resist_rating",
+                80
+              ]
+            ],
+            "text_label": "· 저항 80 증가",
+            "attached_status": "mage_parameter_page3_node12_paramgrowth",
+            "minimum_PC_level": 50,
+            "minimum_SP_level": 5,
+            "prerequisite": 543110,
+            "selection_parent": -1,
+            "typed_XML_source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/parameterGrowthInfo[128]/base_param_growth_change[1]",
+              "line": 25906,
+              "byte_offset": 6267509
+            },
+            "crosschecked_fields": {
+              "name": true,
+              "base": true,
+              "display": true,
+              "abnormal": true
+            },
+            "published_consumer": "Узел пишет resist_rating в base_parameter_growth. Вычисление и публикация используют parameter_growth; первое поле не имеет читающих обращений в сервере этого коммита."
+          }
+        },
+        "paladin": {
+          "issue": 947,
+          "parameter_growth_source_rows": 76,
+          "rows_with_numeric_base_changes": 30,
+          "rows_with_numeric_base_changes_and_no_attached_status": 12,
+          "example": {
+            "node_CID": 742151,
+            "growth_CID": 720151,
+            "explicit_effect": [
+              [
+                "block_reduce_rating",
+                500
+              ]
+            ],
+            "explicit_display": [
+              [
+                "block_reduce_rating",
+                500
+              ]
+            ],
+            "text_label": "· 방패 피해 흡수  500 증가",
+            "attached_status": "paladin_parameter_page2_node15_op1_paramgrowth",
+            "minimum_PC_level": 50,
+            "minimum_SP_level": 20,
+            "prerequisite": -1,
+            "selection_parent": 742150,
+            "typed_XML_source": {
+              "source_id": "PCSkillInfo.xml",
+              "xpath": "/FPCSkillInfoDB[1]/parameterGrowthInfo[341]/base_param_growth_change[1]",
+              "line": 26597,
+              "byte_offset": 6347379
+            },
+            "crosschecked_fields": {
+              "name": true,
+              "base": true,
+              "display": true,
+              "abnormal": true
+            },
+            "published_consumer": "В обработке этого числового узла общий guard после ветки Мага помечает parameterGrowthInfo как неподдержанную таблицу. require_supported() прерывает сохранение."
+          }
+        }
+      },
+      "description_conflicts": [
+        {
+          "node_CID": 452120,
+          "growth_CID": 452120,
+          "class": "ranger",
+          "inline_description_amount": 40,
+          "typed_change_and_typed_display_amount": 80
+        },
+        {
+          "node_CID": 343120,
+          "growth_CID": 330120,
+          "class": "assassin",
+          "inline_description_amount": 40,
+          "typed_change_and_typed_display_amount": 80
+        }
+      ],
+      "handoff_implication": "Целые прибавки рейтингов вводятся до неизвестной конверсии рейтинга в боевой шанс. У +500 узла Паладина нет прямой прибавки к BlockReduce. Для 452120 и 343120 исходные типизированные числовые поля и cooked согласуются на +80, поэтому старую строку описания нельзя читать как числовой операнд. Для узлов с прикреплённым статусом итоговый эффект проверяется отдельно на отсутствие повторного учёта.",
+      "related_issues": [
+        87,
+        941,
+        942,
+        943,
+        944,
+        947,
+        948,
+        975,
+        1013
+      ]
+    }
+  },
+  "physical_block_and_shield_absorption_rating_control": {
+    "purpose": "Отделить влияние Силы на целый BlockRating от итогового шанса блока и Rating поглощения щитом.",
+    "sources": {
+      "guardian_expanded_character_info": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level17-18-jun2018-aspen-expanded-info.json",
+        "sha256": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718"
+      },
+      "guardian_belt_and_set_activation": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level17-18-jun2018-aspen-belt-and-stability-control.json",
+        "sha256": "4a4a490574716b82fb0cab48482e7e833dacf012080dcc8f9e5cb2630de6aa6e"
+      },
+      "paladin_final_window_expanded_character_info": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-final-steam-stat-panel.json",
+        "sha256": "a13c586ad44b94955ff028059603edd1dcca178b2da87be4f582ea0c2edbc902"
+      },
+      "paladin_final_window_shield_swap": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-20-final-steam-growth-and-gear-control.json",
+        "sha256": "3c719929856dfc2cb07c126242d83d2d6ca657f79e3b1e9f7beda2fe3658b1ae"
+      },
+      "shield_decoded_from_original_3910747": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level13-april-equipment-calibration.json",
+        "sha256": "2cd40abbcda614a7d4450c2fb580a9bac3f96d11326ae0e0620dbe3435ec0762"
+      },
+      "original_ui_fields": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase5-original-stat-presentation/stat-presentation.json",
+        "sha256": "05f5ea82d5d10104e9feb16f8e78f32b9c170f28fb1a78579f7ae2c7dda89c92"
+      },
+      "paired_primary_capture": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-block-rating-guardian-belt-boots-and-paladin-control.png",
+        "sha256": "c23f0391e17bcbd51c1138ad5c6b53f6bd85f76908f7e28a956108475ea34958"
+      },
+      "paladin_equipped_and_new_shield_tooltip": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-block-rating-paladin-shield-comparison.png",
+        "sha256": "3dccaa6529b60922fcfd102f4d4d4decb099aef62ec8765e7e1c84c0f7263558"
+      }
+    },
+    "raw_video_clips": {
+      "guardian": {
+        "source_url": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=9929s",
+        "start_seconds": 9910,
+        "sha256": "f7d1212581dda60cc4de0e5804cb5424958b506c360dfbe5206f371871faad8f"
+      },
+      "paladin": {
+        "source_url": "https://www.youtube.com/watch?v=FI503O7wcvs&t=4191s",
+        "start_seconds": 4177,
+        "sha256": "28de03f31425ffebdecb86220d54b07e10decd79db775a1c26a574f3926eaa57"
+      },
+      "paladin_shield_swap": {
+        "source_url": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=685s",
+        "start_seconds": 665,
+        "tooltip_sample_source_seconds": 685,
+        "sha256": "f32335a57b3d11306815de88965a7e5785996eeb93afb2db899658c0b2ef8514"
+      }
+    },
+    "observations_columns": [
+      "class",
+      "character",
+      "level",
+      "video_second",
+      "Strength",
+      "BlockRating",
+      "BlockReduceRating",
+      "scope"
+    ],
+    "observations": [
+      [
+        "guardian",
+        "Aspen",
+        17,
+        2178,
+        111,
+        126,
+        36,
+        "исходный комплект и тот же тип щита"
+      ],
+      [
+        "guardian",
+        "Aspen",
+        17,
+        2807,
+        111,
+        126,
+        36,
+        "активирован бонус трёх частей: +14 Stability, меняется Armor, Block и Shield Absorption неизменны"
+      ],
+      [
+        "guardian",
+        "Aspen",
+        18,
+        9929,
+        113,
+        128,
+        36,
+        "до замены пояса"
+      ],
+      [
+        "guardian",
+        "Aspen",
+        18,
+        9951,
+        119,
+        134,
+        36,
+        "после замены пояса, до добавления сапог"
+      ],
+      [
+        "guardian",
+        "Aspen",
+        18,
+        9957,
+        122,
+        136,
+        36,
+        "после установки сапог в пустой слот"
+      ],
+      [
+        "paladin",
+        "Lyneaor",
+        18,
+        4191,
+        134,
+        147,
+        36,
+        "поздняя версия Steam, отдельный персонаж и набор статусов"
+      ]
+    ],
+    "paired_same_level_changes": [
+      {
+        "level": 18,
+        "equipment": "Meticulous Girdle of the Traitor → Stalwart Belt of the Traitor",
+        "Strength_delta": 6,
+        "Agility_delta": -6,
+        "Vitality_delta": 0,
+        "BlockRating_delta": 6,
+        "BlockReduceRating_delta": 0,
+        "Shield_changed": false,
+        "displayed_gear_score": [
+          2010,
+          2010
+        ],
+        "readings": [
+          128,
+          134
+        ]
+      },
+      {
+        "level": 18,
+        "equipment": "пустой слот → Stalwart Sabatons of the Traitor",
+        "Strength_delta": 3,
+        "Agility_delta": 0,
+        "Vitality_delta": 9,
+        "BlockRating_delta": 2,
+        "BlockReduceRating_delta": 0,
+        "Shield_changed": false,
+        "displayed_gear_score": [
+          2010,
+          2147
+        ],
+        "readings": [
+          134,
+          136
+        ],
+        "source_log": "+102 Physical Defense, +3 Strength, +9 Vitality в исходной записи"
+      }
+    ],
+    "conditional_linear_floor_fit": {
+      "candidate_equipped_relation": "BlockRating = floor(9*Strength/10) + 27",
+      "example_predictions": [
+        [
+          111,
+          126
+        ],
+        [
+          113,
+          128
+        ],
+        [
+          119,
+          134
+        ],
+        [
+          122,
+          136
+        ],
+        [
+          134,
+          147
+        ]
+      ],
+      "slope_interval_for_same_level_guardian_with_constant_additive_term": {
+        "lower_exclusive_exact": "5/6",
+        "upper_exclusive_exact": "1",
+        "lower_exclusive": 0.8333333333333334,
+        "upper_exclusive": 1.0
+      },
+      "slope_interval_for_all_guardian_with_constant_additive_term": {
+        "lower_exclusive_exact": "7/8",
+        "upper_exclusive_exact": "1",
+        "lower_exclusive": 0.875,
+        "upper_exclusive": 1.0
+      },
+      "slope_interval_for_both_classes_if_they_share_the_same_equipped_additive_term": {
+        "lower_exclusive_exact": "7/8",
+        "upper_exclusive_exact": "14/15",
+        "lower_exclusive": 0.875,
+        "upper_exclusive": 0.9333333333333333
+      },
+      "known_29_integer_shield_only_alternative_if_same_shield_and_all_other_terms_zero": {
+        "lower_inclusive": 0.8823529411764706,
+        "upper_exclusive": 0.8828828828828829,
+        "lower_exact": "15/17",
+        "upper_exact": "98/111"
+      },
+      "known_29_6_raw_shield_only_alternative_if_same_shield_and_all_other_terms_zero": {
+        "lower_inclusive": 0.8773109243697479,
+        "upper_exclusive": 0.8774774774774775,
+        "lower_exact": "522/595",
+        "upper_exact": "487/555"
+      },
+      "boundary": "Не один коэффициент: абсолютный вклад вещей и фиксированного слагаемого не отделён, одинаковый значок щита сам по себе не определяет CID. 27 — остаток подгонки в экипированных панелях, не база персонажа. Смена веса и другие производные параметры отмечены. Контроль Aspen опубликован до патча с материалами экипировки от 21 июня 2018."
+    },
+    "shield_absorption_input": {
+      "guardian_held_shield_series": 36,
+      "paladin_historical_equipped_old_shield": {
+        "CID": 11222002,
+        "name": "Sturdy Shield of the Apprentice",
+        "BlockRating_item": 29,
+        "BlockRating_raw_cooked": 29.600000381469727,
+        "BlockReduceRating_item": 36,
+        "BlockReduceRating_raw_cooked": 36.79999923706055
+      },
+      "paladin_replacement_shield": {
+        "CID": 11222003,
+        "name": "Tenacious Shield of Steel",
+        "BlockRating_item": 42,
+        "BlockReduceRating_item": 43,
+        "observed_equipping_log_rating_deltas": [
+          13,
+          7
+        ],
+        "level": 20
+      },
+      "scope": "Предметная кривая и игровая запись независимо подтверждают +13 BlockRating и +7 BlockReduceRating при смене щита. Поглощение 36 не сдвинулось при обеих заменах брони Стража. BlockReduce (%) и BlockChance (%) отдельны, ни одна из точек не даёт их процента.",
+      "paladin_tooltip_direct_observation": {
+        "old": [
+          29,
+          36
+        ],
+        "new": [
+          42,
+          43
+        ],
+        "preview": [
+          13,
+          7
+        ],
+        "level": 20,
+        "order": [
+          "BlockRating",
+          "BlockReduceRating"
+        ],
+        "capture": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-block-rating-paladin-shield-comparison.png",
+          "sha256": "3dccaa6529b60922fcfd102f4d4d4decb099aef62ec8765e7e1c84c0f7263558"
+        }
+      }
+    },
+    "target_main": {
+      "commit": "eab67277d40d9e7c451508085bb5d41863a20663",
+      "current_rating_fields": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/combat_parameters.py#L113-L119",
+      "current_resolution": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L1624-L1646",
+      "gap": "В общем расчёте рейтинг и поглощение получают вещи и прямые модификаторы, без конверсии эффективной Силы в BlockRating. Шанс блока и доля снижения урона используют отдельные прямые поля."
+    },
+    "donor_boundary": "GuardRate Unleashed V3 относится к активному Guard. Его перенос в пассивный BlockChance или Shield Absorption противоречит изученным ролям.",
+    "battle_text_and_hp_ghostviz_april2019": {
+      "source": {
+        "url": "https://www.youtube.com/watch?v=3Fs18y_FCW0&t=7114s",
+        "upload_date": "2019-04-14",
+        "clip_start_source_seconds": 7103.999555999791,
+        "source_raster": [
+          1280,
+          720
+        ],
+        "segment_sha256": "c1c6901045b52f6f22c1940eee74c47b5e4e575706fb610131e8ea3d15f436a9"
+      },
+      "character": {
+        "name": "Chardilan",
+        "class": "guardian",
+        "level": 12,
+        "gear_score": 1225,
+        "location": "Castro’s Ranch"
+      },
+      "visible_enemy": "Outlaw Murderer. В сцене одновременно несколько противников.",
+      "event_frames": [
+        {
+          "source_time_approx": 7112.25,
+          "blueprint": "красный −212 виден без белого значения щита в выборке",
+          "health_bar_edge_window": {
+            "before": 189,
+            "after": 181
+          }
+        },
+        {
+          "source_time_approx": 7114.2,
+          "starting_visual": "белый значок щита с −39 начинает появляться отдельно",
+          "health_bar_edge_before": 181
+        },
+        {
+          "source_time_approx": 7114.3,
+          "starting_visual": "красный −212 появляется позже, обе подписи затем одновременно видимы"
+        },
+        {
+          "source_time_approx": 7115.5,
+          "starting_visual": "плато после обеих подписей",
+          "health_bar_edge_after": [
+            171,
+            172
+          ]
+        }
+      ],
+      "scan": {
+        "rate_fps": 10,
+        "video_frames_relative": [
+          82,
+          101,
+          102,
+          103,
+          104,
+          115
+        ],
+        "hp_color_rows_y": [
+          651,
+          652,
+          653,
+          654,
+          655
+        ],
+        "hp_edge_x_origin": 540,
+        "approx_full_bar_width": 240,
+        "observed_loss_px_for_red_212": 8,
+        "observed_loss_px_for_both_numbers": [
+          9,
+          10
+        ],
+        "bound": "HP в цифрах не открыт. Переход полосы анимирован, оценка края зависит от порога цвета и строки."
+      },
+      "native_presentation": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/original-3910747-hud-hp-and-battletext.json",
+        "sha256": "5fa8d55ffdfc78866f9ef93320016b855bc1aff872c12877cb4d16b2dc82c280"
+      },
+      "capture": {
+        "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-guardian-shield-message-vs-hp-bar.png",
+        "sha256": "84f24181300dec83dc8835a3ffaf96dd4aab878a5012d32b35727665bddbfe1f"
+      },
+      "inference": "Два числа имеют разные моменты появления, а спад HP больше ближайшего красного −212 без значка щита. Это согласуется с отдельным малым попаданием на −39. Один результат, у которого −39 означает предотвращённую часть того же красного −212, нельзя принять только по совместному присутствию подписей.",
+      "limits": "Привязка обоих чисел к одной конкретной атаке и наличие удерживаемого Standfast не доказаны. Отношение 39/(212+39) не измеряет Shield Absorption. Рядом нет пары одного и того же удара с изолированным обычным и заблокированным уроном, поэтому процент блока из клипа не восстановлен."
+    }
+  },
+  "arena_chain_bonus_outcomes": {
+    "issues": [
+      87,
+      975,
+      1013
+    ],
+    "steam_patch": {
+      "date": "2018-06-08",
+      "label": "1.0.1.0",
+      "url": "https://steamcommunity.com/games/681660/announcements/detail/1652139417430110904",
+      "archive_gid": "2431262152937870794",
+      "archive_sha256": "4f56a3fbfe5fd0896e6c67f87fd36fe54ccead6d1c20435d0c1c284213a6c45c",
+      "breaks_chain_bonus": [
+        "MISS"
+      ],
+      "preserves_chain_bonus": [
+        "DODGE",
+        "RESIST",
+        "IMMUNE"
+      ]
+    },
+    "installed": {
+      "commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+      "arena_reset": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L7854",
+      "cast_aggregation": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L7650",
+      "cast_finalization": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L7729",
+      "pve": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L8564",
+      "chain_state": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/skill_chain.py#L101",
+      "ranger_pr": 1649,
+      "ranger_pr_head": "e45990b1abae32b5d6e9c22500ee03b6f4e0dafb",
+      "ranger_pr_changes_chain": false
+    },
+    "gladiatorial_control": {
+      "stance": 140001,
+      "source_factor_ratios": [
+        0.0,
+        0.2,
+        0.5,
+        0.5,
+        0.5,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "target_count": 1,
+      "within_chain_time": true,
+      "damage_count_before_dodge": 2,
+      "next_bonus_installed_pct": 0,
+      "next_bonus_after_preserved_chain_pct": 50,
+      "next_bonus_after_true_miss_pct": 0
+    },
+    "scope": "Раздельно учитывать сброс Chain Bonus и контакт для побочных эффектов. Точный переход индекса после защиты и смешанные исходы нескольких целей или выпусков остаются открытыми."
+  }
+}

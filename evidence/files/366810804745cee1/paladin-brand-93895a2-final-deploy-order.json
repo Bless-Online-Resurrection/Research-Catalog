@@ -1,0 +1,84 @@
+{
+  "prohibited": [
+    "tests/smoke/headless/testcopies",
+    "client launch or Computer Use by Builder",
+    "DB schema changes/restores/grants/character edits",
+    "VM/runner/paid services",
+    "unmerged packages",
+    "changing/stopping App metadata coordinator"
+  ],
+  "previous_code": "8c63dae0113ad03de12324db6f29df78f1b8b6cf",
+  "tree": "720690bf9ab2fc2ffebeda7a06b37ff57725159b",
+  "required_receipt": "Exact code 93895a2e2814599c13aa4ca7b133ed517b5520c3 and tree 720690bf9ab2fc2ffebeda7a06b37ff57725159b, full archive/stage/live manifests, all three helpers, coherent SQLite API backups of both current databases, previous compatible CODE 8c63dae, preserved private files, compilation exit 0 and one stop/start.",
+  "source_git_ref": "93895a2e2814599c13aa4ca7b133ed517b5520c3",
+  "code_sha": "93895a2e2814599c13aa4ca7b133ed517b5520c3",
+  "order_id": "bless-20261118-paladin-brand-93895a2",
+  "previous_pid": 32580,
+  "source_git_repository": "J:/Relocated/Workspaces/Bless-Paladin-Mana-Cap-16d-20261118",
+  "qa_handoff": "SoleQA запрошена свежая PAUSE около 18:52 МСК. До получения только сборка и подготовка, не остановка или правки live. Перед stop удостоверить Bless 0, отсутствие личной игры, PID 32580, installed 8c63dae. Подготовка Certanon 3×3 около 19:55 МСК неприкосновенна. Если безопасного окна нет, сохранить текущий сервер и передать Оркестратору конкретную причину.",
+  "receipt_directory": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-93895a2",
+  "packages": [
+    {
+      "pr": 1711,
+      "merged_commit": "93895a2e2814599c13aa4ca7b133ed517b5520c3",
+      "scope": "Паладин, Клеймо 751110, после принятого попадания статус 7541012 на 10 с и +10% получаемого целью урона от всех атакующих. PvE и Арена; правило согласовано владельцем.",
+      "head": "9a27ff42779c65961c3352b65378bbb98a4a8fd0",
+      "review": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/pull/1711#pullrequestreview-5959643906",
+      "base": "8c63dae0113ad03de12324db6f29df78f1b8b6cf"
+    }
+  ],
+  "authorization": "Штатный выпуск точного проверенного и влитого #1711 по постоянному поручению liardy о штатной работе. Одно исполнение.",
+  "rollback": "Verified previous compatible CODE only; no DB restore without separate authorization",
+  "previous_started": "2026-11-18T18:22:16.031767+03:00",
+  "build": "ONE full normal production build from exact merged Git object: archive WHOLE tracked server, enumerate ALL delivered files, standard included Python compilation ONCE. No filename whitelist/missing helper, no standalone smoke/import/probe/test.",
+  "restart": "Один stop/start, не ранее 18:52:16.031767 МСК, только со свежей PAUSE soleQA, Bless 0, PID 32580, installed 8c63dae. Не повторять заказ при неопределённом результате.",
+  "preserve": "Fresh coherent SQLite API backups both current DBs after client closure; preserve current INI/profiles/shortcuts/private data and compatible previous CODE",
+  "qa_thread": "01a1ed3b-6801-7952-a5dc-60739fb488aa",
+  "previous_release": "bless-20261118-berserker-paladin-8c63dae",
+  "created_utc": "2026-11-18T15:32:58.5711727+00:00",
+  "source_delivery": "Exact merged Git object only; verify tree, never copy author working tree",
+  "required_helpers": [
+    {
+      "path": "server/paladin_mana.py",
+      "git_blob": "23064682ee835bd09c4fc3cf843ed50235859053",
+      "requirement": "Preserve required accepted helper in archive/source manifest/installed runtime"
+    },
+    {
+      "path": "server/ranger_skill_resources.py",
+      "git_blob": "650780807d463de5ad9bf1be148ff30ce7d381fb",
+      "archive_lf_sha256": "fdb0cf0ecbbcb2603df88347136a0db8e9efb39b0d03362fb927a075c46d78fb",
+      "requirement": "Mandatory revised tracked helper. Verify exact Git blob, 7236 delivered bytes and LF SHA256 in archive, stage and live runtime. Previous release rollback keeps its own old helper."
+    },
+    {
+      "path": "server/paladin_purification.py",
+      "archive_lf_sha256": "801a8fa7ac67ef334b795d3644b69dd96594b3db8668562c2dd507587cd94f92",
+      "requirement": "Mandatory new tracked helper. Verify exact blob, Git bytes (537), SHA256 in archive, stage and installed runtime. Existing two helpers also mandatory.",
+      "git_blob": "f28165d30b6c475dfbe575fe60973cf10954b1cd"
+    }
+  ],
+  "excluded_pending": [
+    "Любые другие PR или новые изменения, в том числе #1706, #1714 и B09",
+    "Арена CID2, PVP-001/002, изменения клиента, схемы БД, графики и интерфейса",
+    "Новые игровые проверки. Certanon 3×3 остаётся у soleQA по отдельному поручению"
+  ],
+  "accepted_client_preservation": {
+    "rule": "Preserve all three installed private client files. BLInput current98b2 has accepted IniVersion+blank-line changes; preserve fresh runtime changes by reconciliation, never overwrite from old cb533 candidate. Prior addendum common-6fc90d23-client-preservation-addendum-v1.json applies.",
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Common-Client-Input-20261118\\installed-client-v1\\installed-client-receipt.json",
+    "files": [
+      {
+        "sha256": "2db3e053442c3b50df2c612078a9dda25c2cad23c441208d350d0801b559c6c9",
+        "path": "BLGame\\CookedContent\\Script\\BLGame.u"
+      },
+      {
+        "sha256": "ef80c9b4bf23457299219438177a0c61921f9bb9325378d83d3dbb0e38df7121",
+        "path": "BLGame\\Config\\DefaultInput.ini"
+      },
+      {
+        "sha256": "98b2b28187bb046cfcca8a2589139313e846719617f5172bb28ff1224e3b7eb8",
+        "path": "BLGame\\Config\\BLInput.ini"
+      }
+    ]
+  },
+  "migrations": "NONE",
+  "admin_operations": "NONE"
+}

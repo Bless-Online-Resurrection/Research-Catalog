@@ -1,0 +1,600 @@
+@kvvcynteka #924 P03 — полный plot M07_S01_P03: M07S016 → M07S017 → M07S042 → M07S018 → M07S019 → M07S036.
+
+- QuestInfo.xml: XML `4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851`, BLML `690b80c06ff33852a08ddc45a66beab03acb95f7c1e8513183d647d630f2791a`
+- QuestAdditionalInfo.xml: XML `f8310ad39459d11fbcfc34577fb4ae61ec3fb90e639dac8d83b2cb9e1668d80f`, BLML `8c31a225a847c431e01f972380595e8cb8c5a6445b73af7ea7f37d59d83d67aa`
+- DialogInfo.xml: XML `c5c49369adda71702166122788afc86c22d34c15ad34a12cebbd6dac99c689f5`, BLML `5d5dbbf0bed536d8006fad0a548ed4fe44f5f0274da66c4a8a635515564c8e3b`
+- NPCInfo.xml: XML `7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161`, BLML `e9839687570345ec060ae62fbfc71d3781993a16d5948955ccf5b78fc6ec832b`
+- ItemInfo.xml: XML `88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805`, BLML `03f6df54e2ba6f51f00fbf3ea7457aee6c511791903a8d51ae6ddced3a8ff4bf`
+- AbnormalStatusInfo.xml: XML `b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2`, BLML `06f1a96ae470d5e2ac1353613d6de5337adf0a0b23d5ea558da9011b8baca3ed`
+- PropInfo.xml: XML `cdf67c9730ed6fbeabf0aa83f305a6b4444d10ecc1480ceab7aca1b563581d35`, BLML `b925790d3b84412dec64ce17ca0381b8a55764525bc5b6bced71d199d7b77fc9`
+- LevelInfo.xml: XML `924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2`, BLML `2cdf76553d3aeac7d3e93cd01248567e83d2dbc0717d3ae6c3c3704715be98a3`
+- WorldInfo.xml: XML `68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa`, BLML `20e1024b61ce88b6e758e59574bd328730d27d76b44390e3dc813ac83979a435`
+
+Повторные идентичные определения/диалоги вынесены в ссылки на уже переданные P01/P02. Полные новые узлы ниже; пустые selection/отсутствующие conditions не дополнялись догадками. Additional — навигация, не source placement.
+
+
+@kvvcynteka #924 P03 — QuestInfo: plot и шесть полных квестов.
+
+```xml
+<bl:plotInfo xmlns:bl="http://bless-comm/BLGame" bl:name="M07_S01_P03" bl:local_name="$*storyInfo-M07_S01-local_name-2" bl:description="$*storyInfo-M07_S01-description-2" bl:storyquest_list="M07S016 M07S017 M07S042 M07S018 M07S019 M07S036" />
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33016" bl:name="M07S016" bl:local_name="$*questInfo-M07S016-local_name" bl:level_min="1" bl:level_recommended="3" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S016-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:additional_mapinfo>
+      <bl:TargetNPC bl:npc_type="M07_gatekeeper" bl:obj_index="0" bl:area_type="Normal" />
+      <bl:TargetNPC bl:npc_type="M07_talene_ib" bl:obj_index="0" bl:area_type="Normal" />
+    </bl:additional_mapinfo>
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_talene_ib" bl:summary="$*questInfo-M07S016-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33017" bl:name="M07S017" bl:local_name="$*questInfo-M07S017-local_name" bl:level_min="1" bl:level_recommended="3" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S017-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:additional_mapinfo>
+      <bl:TargetNPC bl:npc_type="M07_gatekeeper_root" bl:obj_index="0" bl:area_type="Normal" />
+      <bl:TargetNPC bl:npc_type="M07_tanara_ic" bl:obj_index="0" bl:area_type="Normal" />
+    </bl:additional_mapinfo>
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:offer_list>
+      <bl:abnormalstatus bl:abnormal_status="All_Windbuff" />
+    </bl:offer_list>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_tanara_ic" bl:summary="$*questInfo-M07S017-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33042" bl:name="M07S042" bl:local_name="$*questInfo-M07S042-local_name" bl:level_min="1" bl:level_recommended="3" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S042-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_mathias_ic" bl:summary="$*questInfo-M07S042-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33018" bl:name="M07S018" bl:local_name="$*questInfo-M07S018-local_name" bl:level_min="1" bl:level_recommended="3" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S018-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:escort bl:npc="M07_mathias_ic" bl:summary="$*questInfo-M07S018-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+    <bl:quest_failed>
+      <bl:Death />
+      <bl:logout />
+      <bl:levelOut bl:territory_type="M07_village_ins_01" />
+    </bl:quest_failed>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33019" bl:name="M07S019" bl:local_name="$*questInfo-M07S019-local_name" bl:level_min="1" bl:level_recommended="3" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S019-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_tanara_ic" bl:summary="$*questInfo-M07S019-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33036" bl:name="M07S036" bl:local_name="$*questInfo-M07S036-local_name" bl:level_min="1" bl:level_recommended="3" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S036-text_objective_summary" bl:reward_money="459" bl:reward_experience="2010" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:NPC bl:npc_type="M07_mathias_ic" />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_mathias_ic" bl:summary="$*questInfo-M07S036-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+```
+
+
+@kvvcynteka #924 P03 — QuestAdditionalInfo: шесть полных записей.
+
+```xml
+<QuestAdditionalInfo QuestId="33016">
+    <ObjectiveQuestAreaInfo QuestId="33016" QuestType="1" ObjectiveIndex="0" X="64836.875000" Y="-89846.562500" Z="94.242294" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="2" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33016" QuestType="1" ObjectiveIndex="0" X="64928.000000" Y="-85664.000000" Z="-613.749146" Radius="71.217972" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33017">
+    <ObjectiveQuestAreaInfo QuestId="33017" QuestType="1" ObjectiveIndex="0" X="64754.000000" Y="-89484.000000" Z="-622.500000" Radius="80.659782" Ratio="1.000000" Angle="42.990448" WorldMapCId="1" AreaType="0" />
+    <ObjectiveQuestAreaInfo QuestId="33017" QuestType="1" ObjectiveIndex="0" X="66232.867188" Y="-91782.562500" Z="209.605865" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="2" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33018">
+    <ObjectiveQuestAreaInfo QuestId="33018" QuestType="1" ObjectiveIndex="0" X="64716.000000" Y="-89436.000000" Z="-716.424438" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="7" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33019">
+    <ObjectiveQuestAreaInfo QuestId="33019" QuestType="1" ObjectiveIndex="0" X="64754.000000" Y="-89484.000000" Z="-622.500000" Radius="80.659782" Ratio="1.000000" Angle="42.990448" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33036">
+    <QuestRewarderLocationInfo QuestId="33036" CID="331010" X="64716.000000" Y="-89436.000000" Z="-716.424438" WorldMapCId="1" />
+    <ObjectiveQuestAreaInfo QuestId="33036" QuestType="1" ObjectiveIndex="0" X="64716.000000" Y="-89436.000000" Z="-716.424438" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33042">
+    <ObjectiveQuestAreaInfo QuestId="33042" QuestType="1" ObjectiveIndex="0" X="64716.000000" Y="-89436.000000" Z="-716.424438" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+```
+
+
+@kvvcynteka #924 P03 — DialogInfo: полные новые связанные узлы.
+
+```xml
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330011" bl:code_name="M07_talene_ib_R" bl:npc_codename="M07_talene_ib">
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_R-text-M07_talene_ib">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_R-text-M07_talene_ib-0">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_talene_ib_R-selection_text-M07_talene_ib">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_talene_ib_R-selection_text-M07_talene_ib-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330221" bl:code_name="M07_talene_ib_S016_QP" bl:npc_codename="M07_talene_ib">
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP-text-M07_talene_ib">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP-text-M07_talene_ib-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP-text-M07_talene_ib-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_talene_ib_S016_QP-selection_text-M07_talene_ib">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330222" bl:code_name="M07_talene_ib_S016_QP1" bl:npc_codename="M07_talene_ib">
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP1-text-M07_talene_ib">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP1-text-M07_talene_ib-0">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_talene_ib_S016_QP1-selection_text-M07_talene_ib">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330224" bl:code_name="M07_talene_ib_S016_QP2" bl:npc_codename="M07_talene_ib">
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP2-text-M07_talene_ib">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP2-text-M07_talene_ib-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP2-text-M07_talene_ib-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_talene_ib_S016_QP2-selection_text-M07_talene_ib">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S016" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330225" bl:code_name="M07_talene_ib_S016_QP3" bl:npc_codename="M07_talene_ib">
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP3-text-M07_talene_ib">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP3-text-M07_talene_ib-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_talene_ib" bl:text="$*dialogInfo-M07_talene_ib_S016_QP3-text-M07_talene_ib-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_talene_ib_S016_QP3-selection_text-M07_talene_ib">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330012" bl:code_name="M07_tanara_ic_R" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_R-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_R-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_R-selection_text-M07_tanara_ic">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_R-selection_text-M07_tanara_ic-0">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_R-selection_text-M07_tanara_ic-1">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_R-selection_text-M07_tanara_ic-2">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_R-selection_text-M07_tanara_ic-3">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_R-selection_text-M07_tanara_ic-4">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330231" bl:code_name="M07_tanara_ic_S017_QP" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S017_QP-selection_text-M07_tanara_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330232" bl:code_name="M07_tanara_ic_S017_QP1" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP1-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP1-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP1-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S017_QP1-selection_text-M07_tanara_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330233" bl:code_name="M07_tanara_ic_S017_QP2" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP2-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP2-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP2-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S017_QP2-selection_text-M07_tanara_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330234" bl:code_name="M07_tanara_ic_S017_QP3" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP3-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP3-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP3-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S017_QP3-selection_text-M07_tanara_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330235" bl:code_name="M07_tanara_ic_S017_QP4" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP4-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP4-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP4-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S017_QP4-selection_text-M07_tanara_ic">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S017" />
+      </bl:function>
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S017_QP4-selection_text-M07_tanara_ic-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330245" bl:code_name="M07_tanara_ic_S017_QP5" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP5-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP5-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S017_QP5-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S017_QP5-selection_text-M07_tanara_ic">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S017" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330236" bl:code_name="M07_tanara_ic_S018_QP" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S018_QP-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S018_QP-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S018_QP-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S018_QP-selection_text-M07_tanara_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330254" bl:code_name="M07_tanara_ic_S019_QP" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S019_QP-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S019_QP-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S019_QP-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S019_QP-selection_text-M07_tanara_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330255" bl:code_name="M07_tanara_ic_S019_QP1" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S019_QP1-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S019_QP1-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S019_QP1-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S019_QP1-selection_text-M07_tanara_ic">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S019" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330256" bl:code_name="M07_tanara_ic_S036_QP" bl:npc_codename="M07_tanara_ic">
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S036_QP-text-M07_tanara_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S036_QP-text-M07_tanara_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_tanara_ic" bl:text="$*dialogInfo-M07_tanara_ic_S036_QP-text-M07_tanara_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_tanara_ic_S036_QP-selection_text-M07_tanara_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330013" bl:code_name="M07_mathias_ic_R" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_R-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_R-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic-0">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic-1">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic-2">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic-3">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic-4">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic-5">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic-6">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic-7">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_R-selection_text-M07_mathias_ic-8">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330251" bl:code_name="M07_mathias_ic_S042_QP" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S042_QP-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S042_QP-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S042_QP-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S042_QP-selection_text-M07_mathias_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330252" bl:code_name="M07_mathias_ic_S042_QP1" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S042_QP1-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S042_QP1-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S042_QP1-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S042_QP1-selection_text-M07_mathias_ic">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S042" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330253" bl:code_name="M07_mathias_ic_S018_QP" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S018_QP-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S018_QP-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S018_QP-selection_text-M07_mathias_ic">
+      <bl:function>
+        <bl:levelTriggerAfterTalkEnd />
+      </bl:function>
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S018_QP-selection_text-M07_mathias_ic-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330257" bl:code_name="M07_mathias_ic_S036_QP" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QP-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QP-selection_text-M07_mathias_ic">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S036" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330258" bl:code_name="M07_mathias_ic_S036_QC" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC-selection_text-M07_mathias_ic">
+      <bl:function>
+        <bl:questReward bl:quest="M07S036" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330259" bl:code_name="M07_mathias_ic_S036_QC1" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC1-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC1-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC1-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC1-selection_text-M07_mathias_ic">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC1-selection_text-M07_mathias_ic-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330260" bl:code_name="M07_mathias_ic_S036_QC2" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC2-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC2-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC2-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC2-selection_text-M07_mathias_ic">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC2-selection_text-M07_mathias_ic-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330261" bl:code_name="M07_mathias_ic_S036_QC3" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC3-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC3-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC3-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC3-selection_text-M07_mathias_ic">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC3-selection_text-M07_mathias_ic-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330262" bl:code_name="M07_mathias_ic_S036_QC4" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC4-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC4-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC4-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC4-selection_text-M07_mathias_ic">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC4-selection_text-M07_mathias_ic-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330263" bl:code_name="M07_mathias_ic_S036_QC5" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC5-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC5-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC5-selection_text-M07_mathias_ic">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC5-selection_text-M07_mathias_ic-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330264" bl:code_name="M07_mathias_ic_S036_QC6" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC6-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC6-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC6-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC6-selection_text-M07_mathias_ic">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC6-selection_text-M07_mathias_ic-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330265" bl:code_name="M07_mathias_ic_S036_QC7" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC7-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC7-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S036_QC7-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S036_QC7-selection_text-M07_mathias_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+```
+
+
+@kvvcynteka #924 P03 — NPCInfo.xml.
+
+```xml
+<bl:npcInfo xmlns:bl="http://bless-comm/BLGame" bl:npc_id="331003" bl:code_name="M07_tanara_ic" bl:local_name="$*npcInfo-M07_tanara_ic-local_name" bl:local_title="$*npcInfo-M07_tanara_ic-local_title" bl:npc_category="mute" bl:merchant_category="etc" bl:hate_pvp="false" bl:npc_grade="Normal" bl:npc_production_category="Original_NC" bl:faction="Hieron_NPC" bl:lego_npc_race="none" bl:lego_npc_gender="none" bl:collision_cylinder_radius="4" bl:collision_cylinder_height="20" bl:show_condition_phase="all" bl:audible_range="8" bl:require_lumena_add_looting="0" bl:aggressive_type="defensive" bl:level="5" bl:validation_check="true" bl:hide_category="0" bl:taming_chance_in_HP="nil" bl:apply_build="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true" bl:occupation_aggrolist="false" bl:mesh_loading="default" bl:attack_message="true">
+    <bl:npcMovePhysicsInfo bl:base_run_forward_speed="6.3" bl:run_forward_speed="7" bl:base_run_backward_speed="0" bl:base_walk_forward_speed="1.575" bl:walk_forward_speed="1.575" bl:max_step_height="10" />
+    <bl:hide_condition bl:quest_condition_type="notHavingNotResolved" bl:quest_cid="M07S016" bl:objective_index="-1" />
+    <bl:hide_condition bl:quest_condition_type="resolved" bl:quest_cid="M07S021" bl:objective_index="-1" />
+    <bl:paramInfo bl:weapon_attackperiod="2" />
+  </bl:npcInfo>
+<bl:npcInfo xmlns:bl="http://bless-comm/BLGame" bl:npc_id="331009" bl:code_name="M07_talene_ib" bl:local_name="$*npcInfo-M07_talene_ib-local_name" bl:local_title="$*npcInfo-M07_talene_ib-local_title" bl:description="$*npcInfo-M07_talene_ib-description" bl:npc_category="mute" bl:merchant_category="etc" bl:hate_pvp="false" bl:npc_grade="Normal" bl:npc_production_category="Lego_C" bl:faction="M07_root" bl:lego_npc_race="sylvanElf" bl:lego_npc_gender="female" bl:collision_cylinder_radius="4" bl:collision_cylinder_height="20" bl:show_condition_phase="all" bl:audible_range="8" bl:require_lumena_add_looting="0" bl:aggressive_type="aggressive" bl:level="5" bl:validation_check="true" bl:hide_category="0" bl:taming_chance_in_HP="nil" bl:apply_build="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true" bl:occupation_aggrolist="false" bl:mesh_loading="default" bl:attack_message="true">
+    <bl:npcMovePhysicsInfo bl:base_run_forward_speed="6.3" bl:run_forward_speed="7" bl:base_run_backward_speed="0" bl:base_walk_forward_speed="1.575" bl:walk_forward_speed="1.575" bl:max_step_height="10" />
+    <bl:paramInfo bl:weapon_attackperiod="2" />
+  </bl:npcInfo>
+<bl:npcInfo xmlns:bl="http://bless-comm/BLGame" bl:npc_id="331010" bl:code_name="M07_mathias_ic" bl:local_name="$*npcInfo-M07_mathias_ic-local_name" bl:local_title="$*npcInfo-M07_mathias_ic-local_title" bl:npc_category="mute" bl:merchant_category="etc" bl:hate_pvp="false" bl:npc_grade="Normal" bl:npc_production_category="Original_NC" bl:faction="Hieron_NPC" bl:lego_npc_race="none" bl:lego_npc_gender="none" bl:collision_cylinder_radius="4" bl:collision_cylinder_height="22" bl:show_condition_phase="all" bl:audible_range="8" bl:require_lumena_add_looting="0" bl:aggressive_type="defensive" bl:level="4" bl:validation_check="true" bl:hide_category="0" bl:taming_chance_in_HP="nil" bl:apply_build="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true" bl:occupation_aggrolist="false" bl:mesh_loading="default" bl:attack_message="true">
+    <bl:npcMovePhysicsInfo bl:base_run_forward_speed="6.3" bl:run_forward_speed="7" bl:base_run_backward_speed="0" bl:base_walk_forward_speed="1.575" bl:walk_forward_speed="2.5" bl:max_step_height="10" />
+    <bl:hide_condition bl:quest_condition_type="notResolved" bl:quest_cid="M07S016" bl:objective_index="-1" />
+    <bl:hide_condition bl:quest_condition_type="resolved" bl:quest_cid="L10S001" bl:objective_index="-1" />
+    <bl:paramInfo bl:weapon_attackperiod="2" />
+  </bl:npcInfo>
+```
+
+
+@kvvcynteka #924 P03 — LevelInfo.xml (selected territory subtrees; original level attributes).
+
+```xml
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460002" bl:name="M07_village_npc_16" bl:worldMap_type="field" bl:field_code_name="Bless_Field_Default" bl:volume_field_code_name="M07_El_Gradis" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="true" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_village_ins_01">
+    </bl:territorySpawnDataInfo>
+    </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460005" bl:name="M07_village_ins_01" bl:worldMap_type="instantField" bl:instant_field_code_name="Bless_Field_M07_IN3" bl:volume_field_code_name="M07_El_Gradis_City" bl:instant_field_stage_index="1" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="false" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_village_ins_01">
+    </bl:territorySpawnDataInfo>
+    <bl:territorySpawnDataInfo bl:territory="M07_village_npc_20_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_tanara_ic" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+    <bl:territorySpawnDataInfo bl:territory="M07_village_npc_21_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="M07_mathias_ic" bl:spawnNpcType="M07_mathias_ic" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" bl:pathway_name="M07_village_npc_21_01" />
+    </bl:territorySpawnDataInfo>
+    </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460025" bl:name="M07_village_npc_20" bl:worldMap_type="field" bl:field_code_name="Bless_Field_Default" bl:volume_field_code_name="M07_El_Gradis" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="true" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_village_npc_20_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="M07_tanara_c" bl:spawnNpcType="M07_tanara_c" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="true" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_tanara_ic" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="true" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="M07_1_tanara_c" bl:spawnNpcType="M07_1_tanara_c" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="true" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+    </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460039" bl:name="M07_village_npc_21" bl:worldMap_type="field" bl:field_code_name="Bless_Field_Default" bl:volume_field_code_name="M07_El_Gradis" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="true" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_village_npc_21_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_mathias_ic" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+  </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460044" bl:name="M07_sanctum_life_pha_01" bl:worldMap_type="phaseField" bl:phase_field_code_name="Bless_Field_M07_PH1" bl:volume_field_code_name="" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="false" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_sanctum_life_npc_01_02">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_gatekeeper" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+    </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460046" bl:name="M07_sanctum_life_npc_01" bl:worldMap_type="field" bl:field_code_name="Bless_Field_Default" bl:volume_field_code_name="M07_El_Gradis" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="true" bl:hide_all_in_phase_field="true"><bl:territorySpawnDataInfo bl:territory="M07_sanctum_life_npc_01_02">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_gatekeeper" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+  </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460048" bl:name="M07_sanctum_life_ins_010203" bl:worldMap_type="instantField" bl:instant_field_code_name="Bless_Field_M07_IN2" bl:volume_field_code_name="M07_El_Gradis_City" bl:instant_field_stage_index="1 2" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="false" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_sanctum_life_npc_01_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="M07_gatekeeper" bl:spawnNpcType="M07_gatekeeper" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+    </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460101" bl:name="M07_sanctum_life_ins_03" bl:worldMap_type="instantField" bl:instant_field_code_name="Bless_Field_M07_IN2" bl:volume_field_code_name="" bl:instant_field_stage_index="3" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="false" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_sanctum_life_npc_01_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_gatekeeper" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+    </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="20150000" bl:name="A_M07_root_npc_03" bl:worldMap_type="field" bl:field_code_name="Bless_Field_Sanctum" bl:volume_field_code_name="M07_A_Eternal_Sanctuary" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="true" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="A_M07_root_npc_03_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_gatekeeper_root" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+  </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="20150007" bl:name="A_M07_root_ins_40" bl:worldMap_type="instantField" bl:instant_field_code_name="Bless_Field_M07_IN4" bl:volume_field_code_name="" bl:instant_field_stage_index="1" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="false" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="A_M07_root_ins_41_npc_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="M07_talene_ib" bl:spawnNpcType="M07_talene_ib" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+    <bl:territorySpawnDataInfo bl:territory="A_M07_root_npc_03_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_gatekeeper_root" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+    </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="20150009" bl:name="A_M07_root_ins_50" bl:worldMap_type="instantField" bl:instant_field_code_name="Bless_Field_M07_IN5" bl:volume_field_code_name="" bl:instant_field_stage_index="1 2 3 4" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="false" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="A_M07_root_npc_03_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_gatekeeper_root" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+    </bl:levelInfo>
+```
+
+
+@kvvcynteka #924 P03 — WorldInfo.xml.
+
+```xml
+<bl:instantFieldInfo xmlns:bl="http://bless-comm/BLGame" bl:instant_field_id="33002" bl:code_name="Bless_Field_M07_IN2" bl:name_k="$*instantFieldInfo-Bless_Field_M07_IN2-name_k" bl:description_k="$*instantFieldInfo-Bless_Field_M07_IN2-description_k" bl:worldMap_id="Bless_P" bl:volume="M07_sanctum_life_ins_00" bl:stage_count="3">
+    <bl:transition_FX bl:inoutType="in" bl:TransitionFX="2" />
+    <bl:transition_FX bl:inoutType="out" bl:TransitionFX="2" />
+  </bl:instantFieldInfo>
+<bl:instantFieldInfo xmlns:bl="http://bless-comm/BLGame" bl:instant_field_id="33003" bl:code_name="Bless_Field_M07_IN3" bl:name_k="$*instantFieldInfo-Bless_Field_M07_IN3-name_k" bl:description_k="$*instantFieldInfo-Bless_Field_M07_IN3-description_k" bl:worldMap_id="Bless_P" bl:volume="M07_village_ins_01" bl:stage_count="1">
+    <bl:transition_FX bl:inoutType="in" bl:TransitionFX="2" />
+    <bl:transition_FX bl:inoutType="out" bl:TransitionFX="2" />
+  </bl:instantFieldInfo>
+<bl:instantFieldInfo xmlns:bl="http://bless-comm/BLGame" bl:instant_field_id="33004" bl:code_name="Bless_Field_M07_IN4" bl:name_k="$*instantFieldInfo-Bless_Field_M07_IN4-name_k" bl:description_k="$*instantFieldInfo-Bless_Field_M07_IN4-description_k" bl:worldMap_id="Sanctum_P" bl:volume="A_M07_root_ins_00" bl:stage_count="1">
+    <bl:transition_FX bl:inoutType="in" bl:TransitionFX="2" />
+    <bl:transition_FX bl:inoutType="out" bl:TransitionFX="2" />
+  </bl:instantFieldInfo>
+<bl:instantFieldInfo xmlns:bl="http://bless-comm/BLGame" bl:instant_field_id="33005" bl:code_name="Bless_Field_M07_IN5" bl:name_k="$*instantFieldInfo-Bless_Field_M07_IN5-name_k" bl:description_k="$*instantFieldInfo-Bless_Field_M07_IN5-description_k" bl:worldMap_id="Sanctum_P" bl:volume="A_M07_root_ins_00" bl:stage_count="4">
+    <bl:transition_FX bl:inoutType="in" bl:TransitionFX="2" />
+    <bl:transition_FX bl:inoutType="out" bl:TransitionFX="2" />
+  </bl:instantFieldInfo>
+<bl:phaseFieldInfo xmlns:bl="http://bless-comm/BLGame" bl:phase_field_id="33001" bl:code_name="Bless_Field_M07_PH1" bl:name_k="$*phaseFieldInfo-Bless_Field_M07_PH1-name_k" bl:description_k="$*phaseFieldInfo-Bless_Field_M07_PH1-description_k" bl:worldMap_id="Bless_P" bl:volume="M07_sanctum_life_ins_00">
+    <bl:transition_FX bl:inoutType="in" bl:TransitionFX="2" />
+    <bl:transition_FX bl:inoutType="out" bl:TransitionFX="2" />
+  </bl:phaseFieldInfo>
+```
+
+

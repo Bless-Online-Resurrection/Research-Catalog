@@ -1,0 +1,175 @@
+{
+  "scope": "Final Steam 3910747 authored two-rating Berserker self penalty, installed code, derived ratio controls. No original combat fit.",
+  "authored": {
+    "skill_cid": 220073,
+    "base_cid": 220070,
+    "eng_description_line": 2632,
+    "skill_xml_line": 2054,
+    "replacement_xml_line": 27200,
+    "growth_xml_line": 48963,
+    "rank_nodes": [
+      230731,
+      230732,
+      230733,
+      230734,
+      230735
+    ],
+    "rank_gem_costs": [
+      237,
+      327,
+      465,
+      651,
+      930
+    ],
+    "rank_four_requirement": {
+      "pc": 45,
+      "sp": 0
+    },
+    "rank_five_requirement": {
+      "pc": 50,
+      "sp": 40
+    },
+    "defense_status_cids": [
+      261099,
+      261100,
+      261101,
+      261102,
+      261103
+    ],
+    "defense_status_xml_first_line": 1905,
+    "armor_percent_decrease": [
+      30,
+      35,
+      35,
+      40,
+      50
+    ],
+    "spell_armor_percent_decrease": [
+      30,
+      35,
+      35,
+      40,
+      50
+    ],
+    "debuff_duration_seconds": 5,
+    "party_radius_m": 5,
+    "party_buff_status_cids": [
+      261104,
+      261105,
+      261106,
+      261107,
+      261108
+    ],
+    "party_fp_percent_increase": [
+      10,
+      15,
+      20,
+      25,
+      35
+    ],
+    "rank_five_korean_comment_disagrees_with_status": true,
+    "raw_skill_attach_abnormal_for_growth": "nil",
+    "original_dispatch_timing_unverified": true
+  },
+  "formulas": {
+    "rating_model": "D=B*K/(K+A)",
+    "relative_change": "q=D_after/D_before=(K+A_before)/(K+A_after)",
+    "inversion": "K=(A_before-q*A_after)/(q-1)",
+    "third_rating_relation": "(1/D2-1/D1)/(1/D3-1/D1)=(A2-A1)/(A3-A1)",
+    "assumptions": [
+      "identical hit and damage inputs between rating states",
+      "fixed multipliers can cancel",
+      "no unaccounted flat adjustments after armor, overkill, shields, different hit outcomes or regeneration",
+      "paired ordinary hits or weapon distributions held constant"
+    ]
+  },
+  "scenarios": {
+    "initial_input": 1000,
+    "armor_pair": [
+      4200,
+      2520
+    ],
+    "spell_armor_pair": [
+      1400,
+      840
+    ],
+    "by_level_45": {
+      "K": 3025,
+      "physical": {
+        "hp": [
+          419,
+          546
+        ],
+        "q": 1.30297565
+      },
+      "spell": {
+        "hp": [
+          684,
+          783
+        ],
+        "q": 1.14489004
+      }
+    },
+    "by_level_50": {
+      "K": 3350,
+      "physical": {
+        "hp": [
+          444,
+          571
+        ],
+        "q": 1.28620102
+      },
+      "spell": {
+        "hp": [
+          705,
+          800
+        ],
+        "q": 1.13365155
+      }
+    },
+    "physical_level_pair_order": [
+      "50 -> 45",
+      "45 -> 50"
+    ],
+    "physical_q_by_model": {
+      "attacker": [
+        1.28620102,
+        1.30297565
+      ],
+      "target": [
+        1.30297565,
+        1.28620102
+      ],
+      "minimum": [
+        1.30297565,
+        1.30297565
+      ],
+      "normalized_both_50": [
+        1.28620102,
+        1.28620102
+      ]
+    },
+    "stage_models_at_50_physical_hp_after": {
+      "modify_armor_rating": 571,
+      "modify_mitigation_fraction": 666,
+      "multiply_post_armor_damage_by_1_4": 621
+    }
+  },
+  "local": {
+    "commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+    "self_party_routine": "server/starter_campaign.py:6510",
+    "physical_step": "server/starter_campaign.py:1772",
+    "spell_armor_step": "server/arena_impacts.py:306",
+    "paladin_no_spell_armor_q_when_other_inputs_fixed": 1
+  },
+  "source_sha256": {
+    "PCSkillInfo": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  },
+  "open": [
+    "original matched PvP runs with armor checked in both states",
+    "original level selection",
+    "original direct Paladin SpellArmor routing",
+    "third armor state independent of the pair"
+  ]
+}

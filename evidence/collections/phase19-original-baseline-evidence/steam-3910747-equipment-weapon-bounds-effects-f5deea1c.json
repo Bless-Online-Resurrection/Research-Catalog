@@ -1,0 +1,188 @@
+{
+  "scope": "Final Steam 3910747 authored gear options and skill data. Installed f5deea1c combat source comparison. No retail item-option match during an observed combat series.",
+  "source_xml_sha256": {
+    "PCSkillInfo": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "ItemInfo": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "AbnormalStatusInfo": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  },
+  "coefficient_scan": {
+    "six_class_skill_level_rows": 1290,
+    "both_nonzero": [
+      {
+        "level_row": 600280,
+        "skill_cid": 722270,
+        "N_sw": 1.5,
+        "N_sws": 1.5,
+        "dealing_amount": 0,
+        "healing_amount": 1
+      }
+    ],
+    "growth_rows_multiplying_both_weapon_fields": 2365,
+    "both_weapon_active_damage_source_proven": false
+  },
+  "equipment_effect_scan": {
+    "matched_status_rows": 48,
+    "physical_only_rows": 8,
+    "both_channels_rows": 40,
+    "magical_only_rows": 0,
+    "includes_regional_and_noncurrent_rows": true
+  },
+  "bracelet": {
+    "item": 70000025,
+    "name": "Blacksmith's Bracelet",
+    "item_xml_line": 63178,
+    "upgrade_xml_root_line": 76945,
+    "stat_channel_parameters": [
+      "main_weapon_min_damage",
+      "main_weapon_max_damage",
+      "weapon_spell_damage_min",
+      "weapon_spell_damage_max"
+    ],
+    "status_cids": [
+      7600160,
+      7600161,
+      7600162,
+      7600163,
+      7600164,
+      7600165,
+      7600166,
+      7600167,
+      7600168,
+      7600169,
+      7600170,
+      7600171,
+      7600172,
+      7600173,
+      7600174,
+      7600175
+    ],
+    "bonus_to_each_boundary": [
+      5,
+      10,
+      12,
+      14,
+      16,
+      20,
+      25,
+      30,
+      35,
+      40,
+      50,
+      60,
+      70,
+      80,
+      100,
+      150
+    ],
+    "scope": "Authored gear effect. Stage +0 to +15 changes each boundary by 145, all else fixed."
+  },
+  "current": {
+    "commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+    "equipment_aggregation": "server/equipment_parameters.py:27",
+    "normal_weapon_bounds_input": "server/starter_campaign.py:8950",
+    "equipment_ignores_weapon_stat_rows_outside_mainhand": true,
+    "damage_base_applies_weapon_bound_status_mods": false
+  },
+  "bracelet_control": {
+    "mace_cid": 11111001,
+    "physical_W": [
+      29,
+      39
+    ],
+    "magical_W": [
+      21,
+      26
+    ],
+    "level": 50,
+    "FP": 400,
+    "AP": 450,
+    "before_chain_and_target_defense": true,
+    "verdict": {
+      "cid": 751170,
+      "damage_type": "magical",
+      "weapon_channel": "physical",
+      "release_mean": 251.32,
+      "bracelet_0_mean": 254.97,
+      "bracelet_15_mean": 360.82,
+      "change_0_to_15": 105.85
+    },
+    "sacred_verdict": {
+      "cid": 751230,
+      "damage_type": "magical",
+      "weapon_channel": "magical",
+      "release_mean": 214.895,
+      "bracelet_0_mean": 217.745,
+      "bracelet_15_mean": 300.395,
+      "change_0_to_15": 82.65
+    }
+  },
+  "same_mean_staff": {
+    "item": 11174006,
+    "name": "Corrupted Enlightened Wand",
+    "evolution": 0,
+    "enhance": 5,
+    "magic_bounds": [
+      410,
+      615
+    ],
+    "skill": 541010,
+    "AP": 850,
+    "level": 50,
+    "rows": [
+      {
+        "name": "Penetrating Anger",
+        "legend": 10022,
+        "status": 70001540,
+        "modifiers_pct": {
+          "min": 0,
+          "max": 15
+        },
+        "fractional_W": [
+          410,
+          707.25
+        ],
+        "integral_W": [
+          410,
+          707
+        ],
+        "base": [
+          227.858,
+          256.1918,
+          284.5256
+        ],
+        "nearest_range": [
+          228,
+          285
+        ]
+      },
+      {
+        "name": "Moderating Anger",
+        "legend": 10026,
+        "status": 70001740,
+        "modifiers_pct": {
+          "min": 30,
+          "max": -5
+        },
+        "fractional_W": [
+          533,
+          584.25
+        ],
+        "integral_W": [
+          533,
+          584
+        ],
+        "base": [
+          251.3264,
+          256.1918,
+          261.0572
+        ],
+        "nearest_range": [
+          251,
+          261
+        ]
+      }
+    ],
+    "original_production_availability_unverified": true,
+    "retail_outgoing_roll_unverified": true
+  }
+}

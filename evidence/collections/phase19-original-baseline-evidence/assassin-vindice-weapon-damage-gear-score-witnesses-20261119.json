@@ -1,0 +1,822 @@
+{
+  "scope": "Comparison of a 2018 historical equipped snapshot against selected item and set data of the 3910747 client. No producer or server formula is asserted from a match.",
+  "sources": [
+    {
+      "file": "assassin-vindice-six-armor-pieces-identifiability-20261119.json",
+      "sha256": "5875764a5841dd1af7f852a2d4ac307c876050aed5420f345c0c592093ec9d22"
+    },
+    {
+      "file": "assassin-vindice-icon-aliases-belt-pool-control-20261119.json",
+      "sha256": "d194683d824cb073b5ebba1fcd9508295add79aa1e1a8b6602253d287e6a1695"
+    },
+    {
+      "file": "berserker-original-primary-growth-july-lv45-reconciliation.json",
+      "sha256": "50f762fd51888c84eac1a1cf7894db425ed35fca4955b54f5dd30b9bb8ab4707"
+    },
+    {
+      "file": "../phase5-original-stat-presentation/stat-presentation.json",
+      "sha256": "05f5ea82d5d10104e9feb16f8e78f32b9c170f28fb1a78579f7ae2c7dda89c92"
+    },
+    {
+      "file": "../phase17-original-equipment-sets/original-equipment-set-effects.json",
+      "sha256": "8ea8d13f9f2dd7f2b15882a3779b0d45cce6d46d21d1e083e9e4cfc1073ddac5"
+    },
+    {
+      "file": "../phase6-original-equipment-bridge/equipment-source-index.json",
+      "sha256": "384c46b04d1dc40b90637220ce58e1b990875126a25f89870a7007573f40f68e"
+    },
+    {
+      "file": "../phase6-original-equipment-bridge/canonical-cooked-stats.json",
+      "sha256": "46f41b3091f190a52dea650b3b90b2fc0e0351a3e71e8118196874e3c23979a2"
+    }
+  ],
+  "observations": {
+    "Vindice": {
+      "level": 45,
+      "Gear Score": 16187,
+      "Weapon Damage": [
+        431,
+        897
+      ],
+      "known_slot_score_sum": 9347,
+      "unresolved_slot_and_sets_GS": 6840
+    },
+    "AbleLove_cross_set_control": {
+      "historical_level": 45,
+      "sum_of_11_cards": 9410,
+      "historical_display_total": 9648,
+      "difference": 238,
+      "Valiant_4_piece_GS": 40,
+      "Tarasos_3_piece_enhancement_4_GS": 198,
+      "same_set_multiple_threshold_stacking": "undetermined"
+    }
+  },
+  "proved_data": {
+    "UI_processing": "Weapon Damage is the unchanged integer Param2nd.MainWeaponMinDamage and Param2nd.MainWeaponMaxDamage. This confirms presentation, not origin or weighting.",
+    "candidate_scope": "The two regular level-45 epic aliases of the reference dagger artwork. Legendary aliases and a Temporary Dungeon Test Dagger were outside this model.",
+    "shared_dagger_curve": 919,
+    "accessory_total_contingency": "Observed Tarasos Ring +4 and Link +4. With the 3910747 necklace max +15, total +8 through +23. Among declared set rows, only 0/10/20 can be eligible. Stage 30 weapon modifier cannot activate in this model.",
+    "set_score_rows": {
+      "Swift_400095": [
+        55,
+        70
+      ],
+      "Tarasos_200001": {
+        "0": 198,
+        "10": 66,
+        "20": 60,
+        "30": 124,
+        "40": 66,
+        "45": 620
+      }
+    },
+    "rune_score_and_vitality_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        198,
+        0
+      ],
+      [
+        198,
+        6
+      ],
+      [
+        273,
+        0
+      ],
+      [
+        273,
+        11
+      ],
+      [
+        519,
+        0
+      ],
+      [
+        519,
+        14
+      ]
+    ],
+    "combinations_tried": {
+      "no_offhand_unchanged_card": 0,
+      "mean_of_two_unchanged_cards": 0,
+      "straight_sum_raw_then_truncate": 0,
+      "straight_sum_both_cards_truncated_before_sum": 6,
+      "straight_sum_also_matching_cumulative_GS": 0,
+      "half_offhand_raw_then_truncate": 0,
+      "half_offhand_both_cards_truncated_before_combine": 7
+    }
+  },
+  "hypothesis": {
+    "formula": "Truncate each raw endpoint on its own item. For each endpoint, truncate(main-hand integer endpoint + 0.5 * off-hand integer endpoint).",
+    "GS_formula": "6840 = dagger 1 score + dagger 2 score + belt score + necklace score + candidate belt pattern scores + applicable set-score rows + optional dagger score offset.",
+    "dagger_score_offsets": "0, 146, 292 solely for sensitivity, from the single independent +146 difference on BehindYouToo. Neither offsets nor attribution to a specific historical modifier are assumed official.",
+    "slot_and_rune_assumptions": "The historical candidate belt and two dagger alias tables are assumed transferable. Use zero through evo+1 belt sockets. Multiple slots may carry the same score/primary pair. Encode empty as 0/0. AGI subtraction assumes both daggers contribute all their own displayed AGI.",
+    "seven_ordered_dagger_pairs": [
+      {
+        "index": 0,
+        "main": {
+          "id": 11134005,
+          "stage": 12,
+          "evo": 0,
+          "lv": 76.0,
+          "gs": 2238,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 277.6344909667969,
+            "MAIN_WEAPON_MAX_DAMAGE": 576.62548828125,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 122.0
+          }
+        },
+        "off": {
+          "id": 11134005,
+          "stage": 15,
+          "evo": 1,
+          "lv": 85.0,
+          "gs": 2503,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 309.48773193359375,
+            "MAIN_WEAPON_MAX_DAMAGE": 642.7822265625,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 140.0
+          }
+        },
+        "displayed_AGI_sum": 262
+      },
+      {
+        "index": 1,
+        "main": {
+          "id": 11134005,
+          "stage": 14,
+          "evo": 0,
+          "lv": 78.0,
+          "gs": 2297,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 284.7129821777344,
+            "MAIN_WEAPON_MAX_DAMAGE": 591.3270263671875,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 126.0
+          }
+        },
+        "off": {
+          "id": 11134005,
+          "stage": 12,
+          "evo": 1,
+          "lv": 81.0,
+          "gs": 2385,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 295.3307189941406,
+            "MAIN_WEAPON_MAX_DAMAGE": 613.3792724609375,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 132.0
+          }
+        },
+        "displayed_AGI_sum": 258
+      },
+      {
+        "index": 2,
+        "main": {
+          "id": 11134005,
+          "stage": 15,
+          "evo": 0,
+          "lv": 80.0,
+          "gs": 2356,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 291.7914733886719,
+            "MAIN_WEAPON_MAX_DAMAGE": 606.0285034179688,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 130.0
+          }
+        },
+        "off": {
+          "id": 11134005,
+          "stage": 13,
+          "evo": 0,
+          "lv": 77.0,
+          "gs": 2268,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 281.1737365722656,
+            "MAIN_WEAPON_MAX_DAMAGE": 583.9762573242188,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 124.0
+          }
+        },
+        "displayed_AGI_sum": 254
+      },
+      {
+        "index": 3,
+        "main": {
+          "id": 11134005,
+          "stage": 11,
+          "evo": 1,
+          "lv": 80.0,
+          "gs": 2356,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 291.7914733886719,
+            "MAIN_WEAPON_MAX_DAMAGE": 606.0285034179688,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 130.0
+          }
+        },
+        "off": {
+          "id": 11134005,
+          "stage": 13,
+          "evo": 0,
+          "lv": 77.0,
+          "gs": 2268,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 281.1737365722656,
+            "MAIN_WEAPON_MAX_DAMAGE": 583.9762573242188,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 124.0
+          }
+        },
+        "displayed_AGI_sum": 254
+      },
+      {
+        "index": 4,
+        "main": {
+          "id": 11134005,
+          "stage": 13,
+          "evo": 1,
+          "lv": 82.0,
+          "gs": 2415,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 298.8699951171875,
+            "MAIN_WEAPON_MAX_DAMAGE": 620.72998046875,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 134.0
+          }
+        },
+        "off": {
+          "id": 11134005,
+          "stage": 8,
+          "evo": 1,
+          "lv": 73.0,
+          "gs": 2150,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 267.0167236328125,
+            "MAIN_WEAPON_MAX_DAMAGE": 554.5732421875,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 116.0
+          }
+        },
+        "displayed_AGI_sum": 250
+      },
+      {
+        "index": 5,
+        "main": {
+          "id": 11134005,
+          "stage": 14,
+          "evo": 1,
+          "lv": 83.0,
+          "gs": 2444,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 302.40924072265625,
+            "MAIN_WEAPON_MAX_DAMAGE": 628.0807495117188,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 136.0
+          }
+        },
+        "off": {
+          "id": 11134005,
+          "stage": 6,
+          "evo": 1,
+          "lv": 71.0,
+          "gs": 2091,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 259.938232421875,
+            "MAIN_WEAPON_MAX_DAMAGE": 539.8717651367188,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 112.0
+          }
+        },
+        "displayed_AGI_sum": 248
+      },
+      {
+        "index": 6,
+        "main": {
+          "id": 11134005,
+          "stage": 15,
+          "evo": 1,
+          "lv": 85.0,
+          "gs": 2503,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 309.48773193359375,
+            "MAIN_WEAPON_MAX_DAMAGE": 642.7822265625,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 140.0
+          }
+        },
+        "off": {
+          "id": 11134005,
+          "stage": 7,
+          "evo": 0,
+          "lv": 67.0,
+          "gs": 1974,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 245.78125,
+            "MAIN_WEAPON_MAX_DAMAGE": 510.46875,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 104.0
+          }
+        },
+        "displayed_AGI_sum": 244
+      }
+    ],
+    "set_mode_sensitivity": {
+      "sum__sum": {
+        "0": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 114,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              93,
+              122
+            ],
+            "Vitality": [
+              134,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        },
+        "146": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 109,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              90,
+              122
+            ],
+            "Vitality": [
+              134,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        },
+        "292": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 94,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              96,
+              121
+            ],
+            "Vitality": [
+              138,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        }
+      },
+      "sum__highest_threshold": {
+        "0": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 31,
+          "ordered_dagger_states": 5,
+          "remainder_ranges": {
+            "Agility": [
+              91,
+              122
+            ],
+            "Vitality": [
+              131,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        },
+        "146": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 90,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              90,
+              116
+            ],
+            "Vitality": [
+              130,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        },
+        "292": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 128,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              91,
+              116
+            ],
+            "Vitality": [
+              133,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        }
+      },
+      "sum__baseline_plus_highest_positive_threshold": {
+        "0": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 113,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              95,
+              122
+            ],
+            "Vitality": [
+              134,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        },
+        "146": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 105,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              90,
+              122
+            ],
+            "Vitality": [
+              134,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        },
+        "292": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 98,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              90,
+              121
+            ],
+            "Vitality": [
+              138,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        }
+      },
+      "highest_threshold__sum": {
+        "0": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 96,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              91,
+              114
+            ],
+            "Vitality": [
+              131,
+              168
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        },
+        "146": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 98,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              93,
+              117
+            ],
+            "Vitality": [
+              134,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        },
+        "292": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 65,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              92,
+              116
+            ],
+            "Vitality": [
+              143,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        }
+      },
+      "highest_threshold__highest_threshold": {
+        "0": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 40,
+          "ordered_dagger_states": 6,
+          "remainder_ranges": {
+            "Agility": [
+              91,
+              106
+            ],
+            "Vitality": [
+              130,
+              167
+            ],
+            "Frenzy": [
+              53,
+              57
+            ]
+          }
+        },
+        "146": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 50,
+          "ordered_dagger_states": 6,
+          "remainder_ranges": {
+            "Agility": [
+              91,
+              113
+            ],
+            "Vitality": [
+              132,
+              164
+            ],
+            "Frenzy": [
+              53,
+              56
+            ]
+          }
+        },
+        "292": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 95,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              95,
+              114
+            ],
+            "Vitality": [
+              133,
+              169
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        }
+      },
+      "highest_threshold__baseline_plus_highest_positive_threshold": {
+        "0": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 75,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              91,
+              114
+            ],
+            "Vitality": [
+              131,
+              167
+            ],
+            "Frenzy": [
+              53,
+              57
+            ]
+          }
+        },
+        "146": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 109,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              93,
+              114
+            ],
+            "Vitality": [
+              134,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        },
+        "292": {
+          "tuples_distinguished_by_rune_GS_and_VIT": 83,
+          "ordered_dagger_states": 7,
+          "remainder_ranges": {
+            "Agility": [
+              92,
+              116
+            ],
+            "Vitality": [
+              143,
+              170
+            ],
+            "Frenzy": [
+              53,
+              58
+            ]
+          }
+        }
+      }
+    },
+    "two_nonunique_same_Vitality_witnesses": [
+      {
+        "pair_index": 1,
+        "Main_hand": {
+          "id": 11134005,
+          "stage": 14,
+          "evo": 0,
+          "lv": 78.0,
+          "gs": 2297,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 284.7129821777344,
+            "MAIN_WEAPON_MAX_DAMAGE": 591.3270263671875,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 126.0
+          }
+        },
+        "Off_hand": {
+          "id": 11134005,
+          "stage": 12,
+          "evo": 1,
+          "lv": 81.0,
+          "gs": 2385,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 295.3307189941406,
+            "MAIN_WEAPON_MAX_DAMAGE": 613.3792724609375,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 132.0
+          }
+        },
+        "Belt": {
+          "id": 21540145,
+          "stage": 1,
+          "evo": 1,
+          "lv": 57.0,
+          "gs": 444,
+          "fields": {
+            "ARMOR": 243.41510009765625,
+            "AGILITY": 20.084901809692383,
+            "STAMINA": 22.59551429748535,
+            "TECHNIQUE": 7.531837463378906
+          }
+        },
+        "Necklace": {
+          "id": 31840000,
+          "stage": 3,
+          "evo": 0,
+          "lv": 53.0,
+          "gs": 608,
+          "fields": {
+            "SPELL_ARMOR": 389.4990234375
+          }
+        },
+        "Belt_runes_GS_and_Vitality": [
+          [
+            198,
+            0
+          ],
+          [
+            519,
+            14
+          ]
+        ],
+        "Dagger_extra_score": 0,
+        "fixed_GS_from_six_armor_pieces_and_two_rings": 9347,
+        "Armor_set_GS_sum": 125,
+        "Accessory_set_GS_sum": 264,
+        "remaining_after_conditional_equipment": {
+          "Agility": 107,
+          "Vitality": 155,
+          "Frenzy": 58
+        }
+      },
+      {
+        "pair_index": 1,
+        "Main_hand": {
+          "id": 11134005,
+          "stage": 14,
+          "evo": 0,
+          "lv": 78.0,
+          "gs": 2297,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 284.7129821777344,
+            "MAIN_WEAPON_MAX_DAMAGE": 591.3270263671875,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 126.0
+          }
+        },
+        "Off_hand": {
+          "id": 11134005,
+          "stage": 12,
+          "evo": 1,
+          "lv": 81.0,
+          "gs": 2385,
+          "fields": {
+            "MAIN_WEAPON_MIN_DAMAGE": 295.3307189941406,
+            "MAIN_WEAPON_MAX_DAMAGE": 613.3792724609375,
+            "MAIN_WEAPON_ATTACK_PERIOD": 1.0,
+            "AGILITY": 132.0
+          }
+        },
+        "Belt": {
+          "id": 21540145,
+          "stage": 14,
+          "evo": 1,
+          "lv": 83.0,
+          "gs": 646,
+          "fields": {
+            "ARMOR": 349.7813720703125,
+            "AGILITY": 32.518409729003906,
+            "STAMINA": 36.583213806152344,
+            "TECHNIQUE": 12.194403648376465
+          }
+        },
+        "Necklace": {
+          "id": 31840000,
+          "stage": 6,
+          "evo": 0,
+          "lv": 57.0,
+          "gs": 652,
+          "fields": {
+            "SPELL_ARMOR": 417.5710144042969
+          }
+        },
+        "Belt_runes_GS_and_Vitality": [
+          [
+            198,
+            0
+          ],
+          [
+            273,
+            0
+          ]
+        ],
+        "Dagger_extra_score": 0,
+        "fixed_GS_from_six_armor_pieces_and_two_rings": 9347,
+        "Armor_set_GS_sum": 125,
+        "Accessory_set_GS_sum": 264,
+        "remaining_after_conditional_equipment": {
+          "Agility": 95,
+          "Vitality": 155,
+          "Frenzy": 53
+        }
+      }
+    ]
+  },
+  "result": "A qualified model fits the panel, but neither the precise Aug 2018 weapon identity/upgrade pair nor intrinsic AGI/Frenzy is identified. Every matching weapon pair happens to use two Forgotten Daggers under the half-offhand per-card-truncation assumptions. The unknown two-handed rule, potential per-version changes and other effects prevent turning this into a verified loadout or base growth anchor."
+}

@@ -1,0 +1,78 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=FI503O7wcvs&t=106s",
+    "second_window": "https://www.youtube.com/watch?v=FI503O7wcvs&t=158s",
+    "uploader": "Lyneaor",
+    "upload_date": "2019-08-29",
+    "public_client_release_window": "steam-3910747-public-release-window.json"
+  },
+  "character": {
+    "class": "Paladin",
+    "race": "Mascu",
+    "level": 10,
+    "gear_score": 741
+  },
+  "maximum_hp_observation": {
+    "method": "settled red bar pixel decrease after short damage sequences",
+    "full_red_width_pixels_approx": 239,
+    "sequences": [
+      {
+        "time_seconds_approx": [
+          106.9,
+          108.95
+        ],
+        "red_popup_values": [
+          123,
+          62
+        ],
+        "shield_popup_value": 13,
+        "settled_red_edge_x": [
+          227,
+          217,
+          212
+        ],
+        "damage_without_shield_popup": 185,
+        "nominal_hp_if_only_red_counts": 2948,
+        "nominal_hp_if_shield_is_extra_damage": 3155,
+        "note": "Red 123 is an unsigned critical-style popup; red -62 is signed."
+      },
+      {
+        "time_seconds_approx": [
+          159.2,
+          159.69
+        ],
+        "red_popup_values": [
+          62,
+          62
+        ],
+        "shield_popup_value": 13,
+        "settled_red_edge_x": [
+          142,
+          132
+        ],
+        "damage_without_shield_popup": 124,
+        "nominal_hp_if_only_red_counts": 2964,
+        "nominal_hp_if_shield_is_extra_damage": 3274,
+        "note": "Two signed red -62 popups are visible in the full frame."
+      }
+    ],
+    "common_range_if_only_red_counts_and_pixel_width_uncertain": [
+      2752,
+      3171
+    ],
+    "nominal_interpretation": "About 2950 equipped maximum HP assuming the red numbers account for all loss and the white shield marker is not an additional loss. The shield scenarios show why the nominal value must not be used as exact HP.",
+    "ordinary_red_calibration": "paladin-august-popup-hud-calibration.json",
+    "hud_script_evidence": "original-3910747-hud-hp-and-battletext.json"
+  },
+  "limits": "No textual maximum HP visible on these Level 10 frames. Gear and active effects are not isolated. Both measurement windows are combat and contain a shield number. No claim of a level growth formula.",
+  "image_sha256": {
+    "paladin-level10-august-indoor-hit-sequence.jpg": "95838e5fdf148ecb336378edf4f195ab39489bbb35e9d0d30a7c48930504d204",
+    "paladin-level10-august-outdoor-hit-sequence.jpg": "efd43260d44ad17a32268ab0e2f05a2a38f0752c41827e048ecfa77614067042",
+    "paladin-level10-august-indoor-combat.png": "d0b6552c66677e6c9112c07193f53b92b6b3d5d8b516da3a74c524d7a6346c40",
+    "paladin-level10-august-outdoor-combat.png": "83f64678bf7ac73384383457e62db1929f3ac013c5283401d749fcd299f74423"
+  },
+  "priority_exact_reference": {
+    "observation": "paladin-level10-august-hud-exact.json",
+    "note": "Adjacent episode shows the same character, level and Gear Score with text MaxHP 3300 and MaxMP 392. This is the primary Level 10 reference. Combat-pixel estimates are retained only as checks; the exact frame is not the same combat context."
+  }
+}

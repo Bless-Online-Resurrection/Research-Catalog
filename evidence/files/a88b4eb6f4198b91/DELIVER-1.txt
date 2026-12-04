@@ -1,0 +1,932 @@
+@kvvcynteka #924 P04: запрошенные M07S020→M07S021→M07S022→M07S023. Источник тот же Steam3910747;9XML повторно сверены с extraction-manifest. Прежние идентичные записи не повторяются. P03: [1](https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338305532), [2](https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338306637), [3](https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338307569).
+
+@kvvcynteka #924 P04 — полный plot M07_S01_P04: M07S020 → M07S021 → M07S022 → M07S023.
+
+- QuestInfo.xml: XML `4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851`, BLML `690b80c06ff33852a08ddc45a66beab03acb95f7c1e8513183d647d630f2791a`
+- QuestAdditionalInfo.xml: XML `f8310ad39459d11fbcfc34577fb4ae61ec3fb90e639dac8d83b2cb9e1668d80f`, BLML `8c31a225a847c431e01f972380595e8cb8c5a6445b73af7ea7f37d59d83d67aa`
+- DialogInfo.xml: XML `c5c49369adda71702166122788afc86c22d34c15ad34a12cebbd6dac99c689f5`, BLML `5d5dbbf0bed536d8006fad0a548ed4fe44f5f0274da66c4a8a635515564c8e3b`
+- NPCInfo.xml: XML `7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161`, BLML `e9839687570345ec060ae62fbfc71d3781993a16d5948955ccf5b78fc6ec832b`
+- ItemInfo.xml: XML `88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805`, BLML `03f6df54e2ba6f51f00fbf3ea7457aee6c511791903a8d51ae6ddced3a8ff4bf`
+- AbnormalStatusInfo.xml: XML `b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2`, BLML `06f1a96ae470d5e2ac1353613d6de5337adf0a0b23d5ea558da9011b8baca3ed`
+- PropInfo.xml: XML `cdf67c9730ed6fbeabf0aa83f305a6b4444d10ecc1480ceab7aca1b563581d35`, BLML `b925790d3b84412dec64ce17ca0381b8a55764525bc5b6bced71d199d7b77fc9`
+- LevelInfo.xml: XML `924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2`, BLML `2cdf76553d3aeac7d3e93cd01248567e83d2dbc0717d3ae6c3c3704715be98a3`
+- WorldInfo.xml: XML `68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa`, BLML `20e1024b61ce88b6e758e59574bd328730d27d76b44390e3dc813ac83979a435`
+
+Повторные идентичные определения/диалоги вынесены в ссылки на уже переданные P01–P03. Полные новые узлы ниже; пустые selection/отсутствующие conditions не дополнялись догадками. Additional — навигация, не source placement.
+
+@kvvcynteka #924 P04 — QuestInfo: plot и четыре полных квестов.
+
+```xml
+<bl:plotInfo xmlns:bl="http://bless-comm/BLGame" bl:name="M07_S01_P04" bl:local_name="$*storyInfo-M07_S01-local_name-3" bl:description="$*storyInfo-M07_S01-description-3" bl:storyquest_list="M07S020 M07S021 M07S022 M07S023" />
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33020" bl:name="M07S020" bl:local_name="$*questInfo-M07S020-local_name" bl:level_min="2" bl:level_recommended="4" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S020-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_mathias_ic" bl:summary="$*questInfo-M07S020-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33021" bl:name="M07S021" bl:local_name="$*questInfo-M07S021-local_name" bl:level_min="2" bl:level_recommended="4" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S021-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_anxious_person" bl:summary="$*questInfo-M07S021-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33022" bl:name="M07S022" bl:local_name="$*questInfo-M07S022-local_name" bl:level_min="2" bl:level_recommended="4" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S022-text_objective_summary" bl:reward_money="0" bl:reward_experience="0" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:auto />
+    </bl:quest_rewarder>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_hovered_person" bl:summary="$*questInfo-M07S022-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+  </bl:questInfo>
+<bl:questInfo xmlns:bl="http://bless-comm/BLGame" bl:quest_id="33023" bl:name="M07S023" bl:local_name="$*questInfo-M07S023-local_name" bl:level_min="2" bl:level_recommended="4" bl:level_max="60" bl:recommended_PC_number="1" bl:quest_type="story" bl:location_type="M07_El_Gradis" bl:time_limit="0" bl:sequential_Objective="false" bl:selective_count="0" bl:acceptable_race_list="sylvanElf" bl:text_objective_summary="$*questInfo-M07S023-text_objective_summary" bl:reward_money="464" bl:reward_experience="1720" bl:repeatable="false" bl:repeatcount="0" bl:max_repeatcount="0" bl:abandon_possible="true" bl:minimum_diameter="0" bl:merge_volume_distance="0" bl:filter_out="false" bl:apply_build="true" bl:apply_build_KOR="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true">
+    <bl:quest_giver>
+      <bl:auto />
+    </bl:quest_giver>
+    <bl:quest_rewarder>
+      <bl:NPC bl:npc_type="M07_mathias_ic" />
+    </bl:quest_rewarder>
+    <bl:offer_list>
+      <bl:abnormalstatus bl:abnormal_status="All_Windbuff" />
+    </bl:offer_list>
+    <bl:essencial_objective>
+      <bl:talkSelection bl:npc="M07_mathias_ic" bl:summary="$*questInfo-M07S023-summary" bl:navi="navi_on" bl:path="path_on" />
+    </bl:essencial_objective>
+    <bl:reward_fix bl:item="BlueStone_8" bl:count="1" bl:pcclass="none" />
+    <bl:reward_fix bl:item="RedStone_200" bl:count="1" bl:pcclass="none" />
+  </bl:questInfo>
+```
+
+@kvvcynteka #924 P04 — QuestAdditionalInfo: четыре полных записей.
+
+```xml
+<QuestAdditionalInfo QuestId="33020">
+    <ObjectiveQuestAreaInfo QuestId="33020" QuestType="1" ObjectiveIndex="0" X="64716.000000" Y="-89436.000000" Z="-716.424438" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33021">
+    <ObjectiveQuestAreaInfo QuestId="33021" QuestType="1" ObjectiveIndex="0" X="63579.996094" Y="-89048.000000" Z="-613.840698" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33022">
+    <ObjectiveQuestAreaInfo QuestId="33022" QuestType="1" ObjectiveIndex="0" X="64928.000000" Y="-87468.000000" Z="-698.477722" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+<QuestAdditionalInfo QuestId="33023">
+    <QuestRewarderLocationInfo QuestId="33023" CID="331010" X="64716.000000" Y="-89436.000000" Z="-716.424438" WorldMapCId="1" />
+    <ObjectiveQuestAreaInfo QuestId="33023" QuestType="1" ObjectiveIndex="0" X="64716.000000" Y="-89436.000000" Z="-716.424438" Radius="0.000000" Ratio="1.000000" Angle="0.000000" WorldMapCId="1" AreaType="0" />
+    <QuestObjectiveInfo ObjectiveType="15" InteractPropCid="-1" UseItemCid="-1" />
+</QuestAdditionalInfo>
+```
+
+@kvvcynteka #924 P04 — DialogInfo: полные новые связанные узлы.
+
+```xml
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330267" bl:code_name="M07_mathias_ic_S020_QP" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S020_QP-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S020_QP-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S020_QP-selection_text-M07_mathias_ic">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330268" bl:code_name="M07_mathias_ic_S020_QP1" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S020_QP1-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S020_QP1-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S020_QP1-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S020_QP1-selection_text-M07_mathias_ic">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S020" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330014" bl:code_name="M07_anxious_person_R" bl:npc_codename="M07_anxious_person">
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_R-text-M07_anxious_person">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_anxious_person_R-selection_text-M07_anxious_person">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_anxious_person_R-selection_text-M07_anxious_person-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330281" bl:code_name="M07_anxious_person_S021_QP" bl:npc_codename="M07_anxious_person">
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP-text-M07_anxious_person">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_anxious_person_S021_QP-selection_text-M07_anxious_person">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330282" bl:code_name="M07_anxious_person_S021_QP1" bl:npc_codename="M07_anxious_person">
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP1-text-M07_anxious_person">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP1-text-M07_anxious_person-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP1-text-M07_anxious_person-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_anxious_person_S021_QP1-selection_text-M07_anxious_person">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330283" bl:code_name="M07_anxious_person_S021_QP2" bl:npc_codename="M07_anxious_person">
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP2-text-M07_anxious_person">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP2-text-M07_anxious_person-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP2-text-M07_anxious_person-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_anxious_person_S021_QP2-selection_text-M07_anxious_person">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330284" bl:code_name="M07_anxious_person_S021_QP3" bl:npc_codename="M07_anxious_person">
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP3-text-M07_anxious_person">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP3-text-M07_anxious_person-0">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_anxious_person_S021_QP3-selection_text-M07_anxious_person">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330285" bl:code_name="M07_anxious_person_S021_QP4" bl:npc_codename="M07_anxious_person">
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP4-text-M07_anxious_person">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP4-text-M07_anxious_person-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_anxious_person" bl:text="$*dialogInfo-M07_anxious_person_S021_QP4-text-M07_anxious_person-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_anxious_person_S021_QP4-selection_text-M07_anxious_person">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S021" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330015" bl:code_name="M07_hovered_person_R" bl:npc_codename="M07_hovered_person">
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_R-text-M07_hovered_person">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_R-text-M07_hovered_person-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_R-text-M07_hovered_person-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_hovered_person_R-selection_text-M07_hovered_person">
+    </bl:selection>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_hovered_person_R-selection_text-M07_hovered_person-0">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330291" bl:code_name="M07_hovered_person_S022_QP" bl:npc_codename="M07_hovered_person">
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP-text-M07_hovered_person">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP-text-M07_hovered_person-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP-text-M07_hovered_person-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_hovered_person_S022_QP-selection_text-M07_hovered_person">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330292" bl:code_name="M07_hovered_person_S022_QP1" bl:npc_codename="M07_hovered_person">
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP1-text-M07_hovered_person">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_hovered_person_S022_QP1-selection_text-M07_hovered_person">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330293" bl:code_name="M07_hovered_person_S022_QP2" bl:npc_codename="M07_hovered_person">
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP2-text-M07_hovered_person">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP2-text-M07_hovered_person-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP2-text-M07_hovered_person-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_hovered_person_S022_QP2-selection_text-M07_hovered_person">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330294" bl:code_name="M07_hovered_person_S022_QP3" bl:npc_codename="M07_hovered_person">
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP3-text-M07_hovered_person">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP3-text-M07_hovered_person-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP3-text-M07_hovered_person-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_hovered_person_S022_QP3-selection_text-M07_hovered_person">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330295" bl:code_name="M07_hovered_person_S022_QP4" bl:npc_codename="M07_hovered_person">
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP4-text-M07_hovered_person">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP4-text-M07_hovered_person-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_S022_QP4-text-M07_hovered_person-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_hovered_person_S022_QP4-selection_text-M07_hovered_person">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S022" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330016" bl:code_name="M07_hovered_person_R1" bl:npc_codename="M07_hovered_person">
+    <bl:dialog_text bl:talker="M07_hovered_person" bl:text="$*dialogInfo-M07_hovered_person_R1-text-M07_hovered_person">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_hovered_person_R1-selection_text-M07_hovered_person">
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330301" bl:code_name="M07_mathias_ic_S023_QP" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S023_QP-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S023_QP-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S023_QP-selection_text-M07_mathias_ic">
+      <bl:function>
+        <bl:talkSelection bl:quest="M07S023" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+<bl:dialogInfo xmlns:bl="http://bless-comm/BLGame" bl:dialog_id="330302" bl:code_name="M07_mathias_ic_S023_QC" bl:npc_codename="M07_mathias_ic">
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S023_QC-text-M07_mathias_ic">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S023_QC-text-M07_mathias_ic-0">
+    </bl:dialog_text>
+    <bl:dialog_text bl:talker="M07_mathias_ic" bl:text="$*dialogInfo-M07_mathias_ic_S023_QC-text-M07_mathias_ic-1">
+    </bl:dialog_text>
+    <bl:selection bl:selection_text="$*dialogInfo-M07_mathias_ic_S023_QC-selection_text-M07_mathias_ic">
+      <bl:function>
+        <bl:questReward bl:quest="M07S023" />
+      </bl:function>
+    </bl:selection>
+  </bl:dialogInfo>
+```
+
+@kvvcynteka #924 P04 — NPCInfo.xml.
+
+```xml
+<bl:npcInfo xmlns:bl="http://bless-comm/BLGame" bl:npc_id="331054" bl:code_name="M07_anxious_person" bl:local_name="$*npcInfo-M07_anxious_person-local_name" bl:local_title="$*npcInfo-M07_anxious_person-local_title" bl:npc_category="civilian" bl:merchant_category="etc" bl:hate_pvp="false" bl:npc_grade="Normal" bl:npc_production_category="Lego_NC" bl:faction="Hieron_NPC" bl:lego_npc_race="habichts" bl:lego_npc_gender="male" bl:collision_cylinder_radius="4" bl:collision_cylinder_height="20" bl:show_condition_phase="all" bl:audible_range="8" bl:require_lumena_add_looting="0" bl:aggressive_type="defensive" bl:level="4" bl:validation_check="true" bl:hide_category="0" bl:taming_chance_in_HP="nil" bl:apply_build="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true" bl:occupation_aggrolist="false" bl:mesh_loading="default" bl:attack_message="true">
+    <bl:npcMovePhysicsInfo bl:base_run_forward_speed="6.3" bl:run_forward_speed="7" bl:base_run_backward_speed="0" bl:base_walk_forward_speed="1.575" bl:walk_forward_speed="1.575" bl:max_step_height="10" />
+    <bl:hide_condition bl:quest_condition_type="notResolved" bl:quest_cid="M07S017" bl:objective_index="-1" />
+    <bl:hide_condition bl:quest_condition_type="resolved" bl:quest_cid="M07S023" bl:objective_index="-1" />
+    <bl:paramInfo bl:weapon_attackperiod="2" />
+  </bl:npcInfo>
+<bl:npcInfo xmlns:bl="http://bless-comm/BLGame" bl:npc_id="331055" bl:code_name="M07_hovered_person" bl:local_name="$*npcInfo-M07_hovered_person-local_name" bl:npc_category="mute" bl:merchant_category="etc" bl:hate_pvp="false" bl:npc_grade="Normal" bl:npc_production_category="Lego_NC" bl:faction="Hieron_NPC" bl:lego_npc_race="habichts" bl:lego_npc_gender="male" bl:collision_cylinder_radius="4" bl:collision_cylinder_height="20" bl:show_condition_phase="all" bl:audible_range="8" bl:require_lumena_add_looting="0" bl:aggressive_type="defensive" bl:level="4" bl:validation_check="true" bl:hide_category="0" bl:taming_chance_in_HP="nil" bl:apply_build="true" bl:apply_build_RB="true" bl:apply_build_RUS="true" bl:apply_build_CHN="true" bl:apply_build_JPN="true" bl:apply_build_ENG="true" bl:apply_build_STEAM="true" bl:occupation_aggrolist="false" bl:mesh_loading="default" bl:attack_message="true">
+    <bl:npcMovePhysicsInfo bl:base_run_forward_speed="6.3" bl:run_forward_speed="7" bl:base_run_backward_speed="0" bl:base_walk_forward_speed="1.575" bl:walk_forward_speed="1.575" bl:max_step_height="10" />
+    <bl:hide_condition bl:quest_condition_type="notResolved" bl:quest_cid="M07S021" bl:objective_index="-1" />
+    <bl:hide_condition bl:quest_condition_type="resolved" bl:quest_cid="M07S023" bl:objective_index="-1" />
+    <bl:paramInfo bl:weapon_attackperiod="2" />
+  </bl:npcInfo>
+```
+
+@kvvcynteka #924 P04 — ItemInfo.xml.
+
+```xml
+<bl:itemInfo xmlns:bl="http://bless-comm/BLGame" bl:item_id="94111121" bl:name="RedStone_200" bl:name_k="$*itemInfo-RedStone_200-name_k" bl:description_k="$*itemInfo-RedStone_200-description_k" bl:item_category="Use" bl:tablet_material_category="nil" bl:icon_index="300218" bl:grade="rare" bl:onuse_skill="nil" bl:enable_sale="false" bl:buy_price="0" bl:sell_price="0" bl:cinis_bonus_modifier="0" bl:gold_bonus_modifier="0" bl:destroyable="false" bl:bondingType="OnGet" bl:stackable="1" bl:max_holding_count="0" bl:equip_category="none" bl:usable_realm="none" bl:usable_minlv="1" bl:usable_maxlv="0" bl:legend_optpool="nil" bl:max_potential_lv="0" bl:item_set_name="nil" bl:exchange_auto_fill="false" bl:socketset_link="nil" bl:rune_link="nil" bl:rune_type="nil" bl:rune_level="0" bl:exchange_limit_price_preset="nil" bl:repair_cost="0" bl:desynthesizable="false" bl:desynthesis_slot_min="0" bl:desynthesis_great_success_chance="0" bl:max_equip_evolution="0" bl:gear_score="0">
+    <bl:onUseEffect>
+      <bl:addgem bl:GemType="nonstance_gem" bl:Value="200" />
+    </bl:onUseEffect>
+  </bl:itemInfo>
+<bl:itemInfo xmlns:bl="http://bless-comm/BLGame" bl:item_id="94111124" bl:name="BlueStone_8" bl:name_k="$*itemInfo-BlueStone_8-name_k" bl:description_k="$*itemInfo-BlueStone_8-description_k" bl:item_category="Use" bl:tablet_material_category="nil" bl:icon_index="300217" bl:grade="rare" bl:onuse_skill="nil" bl:enable_sale="false" bl:buy_price="0" bl:sell_price="0" bl:cinis_bonus_modifier="0" bl:gold_bonus_modifier="0" bl:destroyable="false" bl:bondingType="OnGet" bl:stackable="1" bl:max_holding_count="0" bl:equip_category="none" bl:usable_realm="none" bl:usable_minlv="1" bl:usable_maxlv="0" bl:legend_optpool="nil" bl:max_potential_lv="0" bl:item_set_name="nil" bl:exchange_auto_fill="false" bl:socketset_link="nil" bl:rune_link="nil" bl:rune_type="nil" bl:rune_level="0" bl:exchange_limit_price_preset="nil" bl:repair_cost="0" bl:desynthesizable="false" bl:desynthesis_slot_min="0" bl:desynthesis_great_success_chance="0" bl:max_equip_evolution="0" bl:gear_score="0">
+    <bl:onUseEffect>
+      <bl:addgem bl:GemType="stance_gem" bl:Value="8" />
+    </bl:onUseEffect>
+  </bl:itemInfo>
+```
+
+@kvvcynteka #924 P04 — LevelInfo.xml (selected territory subtrees; original level attributes).
+
+```xml
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460005" bl:name="M07_village_ins_01" bl:worldMap_type="instantField" bl:instant_field_code_name="Bless_Field_M07_IN3" bl:volume_field_code_name="M07_El_Gradis_City" bl:instant_field_stage_index="1" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="false" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_village_npc_13_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_anxious_person" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+    <bl:territorySpawnDataInfo bl:territory="M07_village_npc_21_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="M07_mathias_ic" bl:spawnNpcType="M07_mathias_ic" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" bl:pathway_name="M07_village_npc_21_01" />
+    </bl:territorySpawnDataInfo>
+    </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460038" bl:name="M07_village_npc_14" bl:worldMap_type="field" bl:field_code_name="Bless_Field_Default" bl:volume_field_code_name="M07_El_Gradis" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="false" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_village_npc_14_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_hovered_person" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+  </bl:levelInfo>
+<bl:levelInfo xmlns:bl="http://bless-comm/BLGame" bl:level_id="12460082" bl:name="M07_village_npc_13" bl:worldMap_type="field" bl:field_code_name="Bless_Field_Default" bl:volume_field_code_name="M07_El_Gradis" bl:allspawn="true" bl:respawn="true" bl:hide_all_in_instance_field="false" bl:hide_all_in_phase_field="false"><bl:territorySpawnDataInfo bl:territory="M07_village_npc_13_01">
+      <bl:spawnDataInfo bl:objectType="npc" bl:name="" bl:spawnNpcType="M07_anxious_person" bl:except_from_allspawn="false" bl:pos_type="random" bl:count="1" bl:respawn_time="30" bl:hide_in_instance_field_spawn="false" bl:hide_in_phase_field_spawn="false" bl:share_HP="false" bl:HP_sharing_group_name="" />
+    </bl:territorySpawnDataInfo>
+  </bl:levelInfo>
+```
+
+@kvvcynteka #924 P04 — WorldInfo.xml.
+
+```xml
+<bl:fieldInfo xmlns:bl="http://bless-comm/BLGame" bl:field_id="1" bl:field_code_name="Bless_Field_Default" bl:name_k="$*fieldInfo-Bless_Field_Default-name_k" bl:worldMap_id="Bless_P" />
+```
+
+@kvvcynteka #924 P04 — ссылки на уже переданные идентичные записи и буквальные references:
+```json
+{
+  "previous_identical_records": [
+    {
+      "source_kind": "NPCInfo.xml",
+      "attributes": {
+        "npc_id": "331010",
+        "code_name": "M07_mathias_ic",
+        "local_name": "$*npcInfo-M07_mathias_ic-local_name",
+        "local_title": "$*npcInfo-M07_mathias_ic-local_title",
+        "npc_category": "mute",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Normal",
+        "npc_production_category": "Original_NC",
+        "faction": "Hieron_NPC",
+        "lego_npc_race": "none",
+        "lego_npc_gender": "none",
+        "collision_cylinder_radius": "4",
+        "collision_cylinder_height": "22",
+        "show_condition_phase": "all",
+        "audible_range": "8",
+        "require_lumena_add_looting": "0",
+        "aggressive_type": "defensive",
+        "level": "4",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "nil",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true"
+      },
+      "previous_artifact": "J:/Relocated/Artifacts/Bless-Quest-924-P03-20261202/REQUESTED-SOURCE-DATA.json"
+    },
+    {
+      "source_kind": "AbnormalStatusInfo.xml",
+      "attributes": {
+        "abnormal_status_id": "2000684",
+        "name": "All_Windbuff",
+        "name_k": "$*abnormalStatusInfo-All_Windbuff-name_k",
+        "description_k": "$*abnormalStatusInfo-All_Windbuff-description_k",
+        "icon_index": "230065",
+        "cool_time": "0",
+        "buff_debuff_type": "system",
+        "group_code": "nil",
+        "duration": "120",
+        "period": "1",
+        "is_target_unconscious": "false",
+        "icon_show_type": "default",
+        "show_in_RaidFrame": "show"
+      },
+      "previous_artifact": "J:/Relocated/Artifacts/Bless-Quest-924-P02-20261202/REQUESTED-SOURCE-DATA.json"
+    },
+    {
+      "source_kind": "LevelInfo.xml (selected territory subtrees; original level attributes)",
+      "attributes": {
+        "level_id": "12460039",
+        "name": "M07_village_npc_21",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "M07_El_Gradis",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "true",
+        "hide_all_in_phase_field": "false"
+      },
+      "previous_artifact": "J:/Relocated/Artifacts/Bless-Quest-924-P03-20261202/REQUESTED-SOURCE-DATA.json"
+    },
+    {
+      "source_kind": "WorldInfo.xml",
+      "attributes": {
+        "instant_field_id": "33003",
+        "code_name": "Bless_Field_M07_IN3",
+        "name_k": "$*instantFieldInfo-Bless_Field_M07_IN3-name_k",
+        "description_k": "$*instantFieldInfo-Bless_Field_M07_IN3-description_k",
+        "worldMap_id": "Bless_P",
+        "volume": "M07_village_ins_01",
+        "stage_count": "1"
+      },
+      "previous_artifact": "J:/Relocated/Artifacts/Bless-Quest-924-P03-20261202/REQUESTED-SOURCE-DATA.json"
+    },
+    {
+      "source_kind": "DialogInfo.xml",
+      "attributes": {
+        "dialog_id": "330013",
+        "code_name": "M07_mathias_ic_R",
+        "npc_codename": "M07_mathias_ic"
+      },
+      "previous_artifact": "J:/Relocated/Artifacts/Bless-Quest-924-P03-20261202/REQUESTED-SOURCE-DATA.json"
+    }
+  ],
+  "references": {
+    "npc": [
+      "M07_anxious_person",
+      "M07_hovered_person",
+      "M07_mathias_ic"
+    ],
+    "npc_type": [
+      "M07_mathias_ic"
+    ],
+    "abnormal_status": [
+      "All_Windbuff"
+    ],
+    "item": [
+      "BlueStone_8",
+      "RedStone_200"
+    ],
+    "npc_codename": [
+      "M07_anxious_person",
+      "M07_hovered_person",
+      "M07_mathias_ic"
+    ],
+    "talker": [
+      "M07_anxious_person",
+      "M07_hovered_person",
+      "M07_mathias_ic"
+    ]
+  }
+}
+```
+Никаких новых стадий/радиусов/допусков не назначалось. Сервер, клиент, исходники, БД не изменены; игра/тесты не запускались.
+
+@kvvcynteka #924 P04: запрошенные M07S020→M07S021→M07S022→M07S023. Источник тот же Steam3910747;9XML повторно сверены с extraction-manifest. Прежние идентичные записи не повторяются. P03: [1](https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338305532), [2](https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338306637), [3](https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338307569).
+
+Новые фактические placement/context из LV_M07_LD.umap (SHA79a23c3592fbcabdf0eccc5759f9de3830fd1860bf5b9bca00d69f32d197bed7). Map export reference — не runtimeSID; исходные StageIndexList/visibility/respawn не заменены общим default. Нет нового закона выбора позиции.
+```json
+{
+  "matching_spawn_names": [
+    "M07_hovered_person"
+  ],
+  "factory": {
+    "export": {
+      "ref": 1950,
+      "name": "BLNpcFactoryVolume",
+      "number": 51,
+      "class_ref": -11,
+      "outer": 2853,
+      "archetype": 0,
+      "flags": 146085517207797760,
+      "size": 1782,
+      "offset": 1560413,
+      "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_50",
+      "class_name": "BLNpcFactoryVolume"
+    },
+    "payload_sha256": "1050c6095bfc9726310c5cc1c88a430097b53180a0e108818da781291552cff4",
+    "properties": {
+      "VolumeName": "M07_village_npc_14_01",
+      "OwningZoneVolumeName": "M07_El_Gradis",
+      "NpcFactoryVolumeProperty": {
+        "struct": "BLNpcFactoryPropperty",
+        "properties": {
+          "TotalNumberOfGeneration": 1,
+          "FactoryActorIcon": {
+            "ref": -57,
+            "path": "EditorResources.BSPVertex"
+          },
+          "VolumeSize": [
+            55.0,
+            55.0,
+            150.0
+          ],
+          "VolumeSize_cm": [
+            275.0,
+            275.0,
+            750.0
+          ],
+          "VolumeSize_meter": [
+            2.75,
+            2.75,
+            7.5
+          ],
+          "Placements": {
+            "count": 2,
+            "raw_hex": "020000002c020000000000002b02000000000000"
+          }
+        }
+      },
+      "GeneratedActors": {
+        "declared_type": "array<BLNpcFactoryActor>",
+        "elements": [
+          {
+            "ref": 900,
+            "path": "TheWorld.PersistentLevel.BLNpcFactoryActor_326"
+          }
+        ],
+        "raw_hex": "0100000084030000"
+      },
+      "Level": {
+        "count": 1,
+        "elements": [
+          {
+            "LevelID": 12460038,
+            "LevelName": "M07_village_npc_14",
+            "WorldMapType": {
+              "name": "BLWorldMapType_Field",
+              "number": 0,
+              "enum": "BLWorldMapType"
+            },
+            "FieldCodeName": "",
+            "DungeonCodeName": "",
+            "InstantFieldCodeName": "",
+            "PhaseFieldCodeName": "",
+            "SpecialWarCodeName": "",
+            "RoFieldCodeName": "",
+            "ColosseumWarCodeName": "",
+            "OccupationWarCodeName": "",
+            "ChallengeTowerCodeName": "",
+            "InstantFieldStageIndex": 0,
+            "CodeName": "Bless_Field_Default",
+            "VolumeFieldCodeName": "M07_El_Gradis",
+            "StageIndex": 0,
+            "StageIndexList": {
+              "count": 0,
+              "elements": []
+            },
+            "bAllSpawn": true,
+            "bRespawn": true,
+            "bHideAllInInstanceField": false,
+            "bHideAllInPhaseField": false,
+            "Party": {
+              "count": 0,
+              "elements": []
+            },
+            "SpawnData": {
+              "count": 1,
+              "elements": [
+                {
+                  "SpawnType": {
+                    "name": "BLLevelSpawnType_NPC",
+                    "number": 0,
+                    "enum": "BLLevelSpawnType"
+                  },
+                  "DataName": "",
+                  "SpawnName": "M07_hovered_person",
+                  "bExceptedFromAllSpawn": false,
+                  "bHideInInstanceField": false,
+                  "bHideInPhaseField": false,
+                  "SpawnPositionType": {
+                    "name": "BLLevelPositionType_Random",
+                    "number": 0,
+                    "enum": "BLLevelPositionType"
+                  },
+                  "SpawnPosition": "",
+                  "SpawnCount": 1,
+                  "SpawnRespawnTime": 30,
+                  "SpawnRespawnRandomTime": 0,
+                  "SpawnPathwayName": "",
+                  "SpawnDataSyncKey": "",
+                  "bShareHP": false,
+                  "HPSharingGroupName": ""
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "Brush": {
+        "ref": 3237,
+        "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_50.Model_5"
+      },
+      "BrushComponent": {
+        "ref": 2794,
+        "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_50.BrushComponent_8"
+      },
+      "Location": [
+        64928.0,
+        -87468.0,
+        -684.0
+      ],
+      "Tag": {
+        "name": "M07_village_npc_14_01",
+        "number": 0,
+        "enum": null
+      },
+      "CollisionComponent": {
+        "ref": 2794,
+        "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_50.BrushComponent_8"
+      }
+    }
+  },
+  "generated_actors": [
+    {
+      "export": {
+        "ref": 900,
+        "name": "BLNpcFactoryActor",
+        "number": 327,
+        "class_ref": -10,
+        "outer": 2853,
+        "archetype": 0,
+        "flags": 146085517207797760,
+        "size": 238,
+        "offset": 583042,
+        "path": "TheWorld.PersistentLevel.BLNpcFactoryActor_326",
+        "class_name": "BLNpcFactoryActor"
+      },
+      "payload_sha256": "342defb4107fdd8f0072fa028f0291bf7bab38833cbce09cee664ccf4ee804c0",
+      "properties": {
+        "SpriteComp": {
+          "ref": 4628,
+          "path": "TheWorld.PersistentLevel.BLNpcFactoryActor_326.SpriteComponent_791"
+        },
+        "ParentVolume": {
+          "ref": 1950,
+          "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_50"
+        },
+        "Location": [
+          64928.0,
+          -87468.0,
+          -698.4777221679688
+        ],
+        "Rotation": [
+          0,
+          16384,
+          0
+        ],
+        "Owner": {
+          "ref": 1950,
+          "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_50"
+        },
+        "Tag": {
+          "name": "BLNpcFactoryActor",
+          "number": 0,
+          "enum": null
+        }
+      }
+    }
+  ]
+}
+```
+
+@kvvcynteka #924 P04: запрошенные M07S020→M07S021→M07S022→M07S023. Источник тот же Steam3910747;9XML повторно сверены с extraction-manifest. Прежние идентичные записи не повторяются. P03: [1](https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338305532), [2](https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338306637), [3](https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338307569).
+
+Новые фактические placement/context из LV_M07_LD.umap (SHA79a23c3592fbcabdf0eccc5759f9de3830fd1860bf5b9bca00d69f32d197bed7). Map export reference — не runtimeSID; исходные StageIndexList/visibility/respawn не заменены общим default. Нет нового закона выбора позиции.
+```json
+{
+  "matching_spawn_names": [
+    "M07_anxious_person"
+  ],
+  "factory": {
+    "export": {
+      "ref": 1957,
+      "name": "BLNpcFactoryVolume",
+      "number": 58,
+      "class_ref": -11,
+      "outer": 2853,
+      "archetype": 0,
+      "flags": 146085517207797760,
+      "size": 2955,
+      "offset": 1581291,
+      "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_57",
+      "class_name": "BLNpcFactoryVolume"
+    },
+    "payload_sha256": "5ae63c95afeec0d8622f527a702b653dc29ce4618366235ebdff77c5f8dab445",
+    "properties": {
+      "VolumeName": "M07_village_npc_13_01",
+      "OwningZoneVolumeName": "M07_El_Gradis",
+      "NpcFactoryVolumeProperty": {
+        "struct": "BLNpcFactoryPropperty",
+        "properties": {
+          "TotalNumberOfGeneration": 1,
+          "FactoryActorIcon": {
+            "ref": -57,
+            "path": "EditorResources.BSPVertex"
+          },
+          "VolumeSize": [
+            55.0,
+            55.0,
+            150.0
+          ],
+          "VolumeSize_cm": [
+            275.0,
+            275.0,
+            750.0
+          ],
+          "VolumeSize_meter": [
+            2.75,
+            2.75,
+            7.5
+          ],
+          "Placements": {
+            "count": 2,
+            "raw_hex": "020000002c020000000000002b02000000000000"
+          }
+        }
+      },
+      "GeneratedActors": {
+        "declared_type": "array<BLNpcFactoryActor>",
+        "elements": [
+          {
+            "ref": 773,
+            "path": "TheWorld.PersistentLevel.BLNpcFactoryActor_210"
+          }
+        ],
+        "raw_hex": "0100000005030000"
+      },
+      "Level": {
+        "count": 2,
+        "elements": [
+          {
+            "LevelID": 12460005,
+            "LevelName": "M07_village_ins_01",
+            "WorldMapType": {
+              "name": "BLWorldMapType_Instant",
+              "number": 0,
+              "enum": "BLWorldMapType"
+            },
+            "FieldCodeName": "",
+            "DungeonCodeName": "",
+            "InstantFieldCodeName": "",
+            "PhaseFieldCodeName": "",
+            "SpecialWarCodeName": "",
+            "RoFieldCodeName": "",
+            "ColosseumWarCodeName": "",
+            "OccupationWarCodeName": "",
+            "ChallengeTowerCodeName": "",
+            "InstantFieldStageIndex": 0,
+            "CodeName": "Bless_Field_M07_IN3",
+            "VolumeFieldCodeName": "M07_El_Gradis_City",
+            "StageIndex": 0,
+            "StageIndexList": {
+              "count": 1,
+              "raw_hex": "0100000001000000",
+              "declared_type": "array<int>",
+              "elements": [
+                1
+              ]
+            },
+            "bAllSpawn": true,
+            "bRespawn": true,
+            "bHideAllInInstanceField": false,
+            "bHideAllInPhaseField": false,
+            "Party": {
+              "count": 0,
+              "elements": []
+            },
+            "SpawnData": {
+              "count": 1,
+              "elements": [
+                {
+                  "SpawnType": {
+                    "name": "BLLevelSpawnType_NPC",
+                    "number": 0,
+                    "enum": "BLLevelSpawnType"
+                  },
+                  "DataName": "",
+                  "SpawnName": "M07_anxious_person",
+                  "bExceptedFromAllSpawn": false,
+                  "bHideInInstanceField": false,
+                  "bHideInPhaseField": false,
+                  "SpawnPositionType": {
+                    "name": "BLLevelPositionType_Random",
+                    "number": 0,
+                    "enum": "BLLevelPositionType"
+                  },
+                  "SpawnPosition": "",
+                  "SpawnCount": 1,
+                  "SpawnRespawnTime": 30,
+                  "SpawnRespawnRandomTime": 0,
+                  "SpawnPathwayName": "",
+                  "SpawnDataSyncKey": "",
+                  "bShareHP": false,
+                  "HPSharingGroupName": ""
+                }
+              ]
+            }
+          },
+          {
+            "LevelID": 12460082,
+            "LevelName": "M07_village_npc_13",
+            "WorldMapType": {
+              "name": "BLWorldMapType_Field",
+              "number": 0,
+              "enum": "BLWorldMapType"
+            },
+            "FieldCodeName": "",
+            "DungeonCodeName": "",
+            "InstantFieldCodeName": "",
+            "PhaseFieldCodeName": "",
+            "SpecialWarCodeName": "",
+            "RoFieldCodeName": "",
+            "ColosseumWarCodeName": "",
+            "OccupationWarCodeName": "",
+            "ChallengeTowerCodeName": "",
+            "InstantFieldStageIndex": 0,
+            "CodeName": "Bless_Field_Default",
+            "VolumeFieldCodeName": "M07_El_Gradis",
+            "StageIndex": 0,
+            "StageIndexList": {
+              "count": 0,
+              "elements": []
+            },
+            "bAllSpawn": true,
+            "bRespawn": true,
+            "bHideAllInInstanceField": false,
+            "bHideAllInPhaseField": false,
+            "Party": {
+              "count": 0,
+              "elements": []
+            },
+            "SpawnData": {
+              "count": 1,
+              "elements": [
+                {
+                  "SpawnType": {
+                    "name": "BLLevelSpawnType_NPC",
+                    "number": 0,
+                    "enum": "BLLevelSpawnType"
+                  },
+                  "DataName": "",
+                  "SpawnName": "M07_anxious_person",
+                  "bExceptedFromAllSpawn": false,
+                  "bHideInInstanceField": false,
+                  "bHideInPhaseField": false,
+                  "SpawnPositionType": {
+                    "name": "BLLevelPositionType_Random",
+                    "number": 0,
+                    "enum": "BLLevelPositionType"
+                  },
+                  "SpawnPosition": "",
+                  "SpawnCount": 1,
+                  "SpawnRespawnTime": 30,
+                  "SpawnRespawnRandomTime": 0,
+                  "SpawnPathwayName": "",
+                  "SpawnDataSyncKey": "",
+                  "bShareHP": false,
+                  "HPSharingGroupName": ""
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "Brush": {
+        "ref": 3244,
+        "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_57.Model_5"
+      },
+      "BrushComponent": {
+        "ref": 2801,
+        "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_57.BrushComponent_8"
+      },
+      "Location": [
+        63580.0,
+        -89048.0,
+        -596.0
+      ],
+      "Tag": {
+        "name": "M07_village_npc_13_01",
+        "number": 0,
+        "enum": null
+      },
+      "CollisionComponent": {
+        "ref": 2801,
+        "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_57.BrushComponent_8"
+      }
+    }
+  },
+  "generated_actors": [
+    {
+      "export": {
+        "ref": 773,
+        "name": "BLNpcFactoryActor",
+        "number": 211,
+        "class_ref": -10,
+        "outer": 2853,
+        "archetype": 0,
+        "flags": 146085517207797760,
+        "size": 194,
+        "offset": 556856,
+        "path": "TheWorld.PersistentLevel.BLNpcFactoryActor_210",
+        "class_name": "BLNpcFactoryActor"
+      },
+      "payload_sha256": "f8c4f84eb6791b5d701aa49669d029cdabdcea34d65149b58562a4abce1a6d75",
+      "properties": {
+        "SpriteComp": {
+          "ref": 4501,
+          "path": "TheWorld.PersistentLevel.BLNpcFactoryActor_210.SpriteComponent_1089"
+        },
+        "ParentVolume": {
+          "ref": 1957,
+          "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_57"
+        },
+        "Location": [
+          63579.99609375,
+          -89048.0,
+          -613.8406982421875
+        ],
+        "Owner": {
+          "ref": 1957,
+          "path": "TheWorld.PersistentLevel.BLNpcFactoryVolume_57"
+        },
+        "Tag": {
+          "name": "BLNpcFactoryActor",
+          "number": 0,
+          "enum": null
+        }
+      }
+    }
+  ]
+}
+```
+

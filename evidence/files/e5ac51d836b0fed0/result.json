@@ -1,0 +1,455 @@
+{
+  "scope": "local original auth and world-arrival observation",
+  "started_utc": "2026-11-11T16:23:39.878181+00:00",
+  "bind": "127.0.0.1:9993",
+  "world_bind": "127.0.0.1:9994",
+  "status": "auth_error",
+  "events": [
+    {
+      "utc": "2026-11-11T16:25:24.714043+00:00",
+      "kind": "auth_connected"
+    },
+    {
+      "utc": "2026-11-11T16:25:24.714926+00:00",
+      "kind": "auth_sent",
+      "message": "AC_VERSION_REQ",
+      "opcode": 0,
+      "body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:25:24.831021+00:00",
+      "kind": "auth_received",
+      "opcode": 0,
+      "body_length": 12
+    },
+    {
+      "utc": "2026-11-11T16:25:24.831955+00:00",
+      "kind": "version_received",
+      "versions": [
+        500113,
+        500113
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:25:25.280824+00:00",
+      "kind": "auth_received",
+      "opcode": 11,
+      "body_length": 996
+    },
+    {
+      "utc": "2026-11-11T16:25:25.282354+00:00",
+      "kind": "login_received",
+      "field_utf16_bytes": [
+        0,
+        0,
+        988
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:25:25.283061+00:00",
+      "kind": "auth_sent",
+      "message": "AC_LOGIN_ACK",
+      "opcode": 11,
+      "body_length": 65
+    },
+    {
+      "utc": "2026-11-11T16:25:25.297520+00:00",
+      "kind": "auth_received",
+      "opcode": 8,
+      "body_length": 8
+    },
+    {
+      "utc": "2026-11-11T16:25:25.298210+00:00",
+      "kind": "server_login_received",
+      "server_id": 1
+    },
+    {
+      "utc": "2026-11-11T16:25:25.298774+00:00",
+      "kind": "auth_sent",
+      "message": "AC_SERVER_LOGIN_ACK",
+      "opcode": 8,
+      "body_length": 82
+    },
+    {
+      "utc": "2026-11-11T16:25:25.314604+00:00",
+      "kind": "world_connected"
+    },
+    {
+      "utc": "2026-11-11T16:25:25.315328+00:00",
+      "kind": "world_sent",
+      "message": "SC_VERSION_REQ",
+      "opcode": 0,
+      "body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:25:25.673252+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 12
+    },
+    {
+      "utc": "2026-11-11T16:25:25.674563+00:00",
+      "kind": "world_received",
+      "opcode": 0,
+      "body_length": 12
+    },
+    {
+      "utc": "2026-11-11T16:25:25.675237+00:00",
+      "kind": "world_version_received",
+      "versions": [
+        500113,
+        500113
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:25:25.675847+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 1059
+    },
+    {
+      "utc": "2026-11-11T16:25:25.723426+00:00",
+      "kind": "world_received",
+      "opcode": 138,
+      "body_length": 1059
+    },
+    {
+      "utc": "2026-11-11T16:25:25.724369+00:00",
+      "kind": "world_login_received",
+      "server_key_matches": true,
+      "field_utf16_bytes": [
+        64,
+        988
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:25:25.725284+00:00",
+      "kind": "world_sent",
+      "message": "SC_LOGIN_ACK",
+      "opcode": 138,
+      "body_length": 44
+    },
+    {
+      "utc": "2026-11-11T16:25:25.739639+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:25:25.740556+00:00",
+      "kind": "world_received",
+      "opcode": 309,
+      "body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:25:25.741067+00:00",
+      "kind": "character_list_requested"
+    },
+    {
+      "utc": "2026-11-11T16:25:25.741572+00:00",
+      "kind": "character_list_wait",
+      "delay_seconds": 20.0
+    },
+    {
+      "utc": "2026-11-11T16:25:45.751710+00:00",
+      "kind": "world_sent",
+      "message": "SC_SELECT_PC_DATA_LIST_ACK",
+      "opcode": 309,
+      "body_length": 13
+    },
+    {
+      "utc": "2026-11-11T16:25:54.727403+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:25:54.728280+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:25:54.728864+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:25:54.729508+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:26:24.729904+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:26:24.730818+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:26:24.731445+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:26:24.732112+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:26:54.728200+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:26:54.729096+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:26:54.729663+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:26:54.730327+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:27:24.732105+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:27:24.733209+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:27:24.733707+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:27:24.734366+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:27:54.730730+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:27:54.731389+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:27:54.731947+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:27:54.732489+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:28:24.740904+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:28:24.741845+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:28:24.742425+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:28:24.743147+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:28:54.749870+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:28:54.750918+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:28:54.751474+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:28:54.752047+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:29:24.752200+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:29:24.753102+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:29:24.753633+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:29:24.754210+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:29:54.751354+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:29:54.752440+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:29:54.753009+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:29:54.753541+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:30:24.754761+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:30:24.755593+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:30:24.756068+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:30:24.756725+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:30:54.752830+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:30:54.753534+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:30:54.754121+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:30:54.754817+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:31:24.764784+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:31:24.765678+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:31:24.766210+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:31:24.766811+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:31:54.754054+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:31:54.755037+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:31:54.755783+00:00",
+      "kind": "ping_received"
+    },
+    {
+      "utc": "2026-11-11T16:31:54.756485+00:00",
+      "kind": "world_sent",
+      "message": "SC_PING_ACK",
+      "opcode": 233,
+      "body_length": 20
+    },
+    {
+      "utc": "2026-11-11T16:32:09.657751+00:00",
+      "kind": "world_error",
+      "error_type": "ConnectionResetError"
+    },
+    {
+      "utc": "2026-11-11T16:32:09.666961+00:00",
+      "kind": "auth_error",
+      "error_type": "ConnectionResetError"
+    }
+  ],
+  "raw_payloads_saved": false
+}

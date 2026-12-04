@@ -1,0 +1,246 @@
+{
+  "historical_panel": {
+    "file": "assassin-level45-aug2018-vindice-character-info-20261119.json",
+    "sha256": "ff43719a0802abf17af8695748b6d6a0e478e20b4fe76203f003f1d766085f19"
+  },
+  "historical_armor_and_ability_control": {
+    "file": "assassin-level45-aug2018-vindice-ability-gear-20261119.json",
+    "sha256": "eb631848cbafed347cc861f85464cf6bfb0c56c0fd34baba859ad9b8c73b5277"
+  },
+  "independent_final_dagger_source": {
+    "item_xml": {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml",
+      "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+    },
+    "index": {
+      "file": "../phase6-original-equipment-bridge/equipment-source-index.json",
+      "sha256": "384c46b04d1dc40b90637220ce58e1b990875126a25f89870a7007573f40f68e"
+    },
+    "level_limit": 45,
+    "items": [
+      920501,
+      11131001,
+      11132001,
+      11132002,
+      11132003,
+      11132004,
+      11132005,
+      11132006,
+      11132007,
+      11133001,
+      11133002,
+      11133003,
+      11133004,
+      11133005,
+      11134001,
+      11134002,
+      11134003,
+      11134004,
+      11134005,
+      11135001,
+      11135002,
+      11135003,
+      11135004,
+      11135005,
+      11900003,
+      50101103
+    ],
+    "curve_ids": [
+      913,
+      919,
+      925,
+      931,
+      949,
+      955,
+      961,
+      985,
+      991,
+      997,
+      2120,
+      99999
+    ],
+    "base_curve_scalar_names": [
+      "agility",
+      "main_weapon_attack_period",
+      "main_weapon_max_damage",
+      "main_weapon_min_damage",
+      "weapon_spell_damage_max",
+      "weapon_spell_damage_min"
+    ],
+    "unresolved_extra_option_pool_types": [
+      "assassin_001",
+      "assassin_002",
+      "assassin_003",
+      "assassin_004",
+      "assassin_005"
+    ],
+    "extra_attachment_by_item": {
+      "11133001": [
+        {
+          "OptPoolType": "assassin_002"
+        }
+      ],
+      "11133002": [
+        {
+          "OptPoolType": "assassin_003"
+        }
+      ],
+      "11133003": [
+        {
+          "OptPoolType": "assassin_004"
+        }
+      ],
+      "11133004": [
+        {
+          "OptPoolType": "assassin_004"
+        }
+      ],
+      "11134001": [
+        {
+          "OptPoolType": "assassin_005"
+        }
+      ],
+      "11135001": [
+        {
+          "OptPoolType": "assassin_001"
+        },
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11134002": [
+        {
+          "OptPoolType": "assassin_001"
+        },
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11135002": [
+        {
+          "OptPoolType": "assassin_001"
+        },
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11133005": [
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11134003": [
+        {
+          "OptPoolType": "assassin_001"
+        },
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11135003": [
+        {
+          "OptPoolType": "assassin_001"
+        },
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11134004": [
+        {
+          "OptPoolType": "assassin_001"
+        },
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11135004": [
+        {
+          "OptPoolType": "assassin_001"
+        },
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11134005": [
+        {
+          "OptPoolType": "assassin_001"
+        },
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11135005": [
+        {
+          "OptPoolType": "assassin_001"
+        },
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "11900003": [
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "50101103": [
+        {
+          "OptPoolType": "assassin_001"
+        }
+      ],
+      "920501": [
+        {
+          "abnormal_status": "item_HitRating_opt_dagger"
+        }
+      ]
+    }
+  },
+  "tabulated_history": {
+    "unresolved_level_10_to_11_fields": [
+      "Strength",
+      "Intelligence"
+    ],
+    "direct_reference": {
+      "file": "assassin-level10-11-augsep2018-growth.json",
+      "sha256": "61e67748bce690c4db3ab7c701838078e56660c99078a0109534021ecfd716c5"
+    },
+    "candidate_continuation": {
+      "Strength": "1 per level",
+      "Intelligence and Wisdom": "1 at odd levels from 3"
+    }
+  },
+  "compatible_if_zero_unread_equipment_and_status_effects_and_continued_growth": {
+    "field_order": [
+      "Strength",
+      "Intelligence",
+      "Wisdom"
+    ],
+    "rows": {
+      "1": [
+        9,
+        7,
+        7
+      ],
+      "5": [
+        13,
+        9,
+        9
+      ],
+      "10": [
+        18,
+        11,
+        11
+      ],
+      "12": [
+        20,
+        12,
+        12
+      ],
+      "45": [
+        53,
+        29,
+        29
+      ]
+    }
+  },
+  "limits": "The 3910747 standard dagger curves add no Strength, Intelligence or Wisdom to the verified possible field set. Random option pools and some patterns are not identified for the two equipped daggers or other slots. Using 2019 fixed curves to constrain the 2018 inventory is conditional. The Lv45 totals with gear and the available Lv1–12 growth observations support a candidate only. Critical starting Agility and Frenzy are still unidentified."
+}

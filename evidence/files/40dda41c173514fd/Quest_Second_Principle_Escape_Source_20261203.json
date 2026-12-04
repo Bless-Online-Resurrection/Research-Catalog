@@ -1,0 +1,1002 @@
+{
+  "quest_id": 11065,
+  "code": "G08N205",
+  "quest": [
+    {
+      "quest_id": "11065",
+      "code": "G08N205",
+      "name_rus_file": "Второе правило побега",
+      "name_english": "The Second Principle of Escape",
+      "quest_type": "episode",
+      "location": "G08_Narbarra",
+      "level_recommended": "15",
+      "steam_flag": "true",
+      "reward_exp_client": "640",
+      "reward_money_client": "360",
+      "item_token_rewards": "reward_fix: Жетон без имени ×1",
+      "giver": "Joaquin",
+      "rewarder": "Joaquin",
+      "objective_summary_en": "Having secured evidence that the outlaws are a rebel faction that rose up in the past, <font color='#8ff21a'><npcName:G08_Joaquin_Outlaw></font> urged that you should now escape from the Outlaws' Nest. <font color='#8ff21a'><npcName:G08_Joaquin_Outlaw></font> suggested that the ones on lookout ought to be taken out first, instructing you to eliminate either <font color='#ffd200'><npcName:G08_Outlaw_Archer>s</font> who are spying outside the Outlaws' Nest or <font color='#ffd200'><npcName:G08_Outlaw_Eagle_Hunter>s</font> who maintain watch over the whole area from high places.",
+      "objective_types": "kill2",
+      "prerequisites": "resolved: Signs of Rebellion [11016] | resolved: Information Collection 2 [11064]",
+      "linked_dialog_count": "3",
+      "quest_drop_items": "",
+      "failure_conditions_raw": "",
+      "offer_types_raw": "",
+      "navigation_records": "4",
+      "navigation_coordinate_records": "3"
+    }
+  ],
+  "objective": [
+    {
+      "quest_id": "11065",
+      "quest_code": "G08N205",
+      "quest_name_en": "The Second Principle of Escape",
+      "quest_name_rus_file": "Второе правило побега",
+      "quest_type": "episode",
+      "location": "G08_Narbarra",
+      "steam_flag": "true",
+      "objective_path": "essencial_objective/kill2[1]",
+      "objective_type": "kill2",
+      "count": "4",
+      "attributes_json": "{\"npc1\":\"G08_Outlaw_Archer\",\"npc2\":\"G08_Outlaw_Eagle_Hunter\",\"count\":\"4\",\"summary\":\"$*questInfo-G08N205-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"}",
+      "resolved_references_json": "[{\"field\":\"npc1\",\"code\":\"G08_Outlaw_Archer\",\"target\":\"npc\",\"matches\":[{\"id\":\"110310\",\"code\":\"G08_Outlaw_Archer\"}]},{\"field\":\"npc2\",\"code\":\"G08_Outlaw_Eagle_Hunter\",\"target\":\"npc\",\"matches\":[{\"id\":\"110300\",\"code\":\"G08_Outlaw_Eagle_Hunter\"}]}]"
+    }
+  ],
+  "reward": [
+    {
+      "type": "quest",
+      "id": "11065",
+      "quest_code": "G08N205",
+      "quest_name_en": "The Second Principle of Escape",
+      "stage": "",
+      "reward_type": "reward_fix",
+      "item_code": "G08_Untitle_Chain",
+      "item_id": "50092",
+      "item_name_en": "Nameless Dog Tag",
+      "item_name_rus_file": "Жетон без имени",
+      "item_matches_json": "[{\"item_id\":\"50092\",\"item_code\":\"G08_Untitle_Chain\",\"item_name_en\":\"Nameless Dog Tag\",\"item_name_rus_file\":\"Жетон без имени\"}]",
+      "quantity": "1",
+      "class_condition": "none",
+      "token_type": "",
+      "reward_source_attributes_json": "{\"item\":\"G08_Untitle_Chain\",\"count\":\"1\",\"pcclass\":\"none\"}"
+    }
+  ],
+  "archer_direct_placements": [
+    {
+      "npc_id": "110310",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanWesO_mob_004_04"
+          }
+        }
+      ],
+      "spawn": {
+        "objectType": "npc",
+        "name": "",
+        "spawnNpcType": "G08_Outlaw_Archer",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": "",
+        "pathway_name": "G08_path002"
+      }
+    },
+    {
+      "npc_id": "110310",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanWesO_mob_004_21"
+          }
+        }
+      ],
+      "spawn": {
+        "objectType": "npc",
+        "name": "",
+        "spawnNpcType": "G08_Outlaw_Archer",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": "",
+        "pathway_name": "G08_BarrLanWesO_mob_004_21th"
+      }
+    },
+    {
+      "npc_id": "110310",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanWesO_mob_004_24"
+          }
+        }
+      ],
+      "spawn": {
+        "objectType": "npc",
+        "name": "",
+        "spawnNpcType": "G08_Outlaw_Archer",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": "",
+        "pathway_name": "G08_path32"
+      }
+    },
+    {
+      "npc_id": "110310",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanWesO_mob_004_38"
+          }
+        }
+      ],
+      "spawn": {
+        "objectType": "npc",
+        "name": "",
+        "spawnNpcType": "G08_Outlaw_Archer",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": "",
+        "pathway_name": "G08_BarrLanWesO_mob_004_38path"
+      }
+    },
+    {
+      "npc_id": "110310",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BarrLanWesO_mob_004_43"
+          }
+        }
+      ],
+      "spawn": {
+        "objectType": "npc",
+        "name": "",
+        "spawnNpcType": "G08_Outlaw_Archer",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": "",
+        "pathway_name": "G08_BarrLanWesO_mob_004_43path"
+      }
+    }
+  ],
+  "hunter_party_records": [
+    {
+      "npc_id": "110300",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BLwestOutlaw_mob_001_01"
+          }
+        },
+        {
+          "tag": "npcPartyInfo",
+          "attributes": {
+            "partyname": "G08_Outlaw_EagleHunter001",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          }
+        }
+      ],
+      "party_member": {
+        "name": "",
+        "npcType": "G08_Outlaw_Eagle_Hunter",
+        "pos_type": "random",
+        "partyStatus": "leader",
+        "count": "1",
+        "respawn_time": "30"
+      }
+    },
+    {
+      "npc_id": "110300",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BLwestOutlaw_mob_001_02"
+          }
+        },
+        {
+          "tag": "npcPartyInfo",
+          "attributes": {
+            "partyname": "G08_Outlaw_EagleHunter002",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          }
+        }
+      ],
+      "party_member": {
+        "name": "",
+        "npcType": "G08_Outlaw_Eagle_Hunter",
+        "pos_type": "random",
+        "partyStatus": "leader",
+        "count": "1",
+        "respawn_time": "30"
+      }
+    },
+    {
+      "npc_id": "110300",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BLwestOutlaw_mob_001_03"
+          }
+        },
+        {
+          "tag": "npcPartyInfo",
+          "attributes": {
+            "partyname": "G08_Outlaw_EagleHunter003",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          }
+        }
+      ],
+      "party_member": {
+        "name": "",
+        "npcType": "G08_Outlaw_Eagle_Hunter",
+        "pos_type": "random",
+        "partyStatus": "leader",
+        "count": "1",
+        "respawn_time": "30"
+      }
+    },
+    {
+      "npc_id": "110300",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BLwestOutlaw_mob_001_04"
+          }
+        },
+        {
+          "tag": "npcPartyInfo",
+          "attributes": {
+            "partyname": "G08_Outlaw_EagleHunter004",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          }
+        }
+      ],
+      "party_member": {
+        "name": "",
+        "npcType": "G08_Outlaw_Eagle_Hunter",
+        "pos_type": "random",
+        "partyStatus": "leader",
+        "count": "1",
+        "respawn_time": "30"
+      }
+    },
+    {
+      "npc_id": "110300",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BLwestOutlaw_mob_001_05"
+          }
+        },
+        {
+          "tag": "npcPartyInfo",
+          "attributes": {
+            "partyname": "G08_Outlaw_EagleHunter005",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          }
+        }
+      ],
+      "party_member": {
+        "name": "",
+        "npcType": "G08_Outlaw_Eagle_Hunter",
+        "pos_type": "random",
+        "partyStatus": "leader",
+        "count": "1",
+        "respawn_time": "30"
+      }
+    },
+    {
+      "npc_id": "110300",
+      "ancestors": [
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "G08_BLwestOutlaw_mob_001_06"
+          }
+        },
+        {
+          "tag": "npcPartyInfo",
+          "attributes": {
+            "partyname": "G08_Outlaw_EagleHunter006",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          }
+        }
+      ],
+      "party_member": {
+        "name": "",
+        "npcType": "G08_Outlaw_Eagle_Hunter",
+        "pos_type": "random",
+        "partyStatus": "leader",
+        "count": "1",
+        "respawn_time": "30"
+      }
+    }
+  ],
+  "hunter_party_volume_matches": [
+    {
+      "map_file": "LV_G08_LD.umap",
+      "territory": "G08_BLwestOutlaw_mob_001_06",
+      "volume_export": 1968,
+      "actors": [
+        {
+          "ref": 165,
+          "class": "BLNpcFactoryActor",
+          "parent_volume": 1968,
+          "location": [
+            -77847.328125,
+            -73436.375,
+            2715.097900390625
+          ],
+          "named": null
+        }
+      ],
+      "groups": [
+        {
+          "level": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          },
+          "territory": {
+            "territory": "G08_BLwestOutlaw_mob_001_06"
+          },
+          "party": {
+            "partyname": "G08_Outlaw_EagleHunter006",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          },
+          "members": [
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Outlaw_Eagle_Hunter",
+                "pos_type": "random",
+                "partyStatus": "leader",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110300"
+              ]
+            },
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Barrenland_Buzzard",
+                "pos_type": "random",
+                "partyStatus": "member",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110092"
+              ]
+            }
+          ],
+          "source_party_xml": "<ns0:npcPartyInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:partyname=\"G08_Outlaw_EagleHunter006\" ns0:spawntype=\"Type_B\" ns0:despawntype=\"Type_A\" ns0:except_from_allspawn=\"false\" ns0:spawntogather=\"true\" ns0:respawn_time=\"30\" ns0:hide_in_instance_field_party=\"false\" ns0:hide_in_phase_field_party=\"false\">\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Outlaw_Eagle_Hunter\" ns0:pos_type=\"random\" ns0:partyStatus=\"leader\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Barrenland_Buzzard\" ns0:pos_type=\"random\" ns0:partyStatus=\"member\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n      </ns0:npcPartyInfo>\n    "
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "territory": "G08_BLwestOutlaw_mob_001_01",
+      "volume_export": 2548,
+      "actors": [
+        {
+          "ref": 1668,
+          "class": "BLNpcFactoryActor",
+          "parent_volume": 2548,
+          "location": [
+            -81170.8671875,
+            -73259.859375,
+            2685.236572265625
+          ],
+          "named": null
+        }
+      ],
+      "groups": [
+        {
+          "level": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          },
+          "territory": {
+            "territory": "G08_BLwestOutlaw_mob_001_01"
+          },
+          "party": {
+            "partyname": "G08_Outlaw_EagleHunter001",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          },
+          "members": [
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Outlaw_Eagle_Hunter",
+                "pos_type": "random",
+                "partyStatus": "leader",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110300"
+              ]
+            },
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Barrenland_Buzzard",
+                "pos_type": "random",
+                "partyStatus": "member",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110092"
+              ]
+            }
+          ],
+          "source_party_xml": "<ns0:npcPartyInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:partyname=\"G08_Outlaw_EagleHunter001\" ns0:spawntype=\"Type_B\" ns0:despawntype=\"Type_A\" ns0:except_from_allspawn=\"false\" ns0:spawntogather=\"true\" ns0:respawn_time=\"30\" ns0:hide_in_instance_field_party=\"false\" ns0:hide_in_phase_field_party=\"false\">\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Outlaw_Eagle_Hunter\" ns0:pos_type=\"random\" ns0:partyStatus=\"leader\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Barrenland_Buzzard\" ns0:pos_type=\"random\" ns0:partyStatus=\"member\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n      </ns0:npcPartyInfo>\n    "
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "territory": "G08_BLwestOutlaw_mob_001_02",
+      "volume_export": 2550,
+      "actors": [
+        {
+          "ref": 71,
+          "class": "BLNpcFactoryActor",
+          "parent_volume": 2550,
+          "location": [
+            -79810.640625,
+            -72061.59375,
+            2486.847412109375
+          ],
+          "named": null
+        }
+      ],
+      "groups": [
+        {
+          "level": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          },
+          "territory": {
+            "territory": "G08_BLwestOutlaw_mob_001_02"
+          },
+          "party": {
+            "partyname": "G08_Outlaw_EagleHunter002",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          },
+          "members": [
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Outlaw_Eagle_Hunter",
+                "pos_type": "random",
+                "partyStatus": "leader",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110300"
+              ]
+            },
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Barrenland_Buzzard",
+                "pos_type": "random",
+                "partyStatus": "member",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110092"
+              ]
+            }
+          ],
+          "source_party_xml": "<ns0:npcPartyInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:partyname=\"G08_Outlaw_EagleHunter002\" ns0:spawntype=\"Type_B\" ns0:despawntype=\"Type_A\" ns0:except_from_allspawn=\"false\" ns0:spawntogather=\"true\" ns0:respawn_time=\"30\" ns0:hide_in_instance_field_party=\"false\" ns0:hide_in_phase_field_party=\"false\">\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Outlaw_Eagle_Hunter\" ns0:pos_type=\"random\" ns0:partyStatus=\"leader\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Barrenland_Buzzard\" ns0:pos_type=\"random\" ns0:partyStatus=\"member\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n      </ns0:npcPartyInfo>\n    "
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "territory": "G08_BLwestOutlaw_mob_001_03",
+      "volume_export": 2551,
+      "actors": [
+        {
+          "ref": 72,
+          "class": "BLNpcFactoryActor",
+          "parent_volume": 2551,
+          "location": [
+            -80405.0859375,
+            -72989.25,
+            2465.883544921875
+          ],
+          "named": null
+        }
+      ],
+      "groups": [
+        {
+          "level": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          },
+          "territory": {
+            "territory": "G08_BLwestOutlaw_mob_001_03"
+          },
+          "party": {
+            "partyname": "G08_Outlaw_EagleHunter003",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          },
+          "members": [
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Outlaw_Eagle_Hunter",
+                "pos_type": "random",
+                "partyStatus": "leader",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110300"
+              ]
+            },
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Barrenland_Buzzard",
+                "pos_type": "random",
+                "partyStatus": "member",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110092"
+              ]
+            }
+          ],
+          "source_party_xml": "<ns0:npcPartyInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:partyname=\"G08_Outlaw_EagleHunter003\" ns0:spawntype=\"Type_B\" ns0:despawntype=\"Type_A\" ns0:except_from_allspawn=\"false\" ns0:spawntogather=\"true\" ns0:respawn_time=\"30\" ns0:hide_in_instance_field_party=\"false\" ns0:hide_in_phase_field_party=\"false\">\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Outlaw_Eagle_Hunter\" ns0:pos_type=\"random\" ns0:partyStatus=\"leader\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Barrenland_Buzzard\" ns0:pos_type=\"random\" ns0:partyStatus=\"member\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n      </ns0:npcPartyInfo>\n    "
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "territory": "G08_BLwestOutlaw_mob_001_04",
+      "volume_export": 2571,
+      "actors": [
+        {
+          "ref": 73,
+          "class": "BLNpcFactoryActor",
+          "parent_volume": 2571,
+          "location": [
+            -80599.5,
+            -73966.5,
+            2568.535400390625
+          ],
+          "named": null
+        }
+      ],
+      "groups": [
+        {
+          "level": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          },
+          "territory": {
+            "territory": "G08_BLwestOutlaw_mob_001_04"
+          },
+          "party": {
+            "partyname": "G08_Outlaw_EagleHunter004",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          },
+          "members": [
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Outlaw_Eagle_Hunter",
+                "pos_type": "random",
+                "partyStatus": "leader",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110300"
+              ]
+            },
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Barrenland_Buzzard",
+                "pos_type": "random",
+                "partyStatus": "member",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110092"
+              ]
+            }
+          ],
+          "source_party_xml": "<ns0:npcPartyInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:partyname=\"G08_Outlaw_EagleHunter004\" ns0:spawntype=\"Type_B\" ns0:despawntype=\"Type_A\" ns0:except_from_allspawn=\"false\" ns0:spawntogather=\"true\" ns0:respawn_time=\"30\" ns0:hide_in_instance_field_party=\"false\" ns0:hide_in_phase_field_party=\"false\">\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Outlaw_Eagle_Hunter\" ns0:pos_type=\"random\" ns0:partyStatus=\"leader\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Barrenland_Buzzard\" ns0:pos_type=\"random\" ns0:partyStatus=\"member\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n      </ns0:npcPartyInfo>\n    "
+        }
+      ]
+    },
+    {
+      "map_file": "LV_G08_LD.umap",
+      "territory": "G08_BLwestOutlaw_mob_001_05",
+      "volume_export": 2573,
+      "actors": [
+        {
+          "ref": 161,
+          "class": "BLNpcFactoryActor",
+          "parent_volume": 2573,
+          "location": [
+            -78695.2890625,
+            -73746.640625,
+            2523.2158203125
+          ],
+          "named": null
+        }
+      ],
+      "groups": [
+        {
+          "level": {
+            "level_id": "11270009",
+            "name": "G08_BarrLanWesO_mob_004",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "G08_Narbarra",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "false"
+          },
+          "territory": {
+            "territory": "G08_BLwestOutlaw_mob_001_05"
+          },
+          "party": {
+            "partyname": "G08_Outlaw_EagleHunter005",
+            "spawntype": "Type_B",
+            "despawntype": "Type_A",
+            "except_from_allspawn": "false",
+            "spawntogather": "true",
+            "respawn_time": "30",
+            "hide_in_instance_field_party": "false",
+            "hide_in_phase_field_party": "false"
+          },
+          "members": [
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Outlaw_Eagle_Hunter",
+                "pos_type": "random",
+                "partyStatus": "leader",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110300"
+              ]
+            },
+            {
+              "attributes": {
+                "name": "",
+                "npcType": "G08_Barrenland_Buzzard",
+                "pos_type": "random",
+                "partyStatus": "member",
+                "count": "1",
+                "respawn_time": "30"
+              },
+              "enabled_npc_ids": [
+                "110092"
+              ]
+            }
+          ],
+          "source_party_xml": "<ns0:npcPartyInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:partyname=\"G08_Outlaw_EagleHunter005\" ns0:spawntype=\"Type_B\" ns0:despawntype=\"Type_A\" ns0:except_from_allspawn=\"false\" ns0:spawntogather=\"true\" ns0:respawn_time=\"30\" ns0:hide_in_instance_field_party=\"false\" ns0:hide_in_phase_field_party=\"false\">\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Outlaw_Eagle_Hunter\" ns0:pos_type=\"random\" ns0:partyStatus=\"leader\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n        <ns0:npcPartyDataInfo ns0:name=\"\" ns0:npcType=\"G08_Barrenland_Buzzard\" ns0:pos_type=\"random\" ns0:partyStatus=\"member\" ns0:count=\"1\" ns0:respawn_time=\"30\" />\n      </ns0:npcPartyInfo>\n    "
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Objectives_20261202.csv": "f45ed785dae68a8454c9f6fa345cb10be8df9b37c982ea80995065e7d8bc0d9e",
+    "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quests_Summary_Expanded_20261202.csv": "fbe086c27774836d48989413cce7460722360490bad0a4c81244f876b9270586",
+    "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Reward_Items_20261202.csv": "6b088f4423fdeb2750468fad86077b1ae613f4e51ddd266a904e12539458cf77",
+    "J:\\Relocated\\Artifacts\\Bless-M08-Mob-Balance-20261201\\NPC-LEVELINFO-REFERENCES-20261202.json": "1f32039337b7fb1cb390e2e282f515b72e40c69713a22d8ba065e3206a15c8b9",
+    "J:\\Relocated\\Artifacts\\Bless-M08-Mob-Balance-20261201\\NPC-PARTY-REFERENCES-20261202.json": "03fbcad4e6cbda0a13f437677816cc76dec7515c00c911fa54d9382bd6053fb8",
+    "J:\\Relocated\\Artifacts\\Bless-M08-Mob-Balance-20261201\\ALL-PARTY-MAP-FACTORY-REFERENCES-20261202.json": "448cb43101e7038b4a383de28b2966d968f53579c7e3282d54018185ef62d3e2"
+  },
+  "limits": "Клиентская цель kill2 count=4, а её текст называет два альтернативных вида; точное серверное суммирование и работа группы не доказаны. Все награды — клиентские поля, выплата не наблюдалась. Случайные области и координаты фабрики не означают фиксированные спавны или фактическую активацию.",
+  "followup_source": "Quest_Distressing_Death1_Source_20261203.json"
+}

@@ -1,0 +1,1245 @@
+{
+  "steam_build": 3910747,
+  "server_reference": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "scope": "36 roots in the first two tactics of six heroes plus eight Ranger releases. Periodic/return/delayed special owners are outside this direct impact projection.",
+  "source_sha256": {
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "steam-3910747-demo-root-skill-scaling.json": "0504f9ee2ddb9a9b054066e18962fd4323659dd688c36aa7cb95d33119454ca8"
+  },
+  "groups": [
+    {
+      "breach": false,
+      "projectile": false,
+      "count": 18
+    },
+    {
+      "breach": false,
+      "projectile": true,
+      "count": 2
+    },
+    {
+      "breach": true,
+      "projectile": false,
+      "count": 1
+    },
+    {
+      "breach": true,
+      "projectile": true,
+      "count": 12
+    }
+  ],
+  "rows": [
+    {
+      "class": "guardian",
+      "tactic_cid": 140001,
+      "cid": 141001,
+      "name": "Draw Sword",
+      "source_line": 11714,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 38.42,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "guardian",
+      "tactic_cid": 140001,
+      "cid": 141009,
+      "name": "Shield Attack",
+      "source_line": 11765,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 96.66,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "guardian",
+      "tactic_cid": 140001,
+      "cid": 141017,
+      "name": "Shout",
+      "source_line": 11816,
+      "role": "effect_only",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": null,
+      "original_eligibility": {
+        "requires_pc_level": 19,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 19,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "guardian",
+      "tactic_cid": 140002,
+      "cid": 141024,
+      "name": "Charge",
+      "source_line": 11862,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 100.04,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "guardian",
+      "tactic_cid": 140002,
+      "cid": 141032,
+      "name": "Draw Sword",
+      "source_line": 11914,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 38.42,
+      "original_eligibility": {
+        "requires_pc_level": 12,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 12,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "guardian",
+      "tactic_cid": 140002,
+      "cid": 141039,
+      "name": "Breach",
+      "source_line": 11961,
+      "role": "effect_only",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": null,
+      "original_eligibility": {
+        "requires_pc_level": 20,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 20,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "berserker",
+      "tactic_cid": 200010,
+      "cid": 210010,
+      "name": "Rapid Slash",
+      "source_line": 687,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 49.33,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "berserker",
+      "tactic_cid": 200010,
+      "cid": 210080,
+      "name": "Skull Crusher",
+      "source_line": 750,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 40.765,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "berserker",
+      "tactic_cid": 200010,
+      "cid": 210150,
+      "name": "Whirlwind",
+      "source_line": 863,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 38.15,
+      "original_eligibility": {
+        "requires_pc_level": 19,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 19,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "berserker",
+      "tactic_cid": 200020,
+      "cid": 210220,
+      "name": "Brutal Smite",
+      "source_line": 916,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 103.82,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "berserker",
+      "tactic_cid": 200020,
+      "cid": 210290,
+      "name": "Pull In",
+      "source_line": 993,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 85.18,
+      "original_eligibility": {
+        "requires_pc_level": 12,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 12,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "berserker",
+      "tactic_cid": 200020,
+      "cid": 210860,
+      "name": "Furious Cry",
+      "source_line": 1568,
+      "role": "effect_only",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": null,
+      "original_eligibility": {
+        "requires_pc_level": 20,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 20,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "paladin",
+      "tactic_cid": 700010,
+      "cid": 751150,
+      "name": "Strike",
+      "source_line": 8022,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 40.14,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "paladin",
+      "tactic_cid": 700010,
+      "cid": 751200,
+      "name": "Retribution",
+      "source_line": 8051,
+      "role": "heal",
+      "damage_type": "magical",
+      "distance_type": "long",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 597.975,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "paladin",
+      "tactic_cid": 700010,
+      "cid": 751250,
+      "name": "Brand",
+      "source_line": 8087,
+      "role": "effect_only",
+      "damage_type": "magical",
+      "distance_type": "long",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": null,
+      "original_eligibility": {
+        "requires_pc_level": 17,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 17,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "paladin",
+      "tactic_cid": 700020,
+      "cid": 751010,
+      "name": "Verdict",
+      "source_line": 7932,
+      "role": "damage",
+      "damage_type": "magical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 107.88,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "paladin",
+      "tactic_cid": 700020,
+      "cid": 751060,
+      "name": "Punishment Chain",
+      "source_line": 7968,
+      "role": "effect_only",
+      "damage_type": "magical",
+      "distance_type": "long",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": null,
+      "original_eligibility": {
+        "requires_pc_level": 12,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 12,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "paladin",
+      "tactic_cid": 700020,
+      "cid": 751110,
+      "name": "Brand",
+      "source_line": 8003,
+      "role": "effect_only",
+      "damage_type": "magical",
+      "distance_type": "long",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": null,
+      "original_eligibility": {
+        "requires_pc_level": 19,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 19,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400010,
+      "cid": 401010,
+      "name": "Fire",
+      "source_line": 2879,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 77.77,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400010,
+      "cid": 401110,
+      "name": "Focused Shot",
+      "source_line": 2969,
+      "role": "charge_activation",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 58.555,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400010,
+      "cid": 401111,
+      "name": "[Temp] Focused Shot",
+      "source_line": 2979,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 58.555,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400010,
+      "cid": 401112,
+      "name": "[Temp] Focused Shot",
+      "source_line": 2989,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 260.43,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400010,
+      "cid": 401210,
+      "name": "Binding Arrow",
+      "source_line": 3099,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 46.495,
+      "original_eligibility": {
+        "requires_pc_level": 19,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 19,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400020,
+      "cid": 402010,
+      "name": "Snipe",
+      "source_line": 3209,
+      "role": "charge_activation",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 33.545,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400020,
+      "cid": 402011,
+      "name": "[Temp] Snipe",
+      "source_line": 3219,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 33.545,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400020,
+      "cid": 402012,
+      "name": "[Temp] Snipe",
+      "source_line": 3229,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 159.26,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400020,
+      "cid": 402013,
+      "name": "[Temp] Snipe",
+      "source_line": 3239,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 305.69,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400020,
+      "cid": 402014,
+      "name": "[Temp] Snipe",
+      "source_line": 3249,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 554.175,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400020,
+      "cid": 402110,
+      "name": "Focused Shot",
+      "source_line": 3340,
+      "role": "charge_activation",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 58.555,
+      "original_eligibility": {
+        "requires_pc_level": 12,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 12,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400020,
+      "cid": 402111,
+      "name": "[Temp] Focused Shot",
+      "source_line": 3350,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 58.555,
+      "original_eligibility": {
+        "requires_pc_level": 12,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 12,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400020,
+      "cid": 402112,
+      "name": "[Temp] Focused Shot",
+      "source_line": 3360,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 260.43,
+      "original_eligibility": {
+        "requires_pc_level": 12,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 12,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "ranger",
+      "tactic_cid": 400020,
+      "cid": 402210,
+      "name": "Poison Arrow",
+      "source_line": 3491,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": true,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 97.43,
+      "original_eligibility": {
+        "requires_pc_level": 20,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 20,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "mage",
+      "tactic_cid": 501,
+      "cid": 541010,
+      "name": "Magic Bolt",
+      "source_line": 6098,
+      "role": "damage",
+      "damage_type": "magical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 63.458,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "mage",
+      "tactic_cid": 501,
+      "cid": 541080,
+      "name": "Kindle",
+      "source_line": 6308,
+      "role": "damage",
+      "damage_type": "magical",
+      "distance_type": "long",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 43.6268,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "mage",
+      "tactic_cid": 501,
+      "cid": 541120,
+      "name": "Fiery Eruption",
+      "source_line": 6428,
+      "role": "damage",
+      "damage_type": "magical",
+      "distance_type": "long",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 45.0346,
+      "original_eligibility": {
+        "requires_pc_level": 19,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 19,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "mage",
+      "tactic_cid": 504,
+      "cid": 541360,
+      "name": "Ice Flame",
+      "source_line": 7258,
+      "role": "damage",
+      "damage_type": "magical",
+      "distance_type": "long",
+      "source_projectile": true,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": "IMMUNE",
+      "raw_projected": 66.274,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "mage",
+      "tactic_cid": 504,
+      "cid": 541370,
+      "name": "Static Charge",
+      "source_line": 7280,
+      "role": "effect_only",
+      "damage_type": "magical",
+      "distance_type": "long",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": null,
+      "original_eligibility": {
+        "requires_pc_level": 12,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 12,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "mage",
+      "tactic_cid": 504,
+      "cid": 541390,
+      "name": "Chilling Wind",
+      "source_line": 7318,
+      "role": "damage",
+      "damage_type": "magical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 43.6268,
+      "original_eligibility": {
+        "requires_pc_level": 20,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 20,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "assassin",
+      "tactic_cid": 300010,
+      "cid": 1320010,
+      "name": "Mutilate",
+      "source_line": 12844,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 50.638,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "assassin",
+      "tactic_cid": 300010,
+      "cid": 1310080,
+      "name": "Strangulate",
+      "source_line": 12917,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 71.992,
+      "original_eligibility": {
+        "requires_pc_level": 1,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 1,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "assassin",
+      "tactic_cid": 300010,
+      "cid": 1310150,
+      "name": "Shadow Slash",
+      "source_line": 12987,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 36.496,
+      "original_eligibility": {
+        "requires_pc_level": 19,
+        "tactic_pc_level": 1,
+        "base_slot_pc_level": 19,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "assassin",
+      "tactic_cid": 300020,
+      "cid": 1310220,
+      "name": "Ambush",
+      "source_line": 13061,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 108.82,
+      "original_eligibility": {
+        "requires_pc_level": 4,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 4,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "assassin",
+      "tactic_cid": 300020,
+      "cid": 1310290,
+      "name": "Hack",
+      "source_line": 13135,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 35.272,
+      "original_eligibility": {
+        "requires_pc_level": 12,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 12,
+        "specialization_level": 0
+      }
+    },
+    {
+      "class": "assassin",
+      "tactic_cid": 300020,
+      "cid": 1310360,
+      "name": "Massacre",
+      "source_line": 13208,
+      "role": "damage",
+      "damage_type": "physical",
+      "distance_type": "short",
+      "source_projectile": false,
+      "breach_applies_to_accepted_direct_damage": false,
+      "barrage_outcome_if_authored_effective_projectile_and_status_active": null,
+      "raw_projected": 76.458,
+      "original_eligibility": {
+        "requires_pc_level": 20,
+        "tactic_pc_level": 4,
+        "base_slot_pc_level": 20,
+        "specialization_level": 0
+      }
+    }
+  ],
+  "status_rows": {
+    "4040430": {
+      "name": "NonStance_E_ArrowShield_Reinforce_Middle_00",
+      "duration_sec": 1.0,
+      "modifiers": [],
+      "other": []
+    },
+    "1420202": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_abnormal1",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "run_forward_speed",
+          "param_change_type": "percent_inc",
+          "value": "20",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420203": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_abnormal2",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "receive_range_deal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "40",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420204": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_left1",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "run_forward_speed",
+          "param_change_type": "percent_inc",
+          "value": "22",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420205": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_left2",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "run_forward_speed",
+          "param_change_type": "percent_inc",
+          "value": "24",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420206": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_left3",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "run_forward_speed",
+          "param_change_type": "percent_inc",
+          "value": "26",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420207": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_left4",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "run_forward_speed",
+          "param_change_type": "percent_inc",
+          "value": "28",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420208": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_left5",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "run_forward_speed",
+          "param_change_type": "percent_inc",
+          "value": "30",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420209": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_right1",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "receive_range_deal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "45",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420210": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_right2",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "receive_range_deal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "50",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420211": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_right3",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "receive_range_deal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "55",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420212": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_right4",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "receive_range_deal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "60",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    },
+    "1420213": {
+      "name": "Guardian_Stance_02_Skill_03_realdata_right5",
+      "duration_sec": 3.0,
+      "modifiers": [
+        {
+          "param_type": "receive_range_deal_amplification",
+          "param_change_type": "percent_dec",
+          "value": "65",
+          "modifyHPorMP": "true"
+        }
+      ],
+      "other": []
+    }
+  },
+  "neutral_guardian_defender": {
+    "name": "Hierionguard",
+    "level": 50,
+    "tactic": 140002,
+    "armor": 4752,
+    "spell_armor": 0
+  },
+  "examples_before_critical_block_or_additional_buffs": [
+    {
+      "cid": 401010,
+      "raw_before_armor": "77.77",
+      "after_armor_before_breach": "32.156196",
+      "rounded_hp_without_breach": 32,
+      "by_rank": [
+        {
+          "decrease_percent": 40,
+          "before_rounding": "19.293718",
+          "hp": 19
+        },
+        {
+          "decrease_percent": 45,
+          "before_rounding": "17.685908",
+          "hp": 18
+        },
+        {
+          "decrease_percent": 50,
+          "before_rounding": "16.078098",
+          "hp": 16
+        },
+        {
+          "decrease_percent": 55,
+          "before_rounding": "14.470288",
+          "hp": 14
+        },
+        {
+          "decrease_percent": 60,
+          "before_rounding": "12.862478",
+          "hp": 13
+        },
+        {
+          "decrease_percent": 65,
+          "before_rounding": "11.254669",
+          "hp": 11
+        }
+      ]
+    },
+    {
+      "cid": 402014,
+      "raw_before_armor": "554.175",
+      "after_armor_before_breach": "229.139256",
+      "rounded_hp_without_breach": 229,
+      "by_rank": [
+        {
+          "decrease_percent": 40,
+          "before_rounding": "137.483553",
+          "hp": 137
+        },
+        {
+          "decrease_percent": 45,
+          "before_rounding": "126.026591",
+          "hp": 126
+        },
+        {
+          "decrease_percent": 50,
+          "before_rounding": "114.569628",
+          "hp": 115
+        },
+        {
+          "decrease_percent": 55,
+          "before_rounding": "103.112665",
+          "hp": 103
+        },
+        {
+          "decrease_percent": 60,
+          "before_rounding": "91.655702",
+          "hp": 92
+        },
+        {
+          "decrease_percent": 65,
+          "before_rounding": "80.198740",
+          "hp": 80
+        }
+      ]
+    },
+    {
+      "cid": 210220,
+      "raw_before_armor": "103.82",
+      "after_armor_before_breach": "42.927302",
+      "rounded_hp_without_breach": 43,
+      "by_rank": [
+        {
+          "decrease_percent": 40,
+          "before_rounding": "25.756381",
+          "hp": 26
+        },
+        {
+          "decrease_percent": 45,
+          "before_rounding": "23.610016",
+          "hp": 24
+        },
+        {
+          "decrease_percent": 50,
+          "before_rounding": "21.463651",
+          "hp": 21
+        },
+        {
+          "decrease_percent": 55,
+          "before_rounding": "19.317286",
+          "hp": 19
+        },
+        {
+          "decrease_percent": 60,
+          "before_rounding": "17.170921",
+          "hp": 17
+        },
+        {
+          "decrease_percent": 65,
+          "before_rounding": "15.024556",
+          "hp": 15
+        }
+      ]
+    }
+  ],
+  "ice_flame_exclusion_control": {
+    "cid": 541360,
+    "combined_input_before_defenses_before_release_split": "66.274",
+    "breach_applies": false,
+    "barrage_if_active_and_direct_projectile": true,
+    "final_direct_impact_loss_not_projected_here": true
+  },
+  "defender_gates_steam": {
+    "breach": {
+      "pc_level": 20,
+      "source_line": 27356
+    },
+    "barrage": {
+      "pc_level": 18,
+      "source_line": 27252
+    }
+  },
+  "attack_counts_by_level": {
+    "1": {
+      "direct_rows": 12,
+      "breach_classified_rows": 3,
+      "barrage_classified_rows": 4
+    },
+    "5": {
+      "direct_rows": 21,
+      "breach_classified_rows": 9,
+      "barrage_classified_rows": 10
+    },
+    "10": {
+      "direct_rows": 21,
+      "breach_classified_rows": 9,
+      "barrage_classified_rows": 10
+    },
+    "12": {
+      "direct_rows": 26,
+      "breach_classified_rows": 11,
+      "barrage_classified_rows": 12
+    },
+    "50": {
+      "direct_rows": 33,
+      "breach_classified_rows": 13,
+      "barrage_classified_rows": 14
+    }
+  }
+}

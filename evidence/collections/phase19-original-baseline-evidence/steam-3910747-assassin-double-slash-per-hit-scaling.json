@@ -1,0 +1,568 @@
+{
+  "source_scope": "One September 2018 Steam video plus final client preview and explicit authorized V3 fallback evidence.",
+  "original_video": "https://www.youtube.com/watch?v=ObcI1luEnb0&t=48s",
+  "source_video": {
+    "path": "J:/Relocated/Temp/Assassin-Video-Source-20261117/ObcI1luEnb0.720p.mp4",
+    "sha256": "66ddb7b6f48bfaf6ed9439222f441d73b71a5012d5f4eff047d54ba85473321d"
+  },
+  "preview": {
+    "Mutilate_1320010": 1208,
+    "Double_Slash_1310030": 443,
+    "retail_preview_uses_launch_count": false,
+    "contract": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase3-original-damage-preview/preview-contract.json",
+      "sha256": "ded8f1d5ae082ed5e35f80f2ad4c54d7ba6f2bfdebb1b812e512cafd8558181f"
+    },
+    "second_chain_source_candidate": 0.2
+  },
+  "compared": {
+    "critical_1": {
+      "mutilate_damage": 5381,
+      "double_slash_damage": 2142,
+      "observed_damage_ratio": 0.39806727374094036,
+      "relative_to_tooltips_without_chain": 1.085474642616379,
+      "relative_to_tooltips_if_plus_20pct_chain": 0.9045622021803159,
+      "additional_relative_factor_50_50_would_require_if_plus_20pct_chain": 1.8091244043606318
+    },
+    "critical_2": {
+      "mutilate_damage": 5381,
+      "double_slash_damage": 2041,
+      "observed_damage_ratio": 0.37929752834045716,
+      "relative_to_tooltips_without_chain": 1.0342921314565965,
+      "relative_to_tooltips_if_plus_20pct_chain": 0.8619101095471637,
+      "additional_relative_factor_50_50_would_require_if_plus_20pct_chain": 1.7238202190943275
+    },
+    "ordinary_2": {
+      "mutilate_damage": 2901,
+      "double_slash_damage": 1115,
+      "observed_damage_ratio": 0.3843502240606687,
+      "relative_to_tooltips_without_chain": 1.048070136941959,
+      "relative_to_tooltips_if_plus_20pct_chain": 0.8733917807849658,
+      "additional_relative_factor_50_50_would_require_if_plus_20pct_chain": 1.7467835615699316
+    }
+  },
+  "excluded": [
+    {
+      "damage": 3054,
+      "scope": "separate 1CHAIN event after QTE highlight, excluded as comparator"
+    },
+    {
+      "damage": 2268,
+      "scope": "mixed critical cycle, present in recording but excluded from equal-outcome ratios"
+    }
+  ],
+  "equipped_pve_boundary": "Same character and target, adjacent casts. Missing exact weapon rolls, active modifiers and stage-specific multipliers.",
+  "donor": {
+    "build": 63683,
+    "archive": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-July/Bl_Server_July.zip",
+    "xml_hashes": {
+      "Server/Content/ServerData/PCSkillInfo.xml": "ca5d46095c9c672467c35a08d17b18f842f9b3323ac8e851646ad9f3c9cb2688",
+      "Server/Content/ServerData/SkillHitInfo.xml": "238f3b5bed04bc3d1866957f6b547d71dc0cb2a9cde761eb480116e9c9245ee0"
+    },
+    "variants_same_nda_per_launch": {
+      "622011": {
+        "code_name": "assassin_combo_a_01_lv1",
+        "launches": [
+          {
+            "launch_moment": "0.27",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          },
+          {
+            "launch_moment": "0.45",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          }
+        ]
+      },
+      "622021": {
+        "code_name": "assassin_combo_a_02_lv1",
+        "launches": [
+          {
+            "launch_moment": "0.25",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          },
+          {
+            "launch_moment": "0.35",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          }
+        ]
+      },
+      "622121": {
+        "code_name": "assassin_combo_b_01_lv1",
+        "launches": [
+          {
+            "launch_moment": "0.35",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          },
+          {
+            "launch_moment": "0.46",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          }
+        ]
+      },
+      "622131": {
+        "code_name": "assassin_combo_b_02_lv1",
+        "launches": [
+          {
+            "launch_moment": "0.01",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          },
+          {
+            "launch_moment": "0.1",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          }
+        ]
+      },
+      "622151": {
+        "code_name": "assassin_combo_b_04_lv1",
+        "launches": [
+          {
+            "launch_moment": "0.65",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          }
+        ]
+      },
+      "622252": {
+        "code_name": "assassin_QuickSlash_2nd",
+        "launches": [
+          {
+            "launch_moment": "0.33",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          },
+          {
+            "launch_moment": "0.38",
+            "N_da": "0.7489",
+            "dealing_amount": "1",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1"
+          }
+        ]
+      }
+    },
+    "target_split_scope": "Damage split uses target count for the individual launch and is unity in these examples.",
+    "raw_source_contract": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/unleashed-boss-port/damage-complete/complete-contract.json",
+      "sha256": "b05b67d0f3c6af7cf61348c7bf08fd3d24d25d0ebaa9791fec742d4755cea906"
+    }
+  },
+  "project_neutral_50v50": {
+    "stats": {
+      "weapon_mean": 34,
+      "fighting_power": 98,
+      "target_armor": 128,
+      "chain_multiplier": 1.2
+    },
+    "raw_before_chain_and_weights": 27.22,
+    "weapon_timing_scope": "illustration",
+    "different_weight_outcomes": {
+      "1": {
+        "hp_before_rounding": 31.461874640598044,
+        "ordinary_after_rounding": 31,
+        "critical_if_1_30_after_rounding": 41
+      },
+      "1/2": {
+        "hp_before_rounding": 15.730937320299022,
+        "ordinary_after_rounding": 16,
+        "critical_if_1_30_after_rounding": 20
+      }
+    }
+  },
+  "evidence": {
+    "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-steam-aeo-double-slash-per-hit-comparison.png",
+    "sha256": "27d9d919f931cc5e97fb0ae89eb4e6e86a71726768447545b7bd57954dec712a"
+  },
+  "candidate_scope": "For Double Slash only: treat each of two events with its own roll and full skill-preview coefficient as a supported adaptation. Other skills and exact retail weights remain open.",
+  "resource_and_scope": {
+    "source_xml_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "same_localized_name_variants": [
+      {
+        "skill_cid": 320020,
+        "slot": null,
+        "cooldown_s": 0.0,
+        "launch_ms": [
+          180.0,
+          457.0
+        ],
+        "firing_ms": 757.0,
+        "apply_ms": 0.0,
+        "minimum": [],
+        "cost": [
+          {
+            "element_type": "energy",
+            "count": "35",
+            "rate": "100"
+          }
+        ],
+        "acquire": [
+          {
+            "element_type": "markOfDeath",
+            "count": "1",
+            "is_launch_moment": "false",
+            "rate": "100"
+          }
+        ]
+      },
+      {
+        "skill_cid": 1310030,
+        "slot": 311003,
+        "cooldown_s": 0.0,
+        "launch_ms": [
+          180.0,
+          457.0
+        ],
+        "firing_ms": 757.0,
+        "apply_ms": 200.0,
+        "minimum": [
+          {
+            "element_type": "energy",
+            "operator_type": "greaterEqual",
+            "count": "8"
+          }
+        ],
+        "cost": [
+          {
+            "element_type": "energy",
+            "count": "8",
+            "rate": "100"
+          }
+        ],
+        "acquire": [
+          {
+            "element_type": "energy",
+            "count": "0",
+            "is_launch_moment": "true",
+            "rate": "100"
+          }
+        ]
+      },
+      {
+        "skill_cid": 1310160,
+        "slot": 313002,
+        "cooldown_s": 15.0,
+        "launch_ms": [
+          180.0,
+          457.0
+        ],
+        "firing_ms": 757.0,
+        "apply_ms": 200.0,
+        "minimum": [
+          {
+            "element_type": "energy",
+            "operator_type": "greaterEqual",
+            "count": "4"
+          }
+        ],
+        "cost": [
+          {
+            "element_type": "energy",
+            "count": "4",
+            "rate": "100"
+          }
+        ],
+        "acquire": [
+          {
+            "element_type": "energy",
+            "count": "0",
+            "is_launch_moment": "true",
+            "rate": "100"
+          }
+        ]
+      },
+      {
+        "skill_cid": 1310310,
+        "slot": 322003,
+        "cooldown_s": 0.0,
+        "launch_ms": [
+          180.0,
+          457.0
+        ],
+        "firing_ms": 757.0,
+        "apply_ms": 200.0,
+        "minimum": [
+          {
+            "element_type": "energy",
+            "operator_type": "greaterEqual",
+            "count": "11"
+          }
+        ],
+        "cost": [
+          {
+            "element_type": "energy",
+            "count": "11",
+            "rate": "100"
+          }
+        ],
+        "acquire": [
+          {
+            "element_type": "energy",
+            "count": "0",
+            "is_launch_moment": "true",
+            "rate": "100"
+          }
+        ]
+      },
+      {
+        "skill_cid": 1310670,
+        "slot": 341004,
+        "cooldown_s": 0.0,
+        "launch_ms": [
+          180.0,
+          457.0
+        ],
+        "firing_ms": 757.0,
+        "apply_ms": 200.0,
+        "minimum": [
+          {
+            "element_type": "energy",
+            "operator_type": "greaterEqual",
+            "count": "4"
+          }
+        ],
+        "cost": [
+          {
+            "element_type": "energy",
+            "count": "4",
+            "rate": "100"
+          }
+        ],
+        "acquire": [
+          {
+            "element_type": "energy",
+            "count": "0",
+            "is_launch_moment": "true",
+            "rate": "100"
+          }
+        ]
+      }
+    ],
+    "growth_nodes": {
+      "321051": {
+        "min_pc": 0,
+        "min_sp": 0,
+        "cost_stance_gems": 5,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_left_01_skillgrowth"
+      },
+      "321052": {
+        "min_pc": 0,
+        "min_sp": 0,
+        "cost_stance_gems": 10,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_left_02_skillgrowth"
+      },
+      "321053": {
+        "min_pc": 0,
+        "min_sp": 0,
+        "cost_stance_gems": 15,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_left_03_skillgrowth"
+      },
+      "321054": {
+        "min_pc": 45,
+        "min_sp": 0,
+        "cost_stance_gems": 30,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_left_04_skillgrowth"
+      },
+      "321055": {
+        "min_pc": 50,
+        "min_sp": 40,
+        "cost_stance_gems": 50,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_left_05_skillgrowth"
+      },
+      "321061": {
+        "min_pc": 0,
+        "min_sp": 0,
+        "cost_stance_gems": 5,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_right_01_skillgrowth"
+      },
+      "321062": {
+        "min_pc": 0,
+        "min_sp": 0,
+        "cost_stance_gems": 10,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_right_02_skillgrowth"
+      },
+      "321063": {
+        "min_pc": 0,
+        "min_sp": 0,
+        "cost_stance_gems": 15,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_right_03_skillgrowth"
+      },
+      "321064": {
+        "min_pc": 45,
+        "min_sp": 0,
+        "cost_stance_gems": 30,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_right_04_skillgrowth"
+      },
+      "321065": {
+        "min_pc": 50,
+        "min_sp": 40,
+        "cost_stance_gems": 50,
+        "growth_name": "Assassin_stance_01_startskill01_qte02_right_05_skillgrowth"
+      }
+    },
+    "per_left_node_malevolence_on_contact": 2,
+    "per_right_node_skill_crit_chance_pp": 5,
+    "roster_atsasin": {
+      "pc": 50,
+      "sp": 0,
+      "selected_deck": 0,
+      "learned_nodes": [],
+      "deck_cids": [
+        300010,
+        300020,
+        311001,
+        312001,
+        313001,
+        321001,
+        322001,
+        323001,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "example_starting_cap": 100,
+      "before_regen_mutilate_then_double_slash": [
+        100,
+        81,
+        73
+      ]
+    },
+    "current_owner": {
+      "launch_base_cost_once": 8,
+      "left_gain_per_eligible_impact": true,
+      "historical_per_impact_vs_per_cast_gain_open": true
+    },
+    "relative_milliseconds": {
+      "base": {
+        "project_one": 200,
+        "source_two": [
+          180,
+          457
+        ]
+      },
+      "at_direct_haste_20pct": {
+        "project_one": 167,
+        "project_round_two": [
+          150,
+          381
+        ],
+        "v3_truncation_candidate_two": [
+          150,
+          380
+        ]
+      }
+    },
+    "left_rank_4_from_50_malevolence": {
+      "after_cost": 42,
+      "if_gain_once_per_impact": [
+        42,
+        50,
+        58
+      ],
+      "if_gain_once_per_cast": [
+        42,
+        50,
+        50
+      ]
+    },
+    "archived_hud_check": {
+      "format": "video at source_video, 1280x720/30fps",
+      "crop_xywh": [
+        547,
+        621,
+        226,
+        6
+      ],
+      "edge_samples_x_relative": [
+        [
+          50.633,
+          193
+        ],
+        [
+          50.7,
+          187
+        ],
+        [
+          50.8,
+          181
+        ],
+        [
+          51.0,
+          179
+        ],
+        [
+          51.033,
+          178
+        ],
+        [
+          51.067,
+          182
+        ],
+        [
+          51.1,
+          184
+        ]
+      ],
+      "boundary": "No second separately visible drop across second number. Recovery and smoothing are nearby. Does not measure exactly 8 or upgraded hit bonuses."
+    },
+    "bounded_chain_cases": {
+      "scope": "Hypothetical static extension of 925ee55e with two launch moments, same target, no timeout, after successful Mutilate. MISS outcomes included in hits records. No inference of Steam mixed-outcome rule.",
+      "before_cast": {
+        "damage_count": 1,
+        "this_cast_snapshotted_bonus_pp": 20
+      },
+      "per_hit_reset_currently": true,
+      "missed_distinct_target_count_cannot_count_two_misses_on_same_target": true,
+      "next_cast_bonus_if_only_adding_launch_moments": {
+        "hit_hit": 50,
+        "hit_miss": 20,
+        "miss_hit": 20,
+        "miss_miss": 20
+      },
+      "project_policy_candidate_reduce_across_entire_cast": {
+        "hit_hit": 50,
+        "hit_miss": 50,
+        "miss_hit": 50,
+        "miss_miss": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+﻿Источник: Bless Online Steam 3910747, PCParam.ENG. Это текст клиента, а не серверная формула.
+
+Строка 27:
+$*PCParam-Guardian-AGILITY:Desc=<font color='#ffffff'><font size='14'>Increases Fighting Power and Dodge rate.</font></font>
+
+Строка 210:
+$*PCParam-Default-DodgeRating:Name=Dodge
+
+Строка 211:
+$*PCParam-Default-DodgeRating:Value=<PC:Param2nd.DodgeRating/>
+
+Строка 212:
+$*PCParam-Default-DodgeRating:Desc=<font color='#ffffff'><font size='14'>Dodge Rate of <PC:Param3rd.DodgeChance.$mult(100)/>% is applied. <br>Dodge is affected by Agility.</font></font>
+
+Строка 213:
+$*PCParam-paladin-DodgeRating:Desc=<font color='#ffffff'><font size='14'>Paladins can't Dodge. </font></font>
+
+Граница доказательства: описание Guardian Agility упоминает Dodge rate; общая подсказка показывает присланную DodgeChance. Это само по себе не доказывает, что оригинальный сервер давал Стражу ненулевой пассивный шанс. Для проекта liardy исключил пассивное уклонение Стража, Мага и Паладина; Берсерк остаётся отдельным обсуждением.

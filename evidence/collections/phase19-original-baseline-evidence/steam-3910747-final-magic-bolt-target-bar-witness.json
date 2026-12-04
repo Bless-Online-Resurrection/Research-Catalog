@@ -1,0 +1,93 @@
+{
+  "issues": [
+    1013,
+    975,
+    88
+  ],
+  "steam_build_target": 3910747,
+  "source": {
+    "public_url": "https://www.youtube.com/watch?v=gMZBkrylj9s&t=812s",
+    "published": "2019-09-10",
+    "source_record": "steam-3910747-mage-magic-bolt-critical-control.json",
+    "build_scope": "Western Steam shutdown window, exact binary hash not visible.",
+    "local_clip": "J:/Relocated/Temp/Bless-Final-Source-3910747-20261120/mage-l7-final-785.ts",
+    "sha256": "e70881c4f3d47068d900b7d2df17b40da942d88edbc7d80c65cbff7a845d8ff4",
+    "video_pts_clock": 90000
+  },
+  "actor": {
+    "name": "Masterbaiter",
+    "pc_level": 7,
+    "gear_score": 215,
+    "source_skill_cid": 541010,
+    "source_skill_name": "Magic Bolt"
+  },
+  "target": {
+    "identity": "Right-hand Subordinate of Red Masks at the doorway",
+    "pc_level": 8,
+    "hp_integer_values_visible": false
+  },
+  "crop": {
+    "x": 778,
+    "y": 32,
+    "width": 380,
+    "height": 48,
+    "positions_relative_to_left_edge": true
+  },
+  "edge_method": "Selected-target meter, common crop and four consecutive pixels satisfying R>=135 and G>=50, rows 34..37. Stable edge uses those rows; persistent impact glow uses highest RGB-sum horizontal position in the defined local window.",
+  "observations": [
+    {
+      "floating_number": 49,
+      "outcome": "critical",
+      "pre_pts": 812.1666666667,
+      "post_pts": 813.2,
+      "pre_edge": 334,
+      "post_glow_peak_interval": [
+        284,
+        285
+      ],
+      "indicated_px_drop": [
+        49,
+        50
+      ],
+      "post_plateau_unobscured": false
+    },
+    {
+      "floating_number": 25,
+      "outcome": "ordinary",
+      "pre_pts": 818.1666666667,
+      "post_pts": 818.3666666667,
+      "pre_edge": 233,
+      "post_glow_peak_interval": [
+        206,
+        209
+      ],
+      "indicated_px_drop": [
+        24,
+        27
+      ],
+      "post_plateau_unobscured": false
+    },
+    {
+      "floating_number": 27,
+      "outcome": "ordinary",
+      "pre_pts": 825.5333333333,
+      "post_pts": 825.9333333333,
+      "pre_edge": 162,
+      "post_edge": 135,
+      "post_plateau_unobscured": true,
+      "indicated_px_drop": [
+        27,
+        27
+      ],
+      "width_changed_at_pts": 825.5833333333,
+      "motion_to_plateau_seconds": 0.35
+    }
+  ],
+  "limits": [
+    "Pixel widths are observation units, not integer target HP values.",
+    "Glow peak is a position marker with uncertainty; 49 and 25 do not have an unobscured settled edge before the next event or focus loss.",
+    "Only the 27 has a stable before-and-after edge. This does not identify the original PvP armor/channel, or yield exact critical multiplier across different weapon rolls."
+  ],
+  "sheet": "mage-final-steam-magic-bolt-target-bars.png",
+  "sheet_sha256": "99b71305af073c8e4d02e38daf5bb180bccada1d5f1dec3a5d70ddbe9fe65214"
+}

@@ -1,0 +1,798 @@
+{
+  "issues": [
+    975,
+    1013
+  ],
+  "steam_build": 3910747,
+  "sources": {
+    "AbnormalStatusInfo.xml": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    "PCSkillInfo.xml": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    "PCSkillInfo.ENG": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    "steam-news-response.json": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/context/steam-news-response.json",
+      "sha256": "4f56a3fbfe5fd0896e6c67f87fd36fe54ccead6d1c20435d0c1c284213a6c45c"
+    },
+    "guardian_chain_effects.py": {
+      "path": "J:/Relocated/Workspaces/Bless Online Resurrection/server/guardian_chain_effects.py",
+      "sha256": "c48e0ab5ff012927386de1e14b85ce43a525981e96a852729e55cbd1e68f9314"
+    },
+    "guardian_dark_skills.py": {
+      "path": "J:/Relocated/Workspaces/Bless Online Resurrection/server/guardian_dark_skills.py",
+      "sha256": "0b33f92166b6216ff529834b8d7996f2b826607dddf9696c2374465aea6e3527"
+    }
+  },
+  "official_endurance_patch": {
+    "title": "Guardian Skill Balance Patch Key Points (2)",
+    "id": "2465065785293585764",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2465065785293585764",
+    "published_utc": "2019-03-27T08:04:03+00:00",
+    "rows": [
+      {
+        "previous_per_node": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "new_per_node": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "previous_per_node": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "new_per_node": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "previous_per_node": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "new_per_node": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "previous_per_node": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "new_per_node": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "scope": "Endurance Tactic only."
+  },
+  "endurance_stance": {
+    "cid": 140004,
+    "line": 23567,
+    "skills": [
+      {
+        "cid": 141068,
+        "skill_line": 12152,
+        "english_description_line": 4304,
+        "ranks": [
+          {
+            "rank": 0,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_11A_realdata_abnormal",
+              "cid": 1420330,
+              "line": 40569,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.6,
+                  "line": 40570
+                }
+              ]
+            }
+          },
+          {
+            "rank": 1,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_11A_realdata_right1",
+              "cid": 1420331,
+              "line": 40572,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.65,
+                  "line": 40573
+                }
+              ]
+            },
+            "node": 100946,
+            "node_line": 57276,
+            "growth": 100886,
+            "growth_line": 40021,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18206,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 5
+          },
+          {
+            "rank": 2,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_11A_realdata_right2",
+              "cid": 1420332,
+              "line": 40575,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.7,
+                  "line": 40576
+                }
+              ]
+            },
+            "node": 100947,
+            "node_line": 57277,
+            "growth": 100887,
+            "growth_line": 40022,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18207,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 10
+          },
+          {
+            "rank": 3,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_11A_realdata_right3",
+              "cid": 1420333,
+              "line": 40578,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.75,
+                  "line": 40579
+                }
+              ]
+            },
+            "node": 100948,
+            "node_line": 57278,
+            "growth": 100888,
+            "growth_line": 40023,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18208,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 15
+          },
+          {
+            "rank": 4,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_11A_realdata_right4",
+              "cid": 1420334,
+              "line": 40581,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.8,
+                  "line": 40582
+                }
+              ]
+            },
+            "node": 100949,
+            "node_line": 57279,
+            "growth": 100889,
+            "growth_line": 40024,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18209,
+            "pc_min": 45,
+            "sp_min": 0,
+            "gems": 30
+          },
+          {
+            "rank": 5,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_11A_realdata_right5",
+              "cid": 1420335,
+              "line": 40584,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.85,
+                  "line": 40585
+                }
+              ]
+            },
+            "node": 100950,
+            "node_line": 57280,
+            "growth": 100890,
+            "growth_line": 40025,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18210,
+            "pc_min": 50,
+            "sp_min": 40,
+            "gems": 50
+          }
+        ]
+      },
+      {
+        "cid": 141073,
+        "skill_line": 12187,
+        "english_description_line": 4309,
+        "ranks": [
+          {
+            "rank": 0,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_12C_realdata_abnormal",
+              "cid": 1420360,
+              "line": 40677,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.6,
+                  "line": 40678
+                }
+              ]
+            }
+          },
+          {
+            "rank": 1,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_12C_realdata_right1",
+              "cid": 1420361,
+              "line": 40680,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.65,
+                  "line": 40681
+                }
+              ]
+            },
+            "node": 100996,
+            "node_line": 57326,
+            "growth": 100936,
+            "growth_line": 40221,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18256,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 5
+          },
+          {
+            "rank": 2,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_12C_realdata_right2",
+              "cid": 1420362,
+              "line": 40683,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.7,
+                  "line": 40684
+                }
+              ]
+            },
+            "node": 100997,
+            "node_line": 57327,
+            "growth": 100937,
+            "growth_line": 40222,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18257,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 10
+          },
+          {
+            "rank": 3,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_12C_realdata_right3",
+              "cid": 1420363,
+              "line": 40686,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.75,
+                  "line": 40687
+                }
+              ]
+            },
+            "node": 100998,
+            "node_line": 57328,
+            "growth": 100938,
+            "growth_line": 40223,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18258,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 15
+          },
+          {
+            "rank": 4,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_12C_realdata_right4",
+              "cid": 1420364,
+              "line": 40689,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.8,
+                  "line": 40690
+                }
+              ]
+            },
+            "node": 100999,
+            "node_line": 57329,
+            "growth": 100939,
+            "growth_line": 40224,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18259,
+            "pc_min": 45,
+            "sp_min": 0,
+            "gems": 30
+          },
+          {
+            "rank": 5,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_12C_realdata_right5",
+              "cid": 1420365,
+              "line": 40692,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.85,
+                  "line": 40693
+                }
+              ]
+            },
+            "node": 101000,
+            "node_line": 57330,
+            "growth": 100940,
+            "growth_line": 40225,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18260,
+            "pc_min": 50,
+            "sp_min": 40,
+            "gems": 50
+          }
+        ]
+      },
+      {
+        "cid": 141075,
+        "skill_line": 12198,
+        "english_description_line": 4311,
+        "ranks": [
+          {
+            "rank": 0,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_21A_realdata_abnormal",
+              "cid": 1420366,
+              "line": 40695,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.6,
+                  "line": 40696
+                }
+              ]
+            }
+          },
+          {
+            "rank": 1,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_21A_realdata_right1",
+              "cid": 1420367,
+              "line": 40698,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.65,
+                  "line": 40699
+                }
+              ]
+            },
+            "node": 101016,
+            "node_line": 57346,
+            "growth": 100956,
+            "growth_line": 40311,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18276,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 5
+          },
+          {
+            "rank": 2,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_21A_realdata_right2",
+              "cid": 1420368,
+              "line": 40701,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.7,
+                  "line": 40702
+                }
+              ]
+            },
+            "node": 101017,
+            "node_line": 57347,
+            "growth": 100957,
+            "growth_line": 40312,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18277,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 10
+          },
+          {
+            "rank": 3,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_21A_realdata_right3",
+              "cid": 1420369,
+              "line": 40704,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.75,
+                  "line": 40705
+                }
+              ]
+            },
+            "node": 101018,
+            "node_line": 57348,
+            "growth": 100958,
+            "growth_line": 40313,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18278,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 15
+          },
+          {
+            "rank": 4,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_21A_realdata_right4",
+              "cid": 1420370,
+              "line": 40707,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.8,
+                  "line": 40708
+                }
+              ]
+            },
+            "node": 101019,
+            "node_line": 57349,
+            "growth": 100959,
+            "growth_line": 40314,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18279,
+            "pc_min": 45,
+            "sp_min": 0,
+            "gems": 30
+          },
+          {
+            "rank": 5,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_21A_realdata_right5",
+              "cid": 1420371,
+              "line": 40710,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.85,
+                  "line": 40711
+                }
+              ]
+            },
+            "node": 101020,
+            "node_line": 57350,
+            "growth": 100960,
+            "growth_line": 40315,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18280,
+            "pc_min": 50,
+            "sp_min": 40,
+            "gems": 50
+          }
+        ]
+      },
+      {
+        "cid": 141083,
+        "skill_line": 12254,
+        "english_description_line": 4319,
+        "ranks": [
+          {
+            "rank": 0,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_31B_realdata_abnormal",
+              "cid": 1420406,
+              "line": 40809,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.6,
+                  "line": 40810
+                }
+              ]
+            }
+          },
+          {
+            "rank": 1,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_31B_realdata_right1",
+              "cid": 1420407,
+              "line": 40812,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.65,
+                  "line": 40813
+                }
+              ]
+            },
+            "node": 101096,
+            "node_line": 57426,
+            "growth": 101036,
+            "growth_line": 40611,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18356,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 5
+          },
+          {
+            "rank": 2,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_31B_realdata_right2",
+              "cid": 1420408,
+              "line": 40815,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.7,
+                  "line": 40816
+                }
+              ]
+            },
+            "node": 101097,
+            "node_line": 57427,
+            "growth": 101037,
+            "growth_line": 40612,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18357,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 10
+          },
+          {
+            "rank": 3,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_31B_realdata_right3",
+              "cid": 1420409,
+              "line": 40818,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.75,
+                  "line": 40819
+                }
+              ]
+            },
+            "node": 101098,
+            "node_line": 57428,
+            "growth": 101038,
+            "growth_line": 40613,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18358,
+            "pc_min": 0,
+            "sp_min": 0,
+            "gems": 15
+          },
+          {
+            "rank": 4,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_31B_realdata_right4",
+              "cid": 1420410,
+              "line": 40821,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.8,
+                  "line": 40822
+                }
+              ]
+            },
+            "node": 101099,
+            "node_line": 57429,
+            "growth": 101039,
+            "growth_line": 40614,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18359,
+            "pc_min": 45,
+            "sp_min": 0,
+            "gems": 30
+          },
+          {
+            "rank": 5,
+            "state": {
+              "name": "Guardian_Stance_05_QTE_31B_realdata_right5",
+              "cid": 1420411,
+              "line": 40824,
+              "duration_s": 2.0,
+              "group_code": "nil",
+              "modifiers": [
+                {
+                  "field": "block_chance",
+                  "operation": "inc",
+                  "value": 0.85,
+                  "line": 40825
+                }
+              ]
+            },
+            "node": 101100,
+            "node_line": 57430,
+            "growth": 101040,
+            "growth_line": 40615,
+            "growth_attach_abnormal": "nil",
+            "tooltip_line": 18360,
+            "pc_min": 50,
+            "sp_min": 40,
+            "gems": 50
+          }
+        ]
+      }
+    ]
+  },
+  "legacy_named_effect": {
+    "skill_cid": 122270,
+    "state": {
+      "name": "guardian_skill_3th_09",
+      "cid": 1102911,
+      "line": 18828,
+      "duration_s": 10.0,
+      "group_code": "nil",
+      "modifiers": [
+        {
+          "field": "block_chance",
+          "operation": "inc",
+          "value": 0.5,
+          "line": 18829
+        }
+      ]
+    },
+    "consumer_limit": "The separate old skill tooltip ends the buff after one successful block. No equivalent removal clause in the four Endurance tooltip descriptions."
+  },
+  "protector_of_the_dark": {
+    "stance_cid": 140005,
+    "skill_cid": 142104,
+    "skill_line": 12361,
+    "separate_named_state_found": false,
+    "local_scope": "Local source reuses Endurance group 1420330–1420335. ENG growth here says 5%, Korean source growth comment says 1%. Announcement directly covers Endurance, not this separate tactic."
+  },
+  "observed_archive_class_boundaries": [
+    {
+      "source": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2207s",
+      "field": "Parry",
+      "rating": 0,
+      "observation": "Early Steam Aspen Guardian PC17 tooltip says Guardians cannot Parry."
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2267s",
+      "field": "Magic Resistance",
+      "rating": 0,
+      "observation": "Class-specific description, no displayed percentage."
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=1616s",
+      "field": "Guardian's Faith",
+      "observation": "Early tooltip shows personal immunity for two seconds and 70% lower incoming damage for party behind. This is an active support skill, separate from Shield Absorption."
+    }
+  ],
+  "block_chance_policy_limit": "The effect only adds ready BlockChance and does not change Shield Absorption or raw BlockRating. Native application on miss, refresh/stacking, chance conversion and contextual probability are unverified."
+}

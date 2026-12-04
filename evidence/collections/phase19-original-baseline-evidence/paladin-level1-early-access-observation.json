@@ -1,0 +1,69 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=QfzzNtZ903s&t=7705s",
+    "uploader": "Doctor DDub",
+    "upload_date": "2018-05-29",
+    "approximate_seconds": 7705,
+    "scope": "Early Access gameplay, earlier than target Steam build 3910747"
+  },
+  "observed": {
+    "class": "Paladin",
+    "level": 1,
+    "gear_score": 148,
+    "health_bar": "full",
+    "resource_bar": "full"
+  },
+  "measured_hp_segment": {
+    "seconds_approx": [
+      7700,
+      7760
+    ],
+    "sample_interval_seconds": 0.1,
+    "result": "The player health bar stays full. Maximum health and primary stats are unreadable."
+  },
+  "equipment_context": "The 3910747 Paladin creation tables list mace 11111001, shield 11221001 and three medium armor pieces 21510013, 21510014, 21510017. The footage does not prove these IDs were equipped or that Gear Score 148 holds in 3910747.",
+  "image_sha256": {
+    "paladin-level1-early-access-hud.png": "dfa8059d45f5da8590f70a6d693388429a0387be82749523fb9f90fb232332f3",
+    "paladin-level1-early-access-damage.jpg": "4c6f13891b54d8e25e028ec744fb157a043cf7e3132f03a6ee579eee1be0d6fd",
+    "paladin-level1-early-access-bars.jpg": "bd767576f1cf643f863e087c3a76066eb6a27e3bd94ab48a81bc7d8885a4aae9",
+    "paladin-level1-early-access-combat.png": "b8670006210c095e6318d495725de0aa3b8d3cdd3366faf23ed840f0651e36c5"
+  },
+  "combat_hp_estimate": {
+    "url": "https://www.youtube.com/watch?v=QfzzNtZ903s&t=8311s",
+    "approximate_interval_seconds": [
+      8311,
+      8318
+    ],
+    "seconds_from_clip_start_for_hits": [
+      34.7,
+      37.15,
+      39.2
+    ],
+    "enemy": "Corrupted Fox",
+    "level_gear_score_visible_in_combat": [
+      1,
+      148
+    ],
+    "incoming_hits": [
+      23,
+      23,
+      23
+    ],
+    "total_incoming_damage": 69,
+    "bar_width_pixels_approx": 239,
+    "settled_red_end_x_in_extracted_slice": [
+      239,
+      229,
+      221,
+      211
+    ],
+    "bar_loss_pixels_approx": 28,
+    "estimated_equipped_max_hp": 589,
+    "approximate_range_from_pixel_error": [
+      566,
+      614
+    ],
+    "calculation": "69 * 239 / 28 = 588.96. Pixel-only range uses full width 238\u2013240 and loss 27\u201329. The first unambiguous subsequent refill in this sequence is after the third hit. No visible HP increase between the first and third hits.",
+    "limitations": "No numeric maximum HP UI. This is historical effective HP with gear and any unresolved effects, not an intrinsic base or output verified for 3910747."
+  }
+}

@@ -1,0 +1,2611 @@
+{
+  "steam_build": 3910747,
+  "installed_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "equipment_backup_sha256": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98",
+  "node_source_sha256": "b89067643a92d7831ddeb360cd1b7d2434f96ec27d87594cbd87f540244eb6af",
+  "counts_direct_changes": {
+    "haste_rating": 12,
+    "hit_rating": 12,
+    "dodge_rating": 17,
+    "resist_rating": 12
+  },
+  "class_direct_rating_changes": {
+    "guardian": [
+      {
+        "node_cid": 103011,
+        "growth_cid": 100011,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 40,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          103010
+        ],
+        "attached_status": {
+          "cid": 1440008,
+          "name": "guardian_parameter_page1_node09_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "15",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "guild_influence_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pet_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 103022,
+        "growth_cid": 100022,
+        "parameter": "hit_rating",
+        "flat_amount": 10,
+        "min_pc_level": 16,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          103021
+        ],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 103024,
+        "growth_cid": 100024,
+        "parameter": "dodge_rating",
+        "flat_amount": 40,
+        "min_pc_level": 23,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          103023
+        ],
+        "attached_status": {
+          "cid": 1440018,
+          "name": "guardian_parameter_page2_node05_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 103028,
+        "growth_cid": 100028,
+        "parameter": "dodge_rating",
+        "flat_amount": 160,
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 103032,
+        "growth_cid": 100032,
+        "parameter": "dodge_rating",
+        "flat_amount": 80,
+        "min_pc_level": 50,
+        "min_sp_level": 1,
+        "predecessor_cids": [
+          103031
+        ],
+        "attached_status": {
+          "cid": 1440024,
+          "name": "guardian_parameter_page2_node11_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pvp_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "critical_power",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "dp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 103048,
+        "growth_cid": 100048,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 34,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          103045
+        ],
+        "attached_status": {
+          "cid": 1440039,
+          "name": "guardian_parameter_page3_node08_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "10",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 103050,
+        "growth_cid": 100050,
+        "parameter": "hit_rating",
+        "flat_amount": 20,
+        "min_pc_level": 45,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          103049
+        ],
+        "attached_status": {
+          "cid": 1440041,
+          "name": "guardian_parameter_page3_node10_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 103052,
+        "growth_cid": 100052,
+        "parameter": "dodge_rating",
+        "flat_amount": 80,
+        "min_pc_level": 50,
+        "min_sp_level": 5,
+        "predecessor_cids": [
+          103051
+        ],
+        "attached_status": {
+          "cid": 1440043,
+          "name": "guardian_parameter_page3_node12_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 103061,
+        "growth_cid": 100061,
+        "parameter": "dodge_rating",
+        "flat_amount": 40,
+        "min_pc_level": 20,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          103060
+        ],
+        "attached_status": {
+          "cid": 1440049,
+          "name": "guardian_parameter_page4_node04_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      }
+    ],
+    "berserker": [
+      {
+        "node_cid": 241090,
+        "growth_cid": 210090,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 40,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          241080
+        ],
+        "attached_status": {
+          "cid": 221060,
+          "name": "berserker_parameter_page1_node09_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "pet_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "2",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "guild_influence_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 242030,
+        "growth_cid": 220030,
+        "parameter": "hit_rating",
+        "flat_amount": 10,
+        "min_pc_level": 16,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          242020
+        ],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 242050,
+        "growth_cid": 220050,
+        "parameter": "dodge_rating",
+        "flat_amount": 40,
+        "min_pc_level": 23,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          242040
+        ],
+        "attached_status": {
+          "cid": 222020,
+          "name": "berserker_parameter_page2_node05_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 242072,
+        "growth_cid": 220072,
+        "parameter": "dodge_rating",
+        "flat_amount": 160,
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 243080,
+        "growth_cid": 230080,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 34,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          243070
+        ],
+        "attached_status": {
+          "cid": 223070,
+          "name": "berserker_parameter_page3_node08_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 243100,
+        "growth_cid": 230100,
+        "parameter": "hit_rating",
+        "flat_amount": 20,
+        "min_pc_level": 45,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          243090
+        ],
+        "attached_status": {
+          "cid": 223090,
+          "name": "berserker_parameter_page3_node10_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 243120,
+        "growth_cid": 230120,
+        "parameter": "dodge_rating",
+        "flat_amount": 80,
+        "min_pc_level": 50,
+        "min_sp_level": 5,
+        "predecessor_cids": [
+          243110
+        ],
+        "attached_status": {
+          "cid": 223110,
+          "name": "berserker_parameter_page3_node12_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      }
+    ],
+    "ranger": [
+      {
+        "node_cid": 450090,
+        "growth_cid": 450090,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 40,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          450080
+        ],
+        "attached_status": {
+          "cid": 4500090,
+          "name": "Ranger_Parameter_Growth_Page0_Node_09",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "push_block_amount",
+              "param_change_type": "inc",
+              "value": "1",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pet_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "2",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "guild_influence_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 451030,
+        "growth_cid": 451030,
+        "parameter": "hit_rating",
+        "flat_amount": 10,
+        "min_pc_level": 16,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          451020
+        ],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 451050,
+        "growth_cid": 451050,
+        "parameter": "resist_rating",
+        "flat_amount": 40,
+        "min_pc_level": 23,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          451040
+        ],
+        "attached_status": {
+          "cid": 4501050,
+          "name": "Ranger_Parameter_Growth_Page1_Node_05",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 451071,
+        "growth_cid": 451071,
+        "parameter": "resist_rating",
+        "flat_amount": 160,
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "attached_status": {
+          "cid": 4501071,
+          "name": "Ranger_Parameter_Growth_Page1_Select_Node_07_Option_01",
+          "duration_seconds": "0",
+          "modifiers": [],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 451072,
+        "growth_cid": 451072,
+        "parameter": "dodge_rating",
+        "flat_amount": 160,
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "attached_status": {
+          "cid": 4501072,
+          "name": "Ranger_Parameter_Growth_Page1_Select_Node_07_Option_02",
+          "duration_seconds": "0",
+          "modifiers": [],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 451110,
+        "growth_cid": 451110,
+        "parameter": "dodge_rating",
+        "flat_amount": 80,
+        "min_pc_level": 50,
+        "min_sp_level": 1,
+        "predecessor_cids": [
+          451100
+        ],
+        "attached_status": {
+          "cid": 4501110,
+          "name": "Ranger_Parameter_Growth_Page1_Node_11",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "dp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "critical_power",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pvp_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 452080,
+        "growth_cid": 452080,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 34,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          452070
+        ],
+        "attached_status": {
+          "cid": 4502080,
+          "name": "Ranger_Parameter_Growth_Page2_Node_08",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 452100,
+        "growth_cid": 452100,
+        "parameter": "hit_rating",
+        "flat_amount": 20,
+        "min_pc_level": 45,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          452090
+        ],
+        "attached_status": {
+          "cid": 4502100,
+          "name": "Ranger_Parameter_Growth_Page2_Node_10",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 452120,
+        "growth_cid": 452120,
+        "parameter": "resist_rating",
+        "flat_amount": 80,
+        "min_pc_level": 50,
+        "min_sp_level": 5,
+        "predecessor_cids": [
+          452110
+        ],
+        "attached_status": {
+          "cid": 4502120,
+          "name": "Ranger_Parameter_Growth_Page2_Node_12",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 453040,
+        "growth_cid": 453040,
+        "parameter": "dodge_rating",
+        "flat_amount": 40,
+        "min_pc_level": 20,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          453030
+        ],
+        "attached_status": {
+          "cid": 4503040,
+          "name": "Ranger_Parameter_Growth_Page3_Node_04",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      }
+    ],
+    "paladin": [
+      {
+        "node_cid": 741090,
+        "growth_cid": 710090,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 40,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          741080
+        ],
+        "attached_status": {
+          "cid": 7510060,
+          "name": "paladin_parameter_page1_node09_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "15",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "guild_influence_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pet_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 742030,
+        "growth_cid": 720030,
+        "parameter": "hit_rating",
+        "flat_amount": 10,
+        "min_pc_level": 16,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          742020
+        ],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 742050,
+        "growth_cid": 720050,
+        "parameter": "resist_rating",
+        "flat_amount": 20,
+        "min_pc_level": 23,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          742040
+        ],
+        "attached_status": {
+          "cid": 7511020,
+          "name": "paladin_parameter_page2_node05_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 742071,
+        "growth_cid": 720071,
+        "parameter": "resist_rating",
+        "flat_amount": 80,
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 743080,
+        "growth_cid": 730080,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 34,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          743070
+        ],
+        "attached_status": {
+          "cid": 7512070,
+          "name": "paladin_parameter_page3_node08_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "10",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 743100,
+        "growth_cid": 730100,
+        "parameter": "hit_rating",
+        "flat_amount": 20,
+        "min_pc_level": 45,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          743090
+        ],
+        "attached_status": {
+          "cid": 7512090,
+          "name": "paladin_parameter_page3_node10_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 743120,
+        "growth_cid": 730120,
+        "parameter": "resist_rating",
+        "flat_amount": 10,
+        "min_pc_level": 50,
+        "min_sp_level": 5,
+        "predecessor_cids": [
+          743110
+        ],
+        "attached_status": {
+          "cid": 7512110,
+          "name": "paladin_parameter_page3_node12_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      }
+    ],
+    "mage": [
+      {
+        "node_cid": 541090,
+        "growth_cid": 510090,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 40,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          541080
+        ],
+        "attached_status": {
+          "cid": 471060,
+          "name": "mage_parameter_page1_node09_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "guild_influence_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pet_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "2",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "push_block_amount",
+              "param_change_type": "inc",
+              "value": "1",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 542030,
+        "growth_cid": 520030,
+        "parameter": "hit_rating",
+        "flat_amount": 10,
+        "min_pc_level": 16,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          542020
+        ],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 542050,
+        "growth_cid": 520050,
+        "parameter": "resist_rating",
+        "flat_amount": 40,
+        "min_pc_level": 23,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          542040
+        ],
+        "attached_status": {
+          "cid": 472020,
+          "name": "mage_parameter_page2_node05_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 542071,
+        "growth_cid": 520071,
+        "parameter": "resist_rating",
+        "flat_amount": 160,
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 542072,
+        "growth_cid": 520072,
+        "parameter": "dodge_rating",
+        "flat_amount": 160,
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 542110,
+        "growth_cid": 520110,
+        "parameter": "dodge_rating",
+        "flat_amount": 80,
+        "min_pc_level": 50,
+        "min_sp_level": 1,
+        "predecessor_cids": [
+          542100
+        ],
+        "attached_status": {
+          "cid": 472080,
+          "name": "mage_parameter_page2_node11_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pvp_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "critical_power",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "dp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 543080,
+        "growth_cid": 530080,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 34,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          543070
+        ],
+        "attached_status": {
+          "cid": 473070,
+          "name": "mage_parameter_page3_node08_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 543100,
+        "growth_cid": 530100,
+        "parameter": "hit_rating",
+        "flat_amount": 20,
+        "min_pc_level": 45,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          543090
+        ],
+        "attached_status": {
+          "cid": 473090,
+          "name": "mage_parameter_page3_node10_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 543120,
+        "growth_cid": 530120,
+        "parameter": "resist_rating",
+        "flat_amount": 80,
+        "min_pc_level": 50,
+        "min_sp_level": 5,
+        "predecessor_cids": [
+          543110
+        ],
+        "attached_status": {
+          "cid": 473110,
+          "name": "mage_parameter_page3_node12_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 544040,
+        "growth_cid": 540040,
+        "parameter": "dodge_rating",
+        "flat_amount": 40,
+        "min_pc_level": 20,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          544030
+        ],
+        "attached_status": {
+          "cid": 474030,
+          "name": "mage_parameter_page4_node04_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      }
+    ],
+    "assassin": [
+      {
+        "node_cid": 341090,
+        "growth_cid": 310090,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 40,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          341080
+        ],
+        "attached_status": {
+          "cid": 321017,
+          "name": "Assassin_Parameter_Growth_Page0_Node_09",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "push_block_amount",
+              "param_change_type": "inc",
+              "value": "1",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pet_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "2",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "guild_influence_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 342030,
+        "growth_cid": 320030,
+        "parameter": "hit_rating",
+        "flat_amount": 10,
+        "min_pc_level": 16,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          342020
+        ],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 342050,
+        "growth_cid": 320050,
+        "parameter": "resist_rating",
+        "flat_amount": 40,
+        "min_pc_level": 23,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          342040
+        ],
+        "attached_status": {
+          "cid": 321027,
+          "name": "Assassin_Parameter_Growth_Page1_Node_05",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 342071,
+        "growth_cid": 320071,
+        "parameter": "resist_rating",
+        "flat_amount": 160,
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "attached_status": {
+          "cid": 321030,
+          "name": "Assassin_Parameter_Growth_Page1_Select_Node_07_Option_01",
+          "duration_seconds": "0",
+          "modifiers": [],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 342072,
+        "growth_cid": 320072,
+        "parameter": "dodge_rating",
+        "flat_amount": 160,
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "attached_status": {
+          "cid": 321031,
+          "name": "Assassin_Parameter_Growth_Page1_Select_Node_07_Option_02",
+          "duration_seconds": "0",
+          "modifiers": [],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 342110,
+        "growth_cid": 320110,
+        "parameter": "dodge_rating",
+        "flat_amount": 80,
+        "min_pc_level": 50,
+        "min_sp_level": 1,
+        "predecessor_cids": [
+          342100
+        ],
+        "attached_status": {
+          "cid": 321035,
+          "name": "Assassin_Parameter_Growth_Page1_Node_11",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "dp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "critical_power",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pvp_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 343080,
+        "growth_cid": 330080,
+        "parameter": "haste_rating",
+        "flat_amount": 40,
+        "min_pc_level": 34,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          343070
+        ],
+        "attached_status": {
+          "cid": 321049,
+          "name": "Assassin_Parameter_Growth_Page2_Node_08",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 343100,
+        "growth_cid": 330100,
+        "parameter": "hit_rating",
+        "flat_amount": 20,
+        "min_pc_level": 45,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          343090
+        ],
+        "attached_status": {
+          "cid": 321051,
+          "name": "Assassin_Parameter_Growth_Page2_Node_10",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 343120,
+        "growth_cid": 330120,
+        "parameter": "resist_rating",
+        "flat_amount": 80,
+        "min_pc_level": 50,
+        "min_sp_level": 5,
+        "predecessor_cids": [
+          343110
+        ],
+        "attached_status": {
+          "cid": 321053,
+          "name": "Assassin_Parameter_Growth_Page2_Node_12",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "node_cid": 344040,
+        "growth_cid": 340040,
+        "parameter": "dodge_rating",
+        "flat_amount": 40,
+        "min_pc_level": 20,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          344030
+        ],
+        "attached_status": {
+          "cid": 321059,
+          "name": "Assassin_Parameter_Growth_Page3_Node_04",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      }
+    ]
+  },
+  "level_50_equipment_and_selected_builds": {
+    "atsasin": {
+      "level": 50,
+      "deck": 0,
+      "selected_hit_nodes": [],
+      "equipped_item_rows": 5,
+      "equipment_stat_rows_complete": true,
+      "accuracy_equipment_fields": []
+    },
+    "Hierionguard": {
+      "level": 50,
+      "deck": 0,
+      "selected_hit_nodes": [],
+      "equipped_item_rows": 9,
+      "equipment_stat_rows_complete": true,
+      "accuracy_equipment_fields": []
+    },
+    "Bobby": {
+      "level": 50,
+      "deck": 0,
+      "selected_hit_nodes": [],
+      "equipped_item_rows": 4,
+      "equipment_stat_rows_complete": true,
+      "accuracy_equipment_fields": []
+    },
+    "MagePedik": {
+      "level": 50,
+      "deck": 0,
+      "selected_hit_nodes": [],
+      "equipped_item_rows": 4,
+      "equipment_stat_rows_complete": true,
+      "accuracy_equipment_fields": []
+    },
+    "Rrr": {
+      "level": 50,
+      "deck": 0,
+      "selected_hit_nodes": [],
+      "equipped_item_rows": 4,
+      "equipment_stat_rows_complete": true,
+      "accuracy_equipment_fields": []
+    },
+    "Paladin": {
+      "level": 50,
+      "deck": 0,
+      "selected_hit_nodes": [],
+      "equipped_item_rows": 8,
+      "equipment_stat_rows_complete": true,
+      "accuracy_equipment_fields": []
+    }
+  },
+  "installed_mage_accumulator_mentions": {
+    "server/skill_upgrades.py": [
+      583,
+      1120,
+      1128,
+      1131,
+      1133
+    ]
+  },
+  "installed_source_lines": {
+    "server/arena_impacts.py": {
+      "damage, chance, _, _, _ = target.resolve_incoming_hit": [
+        277
+      ]
+    },
+    "server/combat_parameters.py": {
+      "\"hit_rating\": (\"PawnParam2nd.HitRating\"": [
+        149
+      ],
+      "if name in MAGE_PARAMETER_FIELDS and character_class != 4": [
+        211
+      ]
+    },
+    "server/skill_upgrades.py": {
+      "if table == \"parameterGrowthInfo\" and catalog.class_name == \"assassin\"": [
+        1076
+      ],
+      "self.parameter_growth[change[\"param_type\"]] +=": [
+        1103
+      ],
+      "self.base_parameter_growth[parameter] +=": [
+        1133
+      ]
+    },
+    "server/starter_campaign.py": {
+      "dynamic_fields = set(self.upgrades.parameter_growth)": [
+        4928
+      ],
+      "values[field[0]] = value": [
+        5034
+      ],
+      "[(WIRE_TYPES[name], value) for name, value in changed.items()]": [
+        5060
+      ],
+      "missed = not immune and level_gap_miss": [
+        8547
+      ]
+    }
+  },
+  "wire_fields": {
+    "hit_rating": 29,
+    "hit_chance": 39,
+    "spell_hit_chance": 40
+  },
+  "client_hit_info_mapping": {
+    "PageNum": 0,
+    "Index": 14,
+    "ParamName": "HitRating",
+    "IsUpdate": false,
+    "Types": [
+      {
+        "name": "CEParam_T_HIT_RATING",
+        "number": 0
+      },
+      {
+        "name": "CEParam_T_HIT_CHANCE",
+        "number": 0
+      },
+      {
+        "name": "CEParam_T_SPELL_HIT_CHANCE",
+        "number": 0
+      }
+    ]
+  },
+  "confirmed_runtime": {
+    "mage": "The separate base_parameter_growth accumulator is written but not consumed in the installed source.",
+    "assassin": "The parameter-growth builder accumulates direct rows but then falls through into unsupported parameterGrowthInfo. require_supported rejects the node before saving a tree. It would feed effective_parameters and incremental publication only if that acceptance path were corrected. First observed by source trace on 925ee55e and reproduced statically on 681d4c7a.",
+    "guardian_berserker_ranger_paladin": "The direct parameter-growth source rows for these fields have no matching class producer in installed skill_upgrades.",
+    "all_six": "HitRating never feeds a HitChance or SpellHitChance draw. The archived equipment and saved selected nodes add no direct hit stats for the six heroes."
+  }
+}

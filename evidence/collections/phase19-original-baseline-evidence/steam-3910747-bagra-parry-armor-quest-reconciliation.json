@@ -1,0 +1,210 @@
+{
+  "build": 3910747,
+  "scope": "Original October 2018 Steam footage and final Steam quest and item data. Armor 168 is reconstructed for Smoky. The character pane was closed.",
+  "footage": {
+    "smoky": "https://www.youtube.com/watch?v=zbJgjzYgoXM&t=1616s",
+    "bumpy_same_armor_curve_other_quest_chest": "https://www.youtube.com/watch?v=cJoiQl-bSE0&t=1008s",
+    "gs156_seconds": 1171,
+    "gs163_combat_seconds": 1616,
+    "ordinary_hp_losses": [
+      64,
+      64,
+      64
+    ],
+    "parried_hp_loss": 21
+  },
+  "source_hashes": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCSkillInfo.xml": "d9affb3accf6ccd19c897f8a08bf3f28000d945e74848ddbcdaf378e627751be",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\ItemInfo.ENG": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-berserker-parry-bagra-hp-control.json": "c75c97e6b97af57d83a8dca3033300ed880dd8f81ccdbd3cd48d8dadef76ad71",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-bagra-parry-weapon-and-mitigation-order.json": "5942fe0503ae8fc430c1ce768e4b1f443fa0c946323271a2e1b800819bdc8234",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\berserker-level4-early-access-character-info.json": "beb3f03f9d4e647a7f3607e23e5a1b5042bb8dd4ea643110e92bc962111a1479",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\berserker-late2018-early-base-vitality-reconciliation.json": "df41d195b10c7d39d98a6e3ffca9d6cb95994d07c639caafde534ae24491e5dd"
+  },
+  "quest": {
+    "class": "berserker",
+    "race": "amistad",
+    "reward_quest": 30036,
+    "reward_line": 8943,
+    "reward_cid": 560013,
+    "localized_reward": "Raider's Top",
+    "localized_reward_line": 3114,
+    "combat_quest": 30021,
+    "combat_objective_line": 9530,
+    "hostile_npc_cid": 301056,
+    "listed_physical_attack_cid": 3000301,
+    "enemy_level": 4
+  },
+  "equipment": {
+    "starter": [
+      {
+        "cid": 11141001,
+        "code": "WP_2h_axe_common_10",
+        "gear_score": 121,
+        "item_level": 6,
+        "integer_stats": {
+          "main_weapon_min_damage": 33,
+          "main_weapon_max_damage": 56,
+          "main_weapon_attack_period": 1,
+          "parry_amount": 50
+        },
+        "item_line": 39155,
+        "curve_id": 998
+      },
+      {
+        "cid": 21510013,
+        "code": "AR_medium_upper_common_10",
+        "gear_score": 14,
+        "item_level": 6,
+        "integer_stats": {
+          "armor": 59
+        },
+        "item_line": 42141,
+        "curve_id": 527
+      },
+      {
+        "cid": 21510014,
+        "code": "AR_medium_lower_common_10",
+        "gear_score": 13,
+        "item_level": 6,
+        "integer_stats": {
+          "armor": 55
+        },
+        "item_line": 42147,
+        "curve_id": 528
+      },
+      {
+        "cid": 21510017,
+        "code": "AR_medium_boots_common_10",
+        "gear_score": 8,
+        "item_level": 6,
+        "integer_stats": {
+          "armor": 33
+        },
+        "item_line": 42165,
+        "curve_id": 532
+      }
+    ],
+    "replaced_chest": {
+      "cid": 560013,
+      "code": "medium_sentinel_1_upper",
+      "gear_score": 21,
+      "item_level": 9,
+      "integer_stats": {
+        "armor": 80
+      },
+      "item_line": 11432,
+      "curve_id": 527
+    },
+    "comparison_chest": {
+      "cid": 560033,
+      "code": "medium_manewind_1_upper",
+      "gear_score": 21,
+      "item_level": 9,
+      "integer_stats": {
+        "armor": 80
+      },
+      "item_line": 11444,
+      "curve_id": 527
+    },
+    "gear_score_before_after": [
+      156,
+      163
+    ],
+    "armor_before_after": [
+      147,
+      168
+    ],
+    "unchanged_weapon_flat_parry_amount": 50,
+    "three_medium_status": {
+      "cid": 213292,
+      "modifiers": {
+        "parry_chance": [
+          "inc",
+          "0.02"
+        ],
+        "rc_resist_chance": [
+          "inc",
+          "0.01"
+        ]
+      },
+      "parry_chance_percentage_points": 2
+    }
+  },
+  "conditional_discriminator": {
+    "equal_pre_parry_attack_required": true,
+    "effective_hp_loss_difference_open_interval": {
+      "exact": [
+        "42",
+        "44"
+      ],
+      "float": [
+        42.0,
+        44.0
+      ]
+    },
+    "flat_50_after_all_damage_steps_nominal_parried_loss": 14,
+    "flat_50_before_all_remaining_mitigation_multiplier_open_interval": {
+      "exact": [
+        "21/25",
+        "22/25"
+      ],
+      "float": [
+        0.84,
+        0.88
+      ]
+    },
+    "if_multiplier_is_K_over_K_plus_armor_required_K_open_interval": {
+      "exact": [
+        "882",
+        "1232"
+      ],
+      "float": [
+        882.0,
+        1232.0
+      ]
+    },
+    "nominal_K_if_remaining_mitigation_is_armor_only": 1032,
+    "v3_attacker_pc4_sensitivity_only": {
+      "K": 360,
+      "remaining_damage_fraction": "15/22",
+      "nominal_parried_loss_if_50_before_armor": 29.90909090909091,
+      "flat_amount_needed_before_armor_open_interval": {
+        "exact": [
+          "308/5",
+          "968/15"
+        ],
+        "float": [
+          61.6,
+          64.53333333333333
+        ]
+      }
+    },
+    "required_delta_in_unparried_hp_if_different_hit_and_50_after_all": {
+      "exact": [
+        "6",
+        "8"
+      ],
+      "float": [
+        6.0,
+        8.0
+      ]
+    },
+    "required_delta_in_unparried_hp_if_different_hit_and_50_before_v3_armor": {
+      "exact": [
+        "-109/11",
+        "-87/11"
+      ],
+      "float": [
+        -9.909090909090908,
+        -7.909090909090909
+      ]
+    }
+  },
+  "boundary": "Historic gear and exact damage roll are unknown. Other mitigation can remain after parry. The V3 value is a sensitivity comparison only and the case does not establish a Steam PvP or passive Parry Chance rule."
+}

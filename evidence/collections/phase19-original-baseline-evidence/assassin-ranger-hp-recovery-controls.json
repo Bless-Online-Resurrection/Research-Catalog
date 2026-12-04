@@ -1,0 +1,179 @@
+{
+  "issue": 1013,
+  "target_build": 3910747,
+  "assassin": {
+    "source": {
+      "url": "https://www.youtube.com/watch?v=kzalScDz8cw&t=295s",
+      "uploader": "GRM Adrian",
+      "upload_date": "2018-08-12",
+      "scope": "Steam Early Access, before 3910747. Exact binary is not displayed.",
+      "file": "J:/Relocated/Temp/Assassin-Video-Source-20261117/kzalScDz8cw.720p.mp4",
+      "sha256": "1273ba9552cc1762e4be8c48d5f4ee8df06943067dd29b55d6c6f765ccb15b96",
+      "sheet": "assassin-aug2018-pause-hp-ticks-control.png",
+      "sheet_sha256": "e8e799b808c2a005d2a778a4040a270d60b24c63f0edee4e39e9323d4ecdcdb4"
+    },
+    "character": {
+      "class": "Assassin",
+      "level": 7,
+      "gear_score": 708,
+      "target": "Red Masks Servant",
+      "context": "Ordinary world quest area after tutorial. The first Red Masks Servant is down and the character approaches the next. The next opponent damages the character after the compared plateaus."
+    },
+    "method": {
+      "source_resolution": [
+        1280,
+        720
+      ],
+      "sample_fps": 30,
+      "crop": {
+        "x": 536,
+        "y": 642,
+        "width": 254,
+        "height": 14
+      },
+      "masks_rgb_min_strict": [
+        [
+          132,
+          36,
+          8
+        ],
+        [
+          150,
+          35,
+          8
+        ],
+        [
+          170,
+          33,
+          9
+        ],
+        [
+          140,
+          27,
+          11
+        ],
+        [
+          110,
+          22,
+          6
+        ]
+      ],
+      "column_quorum": 3,
+      "aggregation": "Median final red pixel across masks that select the left side. The actual red fill covers rows 650–655; non-fill red above this strip stays to the left of the sample endpoint. Full bar width about 240px.",
+      "timer": "Same visible skill cooldown. 9.5 s at video 295.50 and 4.3 s at 299.20. About 5.2 HUD seconds pass during 3.7 video seconds."
+    },
+    "samples": [
+      [
+        295,
+        741,
+        null
+      ],
+      [
+        295.5,
+        743,
+        9.5
+      ],
+      [
+        296.3,
+        745,
+        8.3
+      ],
+      [
+        296.8,
+        747,
+        7.6
+      ],
+      [
+        297.4,
+        750,
+        6.7
+      ],
+      [
+        298.3,
+        753,
+        5.6
+      ],
+      [
+        299.2,
+        755,
+        4.3
+      ],
+      [
+        300.1,
+        746,
+        2.9
+      ]
+    ],
+    "comparison": {
+      "start_s": 295.5,
+      "end_s": 299.2,
+      "bar_delta_px": 12,
+      "visible_intervals": 5,
+      "percent_max_hp_per_interval": 1,
+      "seconds_per_interval_hud": 1.04,
+      "video_time_per_hud_time": 0.7115384615384616,
+      "atsasin_snapshot_maxhp": 4250,
+      "atsasin_candidate_hp_per_tick": 42
+    },
+    "limits": "Percentage and cadence check only. Exact HP, rounding, server battle flag and precise reset timing are not observable."
+  },
+  "ranger": {
+    "source": {
+      "url": "https://www.youtube.com/watch?v=j-qZUO5JpPk&t=1426s",
+      "uploader": "TLS MMO Game",
+      "upload_date": "2019-04-15",
+      "scope": "Historical English Steam before 3910747.",
+      "source_measurement": "ranger-level5-april-hud-hp-extended-damage.json",
+      "source_sheet": "ranger-level5-april-hud-hp-extended-damage.png",
+      "source_sheet_sha256": "302cefb053b7d74c9fa521f4380dd268a3723eabb4433ce1c0924fc7aba7d121"
+    },
+    "character": {
+      "class": "Ranger",
+      "level": 5,
+      "gear_score": 163,
+      "target": "Masked Man",
+      "context": "One ordinary PvE fight. Plateau samples precede visible recovery after the last plateau."
+    },
+    "observed": {
+      "plateaus": 8,
+      "first_stable_window_s": [
+        1426.6,
+        1427.7
+      ],
+      "first_x": 766,
+      "last_stable_window_s": [
+        1441.3,
+        1441.75
+      ],
+      "last_x": 633,
+      "total_damage": 847,
+      "full_bar_widths_px": [
+        238,
+        239.5,
+        241
+      ],
+      "within_plateau_motion_px": "No discrete +2 to +3 px at a known one-second cadence in the selected stable HUD windows."
+    },
+    "comparison": {
+      "expected_gain_px_for_1pct_at_full_bar": [
+        2.38,
+        2.41
+      ],
+      "match_observed_net_loss_px": 133,
+      "warning": "These HP inputs are gear-model candidates, not independent proof of an exact zero battle regen. The later evidence favors 1541 for the historical neutral L5 build under its stated gear assumptions. See ranger-june-oct2018-starting-vitality-cross-check.json.",
+      "candidate_hp_controls": [
+        {
+          "max_hp": 1518,
+          "conditional_15_ticks_hp_total": 225,
+          "predicted_net_loss_px": 98.13504611330698
+        },
+        {
+          "max_hp": 1541,
+          "conditional_15_ticks_hp_total": 225,
+          "predicted_net_loss_px": 96.67034393251136
+        }
+      ]
+    },
+    "limits": "Helps distinguish uninterrupted open-world recovery from the selected continuous fight. It neither measures the peace-mode coefficient for Rangers nor fixes an exact rate or reset delay during combat."
+  }
+}

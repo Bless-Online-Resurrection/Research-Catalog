@@ -1,0 +1,140 @@
+{
+  "quest_id": "37001",
+  "code": "N12S001",
+  "objective": "enterTerritory N12_S001_Ins01_01",
+  "map_factory_matches": [
+    {
+      "quest_id": "37001",
+      "quest_code": "N12S001",
+      "quest_name_en": "Suspicious Intruder",
+      "objective_path": "essencial_objective/enterTerritory[1]",
+      "objective_type": "enterTerritory",
+      "territory_code": "N12_S001_Ins01_01",
+      "map_file": "LV_N12_LD.umap",
+      "map_sha256": "c2304ac074d45c77ca11fac47c16e61e9e1c68ca9f8bea989baa55f5d363012d",
+      "volume_export": "2173",
+      "volume_x": "84956.0",
+      "volume_y": "30920.0",
+      "volume_z": "-876.0",
+      "payload_size": "2123",
+      "property_end": "2123",
+      "levelinfo_reference_count": "2",
+      "volume_size_json": "[1168.09375, 1021.20703125, 1000.0]",
+      "volume_size_cm_json": "[5840.46875, 5106.03515625, 5000.0]",
+      "volume_size_meter_json": "[58.40468978881836, 51.06035232543945, 50.0]",
+      "rotation_raw_json": "null",
+      "scale_raw_json": "null",
+      "prepivot_raw_json": "null",
+      "factory_property_tail_bytes": "0"
+    }
+  ],
+  "class_from_map": "BLNpcFactoryVolume",
+  "limits": "LevelInfo содержит две одноимённые записи — field и instantField stage 1, обе без spawnDataInfo. Одноимённая BLNpcFactoryVolume присутствует на карте, но это не доказывает геометрию quest trigger, привязку игрока или server world transform.",
+  "source": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Objective_Territory_Factory_Sizes_20261202.csv",
+  "source_sha256": "5e7967194f6e22bb16fb03aff8ce27a9c812734281b53d85bb1c27a547ca550b",
+  "levelinfo_territory_records": [
+    {
+      "level": {
+        "level_id": "12710004",
+        "name": "N12_S001_Ins01",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "N12_WolfneckHill",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "N12_S001_Ins01_01"
+      },
+      "spawn_children": []
+    },
+    {
+      "level": {
+        "level_id": "12710034",
+        "name": "Bless_Field_N12_IN1",
+        "worldMap_type": "instantField",
+        "instant_field_code_name": "Bless_Field_N12_IN1",
+        "volume_field_code_name": "N12_WolfneckHill",
+        "instant_field_stage_index": "1",
+        "allspawn": "true",
+        "respawn": "false",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "N12_S001_Ins01_01"
+      },
+      "spawn_children": []
+    }
+  ],
+  "map_class_name_search": {
+    "scope": "LV_N12_LD.umap export class names containing quest, trigger or territory",
+    "matching_class_names": [],
+    "note": "Отсутствие таких названий не исключает другой класс или другую карту."
+  },
+  "additional_source": {
+    "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+    "sha256": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2"
+  },
+  "quest_source": {
+    "attributes": {
+      "quest_id": "37001",
+      "name": "N12S001",
+      "local_name": "$*questInfo-N12S001-local_name",
+      "level_min": "1",
+      "level_recommended": "1",
+      "level_max": "60",
+      "recommended_PC_number": "1",
+      "quest_type": "story",
+      "location_type": "N12_Brhan_Forest",
+      "time_limit": "0",
+      "sequential_Objective": "false",
+      "selective_count": "0",
+      "acceptable_race_list": "lupus",
+      "text_objective_summary": "$*questInfo-N12S001-text_objective_summary",
+      "reward_money": "0",
+      "reward_experience": "0",
+      "repeatable": "false",
+      "repeatcount": "0",
+      "max_repeatcount": "0",
+      "abandon_possible": "true",
+      "minimum_diameter": "0",
+      "merge_volume_distance": "0",
+      "filter_out": "false",
+      "apply_build": "true",
+      "apply_build_KOR": "true",
+      "apply_build_RB": "true",
+      "apply_build_RUS": "true",
+      "apply_build_CHN": "true",
+      "apply_build_JPN": "true",
+      "apply_build_ENG": "true",
+      "apply_build_STEAM": "true"
+    },
+    "raw_xml": "<ns0:questInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:quest_id=\"37001\" ns0:name=\"N12S001\" ns0:local_name=\"$*questInfo-N12S001-local_name\" ns0:level_min=\"1\" ns0:level_recommended=\"1\" ns0:level_max=\"60\" ns0:recommended_PC_number=\"1\" ns0:quest_type=\"story\" ns0:location_type=\"N12_Brhan_Forest\" ns0:time_limit=\"0\" ns0:sequential_Objective=\"false\" ns0:selective_count=\"0\" ns0:acceptable_race_list=\"lupus\" ns0:text_objective_summary=\"$*questInfo-N12S001-text_objective_summary\" ns0:reward_money=\"0\" ns0:reward_experience=\"0\" ns0:repeatable=\"false\" ns0:repeatcount=\"0\" ns0:max_repeatcount=\"0\" ns0:abandon_possible=\"true\" ns0:minimum_diameter=\"0\" ns0:merge_volume_distance=\"0\" ns0:filter_out=\"false\" ns0:apply_build=\"true\" ns0:apply_build_KOR=\"true\" ns0:apply_build_RB=\"true\" ns0:apply_build_RUS=\"true\" ns0:apply_build_CHN=\"true\" ns0:apply_build_JPN=\"true\" ns0:apply_build_ENG=\"true\" ns0:apply_build_STEAM=\"true\">\n    <ns0:quest_giver>\n      <ns0:auto />\n    </ns0:quest_giver>\n    <ns0:quest_rewarder>\n      <ns0:auto />\n    </ns0:quest_rewarder>\n    <ns0:offer_list>\n      <ns0:item ns0:item=\"Return_Item\" ns0:count=\"1\" ns0:pcclass=\"none\" />\n    </ns0:offer_list>\n    <ns0:essencial_objective>\n      <ns0:enterTerritory ns0:territory=\"N12_S001_Ins01_01\" ns0:summary=\"$*questInfo-N12S001-summary\" ns0:navi=\"navi_on\" ns0:path=\"path_on\" />\n    </ns0:essencial_objective>\n  </ns0:questInfo>\n  "
+  },
+  "instant_field_source": {
+    "attributes": {
+      "instant_field_id": "37000",
+      "code_name": "Bless_Field_N12_IN1",
+      "name_k": "$*instantFieldInfo-Bless_Field_N12_IN1-name_k",
+      "description_k": "$*instantFieldInfo-Bless_Field_N12_IN1-description_k",
+      "worldMap_id": "Bless_P",
+      "volume": "N12_S001_Ins01",
+      "stage_count": "2"
+    },
+    "raw_xml": "<ns0:instantFieldInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:instant_field_id=\"37000\" ns0:code_name=\"Bless_Field_N12_IN1\" ns0:name_k=\"$*instantFieldInfo-Bless_Field_N12_IN1-name_k\" ns0:description_k=\"$*instantFieldInfo-Bless_Field_N12_IN1-description_k\" ns0:worldMap_id=\"Bless_P\" ns0:volume=\"N12_S001_Ins01\" ns0:stage_count=\"2\">\n    <ns0:transition_FX ns0:inoutType=\"in\" ns0:TransitionFX=\"2\" />\n    <ns0:transition_FX ns0:inoutType=\"out\" ns0:TransitionFX=\"2\" />\n  </ns0:instantFieldInfo>\n  "
+  },
+  "instance_connection": "LevelInfo 12710034 содержит N12_S001_Ins01_01 в Bless_Field_N12_IN1; WorldInfo назначает этой сцене instant_field_id 37000 и две стадии. QuestInfo 37001 не содержит enterInstantField в offer_list, потому маршрута входа из этих данных не следует.",
+  "additional_sources": [
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\WorldInfo.xml",
+      "sha256": "68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml",
+      "sha256": "4b61827a9138fdd8a4e703ebd08cde5d8e47d6b956ad2a186da495e73ae8c851"
+    }
+  ]
+}

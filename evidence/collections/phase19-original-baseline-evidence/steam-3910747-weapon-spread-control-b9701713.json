@@ -1,0 +1,272 @@
+{
+  "issue": 1013,
+  "related_issue": 975,
+  "steam_build": "3910747",
+  "release": {
+    "commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+    "receipt": "J:/Relocated/Artifacts/Bless-Mana-Shield-20261122/release-b9701713/installed-receipt.json"
+  },
+  "scan": {
+    "authored_weapon_rows": 213,
+    "deterministic_stage_zero_evolution_source_items": 201,
+    "usable_class_weapon_stage_variants": 2221,
+    "nearby_pairs_same_class_category": 3066,
+    "close_mean_tolerance": 3,
+    "same_mean_different_width_pairs": 0,
+    "stages": "Evolution 0, all authored valid enhancement stages with deterministic period=1 and noise=0.",
+    "limits": [
+      "Overlapping authored usable levels from 1 to 50",
+      "Same weapon category and class",
+      "Different base item IDs and weapon range widths",
+      "No scan of evolved item instances, optional legendary stats or socket modifications",
+      "Negative result limited to the scanned scope"
+    ]
+  },
+  "weapon_cases": [
+    {
+      "id": 11173005,
+      "code": "WP_2h_staff_rare_50",
+      "name": "Fortune Teller's Magic Wand of Light",
+      "level": 50,
+      "stage": 0,
+      "gear_score": 2627,
+      "low": 269,
+      "high": 404,
+      "other": [
+        [
+          "intelligence",
+          122
+        ],
+        [
+          "main_weapon_attack_period",
+          1
+        ]
+      ],
+      "curve": "rare_2hStaff_45",
+      "off": [
+        220,
+        298
+      ],
+      "stage_effects": [],
+      "socketset": "nil",
+      "set": "nil",
+      "legend": "nil",
+      "upgrade": "rare_staff_01",
+      "curve_id": 928,
+      "authored_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:40542"
+    },
+    {
+      "id": 11173006,
+      "code": "WP_2h_staff_rare_60",
+      "name": "Renowned Suicide Squad's Scepter",
+      "level": 55,
+      "stage": 0,
+      "gear_score": 2627,
+      "low": 295,
+      "high": 443,
+      "other": [
+        [
+          "intelligence",
+          139
+        ],
+        [
+          "main_weapon_attack_period",
+          1
+        ]
+      ],
+      "curve": "rare_2hStaff_45",
+      "off": [
+        241,
+        327
+      ],
+      "stage_effects": [],
+      "socketset": "nil",
+      "set": "nil",
+      "legend": "nil",
+      "upgrade": "rare_staff_01",
+      "curve_id": 928,
+      "authored_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:40641"
+    }
+  ],
+  "coefficients": {
+    "skill_id": 541010,
+    "weapon_power": "0.1908",
+    "ability_power": "0.1299",
+    "player_level": "0.6043",
+    "flat": "9",
+    "skill_xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:6098",
+    "buff_skill_id": 550063,
+    "buff_status_id": 460033,
+    "ability_power_increase_percent": 30,
+    "buff_seconds": 15,
+    "source_buff_status": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:2919",
+    "source_buff_text": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:3329",
+    "source_buff_skill": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:7520"
+  },
+  "models": {
+    "weapon_roll": "W ranges over the authored weapon min/max before the skill multiplies W. Ordinary width = N_sws*(Wmax-Wmin)*q.",
+    "fixed_absolute": "A single constant half-width in pre-target damage, calibrated on staff A.",
+    "constant_relative": "A single fixed symmetric fraction of the raw mean, calibrated on staff A.",
+    "installed": "Arithmetic mean of item W bounds, with no separate random weapon term."
+  },
+  "no_weapon_term_scan": {
+    "physical_nontrivial_candidates": 0,
+    "magical_candidates": [
+      15011,
+      15051,
+      15061,
+      15101,
+      15231,
+      15241,
+      15261,
+      15271,
+      15281,
+      15311,
+      15321,
+      15331,
+      15361,
+      901500
+    ],
+    "passive_magical_rows": 16,
+    "physical_flat_one_rows": 12,
+    "qualifier": "The 13 low-ID rows and the event-marked 901500 lacked exact code-name activation references in the inspected PCSkillInfo, PCInfo, ItemInfo and CombatFlairInfo tables. This is not a conclusion about every source of activation."
+  },
+  "source_item_curve": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:90406",
+  "source_item_code": "server/item_stats.py:28",
+  "source_damage_code": "server/starter_campaign.py:8823",
+  "example": {
+    "level": 50,
+    "shared_post_base_multiplier": 1,
+    "rounding": "nearest, ties to even for the calculation",
+    "absolute_half_width_before_q": "12.8790",
+    "relative_half_width_before_q": "0.07209822690648279444867724749",
+    "states": [
+      {
+        "label": "A, AP 579",
+        "staff_id": 11173005,
+        "ap": 579,
+        "raw_mean": "178.6313",
+        "ranges_unrounded": {
+          "weapon_roll": [
+            "165.7523",
+            "191.5103"
+          ],
+          "fixed_absolute": [
+            "165.7523",
+            "191.5103"
+          ],
+          "constant_relative": [
+            "165.7523000000000000000000000",
+            "191.5103000000000000000000000"
+          ],
+          "installed": [
+            "178.6313",
+            "178.6313"
+          ]
+        },
+        "ranges_hp": {
+          "weapon_roll": [
+            166,
+            192
+          ],
+          "fixed_absolute": [
+            166,
+            192
+          ],
+          "constant_relative": [
+            166,
+            192
+          ],
+          "installed": [
+            179,
+            179
+          ]
+        }
+      },
+      {
+        "label": "A, AP 752 с баффом",
+        "staff_id": 11173005,
+        "ap": 752,
+        "raw_mean": "201.1040",
+        "ranges_unrounded": {
+          "weapon_roll": [
+            "188.2250",
+            "213.9830"
+          ],
+          "fixed_absolute": [
+            "188.2250",
+            "213.9830"
+          ],
+          "constant_relative": [
+            "186.6047581761986841051932108",
+            "215.6032418238013158948067892"
+          ],
+          "installed": [
+            "201.1040",
+            "201.1040"
+          ]
+        },
+        "ranges_hp": {
+          "weapon_roll": [
+            188,
+            214
+          ],
+          "fixed_absolute": [
+            188,
+            214
+          ],
+          "constant_relative": [
+            187,
+            216
+          ],
+          "installed": [
+            201,
+            201
+          ]
+        }
+      },
+      {
+        "label": "B, AP 592",
+        "staff_id": 11173006,
+        "ap": 592,
+        "raw_mean": "186.5210",
+        "ranges_unrounded": {
+          "weapon_roll": [
+            "172.4018",
+            "200.6402"
+          ],
+          "fixed_absolute": [
+            "173.6420",
+            "199.4000"
+          ],
+          "constant_relative": [
+            "173.0731666191759226966382711",
+            "199.9688333808240773033617289"
+          ],
+          "installed": [
+            "186.5210",
+            "186.5210"
+          ]
+        },
+        "ranges_hp": {
+          "weapon_roll": [
+            172,
+            201
+          ],
+          "fixed_absolute": [
+            174,
+            199
+          ],
+          "constant_relative": [
+            173,
+            200
+          ],
+          "installed": [
+            187,
+            187
+          ]
+        }
+      }
+    ]
+  }
+}

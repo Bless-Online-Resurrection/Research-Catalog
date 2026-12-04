@@ -1,0 +1,510 @@
+{
+  "scope": "Displayed archive input pairs, confirmed dry stat sources, conditional strength model. The unconfirmed offset, its level dependence, final ParryChance and damage order remain open.",
+  "pc45_displayed": [
+    {
+      "hero": "ABLove",
+      "strength": 406,
+      "rating": 644,
+      "confirmed_add": 127,
+      "state": "neither shoulders nor gloves"
+    },
+    {
+      "hero": "ABLove",
+      "strength": 423,
+      "rating": 664,
+      "confirmed_add": 127,
+      "state": "shoulders worn, gloves off; fourth distinct pair"
+    },
+    {
+      "hero": "ABLove",
+      "strength": 426,
+      "rating": 668,
+      "confirmed_add": 127,
+      "state": "gloves worn, shoulders off"
+    },
+    {
+      "hero": "ABLove",
+      "strength": 443,
+      "rating": 688,
+      "confirmed_add": 127,
+      "state": "seven pieces, the rating is unchanged in both refresh frames"
+    },
+    {
+      "hero": "Aari",
+      "strength": 433,
+      "rating": 589,
+      "confirmed_add": 40,
+      "state": "Abilities +40; other raw rated contributions unverified"
+    }
+  ],
+  "pc50_displayed": [
+    {
+      "hero": "Kurama",
+      "strength": 1372,
+      "rating": 2078,
+      "state": "unequipped"
+    },
+    {
+      "hero": "Kurama",
+      "strength": 1422,
+      "rating": 2137,
+      "state": "equipped"
+    }
+  ],
+  "confirmed_retained_ablove": {
+    "retained_Breastplate_Waterfall_pattern": 60,
+    "retained_4_worn_pieces": 27,
+    "Abilities": 40
+  },
+  "unchanged_raw_rating_during_full_armor_refresh": {
+    "rating": [
+      688,
+      688
+    ],
+    "fighting_power": [
+      842,
+      882
+    ],
+    "hp": [
+      11125,
+      11347
+    ],
+    "scope": "The equipment weight effect changed other outputs while the displayed Parry Rating stayed 688. Its direct chance from final data is separate; archive image does not show chance."
+  },
+  "shared_slope_with_free_offsets_open_interval": [
+    "43/37",
+    "6/5"
+  ],
+  "independent_integer_offset_hypothesis": {
+    "pc45": "One common non-item offset for ABLove and Aari after subtracting known rating. Unknown gear or status contributions can invalidate the common-offset interpretation.",
+    "pc50": "Separate unconstrained constant for Kurama, including gear, passive effects and any intercept.",
+    "round_half_up_intersections": [
+      {
+        "offset_pc45": 30,
+        "offset_kurama": 432,
+        "slope_low_inclusive": "3291/2744",
+        "slope_high_exclusive": "379/316"
+      },
+      {
+        "offset_pc45": 30,
+        "offset_kurama": 433,
+        "slope_low_inclusive": "3289/2744",
+        "slope_high_exclusive": "3409/2844"
+      },
+      {
+        "offset_pc45": 31,
+        "offset_kurama": 435,
+        "slope_low_inclusive": "3285/2744",
+        "slope_high_exclusive": "1135/948"
+      },
+      {
+        "offset_pc45": 31,
+        "offset_kurama": 436,
+        "slope_low_inclusive": "67/56",
+        "slope_high_exclusive": "3403/2844"
+      },
+      {
+        "offset_pc45": 32,
+        "offset_kurama": 438,
+        "slope_low_inclusive": "3279/2744",
+        "slope_high_exclusive": "337/282"
+      },
+      {
+        "offset_pc45": 32,
+        "offset_kurama": 439,
+        "slope_low_inclusive": "3277/2744",
+        "slope_high_exclusive": "43/36"
+      },
+      {
+        "offset_pc45": 32,
+        "offset_kurama": 440,
+        "slope_low_inclusive": "339/284",
+        "slope_high_exclusive": "3395/2844"
+      },
+      {
+        "offset_pc45": 33,
+        "offset_kurama": 442,
+        "slope_low_inclusive": "3271/2744",
+        "slope_high_exclusive": "3391/2844"
+      },
+      {
+        "offset_pc45": 33,
+        "offset_kurama": 443,
+        "slope_low_inclusive": "467/392",
+        "slope_high_exclusive": "3389/2844"
+      },
+      {
+        "offset_pc45": 34,
+        "offset_kurama": 445,
+        "slope_low_inclusive": "3265/2744",
+        "slope_high_exclusive": "3385/2844"
+      },
+      {
+        "offset_pc45": 34,
+        "offset_kurama": 446,
+        "slope_low_inclusive": "3263/2744",
+        "slope_high_exclusive": "3383/2844"
+      },
+      {
+        "offset_pc45": 35,
+        "offset_kurama": 448,
+        "slope_low_inclusive": "3259/2744",
+        "slope_high_exclusive": "335/282"
+      },
+      {
+        "offset_pc45": 35,
+        "offset_kurama": 449,
+        "slope_low_inclusive": "3257/2744",
+        "slope_high_exclusive": "3377/2844"
+      },
+      {
+        "offset_pc45": 35,
+        "offset_kurama": 450,
+        "slope_low_inclusive": "337/284",
+        "slope_high_exclusive": "375/316"
+      },
+      {
+        "offset_pc45": 36,
+        "offset_kurama": 451,
+        "slope_low_inclusive": "3253/2744",
+        "slope_high_exclusive": "1003/846"
+      },
+      {
+        "offset_pc45": 36,
+        "offset_kurama": 452,
+        "slope_low_inclusive": "3251/2744",
+        "slope_high_exclusive": "3371/2844"
+      },
+      {
+        "offset_pc45": 36,
+        "offset_kurama": 453,
+        "slope_low_inclusive": "1009/852",
+        "slope_high_exclusive": "1123/948"
+      },
+      {
+        "offset_pc45": 37,
+        "offset_kurama": 455,
+        "slope_low_inclusive": "3245/2744",
+        "slope_high_exclusive": "3365/2844"
+      },
+      {
+        "offset_pc45": 37,
+        "offset_kurama": 456,
+        "slope_low_inclusive": "1007/852",
+        "slope_high_exclusive": "1121/948"
+      },
+      {
+        "offset_pc45": 38,
+        "offset_kurama": 458,
+        "slope_low_inclusive": "3239/2744",
+        "slope_high_exclusive": "111/94"
+      },
+      {
+        "offset_pc45": 38,
+        "offset_kurama": 459,
+        "slope_low_inclusive": "3355/2844",
+        "slope_high_exclusive": "373/316"
+      },
+      {
+        "offset_pc45": 38,
+        "offset_kurama": 460,
+        "slope_low_inclusive": "335/284",
+        "slope_high_exclusive": "3237/2744"
+      },
+      {
+        "offset_pc45": 39,
+        "offset_kurama": 461,
+        "slope_low_inclusive": "1117/948",
+        "slope_high_exclusive": "997/846"
+      },
+      {
+        "offset_pc45": 39,
+        "offset_kurama": 462,
+        "slope_low_inclusive": "3349/2844",
+        "slope_high_exclusive": "3233/2744"
+      },
+      {
+        "offset_pc45": 39,
+        "offset_kurama": 463,
+        "slope_low_inclusive": "1003/852",
+        "slope_high_exclusive": "3231/2744"
+      },
+      {
+        "offset_pc45": 40,
+        "offset_kurama": 465,
+        "slope_low_inclusive": "3343/2844",
+        "slope_high_exclusive": "461/392"
+      },
+      {
+        "offset_pc45": 40,
+        "offset_kurama": 466,
+        "slope_low_inclusive": "1041/886",
+        "slope_high_exclusive": "3225/2744"
+      },
+      {
+        "offset_pc45": 41,
+        "offset_kurama": 468,
+        "slope_low_inclusive": "3337/2844",
+        "slope_high_exclusive": "953/812"
+      },
+      {
+        "offset_pc45": 41,
+        "offset_kurama": 469,
+        "slope_low_inclusive": "1039/886",
+        "slope_high_exclusive": "3219/2744"
+      },
+      {
+        "offset_pc45": 42,
+        "offset_kurama": 472,
+        "slope_low_inclusive": "3329/2844",
+        "slope_high_exclusive": "459/392"
+      },
+      {
+        "offset_pc45": 43,
+        "offset_kurama": 475,
+        "slope_low_inclusive": "3323/2844",
+        "slope_high_exclusive": "949/812"
+      }
+    ],
+    "floor_intersections": [
+      {
+        "offset_pc45": 30,
+        "offset_kurama": 432,
+        "slope_low_inclusive": "823/686",
+        "slope_high_exclusive": "853/711"
+      },
+      {
+        "offset_pc45": 31,
+        "offset_kurama": 434,
+        "slope_low_inclusive": "411/343",
+        "slope_high_exclusive": "284/237"
+      },
+      {
+        "offset_pc45": 31,
+        "offset_kurama": 435,
+        "slope_low_inclusive": "1643/1372",
+        "slope_high_exclusive": "1703/1422"
+      },
+      {
+        "offset_pc45": 32,
+        "offset_kurama": 437,
+        "slope_low_inclusive": "1641/1372",
+        "slope_high_exclusive": "189/158"
+      },
+      {
+        "offset_pc45": 32,
+        "offset_kurama": 438,
+        "slope_low_inclusive": "410/343",
+        "slope_high_exclusive": "850/711"
+      },
+      {
+        "offset_pc45": 33,
+        "offset_kurama": 441,
+        "slope_low_inclusive": "1637/1372",
+        "slope_high_exclusive": "1697/1422"
+      },
+      {
+        "offset_pc45": 33,
+        "offset_kurama": 442,
+        "slope_low_inclusive": "254/213",
+        "slope_high_exclusive": "848/711"
+      },
+      {
+        "offset_pc45": 34,
+        "offset_kurama": 444,
+        "slope_low_inclusive": "817/686",
+        "slope_high_exclusive": "847/711"
+      },
+      {
+        "offset_pc45": 34,
+        "offset_kurama": 445,
+        "slope_low_inclusive": "1633/1372",
+        "slope_high_exclusive": "1693/1422"
+      },
+      {
+        "offset_pc45": 35,
+        "offset_kurama": 447,
+        "slope_low_inclusive": "233/196",
+        "slope_high_exclusive": "503/423"
+      },
+      {
+        "offset_pc45": 35,
+        "offset_kurama": 448,
+        "slope_low_inclusive": "815/686",
+        "slope_high_exclusive": "845/711"
+      },
+      {
+        "offset_pc45": 36,
+        "offset_kurama": 450,
+        "slope_low_inclusive": "407/343",
+        "slope_high_exclusive": "502/423"
+      },
+      {
+        "offset_pc45": 36,
+        "offset_kurama": 451,
+        "slope_low_inclusive": "1627/1372",
+        "slope_high_exclusive": "1687/1422"
+      },
+      {
+        "offset_pc45": 36,
+        "offset_kurama": 452,
+        "slope_low_inclusive": "505/426",
+        "slope_high_exclusive": "281/237"
+      },
+      {
+        "offset_pc45": 37,
+        "offset_kurama": 454,
+        "slope_low_inclusive": "58/49",
+        "slope_high_exclusive": "842/711"
+      },
+      {
+        "offset_pc45": 37,
+        "offset_kurama": 455,
+        "slope_low_inclusive": "84/71",
+        "slope_high_exclusive": "187/158"
+      },
+      {
+        "offset_pc45": 38,
+        "offset_kurama": 457,
+        "slope_low_inclusive": "1621/1372",
+        "slope_high_exclusive": "500/423"
+      },
+      {
+        "offset_pc45": 38,
+        "offset_kurama": 458,
+        "slope_low_inclusive": "405/343",
+        "slope_high_exclusive": "280/237"
+      },
+      {
+        "offset_pc45": 39,
+        "offset_kurama": 460,
+        "slope_low_inclusive": "559/474",
+        "slope_high_exclusive": "499/423"
+      },
+      {
+        "offset_pc45": 39,
+        "offset_kurama": 461,
+        "slope_low_inclusive": "838/711",
+        "slope_high_exclusive": "809/686"
+      },
+      {
+        "offset_pc45": 39,
+        "offset_kurama": 462,
+        "slope_low_inclusive": "251/213",
+        "slope_high_exclusive": "33/28"
+      },
+      {
+        "offset_pc45": 40,
+        "offset_kurama": 463,
+        "slope_low_inclusive": "93/79",
+        "slope_high_exclusive": "166/141"
+      },
+      {
+        "offset_pc45": 40,
+        "offset_kurama": 464,
+        "slope_low_inclusive": "1673/1422",
+        "slope_high_exclusive": "1615/1372"
+      },
+      {
+        "offset_pc45": 40,
+        "offset_kurama": 465,
+        "slope_low_inclusive": "521/443",
+        "slope_high_exclusive": "807/686"
+      },
+      {
+        "offset_pc45": 41,
+        "offset_kurama": 467,
+        "slope_low_inclusive": "835/711",
+        "slope_high_exclusive": "477/406"
+      },
+      {
+        "offset_pc45": 41,
+        "offset_kurama": 468,
+        "slope_low_inclusive": "520/443",
+        "slope_high_exclusive": "1611/1372"
+      },
+      {
+        "offset_pc45": 42,
+        "offset_kurama": 470,
+        "slope_low_inclusive": "1667/1422",
+        "slope_high_exclusive": "34/29"
+      },
+      {
+        "offset_pc45": 42,
+        "offset_kurama": 471,
+        "slope_low_inclusive": "833/711",
+        "slope_high_exclusive": "402/343"
+      },
+      {
+        "offset_pc45": 43,
+        "offset_kurama": 474,
+        "slope_low_inclusive": "1663/1422",
+        "slope_high_exclusive": "1605/1372"
+      },
+      {
+        "offset_pc45": 44,
+        "offset_kurama": 477,
+        "slope_low_inclusive": "830/711",
+        "slope_high_exclusive": "237/203"
+      },
+      {
+        "offset_pc45": 46,
+        "offset_kurama": 484,
+        "slope_low_inclusive": "515/443",
+        "slope_high_exclusive": "1595/1372"
+      }
+    ],
+    "illustrative_only": {
+      "slope": "1187/1000",
+      "nearest": {
+        "offset_pc45": 35,
+        "offset_kurama": 449,
+        "slope_low_inclusive": "3257/2744",
+        "slope_high_exclusive": "3377/2844"
+      },
+      "floor_no_fit_for_same_slope_integer_offsets": true,
+      "floor_with_offset36_predicts_ablove_423": 665,
+      "early_contribution_only": [
+        {
+          "level": 1,
+          "strength": 14,
+          "sample_contribution_only": 17
+        },
+        {
+          "level": 5,
+          "strength": 22,
+          "sample_contribution_only": 26
+        },
+        {
+          "level": 10,
+          "strength": 32,
+          "sample_contribution_only": 38
+        },
+        {
+          "level": 12,
+          "strength": 36,
+          "sample_contribution_only": 43
+        }
+      ],
+      "rrr_strength": 652,
+      "rrr_contribution_only": 774
+    }
+  },
+  "source_urls": {
+    "ablove_fourth": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=127s",
+    "ablove_separate_removal": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=95s",
+    "aari_character": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=303s",
+    "aari_abilities": "https://www.youtube.com/watch?v=hQBz9QslWpA&t=432s",
+    "kurama_bracelet": "https://www.youtube.com/watch?v=5b0UGloB9aE&t=208s"
+  },
+  "source_sha256": {
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-heavy-four-panel-states.png": "4c082b545969dc65ae192ecd7be1ae407aa28b6d20a5514743e4ce14ca23dfae",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-intermediate-hit-and-parry.png": "0d26d5246e61eb381db0fba7a6c66644533df9d2c41e72a4432e0579b9f70d6a",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-original-primary-growth-july-lv45-reconciliation.json": "d4df6ee320673fd599f56c555a17629bfd27f1efa7fdcac0075276c028e6133d",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-aari-june2018-expanded-info-and-tactic.png": "75b995c28f373bf7d29e1902ba60486654d9e45c761180d8f1e800de154a18a2",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-aari-pc45-parry-chance-and-amount.json": "bfe1dc5c63f1c1057750883e8e342d158fa274d272c98c7a18c31f9fe21ad3b1",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-bracelet-september-delta.json": "f989300fbd8e03b76db50818b8192278bb7e7dc56fec0021472c0cf52b775ea2",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-bracelet-september-before-after.png": "f33afa9003f8fd6bee4c57efa32ef1ccc4472719ec5547c4c1ead78061143959",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-defensive-rating-reconstruction.json": "4864dc0927a1262e69790ce802e84de76167dc53d051616dbbd3a0f12c27a609"
+  }
+}

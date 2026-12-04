@@ -1,0 +1,63 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=0Zkd1fkqLdA&t=415s",
+    "title": "Bless Online | PC Gameplay | 1080p HD | Max Settings",
+    "upload_date": "2019-07-02",
+    "public_client_release_window": "steam-3910747-public-release-window.json",
+    "provenance_limit": "The upload date falls within the final build window. The exact executable and recording date are not visible."
+  },
+  "character": {
+    "class": "Mage",
+    "level": 10,
+    "gear_score": 743
+  },
+  "context": "Tenebricus Pit, Desolate Hellhound Lv11. Before the two hits player HUD reads Lv10. Two ordinary red signed incoming hits, no visible shield damage marker.",
+  "damage_samples": [
+    {
+      "video_seconds_approx": 415.8,
+      "red_damage": 288,
+      "stable_edge_before_x_local": 315,
+      "stable_edge_after_x_local": 271
+    },
+    {
+      "video_seconds_approx": 419.1,
+      "red_damage": 238,
+      "stable_edge_before_x_local": 271,
+      "stable_edge_after_x_local": 235
+    }
+  ],
+  "method": {
+    "crop_xywh": [
+      808,
+      974,
+      374,
+      10
+    ],
+    "samples_per_second": 10,
+    "red_selector": {
+      "min_R_exclusive": 190,
+      "R_minus_G_exclusive": 47,
+      "R_minus_B_exclusive": 72,
+      "minimum_matching_rows": 3
+    },
+    "full_width_px_approx": 360,
+    "joint_health_drop_px": 80,
+    "sum_damage": 526,
+    "first_independent_estimate": 2356.4,
+    "second_independent_estimate": 2380,
+    "joint_hp_estimate": 2367,
+    "approximate_range": [
+      2302.9,
+      2434.4
+    ],
+    "range_parameters": "Full width 359..361 and joint change 78..82 pixels. No settled healing appears between the two impacts."
+  },
+  "client_bar_source": "original-3910747-hud-hp-and-battletext.json",
+  "limits": "Estimate of equipped maximum HP. Numeric maximum HP label is off, gear and effects are not isolated, and the result does not establish innate health.",
+  "image_sha256": {
+    "mage-level10-july-health-before.png": "78768536ee0d96d72885a7107f7c014c255bb61b8287bc77f4470e3d16fe58c4",
+    "mage-level10-july-288-hit.png": "4a49acd20f944d349e23ac647caaa887c909b2385172a74d9ea520efaaa7c733",
+    "mage-level10-july-238-hit.png": "1e552a50d28f0395fb63c6c36e088e75839df47e9ab5dcc197e19632605a27ef",
+    "mage-level10-july-health-sequence.jpg": "18f330181918c9a8ff126b5a6a1c2fd423bf3fd4dbb442313318f5b25dd370f0"
+  }
+}

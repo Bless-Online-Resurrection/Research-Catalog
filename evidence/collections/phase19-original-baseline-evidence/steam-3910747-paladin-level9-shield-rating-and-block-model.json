@@ -1,0 +1,484 @@
+{
+  "target_steam_build": 3910747,
+  "issues": [
+    1013,
+    975,
+    947
+  ],
+  "scene": "Lyneaor PC9, GS741, Grandezza Attendant, observed losses 138 ordinary and 25 blocked.",
+  "visible_equipping_event": "PC7 gear log gave +8 Block Rating and +8 Shield Absorption Rating, with +18 Stamina and Gear Score rising 420 to 560. Of the candidate low-level shields, only Stout Shield 11222001 at stage 0 reproduces the event starting from 11221001.",
+  "eligible_shield_catalogue_at_pc9": [
+    {
+      "cid": 11221001,
+      "code": "WP_1h_shield_common_10",
+      "base_gear_score": 15,
+      "required_pc": 1,
+      "total_gear_score_741_can_contain_base": true,
+      "states": {
+        "0": {
+          "item_level": 6.0,
+          "authored_gear_score_increment": 0,
+          "stat_values_int": {
+            "stamina": 0,
+            "armor": 63,
+            "block_rating": 12,
+            "block_reduce_rating": 24
+          },
+          "stat_values_raw": {
+            "armor": 63.442291259765625,
+            "block_rating": 12.033058166503906,
+            "block_reduce_rating": 24.198347091674805
+          }
+        }
+      }
+    },
+    {
+      "cid": 11222001,
+      "code": "WP_1h_shield_uncommon_10",
+      "base_gear_score": 155,
+      "required_pc": 1,
+      "total_gear_score_741_can_contain_base": true,
+      "states": {
+        "0": {
+          "item_level": 10.0,
+          "authored_gear_score_increment": 0,
+          "stat_values_int": {
+            "stamina": 18,
+            "armor": 102,
+            "block_rating": 20,
+            "block_reduce_rating": 32
+          },
+          "stat_values_raw": {
+            "stamina": 18.0,
+            "armor": 102.63749694824219,
+            "block_rating": 20.0,
+            "block_reduce_rating": 32.0
+          }
+        },
+        "1": {
+          "item_level": 11.399999618530273,
+          "authored_gear_score_increment": 25,
+          "stat_values_int": {
+            "stamina": 18,
+            "armor": 114,
+            "block_rating": 22,
+            "block_reduce_rating": 33
+          },
+          "stat_values_raw": {
+            "stamina": 18.700000762939453,
+            "armor": 114.13290405273438,
+            "block_rating": 22.239999771118164,
+            "block_reduce_rating": 33.119998931884766
+          }
+        },
+        "2": {
+          "item_level": 11.800000190734863,
+          "authored_gear_score_increment": 33,
+          "stat_values_int": {
+            "stamina": 18,
+            "armor": 117,
+            "block_rating": 22,
+            "block_reduce_rating": 33
+          },
+          "stat_values_raw": {
+            "stamina": 18.899999618530273,
+            "armor": 117.41731262207031,
+            "block_rating": 22.880001068115234,
+            "block_reduce_rating": 33.44000244140625
+          }
+        },
+        "3": {
+          "item_level": 12.199999809265137,
+          "authored_gear_score_increment": 39,
+          "stat_values_int": {
+            "stamina": 19,
+            "armor": 120,
+            "block_rating": 23,
+            "block_reduce_rating": 33
+          },
+          "stat_values_raw": {
+            "stamina": 19.100000381469727,
+            "armor": 120.70170593261719,
+            "block_rating": 23.520000457763672,
+            "block_reduce_rating": 33.76000213623047
+          }
+        },
+        "4": {
+          "item_level": 12.600000381469727,
+          "authored_gear_score_increment": 46,
+          "stat_values_int": {
+            "stamina": 19,
+            "armor": 123,
+            "block_rating": 24,
+            "block_reduce_rating": 34
+          },
+          "stat_values_raw": {
+            "stamina": 19.299999237060547,
+            "armor": 123.98611450195312,
+            "block_rating": 24.160001754760742,
+            "block_reduce_rating": 34.08000183105469
+          }
+        },
+        "5": {
+          "item_level": 13.0,
+          "authored_gear_score_increment": 54,
+          "stat_values_int": {
+            "stamina": 19,
+            "armor": 127,
+            "block_rating": 24,
+            "block_reduce_rating": 34
+          },
+          "stat_values_raw": {
+            "stamina": 19.5,
+            "armor": 127.2705078125,
+            "block_rating": 24.80000114440918,
+            "block_reduce_rating": 34.400001525878906
+          }
+        }
+      }
+    },
+    {
+      "cid": 11900008,
+      "code": "WP_1h_shield_rare_event_10",
+      "base_gear_score": 1018,
+      "required_pc": 1,
+      "total_gear_score_741_can_contain_base": false
+    },
+    {
+      "cid": 11900009,
+      "code": "WP_1h_shield_rare_event_11",
+      "base_gear_score": 1018,
+      "required_pc": 1,
+      "total_gear_score_741_can_contain_base": false
+    },
+    {
+      "cid": 50101107,
+      "code": "ST_WP_1h_shield_rare_50",
+      "base_gear_score": 896,
+      "required_pc": 1,
+      "total_gear_score_741_can_contain_base": false
+    },
+    {
+      "cid": 50101108,
+      "code": "ST_WP_1h_shield_rare_51",
+      "base_gear_score": 896,
+      "required_pc": 1,
+      "total_gear_score_741_can_contain_base": false
+    }
+  ],
+  "unknown_changes_between_events": "Stout stages 1–2 keep +18 stamina and require an authored +25/+33 Gear Score allowance elsewhere. Stages 3–5 add one Stamina and carry +39/+46/+54 Gear Score. A swap back to starter lowers item inputs by 18 Stamina and base Gear Score by 140. A combined concealed swap remains possible, as do other stat modifiers.",
+  "candidate_model": "Reduce = R/(R+K), K=aL+b, a>=0, K(1)>=0. Five paired PvE observations, ordinary and blocked hit attributed to the same damage. Both integer losses are either nearest or truncated. No exact formula or PvP behavior inferred.",
+  "recorded_stat_unknown_candidate_rating": [
+    24,
+    32,
+    33,
+    34
+  ],
+  "fits_by_effective_rating_no_other_bonus": {
+    "24": {
+      "nearest": {
+        "defender": null,
+        "attacker": null,
+        "min": null,
+        "max": null
+      },
+      "floor": {
+        "defender": null,
+        "attacker": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "32": {
+      "nearest": {
+        "defender": {
+          "k50_interval_exact": [
+            "177955/12782",
+            "45611/2926"
+          ],
+          "compatible_a_b_vertices_exact": [
+            [
+              "1865/8778",
+              "43583/8778"
+            ],
+            [
+              "2069/12782",
+              "74505/12782"
+            ],
+            [
+              "27/154",
+              "879/154"
+            ],
+            [
+              "4267/23572",
+              "64185/11786"
+            ],
+            [
+              "7394/36423",
+              "20438/4047"
+            ]
+          ],
+          "pvp_projection_hp_before_rounding": [
+            33.68387318738141,
+            37.279765610450255
+          ],
+          "pvp_projection_hp_nearest_endpoints": [
+            34,
+            37
+          ]
+        },
+        "attacker": null,
+        "min": null,
+        "max": {
+          "k50_interval_exact": [
+            "8371/581",
+            "2158/133"
+          ],
+          "compatible_a_b_vertices_exact": [
+            [
+              "2069/11620",
+              "6397/1162"
+            ],
+            [
+              "27/140",
+              "75/14"
+            ],
+            [
+              "3697/16188",
+              "12393/2698"
+            ],
+            [
+              "373/1596",
+              "3623/798"
+            ],
+            [
+              "4267/23572",
+              "64185/11786"
+            ]
+          ],
+          "pvp_projection_hp_before_rounding": [
+            34.74071540959353,
+            38.633798002733165
+          ],
+          "pvp_projection_hp_nearest_endpoints": [
+            35,
+            39
+          ]
+        }
+      },
+      "floor": {
+        "defender": null,
+        "attacker": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "33": {
+      "nearest": {
+        "defender": {
+          "k50_interval_exact": [
+            "1360145/102256",
+            "21948/1463"
+          ],
+          "compatible_a_b_vertices_exact": [
+            [
+              "1129/5852",
+              "15671/2926"
+            ],
+            [
+              "12453/69388",
+              "190015/34694"
+            ],
+            [
+              "28871/204512",
+              "319185/51128"
+            ],
+            [
+              "381/2464",
+              "3771/616"
+            ]
+          ],
+          "pvp_projection_hp_before_rounding": [
+            32.32198329990231,
+            36.02405739014534
+          ],
+          "pvp_projection_hp_nearest_endpoints": [
+            32,
+            36
+          ]
+        },
+        "attacker": null,
+        "min": null,
+        "max": {
+          "k50_interval_exact": [
+            "255173/18592",
+            "8289/532"
+          ],
+          "compatible_a_b_vertices_exact": [
+            [
+              "1129/5320",
+              "661/133"
+            ],
+            [
+              "28871/185920",
+              "55409/9296"
+            ],
+            [
+              "381/2240",
+              "93/16"
+            ],
+            [
+              "4267/23572",
+              "64185/11786"
+            ],
+            [
+              "8699/43168",
+              "109581/21584"
+            ]
+          ],
+          "pvp_projection_hp_before_rounding": [
+            33.2521395243745,
+            37.26408651353647
+          ],
+          "pvp_projection_hp_nearest_endpoints": [
+            33,
+            37
+          ]
+        }
+      },
+      "floor": {
+        "defender": null,
+        "attacker": null,
+        "min": null,
+        "max": null
+      }
+    },
+    "34": {
+      "nearest": {
+        "defender": {
+          "k50_interval_exact": [
+            "648325/51128",
+            "42181/2926"
+          ],
+          "compatible_a_b_vertices_exact": [
+            [
+              "12319/102256",
+              "170175/25564"
+            ],
+            [
+              "15/112",
+              "183/28"
+            ],
+            [
+              "761/4389",
+              "50443/8778"
+            ],
+            [
+              "8323/52041",
+              "610715/104082"
+            ]
+          ],
+          "pvp_projection_hp_before_rounding": [
+            30.948155927026246,
+            34.75808529958259
+          ],
+          "pvp_projection_hp_nearest_endpoints": [
+            31,
+            35
+          ]
+        },
+        "attacker": null,
+        "min": {
+          "k50_interval_exact": [
+            "144091/10458",
+            "16039/1162"
+          ],
+          "compatible_a_b_vertices_exact": [
+            [
+              "12319/83664",
+              "29821/4648"
+            ],
+            [
+              "33/224",
+              "1437/224"
+            ],
+            [
+              "86/581",
+              "7439/1162"
+            ]
+          ],
+          "pvp_projection_hp_before_rounding": [
+            33.36855528804749,
+            33.42294622007088
+          ],
+          "pvp_projection_hp_nearest_endpoints": [
+            33,
+            33
+          ]
+        },
+        "max": {
+          "k50_interval_exact": [
+            "121237/9296",
+            "3973/266"
+          ],
+          "compatible_a_b_vertices_exact": [
+            [
+              "12319/92960",
+              "29821/4648"
+            ],
+            [
+              "33/224",
+              "351/56"
+            ],
+            [
+              "761/3990",
+              "4309/798"
+            ],
+            [
+              "8323/47310",
+              "52493/9462"
+            ]
+          ],
+          "pvp_projection_hp_before_rounding": [
+            31.749247428517798,
+            35.882104252516584
+          ],
+          "pvp_projection_hp_nearest_endpoints": [
+            32,
+            36
+          ]
+        }
+      },
+      "floor": {
+        "defender": null,
+        "attacker": null,
+        "min": null,
+        "max": null
+      }
+    }
+  },
+  "current_pc50_damage_for_sensitivity_only": {
+    "prearmor": 1000,
+    "armor": 6338,
+    "rating": 129,
+    "installed_block_hp": 346,
+    "if_assume_unupgraded_stout": [
+      34,
+      39
+    ],
+    "if_allow_stout_upgrade_candidates": [
+      31,
+      39
+    ]
+  },
+  "sources": {
+    "episode_2_equipping": "https://www.youtube.com/watch?v=lXdahIvVIHY&t=1025s",
+    "episode_3_block": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1079s",
+    "local_sha256": {
+      "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+      "steam-3910747-block-absorption-attack-level-discriminator.json": "dec3381cb37b9a8adf7066c60859bc77b5a2ec955e42cd5e14faff6953049474",
+      "steam-3910747-attendant-matching-swing-and-block-loss.json": "a6bb97dbdf6362efcf5718e0ab232ebe1e77b478c241cc875ed1addf004bce6b",
+      "paladin-level7-august-equipment-vitality-control.json": "cfd6c233837650d45d4fb1549843f1a18c012408239ee21da8724fa21b579b7f"
+    }
+  }
+}

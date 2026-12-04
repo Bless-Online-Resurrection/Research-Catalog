@@ -1,0 +1,26 @@
+P05 — готовая передача данных, НЕ опубликовано
+
+Запрос: https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/924#issuecomment-7338994715
+Порядок: M07S024 → M07S025 → M07S026 → M07S027 → M07S028 → M07S029 → M07S037.
+7 QuestInfo, 7 Additional, 12 непосредственных диалогов: 9 новых и 3 ранее опубликованных. Новые определения: 6 NPC, 2 Prop, 8 выбранных Level-контекстов, 2 WorldInfo; новых Item/AS нет.
+20 новых фабрик и 31 GeneratedActor; 2 неизменные фабрики и 13 XML-записей/поддеревьев даны точными публичными ссылками с хэшами сохранённых тел. Additional не используется как источник спавна.
+Все 9 исходных XML и соответствующие Steam BLML совпали с extraction-manifest.json. Полные пути и SHA: SOURCE-PROVENANCE.json.
+
+Границы:
+- Общий диалог привратника с teleport в Bless_Field_Sanctum — прежняя общая опция, а не доказанный обязательный переход P05.
+- M07_under_stone в фабриках 79/80/81 относится к IN5 / Level 20150002 / стадиям 1,2,3. Field/IN4/стадия 4 там относятся к другому M07_protection_stone; подменять нельзя.
+- Прямой LV_M07_PH указан родителем как INSTANTFIELD / WorldCid 33005. Сам пакет отсутствует в обоих проверенных сохранённых/Steam путях; геометрия и дополнительные script bindings из него не заявлены.
+- GeneratedActor export не является runtime SID; Random не превращён в Fixed. Координаты, радиусы, стадии, награды и admission не добавлялись.
+- Следующий M07S030 взят только из header следующего authored plot P06, без обещания автоматической выдачи. Общий движок завершения/ошибок не реконструирован.
+
+Публиковать только DELIVER-1.txt … DELIVER-6.txt по порядку; каждое сообщение меньше 55 000 UTF-8 байтов. COMMENT-* — внутренние секции, не отдельные финальные сообщения.
+DELIVER-1.txt: 48788 bytes; SHA256 9602c555b406b613b9778f822f0aa4e218af40e880f688feb59470d7fe8fee5f
+DELIVER-2.txt: 50868 bytes; SHA256 2723619ac73a2669896ecd7ae7d2f5df980e7f3640d5f2cc679bfe8675e45833
+DELIVER-3.txt: 48363 bytes; SHA256 7fd9b98f9f8d7f973d7c0d12e48a7cd56666e280111e56f859317cedb90d484e
+DELIVER-4.txt: 48260 bytes; SHA256 28f0e5d2f45e438426fc101067b377407018b339726c3dd743f6f8bff555d1ee
+DELIVER-5.txt: 40714 bytes; SHA256 3e49d7ad3313a66b4925a4e2b0b6052630963a9f8b9b1b3138db3528846d572f
+DELIVER-6.txt: 16592 bytes; SHA256 29b8d2caad5a5ca253142508013c3c107257f15f7875b2cd9985f01c06e91464
+
+HANDOFF-RECEIPT.json SHA256 642d0b78c634dc97ff7f712dfabf75c63af8d4b3115ec441634d0844ab106734
+
+Игру, тесты, сервер, БД/SQL, AST, compile и импорты игровых модулей не запускал. Исходники/runtime/schema/клиент не менял. GitHub не публиковал.

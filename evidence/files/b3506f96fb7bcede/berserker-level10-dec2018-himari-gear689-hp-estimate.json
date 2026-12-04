@@ -1,0 +1,64 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=QrvxR8xJ0WM&t=1400s",
+    "uploader": "Szabolcs Lehi",
+    "upload_date": "2018-12-29",
+    "scope": "Historical original English Steam. Exact executable unshown."
+  },
+  "character": {
+    "name": "Himari",
+    "class": "Berserker",
+    "race": "Mascu",
+    "level": 10,
+    "gear_score": 689
+  },
+  "observations": {
+    "incoming_hits": [
+      667,
+      133
+    ],
+    "bar_red_edge_x": {
+      "before": 673,
+      "after_first": 611,
+      "after_second": 599
+    },
+    "settled_times_s": {
+      "before": 1400.2,
+      "after_first": 1401.1,
+      "after_second": 1402.0
+    },
+    "damage_number_frames_s": [
+      1400.6,
+      1401.8
+    ],
+    "comparison_full_bar": {
+      "frame_seconds": 1509.0,
+      "bright_red_detected_width": 236,
+      "nominal_full_interior_width": 238
+    },
+    "detector": "Use screen y688..693 and x537..781. A column qualifies if at least four pixels meet red>130, red-green>46, red-blue>55. Edges distinguished from transient pale red damage fill.",
+    "first_drop_px": 62,
+    "combined_drop_px": 74
+  },
+  "inference": {
+    "nominal_hp_from_both_hits": 2573,
+    "hp_range_width_236_to_240_drop_error_two_px": [
+      2484,
+      2667
+    ],
+    "model_equipped_max_hp": 2575,
+    "model_assumptions": {
+      "hp_per_vitality": 25,
+      "base_vitality_at_level10": 86,
+      "equipped_vitality": 17,
+      "flat_effects": 0
+    },
+    "interpretation": "A separate equipped-HUD estimate is compatible with the 2575 candidate. The same armor layout and score at levels 7, 10 and 12 support but do not uniquely identify the level-10 armor. Pixel width and damage-display timing prevent exact recovery."
+  },
+  "refs": [
+    "berserker-late2018-early-base-vitality-reconciliation.json"
+  ],
+  "image_sha256": {
+    "berserker-dec2018-himari-level10-two-hit-hp.png": "da77e7a3d42916acae225b5dca70e0e86456c813157d5dd42c006c634f3f2a20"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "scope": "Original Bless Online Steam. Direct Lv12 Tactic intervention and Lv12 equipped staff of Kukusik in the final public release window. Conditional early Mage resource-linked primary reconstruction, not a verified intrinsic stat table.",
+  "build_window": "steam-3910747-public-release-window.json",
+  "direct_tactic_control": {
+    "source": "https://www.youtube.com/watch?v=VfgJMGfzIaM&t=248s",
+    "uploader": "Gojira",
+    "upload_date": "2019-09-09",
+    "character": "Kukusik",
+    "class": "Mage",
+    "level": 12,
+    "gear_score": 1301,
+    "race": null,
+    "screen": "Tactic 1 → Abilities",
+    "frames": [
+      {
+        "video_seconds_approx": 249,
+        "clip_offset_seconds": 13,
+        "status": "Two nodes already applied.",
+        "intelligence": 40,
+        "vitality": 50,
+        "frame": "mage-level12-final-steam-kukusik-abilities-before.png"
+      },
+      {
+        "video_seconds_approx": 250.5,
+        "clip_offset_seconds": 14.5,
+        "status": "Purchase of other two selected.",
+        "intelligence": 40,
+        "vitality": 50,
+        "pending_intelligence": 40,
+        "pending_vitality": 50,
+        "frame": "mage-level12-final-steam-kukusik-abilities-pending.png"
+      },
+      {
+        "video_seconds_approx": 254,
+        "clip_offset_seconds": 18,
+        "status": "Tactic 1 Tactics have been saved.",
+        "intelligence": 80,
+        "vitality": 100,
+        "frame": "mage-level12-final-steam-kukusik-abilities-saved.png"
+      }
+    ],
+    "same_encounter_hud": "Health and Mana bars are full before the save, both shrink immediately after it, and both then recover. Character is mounted out of combat. The displayed levels and gear scores do not change. There is no numeric maximum tooltip.",
+    "hud_frame_coordinate_read": {
+      "native_resolution": [
+        1152,
+        720
+      ],
+      "clip_offset_full_seconds": [
+        16,
+        17.9
+      ],
+      "clip_offset_common_minimum_seconds": [
+        18.05,
+        19
+      ],
+      "interval_after_save": "The physical frame can include a server regen tick; the current numbers are unknown.",
+      "health_source_row": 623,
+      "mana_source_row": 631,
+      "x_left": 488,
+      "x_full_right": 703,
+      "x_first_settled_health_right": 658,
+      "x_first_settled_mana_right": 665,
+      "fractions_inclusive_width": {
+        "health": 0.7916666666666666,
+        "mana": 0.8240740740740741
+      },
+      "interpretation": "The simultaneous percentage drops independently support a live resource-max change on save. The fractions do not identify exact starting/ending maxima or coefficients.",
+      "frame": "mage-level12-final-steam-kukusik-abilities-bars.jpg",
+      "later_tick_measurement": "mage-level12-final-steam-robe-mana-plateaus.json"
+    },
+    "node_tooltips": [
+      {
+        "label": "Intelligence Enhancement",
+        "count": 2,
+        "required_level": 10,
+        "beryls_each": 37,
+        "each": {
+          "intelligence": 40
+        },
+        "candidate_game_cids": [
+          541010,
+          544010
+        ]
+      },
+      {
+        "label": "Vitality Enhancement",
+        "count": 2,
+        "required_level": 10,
+        "beryls_each": 37,
+        "each": {
+          "vitality": 50
+        },
+        "candidate_game_cids": [
+          542010,
+          543010
+        ]
+      }
+    ],
+    "cooked_node_reference": "../phase7-original-node-cache/original-parameter-growth-cooked-inputs.json",
+    "wording_limit": "The video gives labels, placement, price and bonuses but does not print CIDs. The candidate CIDs are supported by the versioned node table. The bonuses were applied at Lv12; no exact frame of this ability screen at Lv13 has been recovered."
+  },
+  "direct_staff_control": {
+    "source": "https://www.youtube.com/watch?v=VfgJMGfzIaM&t=428s",
+    "same_character_and_level": true,
+    "video_seconds_approx": 428,
+    "source_clip_offset_seconds": 18,
+    "frame": "mage-level12-final-steam-kukusik-equipped-staff.png",
+    "printed_state": "Equipped (Primary)",
+    "printed_name": "Magic Staff of the Trainee",
+    "matched_item_cid": 11172002,
+    "gear_score": 741,
+    "minimum_level": 11,
+    "intelligence": 42,
+    "ability_weapon_power": {
+      "average": 107,
+      "range": [
+        86,
+        129
+      ]
+    },
+    "attack_weapon_damage": {
+      "average": 82,
+      "range": [
+        70,
+        95
+      ]
+    },
+    "corroborates": "mage-level12-13-final-steam-kukusik-gear-reconciliation.json"
+  },
+  "conditional_resources": {
+    "equations_to_invert": {
+      "max_health": "23 × effective Vitality",
+      "max_mana": "14 × effective Intelligence"
+    },
+    "assumptions": [
+      "Linear zero-offset equations hold for all observed Mage states. The archived Mage comparisons strongly support them yet give no direct Mage six-primary sheet pair.",
+      "For the shared-development illustration, the intrinsic curve is the same across these characters, races and compatible versions.",
+      "Exact or candidate equipment effects below are complete for the resource-increasing attributes, and no other hidden modifiers vary.",
+      "Kukusik remains on the saved Lv12 Tactic 1 at Lv13. There is no recovered exact Lv13 Tactic frame.",
+      "Intermediate increments not read in the log follow the shared curve candidates below."
+    ],
+    "character_state_controls": [
+      {
+        "character": "jstiered",
+        "race": "Sylvan Elf inferred; not a final-build executable control",
+        "date": "2018-12-21",
+        "level": 1,
+        "exact_hp": 1311,
+        "exact_mp": 224,
+        "exact_ability_power": 17,
+        "gear_score": 156,
+        "equipment_candidate": {
+          "vitality": 0,
+          "intelligence": 0
+        },
+        "effective_after_model": {
+          "vitality": 57,
+          "intelligence": 16
+        },
+        "candidate_after_listed_modifiers": {
+          "vitality": 57,
+          "intelligence": 16
+        },
+        "ref": "mage-level1-5-dec2018-character-info-control.json"
+      },
+      {
+        "character": "jstiered",
+        "race": "Sylvan Elf inferred; not a final-build executable control",
+        "date": "2018-12-21",
+        "level": 5,
+        "exact_hp": 1541,
+        "exact_mp": 336,
+        "exact_ability_power": 26,
+        "gear_score": 156,
+        "equipment_candidate": {
+          "vitality": 0,
+          "intelligence": 0
+        },
+        "effective_after_model": {
+          "vitality": 67,
+          "intelligence": 24
+        },
+        "candidate_after_listed_modifiers": {
+          "vitality": 67,
+          "intelligence": 24
+        },
+        "ref": "mage-level1-5-dec2018-character-info-control.json"
+      },
+      {
+        "character": "Masterbaiter",
+        "race": "Aqua Elf",
+        "date": "2019-09-10",
+        "level": 8,
+        "exact_hp": 1863,
+        "exact_mp": 448,
+        "exact_ability_power": 34,
+        "gear_score": 215,
+        "visible_equipment": {
+          "vitality": 6,
+          "intelligence": 2
+        },
+        "effective_after_model": {
+          "vitality": 81,
+          "intelligence": 32
+        },
+        "candidate_after_listed_modifiers": {
+          "vitality": 75,
+          "intelligence": 30
+        },
+        "ref": "mage-level8-final-steam-gear-reconciliation.json"
+      },
+      {
+        "character": "Kukusik",
+        "race": null,
+        "date": "2019-09-09",
+        "level": 13,
+        "exact_hp": 5267,
+        "exact_mp": 2786,
+        "exact_ability_power": 170,
+        "gear_score": 1301,
+        "equipment_candidate": {
+          "vitality": 41,
+          "intelligence": 79
+        },
+        "applied_node_bonuses_observed_at_level12": {
+          "vitality": 100,
+          "intelligence": 80
+        },
+        "effective_after_model": {
+          "vitality": 229,
+          "intelligence": 199
+        },
+        "candidate_after_listed_modifiers": {
+          "vitality": 88,
+          "intelligence": 40
+        },
+        "ref": "mage-level12-13-final-steam-kukusik-gear-reconciliation.json"
+      }
+    ],
+    "kukusik_level12_same_state_back_projection": {
+      "growth_to_13": {
+        "vitality": 3,
+        "intelligence_inferred": 2,
+        "ref": "mage-level12-13-final-steam-log-detail.json"
+      },
+      "effective_stats": {
+        "vitality": 226,
+        "intelligence": 197
+      },
+      "conditional_max_health_before_second_purchase": 4048,
+      "conditional_max_mana_before_second_purchase": 2198,
+      "conditional_max_health_after_second_purchase": 5198,
+      "conditional_max_mana_after_second_purchase": 2758,
+      "level12_independent_health_bar": "5198 is below the nominal 5256–5523 estimate and inside sensitivity interval 4505–6444. It is neither confirmed nor excluded by that control. The newly observed resource-bar drop at node application substantiates the state change rather than the absolute maxima.",
+      "ref": "mage-level12-final-steam-repeat-hp-estimate.json"
+    },
+    "shared_development_candidate": {
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "vitality": [
+        57,
+        60,
+        62,
+        65,
+        67,
+        70,
+        72,
+        75,
+        77,
+        80,
+        82,
+        85,
+        88
+      ],
+      "intelligence": [
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40
+      ],
+      "intelligence_candidate_formula": "16 + 2 × (level−1), illustrated only on 1–13; late unseen transitions are not independent confirmation.",
+      "validity_by_level": {
+        "1": "Exact HP/MP; estimated intrinsic primaries after a plausible no-primary starter set on historical Sylvan Elf.",
+        "5": "Exact HP/MP; estimated intrinsic primaries after a plausible no-primary starter set on historical Sylvan Elf.",
+        "8": "Exact HP/MP plus visible item Vitality/Intelligence corrections on final-window Aqua Elf.",
+        "10": "Intermediate illustrative point. Separate same-GS 743 July pixel estimates at Lv9/10 are compatible with a specific plausible +23 Vit starter loadout.",
+        "12": "Backward from final Lv13 using reported +3 Vit and inferred +2 Int, pending the confirmed nodes remain enabled and gear remains equivalent.",
+        "13": "Exact HP/MP; subtracts candidate gear and the confirmed Lv12 saved nodes on the same character."
+      },
+      "vitality_rule_boundary": "The step table is a reconstruction on a short interval. Simple nearest-integer linear rates 61/24 inclusive to 51/20 exclusive already reproduce this illustrated sequence, so the captures do not determine exact generation code or a formula beyond the sampled interval.",
+      "july_equipped_pixel_compatibility": {
+        "character": "ZephyrMantis recording; race and identity unresolved",
+        "ids": [
+          11172001,
+          21320023,
+          21320024,
+          21320027
+        ],
+        "matched_gear_score": 743,
+        "assumed_gear_vitality": 23,
+        "gear_names": [
+          "WP_2h_staff_uncommon_10",
+          "AR_robe_upper_uncommon_11",
+          "AR_robe_lower_uncommon_11",
+          "AR_robe_boots_uncommon_11"
+        ],
+        "predicted_max_hp": {
+          "level_9": 2300,
+          "level_10": 2369
+        },
+        "nominal_pixel_max_hp": {
+          "level_9": 2300,
+          "level_10": 2367
+        },
+        "refs": [
+          "mage-level9-july-hp-observation.json",
+          "mage-level10-july-hp-observation.json"
+        ],
+        "limit": "Same gear score does not identify the items. Intervals overlap, so the pixel observations support compatibility rather than an exact +3 Vitality step or a unique Lv10 base."
+      }
+    }
+  },
+  "remaining_primaries_and_ability_power": {
+    "lang_source": {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "lines": {
+        "intelligence": 43,
+        "wisdom": 54,
+        "frenzy": 68,
+        "ability_power": 151
+      }
+    },
+    "concept_stat": {
+      "file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCInfo.xml",
+      "line": 4044,
+      "value": "technique"
+    },
+    "original_label_description": {
+      "intelligence": "Increases Ability Power and Maximum Mana.",
+      "wisdom": "Increases Ability Power and Mana Recovery amount.",
+      "frenzy": "Increases Critical Hit rate and Acceleration.",
+      "ability_power": "Affected by Intelligence and Wisdom."
+    },
+    "direct_growth_only": [
+      {
+        "transition": [
+          6,
+          7
+        ],
+        "wisdom": 1,
+        "frenzy": 2,
+        "ref": "mage-level7-final-steam-growth.json"
+      },
+      {
+        "transition": [
+          7,
+          8
+        ],
+        "wisdom": 1,
+        "frenzy": 1,
+        "ref": "mage-level8-final-steam-growth.json"
+      },
+      {
+        "transition": [
+          11,
+          12
+        ],
+        "wisdom": 1,
+        "frenzy": 1,
+        "ref": "mage-level11-12-may2018-zueljin-growth.json"
+      },
+      {
+        "transition": [
+          12,
+          13
+        ],
+        "wisdom": 1,
+        "frenzy": 2,
+        "ref": "mage-level12-13-final-steam-log-detail.json"
+      }
+    ],
+    "limit": "No expanded Character Info sheet with a direct early Mage Wisdom/Frenzy absolute value was recovered. The exact Ability Power readouts do not isolate Intelligence and Wisdom coefficients, and robe weighting adds a 5% Ability Power modifier in the Kukusik candidate state. Weapon Ability Power is a distinct field. Absolute Strength, Agility, Wisdom and Frenzy and downstream conversion coefficients remain open."
+  },
+  "source_clip_sha256": {
+    "VfgJMGfzIaM-236.mp4": "9107fae8b45bc6ae1ad8c589fa210b7fd0761bf3b015b1ef98da2a7b98d4e211",
+    "VfgJMGfzIaM-410.mp4": "63df54cf98ffc69498db3c792c44dc65ec8471a5d43ca75b83c9d3c4eff3094f"
+  },
+  "source_image_sha256": {
+    "mage-level12-final-steam-kukusik-abilities-before.png": "d400923da5d379af029d1607f0a194aa6ca3f4ddfeae344455dc55bbaf9027bd",
+    "mage-level12-final-steam-kukusik-abilities-pending.png": "2bcbaae0c50a16e953b8ebc3e2d12845f0154199d42708a1416cbf48bbc84039",
+    "mage-level12-final-steam-kukusik-abilities-saved.png": "9235b2d23e5562bced5efa22a88c78e21fd41567506840f518f8f0f86848249a",
+    "mage-level12-final-steam-kukusik-abilities-bars.jpg": "d7b125a0739cee427eae5b7d3237ca5abca3d45f8c519991ebbe231617d0bda8",
+    "mage-level12-final-steam-kukusik-equipped-staff.png": "620aab2c78da74c5757e85521131350b30770dfb2b0a10157c4e636d5e6e6e95"
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "scope": "Combined 2018 original Steam evidence. Vitality and Frenzy reconstructed for historical Assassin under matched equipment, active abilities and growth-family assumptions. The final 3910747 server-side starting values are unverified.",
+  "method": "Use n = level - 1. An affine rounded growth family is D[n] = floor(a*n + b), D[0] = 0. For each pair of known cumulative values at i<j, feasibility requires (D[j]-D[i]-1)/(j-i) < a < (D[j]-D[i]+1)/(j-i). Intersect these open intervals and enumerate cumulative values before each sequence of printed late deltas. Tests are projections of a joint family, not direct level-table entries.",
+  "Vitality": {
+    "exact_independent_starting_HP": 1450,
+    "conditional_starting_Vitality": 58,
+    "cumulative_values_n0_through_n15_used": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      11,
+      14,
+      16,
+      18,
+      20,
+      23,
+      25,
+      27,
+      30,
+      32,
+      34
+    ],
+    "input_notes": "n0 to n11 use early printed increments anchored by exact BloodReya HUD. n12 and n13 follow the early family with the BlackFox Lv14 +3 observation. n14 and n15 agree with the Ari matched-gear values; the Lv15→16 +2 was printed.",
+    "Ferryn_L21_intrinsic_under_fixed_gear_and_abilities": 104,
+    "PERI_L35_intrinsic_under_normalized_gear": 136,
+    "absolute_cumulative_anchors": {
+      "20": 46,
+      "34": 78
+    },
+    "late_printed_delta_by_level": {
+      "19": 2,
+      "20": 2,
+      "21": 3,
+      "25": 2,
+      "26": 2,
+      "29": 2,
+      "30": 2,
+      "31": 3,
+      "35": 2,
+      "37": 3,
+      "38": 2,
+      "45": 2
+    },
+    "allowed_from_the_tested_candidates": [
+      {
+        "Vitality45": 158,
+        "count_of_compatible_choices_for_unprinted_ends": 0,
+        "valid_cumulative_coordinates": [],
+        "slope_open_intervals_exact": []
+      },
+      {
+        "Vitality45": 159,
+        "count_of_compatible_choices_for_unprinted_ends": 1,
+        "valid_cumulative_coordinates": [
+          {
+            "0": 0,
+            "1": 2,
+            "2": 4,
+            "3": 7,
+            "4": 9,
+            "5": 11,
+            "6": 14,
+            "7": 16,
+            "8": 18,
+            "9": 20,
+            "10": 23,
+            "11": 25,
+            "12": 27,
+            "13": 30,
+            "14": 32,
+            "15": 34,
+            "17": 39,
+            "18": 41,
+            "19": 43,
+            "20": 46,
+            "23": 53,
+            "24": 55,
+            "25": 57,
+            "27": 62,
+            "28": 64,
+            "29": 66,
+            "30": 69,
+            "33": 76,
+            "34": 78,
+            "35": 80,
+            "36": 83,
+            "37": 85,
+            "43": 99,
+            "44": 101
+          }
+        ],
+        "slope_open_intervals_exact": [
+          [
+            "62/27",
+            "53/23"
+          ]
+        ]
+      },
+      {
+        "Vitality45": 160,
+        "count_of_compatible_choices_for_unprinted_ends": 0,
+        "valid_cumulative_coordinates": [],
+        "slope_open_intervals_exact": []
+      }
+    ],
+    "selected_model_value_at_L45": 159,
+    "one_simple_compatible_rule": "Vitality(L) = 58 + floor((23*(L-1) + 2)/10)",
+    "value_sequence_at_target_levels": {
+      "1": 58,
+      "5": 67,
+      "10": 78,
+      "12": 83
+    },
+    "rule_limit": "This is one rational-slope witness. Neither the exact slope nor all later integer values are measured directly. The selected Lv45 value requires the shared affine floor family and the stated PERI and Ferryn equipment/Ability matches."
+  },
+  "Frenzy": {
+    "observed_continuous_early_l1_l12_gain": "+1 at each of the first 11 level transitions.",
+    "observed_scattered_later_levels": {
+      "14": 1,
+      "16": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "25": 1,
+      "26": 1,
+      "29": 1,
+      "30": 1,
+      "31": 1,
+      "35": 1,
+      "37": 1,
+      "38": 1,
+      "45": 1
+    },
+    "PERI_L35_intrinsic_under_both_gear_states_matching_buff": 45,
+    "Vindice_candidates_from_half_offhand_and_gear_without_GS_formula": [
+      [
+        158,
+        54
+      ],
+      [
+        159,
+        55
+      ]
+    ],
+    "choice_with_Vitality_projection": {
+      "L45_Vitality": 159,
+      "L45_Frenzy": 55
+    },
+    "if_plus1_on_every_level_through_45": {
+      "base_Frenzy": 11,
+      "levels_1_5_10_12": {
+        "1": 11,
+        "5": 15,
+        "10": 20,
+        "12": 22
+      },
+      "Fits_PERI_L35": true
+    },
+    "if_affine_growth_with_rounding_and_available_logs": [
+      {
+        "Frenzy1": 9,
+        "number_of_compatible_late_log_placements": 3,
+        "one_cumulative_witness": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8,
+          "9": 9,
+          "10": 10,
+          "11": 11,
+          "12": 12,
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "17": 18,
+          "18": 19,
+          "19": 20,
+          "20": 21,
+          "21": 22,
+          "23": 24,
+          "24": 25,
+          "25": 26,
+          "27": 28,
+          "28": 29,
+          "29": 30,
+          "30": 31,
+          "33": 35,
+          "34": 36,
+          "35": 37,
+          "36": 38,
+          "37": 39,
+          "43": 45,
+          "44": 46
+        },
+        "slope_open_interval_for_that_witness": [
+          "19/18",
+          "16/15"
+        ]
+      },
+      {
+        "Frenzy1": 10,
+        "number_of_compatible_late_log_placements": 6,
+        "one_cumulative_witness": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8,
+          "9": 9,
+          "10": 10,
+          "11": 11,
+          "12": 12,
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "17": 17,
+          "18": 18,
+          "19": 19,
+          "20": 20,
+          "21": 21,
+          "23": 23,
+          "24": 24,
+          "25": 25,
+          "27": 27,
+          "28": 28,
+          "29": 29,
+          "30": 30,
+          "33": 34,
+          "34": 35,
+          "35": 36,
+          "36": 37,
+          "37": 38,
+          "43": 44,
+          "44": 45
+        },
+        "slope_open_interval_for_that_witness": [
+          "1",
+          "31/30"
+        ]
+      },
+      {
+        "Frenzy1": 11,
+        "number_of_compatible_late_log_placements": 1,
+        "one_cumulative_witness": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8,
+          "9": 9,
+          "10": 10,
+          "11": 11,
+          "12": 12,
+          "13": 13,
+          "14": 14,
+          "15": 15,
+          "17": 17,
+          "18": 18,
+          "19": 19,
+          "20": 20,
+          "21": 21,
+          "23": 23,
+          "24": 24,
+          "25": 25,
+          "27": 27,
+          "28": 28,
+          "29": 29,
+          "30": 30,
+          "33": 33,
+          "34": 34,
+          "35": 35,
+          "36": 36,
+          "37": 37,
+          "43": 43,
+          "44": 44
+        },
+        "slope_open_interval_for_that_witness": [
+          "43/44",
+          "45/44"
+        ]
+      },
+      {
+        "Frenzy1": 12,
+        "number_of_compatible_late_log_placements": 6,
+        "one_cumulative_witness": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8,
+          "9": 9,
+          "10": 10,
+          "11": 11,
+          "12": 11,
+          "13": 12,
+          "14": 13,
+          "15": 14,
+          "17": 16,
+          "18": 17,
+          "19": 18,
+          "20": 19,
+          "21": 20,
+          "23": 22,
+          "24": 23,
+          "25": 24,
+          "27": 26,
+          "28": 27,
+          "29": 28,
+          "30": 29,
+          "33": 32,
+          "34": 33,
+          "35": 34,
+          "36": 35,
+          "37": 36,
+          "43": 42,
+          "44": 43
+        },
+        "slope_open_interval_for_that_witness": [
+          "31/32",
+          "1"
+        ]
+      },
+      {
+        "Frenzy1": 13,
+        "number_of_compatible_late_log_placements": 3,
+        "one_cumulative_witness": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 7,
+          "8": 8,
+          "9": 9,
+          "10": 10,
+          "11": 11,
+          "12": 11,
+          "13": 12,
+          "14": 13,
+          "15": 14,
+          "17": 16,
+          "18": 17,
+          "19": 18,
+          "20": 19,
+          "21": 20,
+          "23": 22,
+          "24": 23,
+          "25": 24,
+          "27": 26,
+          "28": 27,
+          "29": 28,
+          "30": 29,
+          "33": 31,
+          "34": 32,
+          "35": 33,
+          "36": 34,
+          "37": 35,
+          "43": 41,
+          "44": 42
+        },
+        "slope_open_interval_for_that_witness": [
+          "17/18",
+          "21/22"
+        ]
+      }
+    ],
+    "previous_single_GS_remainder_branch": {
+      "assumptions": [
+        "Half offhand. Integer weapon cards. +70 Swift armor bonus, +264 Tarasos and +292 for both daggers."
+      ],
+      "its_pair": [
+        158,
+        54
+      ],
+      "current_result": "This branch is incompatible with the shared Vitality projection 159. The data could indicate a different historical set score aggregation, equipment term, or growth rule. The apparent F1=10 is not retained in the preferred shared model."
+    },
+    "remaining": "The full +1 sequence till Lv45, native server formula, missing belt tooltip and reconciliation of Vindice Gear Score are still open. An affine model alone plus the known late observations does not fix F1."
+  },
+  "sources": {
+    "early_and_mid_HP": {
+      "file": "assassin-level10-12-historical-hp-normalization.json",
+      "sha256": "73cbc424dae1fd65fcb7c6bf4cb6887011c2b382be7c12375b7d8affbb3c5852"
+    },
+    "historical_late_Ferryn_deltas": {
+      "file": "assassin-ferryn-sep-oct2018-later-frenzy-growth.json",
+      "sha256": "d625d06938d461aae63731fae6bb790df3b6075ec8f691e4ae83a6cec4d22791"
+    },
+    "additional_Ferryn_deltas": {
+      "file": "assassin-ferryn-oct-dec2018-additional-frenzy-growth.json",
+      "sha256": "90e8104204af122c0e8ff0bf57562881ff6677c48414ed413b8c4641692ef50b"
+    },
+    "Ferryn_Level38": {
+      "file": "assassin-ferryn-level38-growth-log.json",
+      "sha256": "27fe4c89ebeb2dda9760fa5687b3f13ee52e8ca30b67e57dd8ce150a8a585b05"
+    },
+    "BlackFox_Level14": {
+      "file": "assassin-blackfox-aug2018-ability-selection-control.json",
+      "sha256": "a2e343117bde557512b1db631cb4aac9f244f53a046dd051a50b830eb4ff3563"
+    },
+    "Ari_Level15_16": {
+      "file": "assassin-ari-oct2018-level15-16-fighting-power-gear-control.json",
+      "sha256": "c1dfb516290dca4d3c3480a437908eaae1ff0b2ec0eef58b51ecdefb4b1b831b"
+    },
+    "Ferryn_Level21_HP": {
+      "file": "assassin-ferryn-level21-fighting-power-primary-calibration.json",
+      "sha256": "e93882499fe0aaa8bc0d6056b8d9e4d30df61e3900302d503414b61e43973c02"
+    },
+    "observed_PERI_equipment_and_buff_normalization": {
+      "file": "assassin-peri-lv35-frenzy-gear-normalization-20261119.json",
+      "sha256": "05de094608ea673cd64012f99f249cdb70b668723dbc37ae3e1d8325f32094e8"
+    },
+    "Vindice_two_hand_model": {
+      "file": "assassin-peri-vindice-offhand-joint-20261119.json",
+      "sha256": "4562f5e774e1c90ac4809be8a4b0e8c7e56f2cc5a17fda5a1a7230ab96a66acf"
+    }
+  }
+}

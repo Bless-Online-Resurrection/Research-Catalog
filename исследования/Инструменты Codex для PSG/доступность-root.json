@@ -1,0 +1,275 @@
+{
+  "date": "2026-11-09",
+  "method": "Session tool metadata and read-only catalog search; availability only, no runtime verification.",
+  "limitations": "Catalog search is not exhaustive. Empty result does not prove absence. Exposed tool does not prove service authentication, quota, license or tested Godot compatibility.",
+  "tool_groups": {
+    "apply_patch": 1,
+    "clock__curr_time": 1,
+    "create_goal": 1,
+    "exec_command": 1,
+    "get_goal": 1,
+    "image_gen__imagegen": 1,
+    "list_mcp_resource_templates": 1,
+    "list_mcp_resources": 1,
+    "mcp__artifact_session": 3,
+    "mcp__codex_app": 50,
+    "chatgpt_space": 38,
+    "codex_document": 3,
+    "hotline": 1,
+    "miro": 49,
+    "pets": 11,
+    "plugin_management": 6,
+    "safety_settings": 5,
+    "search_service": 1,
+    "sites": 25,
+    "mcp__node_repl": 3,
+    "mcp__pixellab": 122,
+    "read_mcp_resource": 1,
+    "update_goal": 1,
+    "view_image": 1,
+    "web__run": 1,
+    "write_stdin": 1
+  },
+  "queries": [
+    {
+      "query": "game development Godot Unity Unreal Blender",
+      "plugins": [
+        {
+          "id": "plugin_connector_1p_689987207de08191979cf68eca2941c6",
+          "name": "Sites",
+          "installed": true,
+          "status": "ENABLED",
+          "installation_policy": "INSTALLED_BY_DEFAULT",
+          "description": "Build and deploy websites with Sites. Use of Sites is subject to the ChatGPT Sites Terms (https://openai.com/policies/chatgpt-sites-terms/), and you are responsible for your website content."
+        },
+        {
+          "id": "Plugin_1e24c86b19248191a8c6abb5bc115819",
+          "name": "Databricks Genie",
+          "installed": false,
+          "status": "DISABLED_BY_ADMIN",
+          "installation_policy": "NOT_AVAILABLE",
+          "description": "Analyze Databricks data with Genie and manage AI/BI Dashboards."
+        },
+        {
+          "id": "plugin_connector_1p_32dba5a7095c8191adca04ee30276304",
+          "name": "OpenAI Developers",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Develop AI apps and agents with OpenAI best practices"
+        },
+        {
+          "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+          "name": "Redis",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Redis development best practices for data modeling, search, caching, connections, clustering, security, observability, and agent memory"
+        },
+        {
+          "id": "plugins~Plugin_60aea7460bd4819199fd97a9553a5e12",
+          "name": "Superpowers",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "An agentic skills framework & software development methodology that works: planning, TDD, debugging, and collaboration workflows."
+        },
+        {
+          "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+          "name": "Replit",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Replit turns your ideas into real, running web apps and websites, with no coding or setup required. Describe what you want in plain language and Replit's AI Agent builds a working app for you (frontend, backend, database, and auth as needed), then hosts it so you can use and share it right away. Keep the conversation going to refine and extend your app, ask how a feature works, or check whether it's ready to deploy. It's great for rapid prototyping, quick experiments, internal tools, and turning ideas into something you can actually run as fast as you can describe them."
+        },
+        {
+          "id": "plugin_connector_68df038e0ba48191908c8434991bbac2",
+          "name": "Figma",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Bring your Figma workflows for creating, reviewing, and implementing designs into your ChatGPT and Codex conversations. Send your product screens to Figma where they become editable layers using your designs system components. Share these designs and collaborate with your team, or send them back to Codex to implement the designs in your codebase. You can also create and edit polished decks in Figma Slides, or generate diagrams in FigJam."
+        },
+        {
+          "id": "plugin_asdk_app_69ef18c674308191a2f952431f91ea61",
+          "name": "Context7",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "LLMs rely on outdated or generic information about the libraries you use. You get outdated code examples based on year-old training data and hallucinated APIs that don't even exist.\n\nContext7 fetches up-to-date code examples and documentation right into your LLM's context. No tab-switching, no hallucinated APIs that don't exist, no outdated code generation."
+        },
+        {
+          "id": "plugin_asdk_app_693a0a79ffe48191901173077edcf914",
+          "name": "Lovable",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Lovable builds and edits full-stack web apps from natural language. Describe an app and Lovable creates a project, writes the TypeScript, Tailwind, and shadcn/ui code, and returns a live preview you can watch build. Follow-up messages refine the app, and you can inspect the generated code and diffs, add a PostgreSQL database and third-party connectors, manage reusable project knowledge and skills, and publish the finished app to a public URL."
+        },
+        {
+          "id": "plugin_asdk_app_69d3e5ee6a708191baa733f7b8931995",
+          "name": "Supabase",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Manage Supabase projects directly through ChatGPT. Execute SQL queries on PostgreSQL databases, design and modify table schemas, deploy serverless edge functions, and configure user authentication. Access real-time logs for debugging, create and apply database migrations, and manage development branches through natural language."
+        },
+        {
+          "id": "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9",
+          "name": "Webflow",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "The Webflow app connects your agents directly to your workspace. They can design, build, and manage sites and author, edit, and localize your CMS.  Built-in app skills let them ship custom code integrations, deploy web apps on  Webflow Cloud, and analyze site activity, performance, and AEO. \n\nNew capabilities ship continuously directly to the app, giving your agents superpowers to run your entire digital presence remotely, through Webflow."
+        },
+        {
+          "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+          "name": "Railway",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Use Railway from ChatGPT with the Railway App and Railway Skills. Create and launch apps, understand how they’re performing, manage your projects, and troubleshoot issues."
+        },
+        {
+          "id": "plugins_6a70fadd8f4881919c12bf1c3c81753b",
+          "name": "VillageSQL Skills",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Skills for VillageSQL including building extensions from scratch and porting PostgreSQL extensions to VillageSQL."
+        },
+        {
+          "id": "plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609",
+          "name": "Firecrawl",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Firecrawl helps users search the web, extract page and document content, discover structured data providers, and research developer documentation and scientific papers. It also supports browser interactions, multi-page crawls, structured research jobs, website change monitoring, and account credit-usage checks."
+        },
+        {
+          "id": "plugin_asdk_app_6aa240082b3c81919f204960ce7e0dc0",
+          "name": "ThoughtSpot SpotterCode",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Whether you're a developer building embedded analytics, a product leader shipping AI-powered features, or a data team managing a live data workflow, SpotterCode by ThoughtSpot is your AI pair programmer,  turning instructions into execution and delivering AI analytics and management that drive the business forward."
+        },
+        {
+          "id": "plugin_asdk_app_694638aebbec8191a888262fa0ea8561",
+          "name": "HG Insights - RGI",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "HG Insights - Revenue Growth Intelligence gives sales teams instant access to comprehensive prospect data. \nGet technology stacks, company firmographics, decision-maker contacts, IT spending insights, and contract intelligence for any company. \nSimply ask about a company by name or domain to uncover actionable sales intelligence powered by HG Insights data. \nRequires a RGI Developers or RGI Agents account from HG Insights."
+        }
+      ]
+    },
+    {
+      "query": "animation pixel art Aseprite",
+      "plugins": [
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Create images, videos and product ads with Higgsfield in ChatGPT. Start with an idea, a product photo or reference media, then use image and video models, ready-made presets and creative commands to bring it to life.\n\nWith Higgsfield, you can:\n\n• Generate images and videos from text or references. Explore different styles, create variations and animate still images.\n\n• Turn product photos into promotional visuals and short video ads. Try different looks and hooks with Marketing Studio.\n\n• Browse Viral effects and Marketing Studio presets with /effects, /product, /motion or /marketing-studio. Use creative commands such as /hero-shot and /reel-cover to start a specific workflow.\n\n• Use Genjutsu to transfer motion from a reference video or replace a subject or object in an existing clip using reference images.\n\n• Create an AI Influencer character, refine its appearance and use it as a reference for generated content.\n\n• Generate voiceovers from your text and choose a narration voice.\n\nConnect your Higgsfield account to get started."
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Runway lets users generate and edit images, videos, and audio directly from ChatGPT using their Runway account. Users can create images from text or edit an uploaded photo, animate images into video, make targeted edits to existing footage, expand videos to new aspect ratios, build multi-shot story videos and product marketing ads, localize an existing ad into another language, remove backgrounds, upscale media, convert video to HDR, generate music, sound effects, and spoken voiceover, author and run saved Runway workflows, browse recent assets, and check remaining credits and plan. All results are stored privately in the user's connected Runway workspace and rendered inline with a media viewer; purchases are completed on runway.com, never inside the chat."
+        },
+        {
+          "id": "plugin_connector_68df038e0ba48191908c8434991bbac2",
+          "name": "Figma",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Bring your Figma workflows for creating, reviewing, and implementing designs into your ChatGPT and Codex conversations. Send your product screens to Figma where they become editable layers using your designs system components. Share these designs and collaborate with your team, or send them back to Codex to implement the designs in your codebase. You can also create and edit polished decks in Figma Slides, or generate diagrams in FigJam."
+        }
+      ]
+    },
+    {
+      "query": "localization translation audio music",
+      "plugins": [
+        {
+          "id": "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc",
+          "name": "fal",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Generate and edit images, videos, audio, and 3D assets with fal."
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Import media, edit with Underlord, publish share links, and export transcripts or Premiere/Resolve timelines — from your agent."
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Create AI avatar videos, cinematic AI videos, and portraits that keep a person's face in any scene with HeyGen Image. Generate voiceovers with text-to-speech (TTS), clone a voice, and translate videos with HeyGen. Make UGC ads, product demos, explainers, training, and social videos for YouTube, TikTok, and Reels; dub videos with lip-sync; and clip long videos into shorts."
+        },
+        {
+          "id": "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9",
+          "name": "Webflow",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "The Webflow app connects your agents directly to your workspace. They can design, build, and manage sites and author, edit, and localize your CMS.  Built-in app skills let them ship custom code integrations, deploy web apps on  Webflow Cloud, and analyze site activity, performance, and AEO. \n\nNew capabilities ship continuously directly to the app, giving your agents superpowers to run your entire digital presence remotely, through Webflow."
+        },
+        {
+          "id": "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+          "name": "MagicPath",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "MagicPath is an Al design and prototyping tool for creating interactive websites, app interfaces, dashboards, and visual plans on a shared canvas. With the MagicPath plugin, describe what you want to make and turn your ideas, notes, or existing designs into editable work you can explore and refine.\n\nCreate a landing page, prototype an app, or design a dashboard with working interactions. Compare multiple Ul and UX design directions, refine layouts and content, and apply reusable themes for a consistent look. Turn meeting notes, product requirements, or a process into flowcharts, wireframes, user journeys, and workshop boards that make the next step easier to understand.\n\nMagicPath supports designers, product managers, founders, marketers, developers, educators, and teams planning how something should look or work. Keep related designs together in team projects and share links for review. In a coding environment with file access, adapt existing React Ul code into MagicPath or export React and TypeScript components to continue implementation in your app."
+        },
+        {
+          "id": "Plugin_52b7f269362c819190348f32a2f9e7a9",
+          "name": "Microsoft Power BI",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "Use Power BI, a Microsoft Fabric service, to explore reports, build visuals, and publish dashboards in your local desktop browser."
+        }
+      ]
+    },
+    {
+      "query": "Godot",
+      "plugins": []
+    },
+    {
+      "query": "Blender Aseprite Krita",
+      "plugins": []
+    },
+    {
+      "query": "PixelLab",
+      "plugins": []
+    },
+    {
+      "query": "Superpowers",
+      "plugins": [
+        {
+          "id": "plugins~Plugin_60aea7460bd4819199fd97a9553a5e12",
+          "name": "Superpowers",
+          "installed": false,
+          "status": "ENABLED",
+          "installation_policy": "AVAILABLE",
+          "description": "An agentic skills framework & software development methodology that works: planning, TDD, debugging, and collaboration workflows."
+        }
+      ]
+    }
+  ]
+}

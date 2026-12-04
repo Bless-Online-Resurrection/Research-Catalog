@@ -1,0 +1,153 @@
+{
+  "steam_build": 3910747,
+  "installed": {
+    "commit": "a4289470d154b5da514872131f796110d76f84d0",
+    "receipt": "J:/Relocated/Artifacts/Bless-Ranger-Focused-Fire-948-20261122/release-a4289470/installed-receipt.json",
+    "previous_commit": "611068db91d377535c112219fd63014a3326520e",
+    "changed_paths": [
+      "server/ranger_chain_effects.py"
+    ],
+    "focused_fire_launch_counts": {
+      "402252": 3,
+      "402253": 7,
+      "404052": 3,
+      "404053": 7
+    },
+    "direct_physical_armor_line": 1774,
+    "incoming_pvp_line": 1777,
+    "parry_subtraction_line": 1806,
+    "periodic_common_path_line": 1072
+  },
+  "reachability": {
+    "status": 730041,
+    "name": "item_Set_opt_PvP_0011_A",
+    "fixed_reduction_hp": 19,
+    "source_xml_line": 7299,
+    "status_english_line": 15354,
+    "cooked_set_sha256": "0e1a3659888988599d82cea4117fca4b2daa74719324cdbe05b4474cece694b9",
+    "cooked_set_bytes": 20816,
+    "decoded_sets": 130,
+    "decoded_effects": 243,
+    "decoded_set_references": 0,
+    "cooked_tables_scanned": 271,
+    "total_bytes": 32636890,
+    "numeric_encoding": "exact unsigned little-endian 32-bit literal",
+    "status_hits": [
+      {
+        "file": "AbnormalStatus_AbnormalStatusInfo.blinfo",
+        "count": 2,
+        "first_offset": 412448
+      }
+    ],
+    "positive_control": {
+      "cid": 7401520,
+      "status_table_count": 2,
+      "equipment_table_count": 1,
+      "equipment_table_offset": 138
+    },
+    "boundary": "A server-only source or unrecognized numeric encoding is outside the scan. The advertised equipment activation is absent from the exact set table."
+  },
+  "active_control": {
+    "attack": {
+      "cid": 401010,
+      "source_line": 2879,
+      "formula": "0.26*W + 0.22*FP + 0.57*L + 8",
+      "weapon_damage": [
+        29,
+        60
+      ],
+      "weapon_mean": 44.5,
+      "fighting_power": 695,
+      "level": 50,
+      "unmodified_damage_interval": [
+        196.94,
+        205
+      ],
+      "unmodified_damage_at_mean": 200.97,
+      "chain_percent": 0
+    },
+    "target": {
+      "armor": 5218,
+      "armor_origin": "Reference panel value from saved Rrr; verify panel with the low axe installed.",
+      "parry_amount": 50,
+      "source_axe": 11141001,
+      "source_axe_line": 39155,
+      "pvp_protection_node": 241152,
+      "status": 221122,
+      "status_xml_line": 418,
+      "pvp_protection_percent": 13
+    },
+    "assumptions": "Levels 50, q fixed at 3350/(3350+5218), defense r=0.87, no other effects, sufficient HP and separate ordinary and PARRY outcomes. Fixed illustrative inputs, no Steam footage claim.",
+    "formulas": {
+      "ordinary": "D*q*r",
+      "after_both": "max(0,D*q*r-P)",
+      "between": "max(0,D*q-P)*r",
+      "before_both": "max(0,D-P)*q*r"
+    },
+    "outputs": {
+      "ordinary": {
+        "point": 68,
+        "end_round_any": [
+          66,
+          70
+        ],
+        "with_intermediate_allowance": [
+          66,
+          70
+        ]
+      },
+      "parry_after_both": {
+        "point": 18,
+        "end_round_any": [
+          16,
+          20
+        ],
+        "with_intermediate_allowance": [
+          16,
+          20
+        ]
+      },
+      "parry_between": {
+        "point": 25,
+        "end_round_any": [
+          23,
+          26
+        ],
+        "with_intermediate_allowance": [
+          22,
+          26
+        ]
+      },
+      "parry_before_both": {
+        "point": 51,
+        "end_round_any": [
+          49,
+          53
+        ],
+        "with_intermediate_allowance": [
+          49,
+          53
+        ]
+      }
+    }
+  },
+  "periodic_replacement": {
+    "skill_cid": 1310200,
+    "status_cid": 321254,
+    "active_pvp_node": 241152,
+    "pvp_protection": 0.13,
+    "control_armor": 6338,
+    "ordinary_base": 1000,
+    "example_tick_base": 250,
+    "local_ordinary": 301,
+    "local_tick": 250,
+    "candidate_tick_pvp_only": 218,
+    "candidate_tick_armor_only": 86,
+    "candidate_tick_both": 75,
+    "current_rounding": "round halves to even. With final truncation the PvP-only result is 217."
+  },
+  "report": {
+    "name": "STEAM-3910747-PVP-ORDINARY-HIT.md",
+    "line": 667
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "scope": "Dedicated PvP damage modifiers; static source audit, not a measured maximum over all general combat effects",
+  "build": 3910747,
+  "raw_inventory_reference": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-pvp-damage-modifiers.json",
+  "source_hashes": {
+    "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "PartyInfo.xml": "94fa04e25824bf72ea50c96856f753a1ee2e1c17f1f41dfc6abcbab6d15b8d6a"
+  },
+  "status_count": 127,
+  "modifier_rows": 178,
+  "source_parameter_growth_rows": 42,
+  "equipment_named_modifier_rows": 133,
+  "equipment_named_unique_statuses": 83,
+  "named_sets_checked": 130,
+  "named_set_links_to_dedicated_pvp_statuses": [],
+  "item_xml_references_to_pvp_status_names": [
+    {
+      "root_tag": "LegendOptInfo",
+      "root_name": "item_speical_opt_common_007_2",
+      "child_tag": "LegendOptInfo",
+      "attribute": "code_name",
+      "value": "item_speical_opt_common_007_2"
+    },
+    {
+      "root_tag": "LegendOptInfo",
+      "root_name": "item_speical_opt_common_007_4",
+      "child_tag": "LegendOptInfo",
+      "attribute": "code_name",
+      "value": "item_speical_opt_common_007_4"
+    }
+  ],
+  "legend_option_pool_references": [],
+  "equipment_boundary": "No direct canonical named-set links or legend option pool paths found for the equipment-named PvP status families. Old effect definitions do not establish acquisition, obtainability or equipped stacking. Explicit instance options from persistence/server would require separate evidence.",
+  "class_rows": [
+    {
+      "class": "guardian",
+      "class_ru": "Страж",
+      "first_pvp_bonus_node": 103013,
+      "first_pvp_bonus_percent": 5,
+      "repeated_carriers_not_additional": [
+        103014,
+        103015,
+        103016,
+        103017
+      ],
+      "pvp_incoming_choice": {
+        "node_cid": 103019,
+        "display_field": "PvP_receive_deal_amplification",
+        "unsigned_display_percent": 15
+      },
+      "general_incoming_alternative": {
+        "node_cid": 103018,
+        "display_field": "receive_deal_amplification",
+        "unsigned_display_percent": 12
+      },
+      "pvp_outgoing_choice": {
+        "node_cid": 103076,
+        "display_field": "pvp_deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "general_outgoing_alternative": {
+        "node_cid": 103075,
+        "display_field": "deal_amplification",
+        "unsigned_display_percent": 10
+      },
+      "outgoing_sum_under_once_per_origin_model": 18
+    },
+    {
+      "class": "berserker",
+      "class_ru": "Берсерк",
+      "first_pvp_bonus_node": 241110,
+      "first_pvp_bonus_percent": 5,
+      "repeated_carriers_not_additional": [
+        241120,
+        241130,
+        241140,
+        241150
+      ],
+      "pvp_incoming_choice": {
+        "node_cid": 241152,
+        "display_field": "PvP_receive_deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "general_incoming_alternative": {
+        "node_cid": 241151,
+        "display_field": "receive_deal_amplification",
+        "unsigned_display_percent": 10
+      },
+      "pvp_outgoing_choice": {
+        "node_cid": 244152,
+        "display_field": "pvp_deal_amplification",
+        "unsigned_display_percent": 16
+      },
+      "general_outgoing_alternative": {
+        "node_cid": 244151,
+        "display_field": "deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "outgoing_sum_under_once_per_origin_model": 21
+    },
+    {
+      "class": "paladin",
+      "class_ru": "Паладин",
+      "first_pvp_bonus_node": 741110,
+      "first_pvp_bonus_percent": 5,
+      "repeated_carriers_not_additional": [
+        741120,
+        741130,
+        741140,
+        741150
+      ],
+      "pvp_incoming_choice": {
+        "node_cid": 741152,
+        "display_field": "PvP_receive_deal_amplification",
+        "unsigned_display_percent": 15
+      },
+      "general_incoming_alternative": {
+        "node_cid": 741151,
+        "display_field": "receive_deal_amplification",
+        "unsigned_display_percent": 12
+      },
+      "pvp_outgoing_choice": {
+        "node_cid": 744152,
+        "display_field": "pvp_deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "general_outgoing_alternative": {
+        "node_cid": 744151,
+        "display_field": "deal_amplification",
+        "unsigned_display_percent": 10
+      },
+      "outgoing_sum_under_once_per_origin_model": 18
+    },
+    {
+      "class": "ranger",
+      "class_ru": "Лучник",
+      "first_pvp_bonus_node": 450110,
+      "first_pvp_bonus_percent": 5,
+      "repeated_carriers_not_additional": [
+        450120,
+        450130,
+        450140,
+        450150
+      ],
+      "pvp_incoming_choice": {
+        "node_cid": 450152,
+        "display_field": "PvP_receive_deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "general_incoming_alternative": {
+        "node_cid": 450151,
+        "display_field": "receive_deal_amplification",
+        "unsigned_display_percent": 10
+      },
+      "pvp_outgoing_choice": {
+        "node_cid": 453152,
+        "display_field": "pvp_deal_amplification",
+        "unsigned_display_percent": 16
+      },
+      "general_outgoing_alternative": {
+        "node_cid": 453151,
+        "display_field": "deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "outgoing_sum_under_once_per_origin_model": 21
+    },
+    {
+      "class": "mage",
+      "class_ru": "Маг",
+      "first_pvp_bonus_node": 541110,
+      "first_pvp_bonus_percent": 5,
+      "repeated_carriers_not_additional": [
+        541120,
+        541130,
+        541140,
+        541150
+      ],
+      "pvp_incoming_choice": {
+        "node_cid": 541152,
+        "display_field": "PvP_receive_deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "general_incoming_alternative": {
+        "node_cid": 541151,
+        "display_field": "receive_deal_amplification",
+        "unsigned_display_percent": 10
+      },
+      "pvp_outgoing_choice": {
+        "node_cid": 544152,
+        "display_field": "pvp_deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "general_outgoing_alternative": {
+        "node_cid": 544151,
+        "display_field": "deal_amplification",
+        "unsigned_display_percent": 10
+      },
+      "outgoing_sum_under_once_per_origin_model": 18
+    },
+    {
+      "class": "assassin",
+      "class_ru": "Ассасин",
+      "first_pvp_bonus_node": 341110,
+      "first_pvp_bonus_percent": 5,
+      "repeated_carriers_not_additional": [
+        341120,
+        341130,
+        341140,
+        341150
+      ],
+      "pvp_incoming_choice": {
+        "node_cid": 341152,
+        "display_field": "PvP_receive_deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "general_incoming_alternative": {
+        "node_cid": 341151,
+        "display_field": "receive_deal_amplification",
+        "unsigned_display_percent": 10
+      },
+      "pvp_outgoing_choice": {
+        "node_cid": 344152,
+        "display_field": "pvp_deal_amplification",
+        "unsigned_display_percent": 16
+      },
+      "general_outgoing_alternative": {
+        "node_cid": 344151,
+        "display_field": "deal_amplification",
+        "unsigned_display_percent": 13
+      },
+      "outgoing_sum_under_once_per_origin_model": 21
+    }
+  ],
+  "party_effects": [
+    {
+      "party_info_cid": 104,
+      "status_cid": 120001044,
+      "min_party_members": 3,
+      "outgoing_percent": 3
+    },
+    {
+      "party_info_cid": 105,
+      "status_cid": 120001045,
+      "min_party_members": 5,
+      "outgoing_percent": 3,
+      "incoming_percent": -2.5
+    }
+  ],
+  "party_boundary": "Conditions require 3 or 5 party members. Same attack_R UI category; simultaneous stacking of both tiers not established by these rows.",
+  "direct_battle_skill_links_in_existing_crossref": 0,
+  "stacking_design_status": "Owner approved additive independent percentages within each dedicated PvP group after reviewing the inventory. Outgoing and incoming groups apply sequentially. Inherited duplicates and mutually exclusive choices are not additional simultaneous contributions. No new cap or general/PvP merged pool approved. Flat absorption after armor and percent reductions was subsequently approved; see flat_absorption_owner_decision.",
+  "once_per_origin_boundary": "+5% inherited copies are not independent earned bonuses under the existing reconstruction. Source rows repeat values; retail-server aggregation not claimed.",
+  "owner_stacking_decision": {
+    "date": "2026-11-23",
+    "source": "codex://threads/01a1f057-a1b7-7822-943d-ade350b5ca44",
+    "quote": "Ну вроде всё нормально по этим данным, фиксируй что складываем.",
+    "implementation_observed": false
+  },
+  "flat_absorption_owner_decision": {
+    "date": "2026-11-23",
+    "source": "codex://threads/01a1f057-a1b7-7822-943d-ade350b5ca44",
+    "rule": "max(0, damage_after_armor_and_percent_reductions - flat_absorption)",
+    "example": {
+      "after_armor": 500,
+      "pvp_reduction_percent": 20,
+      "after_percent": 400,
+      "flat_absorption": 19,
+      "result": 381
+    },
+    "legacy_minus_19_source_not_activated": true,
+    "other_stage_order_not_selected_by_this_decision": true,
+    "implementation_observed": false
+  }
+}

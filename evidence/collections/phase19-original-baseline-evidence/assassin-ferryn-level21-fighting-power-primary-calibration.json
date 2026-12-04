@@ -1,0 +1,451 @@
+{
+  "scope": "Independent August and September 2018 Steam observations, with conditionally matched 3910747 item and node tables. Historical panels relate effective stats to Fighting Power. Intrinsic starting values remain model-dependent.",
+  "source": {
+    "title": "Bless Assassin Play #9 Level 22 and getting ready for the dungeon.",
+    "uploader": "theidiothammer",
+    "date": "2018-09-24",
+    "url": "https://www.youtube.com/watch?v=yi9ITx0T6Ik&t=1884s",
+    "character": "Ferryn",
+    "class": "Assassin",
+    "level": 21,
+    "capture_resolution": [
+      1280,
+      720
+    ],
+    "timestamp_boundary": "Times use elapsed position from short archival clips and are approximate."
+  },
+  "ferryn_old_armor": {
+    "item_ids_by_slot": [
+      21420031,
+      21430022,
+      21430013,
+      21430014,
+      21430025,
+      21430016,
+      21530027
+    ],
+    "material_counts": {
+      "Light": 6,
+      "Medium": 1
+    },
+    "meticulous_set_400026_status_7410060": {
+      "pieces": 3,
+      "Agility": 11,
+      "Stability": 14,
+      "Gear Score": 21
+    },
+    "chest_replacement_direct": {
+      "Agility": -1,
+      "Vitality": -1,
+      "Physical Defense": 26,
+      "item_Gear_Score": 34
+    },
+    "chest_replacement_with_set": {
+      "Agility": -12,
+      "Fighting Power": -9,
+      "Gear Score": 13
+    },
+    "direct_check": "At 1875s the equipped old chest shows Meticulous (3/7), three-piece Agility +11, and Gear Score 240. New chest shows Gear Score 274 and Agility 11 versus 12. The swap raises panel Gear Score from 4143 to 4156. 274-240-21 equals 13."
+  },
+  "ferryn_new_armor": {
+    "row_fields": [
+      "item_id",
+      "Gear Score",
+      "Physical Defense",
+      "Agility",
+      "Vitality"
+    ],
+    "rows": [
+      [
+        21420041,
+        202,
+        150,
+        8,
+        8
+      ],
+      [
+        21420042,
+        168,
+        138,
+        7,
+        5
+      ],
+      [
+        21420043,
+        274,
+        184,
+        11,
+        11
+      ],
+      [
+        21420044,
+        270,
+        173,
+        9,
+        13
+      ],
+      [
+        21420045,
+        148,
+        80,
+        6,
+        7
+      ],
+      [
+        21420046,
+        183,
+        92,
+        9,
+        6
+      ],
+      [
+        21420047,
+        156,
+        103,
+        3,
+        8
+      ]
+    ],
+    "total_excluding_id": [
+      1401,
+      920,
+      53,
+      58
+    ],
+    "material_counts": {
+      "Light": 7
+    },
+    "defense": "floor(1.15 * displayed armor scalar sum) reproduces all eight states. The source of 1.15 remains open."
+  },
+  "identified_candidates_for_other_slots": {
+    "screenshot": "Two blue daggers with the same artwork, two green rings with the same artwork, necklace slot empty, Magic Defense 0 after all seven swaps.",
+    "rules": "Observed 2018 colors and equip level applied to 3910747 usable gear with item stats and no undisclosed GS source. Same icon requires one shared dagger icon. All considered rows have no socket, evolution or set bonus.",
+    "ring_cids_by_magic_defense": {
+      "49": [
+        31810001,
+        31810003,
+        31810005
+      ],
+      "0": [
+        31810013,
+        31810014
+      ]
+    },
+    "ring_stage_zero_GS_each": 107,
+    "ring_max_GS_each": 267,
+    "daggers_with_gs_before_rings": {
+      "11133001": {
+        "name": "Clever Dirk of the Traitor",
+        "icon": 6417,
+        "possible_GS_each_minmax": [
+          500,
+          674
+        ]
+      },
+      "11900003": {
+        "name": "Chocobear Dagger of Sweetness",
+        "icon": 6527,
+        "possible_GS_each_minmax": [
+          1473,
+          1808
+        ]
+      },
+      "50101103": {
+        "name": "Mysterious Wedge of the Harvester",
+        "icon": 6419,
+        "possible_GS_each_minmax": [
+          1317,
+          1491
+        ]
+      }
+    },
+    "unique_pair_under_source_match": {
+      "dagger_id_each": 50101103,
+      "dagger_stage_each": 0,
+      "ring_stage_each": 0,
+      "gear_score_check": "4249 = 1401 + 2*1317 + 2*107",
+      "dagger_Agility_each": 61,
+      "rings_Agility_and_Vitality": 0
+    },
+    "why": "Two 11133001 contribute at most 1348 besides at most 534 from two rings, below 2848 residual. Two 11900003 contribute at least 2946 besides at least 214 from rings, above residual. Two 50101103 fit exactly at stage 0, since the rings and daggers can only keep or increase GS.",
+    "limits": "The four tooltips of equipped daggers and rings were not exposed. This is a unique score match given historical availability under the final client equip and GS tables and matching icons."
+  },
+  "observations": {
+    "column_order": [
+      "Gear Score",
+      "Maximum Health",
+      "Fighting Power",
+      "Physical Defense",
+      "armor_Physical_Defense",
+      "armor_Vitality",
+      "armor_and_set_Agility",
+      "modeled_effective_Strength",
+      "modeled_effective_Agility",
+      "armor_FP_multiplier"
+    ],
+    "rows": [
+      [
+        4056,
+        6600,
+        246,
+        892,
+        776,
+        60,
+        62,
+        32,
+        318,
+        "1"
+      ],
+      [
+        4121,
+        6625,
+        247,
+        948,
+        825,
+        61,
+        63,
+        32,
+        319,
+        "1"
+      ],
+      [
+        4143,
+        6625,
+        246,
+        970,
+        844,
+        61,
+        62,
+        32,
+        318,
+        "1"
+      ],
+      [
+        4156,
+        6600,
+        237,
+        1000,
+        870,
+        60,
+        50,
+        32,
+        306,
+        "1"
+      ],
+      [
+        4189,
+        6575,
+        237,
+        1029,
+        895,
+        59,
+        50,
+        32,
+        306,
+        "1"
+      ],
+      [
+        4207,
+        6575,
+        237,
+        1041,
+        906,
+        59,
+        50,
+        32,
+        306,
+        "1"
+      ],
+      [
+        4230,
+        6575,
+        237,
+        1056,
+        919,
+        59,
+        50,
+        32,
+        306,
+        "1"
+      ],
+      [
+        4249,
+        6550,
+        246,
+        1058,
+        920,
+        58,
+        53,
+        29,
+        309,
+        "103/100"
+      ]
+    ]
+  },
+  "assassin_joint_Fighting_Power": {
+    "expression": "floor((a*effective_AGI + s*effective_STR) * m); m=1 or 1.03 at seven Light",
+    "prerequisites": [
+      "The canonical gear matches hold. Two +40 nodes are active in BlackFox. Any residual direct FP or percent modifier is zero.",
+      "Agility grows +2 and Strength +1 through Lv21. Strength starts at 9, with no added Strength except the Ferryn boots before their removal.",
+      "A shared linear Fighting Power conversion applies to the two scenes. The Final-2019 server-side conversion is not observed."
+    ],
+    "feasible_if_a_is_0_75": [
+      {
+        "agility_1": 13,
+        "strength_weight_half_open_interval": [
+          "25/88",
+          "37/128"
+        ]
+      },
+      {
+        "agility_1": 14,
+        "strength_weight_half_open_interval": [
+          "1/4",
+          "23/88"
+        ]
+      },
+      {
+        "agility_1": 15,
+        "strength_weight_half_open_interval": [
+          "7/32",
+          "5/22"
+        ]
+      }
+    ],
+    "if_both_weights_allowed_to_vary_nonnegative_and_Ferryn_has_0_40_80_ability_Agility": {
+      "0": [],
+      "40": [],
+      "80": [
+        {
+          "agility_1": 12,
+          "effective_agility_weight_open_interval": [
+            "123020/166963",
+            "149/200"
+          ]
+        },
+        {
+          "agility_1": 13,
+          "effective_agility_weight_open_interval": [
+            "61510/83121",
+            "397/527"
+          ]
+        },
+        {
+          "agility_1": 14,
+          "effective_agility_weight_open_interval": [
+            "123020/165521",
+            "397/522"
+          ]
+        },
+        {
+          "agility_1": 15,
+          "effective_agility_weight_open_interval": [
+            "6151/8240",
+            "110285/143891"
+          ]
+        },
+        {
+          "agility_1": 16,
+          "effective_agility_weight_open_interval": [
+            "79/105",
+            "10/13"
+          ]
+        },
+        {
+          "agility_1": 17,
+          "effective_agility_weight_open_interval": [
+            "237/310",
+            "155/202"
+          ]
+        }
+      ]
+    },
+    "integer_enumeration_bound": "With BlackFox effective a>520/721, s>=0, x<138 and equipment+growth+node A=162, A1<30 suffices. The 0..33 search includes that range. Each state contributes (FP/m-a*AGI)/STR <= s < ((FP+1)/m-a*AGI)/STR. Intersect all inequalities.",
+    "simple_solution": {
+      "weight_Agility": "3/4",
+      "weight_Strength": "1/4",
+      "intrinsic_Agility_1": 14,
+      "ferryn_ability_Agility": 80,
+      "levels_1_5_10_12": [
+        14,
+        22,
+        32,
+        36
+      ]
+    },
+    "limits": "Both characters support one common simple solution. Allowing free Agility and Strength weights leaves six integer starts, 12 through 17. If Agility weight is fixed at 0.75, there are three integer starts, 13 through 15. Ferryn has no directly exposed Abilities panel in the sampled gear scene."
+  },
+  "assassin_joint_Vitality": {
+    "observations": "BlackFox candidate Lv14 intrinsic Vitality 88 and +50 saved node. Ferryn maximum 6550 HP, armor Vitality 58 and model-matched rings/daggers with no Vitality.",
+    "after_subtracting_armor_ferryn_Vitality": 204,
+    "candidate_ferryn_Vitality_nodes": [
+      0,
+      50,
+      100
+    ],
+    "candidate_full_intrinsic_at_L21": 104,
+    "inferred_active_ability_Vitality": 100,
+    "shared_shape": "D[n]=floor(a*n+b). BlackFox observed +3 at Lv14 and 88 after correcting items and node gives base 58 in this family. No flat HP/VIT change outside known gear/tactic.",
+    "D20_possible_under_Lv1_to14_shape": [
+      45,
+      46
+    ],
+    "D20_required_by_ferryn_when_both_nodes_active": 46,
+    "D44_still_feasible": [
+      100,
+      101,
+      102
+    ],
+    "levels_1_5_10_12": [
+      58,
+      67,
+      78,
+      83
+    ],
+    "boundary": "This is a separate compatible sum at Lv21. It does not directly expose Ferryn Ability selections, impose the affine family, or narrow the Vindice belt without other data."
+  },
+  "primary_tooltips_3910747": {
+    "localization": {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+    },
+    "line_137": "Fighting Power is affected by Strength and Agility.",
+    "limits": "The client localization confirms the two operands and omits their numeric weights."
+  },
+  "sources": {
+    "ferryn_gear_sequence": {
+      "file": "assassin-level21-sep2018-ferryn-vitality-hp-20261119.json",
+      "sha256": "ce7a5eba3e197c9d932aa90989376659d50c2961d16229bcb29503214c58a3e9"
+    },
+    "blackfox_gear_control": {
+      "file": "assassin-blackfox-level14-equipment-fighting-power-agi-boundary.json",
+      "sha256": "ed93cde4900cd30f9a4a2a8ce9d0147c0427619fb57d08e848a2f7ef6e09b5cb"
+    },
+    "blackfox_saved_tactic": {
+      "file": "assassin-blackfox-aug2018-ability-selection-control.json",
+      "sha256": "a2e343117bde557512b1db631cb4aac9f244f53a046dd051a50b830eb4ff3563"
+    },
+    "items": {
+      "file": "../phase6-original-equipment-bridge/equipment-source-index.json",
+      "sha256": "384c46b04d1dc40b90637220ce58e1b990875126a25f89870a7007573f40f68e"
+    },
+    "item_names": {
+      "file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG",
+      "sha256": "f46617387b67f562c6d963dc0386b280249f20dc0ec0985a78f1b1daedb2648b"
+    },
+    "sets": {
+      "file": "../phase17-original-equipment-sets/original-equipment-set-effects.json",
+      "sha256": "8ea8d13f9f2dd7f2b15882a3779b0d45cce6d46d21d1e083e9e4cfc1073ddac5"
+    },
+    "node_table": {
+      "file": "../phase7-original-node-cache/original-parameter-growth-cooked-inputs.json",
+      "sha256": "2fdd8b16e6b941648edd6e58faa9ae43873e491b629f5594d7d4a50ee6076f8e"
+    }
+  },
+  "frames": {
+    "item_comparisons": {
+      "file": "assassin-ferryn-level21-light-set-compared-cards.png",
+      "sha256": "377d14e7a2d4e25edb1a90e52f33dd7cb17fb603970872d81f14052906f13a0e"
+    }
+  }
+}

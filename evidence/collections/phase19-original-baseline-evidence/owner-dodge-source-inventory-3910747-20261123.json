@@ -1,0 +1,2409 @@
+{
+  "build": 3910747,
+  "scope": "Dodge source inventory for owner balance discussion; direct rating and direct chance distinguished",
+  "source_sha256": {
+    "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  },
+  "owner_curve_target": {
+    "total_cap_percent": 50,
+    "one_third_investment_target_percent": 25,
+    "cap_should_require_extreme_investment": true,
+    "permanent_vs_temporary_cap_scope_not_resolved": true,
+    "investment_metric_not_selected": true,
+    "rating_threshold_not_selected": true,
+    "food_as_part_of_investment_cost": true,
+    "food_direct_bonus_and_cap_temporarily_retained": true
+  },
+  "runes_base_level_1": [
+    {
+      "item_cid": 9950324,
+      "name": "Weathered Wind Spirit",
+      "grade": "uncommon",
+      "dodge_rating": 19,
+      "vitality": 6,
+      "rune_cid": 10101,
+      "socket": "wind_socket_01"
+    },
+    {
+      "item_cid": 9950336,
+      "name": "Vivid Wind Spirit",
+      "grade": "rare",
+      "dodge_rating": 34,
+      "vitality": 11,
+      "rune_cid": 10201,
+      "socket": "wind_socket_01"
+    },
+    {
+      "item_cid": 9950348,
+      "name": "Mysterious Wind Spirit",
+      "grade": "epic",
+      "dodge_rating": 40,
+      "vitality": 14,
+      "rune_cid": 10301,
+      "socket": "wind_socket_01"
+    }
+  ],
+  "named_sets": [
+    {
+      "set_cid": 100071,
+      "code": "Dungeon_Item_Set_05_A",
+      "name": "Sagacious Armor of Dimension",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410430,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410440,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100075,
+      "code": "Dungeon_Item_Set_05_E",
+      "name": "Swift Armor of Dimension",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410410,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410420,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100076,
+      "code": "Dungeon_Item_Set_05_F",
+      "name": "Elaborate Armor of Dimension",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410470,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410480,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100081,
+      "code": "Dungeon_Item_Set_051_A",
+      "name": "Sagacious Armor of Dimension",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410430,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410440,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100085,
+      "code": "Dungeon_Item_Set_051_E",
+      "name": "Swift Armor of Dimension",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410410,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410420,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100086,
+      "code": "Dungeon_Item_Set_051_F",
+      "name": "Elaborate Armor of Dimension",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410470,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410480,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100091,
+      "code": "Dungeon_Item_Set_06_A",
+      "name": "Astute Armor of Animosity",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410430,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410440,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100095,
+      "code": "Dungeon_Item_Set_06_E",
+      "name": "Furtive Armor of Animosity",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410410,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410420,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100096,
+      "code": "Dungeon_Item_Set_06_F",
+      "name": "Precise Armor of Animosity",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410470,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410480,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100101,
+      "code": "Dungeon_Item_Set_061_A",
+      "name": "Astute Armor of Animosity",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410430,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410440,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100105,
+      "code": "Dungeon_Item_Set_061_E",
+      "name": "Furtive Armor of Animosity",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410410,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410420,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100106,
+      "code": "Dungeon_Item_Set_061_F",
+      "name": "Precise Armor of Animosity",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410470,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410480,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100111,
+      "code": "Dungeon_Item_Set_07_A",
+      "name": "Astute Armor of the Tide",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410430,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410440,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100115,
+      "code": "Dungeon_Item_Set_07_E",
+      "name": "Subtle Armor of the Tide",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410410,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410420,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100116,
+      "code": "Dungeon_Item_Set_07_F",
+      "name": "Precise Armor of the Tide",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410470,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410480,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100121,
+      "code": "Dungeon_Item_Set_071_A",
+      "name": "Astute Armor of the Tide",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410430,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410440,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100125,
+      "code": "Dungeon_Item_Set_071_E",
+      "name": "Subtle Armor of the Tide",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410410,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410420,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100126,
+      "code": "Dungeon_Item_Set_071_F",
+      "name": "Precise Armor of the Tide",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410470,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410480,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100131,
+      "code": "Dungeon_Item_Set_08_A",
+      "name": "Astute Armor of the Abyss",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410430,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410440,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100135,
+      "code": "Dungeon_Item_Set_08_E",
+      "name": "Subtle Armor of the Abyss",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410410,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410420,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100136,
+      "code": "Dungeon_Item_Set_08_F",
+      "name": "Precise Armor of the Abyss",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410470,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410480,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100141,
+      "code": "Dungeon_Item_Set_081_A",
+      "name": "Astute Armor of the Abyss",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410430,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410440,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100145,
+      "code": "Dungeon_Item_Set_081_E",
+      "name": "Subtle Armor of the Abyss",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410410,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410420,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 100146,
+      "code": "Dungeon_Item_Set_081_F",
+      "name": "Precise Armor of the Abyss",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410470,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410480,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400031,
+      "code": "Dungeon_Item_Set_A_002",
+      "name": "Novel Armor Set of Immortality",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        23
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410100,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "17",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400035,
+      "code": "Dungeon_Item_Set_E_002",
+      "name": "Clever Armor Set of Immortality",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        23
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410090,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "17",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400036,
+      "code": "Dungeon_Item_Set_F_002",
+      "name": "Prudent Armor Set of Immortality",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        23
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410120,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "17",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400051,
+      "code": "Dungeon_Item_Set_A_004",
+      "name": "Astute Armor Set of the Rider",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        37
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410220,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "27",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400055,
+      "code": "Dungeon_Item_Set_E_004",
+      "name": "Furtive Armor Set of the Rider",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        37
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410210,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "27",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400056,
+      "code": "Dungeon_Item_Set_F_004",
+      "name": "Precise Armor Set of the Rider",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        37
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410240,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "27",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400057,
+      "code": "Dungeon_Item_Set_A_041",
+      "name": "Astute Armor Set of the Rider",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        37
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410220,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "27",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400061,
+      "code": "Dungeon_Item_Set_E_041",
+      "name": "Furtive Armor Set of the Rider",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        37
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410210,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "27",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400062,
+      "code": "Dungeon_Item_Set_F_041",
+      "name": "Precise Armor Set of the Rider",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        37
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410240,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "27",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400091,
+      "code": "Dungeon_Item_Set_A_006",
+      "name": "Sagacious Armor of Dimension",
+      "recommended_classes": [
+        "mage"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410430,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410440,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400095,
+      "code": "Dungeon_Item_Set_E_006",
+      "name": "Swift Armor of Dimension",
+      "recommended_classes": [
+        "assassin"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410410,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410420,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "set_cid": 400096,
+      "code": "Dungeon_Item_Set_F_006",
+      "name": "Elaborate Armor of Dimension",
+      "recommended_classes": [
+        "ranger"
+      ],
+      "minimum_levels": [
+        45
+      ],
+      "effects": [
+        {
+          "pieces": 4,
+          "status_cid": 7410470,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        },
+        {
+          "pieces": 7,
+          "status_cid": 7410480,
+          "modifiers": [
+            {
+              "param_type": "dodge_rating",
+              "param_change_type": "inc",
+              "value": "37",
+              "modifyHPorMP": "true"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "parameter_growth_dodge_rows": [
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "451072",
+        "paramgrowth_code_name": "Ranger_Parameter_Growth_Page1_Select_Node_07_Option_02",
+        "paramgrowth_description": "· 회피 160 증가",
+        "attach_abnormal": "Ranger_Parameter_Growth_Page1_Select_Node_07_Option_02"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "160"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "451110",
+        "paramgrowth_code_name": "Ranger_Parameter_Growth_Page1_Node_11",
+        "paramgrowth_description": "· 회피 80 증가",
+        "attach_abnormal": "Ranger_Parameter_Growth_Page1_Node_11"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "453040",
+        "paramgrowth_code_name": "Ranger_Parameter_Growth_Page3_Node_04",
+        "paramgrowth_description": "· 회피 40 증가",
+        "attach_abnormal": "Ranger_Parameter_Growth_Page3_Node_04"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "40"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "520072",
+        "paramgrowth_code_name": "mage_parameter_page2_node07_op2_paramgrowth",
+        "paramgrowth_description": "· 회피 160 증가",
+        "attach_abnormal": "nil"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "160"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "520110",
+        "paramgrowth_code_name": "mage_parameter_page2_node11_paramgrowth",
+        "paramgrowth_description": "· 회피 80 증가",
+        "attach_abnormal": "mage_parameter_page2_node11_paramgrowth"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "540040",
+        "paramgrowth_code_name": "mage_parameter_page4_node04_paramgrowth",
+        "paramgrowth_description": "· 회피 40 증가",
+        "attach_abnormal": "mage_parameter_page4_node04_paramgrowth"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "40"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "100024",
+        "paramgrowth_code_name": "guardian_parameter_02_05_paramgrowth",
+        "paramgrowth_description": "· 회피 40 증가",
+        "attach_abnormal": "guardian_parameter_page2_node05_paramgrowth"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "40"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "100028",
+        "paramgrowth_code_name": "guardian_parameter_02_07_op2_paramgrowth",
+        "paramgrowth_description": "· 회피 160 증가",
+        "attach_abnormal": "nil"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "160"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "100032",
+        "paramgrowth_code_name": "guardian_parameter_02_11_paramgrowth",
+        "paramgrowth_description": "· 회피 80 증가",
+        "attach_abnormal": "guardian_parameter_page2_node11_paramgrowth"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "100052",
+        "paramgrowth_code_name": "guardian_parameter_03_12_paramgrowth",
+        "paramgrowth_description": "· 회피 80 증가",
+        "attach_abnormal": "guardian_parameter_page3_node12_paramgrowth"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "100061",
+        "paramgrowth_code_name": "guardian_parameter_04_04_paramgrowth",
+        "paramgrowth_description": "· 회피 40 증가",
+        "attach_abnormal": "guardian_parameter_page4_node04_paramgrowth"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "40"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "220050",
+        "paramgrowth_code_name": "berserker_parameter_page2_node05_paramgrowth",
+        "paramgrowth_description": "· 회피 40 증가",
+        "attach_abnormal": "berserker_parameter_page2_node05_paramgrowth"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "40"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "220072",
+        "paramgrowth_code_name": "berserker_parameter_page2_node07_op2_paramgrowth",
+        "paramgrowth_description": "· 회피 160 증가",
+        "attach_abnormal": "nil"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "160"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "230120",
+        "paramgrowth_code_name": "berserker_parameter_page3_node12_paramgrowth",
+        "paramgrowth_description": "· 회피 80 증가",
+        "attach_abnormal": "berserker_parameter_page3_node12_paramgrowth"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "320072",
+        "paramgrowth_code_name": "Assassin_Parameter_Growth_Page1_Select_Node_07_Option_02",
+        "paramgrowth_description": "· 회피 160 증가",
+        "attach_abnormal": "Assassin_Parameter_Growth_Page1_Select_Node_07_Option_02"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "160"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "320110",
+        "paramgrowth_code_name": "Assassin_Parameter_Growth_Page1_Node_11",
+        "paramgrowth_description": "· 회피 80 증가",
+        "attach_abnormal": "Assassin_Parameter_Growth_Page1_Node_11"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "80"
+        }
+      ]
+    },
+    {
+      "tag": "parameterGrowthInfo",
+      "attributes": {
+        "paramgrowth_id": "340040",
+        "paramgrowth_code_name": "Assassin_Parameter_Growth_Page3_Node_04",
+        "paramgrowth_description": "· 회피 40 증가",
+        "attach_abnormal": "Assassin_Parameter_Growth_Page3_Node_04"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "40"
+        }
+      ]
+    }
+  ],
+  "stat_level_dodge_rows_not_all_acquisition_paths_confirmed": [
+    {
+      "tag": "statLevelInfo",
+      "attributes": {
+        "stat_id": "300001",
+        "stat_code_name": "assassin_dodge_rating",
+        "stat_local_name": "$*statLevelInfo-assassin_dodge_rating-stat_local_name",
+        "enable_icon_index": "230266",
+        "disable_icon_index": "230317",
+        "pc_level": "45"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "40"
+        },
+        {
+          "param_type": "dodge_rating",
+          "value": "80"
+        },
+        {
+          "param_type": "dodge_rating",
+          "value": "120"
+        },
+        {
+          "param_type": "dodge_rating",
+          "value": "160"
+        },
+        {
+          "param_type": "dodge_rating",
+          "value": "200"
+        }
+      ]
+    },
+    {
+      "tag": "statLevelInfo",
+      "attributes": {
+        "stat_id": "400001",
+        "stat_code_name": "ranger_dodge_rating",
+        "stat_local_name": "$*statLevelInfo-ranger_dodge_rating-stat_local_name",
+        "enable_icon_index": "230266",
+        "disable_icon_index": "230317",
+        "pc_level": "45"
+      },
+      "rating_rows": [
+        {
+          "param_type": "dodge_rating",
+          "value": "40"
+        },
+        {
+          "param_type": "dodge_rating",
+          "value": "80"
+        },
+        {
+          "param_type": "dodge_rating",
+          "value": "120"
+        },
+        {
+          "param_type": "dodge_rating",
+          "value": "160"
+        },
+        {
+          "param_type": "dodge_rating",
+          "value": "200"
+        }
+      ]
+    }
+  ],
+  "class_weight_full_seven_piece_chance_examples": [
+    {
+      "attributes": {
+        "abnormal_status_id": "413126",
+        "name": "CB2_ranger_equipment_bonus_17",
+        "name_k": "$*abnormalStatusInfo-CB2_ranger_equipment_bonus_17-name_k",
+        "description_k": "$*abnormalStatusInfo-CB2_ranger_equipment_bonus_17-description_k",
+        "icon_index": "230123",
+        "cool_time": "0",
+        "buff_debuff_type": "system",
+        "group_code": "nil",
+        "duration": "0",
+        "period": "0",
+        "is_target_unconscious": "false",
+        "icon_show_type": "self",
+        "show_in_RaidFrame": "show"
+      },
+      "dodge_modifiers": [
+        {
+          "param_type": "dodge_chance",
+          "param_change_type": "inc",
+          "value": "0.03",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    {
+      "attributes": {
+        "abnormal_status_id": "350170",
+        "name": "assassin_medium_armor_bonus_07",
+        "name_k": "$*abnormalStatusInfo-assassin_medium_armor_bonus_07-name_k",
+        "description_k": "$*abnormalStatusInfo-assassin_medium_armor_bonus_07-description_k",
+        "icon_index": "230144",
+        "cool_time": "0",
+        "buff_debuff_type": "system",
+        "group_code": "nil",
+        "duration": "0",
+        "period": "0",
+        "is_target_unconscious": "false",
+        "icon_show_type": "self",
+        "show_in_RaidFrame": "show"
+      },
+      "dodge_modifiers": [
+        {
+          "param_type": "dodge_chance",
+          "param_change_type": "inc",
+          "value": "0.03",
+          "modifyHPorMP": "true"
+        }
+      ]
+    },
+    {
+      "attributes": {
+        "abnormal_status_id": "440016",
+        "name": "Mage_equipment_bonus_01_7",
+        "name_k": "$*abnormalStatusInfo-Mage_equipment_bonus_01_7-name_k",
+        "description_k": "$*abnormalStatusInfo-Mage_equipment_bonus_01_7-description_k",
+        "icon_index": "230102",
+        "cool_time": "0",
+        "buff_debuff_type": "system",
+        "group_code": "nil",
+        "duration": "0",
+        "period": "0",
+        "is_target_unconscious": "false",
+        "icon_show_type": "self",
+        "show_in_RaidFrame": "show"
+      },
+      "dodge_modifiers": [
+        {
+          "param_type": "dodge_chance",
+          "param_change_type": "inc",
+          "value": "0.03",
+          "modifyHPorMP": "true"
+        }
+      ]
+    }
+  ],
+  "combat_chance_examples": [
+    {
+      "name": "Withstand Tactic",
+      "kind": "stance_passive",
+      "stance_cid": 300020,
+      "source": {
+        "attributes": {
+          "abnormal_status_id": "1350050",
+          "name": "Assassin_stance02_passive_abnormal",
+          "name_k": "$*abnormalStatusInfo-Assassin_stance02_passive_abnormal-name_k",
+          "description_k": "$*abnormalStatusInfo-Assassin_stance02_passive_abnormal-description_k",
+          "icon_index": "0",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "0",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "none",
+          "show_in_RaidFrame": "show"
+        },
+        "dodge_modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.1",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "value_note": "+10 percentage points at base; upgrade status definitions reach +15; availability of highest ranks not recomputed"
+    },
+    {
+      "name": "Vengeful Arrow",
+      "kind": "timed_skill_buff",
+      "skill_cid": 405070,
+      "source": {
+        "attributes": {
+          "abnormal_status_id": "4004326",
+          "name": "Stance_E_StanceSkill_01_QTESkill_06_VictoryShot_Critical_node_00",
+          "name_k": "$*abnormalStatusInfo-Stance_E_StanceSkill_01_QTESkill_06_VictoryShot_Critical_node_00-name_k",
+          "description_k": "$*abnormalStatusInfo-Stance_E_StanceSkill_01_QTESkill_06_VictoryShot_Critical_node_00-description_k",
+          "icon_index": "1663",
+          "cool_time": "0",
+          "buff_debuff_type": "buffType",
+          "group_code": "nil",
+          "duration": "5",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "show"
+        },
+        "dodge_modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.1",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "value_note": "+10 percentage points for 5 seconds at base; table upgrades reach +22.5, not all-rank reachability claimed"
+    },
+    {
+      "name": "Smoke Bomb: Enhancement Ⅱ",
+      "kind": "area_conditional_skill",
+      "skill_cid": 440630,
+      "tooltip": "<font color='#8cd512'>Non-Chain Skill</font><br><br>Releases a smoke cloud, reducing the Movement Speed of enemies in the smoke by 15%.<br><br>Increases the caster's Dodge rate by 15% while in the smoke.",
+      "source": {
+        "attributes": {
+          "abnormal_status_id": "4040630",
+          "name": "NonStance_G_SmokeBomb_DodgePower_Middle_01",
+          "name_k": "$*abnormalStatusInfo-NonStance_G_SmokeBomb_DodgePower_Middle_01-name_k",
+          "description_k": "$*abnormalStatusInfo-NonStance_G_SmokeBomb_DodgePower_Middle_01-description_k",
+          "icon_index": "1648",
+          "cool_time": "0",
+          "buff_debuff_type": "buffType",
+          "group_code": "nil",
+          "duration": "0",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "show"
+        },
+        "dodge_modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.15",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "value_note": "+15 percentage points while caster remains inside smoke at base; not permanent equipment stat"
+    }
+  ],
+  "agility_source": "Client tooltip states Dodge affected by Agility. Historical Assassin controls support floor(0.35*Agility) plus independent bonuses conditionally; not a confirmed universal six-class coefficient.",
+  "legacy_boundary": "AbnormalStatusInfo has 37 dodge_rating and 200 dodge_chance modifier rows. Definition alone does not prove active source or all effects can coexist. Unlinked legacy 50/60/80% status definitions not counted as usable combat bonuses.",
+  "runtime_or_loot_availability_verified": false,
+  "food_sources_with_direct_item_attach_links": [
+    {
+      "item_cid": 9910206,
+      "item_code": "V2craft_food_pancake_saffron",
+      "name": "Saffron Pancake",
+      "minimum_level": 1,
+      "item_grade": "uncommon",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640028",
+          "name": "food_effect_pancake_saffron",
+          "name_k": "$*abnormalStatusInfo-food_effect_pancake_saffron-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_pancake_saffron-description_k",
+          "icon_index": "410107",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.05",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9910221,
+      "item_code": "V2craft_food_chocolatecake_saffron",
+      "name": "Saffron Chocolate Cake",
+      "minimum_level": 1,
+      "item_grade": "uncommon",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640043",
+          "name": "food_effect_chocolatecake_saffron",
+          "name_k": "$*abnormalStatusInfo-food_effect_chocolatecake_saffron-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_chocolatecake_saffron-description_k",
+          "icon_index": "410111",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.07",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9910233,
+      "item_code": "V2craft_food_fruitspudding_saffron",
+      "name": "Saffron Pudding",
+      "minimum_level": 1,
+      "item_grade": "uncommon",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640055",
+          "name": "food_effect_fruitspudding_saffron",
+          "name_k": "$*abnormalStatusInfo-food_effect_fruitspudding_saffron-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_fruitspudding_saffron-description_k",
+          "icon_index": "410120",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.095",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9910242,
+      "item_code": "V2craft_food_pancake_saffron_lv2",
+      "name": "Fluffy Saffron Pancake",
+      "minimum_level": 1,
+      "item_grade": "rare",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640064",
+          "name": "food_effect_pancake_saffron_lv2",
+          "name_k": "$*abnormalStatusInfo-food_effect_pancake_saffron_lv2-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_pancake_saffron_lv2-description_k",
+          "icon_index": "410107",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.159",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9910257,
+      "item_code": "V2craft_food_chocolatecake_saffron_lv2",
+      "name": "Sweet Saffron Chocolate Cake",
+      "minimum_level": 1,
+      "item_grade": "rare",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640079",
+          "name": "food_effect_chocolatecake_saffron_lv2",
+          "name_k": "$*abnormalStatusInfo-food_effect_chocolatecake_saffron_lv2-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_chocolatecake_saffron_lv2-description_k",
+          "icon_index": "410111",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.198",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9910269,
+      "item_code": "V2craft_food_fruitspudding_saffron_lv2",
+      "name": "Sweet Saffron Pudding",
+      "minimum_level": 1,
+      "item_grade": "rare",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640091",
+          "name": "food_effect_fruitspudding_saffron_lv2",
+          "name_k": "$*abnormalStatusInfo-food_effect_fruitspudding_saffron_lv2-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_fruitspudding_saffron_lv2-description_k",
+          "icon_index": "410120",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.241",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9910278,
+      "item_code": "V2craft_food_pancake_saffron_lv3",
+      "name": "Fluffy Special Saffron Pancake",
+      "minimum_level": 1,
+      "item_grade": "epic",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640100",
+          "name": "food_effect_pancake_saffron_lv3",
+          "name_k": "$*abnormalStatusInfo-food_effect_pancake_saffron_lv3-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_pancake_saffron_lv3-description_k",
+          "icon_index": "410107",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.198",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9910293,
+      "item_code": "V2craft_food_chocolatecake_saffron_lv3",
+      "name": "Sweet Special Saffron Chocolate Cake",
+      "minimum_level": 1,
+      "item_grade": "epic",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640115",
+          "name": "food_effect_chocolatecake_saffron_lv3",
+          "name_k": "$*abnormalStatusInfo-food_effect_chocolatecake_saffron_lv3-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_chocolatecake_saffron_lv3-description_k",
+          "icon_index": "410111",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.241",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9910305,
+      "item_code": "V2craft_food_fruitspudding_saffron_lv3",
+      "name": "Sweet Special Saffron Pudding",
+      "minimum_level": 1,
+      "item_grade": "epic",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640127",
+          "name": "food_effect_fruitspudding_saffron_lv3",
+          "name_k": "$*abnormalStatusInfo-food_effect_fruitspudding_saffron_lv3-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_fruitspudding_saffron_lv3-description_k",
+          "icon_index": "410120",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.288",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9911061,
+      "item_code": "craft_food_mushroompie_saffron_uncommon",
+      "name": "Tasty Light Mushroom Pie",
+      "minimum_level": 1,
+      "item_grade": "rare",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640143",
+          "name": "food_effect_mushroompie_saffron_uncommon",
+          "name_k": "$*abnormalStatusInfo-food_effect_mushroompie_saffron_uncommon-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_mushroompie_saffron_uncommon-description_k",
+          "icon_index": "410249",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.036",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9911062,
+      "item_code": "craft_food_bugskin_saffron_uncommon",
+      "name": "Tasty Light Monster Leg",
+      "minimum_level": 1,
+      "item_grade": "rare",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640144",
+          "name": "food_effect_bugskin_saffron_uncommon",
+          "name_k": "$*abnormalStatusInfo-food_effect_bugskin_saffron_uncommon-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_bugskin_saffron_uncommon-description_k",
+          "icon_index": "410133",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.159",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9911063,
+      "item_code": "craft_food_meatpie_saffron_uncommon",
+      "name": "Tasty Light Meat Pie",
+      "minimum_level": 1,
+      "item_grade": "rare",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640145",
+          "name": "food_effect_meatpie_saffron_uncommon",
+          "name_k": "$*abnormalStatusInfo-food_effect_meatpie_saffron_uncommon-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_meatpie_saffron_uncommon-description_k",
+          "icon_index": "410303",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.036",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9911085,
+      "item_code": "craft_food_mushroompie_saffron_uncommon_lv2",
+      "name": "Great Light Mushroom Pie",
+      "minimum_level": 1,
+      "item_grade": "epic",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640167",
+          "name": "food_effect_mushroompie_saffron_uncommon_lv2",
+          "name_k": "$*abnormalStatusInfo-food_effect_mushroompie_saffron_uncommon_lv2-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_mushroompie_saffron_uncommon_lv2-description_k",
+          "icon_index": "410249",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.07",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9911086,
+      "item_code": "craft_food_bugskin_saffron_uncommon_lv2",
+      "name": "Excellent Light Monster Leg",
+      "minimum_level": 1,
+      "item_grade": "epic",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640168",
+          "name": "food_effect_bugskin_saffron_uncommon_lv2",
+          "name_k": "$*abnormalStatusInfo-food_effect_bugskin_saffron_uncommon_lv2-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_bugskin_saffron_uncommon_lv2-description_k",
+          "icon_index": "410133",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.241",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9911087,
+      "item_code": "craft_food_meatpie_saffron_uncommon_lv2",
+      "name": "Excellent Light Meat Pie",
+      "minimum_level": 1,
+      "item_grade": "epic",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640169",
+          "name": "food_effect_meatpie_saffron_uncommon_lv2",
+          "name_k": "$*abnormalStatusInfo-food_effect_meatpie_saffron_uncommon_lv2-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_meatpie_saffron_uncommon_lv2-description_k",
+          "icon_index": "410303",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.05",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9911109,
+      "item_code": "craft_food_mushroompie_saffron_uncommon_lv3",
+      "name": "Succulent Light Mushroom Pie",
+      "minimum_level": 1,
+      "item_grade": "legendary",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640191",
+          "name": "food_effect_mushroompie_saffron_uncommon_lv3",
+          "name_k": "$*abnormalStatusInfo-food_effect_mushroompie_saffron_uncommon_lv3-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_mushroompie_saffron_uncommon_lv3-description_k",
+          "icon_index": "410249",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.159",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9911110,
+      "item_code": "craft_food_bugskin_saffron_uncommon_lv3",
+      "name": "Succulent Light Monster Leg",
+      "minimum_level": 1,
+      "item_grade": "legendary",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640192",
+          "name": "food_effect_bugskin_saffron_uncommon_lv3",
+          "name_k": "$*abnormalStatusInfo-food_effect_bugskin_saffron_uncommon_lv3-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_bugskin_saffron_uncommon_lv3-description_k",
+          "icon_index": "410133",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.45",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 9911111,
+      "item_code": "craft_food_meatpie_saffron_uncommon_lv3",
+      "name": "Succulent Light Meat Pie",
+      "minimum_level": 1,
+      "item_grade": "legendary",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640193",
+          "name": "food_effect_meatpie_saffron_uncommon_lv3",
+          "name_k": "$*abnormalStatusInfo-food_effect_meatpie_saffron_uncommon_lv3-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_meatpie_saffron_uncommon_lv3-description_k",
+          "icon_index": "410303",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.095",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    {
+      "item_cid": 50000039,
+      "item_code": "beginner_craft_food_meatpie_saffron_uncommon",
+      "name": "Tasty Light Meat Pie",
+      "minimum_level": 1,
+      "item_grade": "rare",
+      "link_tag": "AttachAbnormal",
+      "status": {
+        "attributes": {
+          "abnormal_status_id": "640145",
+          "name": "food_effect_meatpie_saffron_uncommon",
+          "name_k": "$*abnormalStatusInfo-food_effect_meatpie_saffron_uncommon-name_k",
+          "description_k": "$*abnormalStatusInfo-food_effect_meatpie_saffron_uncommon-description_k",
+          "icon_index": "410303",
+          "cool_time": "0",
+          "buff_debuff_type": "system",
+          "group_code": "nil",
+          "duration": "1800",
+          "period": "0",
+          "is_target_unconscious": "false",
+          "icon_show_type": "default",
+          "show_in_RaidFrame": "none"
+        },
+        "modifiers": [
+          {
+            "param_type": "dodge_chance",
+            "param_change_type": "inc",
+            "value": "0.036",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    }
+  ],
+  "food_coexistence_and_acquisition_not_established": true,
+  "cap_calibration_food_risk": "Direct food bonus +45 percentage points for 1800s has a concrete item link (9911110). If retained and available it makes reaching a total 50% cap easy with other sources, contrary to the requested extreme investment goal. Owner choice needed for treatment of direct food vs rating-derived chance.",
+  "food_to_rating_proposal_rejected": true,
+  "latest_food_forecast": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\owner-dodge-all-food-forecast-20261123.json",
+  "latest_food_forecast_status": "provisionally_approved_by_owner_after_review"
+}

@@ -1,0 +1,3424 @@
+{
+  "target": "Bless Online Steam 3910747",
+  "purpose": "Реконструкция Frenzy, Stability, Knowledge и их вкладов в рейтинги для шести классов на уровнях 1–50.",
+  "review_status": "Кандидат для аудита, с явными границами каждого измерения.",
+  "sources": {
+    "observed_growth_index": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/original-observed-primary-growth-index.json",
+      "sha256": "3c5ef41d22396572dc6580711e3ff59f218e739a1a1b13146693424cfcf92550"
+    },
+    "steam_tooltips": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+    },
+    "stat_presentation": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase5-original-stat-presentation/stat-presentation.json",
+      "sha256": "05f5ea82d5d10104e9feb16f8e78f32b9c170f28fb1a78579f7ae2c7dda89c92"
+    }
+  },
+  "terms": {
+    "effective_primary_rule": "Коэффициент относится к соответствующему эффективному основному стату. В выходных строках использована голая база. Отдельные прибавки предметов, тактики, статусов и другие рейтинги применяются по своим правилам.",
+    "integer_values": "В таблице вклад приведён для целого входа и без прямых бонусов. Равенства снимков не определяют порядок округления при дробных бонусах.",
+    "other_class_stats": "Есть типы для всех трёх, но этот контракт фиксирует числовую базу видимого для данного класса основного поля и его вклад. Скрытые базовые значения не предполагаются по отсутствию поля в UI.",
+    "probability_and_speed_boundary": "Целые CriticalRating и HasteRating отдельно от CriticalChance, SpellCriticalChance, CriticalModifier и Haste. В Berserker ABLove GС8317 125 HasteRating соответствовали 4,38% на панели. Это точка со снаряжением и тактикой, без идентифицированного общего преобразования.",
+    "donor_boundary": "У V3 нет совместимых исходных полей Frenzy, Stability и Knowledge. Его выходные критические модификаторы остаются запасным источником формул вероятностей после отдельного сопоставления рейтингов."
+  },
+  "total_class_stat_level_rows": 300,
+  "total_observed_class_stat_deltas": 71,
+  "total_matching_class_stat_deltas": 71,
+  "classes": {
+    "guardian": {
+      "display_name": "Stability",
+      "field": "PawnParam1st.Balance",
+      "growth_formula": {
+        "base": 9,
+        "linear_n": 1,
+        "floor_term_factor": -1,
+        "floor_divisor": 4,
+        "floor_n_offset": 2,
+        "expression": "base + linear_n × n + floor_term_factor × floor((n + floor_n_offset) / floor_divisor), n = PCLevel − 1"
+      },
+      "base_source_status": "Реконструкция по опорным панелям с поправкой на вещи и тактику и по наблюдаемым переходам. Продолжение до 50 — экстраполяция.",
+      "base_source_evidence": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level17-jun2018-aspen-abilities-and-base-stability.json",
+          "sha256": "523312eeabfa6ffd827577b43f2dcb2ba4a4cb0a5933228c153e723273489c2c"
+        }
+      ],
+      "observed_transition_count": 7,
+      "matching_transition_count": 7,
+      "observations": [
+        {
+          "from": 1,
+          "to": 2,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "guardian-level1-3-april-growth.json",
+          "sha256": "3067a8816980367e1c3b3048b222e6f0b3cb1810356d42d76b8571be5da1e06a"
+        },
+        {
+          "from": 3,
+          "to": 5,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "guardian-level3-5-and9-10-april-growth.json",
+          "sha256": "2b9d2ed1c2fee74504fc165ece09c2bdc474ed87627307d764b1236aa1c65a98"
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "guardian-level5-11-april-growth-followup.json",
+          "sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "guardian-level5-11-april-growth-followup.json",
+          "sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b"
+        },
+        {
+          "from": 8,
+          "to": 9,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "guardian-level5-11-april-growth-followup.json",
+          "sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "guardian-level3-5-and9-10-april-growth.json",
+          "sha256": "2b9d2ed1c2fee74504fc165ece09c2bdc474ed87627307d764b1236aa1c65a98"
+        },
+        {
+          "from": 12,
+          "to": 13,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "guardian-level12-13-april-growth.json",
+          "sha256": "7f45021ff0cd1634dfa51dd4cd320f6cef84d12b6ea9f899272bc2a3c2154644"
+        }
+      ],
+      "integer_rating_multipliers": {
+        "CriticalRating": [
+          3,
+          4
+        ],
+        "HasteRating": [
+          3,
+          4
+        ]
+      },
+      "rating_evidence": {
+        "status": "candidate_from_equipped_panels",
+        "points": [
+          {
+            "level": 17,
+            "concept": 45,
+            "ratings": [
+              33,
+              33
+            ],
+            "direct_adjustments_isolated": false
+          },
+          {
+            "level": 18,
+            "concept": 61,
+            "ratings": [
+              45,
+              45
+            ],
+            "direct_adjustments_isolated": false
+          }
+        ],
+        "sources": [
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level17-18-jun2018-aspen-expanded-info.json",
+            "sha256": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718"
+          }
+        ]
+      },
+      "columns": [
+        "PCLevel",
+        "Balance",
+        "class_stat_gain_from_previous",
+        "CriticalRating_from_this_attribute",
+        "HasteRating_from_this_attribute"
+      ],
+      "levels": [
+        [
+          1,
+          9,
+          null,
+          6,
+          6
+        ],
+        [
+          2,
+          10,
+          1,
+          7,
+          7
+        ],
+        [
+          3,
+          10,
+          0,
+          7,
+          7
+        ],
+        [
+          4,
+          11,
+          1,
+          8,
+          8
+        ],
+        [
+          5,
+          12,
+          1,
+          9,
+          9
+        ],
+        [
+          6,
+          13,
+          1,
+          9,
+          9
+        ],
+        [
+          7,
+          13,
+          0,
+          9,
+          9
+        ],
+        [
+          8,
+          14,
+          1,
+          10,
+          10
+        ],
+        [
+          9,
+          15,
+          1,
+          11,
+          11
+        ],
+        [
+          10,
+          16,
+          1,
+          12,
+          12
+        ],
+        [
+          11,
+          16,
+          0,
+          12,
+          12
+        ],
+        [
+          12,
+          17,
+          1,
+          12,
+          12
+        ],
+        [
+          13,
+          18,
+          1,
+          13,
+          13
+        ],
+        [
+          14,
+          19,
+          1,
+          14,
+          14
+        ],
+        [
+          15,
+          19,
+          0,
+          14,
+          14
+        ],
+        [
+          16,
+          20,
+          1,
+          15,
+          15
+        ],
+        [
+          17,
+          21,
+          1,
+          15,
+          15
+        ],
+        [
+          18,
+          22,
+          1,
+          16,
+          16
+        ],
+        [
+          19,
+          22,
+          0,
+          16,
+          16
+        ],
+        [
+          20,
+          23,
+          1,
+          17,
+          17
+        ],
+        [
+          21,
+          24,
+          1,
+          18,
+          18
+        ],
+        [
+          22,
+          25,
+          1,
+          18,
+          18
+        ],
+        [
+          23,
+          25,
+          0,
+          18,
+          18
+        ],
+        [
+          24,
+          26,
+          1,
+          19,
+          19
+        ],
+        [
+          25,
+          27,
+          1,
+          20,
+          20
+        ],
+        [
+          26,
+          28,
+          1,
+          21,
+          21
+        ],
+        [
+          27,
+          28,
+          0,
+          21,
+          21
+        ],
+        [
+          28,
+          29,
+          1,
+          21,
+          21
+        ],
+        [
+          29,
+          30,
+          1,
+          22,
+          22
+        ],
+        [
+          30,
+          31,
+          1,
+          23,
+          23
+        ],
+        [
+          31,
+          31,
+          0,
+          23,
+          23
+        ],
+        [
+          32,
+          32,
+          1,
+          24,
+          24
+        ],
+        [
+          33,
+          33,
+          1,
+          24,
+          24
+        ],
+        [
+          34,
+          34,
+          1,
+          25,
+          25
+        ],
+        [
+          35,
+          34,
+          0,
+          25,
+          25
+        ],
+        [
+          36,
+          35,
+          1,
+          26,
+          26
+        ],
+        [
+          37,
+          36,
+          1,
+          27,
+          27
+        ],
+        [
+          38,
+          37,
+          1,
+          27,
+          27
+        ],
+        [
+          39,
+          37,
+          0,
+          27,
+          27
+        ],
+        [
+          40,
+          38,
+          1,
+          28,
+          28
+        ],
+        [
+          41,
+          39,
+          1,
+          29,
+          29
+        ],
+        [
+          42,
+          40,
+          1,
+          30,
+          30
+        ],
+        [
+          43,
+          40,
+          0,
+          30,
+          30
+        ],
+        [
+          44,
+          41,
+          1,
+          30,
+          30
+        ],
+        [
+          45,
+          42,
+          1,
+          31,
+          31
+        ],
+        [
+          46,
+          43,
+          1,
+          32,
+          32
+        ],
+        [
+          47,
+          43,
+          0,
+          32,
+          32
+        ],
+        [
+          48,
+          44,
+          1,
+          33,
+          33
+        ],
+        [
+          49,
+          45,
+          1,
+          33,
+          33
+        ],
+        [
+          50,
+          46,
+          1,
+          34,
+          34
+        ]
+      ]
+    },
+    "berserker": {
+      "display_name": "Frenzy",
+      "field": "PawnParam1st.Technique",
+      "growth_formula": {
+        "base": 12,
+        "linear_n": 1,
+        "floor_term_factor": 1,
+        "floor_divisor": 2,
+        "floor_n_offset": 0,
+        "expression": "base + linear_n × n + floor_term_factor × floor((n + floor_n_offset) / floor_divisor), n = PCLevel − 1"
+      },
+      "base_source_status": "Реконструкция по опорным панелям с поправкой на вещи и тактику и по наблюдаемым переходам. Продолжение до 50 — экстраполяция.",
+      "base_source_evidence": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-original-primary-growth-july-lv45-reconciliation.json",
+          "sha256": "50f762fd51888c84eac1a1cf7894db425ed35fca4955b54f5dd30b9bb8ab4707"
+        }
+      ],
+      "observed_transition_count": 10,
+      "matching_transition_count": 10,
+      "observations": [
+        {
+          "from": 1,
+          "to": 2,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-level1-2-early-access-growth.json",
+          "sha256": "57ccc902aedfce6a73ae5df0a59bd54f58420dc651662d7d0f4629c9e18f374e"
+        },
+        {
+          "from": 1,
+          "to": 3,
+          "observed_delta": 3,
+          "model_delta": 3,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-level1-3-oct2018-growth.json",
+          "sha256": "91732dae5e645ffdbcda96bb4ac74bbca1e1bc68df33ccb445447f1d7ff2288c"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-level3-4-early-access-growth.json",
+          "sha256": "3f4d30330814d3c9e5cf86a18cab60dbbc7fa81db8f5fab84220011707a5fe06"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-late2018-early-base-vitality-reconciliation.json",
+          "sha256": "df41d195b10c7d39d98a6e3ffca9d6cb95994d07c639caafde534ae24491e5dd"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-level4-5-may2018-growth.json",
+          "sha256": "7d4f4f929c1b9f2fde0e66f3d97b7e3947d9ba82d4e718c092bab92a680a6879"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-level4-5-april2019-growth-and-level5-panel.json",
+          "sha256": "b7dd6bc8df4c8e0a7ffa6baa0e5ce74aad0283e1d38b4d1b7ba7dcf32e29453b"
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-level6-7-may2018-growth.json",
+          "sha256": "ff4607a28db422027504fe2a39205f7f8b42f30ea9f61cb8c1ff1c3e74b9de0a"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-level9-10-may2018-growth.json",
+          "sha256": "3460f947c138c929aa6dc9084329480caf944b07ca4373881c9d3d80baf3edf3"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-level9-10-dec2018-himari-growth.json",
+          "sha256": "34eca404159d0d3117db45928d8f70edf9f390fc33092c057f744b38fcca0c0a"
+        },
+        {
+          "from": 14,
+          "to": 15,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "berserker-level14-15-may2018-growth.json",
+          "sha256": "7ab610fa5628fc69bae1d5bb732048a353b9b9fd95d92eff0c0f6dd206781f8a"
+        }
+      ],
+      "integer_rating_multipliers": {
+        "CriticalRating": [
+          1,
+          1
+        ],
+        "HasteRating": [
+          1,
+          2
+        ]
+      },
+      "rating_evidence": {
+        "status": "controlled_historical_delta_and_second_character",
+        "points": [
+          {
+            "name": "ABLove",
+            "level": 45,
+            "second": 24,
+            "concept": 132,
+            "ratings": [
+              152,
+              128
+            ],
+            "direct_ratings": [
+              20,
+              62
+            ]
+          },
+          {
+            "name": "ABLove",
+            "level": 45,
+            "second": 100,
+            "concept": 126,
+            "ratings": [
+              146,
+              125
+            ],
+            "direct_ratings": [
+              20,
+              62
+            ],
+            "haste_percent_readout": 4.38
+          },
+          {
+            "name": "Aari",
+            "level": 45,
+            "second": 303,
+            "concept": 118,
+            "ratings": [
+              138,
+              59
+            ],
+            "direct_ratings": [
+              20,
+              0
+            ]
+          }
+        ],
+        "notes": "У ABLove сохранён узел +20 Critical Hit и шлем с +62 Acceleration. У Aari узел +20 Critical Hit виден в панели Tactic. Нулевая сумма других прямых добавок Aari следует из совпадения с расчётом. У ABLove замена двух вещей даёт −6 Frenzy, −6 Critical Hit, −3 Acceleration.",
+        "sources": [
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-ablove-july2018-expanded-info-before-after.png",
+            "sha256": "0bd1df931d15e3f3ae7266ed5bd5b21f24a52398299dc72f89cba9fef09bb3ee"
+          },
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-aari-june2018-expanded-info-and-tactic.png",
+            "sha256": "75b995c28f373bf7d29e1902ba60486654d9e45c761180d8f1e800de154a18a2"
+          },
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-original-primary-growth-july-lv45-reconciliation.json",
+            "sha256": "50f762fd51888c84eac1a1cf7894db425ed35fca4955b54f5dd30b9bb8ab4707"
+          }
+        ]
+      },
+      "columns": [
+        "PCLevel",
+        "Technique",
+        "class_stat_gain_from_previous",
+        "CriticalRating_from_this_attribute",
+        "HasteRating_from_this_attribute"
+      ],
+      "levels": [
+        [
+          1,
+          12,
+          null,
+          12,
+          6
+        ],
+        [
+          2,
+          13,
+          1,
+          13,
+          6
+        ],
+        [
+          3,
+          15,
+          2,
+          15,
+          7
+        ],
+        [
+          4,
+          16,
+          1,
+          16,
+          8
+        ],
+        [
+          5,
+          18,
+          2,
+          18,
+          9
+        ],
+        [
+          6,
+          19,
+          1,
+          19,
+          9
+        ],
+        [
+          7,
+          21,
+          2,
+          21,
+          10
+        ],
+        [
+          8,
+          22,
+          1,
+          22,
+          11
+        ],
+        [
+          9,
+          24,
+          2,
+          24,
+          12
+        ],
+        [
+          10,
+          25,
+          1,
+          25,
+          12
+        ],
+        [
+          11,
+          27,
+          2,
+          27,
+          13
+        ],
+        [
+          12,
+          28,
+          1,
+          28,
+          14
+        ],
+        [
+          13,
+          30,
+          2,
+          30,
+          15
+        ],
+        [
+          14,
+          31,
+          1,
+          31,
+          15
+        ],
+        [
+          15,
+          33,
+          2,
+          33,
+          16
+        ],
+        [
+          16,
+          34,
+          1,
+          34,
+          17
+        ],
+        [
+          17,
+          36,
+          2,
+          36,
+          18
+        ],
+        [
+          18,
+          37,
+          1,
+          37,
+          18
+        ],
+        [
+          19,
+          39,
+          2,
+          39,
+          19
+        ],
+        [
+          20,
+          40,
+          1,
+          40,
+          20
+        ],
+        [
+          21,
+          42,
+          2,
+          42,
+          21
+        ],
+        [
+          22,
+          43,
+          1,
+          43,
+          21
+        ],
+        [
+          23,
+          45,
+          2,
+          45,
+          22
+        ],
+        [
+          24,
+          46,
+          1,
+          46,
+          23
+        ],
+        [
+          25,
+          48,
+          2,
+          48,
+          24
+        ],
+        [
+          26,
+          49,
+          1,
+          49,
+          24
+        ],
+        [
+          27,
+          51,
+          2,
+          51,
+          25
+        ],
+        [
+          28,
+          52,
+          1,
+          52,
+          26
+        ],
+        [
+          29,
+          54,
+          2,
+          54,
+          27
+        ],
+        [
+          30,
+          55,
+          1,
+          55,
+          27
+        ],
+        [
+          31,
+          57,
+          2,
+          57,
+          28
+        ],
+        [
+          32,
+          58,
+          1,
+          58,
+          29
+        ],
+        [
+          33,
+          60,
+          2,
+          60,
+          30
+        ],
+        [
+          34,
+          61,
+          1,
+          61,
+          30
+        ],
+        [
+          35,
+          63,
+          2,
+          63,
+          31
+        ],
+        [
+          36,
+          64,
+          1,
+          64,
+          32
+        ],
+        [
+          37,
+          66,
+          2,
+          66,
+          33
+        ],
+        [
+          38,
+          67,
+          1,
+          67,
+          33
+        ],
+        [
+          39,
+          69,
+          2,
+          69,
+          34
+        ],
+        [
+          40,
+          70,
+          1,
+          70,
+          35
+        ],
+        [
+          41,
+          72,
+          2,
+          72,
+          36
+        ],
+        [
+          42,
+          73,
+          1,
+          73,
+          36
+        ],
+        [
+          43,
+          75,
+          2,
+          75,
+          37
+        ],
+        [
+          44,
+          76,
+          1,
+          76,
+          38
+        ],
+        [
+          45,
+          78,
+          2,
+          78,
+          39
+        ],
+        [
+          46,
+          79,
+          1,
+          79,
+          39
+        ],
+        [
+          47,
+          81,
+          2,
+          81,
+          40
+        ],
+        [
+          48,
+          82,
+          1,
+          82,
+          41
+        ],
+        [
+          49,
+          84,
+          2,
+          84,
+          42
+        ],
+        [
+          50,
+          85,
+          1,
+          85,
+          42
+        ]
+      ]
+    },
+    "assassin": {
+      "display_name": "Frenzy",
+      "field": "PawnParam1st.Technique",
+      "growth_formula": {
+        "base": 11,
+        "linear_n": 1,
+        "floor_term_factor": 0,
+        "floor_divisor": 1,
+        "floor_n_offset": 0,
+        "expression": "base + linear_n × n + floor_term_factor × floor((n + floor_n_offset) / floor_divisor), n = PCLevel − 1"
+      },
+      "base_source_status": "Реконструкция по опорным панелям с поправкой на вещи и тактику и по наблюдаемым переходам. Продолжение до 50 — экстраполяция.",
+      "base_source_evidence": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-historical-frenzy-vitality-joint-projection.json",
+          "sha256": "f68c86a277c2de26eba5aa569b5a8fb35f50e76091a73db99d47e4db0582f0b5"
+        }
+      ],
+      "observed_transition_count": 11,
+      "matching_transition_count": 11,
+      "observations": [
+        {
+          "from": 1,
+          "to": 2,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level1-2-aug2018-growth.json",
+          "sha256": "689578ebc8e6baa68d324a7323499b91a68558abb738b4d76fb7553a30d04fd9"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level2-3-aug2018-growth.json",
+          "sha256": "291ceaf63b2cc7ecda0f6a6a0e37d9656055cd46ccb35a089ffd0fecc946df78"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level3-4-aug2018-growth.json",
+          "sha256": "419c64fce7a32ad0c1eccf26ea6410e238f214141595076e13569b8d86fd1af7"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level4-7-aug2018-growth.json",
+          "sha256": "36afea6f73aa1a3ff2405d7662aab004059966f608328c108e641265144b18f3"
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level4-7-aug2018-growth.json",
+          "sha256": "36afea6f73aa1a3ff2405d7662aab004059966f608328c108e641265144b18f3"
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level6-7-aug2018-growth.json",
+          "sha256": "fc5f1f643c9cd12a8e77487c2f6bf20202ecf20c1dfd87161b5920aba5da1130"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level7-8-augsep2018-growth.json",
+          "sha256": "a7e60ee85bad2d5ec592a3e0d9977cb0b92b6efe05e7bd82841454b0c92f7310"
+        },
+        {
+          "from": 8,
+          "to": 9,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level8-9-augsep2018-growth.json",
+          "sha256": "2ac7ea2239e47eb196382f50ab2392153a1b2318ba62ac2e02478da6b31fa656"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level9-10-augsep2018-growth.json",
+          "sha256": "b5b28316f1024a65f7abd075cee076b53cc80894bb3b9c51dfaacb8ca3a1525b"
+        },
+        {
+          "from": 10,
+          "to": 11,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level10-11-augsep2018-growth.json",
+          "sha256": "61e67748bce690c4db3ab7c701838078e56660c99078a0109534021ecfd716c5"
+        },
+        {
+          "from": 11,
+          "to": 12,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "assassin-level11-12-sep2018-growth-equipment.json",
+          "sha256": "3a8d27b1c0b2a07490cae3e543dcfd9e25173396a0ce6b52b9574b66d3e0a768"
+        }
+      ],
+      "integer_rating_multipliers": {
+        "CriticalRating": [
+          1,
+          1
+        ],
+        "HasteRating": [
+          1,
+          2
+        ]
+      },
+      "rating_evidence": {
+        "status": "matched_same_level_historical_pair",
+        "points": [
+          {
+            "level": 35,
+            "concept": 115,
+            "ratings": [
+              135,
+              57
+            ],
+            "direct_ratings": [
+              20,
+              0
+            ]
+          },
+          {
+            "level": 35,
+            "concept": 85,
+            "ratings": [
+              105,
+              42
+            ],
+            "direct_ratings": [
+              20,
+              0
+            ]
+          }
+        ],
+        "notes": "Узел +20 Critical Hit показан. Совпадение набора узлов для второго состояния следует из нормализации в источнике.",
+        "sources": [
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-lv35-frenzy-gear-normalization-20261119.json",
+            "sha256": "05de094608ea673cd64012f99f249cdb70b668723dbc37ae3e1d8325f32094e8"
+          }
+        ]
+      },
+      "columns": [
+        "PCLevel",
+        "Technique",
+        "class_stat_gain_from_previous",
+        "CriticalRating_from_this_attribute",
+        "HasteRating_from_this_attribute"
+      ],
+      "levels": [
+        [
+          1,
+          11,
+          null,
+          11,
+          5
+        ],
+        [
+          2,
+          12,
+          1,
+          12,
+          6
+        ],
+        [
+          3,
+          13,
+          1,
+          13,
+          6
+        ],
+        [
+          4,
+          14,
+          1,
+          14,
+          7
+        ],
+        [
+          5,
+          15,
+          1,
+          15,
+          7
+        ],
+        [
+          6,
+          16,
+          1,
+          16,
+          8
+        ],
+        [
+          7,
+          17,
+          1,
+          17,
+          8
+        ],
+        [
+          8,
+          18,
+          1,
+          18,
+          9
+        ],
+        [
+          9,
+          19,
+          1,
+          19,
+          9
+        ],
+        [
+          10,
+          20,
+          1,
+          20,
+          10
+        ],
+        [
+          11,
+          21,
+          1,
+          21,
+          10
+        ],
+        [
+          12,
+          22,
+          1,
+          22,
+          11
+        ],
+        [
+          13,
+          23,
+          1,
+          23,
+          11
+        ],
+        [
+          14,
+          24,
+          1,
+          24,
+          12
+        ],
+        [
+          15,
+          25,
+          1,
+          25,
+          12
+        ],
+        [
+          16,
+          26,
+          1,
+          26,
+          13
+        ],
+        [
+          17,
+          27,
+          1,
+          27,
+          13
+        ],
+        [
+          18,
+          28,
+          1,
+          28,
+          14
+        ],
+        [
+          19,
+          29,
+          1,
+          29,
+          14
+        ],
+        [
+          20,
+          30,
+          1,
+          30,
+          15
+        ],
+        [
+          21,
+          31,
+          1,
+          31,
+          15
+        ],
+        [
+          22,
+          32,
+          1,
+          32,
+          16
+        ],
+        [
+          23,
+          33,
+          1,
+          33,
+          16
+        ],
+        [
+          24,
+          34,
+          1,
+          34,
+          17
+        ],
+        [
+          25,
+          35,
+          1,
+          35,
+          17
+        ],
+        [
+          26,
+          36,
+          1,
+          36,
+          18
+        ],
+        [
+          27,
+          37,
+          1,
+          37,
+          18
+        ],
+        [
+          28,
+          38,
+          1,
+          38,
+          19
+        ],
+        [
+          29,
+          39,
+          1,
+          39,
+          19
+        ],
+        [
+          30,
+          40,
+          1,
+          40,
+          20
+        ],
+        [
+          31,
+          41,
+          1,
+          41,
+          20
+        ],
+        [
+          32,
+          42,
+          1,
+          42,
+          21
+        ],
+        [
+          33,
+          43,
+          1,
+          43,
+          21
+        ],
+        [
+          34,
+          44,
+          1,
+          44,
+          22
+        ],
+        [
+          35,
+          45,
+          1,
+          45,
+          22
+        ],
+        [
+          36,
+          46,
+          1,
+          46,
+          23
+        ],
+        [
+          37,
+          47,
+          1,
+          47,
+          23
+        ],
+        [
+          38,
+          48,
+          1,
+          48,
+          24
+        ],
+        [
+          39,
+          49,
+          1,
+          49,
+          24
+        ],
+        [
+          40,
+          50,
+          1,
+          50,
+          25
+        ],
+        [
+          41,
+          51,
+          1,
+          51,
+          25
+        ],
+        [
+          42,
+          52,
+          1,
+          52,
+          26
+        ],
+        [
+          43,
+          53,
+          1,
+          53,
+          26
+        ],
+        [
+          44,
+          54,
+          1,
+          54,
+          27
+        ],
+        [
+          45,
+          55,
+          1,
+          55,
+          27
+        ],
+        [
+          46,
+          56,
+          1,
+          56,
+          28
+        ],
+        [
+          47,
+          57,
+          1,
+          57,
+          28
+        ],
+        [
+          48,
+          58,
+          1,
+          58,
+          29
+        ],
+        [
+          49,
+          59,
+          1,
+          59,
+          29
+        ],
+        [
+          50,
+          60,
+          1,
+          60,
+          30
+        ]
+      ]
+    },
+    "ranger": {
+      "display_name": "Stability",
+      "field": "PawnParam1st.Balance",
+      "growth_formula": {
+        "base": 11,
+        "linear_n": 1,
+        "floor_term_factor": 0,
+        "floor_divisor": 1,
+        "floor_n_offset": 0,
+        "expression": "base + linear_n × n + floor_term_factor × floor((n + floor_n_offset) / floor_divisor), n = PCLevel − 1"
+      },
+      "base_source_status": "Реконструкция по опорным панелям с поправкой на вещи и тактику и по наблюдаемым переходам. Продолжение до 50 — экстраполяция.",
+      "base_source_evidence": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-target-levels-primary-candidate.json",
+          "sha256": "f7eeebc216d77382f5666d8229eb6ce3336ab02b091074f26e6dae84120c8312"
+        },
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-equipment-reconciliation.json",
+          "sha256": "3bfb0cb20b51839b166b17765adf506cf0573637196ede06617829a9e681c032"
+        }
+      ],
+      "observed_transition_count": 11,
+      "matching_transition_count": 11,
+      "observations": [
+        {
+          "from": 1,
+          "to": 2,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level1-3-april-growth.json",
+          "sha256": "e07800a77ac3b66c25f9d35789b0ada44fad849a677d5d2c3f7501060d0a76c7"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level1-3-april-growth.json",
+          "sha256": "e07800a77ac3b66c25f9d35789b0ada44fad849a677d5d2c3f7501060d0a76c7"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level3-4-april-growth.json",
+          "sha256": "60ea472ea085895b2e7b98da43ad7c9ad39d29d440ffe11685ce9b332a1b70c6"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level4-5-april-growth.json",
+          "sha256": "1814ec24bb9521bfe0f4ca530f6f21e81c4eeec761fbb7597f471172b0fc2cf6"
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level5-6-june2018-growth.json",
+          "sha256": "1a2bc8c750a0d36f9582975b2d227ec8db3ff719390a6e4dd00d1d7eaebee378"
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level6-7-june2018-growth.json",
+          "sha256": "0e6da2081c51d802ed28c7fd375e9af3e23f980cb5bcc93ea950910b36cbde64"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+          "sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66"
+        },
+        {
+          "from": 8,
+          "to": 9,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+          "sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+          "sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66"
+        },
+        {
+          "from": 10,
+          "to": 11,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+          "sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "ranger-level7-12-june2018-growth-timeline.json",
+          "sha256": "b80c132435a924f4bd0ca3f0377bacda11e7045c022ffa92f0eca33f27996f66"
+        }
+      ],
+      "integer_rating_multipliers": {
+        "CriticalRating": [
+          3,
+          4
+        ],
+        "HasteRating": [
+          3,
+          4
+        ]
+      },
+      "rating_evidence": {
+        "status": "historical_points_and_final_window_equipment_plus_tactic_control",
+        "points": [
+          {
+            "level": 45,
+            "concept": 110,
+            "ratings": [
+              102,
+              82
+            ],
+            "residual_above_candidate": [
+              20,
+              0
+            ]
+          },
+          {
+            "level": 45,
+            "concept": 114,
+            "ratings": [
+              105,
+              176
+            ],
+            "residual_above_candidate": [
+              20,
+              91
+            ]
+          },
+          {
+            "level": 50,
+            "concept": 143,
+            "ratings": [
+              280,
+              429
+            ],
+            "residual_above_candidate": [
+              173,
+              322
+            ]
+          }
+        ],
+        "notes": "0,75×Stability повторяет остаток с +20 Crit на двух исторических панелях. Остаточные бонусы не изолированы. Коэффициент перенесён со Стража для реконструкции, обе подсказки Steam связывают рейтинги со Stability.",
+        "sources": [
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level45-june2018-steam-info-hp-conversion.json",
+            "sha256": "dce0014ff1213c07bed978b91750b50e1b2e22dc61bd07d055958b04a4ffb7b1"
+          },
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-character-info.json",
+            "sha256": "cb59aac63cdadb01f77c75825c9fbe9cf7c66ba3c6bd0ae48f190a86ce2d3ab1"
+          }
+        ],
+        "final_window_level50_exact_resolution": {
+          "source_scope": "Hirundo, Lv50, Gear Score 23742, видео опубликовано 26.06.2019 в финальном окне Steam",
+          "refs": [
+            {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-character-info.json",
+              "sha256": "cb59aac63cdadb01f77c75825c9fbe9cf7c66ba3c6bd0ae48f190a86ce2d3ab1"
+            },
+            {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-tactic-abilities.png",
+              "sha256": "0c429cf562dc4180f278767de1ba1e5fe72925a74f35bbe60e0c51c510979c4d"
+            },
+            {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-equipment-tooltip-frames.png",
+              "sha256": "5dae405fca49f1967db576c678f4b03016798fabf8988ff80c219c94f0075bf2"
+            },
+            {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-equipment-reconciliation.json",
+              "sha256": "3bfb0cb20b51839b166b17765adf506cf0573637196ede06617829a9e681c032"
+            }
+          ],
+          "stability": 143,
+          "buildup": [
+            {
+              "field": "CriticalRating",
+              "derived": 107,
+              "inputs": [
+                91,
+                62,
+                20
+              ],
+              "labels": [
+                "Lion Pattern",
+                "Crow Pattern",
+                "Abilities"
+              ],
+              "observed": 280,
+              "predicted": 280
+            },
+            {
+              "field": "HasteRating",
+              "derived": 107,
+              "inputs": [
+                60,
+                91,
+                91,
+                80
+              ],
+              "labels": [
+                "Bracelet of Fury +4",
+                "Tarasos stage 10",
+                "Tarasos stage 40",
+                "Abilities"
+              ],
+              "observed": 429,
+              "predicted": 429
+            },
+            {
+              "field": "HitRating",
+              "derived": 0,
+              "inputs": [
+                62,
+                30
+              ],
+              "labels": [
+                "Wolf Pattern",
+                "Abilities"
+              ],
+              "observed": 92,
+              "predicted": 92
+            },
+            {
+              "field": "BlockRating",
+              "derived": 0,
+              "inputs": [
+                60
+              ],
+              "labels": [
+                "Rock Pattern"
+              ],
+              "observed": 60,
+              "predicted": 60
+            },
+            {
+              "field": "RCResistRating",
+              "derived": 1609,
+              "inputs": [
+                40
+              ],
+              "labels": [
+                "Abilities"
+              ],
+              "observed": 1649,
+              "predicted": 1649
+            }
+          ],
+          "note": "Рейтинги и фактические шансы раздельны. BlockRating от вещи отображается у Лучника, а исходное описание пассивного блока остаётся классовым."
+        }
+      },
+      "columns": [
+        "PCLevel",
+        "Balance",
+        "class_stat_gain_from_previous",
+        "CriticalRating_from_this_attribute",
+        "HasteRating_from_this_attribute"
+      ],
+      "levels": [
+        [
+          1,
+          11,
+          null,
+          8,
+          8
+        ],
+        [
+          2,
+          12,
+          1,
+          9,
+          9
+        ],
+        [
+          3,
+          13,
+          1,
+          9,
+          9
+        ],
+        [
+          4,
+          14,
+          1,
+          10,
+          10
+        ],
+        [
+          5,
+          15,
+          1,
+          11,
+          11
+        ],
+        [
+          6,
+          16,
+          1,
+          12,
+          12
+        ],
+        [
+          7,
+          17,
+          1,
+          12,
+          12
+        ],
+        [
+          8,
+          18,
+          1,
+          13,
+          13
+        ],
+        [
+          9,
+          19,
+          1,
+          14,
+          14
+        ],
+        [
+          10,
+          20,
+          1,
+          15,
+          15
+        ],
+        [
+          11,
+          21,
+          1,
+          15,
+          15
+        ],
+        [
+          12,
+          22,
+          1,
+          16,
+          16
+        ],
+        [
+          13,
+          23,
+          1,
+          17,
+          17
+        ],
+        [
+          14,
+          24,
+          1,
+          18,
+          18
+        ],
+        [
+          15,
+          25,
+          1,
+          18,
+          18
+        ],
+        [
+          16,
+          26,
+          1,
+          19,
+          19
+        ],
+        [
+          17,
+          27,
+          1,
+          20,
+          20
+        ],
+        [
+          18,
+          28,
+          1,
+          21,
+          21
+        ],
+        [
+          19,
+          29,
+          1,
+          21,
+          21
+        ],
+        [
+          20,
+          30,
+          1,
+          22,
+          22
+        ],
+        [
+          21,
+          31,
+          1,
+          23,
+          23
+        ],
+        [
+          22,
+          32,
+          1,
+          24,
+          24
+        ],
+        [
+          23,
+          33,
+          1,
+          24,
+          24
+        ],
+        [
+          24,
+          34,
+          1,
+          25,
+          25
+        ],
+        [
+          25,
+          35,
+          1,
+          26,
+          26
+        ],
+        [
+          26,
+          36,
+          1,
+          27,
+          27
+        ],
+        [
+          27,
+          37,
+          1,
+          27,
+          27
+        ],
+        [
+          28,
+          38,
+          1,
+          28,
+          28
+        ],
+        [
+          29,
+          39,
+          1,
+          29,
+          29
+        ],
+        [
+          30,
+          40,
+          1,
+          30,
+          30
+        ],
+        [
+          31,
+          41,
+          1,
+          30,
+          30
+        ],
+        [
+          32,
+          42,
+          1,
+          31,
+          31
+        ],
+        [
+          33,
+          43,
+          1,
+          32,
+          32
+        ],
+        [
+          34,
+          44,
+          1,
+          33,
+          33
+        ],
+        [
+          35,
+          45,
+          1,
+          33,
+          33
+        ],
+        [
+          36,
+          46,
+          1,
+          34,
+          34
+        ],
+        [
+          37,
+          47,
+          1,
+          35,
+          35
+        ],
+        [
+          38,
+          48,
+          1,
+          36,
+          36
+        ],
+        [
+          39,
+          49,
+          1,
+          36,
+          36
+        ],
+        [
+          40,
+          50,
+          1,
+          37,
+          37
+        ],
+        [
+          41,
+          51,
+          1,
+          38,
+          38
+        ],
+        [
+          42,
+          52,
+          1,
+          39,
+          39
+        ],
+        [
+          43,
+          53,
+          1,
+          39,
+          39
+        ],
+        [
+          44,
+          54,
+          1,
+          40,
+          40
+        ],
+        [
+          45,
+          55,
+          1,
+          41,
+          41
+        ],
+        [
+          46,
+          56,
+          1,
+          42,
+          42
+        ],
+        [
+          47,
+          57,
+          1,
+          42,
+          42
+        ],
+        [
+          48,
+          58,
+          1,
+          43,
+          43
+        ],
+        [
+          49,
+          59,
+          1,
+          44,
+          44
+        ],
+        [
+          50,
+          60,
+          1,
+          45,
+          45
+        ]
+      ]
+    },
+    "mage": {
+      "display_name": "Frenzy",
+      "field": "PawnParam1st.Technique",
+      "growth_formula": {
+        "base": 14,
+        "linear_n": 1,
+        "floor_term_factor": 1,
+        "floor_divisor": 2,
+        "floor_n_offset": 0,
+        "expression": "base + linear_n × n + floor_term_factor × floor((n + floor_n_offset) / floor_divisor), n = PCLevel − 1"
+      },
+      "base_source_status": "Реконструкция по опорным панелям с поправкой на вещи и тактику и по наблюдаемым переходам. Продолжение до 50 — экстраполяция.",
+      "base_source_evidence": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-early-wisdom-ability-power-candidate.json",
+          "sha256": "88312058d4a8cd0a9a99d923432b4965676209b2dc6e9e8a5d9037c714094427"
+        },
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level1-5-september2019-jony-resources-and-growth.json",
+          "sha256": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950"
+        }
+      ],
+      "observed_transition_count": 13,
+      "matching_transition_count": 13,
+      "observations": [
+        {
+          "from": 1,
+          "to": 2,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "mage-level1-3-april-steam-growth.json",
+          "sha256": "616a18ee54ef06d7818123fe094883b3a07a1e16606f951a6498867588046a13"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "mage-level1-3-april-steam-growth.json",
+          "sha256": "616a18ee54ef06d7818123fe094883b3a07a1e16606f951a6498867588046a13"
+        },
+        {
+          "from": 1,
+          "to": 3,
+          "observed_delta": 3,
+          "model_delta": 3,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "mage-level1-3-dec2018-growth.json",
+          "sha256": "677530ac0faf2b780d002df7d7e0f751ece602671e0bc7243710a75ee7db98b3"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "mage-level4-dec2018-growth.json",
+          "sha256": "79aaaff43781d98827f31214274f5baace327b664a9c3bf1c486e6fb41e233a7"
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "mage-level3-6-april-steam-growth-followup.json",
+          "sha256": "eaef9ac741f01e8a3ebc789c24299543544608db3e40169e46c07d2c9ab14123"
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "mage-level7-final-steam-growth.json",
+          "sha256": "3cbca40bc1d81981ae4a25195d6f9f0527b0147bd575a190fa7614e0e4f6fdfe"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "mage-level8-final-steam-growth.json",
+          "sha256": "cd4ea0098221460841764e9a584f9f7ac1ac93803361d43de5d2a6d505ff5b0c"
+        },
+        {
+          "from": 11,
+          "to": 12,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "historical_steam",
+          "matching": true,
+          "evidence": "mage-level11-12-may2018-zueljin-growth.json",
+          "sha256": "77b7d4f7f41d828d2a868ab0530b9ff65e50f8bf07ab3c005ebac78f68a24cac"
+        },
+        {
+          "from": 11,
+          "to": 12,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "mage-level11-12-final-steam-kukusik-growth.json",
+          "sha256": "3257587256f6d731ee23b02f3551a0be623f8d64c0d02778483d28c22daf1174"
+        },
+        {
+          "from": 12,
+          "to": 13,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "mage-level12-13-final-steam-log-detail.json",
+          "sha256": "c4ee2a79e88509e642106af54a4d0805e87fd6b861f0582a6297a828c0955198"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "mage-level1-5-september2019-jony-resources-and-growth.json",
+          "sha256": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "mage-level1-5-september2019-jony-resources-and-growth.json",
+          "sha256": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "mage-level1-5-september2019-jony-resources-and-growth.json",
+          "sha256": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950"
+        }
+      ],
+      "integer_rating_multipliers": {
+        "CriticalRating": [
+          1,
+          1
+        ],
+        "HasteRating": [
+          1,
+          2
+        ]
+      },
+      "rating_evidence": {
+        "status": "one_unchanged_historical_concept_pair",
+        "points": [
+          {
+            "level": 31,
+            "concept": 59,
+            "ratings": [
+              59,
+              29
+            ],
+            "point_repeated_before_after_intelligence_item_swap": true
+          }
+        ],
+        "notes": "Два состояния с тем же Frenzy и теми же рейтингами. Оценка поддерживает коэффициенты Ассасина и Берсерка, а изменение Frenzy в этом опыте отсутствует.",
+        "sources": [
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level31-june2018-elwin-gear-swap-primary-control.json",
+            "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+          }
+        ]
+      },
+      "columns": [
+        "PCLevel",
+        "Technique",
+        "class_stat_gain_from_previous",
+        "CriticalRating_from_this_attribute",
+        "HasteRating_from_this_attribute"
+      ],
+      "levels": [
+        [
+          1,
+          14,
+          null,
+          14,
+          7
+        ],
+        [
+          2,
+          15,
+          1,
+          15,
+          7
+        ],
+        [
+          3,
+          17,
+          2,
+          17,
+          8
+        ],
+        [
+          4,
+          18,
+          1,
+          18,
+          9
+        ],
+        [
+          5,
+          20,
+          2,
+          20,
+          10
+        ],
+        [
+          6,
+          21,
+          1,
+          21,
+          10
+        ],
+        [
+          7,
+          23,
+          2,
+          23,
+          11
+        ],
+        [
+          8,
+          24,
+          1,
+          24,
+          12
+        ],
+        [
+          9,
+          26,
+          2,
+          26,
+          13
+        ],
+        [
+          10,
+          27,
+          1,
+          27,
+          13
+        ],
+        [
+          11,
+          29,
+          2,
+          29,
+          14
+        ],
+        [
+          12,
+          30,
+          1,
+          30,
+          15
+        ],
+        [
+          13,
+          32,
+          2,
+          32,
+          16
+        ],
+        [
+          14,
+          33,
+          1,
+          33,
+          16
+        ],
+        [
+          15,
+          35,
+          2,
+          35,
+          17
+        ],
+        [
+          16,
+          36,
+          1,
+          36,
+          18
+        ],
+        [
+          17,
+          38,
+          2,
+          38,
+          19
+        ],
+        [
+          18,
+          39,
+          1,
+          39,
+          19
+        ],
+        [
+          19,
+          41,
+          2,
+          41,
+          20
+        ],
+        [
+          20,
+          42,
+          1,
+          42,
+          21
+        ],
+        [
+          21,
+          44,
+          2,
+          44,
+          22
+        ],
+        [
+          22,
+          45,
+          1,
+          45,
+          22
+        ],
+        [
+          23,
+          47,
+          2,
+          47,
+          23
+        ],
+        [
+          24,
+          48,
+          1,
+          48,
+          24
+        ],
+        [
+          25,
+          50,
+          2,
+          50,
+          25
+        ],
+        [
+          26,
+          51,
+          1,
+          51,
+          25
+        ],
+        [
+          27,
+          53,
+          2,
+          53,
+          26
+        ],
+        [
+          28,
+          54,
+          1,
+          54,
+          27
+        ],
+        [
+          29,
+          56,
+          2,
+          56,
+          28
+        ],
+        [
+          30,
+          57,
+          1,
+          57,
+          28
+        ],
+        [
+          31,
+          59,
+          2,
+          59,
+          29
+        ],
+        [
+          32,
+          60,
+          1,
+          60,
+          30
+        ],
+        [
+          33,
+          62,
+          2,
+          62,
+          31
+        ],
+        [
+          34,
+          63,
+          1,
+          63,
+          31
+        ],
+        [
+          35,
+          65,
+          2,
+          65,
+          32
+        ],
+        [
+          36,
+          66,
+          1,
+          66,
+          33
+        ],
+        [
+          37,
+          68,
+          2,
+          68,
+          34
+        ],
+        [
+          38,
+          69,
+          1,
+          69,
+          34
+        ],
+        [
+          39,
+          71,
+          2,
+          71,
+          35
+        ],
+        [
+          40,
+          72,
+          1,
+          72,
+          36
+        ],
+        [
+          41,
+          74,
+          2,
+          74,
+          37
+        ],
+        [
+          42,
+          75,
+          1,
+          75,
+          37
+        ],
+        [
+          43,
+          77,
+          2,
+          77,
+          38
+        ],
+        [
+          44,
+          78,
+          1,
+          78,
+          39
+        ],
+        [
+          45,
+          80,
+          2,
+          80,
+          40
+        ],
+        [
+          46,
+          81,
+          1,
+          81,
+          40
+        ],
+        [
+          47,
+          83,
+          2,
+          83,
+          41
+        ],
+        [
+          48,
+          84,
+          1,
+          84,
+          42
+        ],
+        [
+          49,
+          86,
+          2,
+          86,
+          43
+        ],
+        [
+          50,
+          87,
+          1,
+          87,
+          43
+        ]
+      ]
+    },
+    "paladin": {
+      "display_name": "Knowledge",
+      "field": "PawnParam1st.Quickness",
+      "growth_formula": {
+        "base": 12,
+        "linear_n": 1,
+        "floor_term_factor": 1,
+        "floor_divisor": 2,
+        "floor_n_offset": 0,
+        "expression": "base + linear_n × n + floor_term_factor × floor((n + floor_n_offset) / floor_divisor), n = PCLevel − 1"
+      },
+      "base_source_status": "Реконструкция по опорным панелям с поправкой на вещи и тактику и по наблюдаемым переходам. Продолжение до 50 — экстраполяция.",
+      "base_source_evidence": [
+        {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-final-conditional-intrinsic-level1-12.json",
+          "sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8"
+        }
+      ],
+      "observed_transition_count": 19,
+      "matching_transition_count": 19,
+      "observations": [
+        {
+          "from": 1,
+          "to": 2,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level1-2-august-growth.json",
+          "sha256": "fdc0ac3435072346e08d461871598831789510540d6f3652e6d428688d2b0218"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level2-3-august-growth.json",
+          "sha256": "f42513bcb894ce93747fe04cc91b05396d110bf50171418592bbe51ba272fc3f"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-amistad-level3-5-july-growth.json",
+          "sha256": "4b5db125d44dce1c579444764d4f9768f66552639710cd2379e9580dbfe027f3"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-amistad-level3-5-july-growth.json",
+          "sha256": "4b5db125d44dce1c579444764d4f9768f66552639710cd2379e9580dbfe027f3"
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level5-6-august-growth.json",
+          "sha256": "e3a3cd8d09f8240fc4a951a40250eeecd0e4657e8a6efca91bfedf235a8a3271"
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-amistad-level5-6-july-growth.json",
+          "sha256": "2f19b7802eb28a726be1b12778406463a9f8c9687cb5e131a08e5a98059fc6ea"
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level6-9-august-growth.json",
+          "sha256": "6fcb02eaa3a7b5e9b97ca109cbc4622359f0b639e999f4bcc197bcd2b70d5cf9"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level6-9-august-growth.json",
+          "sha256": "6fcb02eaa3a7b5e9b97ca109cbc4622359f0b639e999f4bcc197bcd2b70d5cf9"
+        },
+        {
+          "from": 8,
+          "to": 9,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level6-9-august-growth.json",
+          "sha256": "6fcb02eaa3a7b5e9b97ca109cbc4622359f0b639e999f4bcc197bcd2b70d5cf9"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level9-10-august-growth.json",
+          "sha256": "8cb86cb9c13727f0c4636396f23cec979b3b3b6b5715291aa3796f0600607704"
+        },
+        {
+          "from": 10,
+          "to": 11,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level10-11-august-growth.json",
+          "sha256": "643ab3d8a2abe393a99a032fe3221fc691b4a81f06ddddeee057236b2f1d1e51"
+        },
+        {
+          "from": 11,
+          "to": 12,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level11-12-august-growth.json",
+          "sha256": "b7e137da9bc3e2000f1811dc895f3cfc6458a6114c1ec7b88f72911b5854020d"
+        },
+        {
+          "from": 12,
+          "to": 13,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level13-final-armor-wisdom-mana-control.json",
+          "sha256": "69635be372f3f6f9a5eb1fc28d04e32a401895b34f0a226f2ae4c7824f0e8ec2"
+        },
+        {
+          "from": 13,
+          "to": 14,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level13-final-armor-wisdom-mana-control.json",
+          "sha256": "69635be372f3f6f9a5eb1fc28d04e32a401895b34f0a226f2ae4c7824f0e8ec2"
+        },
+        {
+          "from": 14,
+          "to": 15,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level13-final-armor-wisdom-mana-control.json",
+          "sha256": "69635be372f3f6f9a5eb1fc28d04e32a401895b34f0a226f2ae4c7824f0e8ec2"
+        },
+        {
+          "from": 15,
+          "to": 16,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-final-conditional-intrinsic-level1-12.json",
+          "sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8"
+        },
+        {
+          "from": 17,
+          "to": 18,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-final-conditional-intrinsic-level1-12.json",
+          "sha256": "1201de57c6be68d0bbfcba95477f7db4e12992dbe9f734dca967886ed88d10d8"
+        },
+        {
+          "from": 18,
+          "to": 19,
+          "observed_delta": 2,
+          "model_delta": 2,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+          "sha256": "3c719929856dfc2cb07c126242d83d2d6ca657f79e3b1e9f7beda2fe3658b1ae"
+        },
+        {
+          "from": 19,
+          "to": 20,
+          "observed_delta": 1,
+          "model_delta": 1,
+          "scope": "final_steam_public_build_window",
+          "matching": true,
+          "evidence": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+          "sha256": "3c719929856dfc2cb07c126242d83d2d6ca657f79e3b1e9f7beda2fe3658b1ae"
+        }
+      ],
+      "integer_rating_multipliers": {
+        "CriticalRating": [
+          1,
+          2
+        ],
+        "HasteRating": [
+          1,
+          1
+        ]
+      },
+      "rating_evidence": {
+        "status": "late_steam_equipped_point_with_independent_historical_guide",
+        "points": [
+          {
+            "level": 18,
+            "concept": 39,
+            "ratings": [
+              19,
+              39
+            ],
+            "direct_adjustments_isolated": false
+          }
+        ],
+        "notes": "Те же коэффициенты опубликованы игроком в 2018. Независимый финальный кадр даёт точно 19 и 39.",
+        "sources": [
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-level18-final-steam-stat-panel.json",
+            "sha256": "a13c586ad44b94955ff028059603edd1dcca178b2da87be4f582ea0c2edbc902"
+          },
+          {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-june2018-steam-curly-reported-conversions.json",
+            "sha256": "9879abb1504fae448c27cb3292995738a0f82bd91ca6680f2d4e3f16da752b6f"
+          }
+        ]
+      },
+      "columns": [
+        "PCLevel",
+        "Quickness",
+        "class_stat_gain_from_previous",
+        "CriticalRating_from_this_attribute",
+        "HasteRating_from_this_attribute"
+      ],
+      "levels": [
+        [
+          1,
+          12,
+          null,
+          6,
+          12
+        ],
+        [
+          2,
+          13,
+          1,
+          6,
+          13
+        ],
+        [
+          3,
+          15,
+          2,
+          7,
+          15
+        ],
+        [
+          4,
+          16,
+          1,
+          8,
+          16
+        ],
+        [
+          5,
+          18,
+          2,
+          9,
+          18
+        ],
+        [
+          6,
+          19,
+          1,
+          9,
+          19
+        ],
+        [
+          7,
+          21,
+          2,
+          10,
+          21
+        ],
+        [
+          8,
+          22,
+          1,
+          11,
+          22
+        ],
+        [
+          9,
+          24,
+          2,
+          12,
+          24
+        ],
+        [
+          10,
+          25,
+          1,
+          12,
+          25
+        ],
+        [
+          11,
+          27,
+          2,
+          13,
+          27
+        ],
+        [
+          12,
+          28,
+          1,
+          14,
+          28
+        ],
+        [
+          13,
+          30,
+          2,
+          15,
+          30
+        ],
+        [
+          14,
+          31,
+          1,
+          15,
+          31
+        ],
+        [
+          15,
+          33,
+          2,
+          16,
+          33
+        ],
+        [
+          16,
+          34,
+          1,
+          17,
+          34
+        ],
+        [
+          17,
+          36,
+          2,
+          18,
+          36
+        ],
+        [
+          18,
+          37,
+          1,
+          18,
+          37
+        ],
+        [
+          19,
+          39,
+          2,
+          19,
+          39
+        ],
+        [
+          20,
+          40,
+          1,
+          20,
+          40
+        ],
+        [
+          21,
+          42,
+          2,
+          21,
+          42
+        ],
+        [
+          22,
+          43,
+          1,
+          21,
+          43
+        ],
+        [
+          23,
+          45,
+          2,
+          22,
+          45
+        ],
+        [
+          24,
+          46,
+          1,
+          23,
+          46
+        ],
+        [
+          25,
+          48,
+          2,
+          24,
+          48
+        ],
+        [
+          26,
+          49,
+          1,
+          24,
+          49
+        ],
+        [
+          27,
+          51,
+          2,
+          25,
+          51
+        ],
+        [
+          28,
+          52,
+          1,
+          26,
+          52
+        ],
+        [
+          29,
+          54,
+          2,
+          27,
+          54
+        ],
+        [
+          30,
+          55,
+          1,
+          27,
+          55
+        ],
+        [
+          31,
+          57,
+          2,
+          28,
+          57
+        ],
+        [
+          32,
+          58,
+          1,
+          29,
+          58
+        ],
+        [
+          33,
+          60,
+          2,
+          30,
+          60
+        ],
+        [
+          34,
+          61,
+          1,
+          30,
+          61
+        ],
+        [
+          35,
+          63,
+          2,
+          31,
+          63
+        ],
+        [
+          36,
+          64,
+          1,
+          32,
+          64
+        ],
+        [
+          37,
+          66,
+          2,
+          33,
+          66
+        ],
+        [
+          38,
+          67,
+          1,
+          33,
+          67
+        ],
+        [
+          39,
+          69,
+          2,
+          34,
+          69
+        ],
+        [
+          40,
+          70,
+          1,
+          35,
+          70
+        ],
+        [
+          41,
+          72,
+          2,
+          36,
+          72
+        ],
+        [
+          42,
+          73,
+          1,
+          36,
+          73
+        ],
+        [
+          43,
+          75,
+          2,
+          37,
+          75
+        ],
+        [
+          44,
+          76,
+          1,
+          38,
+          76
+        ],
+        [
+          45,
+          78,
+          2,
+          39,
+          78
+        ],
+        [
+          46,
+          79,
+          1,
+          39,
+          79
+        ],
+        [
+          47,
+          81,
+          2,
+          40,
+          81
+        ],
+        [
+          48,
+          82,
+          1,
+          41,
+          82
+        ],
+        [
+          49,
+          84,
+          2,
+          42,
+          84
+        ],
+        [
+          50,
+          85,
+          1,
+          42,
+          85
+        ]
+      ]
+    }
+  }
+}

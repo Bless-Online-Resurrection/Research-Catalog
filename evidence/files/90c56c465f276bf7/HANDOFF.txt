@@ -1,0 +1,28 @@
+P06 — готовые исходные данные; НЕ опубликовано
+
+Порученный порядок: M07S030 → M07S031 → M07S032 → M07S033 → M07S041. Это последний из шести plot в story13/M07_S01. Явный переход к следующей истории из этого plot не установлен; L10_001 waypoint и hide-condition L10S001 его не заменяют.
+
+5 полных QuestInfo + 5 Additional. 23 immediate Dialog: 16 новых / 7 прежних. Новые основные зависимости: 2 NPC, 2 Item, 2 выбранных Level-контекста, 1 WorldInfo. Новых Prop/AS нет. 32 идентичных XML-записи/поддерева вынесены в точные прежние опубликованные комментарии P01–P05 с SHA совпадающего XML и сохранённых тел.
+Только новая фабрика1935 (M07_village_npc_10_01) / actor895 для M07_horacia. Исходные XYZ=(65740,-90036,-677.0000610351562), rotation=(0,31316,0). Field Level12460026 и IN3 Level12460005(stage1) — альтернативные контексты. Шесть прежних фабрик и маршрут Mathias из33 точек даны ссылками, без повторного source payload. Random не превращён в Fixed; export не runtime SID.
+
+Конечная карта:
+33030: talkSelection M07_tanara_ih; функция330356.
+33031: talkSelection M07_tanara_c; функция339364 (не330364). Offer All_Windbuff — прежняя запись.
+33032: talkSelection M07_tanara_c; функция330367.
+33033: talkSelection M07_mathias_ic; функция330372.
+33041: talkSelection M07_horacia; 330374 последовательно registerWaypoint M07_002, L10_001, talkSelection M07S041; reward330375. Money483/XP1790, reward_fix Quest_reward_Mount97480 и BlueStone_10094111119 по1, pcclass=none. У первых четырёх money/XP0.
+
+Две новые таблицы прямых leaf-ссылок прочитаны ровно по нужным строкам: WaypointStringInfo (два wyvern entry) и V2MountInfo (Quest_Reward_Normal_Horse и Mount_Speed_Uncommon). Итого все11 XML и11 Steam BLML совпали с extraction-manifest. Source paths/SHA: SOURCE-PROVENANCE.json. Не подменять токен Mount прямой выдачей питомца, BlueStone_100 — прямым начислением100 gems; это onUseEffect.
+NPC331004 M07_tanara_c имеет hide notResolved M07S030 и resolved L10S001. У фабрики1955 Tanara_c есть только в Field-альтернативе; IN3 там использует другого Tanara_ic. Полные исходные условия сохранены.
+Новый direct parent LV_M07_P: stream11 LV_M07_LD — PerDivisionTemporary, stream10 LV_M07_LD_TR — PerDivisionContents, stream5 LV_M07_PH — ByPlayerWorld с PHASEFIELD/33001; это не прежний Sanctum INSTANTFIELD/33005. Полный stream-index и только эти3 нужных тела сохранены. LV_M07_PH отсутствует в прочитанных источниках, wider map scan/подмена не делались.
+Общие teleport-опции привратников не объявлены обязательными переходами. Additional — только навигация. Отсутствие literal quest-name в ограниченном Sequence-срезе не доказывает отсутствие native/dynamic триггера.
+
+Публиковать по порядку только DELIVER-1.txt … DELIVER-4.txt. COMMENT-* — внутренние логические части. Все готовые сообщения меньше55 000 UTF-8 байтов.
+DELIVER-1.txt: 33097 bytes; SHA256 f8a80ee40222fb134a6d794f18ef553ac98009a4606aaf4be4efe07c25fa5044
+DELIVER-2.txt: 37609 bytes; SHA256 e584a88e52f30d915abc79fae7a48d553d69a6cd59080cf0c2ef919d5d7f68c0
+DELIVER-3.txt: 53767 bytes; SHA256 6476835c0f50e7c7acd2e4e077f913d5009a38c82d3e21a90bfd1db40492dbae
+DELIVER-4.txt: 26252 bytes; SHA256 4a31782ea71b9a4b01cb3483021d22d51093ffa943e85496e690bced3d81db20
+
+HANDOFF-RECEIPT.json SHA256 4faaeb18766ec8f8ae232497c88961099c02909611588b28e025e449a4a0aef4
+
+Пакет не активирует квесты/NPC/waypoint/rewards, не меняет исходники/runtime/schema/клиент. Игра, сервер, тесты, AST/compile, SQL/БД, проектные runtime imports и новые инструменты не запускались. Использованы готовые сохранённые XML/BLML и MapPackage data reader. Ничего не публиковалось.

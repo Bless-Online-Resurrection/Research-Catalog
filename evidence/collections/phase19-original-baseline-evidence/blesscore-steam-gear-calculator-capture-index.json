@@ -1,0 +1,78 @@
+{
+  "source": {
+    "name": "Bless Core Steam guide by Kiriak",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1401805819",
+    "published": "2018-06-03",
+    "updated": "2019-03-27"
+  },
+  "author_changelog": [
+    {
+      "date": "2018-07-07",
+      "fact": "Gear Calculator gained Gear Score, enhancement level and rune settings. Its stat formulas were updated."
+    },
+    {
+      "date": "2018-08-08",
+      "fact": "The Assassin class was added to the Gear Calculator."
+    },
+    {
+      "date": "2019-03-27",
+      "fact": "The guide records a database update. The update alone does not identify the calculator version in later captures."
+    }
+  ],
+  "target_capture_lookup": {
+    "index_url": "https://web.archive.org/cdx/search/cdx?url=blesscore.com%2F%2A&from=2018&to=2019&output=json&collapse=urlkey&filter=statuscode%3A200&limit=1000",
+    "index_response_http_status": 200,
+    "capture_period_reference": "steam-3910747-public-release-window.json",
+    "captures": [
+      {
+        "timestamp": "20190716211117",
+        "original_url": "https://blesscore.com/en/makegearbuild/",
+        "indexed_origin_status": 200,
+        "archive_digest": "WGYHVZA2PHGHF6L2PDPZYRLMXMNBTIEV",
+        "archive_url": "https://web.archive.org/web/20190716211117id_/https://blesscore.com/en/makegearbuild/",
+        "archive_replay_http_status": 200,
+        "archive_html_sha256": "300cf0eae04c6a65e349f944af29a7c9a05715ef4aba8177c443214491e7443e",
+        "archive_html_length": 58794
+      },
+      {
+        "timestamp": "20190716211142",
+        "original_url": "https://blesscore.com/en/gearbuilds/",
+        "indexed_origin_status": 200,
+        "archive_digest": "T35MCLPPARPPZWN7INXASCYOV4TS6V3A",
+        "archive_url": "https://web.archive.org/web/20190716211142id_/https://blesscore.com/en/gearbuilds/",
+        "archive_replay_http_status": 429
+      }
+    ]
+  },
+  "limit": "The archived HTML verifies the six class options and an unloaded calculator. The numerical class base tables and native formulas remain unavailable from this capture.",
+  "observed_public_calculator_shell": {
+    "class_options": {
+      "Guardian": 1,
+      "Berserker": 2,
+      "Assassin": 3,
+      "Ranger": 4,
+      "Mage": 5,
+      "Paladin": 7
+    },
+    "unselected_class_id": 0,
+    "initial_selected_level": 50,
+    "unselected_health_placeholder": 100,
+    "external_script": "/js/gearcalc.min.js?v2",
+    "external_script_archive_request_status": 429,
+    "external_script_index_url": "https://web.archive.org/cdx/search/cdx?url=blesscore.com%2Fjs%2Fgearcalc.min.js&matchType=prefix&output=json&limit=30",
+    "external_script_index_result": [],
+    "interpretation": "The archived HTML contains setup variables and unselected UI values. No class is selected. The health value 100 is a placeholder at this state. The calculation script is referenced separately and was not recovered."
+  },
+  "independent_common_crawl_verification": {
+    "index": "CC-MAIN-2019-30",
+    "gear_builds_warc": {
+      "record_locator": "WARC 00487 at offset 328420481, compressed response length 7549",
+      "response_body_sha256": "8888d09d3bd73c6eb52377a8883c8e30465dd23acea7211c6776414ddf468a2d",
+      "listing_data_path": "/query.php?a=gearbuilds&l=en"
+    },
+    "site_indexed_responses": 121,
+    "outcome": "The same calculator shell is available as a second archived copy. The source computes values in an external script. Neither that script nor the listing data response appear in the recovered block.",
+    "older_ru_database_control": "The Wayback March 30 2017 saved Guardian build (blessdatabase.net/ru/gearbuild/2/) stores the chosen class and level but the same placeholders in HTML.",
+    "earlier_and_later_crawl_limits": "Additional CC-MAIN-2019-26 and older CC-MAIN-2018-51 had no applicable gear calculator JS. CC-MAIN-2019-35 request returned 503."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "steam_build": 3910747,
+  "issues": [
+    1013,
+    975
+  ],
+  "installed_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+  "receipt": "J:/Relocated/Artifacts/Bless-Mana-Shield-20261122/release-b9701713/installed-receipt.json",
+  "bracelet_matched_pair": {
+    "common_curve": 2117,
+    "common_curve_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:91459",
+    "common_base_spellarmor": 0,
+    "common_upgraded_gear_score": 233,
+    "rows": [
+      {
+        "item": 70000058,
+        "name": "Unwithering Calendula",
+        "stage": 15,
+        "status": 7600350,
+        "spellarmor": 0,
+        "jump_ability_percent": 2,
+        "sources": [
+          "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:63299",
+          "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:77391",
+          "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:9824"
+        ]
+      },
+      {
+        "item": 70000030,
+        "name": "Secrets of the Magic Academy",
+        "stage": 15,
+        "status": 7600795,
+        "spellarmor": 600,
+        "sources": [
+          "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:63193",
+          "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:78241",
+          "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:11013",
+          "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/AbnormalStatusInfo.ENG:16452"
+        ]
+      }
+    ]
+  },
+  "necklace_alternative": {
+    "item": 31850021,
+    "name": "Queen Ariane's Necklace",
+    "stage": 0,
+    "pc_min": 50,
+    "item_level": 65,
+    "curve_id": 2114,
+    "axis": 19.2995,
+    "slope": 7.7198,
+    "spellarmor": 521,
+    "sources": [
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:59071",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:91450"
+    ]
+  },
+  "screen_search": {
+    "fps": 2,
+    "crops_scanned": 898,
+    "local_source_clips": 8,
+    "method": "Windows OCR on archived desktop UI clips, seek readable physical or magic reduction tooltip; code words have false positives.",
+    "matching_reduction_panel": null
+  },
+  "live_behavior_limit": "The source item ties stage and nominal stat. Requires the character panel or observed HP of a player wearing the item to establish effective rating and combat mitigation. Local authored upgrade_abnormal effect not established by item_stats.py.",
+  "calculation": {
+    "synthetic": true,
+    "level": 50,
+    "rating_0_and_600_remaining_multipliers": [
+      "1",
+      "0.8481012658227848101265822785"
+    ],
+    "rounding": "nearest, ties to even",
+    "cases": [
+      {
+        "skill": "Magic Bolt",
+        "cid": 541010,
+        "raw_bounds": [
+          "165.7523",
+          "191.5103"
+        ],
+        "no_armor": [
+          166,
+          192
+        ],
+        "with_600": [
+          141,
+          162
+        ]
+      },
+      {
+        "skill": "Divine Explosion",
+        "cid": 760060,
+        "raw_bounds": [
+          "306.2",
+          "342.8"
+        ],
+        "no_armor": [
+          306,
+          343
+        ],
+        "with_600": [
+          260,
+          291
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "source_steam_build": 3910747,
+  "release": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "issues": [
+    947,
+    1013,
+    1708
+  ],
+  "sources": {
+    "PCSkillInfo.xml": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    "PCSkillInfo.ENG": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    "bless.sqlite3": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\database-backups\\bless.sqlite3",
+      "sha256": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90"
+    }
+  },
+  "route": {
+    "stance": 700010,
+    "opening_brand": 751250,
+    "brand_alias": 723001,
+    "armor_of_insight_R": 751260,
+    "armor_of_insight_alias": 723101,
+    "prayer_T": 751270,
+    "prayer_alias": 723102,
+    "brand_root_unlock_pc": 17,
+    "prayer_unlock_pc": 21,
+    "qte_graph_time_seconds": 5.0,
+    "skill_cooldowns_seconds": {
+      "751250": 7.0,
+      "751260": 15.0,
+      "751270": 10.0,
+      "751420": 10.0
+    },
+    "two_qte_choices_share_consumed_offer": true,
+    "no_saved_rank_nodes": true
+  },
+  "saved_alternatives": {
+    "interruption_saved": true,
+    "healing_700030_saved": false,
+    "related_other_prayer_pr": 1767,
+    "other_prayer_cid": 751420,
+    "related_pr_head": "8f54fdd738147d5ef4dcbe12144a38fc51c7e1ad",
+    "pr_status_at_read": "OPEN",
+    "review": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/pull/1767#pullrequestreview-5993363055"
+  },
+  "controls": {
+    "installed": {
+      "max_mp": 5000,
+      "brand_raw_mana_cost": 154.0,
+      "release_ceil_brand_cost": 154,
+      "brand_cost_if_truncated_unverified_for_this_skill": 154,
+      "prayer_raw_restoration_before_deficit_clamp": 1500,
+      "net_if_headroom_large": 1346,
+      "start_100_admitted": false,
+      "start_100_after_brand_then_prayer": null,
+      "start_full_amount_restored_by_prayer": 154,
+      "actual_min_current_mp_to_open_from_fresh_chain_in_released_cost_policy": 154
+    },
+    "wisdom_transfer_candidate": {
+      "max_mp": 1876,
+      "brand_raw_mana_cost": 60.28,
+      "release_ceil_brand_cost": 61,
+      "brand_cost_if_truncated_unverified_for_this_skill": 60,
+      "prayer_raw_restoration_before_deficit_clamp": 562,
+      "net_if_headroom_large": 501,
+      "start_100_admitted": true,
+      "start_100_after_brand_then_prayer": 601,
+      "start_full_amount_restored_by_prayer": 61,
+      "actual_min_current_mp_to_open_from_fresh_chain_in_released_cost_policy": 61
+    },
+    "without_transfer_candidate": {
+      "max_mp": 434,
+      "brand_raw_mana_cost": 17.02,
+      "release_ceil_brand_cost": 18,
+      "brand_cost_if_truncated_unverified_for_this_skill": 17,
+      "prayer_raw_restoration_before_deficit_clamp": 130,
+      "net_if_headroom_large": 112,
+      "start_100_admitted": true,
+      "start_100_after_brand_then_prayer": 212,
+      "start_full_amount_restored_by_prayer": 18,
+      "actual_min_current_mp_to_open_from_fresh_chain_in_released_cost_policy": 18
+    }
+  },
+  "scope": "Static admitted casts and resource arithmetic. Regeneration disabled for comparison, geometry and cooldown eligibility assumed. 751270 restores floor(0.30×MaxMP), capped to missing MP. Current generic payment uses ceil. No claim about original Brand rounding.",
+  "launch_owner": {
+    "prepare_source_line": 6742,
+    "launch_source_line": 7215,
+    "apply_self_source_line": 7538,
+    "behavior": "Paladin cost is recomputed from current MaxMP before debit. A failed launch debit restores the prior cooldown. A Prayer effect computes recovery from the cap at its own application.",
+    "conditional_if_cap_changes_before_launch": {
+      "current_mp": 50,
+      "prepare_max_mp": 434,
+      "prepare_brand_cost": 18,
+      "launch_max_mp": 1876,
+      "launch_brand_cost": 61,
+      "precheck_passes": true,
+      "launch_rejected_preserving_prior_recovery": true
+    },
+    "qualification": "Conditional cross-cap control, not a claim that a particular gear or stance swap can interleave during this accepted skill."
+  }
+}

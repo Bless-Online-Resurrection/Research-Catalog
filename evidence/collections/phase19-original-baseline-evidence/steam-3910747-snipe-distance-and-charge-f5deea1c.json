@@ -1,0 +1,156 @@
+{
+  "source_revision": 3910747,
+  "local_revision": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "sources": [
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    }
+  ],
+  "charge_rows": [
+    {
+      "stage": 0,
+      "time_seconds": "0",
+      "cids": [
+        401161,
+        402011,
+        402161
+      ],
+      "coefficients": {
+        "N_sw": "0.11",
+        "N_sws": "0",
+        "N_sa": "0.09",
+        "N_sps": "0",
+        "N_lv": "0.23",
+        "dealingAmount": "5"
+      },
+      "raw_at_weapon_min_mid_max": [
+        "31.84",
+        "33.545",
+        "35.25"
+      ]
+    },
+    {
+      "stage": 1,
+      "time_seconds": "1.2",
+      "cids": [
+        401162,
+        402012,
+        402162
+      ],
+      "coefficients": {
+        "N_sw": "0.58",
+        "N_sws": "0",
+        "N_sa": "0.47",
+        "N_sps": "0",
+        "N_lv": "1.24",
+        "dealingAmount": "8"
+      },
+      "raw_at_weapon_min_mid_max": [
+        "150.27",
+        "159.260",
+        "168.25"
+      ]
+    },
+    {
+      "stage": 2,
+      "time_seconds": "2.4",
+      "cids": [
+        401163,
+        402013,
+        402163
+      ],
+      "coefficients": {
+        "N_sw": "1.12",
+        "N_sws": "0",
+        "N_sa": "0.91",
+        "N_sps": "0",
+        "N_lv": "2.42",
+        "dealingAmount": "12"
+      },
+      "raw_at_weapon_min_mid_max": [
+        "288.33",
+        "305.690",
+        "323.05"
+      ]
+    },
+    {
+      "stage": 3,
+      "time_seconds": "3.6",
+      "cids": [
+        401164,
+        402014,
+        402164
+      ],
+      "coefficients": {
+        "N_sw": "2.05",
+        "N_sws": "0",
+        "N_sa": "1.67",
+        "N_sps": "0",
+        "N_lv": "4.45",
+        "dealingAmount": "15"
+      },
+      "raw_at_weapon_min_mid_max": [
+        "522.40",
+        "554.175",
+        "585.95"
+      ]
+    }
+  ],
+  "base_range_m": [
+    0,
+    20
+  ],
+  "reference_inputs": {
+    "physical_weapon_min": 29,
+    "physical_weapon_max": 60,
+    "fighting_power": 135,
+    "pc_level": 50,
+    "excludes": [
+      "chain, stance, growth, temporary effects, armor, attack outcome, rounding"
+    ]
+  },
+  "described_ranged_finisher_401160": {
+    "distance": "More damage to a more distant target",
+    "distance_coefficient": null,
+    "hit": "scales with current Concentration and stated no miss when fully charged",
+    "tooltip_line": 2793
+  },
+  "described_snipe_opener_402010": {
+    "distance_multiplier_in_tooltip": null,
+    "guaranteed_critical_in_tooltip": false,
+    "tooltip_line": 2810
+  },
+  "described_snipe_finisher_402160": {
+    "final_release_cid": 402164,
+    "critical_chance": 1.0,
+    "tooltip_line": 2832,
+    "interaction_with_avoidance": "not established"
+  },
+  "described_growth_401160_left": {
+    "modified_cid": 401164,
+    "per_node_percent": 5,
+    "growth_xml_line": 28007,
+    "fifth_rank_sp_level": 40
+  },
+  "sample_control": {
+    "actors": "same two players, fixed gear/level/stances/defenses",
+    "distance_m": [
+      5,
+      19
+    ],
+    "independent_ranger_buff_to_exclude": "High-Angle Fire Stance 440710",
+    "requirements": "Same charge level, earned chain index, rank, Concentration and damage outcome. Need exact HP delta or amount packet per impact. Separate tests for miss, dodge, block, parry, any guaranteed crit."
+  },
+  "current_paths": {
+    "base": 8932,
+    "target_specific": 9021,
+    "target_hit_resolution": 1738,
+    "critical_chance_selection": 8999,
+    "arena_target_hit": 298
+  }
+}

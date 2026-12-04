@@ -1,0 +1,2135 @@
+{
+  "scope": "Final Steam 3910747 authored inputs, published archival observations, and static counterfactual calculations. PvP and native rating curves remain unverified.",
+  "paladin_options": {
+    "same_parent_pairs": [
+      [
+        742071,
+        742072
+      ],
+      [
+        742152,
+        742151
+      ]
+    ],
+    "nodes": [
+      {
+        "node": 742071,
+        "growth_cid": 720071,
+        "option_of": 742070,
+        "minimum_pc": 30,
+        "minimum_sp": 0,
+        "predecessors": [],
+        "direct": [
+          {
+            "param_type": "resist_rating",
+            "value": "80"
+          }
+        ],
+        "attached": [],
+        "node_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 58803
+        },
+        "growth_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 26560
+        }
+      },
+      {
+        "node": 742072,
+        "growth_cid": 720072,
+        "option_of": 742070,
+        "minimum_pc": 30,
+        "minimum_sp": 0,
+        "predecessors": [],
+        "direct": [
+          {
+            "param_type": "block_rating",
+            "value": "160"
+          }
+        ],
+        "attached": [],
+        "node_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 58804
+        },
+        "growth_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 26564
+        }
+      },
+      {
+        "node": 742110,
+        "growth_cid": 720110,
+        "option_of": null,
+        "minimum_pc": 50,
+        "minimum_sp": 1,
+        "predecessors": [
+          742100
+        ],
+        "direct": [
+          {
+            "param_type": "block_rating",
+            "value": "80"
+          }
+        ],
+        "attached": [
+          {
+            "param_type": "smith_exp_modifier",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "handiwork_exp_modifier",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "smelt_exp_modifier",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "cook_exp_modifier",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "alchemy_exp_modifier",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "pvp_exp_coefficient",
+            "param_change_type": "percent_inc",
+            "value": "10",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "critical_power",
+            "param_change_type": "percent_inc",
+            "value": "10",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "dp_coefficient",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "node_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 58808
+        },
+        "growth_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 26578
+        }
+      },
+      {
+        "node": 742151,
+        "growth_cid": 720151,
+        "option_of": 742150,
+        "minimum_pc": 50,
+        "minimum_sp": 20,
+        "predecessors": [],
+        "direct": [
+          {
+            "param_type": "block_reduce_rating",
+            "value": "500"
+          }
+        ],
+        "attached": [
+          {
+            "param_type": "block_reduce_rating",
+            "param_change_type": "inc",
+            "value": "500",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "node_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 58813
+        },
+        "growth_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 26596
+        }
+      },
+      {
+        "node": 742152,
+        "growth_cid": 720152,
+        "option_of": 742150,
+        "minimum_pc": 50,
+        "minimum_sp": 20,
+        "predecessors": [],
+        "direct": [],
+        "attached": [
+          {
+            "param_type": "run_forward_speed",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "run_backward_speed",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "walk_forward_speed",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "walk_backward_speed",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "full_run_forward_speed",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "node_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 58814
+        },
+        "growth_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 26600
+        }
+      },
+      {
+        "node": 744040,
+        "growth_cid": 740040,
+        "option_of": null,
+        "minimum_pc": 20,
+        "minimum_sp": 0,
+        "predecessors": [
+          744030
+        ],
+        "direct": [
+          {
+            "param_type": "block_rating",
+            "value": "40"
+          }
+        ],
+        "attached": [
+          {
+            "param_type": "hp_regen",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "node_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 58837
+        },
+        "growth_source": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+          "line": 26681
+        }
+      }
+    ],
+    "base_snapshot_used_for_independent_input_examples": {
+      "strength": 465,
+      "block_rating": 158,
+      "block_chance": 0.05,
+      "block_reduce_rating": 129,
+      "block_reduce": 0
+    },
+    "common_baseline_caveat": "The active profile has neither choice. Shared prerequisites of each pair may alter whole-profile stats. The stated independent rating deltas are for toggling options on an otherwise unchanged tree, not for purchasing the full branch from scratch.",
+    "change_first_option": {
+      "from": 742071,
+      "to": 742072,
+      "delta_block_rating": 160,
+      "delta_spell_resist_rating": -80,
+      "delta_shield_absorption_rating": 0
+    },
+    "change_final_option": {
+      "from": 742152,
+      "to": 742151,
+      "delta_block_rating": 0,
+      "delta_shield_absorption_rating": 500,
+      "delta_movement_speed_percent": -5,
+      "duplicates": "720151 direct growth and 7511121 status describe one +500 award."
+    },
+    "raw_block_rating_totals_before_indirect_primary_stat_effects": {
+      "page2": 240,
+      "page2_plus_page4": 280
+    },
+    "early_player_report": {
+      "author": "Kaisinel (Havic)",
+      "date": "2018-06-04, revised 2018-06-10",
+      "source": "https://bless-source.com/thread/19320-advanced-paladin-guide/",
+      "scope": "Author's own Early Access guide describes max +500 absorption and over 200 Block in the branch. An estimate over 300 appears later in the discussion and is not a final direct node sum. The guide also suggests Hit opposes defensive outcomes. No matched measurements or final formulas are supplied."
+    }
+  },
+  "guardian_strength_vs_absorption": {
+    "source": "phase19-original-baseline-evidence/steam-3910747-aspen-shield-identity-and-block-strength.json",
+    "observations": [
+      {
+        "hero": "Aspen",
+        "level": 18,
+        "timestamp": 9929,
+        "strength": 113,
+        "block": 128,
+        "absorption": 36
+      },
+      {
+        "hero": "Aspen",
+        "level": 18,
+        "timestamp": 9951,
+        "strength": 119,
+        "block": 134,
+        "absorption": 36
+      },
+      {
+        "hero": "Aspen",
+        "level": 18,
+        "timestamp": 9957,
+        "strength": 122,
+        "block": 136,
+        "absorption": 36
+      }
+    ],
+    "linear_unrounded_upper_bound_exclusive": "1/9",
+    "scope": "If no other absorption inputs move between these same-level states and the display is one integer bin, any nonnegative linear per-Strength contribution would need to be <1/9. The data allow zero. No conclusion about Paladin from this control alone."
+  },
+  "pve_sensitivity_only": {
+    "source": "phase19-original-baseline-evidence/steam-3910747-block-absorption-attack-level-discriminator.json",
+    "selected_fits": [
+      "defender",
+      "max"
+    ],
+    "k_pc50": [
+      13.922312627131904,
+      16.225563909774436
+    ],
+    "incoming_before_armor": 1000,
+    "post_armor_before_block": 345.7886044591247,
+    "examples": [
+      {
+        "rating": 129,
+        "absorption_pct": [
+          88.82733626714987,
+          90.25882497195967
+        ],
+        "after_block_loss": [
+          33.68387318738141,
+          38.633798002733165
+        ],
+        "rounded_loss": [
+          34,
+          39
+        ]
+      },
+      {
+        "rating": 629,
+        "absorption_pct": [
+          97.48528811979257,
+          97.83452644997776
+        ],
+        "after_block_loss": [
+          7.487960768553406,
+          8.695587116737064
+        ],
+        "rounded_loss": [
+          7,
+          9
+        ]
+      }
+    ],
+    "scope": "Keeps 6338 Armor constant and transports only the five assumed paired PvE observations to PC50. This calculation is not an inferred PvP rule."
+  },
+  "armor_weight_controls": {
+    "source": [
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCInfo.xml",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml"
+    ],
+    "scope": "Range and per-count effect are exact source data. Mixed values sum the selected status contributions as in the project model. Historical Assassin shows simultaneous two categories, but no original numeric panel confirms these mixed totals for the other classes.",
+    "six_classes": {
+      "guardian": {
+        "parameter": "block_chance",
+        "default_weight": "medium",
+        "additional_advanced_weight": [
+          "heavy"
+        ],
+        "modes": {
+          "default": {
+            "medium": {
+              "1": {
+                "status": 1400150,
+                "probability_pp": 1.0,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 1400160,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "1"
+                  }
+                ]
+              },
+              "3": {
+                "status": 1400170,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "1"
+                  }
+                ]
+              },
+              "4": {
+                "status": 1400180,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "2"
+                  }
+                ]
+              },
+              "5": {
+                "status": 1400190,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "2"
+                  }
+                ]
+              },
+              "6": {
+                "status": 1400200,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "3"
+                  }
+                ]
+              },
+              "7": {
+                "status": 1400210,
+                "probability_pp": 4.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "5"
+                  },
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "2"
+                  }
+                ]
+              }
+            }
+          },
+          "advanced": {
+            "medium": {
+              "1": {
+                "status": 1400150,
+                "probability_pp": 1.0,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 1400160,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "1"
+                  }
+                ]
+              },
+              "3": {
+                "status": 1400170,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "1"
+                  }
+                ]
+              },
+              "4": {
+                "status": 1400180,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "2"
+                  }
+                ]
+              },
+              "5": {
+                "status": 1400190,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "2"
+                  }
+                ]
+              },
+              "6": {
+                "status": 1400200,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "3"
+                  }
+                ]
+              },
+              "7": {
+                "status": 1400210,
+                "probability_pp": 4.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "5"
+                  },
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "2"
+                  }
+                ]
+              }
+            },
+            "heavy": {
+              "1": {
+                "status": 1400010,
+                "probability_pp": 1.0,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 1400020,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "1"
+                  }
+                ]
+              },
+              "3": {
+                "status": 1400030,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "1"
+                  }
+                ]
+              },
+              "4": {
+                "status": 1400040,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "2"
+                  }
+                ]
+              },
+              "5": {
+                "status": 1400050,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "2"
+                  }
+                ]
+              },
+              "6": {
+                "status": 1400060,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "3"
+                  }
+                ]
+              },
+              "7": {
+                "status": 1400070,
+                "probability_pp": 4.0,
+                "other_modifiers": [
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "5"
+                  },
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "2"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "seven_piece_advanced_splits": [
+          {
+            "counts": [
+              0,
+              7
+            ],
+            "status_ids": [
+              1400070
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              1,
+              6
+            ],
+            "status_ids": [
+              1400150,
+              1400060
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              2,
+              5
+            ],
+            "status_ids": [
+              1400160,
+              1400050
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              3,
+              4
+            ],
+            "status_ids": [
+              1400170,
+              1400040
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              4,
+              3
+            ],
+            "status_ids": [
+              1400180,
+              1400030
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              5,
+              2
+            ],
+            "status_ids": [
+              1400190,
+              1400020
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              6,
+              1
+            ],
+            "status_ids": [
+              1400200,
+              1400010
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              7,
+              0
+            ],
+            "status_ids": [
+              1400210
+            ],
+            "sum_probability_pp": 4.0
+          }
+        ]
+      },
+      "berserker": {
+        "parameter": "parry_chance",
+        "default_weight": "medium",
+        "additional_advanced_weight": [
+          "heavy"
+        ],
+        "modes": {
+          "default": {
+            "medium": {
+              "1": {
+                "status": 213290,
+                "probability_pp": 1.0,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 213291,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "3": {
+                "status": 213292,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "4": {
+                "status": 213293,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "5": {
+                "status": 213294,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "6": {
+                "status": 213295,
+                "probability_pp": 4.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "7": {
+                "status": 213296,
+                "probability_pp": 5.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.03"
+                  },
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "2"
+                  },
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "5"
+                  }
+                ]
+              }
+            }
+          },
+          "advanced": {
+            "medium": {
+              "1": {
+                "status": 213290,
+                "probability_pp": 1.0,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 213291,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "3": {
+                "status": 213292,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "4": {
+                "status": 213293,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "5": {
+                "status": 213294,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "6": {
+                "status": 213295,
+                "probability_pp": 4.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "7": {
+                "status": 213296,
+                "probability_pp": 5.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.03"
+                  },
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "2"
+                  },
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "5"
+                  }
+                ]
+              }
+            },
+            "heavy": {
+              "1": {
+                "status": 213320,
+                "probability_pp": 1.0,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 213321,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "3": {
+                "status": 213322,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "4": {
+                "status": 213323,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "5": {
+                "status": 213324,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "6": {
+                "status": 213325,
+                "probability_pp": 4.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "7": {
+                "status": 213326,
+                "probability_pp": 5.0,
+                "other_modifiers": [
+                  {
+                    "param": "rc_resist_chance",
+                    "op": "inc",
+                    "value": "0.03"
+                  },
+                  {
+                    "param": "max_hp",
+                    "op": "percent_inc",
+                    "value": "2"
+                  },
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "5"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "seven_piece_advanced_splits": [
+          {
+            "counts": [
+              0,
+              7
+            ],
+            "status_ids": [
+              213326
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              1,
+              6
+            ],
+            "status_ids": [
+              213290,
+              213325
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              2,
+              5
+            ],
+            "status_ids": [
+              213291,
+              213324
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              3,
+              4
+            ],
+            "status_ids": [
+              213292,
+              213323
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              4,
+              3
+            ],
+            "status_ids": [
+              213293,
+              213322
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              5,
+              2
+            ],
+            "status_ids": [
+              213294,
+              213321
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              6,
+              1
+            ],
+            "status_ids": [
+              213295,
+              213320
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              7,
+              0
+            ],
+            "status_ids": [
+              213296
+            ],
+            "sum_probability_pp": 5.0
+          }
+        ]
+      },
+      "assassin": {
+        "parameter": "dodge_chance",
+        "default_weight": "light",
+        "additional_advanced_weight": [
+          "medium"
+        ],
+        "modes": {
+          "default": {
+            "light": {
+              "1": {
+                "status": 350010,
+                "probability_pp": 0.4,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 350020,
+                "probability_pp": 0.8,
+                "other_modifiers": []
+              },
+              "3": {
+                "status": 350030,
+                "probability_pp": 1.2,
+                "other_modifiers": []
+              },
+              "4": {
+                "status": 350040,
+                "probability_pp": 1.6,
+                "other_modifiers": []
+              },
+              "5": {
+                "status": 350050,
+                "probability_pp": 2.0,
+                "other_modifiers": []
+              },
+              "6": {
+                "status": 350060,
+                "probability_pp": 2.4,
+                "other_modifiers": []
+              },
+              "7": {
+                "status": 350070,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "critical_power",
+                    "op": "inc",
+                    "value": "0.1"
+                  },
+                  {
+                    "param": "critical_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              }
+            }
+          },
+          "advanced": {
+            "light": {
+              "1": {
+                "status": 350010,
+                "probability_pp": 0.4,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 350020,
+                "probability_pp": 0.8,
+                "other_modifiers": []
+              },
+              "3": {
+                "status": 350030,
+                "probability_pp": 1.2,
+                "other_modifiers": []
+              },
+              "4": {
+                "status": 350040,
+                "probability_pp": 1.6,
+                "other_modifiers": []
+              },
+              "5": {
+                "status": 350050,
+                "probability_pp": 2.0,
+                "other_modifiers": []
+              },
+              "6": {
+                "status": 350060,
+                "probability_pp": 2.4,
+                "other_modifiers": []
+              },
+              "7": {
+                "status": 350070,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "critical_power",
+                    "op": "inc",
+                    "value": "0.1"
+                  },
+                  {
+                    "param": "critical_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              }
+            },
+            "medium": {
+              "1": {
+                "status": 350110,
+                "probability_pp": 0.4,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 350120,
+                "probability_pp": 0.8,
+                "other_modifiers": []
+              },
+              "3": {
+                "status": 350130,
+                "probability_pp": 1.2,
+                "other_modifiers": []
+              },
+              "4": {
+                "status": 350140,
+                "probability_pp": 1.6,
+                "other_modifiers": []
+              },
+              "5": {
+                "status": 350150,
+                "probability_pp": 2.0,
+                "other_modifiers": []
+              },
+              "6": {
+                "status": 350160,
+                "probability_pp": 2.4,
+                "other_modifiers": []
+              },
+              "7": {
+                "status": 350170,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "critical_power",
+                    "op": "inc",
+                    "value": "0.1"
+                  },
+                  {
+                    "param": "critical_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "seven_piece_advanced_splits": [
+          {
+            "counts": [
+              0,
+              7
+            ],
+            "status_ids": [
+              350170
+            ],
+            "sum_probability_pp": 3.0
+          },
+          {
+            "counts": [
+              1,
+              6
+            ],
+            "status_ids": [
+              350010,
+              350160
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              2,
+              5
+            ],
+            "status_ids": [
+              350020,
+              350150
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              3,
+              4
+            ],
+            "status_ids": [
+              350030,
+              350140
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              4,
+              3
+            ],
+            "status_ids": [
+              350040,
+              350130
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              5,
+              2
+            ],
+            "status_ids": [
+              350050,
+              350120
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              6,
+              1
+            ],
+            "status_ids": [
+              350060,
+              350110
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              7,
+              0
+            ],
+            "status_ids": [
+              350070
+            ],
+            "sum_probability_pp": 3.0
+          }
+        ]
+      },
+      "ranger": {
+        "parameter": "dodge_chance",
+        "default_weight": "light",
+        "additional_advanced_weight": [
+          "medium"
+        ],
+        "modes": {
+          "default": {
+            "light": {
+              "1": {
+                "status": 413110,
+                "probability_pp": 0.4,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 413111,
+                "probability_pp": 0.8,
+                "other_modifiers": []
+              },
+              "3": {
+                "status": 413112,
+                "probability_pp": 1.2,
+                "other_modifiers": []
+              },
+              "4": {
+                "status": 413113,
+                "probability_pp": 1.6,
+                "other_modifiers": []
+              },
+              "5": {
+                "status": 413114,
+                "probability_pp": 2.0,
+                "other_modifiers": []
+              },
+              "6": {
+                "status": 413115,
+                "probability_pp": 2.4,
+                "other_modifiers": []
+              },
+              "7": {
+                "status": 413116,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "haste",
+                    "op": "inc",
+                    "value": "0.02"
+                  },
+                  {
+                    "param": "critical_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              }
+            }
+          },
+          "advanced": {
+            "light": {
+              "1": {
+                "status": 413110,
+                "probability_pp": 0.4,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 413111,
+                "probability_pp": 0.8,
+                "other_modifiers": []
+              },
+              "3": {
+                "status": 413112,
+                "probability_pp": 1.2,
+                "other_modifiers": []
+              },
+              "4": {
+                "status": 413113,
+                "probability_pp": 1.6,
+                "other_modifiers": []
+              },
+              "5": {
+                "status": 413114,
+                "probability_pp": 2.0,
+                "other_modifiers": []
+              },
+              "6": {
+                "status": 413115,
+                "probability_pp": 2.4,
+                "other_modifiers": []
+              },
+              "7": {
+                "status": 413116,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "haste",
+                    "op": "inc",
+                    "value": "0.02"
+                  },
+                  {
+                    "param": "critical_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              }
+            },
+            "medium": {
+              "1": {
+                "status": 413120,
+                "probability_pp": 0.4,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 413121,
+                "probability_pp": 0.8,
+                "other_modifiers": []
+              },
+              "3": {
+                "status": 413122,
+                "probability_pp": 1.2,
+                "other_modifiers": []
+              },
+              "4": {
+                "status": 413123,
+                "probability_pp": 1.6,
+                "other_modifiers": []
+              },
+              "5": {
+                "status": 413124,
+                "probability_pp": 2.0,
+                "other_modifiers": []
+              },
+              "6": {
+                "status": 413125,
+                "probability_pp": 2.4,
+                "other_modifiers": []
+              },
+              "7": {
+                "status": 413126,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "haste",
+                    "op": "inc",
+                    "value": "0.02"
+                  },
+                  {
+                    "param": "critical_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "seven_piece_advanced_splits": [
+          {
+            "counts": [
+              0,
+              7
+            ],
+            "status_ids": [
+              413126
+            ],
+            "sum_probability_pp": 3.0
+          },
+          {
+            "counts": [
+              1,
+              6
+            ],
+            "status_ids": [
+              413110,
+              413125
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              2,
+              5
+            ],
+            "status_ids": [
+              413111,
+              413124
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              3,
+              4
+            ],
+            "status_ids": [
+              413112,
+              413123
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              4,
+              3
+            ],
+            "status_ids": [
+              413113,
+              413122
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              5,
+              2
+            ],
+            "status_ids": [
+              413114,
+              413121
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              6,
+              1
+            ],
+            "status_ids": [
+              413115,
+              413120
+            ],
+            "sum_probability_pp": 2.8
+          },
+          {
+            "counts": [
+              7,
+              0
+            ],
+            "status_ids": [
+              413116
+            ],
+            "sum_probability_pp": 3.0
+          }
+        ]
+      },
+      "mage": {
+        "parameter": "dodge_chance",
+        "default_weight": "robe",
+        "additional_advanced_weight": [],
+        "modes": {
+          "default": {
+            "robe": {
+              "1": {
+                "status": 440010,
+                "probability_pp": 0.5,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.005"
+                  }
+                ]
+              },
+              "2": {
+                "status": 440011,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.005"
+                  }
+                ]
+              },
+              "3": {
+                "status": 440012,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "4": {
+                "status": 440013,
+                "probability_pp": 1.5,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "5": {
+                "status": 440014,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "6": {
+                "status": 440015,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.015"
+                  }
+                ]
+              },
+              "7": {
+                "status": 440016,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  },
+                  {
+                    "param": "spell_power",
+                    "op": "percent_inc",
+                    "value": "5"
+                  },
+                  {
+                    "param": "cost_regen",
+                    "op": "percent_inc",
+                    "value": "400"
+                  }
+                ]
+              }
+            }
+          },
+          "advanced": {
+            "robe": {
+              "1": {
+                "status": 440010,
+                "probability_pp": 0.5,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.005"
+                  }
+                ]
+              },
+              "2": {
+                "status": 440011,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.005"
+                  }
+                ]
+              },
+              "3": {
+                "status": 440012,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "4": {
+                "status": 440013,
+                "probability_pp": 1.5,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "5": {
+                "status": 440014,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "6": {
+                "status": 440015,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.015"
+                  }
+                ]
+              },
+              "7": {
+                "status": 440016,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  },
+                  {
+                    "param": "spell_power",
+                    "op": "percent_inc",
+                    "value": "5"
+                  },
+                  {
+                    "param": "cost_regen",
+                    "op": "percent_inc",
+                    "value": "400"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "seven_piece_advanced_splits": []
+      },
+      "paladin": {
+        "parameter": "block_chance",
+        "default_weight": "medium",
+        "additional_advanced_weight": [
+          "heavy"
+        ],
+        "modes": {
+          "default": {
+            "medium": {
+              "1": {
+                "status": 7420080,
+                "probability_pp": 1.0,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 7420090,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "3": {
+                "status": 7420100,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "4": {
+                "status": 7420110,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "5": {
+                "status": 7420120,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "6": {
+                "status": 7420130,
+                "probability_pp": 4.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "7": {
+                "status": 7420140,
+                "probability_pp": 5.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.03"
+                  },
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "spell_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "cost_regen",
+                    "op": "percent_inc",
+                    "value": "5"
+                  }
+                ]
+              }
+            }
+          },
+          "advanced": {
+            "medium": {
+              "1": {
+                "status": 7420080,
+                "probability_pp": 1.0,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 7420090,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "3": {
+                "status": 7420100,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "4": {
+                "status": 7420110,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "5": {
+                "status": 7420120,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "6": {
+                "status": 7420130,
+                "probability_pp": 4.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "7": {
+                "status": 7420140,
+                "probability_pp": 5.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.03"
+                  },
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "spell_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "cost_regen",
+                    "op": "percent_inc",
+                    "value": "5"
+                  }
+                ]
+              }
+            },
+            "heavy": {
+              "1": {
+                "status": 7420010,
+                "probability_pp": 1.0,
+                "other_modifiers": []
+              },
+              "2": {
+                "status": 7420020,
+                "probability_pp": 1.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "3": {
+                "status": 7420030,
+                "probability_pp": 2.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "4": {
+                "status": 7420040,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.01"
+                  }
+                ]
+              },
+              "5": {
+                "status": 7420050,
+                "probability_pp": 3.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "6": {
+                "status": 7420060,
+                "probability_pp": 4.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.02"
+                  }
+                ]
+              },
+              "7": {
+                "status": 7420070,
+                "probability_pp": 5.0,
+                "other_modifiers": [
+                  {
+                    "param": "spell_resist_chance",
+                    "op": "inc",
+                    "value": "0.03"
+                  },
+                  {
+                    "param": "attack_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "spell_power",
+                    "op": "percent_inc",
+                    "value": "3"
+                  },
+                  {
+                    "param": "cost_regen",
+                    "op": "percent_inc",
+                    "value": "5"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "seven_piece_advanced_splits": [
+          {
+            "counts": [
+              0,
+              7
+            ],
+            "status_ids": [
+              7420070
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              1,
+              6
+            ],
+            "status_ids": [
+              7420080,
+              7420060
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              2,
+              5
+            ],
+            "status_ids": [
+              7420090,
+              7420050
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              3,
+              4
+            ],
+            "status_ids": [
+              7420100,
+              7420040
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              4,
+              3
+            ],
+            "status_ids": [
+              7420110,
+              7420030
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              5,
+              2
+            ],
+            "status_ids": [
+              7420120,
+              7420020
+            ],
+            "sum_probability_pp": 4.0
+          },
+          {
+            "counts": [
+              6,
+              1
+            ],
+            "status_ids": [
+              7420130,
+              7420010
+            ],
+            "sum_probability_pp": 5.0
+          },
+          {
+            "counts": [
+              7,
+              0
+            ],
+            "status_ids": [
+              7420140
+            ],
+            "sum_probability_pp": 5.0
+          }
+        ]
+      }
+    }
+  },
+  "source_sha256": {
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-six-class-parameter-growth-nodes.json": "b89067643a92d7831ddeb360cd1b7d2434f96ec27d87594cbd87f540244eb6af",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-aspen-shield-identity-and-block-strength.json": "57fc77a53b82bc434761c01a3dac0e198cd02ab705923ebeb78b01b65ecaa9dd",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-block-absorption-attack-level-discriminator.json": "dec3381cb37b9a8adf7066c60859bc77b5a2ec955e42cd5e14faff6953049474",
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+  }
+}

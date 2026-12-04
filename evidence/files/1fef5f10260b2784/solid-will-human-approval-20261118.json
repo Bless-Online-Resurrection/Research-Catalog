@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-18",
+  "authority": "Прямой ответ liardy в чате Стража",
+  "source_thread": "01a1d67c-2c3d-75e3-bfee-568b62363cd1",
+  "answer": "Да, согласовываю Solid Will с поглощением 30% максимального здоровья и описанными улучшениями. Реализуй и доводи остального Стража до конца, проверки согласуй с Тестировщиком. Сам без computer use,100% — только после подтверждения.",
+  "origin": "author_approved_working_reconstruction_not_retail",
+  "snapshot": "Maximum HP at accepted application; no resizing an existing budget after MaxHP changes",
+  "basic": {
+    "cid": 160006,
+    "base_percent_of_max_hp": 30,
+    "duration_seconds": 10
+  },
+  "enhancement_I": {
+    "cid": 160024,
+    "rc_resistance": 0.7,
+    "initial_capacity_bonus_percent": 10,
+    "additional_bonus_percentage_points_per_rank": 2,
+    "duration_seconds": 10,
+    "at_MaxHP10000_rank1": 3300
+  },
+  "enhancement_III": {
+    "cid": 160026,
+    "rc_immunity": "AllRC",
+    "initial_capacity_bonus_percent": 20,
+    "additional_bonus_percentage_points_per_rank": 3,
+    "duration_seconds": 10,
+    "bravery_cost": 2,
+    "at_MaxHP10000_rank1": 3600
+  },
+  "enhancement_II": {
+    "cid": 160025,
+    "absorption": false,
+    "rc_immunity": "AllRC",
+    "duration": "Exact selected source12..16s; only available ranks playable"
+  },
+  "damage": "Finite sum: absorbed=min(remainingBudget,eligibleIncomingDamage); overflow applied to HP once",
+  "exhaustion": "budget_only; RC component retains its authored expiry",
+  "reapply_interpretation": "Each new accepted cast snapshots a new exact state; replay/register of same exact state never refills",
+  "rounding": "Implementation detail: align with existing integer HP rounding; independently review, not claimed to be explicit author choice",
+  "build_limits": "Existing PC/SP/rank gates; no free activation of unavailable rank",
+  "constraints": [
+    "General owns shared budget/damage/lifetime bridge",
+    "Guardian owns capacity/source-growth consumer",
+    "Independent review and normal release through Root/Builder",
+    "QA only through Testировщик; Guardian no CU/tests/server launch",
+    "No 100% or ready claims without actual proof"
+  ]
+}

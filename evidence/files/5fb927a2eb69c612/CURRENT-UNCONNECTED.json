@@ -1,0 +1,637 @@
+{
+  "audit_source": "74d6966d84e346b2f1b117383b0a5bf3fb57765d",
+  "installed_source": "d095b14debddd5827cc64906c9bcf96283dbf3da",
+  "installed_tree": "f629b2a4d4530ab7bf6a3d0e7220dc3b4a9e64f5",
+  "latest_delivery": "J:\\Relocated\\Artifacts\\Bless-Ranger-Created-Profile-Entry-20261202\\release\\d095b14debddd5827cc64906c9bcf96283dbf3da\\DELIVERY-READBACK.json",
+  "gameplay_acceptance": false,
+  "original_rows": 107,
+  "remaining_original_rows": 24,
+  "original_rows_repaired": 83,
+  "findings": [
+    {
+      "id": "ABILITY-450040",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page0_Node_04",
+      "rank": 1,
+      "cids": [
+        450040
+      ],
+      "expected_effect": "· Increases the amount of Gold obtained from hunting by 5%",
+      "parameter": "pve_gold_drop_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Золото за охоту +5%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-450050",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page0_Node_05",
+      "rank": 1,
+      "cids": [
+        450050
+      ],
+      "expected_effect": "· Increases the amount of Guild EXP gained by 5%",
+      "parameter": "guild_influence_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Опыт гильдии +5%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-450060",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page0_Node_06",
+      "rank": 1,
+      "cids": [
+        450060
+      ],
+      "expected_effect": "· Increases the amount of EXP gained for pets by 10%",
+      "parameter": "pet_exp_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Опыт питомца +10%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-450071",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page0_Select_Node_07_Option_01",
+      "rank": 1,
+      "cids": [
+        450071
+      ],
+      "expected_effect": "· Increases the amount of EXP gained from hunting by 10%",
+      "parameter": "pve_exp_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Опыт за охоту +10%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-450072",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page0_Select_Node_07_Option_02",
+      "rank": 1,
+      "cids": [
+        450072
+      ],
+      "expected_effect": "· Increases the amount of Gold obtained from hunting by 15%",
+      "parameter": "pve_gold_drop_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Золото за охоту +15%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-450100",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page0_Node_10",
+      "rank": 1,
+      "cids": [
+        450100
+      ],
+      "expected_effect": "· Increases the amount of EXP gained from hunting by 5%",
+      "parameter": "pve_exp_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Опыт за охоту +5%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-450120",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page0_Node_12",
+      "rank": 1,
+      "cids": [
+        450120
+      ],
+      "expected_effect": "· Reduces the Stamina consumption of pets by 4%",
+      "parameter": "pet_fatigue_consume",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Расход выносливости питомца −4%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-450140",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page0_Node_14",
+      "rank": 1,
+      "cids": [
+        450140
+      ],
+      "expected_effect": "· Increases the amount of Guild EXP gained by 5%",
+      "parameter": "guild_influence_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Опыт гильдии +5%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-451020",
+      "category": "ability_partial",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page1_Node_02",
+      "rank": 1,
+      "cids": [
+        451020
+      ],
+      "expected_effect": "· Increases Stability by 20",
+      "parameter": "balance",
+      "status": "numeric_projection_effect_partial_or_absent",
+      "reason": "Stability/Balance is projected, but its Critical Hit rate and Acceleration conversion is not connected. Primary PCParam.ENG ranger-Balance:Desc and Critical/Acceleration descriptions name those effects; the previous Control-duration/distance interpretation was incorrect.",
+      "evidence": [
+        "814c6e09:server/combat_parameters.py:202-223,271-322",
+        "814c6e09:server/starter_campaign.py:3124-3166,5679-5745",
+        "814c6e09:server/combat_control.py; no rating/balance consumer",
+        "PCParam.ENG:78,167,178; source correction01.12.2026"
+      ],
+      "confidence": "high_source_boundary",
+      "effect_ru": "Stability: critical hit rating and haste; native conversion curve unresolved; NOT riot-control resistance",
+      "reason_ru": "Stability/Balance увеличивается в параметрах, но не преобразуется в критический шанс и Ускорение. Прежнее объяснение через длительность/расстояние контроля было неверным."
+    },
+    {
+      "id": "ABILITY-451040",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page1_Node_04",
+      "rank": 1,
+      "cids": [
+        451040
+      ],
+      "expected_effect": "· Increases the amount of Craft Points gained from successfully crafting by 5%",
+      "parameter": "craft_exp_modifier",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Ремесленные очки за успешное изготовление +5%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-451100",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page1_Node_10",
+      "rank": 1,
+      "cids": [
+        451100
+      ],
+      "expected_effect": "· Increases the amount of Dungeon Points gained by 5%",
+      "parameter": "dp_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Очки подземелий +5%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-452020",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page2_Node_02",
+      "rank": 1,
+      "cids": [
+        452020
+      ],
+      "expected_effect": "· Increases Crafting Speed by 4%",
+      "parameter": "craft_time_modifier",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Скорость изготовления +4%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-452040",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page2_Node_04",
+      "rank": 1,
+      "cids": [
+        452040
+      ],
+      "expected_effect": "· Increases the amount of EXP gained from hunting by 5%",
+      "parameter": "pve_exp_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Опыт за охоту +5%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-452072",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page2_Select_Node_07_Option_02",
+      "rank": 1,
+      "cids": [
+        452072
+      ],
+      "expected_effect": "· Increases the amount of Dungeon Points gained by 10%",
+      "parameter": "dp_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Очки подземелий +10%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-452110",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page2_Node_11",
+      "rank": 1,
+      "cids": [
+        452110
+      ],
+      "expected_effect": "· Increases the amount of Gold obtained from hunting by 5%",
+      "parameter": "pve_gold_drop_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Золото за охоту +5%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-453030",
+      "category": "ability_partial",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page3_Node_03",
+      "rank": 1,
+      "cids": [
+        453030
+      ],
+      "expected_effect": "· Increases Stability by 20",
+      "parameter": "balance",
+      "status": "numeric_projection_effect_partial_or_absent",
+      "reason": "Stability/Balance is projected, but its Critical Hit rate and Acceleration conversion is not connected. Primary PCParam.ENG ranger-Balance:Desc and Critical/Acceleration descriptions name those effects; the previous Control-duration/distance interpretation was incorrect.",
+      "evidence": [
+        "814c6e09:server/combat_parameters.py:202-223,271-322",
+        "814c6e09:server/starter_campaign.py:3124-3166,5679-5745",
+        "814c6e09:server/combat_control.py; no rating/balance consumer",
+        "PCParam.ENG:78,167,178; source correction01.12.2026"
+      ],
+      "confidence": "high_source_boundary",
+      "effect_ru": "Stability: critical hit rating and haste; native conversion curve unresolved; NOT riot-control resistance",
+      "reason_ru": "Stability/Balance увеличивается в параметрах, но не преобразуется в критический шанс и Ускорение. Прежнее объяснение через длительность/расстояние контроля было неверным."
+    },
+    {
+      "id": "ABILITY-453050",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page3_Node_05",
+      "rank": 1,
+      "cids": [
+        453050
+      ],
+      "expected_effect": "· Increases the amount of EXP gained by mounts by 2%",
+      "parameter": "mount_exp_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Опыт ездового животного +2%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-453071",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page3_Select_Node_07_Option_01",
+      "rank": 1,
+      "cids": [
+        453071
+      ],
+      "expected_effect": "· Reduces the Stamina consumption of mounts by 6%",
+      "parameter": "mount_fatigue_consume",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Расход выносливости ездового животного −6%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-453072",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page3_Select_Node_07_Option_02",
+      "rank": 1,
+      "cids": [
+        453072
+      ],
+      "expected_effect": "· Increases the amount of Craft Points gained from successfully crafting by 10%",
+      "parameter": "craft_exp_modifier",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Ремесленные очки за успешное изготовление +10%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-453080",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page3_Node_08",
+      "rank": 1,
+      "cids": [
+        453080
+      ],
+      "expected_effect": "· Increases the amount of Guild EXP gained by 5%",
+      "parameter": "guild_influence_coefficient",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Опыт гильдии +5%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "ABILITY-453110",
+      "category": "ability_effect_unconnected",
+      "skill": "Ranger Abilities",
+      "branch": "Ranger_Parameter_Page3_Node_11",
+      "rank": 1,
+      "cids": [
+        453110
+      ],
+      "expected_effect": "· Reduces the Stamina consumption of mounts by 4%",
+      "parameter": "mount_fatigue_consume",
+      "status": "parameter_projected_no_authoritative_consumer",
+      "reason": "Only numeric/status projection and wire registry; corresponding reward/economy/pet/mount/craft/repair consumer absent in server source",
+      "evidence": [
+        "814c6e09:server/ability_growth.py:12-18,24-74,77-85",
+        "814c6e09:server/skill_upgrades.py:1182-1202",
+        "814c6e09:server/starter_campaign.py:1694-1699",
+        "814c6e09:server/bless_protocol/item_stat_types.json; exact field search in server has no authoritative consumer"
+      ],
+      "confidence": "high_source_absence_not_runtime_measurement",
+      "effect_ru": "Расход выносливости ездового животного −4%",
+      "reason_ru": "Число хранится/передаётся, но обработчик соответствующей награды, системы или эффекта его не использует."
+    },
+    {
+      "id": "NONSTANCE-LOCATE-WORLD-PC",
+      "category": "context_boundary",
+      "skill": "Locate / Enhancement II / Enhancement III",
+      "branch": "base and listed replacement CIDs",
+      "rank": "applicable ranks1-5; rank5 separately SLv40 gated",
+      "cids": [
+        440210,
+        440230,
+        440240
+      ],
+      "expected_effect": "Reveal/Detection or Enervation against hostile player in ordinary World",
+      "status": "ordinary_world_without_ArenaScope_hostile_player_owner_absent",
+      "reason": "Only ordinary World with arena_scope=None is excluded by these owners: hostile target iteration covers NPCs there. Public arena and private field duels have an actual ArenaScope and use its real enemy-PC roster/consumer. Friendly party variants remain separate. Do not summarize this as no PvP outside an arena map.",
+      "evidence": [
+        "814c6e09:server/ranger_locate.py:211-246",
+        "814c6e09:server/starter_campaign.py:7510-7529,7725-7729"
+      ],
+      "confidence": "high_explicit_source_scope"
+    },
+    {
+      "id": "NONSTANCE-TRAP-WORLD-PC",
+      "category": "context_boundary",
+      "skill": "Hunting Trap / Enhancement I / Enhancement II / Enhancement III",
+      "branch": "base and listed replacement CIDs",
+      "rank": "applicable ranks1-5; rank5 separately SLv40 gated",
+      "cids": [
+        440510,
+        440520,
+        440530,
+        440540
+      ],
+      "expected_effect": "Trigger trap damage and selected slow/lift/root against hostile World player",
+      "status": "ordinary_world_without_ArenaScope_hostile_player_owner_absent",
+      "reason": "Only ordinary World with arena_scope=None is excluded by these owners: hostile target iteration covers NPCs there. Public arena and private field duels have an actual ArenaScope and use its real enemy-PC roster/consumer. Friendly party variants remain separate. Do not summarize this as no PvP outside an arena map.",
+      "evidence": [
+        "814c6e09:server/ranger_ground_effects.py:262-305",
+        "814c6e09:server/starter_campaign.py:7510-7529,7725-7729"
+      ],
+      "confidence": "high_explicit_source_scope"
+    },
+    {
+      "id": "NONSTANCE-SMOKE-WORLD-PC",
+      "category": "context_boundary",
+      "skill": "Smoke Bomb / Enhancement II",
+      "branch": "base and listed replacement CIDs",
+      "rank": "applicable ranks1-5; rank5 separately SLv40 gated",
+      "cids": [
+        440610,
+        440630
+      ],
+      "expected_effect": "15% enemy slow for hostile World player while inside smoke",
+      "status": "ordinary_world_without_ArenaScope_hostile_player_owner_absent",
+      "reason": "Only ordinary World with arena_scope=None is excluded by these owners: hostile target iteration covers NPCs there. Public arena and private field duels have an actual ArenaScope and use its real enemy-PC roster/consumer. Friendly party variants remain separate. Do not summarize this as no PvP outside an arena map.",
+      "evidence": [
+        "814c6e09:server/ranger_ground_effects.py:363-439",
+        "814c6e09:server/starter_campaign.py:7510-7529,7725-7729"
+      ],
+      "confidence": "high_explicit_source_scope"
+    }
+  ],
+  "additional_unknown_components": [],
+  "additional_installed_components": [
+    "C Spinning403380 base close-range damage",
+    "E Safeguard405210 base self aura",
+    "D PreciseAim404170 base limited-use damage",
+    {
+      "rule": "Owner3sec fullcharge Haste and Snipe both effects; separate stance/focus writes",
+      "ids": [
+        "EMPTY-401115",
+        "TACTIC-SWITCH-FOCUS"
+      ],
+      "receipt": "J:/Relocated/Artifacts/Bless-Ranger-Effects-Install-20261201/Focused-and-Stance-Focus/installed-receipt.json",
+      "installed_source": "385a79ef0a8f6b041a93ee2b1a16c6928b1b0ca2"
+    },
+    {
+      "source": "f843e58b46b43dfa4cc92e22ff061382c187827a",
+      "id": "EMPTY-404070",
+      "receipt": "J:/Relocated/Artifacts/Bless-Ranger-Destiny-Left-20261201/release/installed-receipt.json",
+      "effect": "paid native LEFT selfFP5..25%/5s, independent accepted-hit base/right healing reduction retained; owner corrected translation, no cleanse"
+    }
+  ],
+  "note": "107 исходных строк: 83 установлены по сохранённым квитанциям; 24 ещё не подключены: 19 экономических, 3 для вражеских игроков в мире и 2 Стойкости. Отклонённых эффектов нет. Исследование Стойкости продолжается; коэффициент не принят. Это не игровая приёмка.",
+  "actionable_remaining_original_rows": 24,
+  "excluded_original_rows": 0,
+  "excluded_findings": [],
+  "newly_installed_original_finding_ids": [
+    "EMPTY-402260",
+    "EMPTY-403325",
+    "EMPTY-403075",
+    "BASE-401260",
+    "BASE-401160",
+    "BASE-403320",
+    "BASE-404160",
+    "BASE-402260",
+    "ABILITY-451060",
+    "ABILITY-452130",
+    "ABILITY-452071",
+    "ABILITY-453090",
+    "TACTIC-A-DISTANT-DAMAGE",
+    "TACTIC-D-CRITICAL-FOCUS"
+  ],
+  "installed_receipt": "J:/Relocated/Artifacts/Bless-Ranger-Remaining-20261201/release-repair-bleed/installed-receipt.json",
+  "original_rows_repaired_74d6966d": [
+    {
+      "id": "ABILITY-451120",
+      "installed_source": "74d6966d84e346b2f1b117383b0a5bf3fb57765d",
+      "scope": "safe actual Smith repair/paid15+15",
+      "gameplay_acceptance": false
+    },
+    {
+      "id": "ABILITY-453130",
+      "installed_source": "74d6966d84e346b2f1b117383b0a5bf3fb57765d",
+      "scope": "safe actual Smith repair/paid15+15",
+      "gameplay_acceptance": false
+    },
+    {
+      "id": "TACTIC-D-WEDGE-BLEEDING",
+      "installed_source": "74d6966d84e346b2f1b117383b0a5bf3fb57765d",
+      "scope": "owner-approved Dexit5s->current lower-row accepted enemyHP->bleed3s,3x5%FP/noCrit; no Fgrant",
+      "gameplay_acceptance": false
+    }
+  ],
+  "original_rows_uninstalled_including_excluded": 24,
+  "client_sequence": 20,
+  "installed_context_source": "5c5a347192ab74bba27e8c8e0387ff4635d64685",
+  "last_installed_finding": {
+    "id": "TACTIC-D-CRITICAL-FOCUS",
+    "rule": "+10max once per accepted use on actual critical skill HP damage",
+    "private_head": "485ff7e0521e093018410078bae22e9524e51bfc",
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Ranger-Remaining-20261201\\release-d-critical-focus\\485ff7e0521e093018410078bae22e9524e51bfc\\installed-receipt.json",
+    "delivery_readback": "J:\\Relocated\\Artifacts\\Bless-Ranger-Remaining-20261201\\release-d-critical-focus\\485ff7e0521e093018410078bae22e9524e51bfc\\DELIVERY-READBACK.json",
+    "gameplay_acceptance": false
+  },
+  "additional_component_source_status": {
+    "Shellfire405050": {
+      "ownership": "source_resolved_caster_root_motion",
+      "source": "J:/Relocated/Artifacts/Bless-Shellfire-Root-20261202/HANDOFF.md",
+      "preserve": "Original caster recoil, resources, timing and immunity rules unchanged; no raw1to1 movement corridor introduced",
+      "remaining": "Actual runtime movement admission and world Scale/transform not measured; do not claim NoRollback/gameplay PASS",
+      "changes_original_107_count": false
+    }
+  }
+}

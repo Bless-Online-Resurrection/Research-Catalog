@@ -1,0 +1,965 @@
+{
+  "steam_build": 3910747,
+  "source": {
+    "xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+    "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "atlas": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/CookedContent/GameResource/DataPackage/IconSheet.upk",
+    "atlas_sha256": "5e8a472a83026f599c6336ff5802eacecfbf454372469115d43be5d296231164"
+  },
+  "stance": {
+    "cid": 700010,
+    "xml_line": 23576,
+    "enable_icon": 2474,
+    "disable_icon": 2874
+  },
+  "status_ids_by_icon": {
+    "7520021": {
+      "name": "paladin_stance_02_stance_change_complete",
+      "icon": 2474,
+      "time": 10,
+      "pool_field_present": false
+    },
+    "7520116": {
+      "name": "paladin_stance02_stance_change_complete_01",
+      "icon": 2474,
+      "time": 10,
+      "pool_field_present": false
+    },
+    "7520117": {
+      "name": "paladin_stance02_stance_change_complete_02",
+      "icon": 2474,
+      "time": 10,
+      "pool_field_present": false
+    },
+    "7520118": {
+      "name": "paladin_stance02_stance_change_complete_03",
+      "icon": 2474,
+      "time": 10,
+      "pool_field_present": false
+    },
+    "7520119": {
+      "name": "paladin_stance02_stance_change_complete_04",
+      "icon": 2474,
+      "time": 10,
+      "pool_field_present": false
+    },
+    "7520120": {
+      "name": "paladin_stance02_stance_change_complete_05",
+      "icon": 2474,
+      "time": 10,
+      "pool_field_present": false
+    },
+    "7520161": {
+      "name": "paladin_stance02_passive_abnormal_protection",
+      "icon": 2474,
+      "time": 4,
+      "pool_field_present": false
+    },
+    "7520162": {
+      "name": "paladin_stance02_passive_abnormal_protection_01",
+      "icon": 2474,
+      "time": 4,
+      "pool_field_present": false
+    },
+    "7520163": {
+      "name": "paladin_stance02_passive_abnormal_protection_02",
+      "icon": 2474,
+      "time": 4,
+      "pool_field_present": false
+    },
+    "7520164": {
+      "name": "paladin_stance02_passive_abnormal_protection_03",
+      "icon": 2474,
+      "time": 4,
+      "pool_field_present": false
+    },
+    "7520165": {
+      "name": "paladin_stance02_passive_abnormal_protection_04",
+      "icon": 2474,
+      "time": 4,
+      "pool_field_present": false
+    },
+    "7520166": {
+      "name": "paladin_stance02_passive_abnormal_protection_05",
+      "icon": 2474,
+      "time": 4,
+      "pool_field_present": false
+    },
+    "7520167": {
+      "name": "paladin_stance02_passive_abnormal_protection_cool",
+      "icon": 2874,
+      "time": 90,
+      "pool_field_present": false
+    }
+  },
+  "wire": {
+    "status_54_wrapper": "0x1ebcc00",
+    "status_352_wrapper": "0x1ec0360",
+    "absorb_445_type": 1,
+    "absorb_fields": [
+      "Amount i32",
+      "Type i32",
+      "TargetSID u32",
+      "AttackerSID u32"
+    ],
+    "primary_damage": 212,
+    "protective_shield_capacity_field_in_status_updates": false
+  },
+  "installed": {
+    "sha": "66af41ded2902d228c1d672ceea04941bcb2e164",
+    "source": "server/paladin_threshold_shield.py:29",
+    "server_references_to_trigger_after_hit": 1,
+    "reference_scope": "Definition only in server/ at exact SHA"
+  },
+  "video_review": {
+    "fps": 4,
+    "width": 960,
+    "height": 540,
+    "roi": [
+      [
+        580,
+        430,
+        315,
+        83
+      ],
+      [
+        360,
+        0,
+        240,
+        78
+      ]
+    ],
+    "frame_count": 1700,
+    "reviewed_top_matches": 72,
+    "result": "No visually confirmed proc in sampled regions. Negative scan does not establish absence or thresholds.",
+    "files": [
+      {
+        "file": "paladin-effect130-4500.ts",
+        "video_id": "FI503O7wcvs",
+        "clip_start_s": 4499.199408000039,
+        "frame_count": 182,
+        "ffmpeg_exit": 0,
+        "reviewed_top_4": {
+          "2474": [
+            {
+              "relative_seconds": 10.75,
+              "score": 0.71967,
+              "location": [
+                548,
+                2,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 14.75,
+              "score": 0.71617,
+              "location": [
+                556,
+                11,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 37.25,
+              "score": 0.71169,
+              "location": [
+                672,
+                495,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 39.25,
+              "score": 0.71004,
+              "location": [
+                746,
+                445,
+                12
+              ]
+            }
+          ],
+          "2874": [
+            {
+              "relative_seconds": 10.75,
+              "score": 0.73302,
+              "location": [
+                548,
+                2,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 37.25,
+              "score": 0.72742,
+              "location": [
+                672,
+                495,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 10.5,
+              "score": 0.72378,
+              "location": [
+                547,
+                7,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 14.75,
+              "score": 0.72326,
+              "location": [
+                556,
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "file": "paladin-mp-ch4-1650.ts",
+        "video_id": "FI503O7wcvs",
+        "clip_start_s": 1646.6664499999981,
+        "frame_count": 203,
+        "ffmpeg_exit": 0,
+        "reviewed_top_4": {
+          "2474": [
+            {
+              "relative_seconds": 17.5,
+              "score": 0.73135,
+              "location": [
+                520,
+                5,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 38.0,
+              "score": 0.71103,
+              "location": [
+                871,
+                465,
+                14
+              ]
+            },
+            {
+              "relative_seconds": 19.25,
+              "score": 0.71033,
+              "location": [
+                653,
+                431,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 42.5,
+              "score": 0.7089,
+              "location": [
+                852,
+                439,
+                14
+              ]
+            }
+          ],
+          "2874": [
+            {
+              "relative_seconds": 17.5,
+              "score": 0.74015,
+              "location": [
+                520,
+                5,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 38.0,
+              "score": 0.7308,
+              "location": [
+                871,
+                465,
+                14
+              ]
+            },
+            {
+              "relative_seconds": 17.75,
+              "score": 0.72473,
+              "location": [
+                532,
+                54,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 19.25,
+              "score": 0.72406,
+              "location": [
+                653,
+                431,
+                12
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "file": "paladin-mp-ch5-600.ts",
+        "video_id": "Oh92JjgjCuY",
+        "clip_start_s": 597.8665880000008,
+        "frame_count": 182,
+        "ffmpeg_exit": 0,
+        "reviewed_top_4": {
+          "2474": [
+            {
+              "relative_seconds": 28.25,
+              "score": 0.72968,
+              "location": [
+                464,
+                6,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 19.75,
+              "score": 0.72663,
+              "location": [
+                486,
+                7,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 29.25,
+              "score": 0.71996,
+              "location": [
+                581,
+                33,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 18.75,
+              "score": 0.71742,
+              "location": [
+                880,
+                460,
+                12
+              ]
+            }
+          ],
+          "2874": [
+            {
+              "relative_seconds": 18.75,
+              "score": 0.74573,
+              "location": [
+                880,
+                460,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 19.75,
+              "score": 0.74275,
+              "location": [
+                486,
+                7,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 19.0,
+              "score": 0.74,
+              "location": [
+                413,
+                52,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 11.25,
+              "score": 0.73732,
+              "location": [
+                704,
+                464,
+                12
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "file": "paladin-mp-ch5-700.ts",
+        "video_id": "Oh92JjgjCuY",
+        "clip_start_s": 699.1999080000019,
+        "frame_count": 182,
+        "ffmpeg_exit": 0,
+        "reviewed_top_4": {
+          "2474": [
+            {
+              "relative_seconds": 23.25,
+              "score": 0.7433,
+              "location": [
+                796,
+                486,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 24.0,
+              "score": 0.7292,
+              "location": [
+                784,
+                478,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 24.25,
+              "score": 0.7292,
+              "location": [
+                784,
+                478,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 23.75,
+              "score": 0.72177,
+              "location": [
+                784,
+                478,
+                12
+              ]
+            }
+          ],
+          "2874": [
+            {
+              "relative_seconds": 23.25,
+              "score": 0.75728,
+              "location": [
+                796,
+                486,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 24.25,
+              "score": 0.75114,
+              "location": [
+                784,
+                478,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 24.0,
+              "score": 0.75114,
+              "location": [
+                784,
+                478,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 23.75,
+              "score": 0.741,
+              "location": [
+                784,
+                478,
+                12
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "file": "paladin-mp-ch5-780.ts",
+        "video_id": "Oh92JjgjCuY",
+        "clip_start_s": 775.1998980000027,
+        "frame_count": 182,
+        "ffmpeg_exit": 0,
+        "reviewed_top_4": {
+          "2474": [
+            {
+              "relative_seconds": 25.25,
+              "score": 0.73555,
+              "location": [
+                636,
+                462,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 1.25,
+              "score": 0.72648,
+              "location": [
+                521,
+                51,
+                14
+              ]
+            },
+            {
+              "relative_seconds": 7.75,
+              "score": 0.72571,
+              "location": [
+                611,
+                439,
+                14
+              ]
+            },
+            {
+              "relative_seconds": 29.25,
+              "score": 0.72525,
+              "location": [
+                519,
+                50,
+                12
+              ]
+            }
+          ],
+          "2874": [
+            {
+              "relative_seconds": 25.25,
+              "score": 0.75153,
+              "location": [
+                636,
+                462,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 29.25,
+              "score": 0.74438,
+              "location": [
+                519,
+                50,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 25.0,
+              "score": 0.73959,
+              "location": [
+                621,
+                460,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 7.75,
+              "score": 0.73547,
+              "location": [
+                611,
+                439,
+                14
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "file": "paladin-mp-clip-1068.ts",
+        "video_id": "uSUQJ2j6DNg",
+        "clip_start_s": 1063.999860000005,
+        "frame_count": 243,
+        "ffmpeg_exit": 0,
+        "reviewed_top_4": {
+          "2474": [
+            {
+              "relative_seconds": 33.5,
+              "score": 0.76888,
+              "location": [
+                596,
+                454,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 55.5,
+              "score": 0.75196,
+              "location": [
+                784,
+                475,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 55.25,
+              "score": 0.73983,
+              "location": [
+                780,
+                479,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 56.25,
+              "score": 0.71815,
+              "location": [
+                520,
+                55,
+                12
+              ]
+            }
+          ],
+          "2874": [
+            {
+              "relative_seconds": 33.5,
+              "score": 0.77796,
+              "location": [
+                596,
+                454,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 55.5,
+              "score": 0.77582,
+              "location": [
+                784,
+                475,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 55.25,
+              "score": 0.75762,
+              "location": [
+                780,
+                479,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 56.25,
+              "score": 0.73957,
+              "location": [
+                520,
+                55,
+                12
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "file": "paladin-mp-next-1292.ts",
+        "video_id": "uSUQJ2j6DNg",
+        "clip_start_s": 1291.9998300000022,
+        "frame_count": 142,
+        "ffmpeg_exit": 0,
+        "reviewed_top_4": {
+          "2474": [
+            {
+              "relative_seconds": 11.0,
+              "score": 0.72948,
+              "location": [
+                381,
+                20,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 11.5,
+              "score": 0.71337,
+              "location": [
+                828,
+                497,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 10.25,
+              "score": 0.7031,
+              "location": [
+                751,
+                467,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 15.25,
+              "score": 0.69907,
+              "location": [
+                483,
+                -1,
+                12
+              ]
+            }
+          ],
+          "2874": [
+            {
+              "relative_seconds": 11.0,
+              "score": 0.73635,
+              "location": [
+                381,
+                20,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 10.25,
+              "score": 0.71931,
+              "location": [
+                751,
+                467,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 24.75,
+              "score": 0.7184,
+              "location": [
+                531,
+                48,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 15.25,
+              "score": 0.71201,
+              "location": [
+                483,
+                -1,
+                12
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "file": "rating-paladin-block.mp4",
+        "video_id": null,
+        "clip_start_s": null,
+        "frame_count": 200,
+        "ffmpeg_exit": 0,
+        "reviewed_top_4": {
+          "2474": [
+            {
+              "relative_seconds": 20.75,
+              "score": 0.71452,
+              "location": [
+                547,
+                38,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 22.25,
+              "score": 0.71416,
+              "location": [
+                757,
+                459,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 22.0,
+              "score": 0.70518,
+              "location": [
+                674,
+                457,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 21.0,
+              "score": 0.70401,
+              "location": [
+                592,
+                470,
+                14
+              ]
+            }
+          ],
+          "2874": [
+            {
+              "relative_seconds": 21.0,
+              "score": 0.7304,
+              "location": [
+                762,
+                477,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 20.75,
+              "score": 0.73026,
+              "location": [
+                547,
+                38,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 22.0,
+              "score": 0.72802,
+              "location": [
+                674,
+                457,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 22.25,
+              "score": 0.72096,
+              "location": [
+                757,
+                459,
+                12
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "file": "rating-paladin-shield-swap.mp4",
+        "video_id": null,
+        "clip_start_s": null,
+        "frame_count": 184,
+        "ffmpeg_exit": 0,
+        "reviewed_top_4": {
+          "2474": [
+            {
+              "relative_seconds": 26.75,
+              "score": 0.76263,
+              "location": [
+                711,
+                456,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 13.25,
+              "score": 0.7617,
+              "location": [
+                753,
+                473,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 26.25,
+              "score": 0.74273,
+              "location": [
+                501,
+                56,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 18.0,
+              "score": 0.73698,
+              "location": [
+                654,
+                489,
+                12
+              ]
+            }
+          ],
+          "2874": [
+            {
+              "relative_seconds": 26.75,
+              "score": 0.78684,
+              "location": [
+                711,
+                456,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 13.25,
+              "score": 0.7786,
+              "location": [
+                753,
+                473,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 26.25,
+              "score": 0.7617,
+              "location": [
+                501,
+                56,
+                12
+              ]
+            },
+            {
+              "relative_seconds": 18.0,
+              "score": 0.75848,
+              "location": [
+                654,
+                489,
+                12
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "control": {
+    "max_hp": 16125,
+    "trigger_at": 6450,
+    "after_armor_vs_before": {
+      "before": 8000,
+      "after": 6000,
+      "hp_after": 10125
+    },
+    "one_hit_vs_series": {
+      "post_mitigation_hits": [
+        3300,
+        3300
+      ],
+      "hp_after": 9525
+    },
+    "use_445_amount_and_hp_commit": true,
+    "damage_after_other_modifiers": [
+      3000,
+      3000,
+      1000
+    ],
+    "assumed_donor_base": 5769,
+    "rank_models": {
+      "donor_base": {
+        "capacity": 5769,
+        "hp_debits": [
+          0,
+          231,
+          1000
+        ]
+      },
+      "single_total_percent": {
+        "capacity": 5826,
+        "hp_debits": [
+          0,
+          174,
+          1000
+        ]
+      },
+      "five_relative_percent": {
+        "capacity": 6057,
+        "hp_debits": [
+          0,
+          0,
+          943
+        ]
+      },
+      "five_points_of_max_hp": {
+        "capacity": 6575,
+        "hp_debits": [
+          0,
+          0,
+          425
+        ]
+      }
+    },
+    "time_only_or_per_hit_reference": [
+      0,
+      0,
+      0
+    ]
+  }
+}

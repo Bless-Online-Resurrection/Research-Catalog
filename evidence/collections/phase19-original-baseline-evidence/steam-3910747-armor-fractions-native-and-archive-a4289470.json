@@ -1,0 +1,144 @@
+{
+  "scope": "Player armor and spellarmor sheet fields in Steam 3910747, exact native debug formatter, older Steam visible armor ratings and current installed producers.",
+  "steam_build": 3910747,
+  "native": {
+    "exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "diagnostic_rva": "0x1e7aad0",
+    "diagnostic_argument": "RCX copied into RBX at 0x1e7aafb",
+    "channels": {
+      "armor": {
+        "label_rva": "0x49e8770",
+        "label_xref": "0x1e7aefa",
+        "packed_member_offset": "0x2c",
+        "argument_rva": "0x1e7af25",
+        "format_call": "0x1e7af30",
+        "entry_float_read": "0x1f2b2b9",
+        "entry_frame_offset": "0xfc",
+        "update_wire_type": 51
+      },
+      "spell_armor": {
+        "label_rva": "0x49e8790",
+        "label_xref": "0x1e7ae7e",
+        "packed_member_offset": "0x30",
+        "argument_rva": "0x1e7aebf",
+        "format_call": "0x1e7aeca",
+        "entry_float_read": "0x1f2b1a9",
+        "entry_frame_offset": "0x100",
+        "update_wire_type": 52
+      }
+    },
+    "format_path": [
+      "0x1809c20",
+      "0x17fce30",
+      "0x17f7bc0",
+      "0x17f2dc0"
+    ],
+    "float_load_rva": "0x17f2dc6",
+    "format_literal": {
+      "rva": "0x44b8e88",
+      "text": "%f"
+    },
+    "update_native_float_property_write_call": "0x25f18c9"
+  },
+  "archive": {
+    "url": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=96s",
+    "approx_date": "2018-07",
+    "region": null,
+    "version_label_by_source": "Steam 1.2.0.1",
+    "exact_build_visible": false,
+    "player_name": "ABLove",
+    "class": "berserker",
+    "level": 45,
+    "video_local": "J:/Relocated/Temp/Bless-Final-Source-3910747-20261120/rating-ablove-75.ts",
+    "sha256": "5bd7ec999e64950039511dc5f972cf11c822bd1633143c7dc0110f3a1c808b4c",
+    "clip_origin_probe_s": 70.95,
+    "frames": [
+      {
+        "time_s": 91.95,
+        "gear_score": 9648,
+        "armor": 2982,
+        "spell_armor": 418
+      },
+      {
+        "time_s": 95.95,
+        "gear_score": 9648,
+        "armor": 2982,
+        "spell_armor": 418
+      },
+      {
+        "time_s": 99.95,
+        "gear_score": 8317,
+        "armor": 2222,
+        "spell_armor": 418
+      },
+      {
+        "time_s": 109.95,
+        "gear_score": 8317,
+        "armor": 2222,
+        "spell_armor": 418
+      }
+    ],
+    "visible_reduction_percent": false,
+    "montage": {
+      "name": "ablove-defense-four-witnesses.jpg",
+      "sha256": "07966178bb6d0ee474b43676331a6081aa555284d3fae55e45bd433cf4bac0b1"
+    }
+  },
+  "installed": {
+    "commit": "a4289470d154b5da514872131f796110d76f84d0",
+    "entry_codec": "server/bless_protocol/world_entry.py:105",
+    "entry_mapping": "server/starter_campaign.py:1280",
+    "level_snapshot": "server/starter_campaign.py:2722",
+    "local_live_329": "server/starter_campaign.py:5365",
+    "remote_661_filter": "server/player_view.py:92",
+    "source_parameter_registry": "server/combat_parameters.py:115",
+    "reported_value_for_either_fraction_without_a_producer": 0
+  },
+  "projections": [
+    {
+      "armor": 2982,
+      "spellarmor": 418,
+      "reference": 45,
+      "k": 3025,
+      "armorReduce": "49.64",
+      "spellArmorReduce": "12.14",
+      "armor_le": "df2afe3e",
+      "spell_le": "94a3f83d"
+    },
+    {
+      "armor": 2982,
+      "spellarmor": 418,
+      "reference": 50,
+      "k": 3350,
+      "armorReduce": "47.09",
+      "spellArmorReduce": "11.09",
+      "armor_le": "361ff13e",
+      "spell_le": "7631e33d"
+    },
+    {
+      "armor": 2222,
+      "spellarmor": 418,
+      "reference": 45,
+      "k": 3025,
+      "armorReduce": "42.35",
+      "spellArmorReduce": "12.14",
+      "armor_le": "62d2d83e",
+      "spell_le": "94a3f83d"
+    },
+    {
+      "armor": 2222,
+      "spellarmor": 418,
+      "reference": 50,
+      "k": 3350,
+      "armorReduce": "39.88",
+      "spellArmorReduce": "11.09",
+      "armor_le": "d72ccc3e",
+      "spell_le": "7631e33d"
+    }
+  ],
+  "unresolved": "Original reference level or actual PvP mitigation. Original footage above supplies only two player ratings, not the percentage.",
+  "report": {
+    "name": "STEAM-3910747-ARMOR-AND-SPELL-ARMOR-REDUCTION.md",
+    "line": 192
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "steam_build": 3910747,
+  "donor": {
+    "game": "Bless Unleashed V3",
+    "server_cl": 63683,
+    "sha256": "553d835063b8c9ea1dc38b6a04879a67194c5d400bdc49ce9db39e55bb11a609",
+    "image_base": "0x140000000",
+    "pc_primary_vtable_rva": "0x1aa5168"
+  },
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "issues": [
+    88,
+    975,
+    1013
+  ],
+  "attached_rows_before": {
+    "existing_combat_consumer": 201,
+    "raw_rating_only": 12,
+    "missing_gameplay_effect": 252
+  },
+  "attached_rows_after_inherited_copy_removal": {
+    "existing_combat_consumer": 61,
+    "missing_gameplay_effect": 47,
+    "raw_rating_only": 1
+  },
+  "retained_attached_rows_by_field": {
+    "block_reduce_rating": 1,
+    "critical_power": 12,
+    "deal_amplification": 12,
+    "full_run_forward_speed": 6,
+    "hp_regen": 12,
+    "parry_amount": 1,
+    "push_block_amount": 5,
+    "pvp_deal_amplification": 12,
+    "pvp_receive_deal_amplification": 6,
+    "receive_deal_amplification": 12,
+    "receive_heal_amplification": 6,
+    "run_backward_speed": 6,
+    "run_forward_speed": 6,
+    "walk_backward_speed": 6,
+    "walk_forward_speed": 6
+  },
+  "direct_node_handling": "Keep direct origin 244040 +40 Parry Rating; omit its 11 carried copies. Keep only one +500 BlockReduceRating input for 742151 after combining flat and status routes.",
+  "crit_earned_nodes": [
+    {
+      "class": "guardian",
+      "earning_node_cid": 103029,
+      "minimum_pc_sp": [
+        34,
+        0
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "guardian",
+        103029,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "guardian",
+      "earning_node_cid": 103073,
+      "minimum_pc_sp": [
+        50,
+        15
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "guardian",
+        103073,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "berserker",
+      "earning_node_cid": 242080,
+      "minimum_pc_sp": [
+        34,
+        0
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "berserker",
+        242080,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "berserker",
+      "earning_node_cid": 244140,
+      "minimum_pc_sp": [
+        50,
+        15
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "berserker",
+        244140,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "ranger",
+      "earning_node_cid": 451080,
+      "minimum_pc_sp": [
+        34,
+        0
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "ranger",
+        451080,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "ranger",
+      "earning_node_cid": 453140,
+      "minimum_pc_sp": [
+        50,
+        15
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "ranger",
+        453140,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "paladin",
+      "earning_node_cid": 742080,
+      "minimum_pc_sp": [
+        34,
+        0
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "paladin",
+        742080,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "paladin",
+      "earning_node_cid": 744140,
+      "minimum_pc_sp": [
+        50,
+        15
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "paladin",
+        744140,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "mage",
+      "earning_node_cid": 542080,
+      "minimum_pc_sp": [
+        34,
+        0
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "mage",
+        542080,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "mage",
+      "earning_node_cid": 544140,
+      "minimum_pc_sp": [
+        50,
+        15
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "mage",
+        544140,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "assassin",
+      "earning_node_cid": 342080,
+      "minimum_pc_sp": [
+        34,
+        0
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "assassin",
+        342080,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    },
+    {
+      "class": "assassin",
+      "earning_node_cid": 344140,
+      "minimum_pc_sp": [
+        50,
+        15
+      ],
+      "parameter_and_op": [
+        "critical_power",
+        "percent_inc",
+        10.0
+      ],
+      "direct_origin": false,
+      "origin_appears_in_own_attached_status": true,
+      "key": [
+        "assassin",
+        344140,
+        "critical_power",
+        "percent_inc",
+        10.0
+      ]
+    }
+  ],
+  "pvp_controls": {
+    "scope_or_stage": "Isolated main player damage before rounding, armor, guard and other effects. No common donor PvP constant. PvP modifiers require an admitted PvP impact.",
+    "attacker_ranger": {
+      "general_node": 452050,
+      "general_percent": 3,
+      "pvp_node": 450110,
+      "pvp_percent": 5
+    },
+    "defender_paladin": {
+      "general_node": 743060,
+      "general_percent": -10,
+      "pvp_node": 741152,
+      "pvp_percent": -15
+    },
+    "controls": {
+      "no_pvp_or_current_general_path": 927.0,
+      "isolated_pvp_fields": 892.5,
+      "grouped_per_side_v3_adaptation": 810.0,
+      "separately_multiply_all_four": 827.3475
+    }
+  },
+  "critical_controls": {
+    "scope": "Local sensitivity using generic V3 flat-before-percentage order on the chosen neutral multiplier. Steam neutral multiplier and its mapping are open. No target critical defense or weapon/critical chance included.",
+    "cases": [
+      {
+        "case": "no_effect",
+        "steam_flat": 0,
+        "steam_percent": 0,
+        "v3_minimum_adaptation": 1.3,
+        "steam_near_two_sensitivity": 2.0
+      },
+      {
+        "case": "steam_two_earned_nodes",
+        "steam_flat": 0,
+        "steam_percent": 20,
+        "v3_minimum_adaptation": 1.56,
+        "steam_near_two_sensitivity": 2.4
+      },
+      {
+        "case": "atsasin_medium_350170_only",
+        "steam_flat": 0.1,
+        "steam_percent": 0,
+        "v3_minimum_adaptation": 1.4,
+        "steam_near_two_sensitivity": 2.1
+      },
+      {
+        "case": "medium_and_two_nodes",
+        "steam_flat": 0.1,
+        "steam_percent": 20,
+        "v3_minimum_adaptation": 1.68,
+        "steam_near_two_sensitivity": 2.52
+      },
+      {
+        "case": "medium_and_conditional_1350310",
+        "steam_flat": 0.1,
+        "steam_percent": 50,
+        "v3_minimum_adaptation": 2.1,
+        "steam_near_two_sensitivity": 3.15
+      },
+      {
+        "case": "medium_two_nodes_and_conditional_1350310",
+        "steam_flat": 0.1,
+        "steam_percent": 70,
+        "v3_minimum_adaptation": 2.38,
+        "steam_near_two_sensitivity": 3.57
+      }
+    ]
+  },
+  "native_evidence": {
+    "pc_ctor_vtable": [
+      "002c1e0b: lea rax, [rip + 0x17e3356]",
+      "002c1e12: mov qword ptr [rsi], rax"
+    ],
+    "pc_actor_slot160_tail": [
+      "00cd3110: mov rax, rdx",
+      "00cd3113: mov rdx, qword ptr [rcx + 0x528]",
+      "00cd311a: mov rcx, rax",
+      "00cd311d: jmp 0x140853030"
+    ],
+    "context_flag_producer": [
+      "00e1c2b1: movzx r8d, r13b",
+      "00e1c2b5: mov rdx, r12",
+      "00e1c2b8: mov rcx, r15",
+      "00e1c2bb: call 0x140e1a9c0",
+      "00e1c2c0: movzx r13d, al",
+      "00e1c2c4: mov byte ptr [rbp - 0x80], al",
+      "00e1c2c7: mov rdx, qword ptr [r15]",
+      "00e1c2ca: mov rcx, r15",
+      "00e1c2cd: call qword ptr [rdx + 0x178]",
+      "00e1c2d3: mov edi, eax",
+      "00e1c2d5: mov rdx, qword ptr [r14]",
+      "00e1c2d8: mov rcx, r14",
+      "00e1c2db: call qword ptr [rdx + 0x18]",
+      "00e1c2de: mov ebx, eax",
+      "00e1c2e0: mov rdx, qword ptr [r14]",
+      "00e1c2e3: mov rcx, r14",
+      "00e1c2e6: call qword ptr [rdx + 0x10]",
+      "00e1c2e9: mov qword ptr [rsp + 0x28], r15",
+      "00e1c2ee: mov dword ptr [rsp + 0x20], edi",
+      "00e1c2f2: movzx r9d, r13b",
+      "00e1c2f6: mov r8d, ebx",
+      "00e1c2f9: mov edx, eax",
+      "00e1c2fb: lea rcx, [rbp + 0x1d0]",
+      "00e1c302: call 0x140852d60",
+      "00e1c307: nop ",
+      "00e1c308: movzx r9d, sil",
+      "00e1c30c: lea r8, [rbp + 0x1d0]",
+      "00e1c313: mov edx, dword ptr [r14 + 0x10]",
+      "00e1c317: mov rcx, r15",
+      "00e1c31a: call 0x140e195b0"
+    ],
+    "context_flag_store": [
+      "00852d93: mov qword ptr [rcx], rax",
+      "00852d96: mov dword ptr [rcx + 0x18], edx",
+      "00852d99: mov dword ptr [rcx + 0x1c], r8d",
+      "00852d9d: mov byte ptr [rcx + 0x20], r9b",
+      "00852da1: mov qword ptr [rcx + 0x24], 1",
+      "00852da9: mov qword ptr [rcx + 0x2c], rdi",
+      "00852dad: mov qword ptr [rcx + 0x34], rdi",
+      "00852db1: mov byte ptr [rcx + 0x3c], dil"
+    ],
+    "pc_outgoing_multistat_path": [
+      "008530d2: mov dword ptr [rsp + 0x50], 0x14",
+      "008530da: lea r8, [rsp + 0x50]",
+      "008530df: xor edx, edx",
+      "008530e1: lea rcx, [rsp + 0x28]",
+      "008530e6: call 0x1400f4120",
+      "008530eb: cmp byte ptr [rbx + 0x20], 1",
+      "008530ef: jne 0x140853122",
+      "008530f1: mov dword ptr [rsp + 0x50], 0x28",
+      "008530f9: mov rdx, qword ptr [rsp + 0x30]",
+      "008530fe: cmp qword ptr [rsp + 0x38], rdx",
+      "00853103: je 0x140853113",
+      "00853105: mov dword ptr [rdx], 0x28",
+      "0085310b: add qword ptr [rsp + 0x30], 4",
+      "00853111: jmp 0x140853122",
+      "00853113: lea r8, [rsp + 0x50]",
+      "00853118: lea rcx, [rsp + 0x28]",
+      "0085311d: call 0x1400f4120",
+      "00853122: lea r8, [rbx + 0x48]",
+      "00853126: lea rdx, [rsp + 0x28]",
+      "0085312b: mov rcx, rdi",
+      "0085312e: call 0x140cc0750"
+    ],
+    "pc_outgoing_multistat_iterator": [
+      "00cc079f: movsxd rcx, dword ptr [r9 + rbx*4]",
+      "00cc07a3: cmp rcx, 0x7f",
+      "00cc07a7: jae 0x140cc07f4",
+      "00cc07a9: mov rcx, qword ptr [rsi + rcx*8]",
+      "00cc07ad: test rcx, rcx",
+      "00cc07b0: je 0x140cc07bb",
+      "00cc07b2: mov rax, qword ptr [rcx]",
+      "00cc07b5: mov rdx, rbp",
+      "00cc07b8: call qword ptr [rax + 0x50]",
+      "00cc07bb: mov rax, qword ptr [r14 + 8]"
+    ],
+    "outgoing_apply_path": [
+      "00e1cbbe: lea r8, [rbp + 0x50]",
+      "00e1cbc2: movzx edx, sil",
+      "00e1cbc6: lea rcx, [rbp + 0x1d0]",
+      "00e1cbcd: call 0x140853500",
+      "00e1cbd2: vmovss xmm1, dword ptr [rsp + 0x70]",
+      "00e1cbd8: lea rcx, [rbp + 0x50]",
+      "00e1cbdc: call 0x140cbf200",
+      "00e1cbe1: vmovss dword ptr [rsp + 0x70], xmm0"
+    ],
+    "incoming_two_collector_path": [
+      "00e1cddd: lea r8, [rbp + 0x50]",
+      "00e1cde1: mov edx, 0x16",
+      "00e1cde6: mov rcx, rbx",
+      "00e1cde9: call 0x140cc0710",
+      "00e1cdee: vmovaps xmm2, xmm7",
+      "00e1cdf2: vmovaps xmm1, xmm8",
+      "00e1cdf7: lea rcx, [rbp + 0x50]",
+      "00e1cdfb: call 0x140cbf710",
+      "00e1ce00: cmp byte ptr [rbp - 0x80], sil",
+      "00e1ce04: jne 0x140e1ce47",
+      "00e1ce06: lea r8, [rbp + 0xc0]",
+      "00e1ce0d: mov edx, 0x29",
+      "00e1ce12: mov rcx, rbx",
+      "00e1ce15: call 0x140cc0710",
+      "00e1ce1a: vmovaps xmm2, xmm9",
+      "00e1ce1f: vmovaps xmm1, xmm10",
+      "00e1ce24: lea rcx, [rbp + 0xc0]",
+      "00e1ce2b: call 0x140cbf710",
+      "00e1ce30: jmp 0x140e1ce47",
+      "00e1ce32: cmp eax, 1",
+      "00e1ce35: jne 0x140e1ce47",
+      "00e1ce37: lea r8, [rbp + 0x50]",
+      "00e1ce3b: lea edx, [rax + 0x16]",
+      "00e1ce3e: mov rcx, rbx",
+      "00e1ce41: call 0x140cc0710",
+      "00e1ce46: nop ",
+      "00e1ce47: lea rcx, [rbp - 0x78]",
+      "00e1ce4b: call 0x1400dfeb0",
+      "00e1ce50: lea r8, [rbp + 0xc0]",
+      "00e1ce57: lea rdx, [rbp + 0x50]",
+      "00e1ce5b: vmovss xmm0, dword ptr [rsp + 0x70]",
+      "00e1ce61: call 0x140cbf310",
+      "00e1ce66: vmovss dword ptr [rsp + 0x70], xmm0",
+      "00e1ce6c: vmovss xmm1, dword ptr [rsp + 0x7c]"
+    ],
+    "donor_critical_factor_producer": [
+      "00e19643: mov rcx, qword ptr [rdi + 0x528]",
+      "00e1964a: mov edx, 0x32",
+      "00e1964f: call 0x140cc0dd0",
+      "00e19654: vsubss xmm1, xmm0, dword ptr [rip + 0xbb19b4]",
+      "00e1965c: vmulss xmm6, xmm1, xmm6",
+      "00e19660: vmovaps xmm3, xmm6",
+      "00e19664: vmovaps xmm2, xmm7",
+      "00e19668: movzx edx, bpl",
+      "00e1966c: mov rcx, rsi",
+      "00e1966f: call 0x140853020"
+    ]
+  },
+  "source_artifact_sha256": {
+    "installed-01a14466-parameter-status-combat-consumers.json": "5e3436afa2f5b6073c377247b528060cdce5ac8142fdaebfe17b1ae3f18d04c7",
+    "steam-3910747-parameter-node-origin-prerequisites.json": "8d2f74b3cdb1797a456244f9b385e553b1001a5b44f354f6d9a2ca1fbef5d867"
+  }
+}

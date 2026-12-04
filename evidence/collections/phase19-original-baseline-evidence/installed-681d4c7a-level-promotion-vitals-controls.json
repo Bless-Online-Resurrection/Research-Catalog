@@ -1,0 +1,270 @@
+{
+  "issue": 1013,
+  "installed_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "installed_source_archive": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\server-source.zip",
+  "installed_member_hashes": {
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "starter_store.py": "8692213af1a26087d3e1073d4369569f51b1421ee3dcecb7b7522da8c7941fd1",
+    "admin_gameplay.py": "cabeb839f0d8d68d5f020e57fc0b8402635a84ea44cee5a170f6358c39d249b8",
+    "mana_store.py": "d24f80726be93e0d3029c967ccae80df7925ddc31b4538b9c1cd68a93fa5e5c2",
+    "life_store.py": "646cdad04bf00425f36deda605145f1d54e5f876b82ef7332c4ef91602ee7680"
+  },
+  "scope": "Current bars on an ordinary PC level transition, independent of maximum growth, unrelated to starter-boss tutorial and matchmaking.",
+  "direct_numeric": {
+    "class": "paladin",
+    "levels": [
+      11,
+      12
+    ],
+    "source": "https://youtu.be/FI503O7wcvs?t=707",
+    "recovered_sources": [
+      {
+        "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\paladin-level11-12-august-growth.json",
+        "sha256": "b7e137da9bc3e2000f1811dc895f3cfc6458a6114c1ec7b88f72911b5854020d"
+      },
+      {
+        "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\paladin-level11-august-growth-before.png",
+        "sha256": "dd3d7c1c221bc69f55eaeed93f59310314010ff414c8988421dfc614c4f30464"
+      },
+      {
+        "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\paladin-level12-august-growth-after.png",
+        "sha256": "a8240297d3af62bfa09bb94cb070b58b6f4cc0b3b2237e071d1bfec050db9a60"
+      }
+    ],
+    "seconds": [
+      709.6,
+      710.8
+    ],
+    "gear_score": [
+      1018,
+      1018
+    ],
+    "hp_before_after": [
+      [
+        2365,
+        3450
+      ],
+      [
+        3525,
+        3525
+      ]
+    ],
+    "mp_before_after": [
+      [
+        347,
+        420
+      ],
+      [
+        420,
+        420
+      ]
+    ],
+    "counterfactual_same_caps_under_current_health_and_mana_rules": {
+      "hp": [
+        2440,
+        3525
+      ],
+      "mp": [
+        347,
+        420
+      ]
+    },
+    "interpretation": "Held gear, new maximum HP and same maximum mana. Exact current refill; no global rule for all events follows from one equipped character."
+  },
+  "hp_bar_controls": [
+    {
+      "class": "mage",
+      "levels": [
+        6,
+        7
+      ],
+      "period": "final Steam window",
+      "source": "https://youtu.be/gMZBkrylj9s?t=102",
+      "capture_seconds": [
+        102,
+        111.5
+      ],
+      "gear_score": [
+        215,
+        215
+      ],
+      "before_filled_of_full_px": [
+        143,
+        239
+      ],
+      "after_visual": "full non-highlighted fill",
+      "control_files": [
+        {
+          "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\mage-level6-final-steam-before-level7.png",
+          "sha256": "058667d8911c35723340642d52c2d103b126e5003d8e54cd99b37e8e42c5cae2"
+        },
+        {
+          "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\mage-level7-final-steam-growth-log.png",
+          "sha256": "7e4cc62faac8d6a6b547a2729317c86e03a87c5b36809a0590d2ce6dbb6f6899"
+        }
+      ],
+      "limits": "Approximate prior fraction, no displayed counts. MP was visually full before, so this pair cannot show mana refill."
+    },
+    {
+      "class": "mage",
+      "levels": [
+        12,
+        13
+      ],
+      "period": "final Steam window",
+      "source": "https://youtu.be/VfgJMGfzIaM?t=853",
+      "event_seconds_approx": 854.7,
+      "gear_score": [
+        1301,
+        1301
+      ],
+      "before_filled_of_full_px": [
+        152,
+        216
+      ],
+      "after_visual": "full-looking during level animation",
+      "control_files": [
+        {
+          "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\mage-level12-final-steam-growth-before.png",
+          "sha256": "d1c1869a24d8b7939f23b32017e1d37e33d5edb73f81f2c82323679d3b7efe89"
+        },
+        {
+          "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\mage-level13-final-steam-growth-event.png",
+          "sha256": "f785e280e6c238f664bc1adf648094523f71bd1f87676629ca4614895a7d960e"
+        }
+      ],
+      "limits": "Glow on both bars. Partial reads only, no exact subsequent current HP or MP."
+    },
+    {
+      "class": "guardian",
+      "levels": [
+        12,
+        13
+      ],
+      "period": "April 2019 Steam",
+      "source": "https://youtu.be/3Fs18y_FCW0?t=7300",
+      "capture_seconds": [
+        7300.1,
+        7303.466
+      ],
+      "gear_score": [
+        1225,
+        1225
+      ],
+      "before_filled_of_full_px": [
+        40,
+        91
+      ],
+      "after_visual": "full red fill",
+      "control_files": [
+        {
+          "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\guardian-level12-13-april-growth.png",
+          "sha256": "18ea542a2d87e8a35f13817d0846d34ecfde9d78d34e90d47ffd0621862ac048"
+        }
+      ],
+      "limits": "Scaled montage and visible earlier food line. No numeric Bravery change inferred."
+    },
+    {
+      "class": "assassin",
+      "levels": [
+        6,
+        7
+      ],
+      "period": "August 2018 Steam",
+      "source": "https://youtu.be/kzalScDz8cw?t=207",
+      "capture_seconds": [
+        207,
+        212
+      ],
+      "gear_score": [
+        708,
+        708
+      ],
+      "before_filled_of_full_px": [
+        197,
+        240
+      ],
+      "after_visual": "full red fill",
+      "control_files": [
+        {
+          "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\assassin-level6-aug2018-before.png",
+          "sha256": "d31852da33025a4508e7169302aecdbfc88bbbc46c965814af31eeb7829e0c07"
+        },
+        {
+          "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\assassin-level7-aug2018-growth-log.png",
+          "sha256": "16c9dca807ecd270f621f54064aa307d40070502b65e9844bec329a606994646"
+        }
+      ],
+      "limits": "No numeric health or change of Malevolence."
+    }
+  ],
+  "already_full_controls": [
+    {
+      "class": "berserker",
+      "levels": [
+        1,
+        3
+      ],
+      "source": "https://youtu.be/zbJgjzYgoXM?t=853",
+      "hp_before_after": [
+        [
+          1525,
+          1525
+        ],
+        [
+          1675,
+          1675
+        ]
+      ],
+      "anger_before_after": [
+        [
+          0,
+          100
+        ],
+        [
+          0,
+          100
+        ]
+      ],
+      "file": {
+        "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\berserker-oct2018-smoky-level1-3-growth.png",
+        "sha256": "acb409cce58f3ac04e28a89a22bc22ce92fbdbfa42ad44ac4242c16f9e0d85dd"
+      }
+    },
+    {
+      "class": "ranger",
+      "levels": [
+        4,
+        5
+      ],
+      "source": "https://youtu.be/j-qZUO5JpPk?t=1366",
+      "before_and_after": "Both HP bars visually full. Already full concentration does not distinguish a refill.",
+      "files": [
+        {
+          "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\ranger-level4-april-growth-before.png",
+          "sha256": "ab91f0d77192ab918559fc69cef130d9c8d7e5b64c5252345b9ed94da363e0ad"
+        },
+        {
+          "file": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\ranger-level5-april-growth-after.png",
+          "sha256": "e5cc9887154d2a55476d4529105ea270ca7f0220266f8f474fb5d22f0f326d14"
+        }
+      ]
+    }
+  ],
+  "release_paths": {
+    "quest_receipt_and_level_transaction": "starter_store.py:183–264",
+    "pc_advance": "starter_campaign.py:2582–2604",
+    "reconcile": "starter_campaign.py:5165–5181",
+    "hp_debit_preserved": "starter_campaign.py:5049–5061",
+    "mp_only_clamped_on_cap_change": "starter_campaign.py:4979–5015",
+    "admin_separate": "admin_gameplay.py:37–69",
+    "life_revision_and_dead_guard": "life_store.py:68–94"
+  },
+  "candidate_boundary": {
+    "when": "Only actual ordinary PC level transition for a live character. Resolve fresh maxima before publishing both sides of the level packet.",
+    "hp": "Full final MaxHP, with exact numeric evidence for Paladin and visual support for Mage, Guardian, and Assassin. Unresolved for damaged Berserker and Ranger.",
+    "mp": "Full final MaxMP even when the cap is unchanged or lower. Exact direct control for Paladin; reconstruction for Mage until qualifying numeric control.",
+    "non_mana": "No blanket resource refill. Berserker has direct zero-Anger counterexample. Other class resources need separate evidence.",
+    "storage": "Existing life/mana owners persist new values, and quest award identity must prevent repeat healing. Keep explicit separation from admin level, gear, SP, and death/revival paths."
+  }
+}

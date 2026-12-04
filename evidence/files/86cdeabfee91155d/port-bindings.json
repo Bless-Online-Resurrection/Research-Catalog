@@ -1,0 +1,519 @@
+{
+  "schema": "bless-research-boss-port-bindings/4.1",
+  "status": "original_jump_normalattack_lifecycle_wire_recovered_static; approved_spawn_awaits_runtime_owner_integration",
+  "enabled": false,
+  "donor": {
+    "game": "Bless Unleashed",
+    "archive": "Bl_Server_July.zip",
+    "server_sha256": "553d835063b8c9ea1dc38b6a04879a67194c5d400bdc49ce9db39e55bb11a609",
+    "npc_id": 700024,
+    "code_name": "Elite_Orc_Boxer",
+    "ai": "FieldBoss_07"
+  },
+  "original": {
+    "game": "Bless Online",
+    "steam_app": 681660,
+    "build": 3910747,
+    "npc_cid": 220004,
+    "world_cid": 1,
+    "spawn_position": [
+      -40706.0859375,
+      -30782.142578125,
+      2373.856689453125
+    ],
+    "visual_mapping_status": "author-approved existing OrcJ01/MeshScale1.3 and location only; new guard/ring presentation remains unresolved",
+    "npc_code_name": "L08_BA_Sergeant",
+    "proposed_spawn_position": [
+      -40706.0859375,
+      -30782.142578125,
+      2373.856689453125
+    ],
+    "spawn_position_status": "author-approved northern exit location; actor1128 original defaultfield anchor; not yet runtime-confirmed",
+    "sources": [
+      "data/original-npc-records-v3.json",
+      "data/original-attack-resources-v3.json",
+      "data/original-world-v3.json"
+    ]
+  },
+  "skill_bindings": [
+    {
+      "donor_skill_cid": 95000951,
+      "role": "straight",
+      "original_skill_cid": null,
+      "exact": false,
+      "status": "proposed_presentation_adapter",
+      "presentation_adapter": {
+        "sequence_name": "ATK_01",
+        "package": "AN_NPC_MOB_Orc.upk",
+        "anim_set": "AN_NPC_MOB_Orc.AN_NPC_MOB_Orc_J01_AS_KIM",
+        "animset_export": 437,
+        "sequence_export": 253,
+        "serial_offset": 4361657,
+        "sequence_length": 0.9833333492279053,
+        "num_frames": 60,
+        "broadway": "Broadway_NPC_Orc.Broadway_Orc_J01_ATK_01"
+      },
+      "wire_binding": "normal133 selected Broadway action_index; not an NPCSkill CID",
+      "note": "Normal attack straight/thrust (Korean 내지르기); donor timing/Box geometry must not be inferred from original normal attack.",
+      "action_index": 0,
+      "wire_contract": "data/original-action-lifecycle-v4.json",
+      "encoder": "wire/npc_action_wire.py"
+    },
+    {
+      "donor_skill_cid": 95000952,
+      "role": "uppercut",
+      "original_skill_cid": null,
+      "exact": false,
+      "status": "proposed_presentation_adapter",
+      "presentation_adapter": {
+        "sequence_name": "ATK_02",
+        "package": "AN_NPC_MOB_Orc.upk",
+        "anim_set": "AN_NPC_MOB_Orc.AN_NPC_MOB_Orc_J01_AS_KIM",
+        "animset_export": 437,
+        "sequence_export": 254,
+        "serial_offset": 4376221,
+        "sequence_length": 1.2333333492279053,
+        "num_frames": 75,
+        "broadway": "Broadway_NPC_Orc.Broadway_Orc_J01_ATK_02"
+      },
+      "wire_binding": "normal133 selected Broadway action_index; not an NPCSkill CID",
+      "note": "Original labels this hook (훅), not uppercut; approximate fist strike only.",
+      "action_index": 1,
+      "wire_contract": "data/original-action-lifecycle-v4.json",
+      "encoder": "wire/npc_action_wire.py"
+    },
+    {
+      "donor_skill_cid": 95000953,
+      "role": "charge",
+      "original_skill_cid": null,
+      "exact": false,
+      "status": "proposed_presentation_adapter",
+      "presentation_adapter": {
+        "sequence_name": "Run_F",
+        "package": "AN_NPC_MOB_Orc.upk",
+        "anim_set": "AN_NPC_MOB_Orc.AN_NPC_MOB_Orc_J01_AS_KIM",
+        "animset_export": 437,
+        "sequence_export": 270,
+        "serial_offset": 4678653,
+        "sequence_length": 0.9166666865348816,
+        "num_frames": 56,
+        "broadway": null
+      },
+      "wire_binding": "not_established",
+      "note": "Locomotion presentation only, no charging skill CID; donor 11 hit windows remain server logic and require native movement/action wire work."
+    },
+    {
+      "donor_skill_cid": 95000954,
+      "role": "jump_smash",
+      "original_skill_cid": 2200041,
+      "exact": false,
+      "status": "proposed_presentation_adapter",
+      "presentation_adapter": {
+        "sequence_name": "SK_Firing_01",
+        "package": "AN_NPC_MOB_Orc.upk",
+        "anim_set": "AN_NPC_MOB_Orc.AN_NPC_MOB_Orc_J01_AS_KIM",
+        "animset_export": 437,
+        "sequence_export": 271,
+        "serial_offset": 4692457,
+        "sequence_length": 1.9166666269302368,
+        "num_frames": 116,
+        "broadway": "Broadway_NPC_Orc.Broadway_Orc_J01_SK_Firing_01"
+      },
+      "wire_binding": "original2200041 launch549/fired544; resource and actor route confirmed statically; donor hit timing/rings remain separate",
+      "note": "Original jump downward fist slam; 0.896s apply and Hexahedron2/4/down2 differ from donor three ring traps.",
+      "wire_contract": "data/original-jump-wire-v4.json",
+      "encoder": "wire/npc_skill_start.py"
+    },
+    {
+      "donor_skill_cid": 95000955,
+      "role": "guard",
+      "original_skill_cid": null,
+      "exact": false,
+      "status": "unsupported_visual",
+      "presentation_adapter": null,
+      "wire_binding": "not_established",
+      "note": "No guard sequence in complete J01 AnimSet; keep unsupported instead of pretending idle is guard."
+    },
+    {
+      "donor_skill_cid": 95000956,
+      "role": "quick_guard",
+      "original_skill_cid": null,
+      "exact": false,
+      "status": "unsupported_visual",
+      "presentation_adapter": null,
+      "wire_binding": "not_established",
+      "note": "No quickguard sequence in complete J01 AnimSet; defensive effect logic can exist independently."
+    },
+    {
+      "donor_skill_cid": 95000957,
+      "role": "warmup",
+      "original_skill_cid": null,
+      "exact": false,
+      "status": "proposed_presentation_adapter",
+      "presentation_adapter": {
+        "sequence_name": "Idle_P_02",
+        "package": "AN_NPC_MOB_Orc.upk",
+        "anim_set": "AN_NPC_MOB_Orc.AN_NPC_MOB_Orc_J01_AS_KIM",
+        "animset_export": 437,
+        "sequence_export": 269,
+        "serial_offset": 4588737,
+        "sequence_length": 6.316666603088379,
+        "num_frames": 380,
+        "broadway": null
+      },
+      "wire_binding": "not_established",
+      "note": "Proposed warmup presentation; original length6.3166666 approximates donor6.3 but effects at4s remain donor logic; no original skill CID."
+    },
+    {
+      "donor_skill_cid": 95000958,
+      "role": "quick_straight",
+      "original_skill_cid": null,
+      "exact": false,
+      "status": "proposed_presentation_adapter",
+      "presentation_adapter": {
+        "sequence_name": "ATK_01",
+        "package": "AN_NPC_MOB_Orc.upk",
+        "anim_set": "AN_NPC_MOB_Orc.AN_NPC_MOB_Orc_J01_AS_KIM",
+        "animset_export": 437,
+        "sequence_export": 253,
+        "serial_offset": 4361657,
+        "sequence_length": 0.9833333492279053,
+        "num_frames": 60,
+        "broadway": "Broadway_NPC_Orc.Broadway_Orc_J01_ATK_01"
+      },
+      "wire_binding": "normal133 selected Broadway action_index; not an NPCSkill CID",
+      "note": "Approximate straight; original normal attack has no certified donor two-hit or quick timing semantics.",
+      "action_index": 0,
+      "wire_contract": "data/original-action-lifecycle-v4.json",
+      "encoder": "wire/npc_action_wire.py"
+    }
+  ],
+  "status_bindings": [
+    {
+      "donor_ids": [
+        300101,
+        300102
+      ],
+      "role": "reflect guard",
+      "original_candidate_cid": 900215,
+      "name": "DG_DeadMine_N_MarkelReflectDemage",
+      "classification": "presentation-name-only; NOT equivalent",
+      "server_only_adapter_required": true,
+      "reasons": [
+        "Original record has no reflect ratio/applyratio module; period1 duration0",
+        "No proof original .8/.125 damage split exists"
+      ],
+      "adapter": "Port donor remaining_damage=.2D and reflected=.1D, durations4/2.5, priority and eligibility; do not use originalCID as proof or auto-enable it.",
+      "client_cid_to_emit": null,
+      "candidate_for_review_only": true
+    },
+    {
+      "donor_ids": [
+        300103
+      ],
+      "role": "stun3",
+      "original_candidate_cid": 900202,
+      "classification": "same documented basic CC/duration, extra donor hook not matched",
+      "server_only_adapter_required": true,
+      "reasons": [
+        "Original buff_debuff_type=cc/group_code=stun/duration3/is_target_unconscioustrue",
+        "Donor Stun_DispelGuard hook must be implemented separately; no clientXML proof for it"
+      ],
+      "adapter": "Use server stun3 and donor guard-dispel semantics; client-visibleCID candidate only after abnormal-message support and visual approval.",
+      "client_cid_to_emit": null,
+      "candidate_for_review_only": true
+    },
+    {
+      "donor_ids": [
+        300105
+      ],
+      "role": "stacking damage +25%",
+      "original_candidate_cid": 900720,
+      "classification": "same per-stack parameter only; NOT equivalent lifecycle",
+      "server_only_adapter_required": true,
+      "reasons": [
+        "Original sole ParamChange deal_amplification/percent_inc25",
+        "Original duration600 period1; no proven donor stack cap3/ignore_caster/untimed refresh rules"
+      ],
+      "adapter": "Server-only donor stacks +25/+50/+75%, cap3, replacement/refresh and death/reset lifecycle; original display disabled.",
+      "client_cid_to_emit": null,
+      "candidate_for_review_only": true
+    },
+    {
+      "donor_ids": [
+        300106
+      ],
+      "role": "damage taken -60%6sec",
+      "original_candidate_cid": 7601571,
+      "classification": "same reduction parameter; NOT equivalent duration",
+      "server_only_adapter_required": true,
+      "reasons": [
+        "Only exact60% receive_deal_amplification/percent_dec match",
+        "Original duration3, not donor6; item effect context differs"
+      ],
+      "adapter": "Authoritative .4x incoming damage6sec server-side; do not import item triggers or use original default duration.",
+      "client_cid_to_emit": null,
+      "candidate_for_review_only": true
+    },
+    {
+      "donor_ids": [
+        5003
+      ],
+      "role": "default CCimmune",
+      "original_candidate_cid": 900901,
+      "classification": "same cc-immunity/untimed metadata; donor lifecycle not matched",
+      "server_only_adapter_required": true,
+      "reasons": [
+        "Original immune_listcc/duration0/icon_show_typenone, no extra param modifiers",
+        "Donor cant_evade and keep-through-return/default/death semantics not proven equivalent"
+      ],
+      "adapter": "Keep persistent default donor CCimmune separate from timed RC immunity; implement cant_evade and default-effect restoration explicitly.",
+      "client_cid_to_emit": null,
+      "candidate_for_review_only": true
+    },
+    {
+      "donor_ids": [
+        5009
+      ],
+      "role": "absolute superarmor6sec",
+      "original_candidate_cid": 7220231,
+      "classification": "same AllRC immunity and6sec metadata; strength semantics unproven",
+      "server_only_adapter_required": true,
+      "reasons": [
+        "Original immune_listAllRC/duration6 no damage reduction params",
+        "Donor rc_immune_list(all,strength=-1) not proven identical to original AllRC handling"
+      ],
+      "adapter": "Server RC immunity6sec only; no full damage immunity; originalCID optional presentation candidate not activated.",
+      "client_cid_to_emit": null,
+      "candidate_for_review_only": true
+    }
+  ],
+  "coordinate_binding": {
+    "ai_distance_input": "metres, per exported API catalog",
+    "donor_MoveToTarget_scalar": 20.0,
+    "original_units_per_metre": 20.0,
+    "origin_transform": {
+      "local_metres": "world_original = anchor_original + 20 * Rz(adapter_heading) * axis_map(local_metres)",
+      "native_donor_units": "world_original = anchor_original + (20/20) * Rz(adapter_heading) * axis_map(local_donor_units)",
+      "absolute_donor_coordinates": "NOT supported: no cross-map world translation inferred",
+      "axis_map": "identity proposed, unconfirmed relative forward/side convention; calibration required before activation",
+      "directions": "world vectors need rotation/permutation, not anchor translation",
+      "ranges_original_units": {
+        "MoveToTarget_3m": 60,
+        "IsTargetInRange_6m": 120,
+        "range_angle_max_13m": 260,
+        "Jump54_rings": [
+          [
+            0,
+            100
+          ],
+          [
+            120,
+            240
+          ],
+          [
+            260,
+            380
+          ]
+        ],
+        "trap_height_2m": 40,
+        "push_7m": 140,
+        "punch_box_2x6x3m": [
+          40,
+          120,
+          60
+        ],
+        "punch_offset_3m": 60
+      },
+      "semantics": "Retain strict donor centre 3D sphere inequalities, horizontal damage-angle calculation, native float/trunc order where recovered. Do not reinterpret box extents as radius or dimensions without shape-handler contract."
+    },
+    "angle_input": "shapeAngle is half-angle per API documentation; native normalization must be preserved",
+    "scale_evidence": "data/original-metre-scale-v3.json",
+    "origin_transform_status": "proposed axis_map identity/heading0; no absolute cross-map translation",
+    "authored_anchor": {
+      "current": "data/original-approved-placement-v4.json",
+      "supersedes": "Jimouran phased anchor from v3; original-world-v3 retained as historical evidence"
+    },
+    "navigation": {
+      "existing_authored_path_points": [
+        {
+          "export": 2606,
+          "location": [
+            -44030.3984375,
+            -33270.5390625,
+            1565.0997314453125
+          ],
+          "distance_m": 16.607168667068787,
+          "properties": {
+            "PathwayName": "H09_North_Guard_Path_02",
+            "LinkTo": 2607,
+            "LinkFrom": 2605
+          }
+        },
+        {
+          "export": 2605,
+          "location": [
+            -44259.7421875,
+            -33327.40625,
+            1565.0997314453125
+          ],
+          "distance_m": 22.778337239335816,
+          "properties": {
+            "PathwayName": "H09_North_Guard_Path_02",
+            "LinkTo": 2606,
+            "LinkFrom": 2604
+          }
+        },
+        {
+          "export": 2642,
+          "location": [
+            -43717.48828125,
+            -33343.9765625,
+            1568.0994873046875
+          ],
+          "distance_m": 25.36952211125409,
+          "properties": {
+            "PathwayName": "I09_Military_NPC_Murabi",
+            "LinkTo": 2643
+          }
+        }
+      ],
+      "nearby_path_graph_status": "guard patrol H09_North_Guard_Path_02, not boss navmesh",
+      "server_navmesh": "not recovered or bound",
+      "floor_collision_clearance": "unverified",
+      "path_reachability": "unverified",
+      "important": "Path points and authored spawn do not prove unobstructed movement, LOS, jump landing, or a clear 19m trap ring."
+    }
+  },
+  "policies_to_resolve": {
+    "simultaneous_hp75_hp25_events": "selected direct XML order HP75 before HP25; first eligible only per HP-event",
+    "once_reset_scope": "rearm on NPC-return enqueue; buff clear separately on ReturnAction enter",
+    "action_preemption": "follow lifecycle-v2 ticket/token and reset/finish contracts; handler AL is not completion",
+    "death_and_evade_reset": "death detaches flagged statuses; ReturnAction enter clears ordinary buffs except default/internal keep sets",
+    "native_result_enum_to_adapter": "completion bool plus identity; skill bool=(phase_raw>=2), including reset; no invented numeric enum",
+    "damage_formula_choice": "donor NPC branch for this boss and traps only; use damage-v2/late-damage-v2; preserve original Guardian formulas",
+    "status_duration_minus_one": "explicit duration<=0 selects info.Duration; PowerUP default0 disables timed expiration",
+    "authoritative_world_owner_for_multiple_clients": null
+  },
+  "integration_rules": [
+    "Do not send donor NPC/skill/status IDs to the original client.",
+    "Do not run the old retaliation loop and this AI for the same actor.",
+    "Do not turn an unsupported action into successful no-op.",
+    "Recovered facts and proposed adapter behavior must remain separately labelled.",
+    "No runtime, database, client assets or tests are changed by this handoff."
+  ],
+  "native_contracts": {
+    "lifecycle-v2.json": "data/lifecycle-v2.json",
+    "phase-reset-v2.json": "data/phase-reset-v2.json",
+    "effects-v2.json": "data/effects-v2.json",
+    "default-effects-v2.json": "data/default-effects-v2.json",
+    "hp-application-v2.json": "data/hp-application-v2.json",
+    "gear-score-v2.json": "data/gear-score-v2.json",
+    "damage-v2.json": "data/damage-v2.json",
+    "late-damage-v2.json": "data/late-damage-v2.json",
+    "skill-coverage-v2.json": "data/skill-coverage-v2.json",
+    "jump-traps-v2.json": "data/jump-traps-v2.json",
+    "angle-damage-v2.json": "data/angle-damage-v2.json",
+    "trap-owner-fallback-v2.json": "data/trap-owner-fallback-v2.json"
+  },
+  "trap_bindings": [
+    {
+      "donor_trap_cid": 1032,
+      "original_trap_cid": null,
+      "original_skill_cid": null,
+      "exact": false,
+      "server_shape": {
+        "ring_min": 0,
+        "ring_max": 5,
+        "height": 2
+      },
+      "presentation_adapter": null,
+      "status": "server_only_pending_original_VFX_wire_binding",
+      "note": "Original jump Broadway has ground_Hit node812 emitter215; a contact dust burst is not three expanding ring telegraphs. Do not trigger three client hits by aliasing CID2200041."
+    },
+    {
+      "donor_trap_cid": 1022,
+      "original_trap_cid": null,
+      "original_skill_cid": null,
+      "exact": false,
+      "server_shape": {
+        "ring_min": 6,
+        "ring_max": 12,
+        "height": 2
+      },
+      "presentation_adapter": null,
+      "status": "server_only_pending_original_VFX_wire_binding",
+      "note": "Original jump Broadway has ground_Hit node812 emitter215; a contact dust burst is not three expanding ring telegraphs. Do not trigger three client hits by aliasing CID2200041."
+    },
+    {
+      "donor_trap_cid": 1023,
+      "original_trap_cid": null,
+      "original_skill_cid": null,
+      "exact": false,
+      "server_shape": {
+        "ring_min": 13,
+        "ring_max": 19,
+        "height": 2
+      },
+      "presentation_adapter": null,
+      "status": "server_only_pending_original_VFX_wire_binding",
+      "note": "Original jump Broadway has ground_Hit node812 emitter215; a contact dust burst is not three expanding ring telegraphs. Do not trigger three client hits by aliasing CID2200041."
+    }
+  ],
+  "readiness": {
+    "resource_identity": "sourced NPCSetting -> BodyInfo/SkillSetting -> Broadway -> AnimSet/sequence",
+    "original_jump_skill_cid": 2200041,
+    "all_eight_actions_have_exact_original_equivalents": false,
+    "wire_binding_ready": false,
+    "navmesh_ready": false,
+    "visual_approval_obtained": true,
+    "runtime_changed": false,
+    "tests_or_game_launches_performed": false,
+    "wire_binding_scope_ready": [
+      "original jump2200041 start549/fired544/end134/cancel187",
+      "normal133 action-index0/1, apply460, cancel510"
+    ],
+    "runtime_placement_confirmed": false,
+    "runtime_owner_chat": "01a1cc0e-7ffa-7a53-a313-7ff2b5377310",
+    "minimal_original_jump_network_recovered_static": true,
+    "original_jump_cc_phase_split_recovered": false,
+    "runtime_placement_confirmed_by_owner": true,
+    "original_jump_deployed_by_owner": true
+  },
+  "original_binding_documents": {
+    "overview": "bindings-v3.md",
+    "integration": "original-binding-guide.md",
+    "npc": "data/original-npc-status-v3.json",
+    "attacks": "data/original-attacks-v3.json",
+    "world": "data/original-world-v3.json",
+    "network_and_approved_spawn": "wire-v4.md",
+    "skill_result_and_preconditions": "skill-hit-v4.1.md"
+  },
+  "visual_approval": {
+    "date": "2026-11-12",
+    "answer": "Да, разместить здесь",
+    "mockup": "analysis/npc220004-wire/placement/placement-mockup.svg",
+    "scope": "NPC220004 original OrcJ01/MeshScale1.3 at selected point right of north Spezia exit; no unrelated visual changes",
+    "runtime_placement_confirmed": false
+  },
+  "skill_result": {
+    "opcode": 212,
+    "contract": "data/original-skill-result-v4.1.json",
+    "encoder": "wire/npc_skill_result_wire.py",
+    "apply_moment_unit": "milliseconds; source0.896s ->896ms",
+    "result_ticket_policy": "explicit server-owned key; not a captured official generation algorithm",
+    "normal460_is_not_skill_hit": true,
+    "riot_encoder": "wire/riot_control_wire.py",
+    "down_phase_timings": "required adapter inputs; original phase split unknown"
+  },
+  "external_runtime_status": {
+    "date": "2026-11-12",
+    "owner_chat": "01a1cc0e-7ffa-7a53-a313-7ff2b5377310",
+    "owner_turn": "01a1cefa-84c9-77d3-89fb-bc4b01889003",
+    "owner_confirmation": "Обновление установлено, сервер запущен. Босс справа за мостом у северного выхода Специи получил исходный прыжок.",
+    "spawn_and_original_jump_deployed_per_owner": true,
+    "client_relogin_required": true,
+    "gameplay_tested": false,
+    "down_and_eight_donor_attacks_enabled": false
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "installed": {
+    "commit": "20692fd5c0cd6d8d75b92d864d66a6c49fa79294",
+    "receipt": "J:/Relocated/Artifacts/Bless-Certanon-1459-20261122/release-20692fd5/installed-receipt.json",
+    "receiptMsk": "22.11.2026 23:34:36",
+    "fromPreviousChangedFiles": [
+      "server/arena_match.py",
+      "server/arena_messages.py",
+      "server/arena_reward_store.py"
+    ],
+    "bothEffectRule": "add signed percentages against one rating after flat effects",
+    "status_application": {
+      "shieldBlast": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/20692fd5c0cd6d8d75b92d864d66a6c49fa79294/server/guardian_enhancement.py#L22",
+      "mark": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/20692fd5c0cd6d8d75b92d864d66a6c49fa79294/server/starter_campaign.py#L6557",
+      "shared": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/20692fd5c0cd6d8d75b92d864d66a6c49fa79294/server/combat_parameters.py#L64"
+    }
+  },
+  "authored": {
+    "build": 3910747,
+    "shieldBlast": {
+      "cid": 141046,
+      "stanceSlot": 100067,
+      "selectedState": 1410076,
+      "selectedStatusSourceLine": 38792,
+      "icon": 230371,
+      "duration": 5,
+      "armorPercent": 50,
+      "spellArmorPercent": 50,
+      "locLine": 4282
+    },
+    "mark": {
+      "cid": 220071,
+      "rank": 3,
+      "node": 230713,
+      "nodeLine": 60055,
+      "status": 261086,
+      "statusLine": 1861,
+      "statusDurationField": 0,
+      "durationPerSkillTooltip": 5,
+      "spellArmorPercent": 0,
+      "armorPercent": -40,
+      "movementPercent": -30,
+      "radiusMeters": 5
+    },
+    "legacyDirectSpellArmorReduce": {
+      "status": 213080,
+      "statsField": "spell_armor_reduce",
+      "percent": 100,
+      "XMLFilesScanned": 99,
+      "statusLine": 86,
+      "referencesOutsideItsRow": 0
+    }
+  },
+  "math": {
+    "levels": [
+      50,
+      50
+    ],
+    "effectiveScale": 3350,
+    "unchangedPreArmorDamage": 1000,
+    "baseArmor": 4200,
+    "baseSpellArmor": 1400,
+    "overlayPredictionAdditive": "A_plus+A_minus-A_zero",
+    "overlayPredictionMultiplicative": "A_plus*A_minus/A_zero",
+    "additiveInverseHitPrediction": "1/D_both = 1/D_plus + 1/D_minus - 1/D_zero",
+    "displayedControls": {
+      "noEffect": 444,
+      "positiveOnly": 347,
+      "negativeOnly": 571
+    },
+    "allowEachControlRoundMin": -0.5,
+    "allowEachControlRoundMax": 1,
+    "predictedBothRawBounds": [
+      418.1195880919307,
+      422.4715070538466
+    ],
+    "predictedBothDisplayBounds": [
+      418,
+      422
+    ],
+    "rows": [
+      {
+        "state": "Без временных эффектов",
+        "armor": 4200,
+        "spellArmor": 1400,
+        "physicalBeforeRound": 443.7086092715232,
+        "physicalHp": 444,
+        "mageBeforeRound": 705.2631578947369,
+        "mageHp": 705
+      },
+      {
+        "state": "Только усиление Стража",
+        "armor": 6300,
+        "spellArmor": 2100,
+        "physicalBeforeRound": 347.1502590673575,
+        "physicalHp": 347,
+        "mageBeforeRound": 614.6788990825688,
+        "mageHp": 615
+      },
+      {
+        "state": "Только Mark",
+        "armor": 2520,
+        "spellArmor": 1400,
+        "physicalBeforeRound": 570.6984667802385,
+        "physicalHp": 571,
+        "mageBeforeRound": 705.2631578947369,
+        "mageHp": 705
+      },
+      {
+        "state": "Оба эффекта, проценты сложены",
+        "armor": 4620,
+        "spellArmor": 2100,
+        "physicalBeforeRound": 420.32622333751567,
+        "physicalHp": 420,
+        "mageBeforeRound": 614.6788990825688,
+        "mageHp": 615
+      },
+      {
+        "state": "Оба эффекта, рейтинги перемножены",
+        "armor": 3780,
+        "spellArmor": 2100,
+        "physicalBeforeRound": 469.84572230014027,
+        "physicalHp": 470,
+        "mageBeforeRound": 614.6788990825688,
+        "mageHp": 615
+      }
+    ]
+  },
+  "boundary": "Comparison is an archival discriminator. Original observation of simultaneous active states and retail combat coefficients are still open."
+}

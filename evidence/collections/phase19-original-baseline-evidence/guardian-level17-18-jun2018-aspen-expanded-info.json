@@ -1,0 +1,228 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ",
+    "title": "Bless Online Guardian Gameplay - A Deeper Look at Some In-Game Systems",
+    "uploader": "DoctorDDub",
+    "publication_date": "2018-06-02",
+    "format_resolution": [
+      1280,
+      720
+    ],
+    "scope": "Original English Steam Early Access. Publication follows 1.0.0.4; exact capture date, running build and executable hash are not shown."
+  },
+  "character": {
+    "name": "Aspen",
+    "class": "Guardian",
+    "race": "Lupus",
+    "race_basis": "Match by name and uploader to the separate May 30 equipment reference where a Lupus-only chest is equipped."
+  },
+  "observations": [
+    {
+      "seconds_approx": 2178,
+      "level": 17,
+      "gear_score": 2023,
+      "primary": {
+        "Strength": 111,
+        "Agility": 27,
+        "Intelligence": 15,
+        "Wisdom": 15,
+        "Vitality": 248,
+        "Stability": 45
+      },
+      "resources": {
+        "Maximum Health": 6200,
+        "Maximum Bravery": 5
+      },
+      "combat": {
+        "Fighting Power": 124,
+        "Ability Power": 0,
+        "Physical Defense": 760,
+        "Magical Defense": 0,
+        "Weapon Damage": [
+          62,
+          103
+        ],
+        "Weapon Power": [
+          0,
+          0
+        ],
+        "Hit": 10,
+        "Critical Hit": 33,
+        "Acceleration": 33,
+        "Dodge": 7,
+        "Parry": 0,
+        "Block": 126,
+        "Shield Absorption": 36,
+        "Magic Resistance": 0,
+        "Toughness": 613
+      },
+      "source_frame": "guardian-level17-jun2018-aspen-expanded-info.png",
+      "simple_formula_checks": {
+        "predicted_fighting_power_with_1_strength_and_half_agility": 124,
+        "predicted_max_hp_at_25_per_vitality": 6200,
+        "predicted_critical_hit_and_acceleration_at_0_75_per_stability": 33,
+        "predicted_dodge_using_rounded_up_agility_over_4": 7
+      }
+    },
+    {
+      "seconds_approx": 9930,
+      "level": 18,
+      "gear_score": 2010,
+      "primary": {
+        "Strength": 113,
+        "Agility": 28,
+        "Intelligence": 15,
+        "Wisdom": 15,
+        "Vitality": 246,
+        "Stability": 61
+      },
+      "resources": {
+        "Maximum Health": 6150,
+        "Maximum Bravery": 5
+      },
+      "combat": {
+        "Fighting Power": 127,
+        "Ability Power": 0,
+        "Physical Defense": 831,
+        "Magical Defense": 0,
+        "Weapon Damage": [
+          62,
+          103
+        ],
+        "Weapon Power": [
+          0,
+          0
+        ],
+        "Hit": 10,
+        "Critical Hit": 45,
+        "Acceleration": 45,
+        "Dodge": 7,
+        "Parry": 0,
+        "Block": 128,
+        "Shield Absorption": 36,
+        "Magic Resistance": 0,
+        "Toughness": 635
+      },
+      "source_frame": "guardian-level18-jun2018-aspen-expanded-info-gs2010.png",
+      "simple_formula_checks": {
+        "predicted_fighting_power_with_1_strength_and_half_agility": 127,
+        "predicted_max_hp_at_25_per_vitality": 6150,
+        "predicted_critical_hit_and_acceleration_at_0_75_per_stability": 45,
+        "predicted_dodge_using_rounded_up_agility_over_4": 7
+      }
+    },
+    {
+      "seconds_approx": 11048,
+      "level": 18,
+      "gear_score": 2147,
+      "primary": {
+        "Strength": 122,
+        "Agility": 22,
+        "Intelligence": 15,
+        "Wisdom": 15,
+        "Vitality": 255,
+        "Stability": 61
+      },
+      "resources": {
+        "Maximum Health": 6375,
+        "Maximum Bravery": 5
+      },
+      "combat": {
+        "Fighting Power": 133,
+        "Ability Power": 0,
+        "Physical Defense": 921,
+        "Magical Defense": 0,
+        "Weapon Damage": [
+          62,
+          103
+        ],
+        "Weapon Power": [
+          0,
+          0
+        ],
+        "Hit": 10,
+        "Critical Hit": 45,
+        "Acceleration": 45,
+        "Dodge": 6,
+        "Parry": 0,
+        "Block": 136,
+        "Shield Absorption": 36,
+        "Magic Resistance": 0,
+        "Toughness": 679
+      },
+      "source_frame": "guardian-level18-jun2018-aspen-expanded-info-gs2147.png",
+      "simple_formula_checks": {
+        "predicted_fighting_power_with_1_strength_and_half_agility": 133,
+        "predicted_max_hp_at_25_per_vitality": 6375,
+        "predicted_critical_hit_and_acceleration_at_0_75_per_stability": 45,
+        "predicted_dodge_using_rounded_up_agility_over_4": 6
+      }
+    }
+  ],
+  "read_tooltip": {
+    "seconds_approx": 11044,
+    "set": "Honest Armor Set of the Traitor",
+    "set_count": "6/7",
+    "equip_log_at_seconds_9930": {
+      "item": "Stalwart Bandana of the Traitor",
+      "Physical Defense": 26,
+      "Strength": 1,
+      "Vitality": 1,
+      "Stability": 1
+    },
+    "source_frame": "guardian-jun2018-aspen-stalwart-set-tooltip.png",
+    "effects_at_3_pieces": {
+      "Stability": 14,
+      "Physical Defense": 228
+    }
+  },
+  "conclusions": [
+    "All three panels show Fighting Power equal to Strength plus floor(Agility/2). This includes even and odd Agility, and two same-level panels where Agility and Strength independently differ.",
+    "All three panels show Maximum Health equal to 25 times displayed Vitality in these configurations.",
+    "One ordinal floor model also matches the two Critical Hit and Acceleration readings associated with Stability 45 or 61, and the three Dodge readings. Gear, tactics and other terms are not isolated, so these are numerical matches rather than established rates.",
+    "Assuming no independent Intelligence or Wisdom modifier and the observed early growth candidate continuing through 17/18 gives each at 7/9/11/12 by levels 1/5/10/12. Agility changes from 28 to 22 at fixed level, so the earlier panel cannot be assumed to isolate its base.",
+    "If the later FP conversion is carried to the separate normalized FP at L6 and L13 with the historical growth pattern, STR1 + floor(AGI1/2) is 18 and AGI1 must be odd. Both STR1/AGI1 11/15 and 14/9 fit these remainders. Item or status identification is needed to choose or reject those options."
+  ],
+  "limits": "Direct total attributes of an equipped character. These panels do not give full base attributes, and they do not establish behavior of the final 3910747 build. The item changes around the last level-18 snapshots are not fully identified.",
+  "earlier_and_later_reference": [
+    {
+      "file": "guardian-level5-6-may2018-equipment-control.json",
+      "sha256": "5a846bc55db1efb7a5e0a46e60f9eedcd29a405731df0f08d999b9ddb1f4f22a"
+    },
+    {
+      "file": "guardian-level5-11-april-growth-followup.json",
+      "sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b"
+    },
+    {
+      "file": "guardian-level6-march2019-habicht-early-base-control.json",
+      "sha256": "a7eb35600b53b8bcd0d3de6f09f31353f56430eb2ab4a0319d681e49eebd255e"
+    },
+    {
+      "file": "guardian-april-abilities-and-early-base-reconciliation.json",
+      "sha256": "4a07fdc6eb7591e141df09c83ad356bb9dd03a98e3bb36c35d689a46c196c0e1"
+    }
+  ],
+  "image_sha256": {
+    "guardian-level17-jun2018-aspen-expanded-info.png": "4167e35d514f7a948d7a94012e89862179ae544b2e862b71ec3c1e36cefd88c1",
+    "guardian-level18-jun2018-aspen-expanded-info-gs2010.png": "a14187476fc2f8699607659e13a66f8376b99813e3a6aabf673390cbcd635792",
+    "guardian-level18-jun2018-aspen-expanded-info-gs2147.png": "32b0e8428c6d8ba376bc07d6eb3b23c4701486e5405735814d4ef5a16fe192a0",
+    "guardian-jun2018-aspen-stalwart-set-tooltip.png": "ca3d32eac16c06100eaaa33da3415b34875b3e8fea6cc4addef920fe32b70476"
+  },
+  "fighting_power_starter_model": {
+    "assumptions": "Transfer the June 2018 panel relation across the two independent 2019 gear-normalized controls. Assume Strength and Agility grow by the printed historical candidate deltas; no other term left in normalized FP.",
+    "april_level13_remainder": 47,
+    "march_level6_remainder": 30,
+    "may_2018_level5_remainder": 28,
+    "constraints": [
+      "Strength1 + floor(Agility1/2) = 18 using the even +4 Agility growth at level 6.",
+      "Agility1 is odd to produce the +3 early Agility change at level 5 and the +9 Agility growth at level 13 at the observed remainders."
+    ],
+    "candidate_normalized_fighting_power": {
+      "1": 18,
+      "5": 28,
+      "10": 40,
+      "12": 44
+    },
+    "not_identified": "Strength1 and Agility1 individually; the equipped level-18 Agility changes by 6."
+  }
+}

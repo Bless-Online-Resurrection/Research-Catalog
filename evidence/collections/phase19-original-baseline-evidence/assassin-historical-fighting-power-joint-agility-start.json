@@ -1,0 +1,370 @@
+{
+  "scope": "Observed original Steam Fighting Power in 2018. Conditional normalized inputs from the 3910747 client item/ability tables. Shared historical coefficient inference.",
+  "formula": "floor( (a * effective Agility + s * effective Strength) * armor multiplier )",
+  "model_assumptions": [
+    "Strength is 9 + level - 1. Agility is A1 + 2*(level - 1) for the early anchors through Lv21.",
+    "The 2018 scenes use the same intrinsic Fighting Power conversion; no extra direct or percent FP terms enter their listed states.",
+    "Matched historical gear, nodes and 3910747 scalar interpretation apply. BlackFox and Ferryn each use +80 Agility in the model. Ari has no +40/+80 Agility Ability in the reconstructed states.",
+    "The PERI anchor uses the measured total primaries and hypothesized 1.03 modifier. Four Light items are supported by tooltips or equip log. Remaining equipment and potential direct FP terms are incompletely observed. An Ability preset save with matching GS and HP shows no +50 FP."
+  ],
+  "inputs": {
+    "early_offset_column_order": [
+      "offset_added_to_A1",
+      "effective_Strength",
+      "armor_multiplier_as_fraction",
+      "displayed_Fighting_Power"
+    ],
+    "early_observations": {
+      "BlackFox Lv14": [
+        [
+          162,
+          22,
+          "1",
+          137
+        ],
+        [
+          165,
+          22,
+          "1",
+          139
+        ],
+        [
+          171,
+          22,
+          "1",
+          144
+        ],
+        [
+          172,
+          22,
+          "1",
+          145
+        ],
+        [
+          185,
+          22,
+          "1",
+          154
+        ],
+        [
+          193,
+          22,
+          "103/100",
+          165
+        ]
+      ],
+      "Ferryn Lv21": [
+        [
+          304,
+          32,
+          "1",
+          246
+        ],
+        [
+          305,
+          32,
+          "1",
+          247
+        ],
+        [
+          304,
+          32,
+          "1",
+          246
+        ],
+        [
+          292,
+          32,
+          "1",
+          237
+        ],
+        [
+          292,
+          32,
+          "1",
+          237
+        ],
+        [
+          292,
+          32,
+          "1",
+          237
+        ],
+        [
+          292,
+          32,
+          "1",
+          237
+        ],
+        [
+          295,
+          29,
+          "103/100",
+          246
+        ]
+      ],
+      "BloodReya Lv5 and Lv6": [
+        [
+          8,
+          13,
+          "1",
+          19
+        ],
+        [
+          47,
+          14,
+          "103/100",
+          50
+        ]
+      ],
+      "Ari Lv15 and Lv16": [
+        [
+          110,
+          23,
+          "1",
+          98
+        ],
+        [
+          102,
+          32,
+          "1",
+          95
+        ],
+        [
+          104,
+          33,
+          "1",
+          96
+        ],
+        [
+          116,
+          33,
+          "1",
+          105
+        ]
+      ]
+    },
+    "PERI_direct_anchor": {
+      "effective_Agility": 363,
+      "effective_Strength": 43,
+      "Fighting Power": 291,
+      "level": 35
+    },
+    "PERI_control": {
+      "different_state_Frenzy": [
+        115,
+        85
+      ],
+      "different_state_Fighting_Power": [
+        291,
+        291
+      ],
+      "different_state_Agility": [
+        363,
+        363
+      ],
+      "different_state_Strength": [
+        43,
+        43
+      ],
+      "boundary": "Other equipment and effects change across the recordings. This is a compatibility control."
+    },
+    "PERI_weapon_break_check": {
+      "direct_broken_mainhand_total_Agility": 297,
+      "direct_broken_mainhand_Fighting_Power": 240,
+      "direct_working_mainhand_total_Agility": 363,
+      "direct_working_mainhand_Fighting_Power": 291,
+      "same_Strength": 43,
+      "mainhand_direct_item_Agility": 66,
+      "arithmetic": "floor(1.03*(0.75*297+0.25*43)) = 240. Same expression at Agility 363 gives 291.",
+      "limits": "The interval and unique A1 result above only use the working PERI snapshot. The matching published snapshots are separated by repair and time, and other equipment changed across periods. Added here as an independent compatible state with the matched primary difference."
+    },
+    "PERI_weapon_damage_exact_control": {
+      "mainhand_card": [
+        178,
+        370
+      ],
+      "offhand_card": [
+        177,
+        367
+      ],
+      "broken_mainhand_panel": [
+        88,
+        183
+      ],
+      "working_mainhand_panel": [
+        266,
+        553
+      ],
+      "model": "Each hand gives displayed integer item damage; the total is mainhand + floor(offhand/2) at each endpoint.",
+      "allowed_offhand_weight_interval_under_same_formula": [
+        "183/367",
+        "184/367"
+      ],
+      "limits": "Apply this as the verified arithmetic for the observed PERI weapon pair. Vindice historical item stages and exact Gear Score aggregation remain open.",
+      "Vindice_boundary": {
+        "file": "assassin-peri-vindice-offhand-joint-20261119.json",
+        "sha256": "4562f5e774e1c90ac4809be8a4b0e8c7e56f2cc5a17fda5a1a7230ab96a66acf"
+      }
+    },
+    "Ari_confirmed_growth_L15_to16": {
+      "Strength": 1,
+      "Agility": 2,
+      "Vitality": 2,
+      "Frenzy": 1
+    }
+  },
+  "exact_case_results": {
+    "BlackFox_Ferryn_BloodReya": {
+      "12": {
+        "agility_weight_open_interval": [
+          "1445/1952",
+          "149/200"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": null
+      },
+      "13": {
+        "agility_weight_open_interval": [
+          "52012/69937",
+          "397/527"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": [
+          "25/88",
+          "37/128"
+        ]
+      },
+      "14": {
+        "agility_weight_open_interval": [
+          "260060/348037",
+          "2603/3430"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": [
+          "1/4",
+          "23/88"
+        ]
+      },
+      "15": {
+        "agility_weight_open_interval": [
+          "2571/3424",
+          "1597/2094"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": null
+      },
+      "16": {
+        "agility_weight_open_interval": [
+          "96487/127617",
+          "1597/2085"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": null
+      },
+      "17": {
+        "agility_weight_open_interval": [
+          "237/310",
+          "155/202"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": null
+      }
+    },
+    "plus_Ari": {
+      "13": {
+        "agility_weight_open_interval": [
+          "223/297",
+          "76/101"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": null
+      },
+      "14": {
+        "agility_weight_open_interval": [
+          "241/322",
+          "1435/1908"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": [
+          "1/4",
+          "17/66"
+        ]
+      }
+    },
+    "plus_PERI_with_1_03_no_flat_FP": {
+      "14": {
+        "agility_weight_open_interval": [
+          "260060/348037",
+          "2603/3430"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": [
+          "1/4",
+          "23/88"
+        ]
+      }
+    },
+    "plus_Ari_and_PERI_with_1_03_no_flat_FP": {
+      "14": {
+        "agility_weight_open_interval": [
+          "241/322",
+          "1435/1908"
+        ],
+        "strength_weight_half_open_interval_if_agility_weight_exact_0_75": [
+          "1/4",
+          "17/66"
+        ]
+      }
+    },
+    "plus_Ari_and_PERI_with_neutral_factor_no_flat_FP": {},
+    "plus_Ari_and_PERI_with_1_03_and_plus50_post_factor_sensitivity": {}
+  },
+  "preferred_result": {
+    "A1": 14,
+    "levels_1_5_10_12": [
+      14,
+      22,
+      32,
+      36
+    ],
+    "effective_a_open_interval": [
+      "241/322",
+      "1435/1908"
+    ],
+    "effective_s_if_a_0_75_half_open_interval": [
+      "1/4",
+      "17/66"
+    ],
+    "simple_joint_solution": {
+      "a": "3/4",
+      "s": "1/4"
+    },
+    "without_PERI_and_allow_both_weights_to_vary": [
+      13,
+      14
+    ],
+    "without_PERI_and_a_fixed_exactly_0_75": [
+      14
+    ],
+    "limits": "The base Agility value is uniquely resolved inside the stated joint model. The numeric weights are constrained intervals. The rectangular coefficient intervals are projections and not all paired choices fit. A new offset or different armor state could invalidate the preferred inference. Final-server 3910747 transfer remains unverified."
+  },
+  "reproducible_inequality": "For each row with A = g, S = s_total, w = armor factor and y = displayed FP, enforce (y/w - a*g)/s_total <= s < ((y+1)/w - a*g)/s_total, s>=0. Intersect all intervals. For feasibility pair each lower line with each strict upper line to get the projection on a. The integer enumeration A1=0..33 covers all values admitted by the BlackFox slope >520/721 and first display <138. PERI +50 sensitivity is defined as a flat post-factor term.",
+  "sources": {
+    "ferryn_and_blackfox": {
+      "file": "assassin-ferryn-level21-fighting-power-primary-calibration.json",
+      "sha256": "e93882499fe0aaa8bc0d6056b8d9e4d30df61e3900302d503414b61e43973c02"
+    },
+    "blackfox_equipment": {
+      "file": "assassin-blackfox-level14-equipment-fighting-power-agi-boundary.json",
+      "sha256": "ed93cde4900cd30f9a4a2a8ce9d0147c0427619fb57d08e848a2f7ef6e09b5cb"
+    },
+    "bloodreya_lv5": {
+      "file": "assassin-bloodreya-oct2018-level1-level5-hp-and-fp.json",
+      "sha256": "eeec4f20c1d80b7b3b7acd9c0783a74fec9bdd3aaa416e9aac599e23c9dad090"
+    },
+    "bloodreya_lv6": {
+      "file": "assassin-bloodreya-oct2018-level6-fp50-light-equipment.json",
+      "sha256": "d7d15b93ed48b2add972aeace13e27055a48aa8c1ac0c0f50df5915a3d56bd2c"
+    },
+    "ari_lv15_to16": {
+      "file": "assassin-ari-oct2018-level15-16-fighting-power-gear-control.json",
+      "sha256": "c1dfb516290dca4d3c3480a437908eaae1ff0b2ec0eef58b51ecdefb4b1b831b"
+    },
+    "peri_left_right_sheet": {
+      "file": "assassin-peri-oct2018-level35-character-info-and-gear.json",
+      "sha256": "1cdae90e3da75cbbb65d46d1a6b3e3239bc220859ce7977039c9ac35b27f363b"
+    }
+  }
+}

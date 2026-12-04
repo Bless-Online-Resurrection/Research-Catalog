@@ -1,0 +1,129 @@
+{
+  "source_dialogue_json": "J:\\Relocated\\Artifacts\\Bless-Pantera-Start-20261202\\PANTERA-ELEMENTAL-SPRITE-DIALOGUE-SOURCE.json",
+  "source_localization_csv": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Dialogue_Links_20261202.csv",
+  "source_sha256": {
+    "J:\\Relocated\\Artifacts\\Bless-Pantera-Start-20261202\\PANTERA-ELEMENTAL-SPRITE-DIALOGUE-SOURCE.json": "2330cfaffd9927557d95e616523b963af50ebed54d44e1fbfe205caedb4b4937",
+    "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Dialogue_Links_20261202.csv": "38f18eca9eb0ed114355ed467e88f52592d0738ee9ff3ffef5f54e2d4a8cad1b"
+  },
+  "selections": [
+    {
+      "dialog_code": "E11_Sprite_Water_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Water_QP-selection_text-E11_Sprite_Water",
+      "english": "Not interested, let's fight!",
+      "function": "levelTriggerAfterTalkEnd",
+      "arguments": {},
+      "russian_source": "Без разницы, давай, дерись!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Water_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Water_QP-selection_text-E11_Sprite_Water-0",
+      "english": "You are water.",
+      "function": "incQuestObjectiveCount",
+      "arguments": {
+        "quest": "E11S005",
+        "objective_index": "0",
+        "inc_count": "1"
+      },
+      "russian_source": "Ты вода!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Water_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Water_QP-selection_text-E11_Sprite_Water-1",
+      "english": "You are snow.",
+      "function": "levelTriggerAfterTalkEnd",
+      "arguments": {},
+      "russian_source": "Ты лед!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Fire_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Fire_QP-selection_text-E11_Sprite_Fire",
+      "english": "Whatever, let's get this over with!",
+      "function": "levelTriggerAfterTalkEnd",
+      "arguments": {},
+      "russian_source": "Какая разница, давай, дерись!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Fire_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Fire_QP-selection_text-E11_Sprite_Fire-0",
+      "english": "You are a pig.",
+      "function": "levelTriggerAfterTalkEnd",
+      "arguments": {},
+      "russian_source": "Ты свинья!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Fire_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Fire_QP-selection_text-E11_Sprite_Fire-1",
+      "english": "You are fire.",
+      "function": "incQuestObjectiveCount",
+      "arguments": {
+        "quest": "E11S005",
+        "objective_index": "1",
+        "inc_count": "1"
+      },
+      "russian_source": "Ты огонь!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Wind_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Wind_QP-selection_text-E11_Sprite_Wind",
+      "english": "Just fight me!",
+      "function": "levelTriggerAfterTalkEnd",
+      "arguments": {},
+      "russian_source": "Давай уже, нападай!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Wind_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Wind_QP-selection_text-E11_Sprite_Wind-0",
+      "english": "You are a leaf.",
+      "function": "levelTriggerAfterTalkEnd",
+      "arguments": {},
+      "russian_source": "Ты немой."
+    },
+    {
+      "dialog_code": "E11_Sprite_Wind_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Wind_QP-selection_text-E11_Sprite_Wind-1",
+      "english": "You are the wind.",
+      "function": "incQuestObjectiveCount",
+      "arguments": {
+        "quest": "E11S005",
+        "objective_index": "2",
+        "inc_count": "1"
+      },
+      "russian_source": "Ты ветер!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Earth_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Earth_QP-selection_text-E11_Sprite_Earth",
+      "english": "Shut your mouth, fight me!",
+      "function": "levelTriggerAfterTalkEnd",
+      "arguments": {},
+      "russian_source": "Заткнись и сражайся!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Earth_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Earth_QP-selection_text-E11_Sprite_Earth-0",
+      "english": "You are cloth.",
+      "function": "levelTriggerAfterTalkEnd",
+      "arguments": {},
+      "russian_source": "Ты тряпка!"
+    },
+    {
+      "dialog_code": "E11_Sprite_Earth_QP",
+      "selection_key": "$*dialogInfo-E11_Sprite_Earth_QP-selection_text-E11_Sprite_Earth-1",
+      "english": "You are soil.",
+      "function": "incQuestObjectiveCount",
+      "arguments": {
+        "quest": "E11S005",
+        "objective_index": "3",
+        "inc_count": "1"
+      },
+      "russian_source": "Ты земля!"
+    }
+  ],
+  "limits": "English and Russian text from client localized source, paired by key. Client functions do not prove when choices appear or full server behavior; levelTriggerAfterTalkEnd effect unresolved.",
+  "russian_source": {
+    "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\RUS\\DialogInfo.RUS",
+    "sha256": "7d38593bd8ae782a48cd91429ad5e6ab55741553b6e75e07e27ee088b2b9e843",
+    "encoding": "UTF-16",
+    "note": "Original characters verified by Unicode codepoints. Previous diagnosis of damaged source was wrong: console output used an incompatible encoding."
+  }
+}

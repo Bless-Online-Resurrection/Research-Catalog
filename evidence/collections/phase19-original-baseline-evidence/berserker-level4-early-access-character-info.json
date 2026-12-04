@@ -1,0 +1,147 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=cJoiQl-bSE0&t=1008s",
+    "title": "Let's Play Bless Online - Part 2 - Going Feral!",
+    "uploader": "Bumpy McSquigums",
+    "upload_date": "2018-06-22",
+    "scope": "Original Steam Early Access. Exact executable version is unavailable."
+  },
+  "character": {
+    "name": "Bumpy",
+    "class": "Berserker",
+    "race": "Pantera",
+    "level": 4,
+    "gear_score": 163
+  },
+  "observed_character_info": {
+    "seconds": 1008,
+    "maximum_health": 1750,
+    "maximum_anger": 100,
+    "fighting_power": 25,
+    "ability_power": 0,
+    "physical_defense": 168,
+    "magic_defense": 0,
+    "visible_equipment_slots_filled": [
+      "weapon",
+      "chest",
+      "legs",
+      "feet"
+    ],
+    "expanded_primary_pane_visible": false
+  },
+  "observed_chest_swap": {
+    "seconds": 215,
+    "level": 2,
+    "gear_score_transition": [
+      156,
+      163
+    ],
+    "item": "Lionsgale Top",
+    "log": {
+      "Physical Defense": 21
+    }
+  },
+  "equipment_reconciliation_using_3910747": {
+    "item_list": [
+      {
+        "slot": "weapon",
+        "name": "WP_2h_axe_common_10",
+        "id": 11141001,
+        "gear_score": 121,
+        "item_level": 6,
+        "item_line": 39155,
+        "curve_id": 998,
+        "curve_line": 90879,
+        "curve_parameters": [
+          "main_weapon_min_damage",
+          "main_weapon_max_damage",
+          "main_weapon_attack_period",
+          "parry_amount"
+        ]
+      },
+      {
+        "slot": "chest",
+        "name": "medium_manewind_1_upper",
+        "label": "Lionsgale Top",
+        "id": 560033,
+        "gear_score": 21,
+        "item_level": 9,
+        "item_line": 11444,
+        "curve_id": 527,
+        "curve_line": 88430,
+        "curve_parameters": [
+          "armor"
+        ],
+        "armor_axis": 17.56188,
+        "armor_slope": 7.024752,
+        "integer_armor_per_item": 80
+      },
+      {
+        "slot": "legs",
+        "name": "AR_medium_lower_common_10",
+        "id": 21510014,
+        "gear_score": 13,
+        "item_level": 6,
+        "item_line": 42147,
+        "curve_id": 528,
+        "curve_line": 88433,
+        "curve_parameters": [
+          "armor"
+        ],
+        "armor_axis": 16.4642625,
+        "armor_slope": 6.585705,
+        "integer_armor_per_item": 55
+      },
+      {
+        "slot": "feet",
+        "name": "AR_medium_boots_common_10",
+        "id": 21510017,
+        "gear_score": 8,
+        "item_level": 6,
+        "item_line": 42165,
+        "curve_id": 532,
+        "curve_line": 88445,
+        "curve_parameters": [
+          "armor"
+        ],
+        "armor_axis": 9.8785575,
+        "armor_slope": 3.951423,
+        "integer_armor_per_item": 33
+      }
+    ],
+    "total_gear_score": 163,
+    "total_armor_using_per_item_truncation": 168,
+    "chest_swap_armor_delta_using_per_item_truncation": 21,
+    "pantera_male_creation": {
+      "path": "PCInfo.xml",
+      "line": 1995
+    },
+    "three_medium_pieces": {
+      "name": "CB2_berserker_equipment_bonus_03",
+      "id": 213292,
+      "effects": {
+        "parry_chance": 0.02,
+        "rc_resist_chance": 0.01
+      },
+      "abnormal_status_xml_line": 165,
+      "source_note": "PCInfo.xml lists this status at three pieces in the default and advanced medium rules."
+    },
+    "source_sha256": {
+      "PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+      "ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+      "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    "source_root": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml",
+    "limits": "The named chest and its armor delta, the equipped slots, total gear score, and total defense support this equipment reconciliation; axe, legs, and feet are inferred from the starter list."
+  },
+  "health_constraint": {
+    "hp_after_traced_item_effects": 1750,
+    "candidate_only_if_25_hp_per_vitality_and_zero_flat_or_other_effects": 70,
+    "coefficient_reference": "original-vitality-maxhp-comparison.json",
+    "limits": "The reconstructed items and three-piece medium rule supply no vitality or HP in 3910747. The June recording predates 3910747. A level-4 primary value, active passives, an exact level-1 value, and a level growth formula are not established."
+  },
+  "image_sha256": {
+    "berserker-level4-early-access-character-info.png": "b807948b57d951bf8de9c1bc98079107712b5fb7cecbb804ec7662c6bf7342a8",
+    "berserker-level4-early-access-lionsgale-equip-log.png": "3049785fbc3477284d3c76ec19bc7edab52b8d21ef2f1e55912d9f2cec386d2f"
+  }
+}

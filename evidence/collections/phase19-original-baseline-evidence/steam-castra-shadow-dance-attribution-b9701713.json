@@ -1,0 +1,424 @@
+{
+  "issues": [
+    1013,
+    975,
+    88
+  ],
+  "previous_target_hp_record": "steam-castra-syao-critical-hp-witness.json",
+  "steam_build_target": 3910747,
+  "release": {
+    "commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+    "receipt": "J:/Relocated/Artifacts/Bless-Mana-Shield-20261122/release-b9701713/installed-receipt.json"
+  },
+  "source": {
+    "url": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=428s",
+    "upload_date": "2019-04-03",
+    "region": null,
+    "actual_build": "Earlier western Steam PvP. Hash of the game binary is not shown.",
+    "fps": 30
+  },
+  "mapping": {
+    "stance": 300010,
+    "stance_name": "Assassinate",
+    "slot_one_visible_icon": 5605,
+    "finisher_icon": 5615,
+    "icon_sheet": 15,
+    "roots_by_cid": {
+      "300010": [
+        5605,
+        5619,
+        5640
+      ],
+      "300030": [
+        5619,
+        5647,
+        5626
+      ],
+      "300050": [
+        5627,
+        5647,
+        5649
+      ]
+    },
+    "route": [
+      {
+        "cid": 1310080,
+        "name": "Strangulate",
+        "root": true
+      },
+      {
+        "cid": 1310100,
+        "name": "Bloodshed",
+        "symbol": "T"
+      },
+      {
+        "cid": 1310130,
+        "name": "Shadow Dance",
+        "symbol": "T",
+        "stance_slot": 312006
+      }
+    ],
+    "mapping_sources": [
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:23588",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:24868",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:24875",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:12976"
+    ],
+    "compared_slot_evidence": [
+      {
+        "slot": "426.520 QTE",
+        "picks": [
+          [
+            0.48669,
+            5646,
+            [
+              [
+                320260,
+                "Assassin_Activeskill_26"
+              ],
+              [
+                9400006,
+                "Tutorial_Assassin_Activeskill_26"
+              ],
+              [
+                1310200,
+                "Assassin_stance_01_startskill03_finish02_realdata"
+              ],
+              [
+                1310560,
+                "Assassin_stance_03_startskill02_finish03_realdata"
+              ],
+              [
+                1310690,
+                "Assassin_stance_04_startskill01_finish02_realdata"
+              ],
+              [
+                1311050,
+                "Assassin_stance_05_startskill03_finish03_realdata"
+              ]
+            ]
+          ],
+          [
+            0.4343,
+            5621,
+            [
+              [
+                320110,
+                "Assassin_Activeskill_11"
+              ],
+              [
+                1310140,
+                "Assassin_stance_01_startskill02_finish03_realdata"
+              ],
+              [
+                1310260,
+                "Assassin_stance_02_startskill01_finish01_realdata"
+              ],
+              [
+                1310400,
+                "Assassin_stance_02_startskill03_finish01_realdata"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "slot": "428.900 QTE",
+        "picks": [
+          [
+            0.8599,
+            5615,
+            [
+              [
+                320070,
+                "Assassin_Activeskill_07"
+              ],
+              [
+                9400004,
+                "Tutorial_Assassin_Activeskill_07"
+              ],
+              [
+                1310130,
+                "Assassin_stance_01_startskill02_finish02_realdata"
+              ],
+              [
+                1310620,
+                "Assassin_stance_03_startskill03_finish02_realdata"
+              ],
+              [
+                1311030,
+                "Assassin_stance_05_startskill03_finish01_realdata"
+              ]
+            ]
+          ],
+          [
+            0.47037,
+            5607,
+            [
+              [
+                300032,
+                "Assassin_NormalATK_C2"
+              ],
+              [
+                1310040,
+                "Assassin_stance_01_startskill01_qte03_realdata"
+              ],
+              [
+                1310230,
+                "Assassin_stance_02_startskill01_qte01_realdata"
+              ],
+              [
+                1310830,
+                "Assassin_stance_04_startskill03_finish02_realdata"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "slot": "428.900 slot1",
+        "picks": [
+          [
+            0.81492,
+            5605,
+            [
+              [
+                300020,
+                "Assassin_NormalATK_B"
+              ],
+              [
+                300023,
+                "Assassin_NormalATK_B3"
+              ],
+              [
+                1320010,
+                "Assassin_stance_01_startskill01_realdata"
+              ],
+              [
+                1310490,
+                "Assassin_stance_03_startskill01_finish03_realdata"
+              ],
+              [
+                1310760,
+                "Assassin_stance_04_startskill02_finish02_realdata"
+              ]
+            ]
+          ],
+          [
+            0.77934,
+            5658,
+            [
+              [
+                300021,
+                "Assassin_NormalATK_B1"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "slot": "428.900 slot2",
+        "picks": [
+          [
+            0.51859,
+            5644,
+            [
+              [
+                320240,
+                "Assassin_Activeskill_24"
+              ],
+              [
+                9400005,
+                "Tutorial_Assassin_Activeskill_24"
+              ]
+            ]
+          ],
+          [
+            0.50872,
+            5624,
+            [
+              [
+                320150,
+                "Assassin_Activeskill_15"
+              ],
+              [
+                320151,
+                "Assassin_Activeskill_15_1"
+              ],
+              [
+                1320030,
+                "Assassin_nonstanceskill_03_realdata"
+              ],
+              [
+                1320031,
+                "Assassin_nonstanceskill_03_node1_realdata"
+              ],
+              [
+                1320032,
+                "Assassin_nonstanceskill_03_node2_realdata"
+              ],
+              [
+                1320033,
+                "Assassin_nonstanceskill_03_node3_realdata"
+              ]
+            ]
+          ]
+        ]
+      },
+      {
+        "slot": "428.900 slot3",
+        "picks": [
+          [
+            0.48369,
+            5640,
+            [
+              [
+                320200,
+                "Assassin_Activeskill_20"
+              ],
+              [
+                1310150,
+                "Assassin_stance_01_startskill03_realdata"
+              ],
+              [
+                1310410,
+                "Assassin_stance_02_startskill03_finish02_realdata"
+              ],
+              [
+                1310540,
+                "Assassin_stance_03_startskill02_finish01_realdata"
+              ],
+              [
+                1310630,
+                "Assassin_stance_03_startskill03_finish03_realdata"
+              ],
+              [
+                1310780,
+                "Assassin_stance_04_startskill03_realdata"
+              ],
+              [
+                1310870,
+                "Assassin_stance_05_startskill01_qte02_realdata"
+              ]
+            ]
+          ],
+          [
+            0.45877,
+            5619,
+            [
+              [
+                320120,
+                "Assassin_Activeskill_12"
+              ],
+              [
+                1310080,
+                "Assassin_stance_01_startskill02_realdata"
+              ],
+              [
+                1310420,
+                "Assassin_stance_02_startskill03_finish03_realdata"
+              ],
+              [
+                1310430,
+                "Assassin_stance_03_startskill01_realdata"
+              ],
+              [
+                1310520,
+                "Assassin_stance_03_startskill02_qte02_realdata"
+              ],
+              [
+                1310890,
+                "Assassin_stance_05_startskill01_finish01_realdata"
+              ],
+              [
+                1310950,
+                "Assassin_stance_05_startskill02_qte03_realdata"
+              ]
+            ]
+          ]
+        ]
+      }
+    ],
+    "acceptance_scope": "The visible blue selected chain finish icon and corroborating first root select the only compatible finale 1310130 from the 3910747 asset bindings. Earlier version and visible HUD attribution, not a server log."
+  },
+  "measurements": [
+    {
+      "amount": 1330,
+      "frame": 12872,
+      "display": "ordinary_white",
+      "hp_delta_confirmed": false,
+      "time_sec": 429.06666666666666
+    },
+    {
+      "amount": 2656,
+      "frame": 12878,
+      "display": "critical_yellow",
+      "hp_delta_confirmed": true,
+      "target_before": 43145,
+      "target_after": 40489,
+      "max_hp": 44475,
+      "time_sec": 429.26666666666665
+    },
+    {
+      "amount": 1353,
+      "frame": 12883,
+      "display": "ordinary_white",
+      "hp_delta_confirmed": false,
+      "nearby_net_hp_delta": 1364,
+      "time_sec": 429.43333333333334
+    }
+  ],
+  "replay_crosscheck": {
+    "url": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=1574s",
+    "icon_matching_sec": [
+      1574.625,
+      1574.75,
+      1574.875,
+      1575
+    ],
+    "observed": "Visible repeat of 2CHAIN selected icon into 3CHAIN! FINISH. Several targets overlap; no matched single-target HP."
+  },
+  "target_context": {
+    "name": "Syao",
+    "pc": null,
+    "likely_class": "paladin",
+    "basis": "On selected target at 426.820 s Healing Light castbar; corresponding named rows in the final ENG are Paladin.",
+    "exact_armor": null,
+    "displayed_battlefield_level": 50,
+    "underlying_player_level": null
+  },
+  "scheduling": {
+    "authored_launch_seconds": [
+      0.078,
+      0.3211,
+      0.5953,
+      0.919,
+      1.2793,
+      2.05
+    ],
+    "authored_apply_moment": 0.1,
+    "installed_assassin_initial_moments_count": 1,
+    "source": "server/starter_campaign.py:314",
+    "limits": "Archived three display events do not establish the exact number of launched or landed impacts. Each visible popup is not necessarily a one-to-one label for a source launch."
+  },
+  "images": {
+    "castra-shadow-dance-3910747-icon-attribution.png": "castra-finisher-icon-matches.png",
+    "castra-shadow-dance-visible-impacts.png": "castra-shadow-dance-first-floats.png",
+    "castra-shadow-dance-second-activation.jpg": "castra-shadow-dance-1575.jpg"
+  },
+  "conditional_visible_ratios": [
+    1.9969924812030075,
+    1.9630450849963046
+  ],
+  "sheets_sha256": {
+    "castra-shadow-dance-3910747-icon-attribution.png": "bd3448e7808158d76ea08c10f48ab7fc8d2302adb481da31b4a98a6b46ddedd4",
+    "castra-shadow-dance-visible-impacts.png": "f01f0e60e5115d10401b2fdf1c3451cfc677ac2511ffac4cd19cc2e43c218ca7",
+    "castra-shadow-dance-second-activation.jpg": "fcb0477dc43dba766b402516bf7b066300889f3ffdb996f032fa268e3bd67f51"
+  },
+  "battlefield_level_context": {
+    "scope": "Display during Castra. The nominal PvP level was normalized to 50 by the announced Steam rule. Persistent PC level and actual getter used in the original Armor formula are unproven.",
+    "battlefield": "Castra Grandis",
+    "original_patch": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1541664109",
+    "clarification": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2423394806001475320"
+  }
+}

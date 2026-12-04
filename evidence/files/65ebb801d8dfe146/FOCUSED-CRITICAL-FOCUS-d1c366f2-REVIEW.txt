@@ -1,0 +1,37 @@
+Независимый source-review — B Focused Shot: критический контакт +20 Focus
+Дата:2026-12-01
+Проверяемая композиция:
+HEADd1c366f248abc55a5b5950de5a1b6a5f862d2f0d
+BASEaf83f97228163ab8777f759badf8fcfdfc27808b
+TREE57219097c679fdb1e3c9c75ab81fd067c5cd8c8a
+Rootworktree:J:/Relocated/Workspaces/Bless-Ranger-Penetrating-Right-20261130
+Исходный авторский пакет:382bdfb27dfbfb8a63a028248cdaf6b4c10b6b3a / fe5dcfbbe8c5e386dfe116db7ecf5322e2efc850, tree d8944f951dd4ee7bfcf30361ea041bc813d78d32.
+Объём:полный actual Focus diff двух файлов +64/-9, непосредственные launch/context/Store/postHP/publication callers и стыки композиции.
+
+Результат:bounded static PASS на указанной конечной паре. Незакрытых P1/P2 в просмотренном объёме не найдено. Это не runtime/игровая приёмка/подтверждение установленного состояния; merge/install отдельны.
+
+Источник и actual firing
+- Прямой Steam ENG PCSkillInfo.ENG:2818 для Stance_B_StanceSkill_01_QTESkill_04_TakeAimShooting_charging_Activate: Generates20Concentration if a Critical Hit is made. Ограничения только полной зарядкой в описании нет.
+- Первичный PCSkillInfo.xml:3289/3299/3309 задаёт charging402050 и реальные firing402051/402052. Код включает именно эти два firing; class_catalog.charge_skill_bases должен вернуть402050, иначе до оплаты отказ. Существующий реальный launch расход и исходные cost modifiers не изменены.
+- Выдача20 относится к выбранной цели и actual CRITICAL_HIT, не ко всему AoE и не к простому попаданию. Проверки damage>0 нет: обычный absorbed/training critical контакт не теряется из-за отсутствия HP-loss. Нет нового RNG и нет выдачи за клиентский показ зарядки.
+
+Реальный путь записи
+- Создание RangerFocusImpact происходит только после действительного RangerFocusStore.commit_launch receipt. Сохраняются exact character/session/task/CID/acquired20 плюс context из уже существующего PreciseAim.context.
+- Context содержит life/world/scope/round, exact warp/generation и visibility; до HP current checks требуют owns_skill_task и актуальные session/caster state. После принятого HP допущено не переинтерпретировать own-task cancellation/activeCID cleanup как откат результата, но exact session/life/world/arena/current context/close/dead/warp/retirement/failure fences сохраняются.
+- NPC Closer404160 остаётся на существующем preHP пути. Focused402051/52 прямо исключены из него. Новый hook стоит после фактического shared NPC commit_hp_loss либо legacy npc HP writer, после формирования hits, с критическим requested target; перед первым transport await этого результата.
+- На арене прежний generic commit_ranger_focus_impact для Focused возвращает no-op без after_hit. Новый hook принимает только согласованную receipt.application/application.receipt/caster/CID/nonperiodic связку после commit_calculated_skill, также с CRITICAL_HIT по requested_target_sid.
+- Phase READY→COMMITTING ставится до Store. COMMITTED возвращает прежний receipt без повторной выдачи; NO_HIT/CANCELLED/FAILED/COMMITTING не начинают новый debit/credit. Отказавшийся некритический контакт получает NO_HIT. Caller после hit не превращает COMMITTED в новый READY.
+- Существующий Store.commit_impact_gain/_commit_credit проверяет transaction ownership/current session, делает capped previous+20 и session-guarded update, возвращает receipt только после commit. SQL/схема/стор политика в этом пакете не менялись: единственная Store-file дельта — optional context у RangerFocusImpact. Единственное конструирование impact в server найдено и прочитано.
+- Память ranger_focus принимает receipt.amount после успешной записи; clock/cap handling сохранены. Публикация SC395 следует отдельным bounded_ranger_focus_transport после принятого результата, не повторяя Store при отправке.
+
+Неопределённость и ошибки
+- Ошибка Store/commit/последующего memory handling оставляет FAILED либо уже COMMITTED и не разрешает второй попытки. Обёртка Focused сохраняет accepted HP/result, устанавливает общий secondary failure latch, обнуляет regen deadline и откладывает retirement до существующего application finally.
+- ranger_focus_needs_recovery/start_ranger_focus_clock и Party Smoke admission теперь запрещают новые Focus записи при этом failure. Awake energy_clock повторно проверяет predicate перед recover_tick; сам Store call синхронный. Следовательно не появляется новый async промежуток между проверкой и записью recovery.
+- Finally сохраняет accepted effect cleanup/application barrier и retire_transport при secondary failure. Никому не выдан refill/возврат уже потраченного launch Focus или слепой retry при неизвестном commit.
+
+Стыки поверх Venom/Destiny/C-trap
+- Дельта к af83 ровно starter_campaign.py и ranger_focus_store.py. Venom ranger_poisons blob a6a1f2581a3ac32f898612a78e9daa04c96d2393 и arena_impacts blob296aa1103d409dbdc7c6e195090b71201161229b идентичны предыдущему отдельно проверенному af83/080.
+- Shared launch/current/impact loop сохраняет reserved arrow snapshot, Venom ordinal/claimed ledger и finally cleanup. Новый Focus impact привязан только402051/52, Venom402253/405150; C-trap403070 и Destiny401170/404280 остаются в отдельных handlers/latches.
+- NPC/arena postHP Destiny/C-trap calls остались после принятого HP, Precise poison snapshot и paidgrowthguard не затёрты. Сохраняются известные границы Venom: shared NPC/issued arena для нового яда и возможный RNG при одной debuff immunity до atomic periodic_admit.
+
+Выполнено только чтение закреплённых diff/source/XML/ENG и запись этого отзыва. Исходники/GitHub/live не менялись. Игра/сервер/тесты/smoke/AST/import/compile/SQL/БД не запускались.

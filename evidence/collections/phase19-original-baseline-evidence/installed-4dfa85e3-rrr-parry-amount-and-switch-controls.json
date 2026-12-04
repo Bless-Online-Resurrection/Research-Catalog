@@ -1,0 +1,1148 @@
+{
+  "scope": "Rrr PC50, #1013/#975. Archived gear and static reconstruction, no live observation.",
+  "release": "4dfa85e32f81f5ac0b4b44b3b63628f60d37b1fa",
+  "receipt": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\arena-1459-certanon-v9\\installed-receipt.json",
+  "receipt_sha256": "246f46e64b639e21879499145cb2010a9aab4319768fd45c92689de322a525bd",
+  "roster": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json",
+  "roster_sha256": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+  "archive": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\database-backups\\bless.sqlite3",
+  "gear": {
+    "11145008": {
+      "main_weapon_min_damage": 427,
+      "main_weapon_max_damage": 712,
+      "main_weapon_attack_period": 1,
+      "strength": 267,
+      "parry_amount": 848
+    },
+    "21650201": {
+      "armor": 848,
+      "strength": 40,
+      "stamina": 40,
+      "technique": 8
+    }
+  },
+  "saved_stances": [
+    200020,
+    200010
+  ],
+  "ranks": [
+    {
+      "status": 233030,
+      "percentage": 5,
+      "duration_seconds": 5,
+      "amount": 890,
+      "amount_if_242151_is_supported_and_selected": 1205
+    },
+    {
+      "status": 233031,
+      "percentage": 10,
+      "duration_seconds": 5,
+      "amount": 932,
+      "amount_if_242151_is_supported_and_selected": 1262
+    },
+    {
+      "status": 233032,
+      "percentage": 15,
+      "duration_seconds": 5,
+      "amount": 975,
+      "amount_if_242151_is_supported_and_selected": 1320
+    },
+    {
+      "status": 233033,
+      "percentage": 20,
+      "duration_seconds": 5,
+      "amount": 1017,
+      "amount_if_242151_is_supported_and_selected": 1377
+    },
+    {
+      "status": 233034,
+      "percentage": 25,
+      "duration_seconds": 5,
+      "amount": 1060,
+      "amount_if_242151_is_supported_and_selected": 1435
+    },
+    {
+      "status": 233035,
+      "percentage": 30,
+      "duration_seconds": 5,
+      "amount": 1102,
+      "amount_if_242151_is_supported_and_selected": 1492
+    }
+  ],
+  "current_trigger": "Successful local Gale 200010 to Anger 200020 swap, zero Anger spent by this branch.",
+  "reverse": "No new 233030; one from an earlier swap can still be active.",
+  "steam_trigger": "StanceInfo 200010, up to 20 Anger spent for 5-second bonus. Original switch direction remains open.",
+  "growth": {
+    "node": 242151,
+    "growth": 220151,
+    "status": 222121,
+    "amount": 300,
+    "selected": false,
+    "unsupported_in_release": "parameter_growth_effect",
+    "display_delta_is_not_a_second_effect": true
+  },
+  "gale_stacks": {
+    "unranked_direct_chance_pp_per_stack": 2,
+    "max": 10,
+    "neutral_7_heavy_before_layers_pp": 5,
+    "max_total_direct_chance_pp": 25,
+    "strength_contribution_for_652_truncated": [
+      757,
+      782
+    ],
+    "strength_contribution_for_652_nearest": [
+      762,
+      782
+    ],
+    "conversion_to_chance": null
+  },
+  "armor_scope": "Owner-authorized Unleashed V3 CL63683 Arena 1x1 adaptation.",
+  "code": {
+    "switch": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/4dfa85e32f81f5ac0b4b44b3b63628f60d37b1fa/server/starter_campaign.py#L3543-L3598",
+    "parry": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/4dfa85e32f81f5ac0b4b44b3b63628f60d37b1fa/server/starter_campaign.py#L1694-L1734",
+    "growth": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/4dfa85e32f81f5ac0b4b44b3b63628f60d37b1fa/server/skill_upgrades.py#L1101-L1136"
+  },
+  "controls": {
+    "neutral_7_heavy": {
+      "armor": 5218,
+      "parry_amount": 848,
+      "neutral_direct_chance_pp": 5,
+      "armor_multiplier": "1675/4284",
+      "first_raw_integer_input_inflicting_hp_on_parry": 2171,
+      "inputs": {
+        "1000": {
+          "ordinary_hp": 391,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 59
+        },
+        "2000": {
+          "ordinary_hp": 782,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 450
+        },
+        "2169": {
+          "ordinary_hp": 848,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 516
+        },
+        "2170": {
+          "ordinary_hp": 848,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 517
+        },
+        "2171": {
+          "ordinary_hp": 849,
+          "parried_hp": 1,
+          "if_parry_preceded_armor_hp": 517
+        },
+        "2200": {
+          "ordinary_hp": 860,
+          "parried_hp": 12,
+          "if_parry_preceded_armor_hp": 529
+        },
+        "2277": {
+          "ordinary_hp": 890,
+          "parried_hp": 42,
+          "if_parry_preceded_armor_hp": 559
+        },
+        "2278": {
+          "ordinary_hp": 891,
+          "parried_hp": 43,
+          "if_parry_preceded_armor_hp": 559
+        },
+        "2500": {
+          "ordinary_hp": 977,
+          "parried_hp": 129,
+          "if_parry_preceded_armor_hp": 646
+        },
+        "3000": {
+          "ordinary_hp": 1173,
+          "parried_hp": 325,
+          "if_parry_preceded_armor_hp": 841
+        },
+        "3500": {
+          "ordinary_hp": 1368,
+          "parried_hp": 520,
+          "if_parry_preceded_armor_hp": 1037
+        }
+      }
+    },
+    "gale_exit_7_heavy": {
+      "armor": 5218,
+      "parry_amount": 890,
+      "neutral_direct_chance_pp": 5,
+      "armor_multiplier": "1675/4284",
+      "first_raw_integer_input_inflicting_hp_on_parry": 2278,
+      "inputs": {
+        "1000": {
+          "ordinary_hp": 391,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 43
+        },
+        "2000": {
+          "ordinary_hp": 782,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 434
+        },
+        "2169": {
+          "ordinary_hp": 848,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 500
+        },
+        "2170": {
+          "ordinary_hp": 848,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 500
+        },
+        "2200": {
+          "ordinary_hp": 860,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 512
+        },
+        "2277": {
+          "ordinary_hp": 890,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 542
+        },
+        "2278": {
+          "ordinary_hp": 891,
+          "parried_hp": 1,
+          "if_parry_preceded_armor_hp": 543
+        },
+        "2500": {
+          "ordinary_hp": 977,
+          "parried_hp": 87,
+          "if_parry_preceded_armor_hp": 629
+        },
+        "3000": {
+          "ordinary_hp": 1173,
+          "parried_hp": 283,
+          "if_parry_preceded_armor_hp": 825
+        },
+        "3500": {
+          "ordinary_hp": 1368,
+          "parried_hp": 478,
+          "if_parry_preceded_armor_hp": 1020
+        }
+      }
+    },
+    "neutral_6_heavy_without_helm": {
+      "armor": 4370,
+      "parry_amount": 848,
+      "neutral_direct_chance_pp": 4,
+      "armor_multiplier": "335/772",
+      "first_raw_integer_input_inflicting_hp_on_parry": 1956,
+      "inputs": {
+        "1000": {
+          "ordinary_hp": 434,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 66
+        },
+        "1955": {
+          "ordinary_hp": 848,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 480
+        },
+        "1956": {
+          "ordinary_hp": 849,
+          "parried_hp": 1,
+          "if_parry_preceded_armor_hp": 481
+        },
+        "2000": {
+          "ordinary_hp": 868,
+          "parried_hp": 20,
+          "if_parry_preceded_armor_hp": 500
+        },
+        "2169": {
+          "ordinary_hp": 941,
+          "parried_hp": 93,
+          "if_parry_preceded_armor_hp": 573
+        },
+        "2170": {
+          "ordinary_hp": 942,
+          "parried_hp": 94,
+          "if_parry_preceded_armor_hp": 574
+        },
+        "2200": {
+          "ordinary_hp": 955,
+          "parried_hp": 107,
+          "if_parry_preceded_armor_hp": 587
+        },
+        "2277": {
+          "ordinary_hp": 988,
+          "parried_hp": 140,
+          "if_parry_preceded_armor_hp": 620
+        },
+        "2278": {
+          "ordinary_hp": 989,
+          "parried_hp": 141,
+          "if_parry_preceded_armor_hp": 621
+        },
+        "2500": {
+          "ordinary_hp": 1085,
+          "parried_hp": 237,
+          "if_parry_preceded_armor_hp": 717
+        },
+        "3000": {
+          "ordinary_hp": 1302,
+          "parried_hp": 454,
+          "if_parry_preceded_armor_hp": 934
+        },
+        "3500": {
+          "ordinary_hp": 1519,
+          "parried_hp": 671,
+          "if_parry_preceded_armor_hp": 1151
+        }
+      }
+    },
+    "if_242151_enabled": {
+      "armor": 5218,
+      "parry_amount": 1148,
+      "neutral_direct_chance_pp": 5,
+      "armor_multiplier": "1675/4284",
+      "first_raw_integer_input_inflicting_hp_on_parry": 2938,
+      "inputs": {
+        "1000": {
+          "ordinary_hp": 391,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 0
+        },
+        "2000": {
+          "ordinary_hp": 782,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 333
+        },
+        "2169": {
+          "ordinary_hp": 848,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 399
+        },
+        "2170": {
+          "ordinary_hp": 848,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 400
+        },
+        "2200": {
+          "ordinary_hp": 860,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 411
+        },
+        "2277": {
+          "ordinary_hp": 890,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 441
+        },
+        "2278": {
+          "ordinary_hp": 891,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 442
+        },
+        "2500": {
+          "ordinary_hp": 977,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 529
+        },
+        "2937": {
+          "ordinary_hp": 1148,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 699
+        },
+        "2938": {
+          "ordinary_hp": 1149,
+          "parried_hp": 1,
+          "if_parry_preceded_armor_hp": 700
+        },
+        "3000": {
+          "ordinary_hp": 1173,
+          "parried_hp": 25,
+          "if_parry_preceded_armor_hp": 724
+        },
+        "3500": {
+          "ordinary_hp": 1368,
+          "parried_hp": 220,
+          "if_parry_preceded_armor_hp": 920
+        }
+      }
+    },
+    "if_242151_enabled_with_gale_exit": {
+      "armor": 5218,
+      "parry_amount": 1205,
+      "neutral_direct_chance_pp": 5,
+      "armor_multiplier": "1675/4284",
+      "first_raw_integer_input_inflicting_hp_on_parry": 3084,
+      "inputs": {
+        "1000": {
+          "ordinary_hp": 391,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 0
+        },
+        "2000": {
+          "ordinary_hp": 782,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 311
+        },
+        "2169": {
+          "ordinary_hp": 848,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 377
+        },
+        "2170": {
+          "ordinary_hp": 848,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 377
+        },
+        "2200": {
+          "ordinary_hp": 860,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 389
+        },
+        "2277": {
+          "ordinary_hp": 890,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 419
+        },
+        "2278": {
+          "ordinary_hp": 891,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 420
+        },
+        "2500": {
+          "ordinary_hp": 977,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 506
+        },
+        "3000": {
+          "ordinary_hp": 1173,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 702
+        },
+        "3083": {
+          "ordinary_hp": 1205,
+          "parried_hp": 0,
+          "if_parry_preceded_armor_hp": 734
+        },
+        "3084": {
+          "ordinary_hp": 1206,
+          "parried_hp": 1,
+          "if_parry_preceded_armor_hp": 735
+        },
+        "3500": {
+          "ordinary_hp": 1368,
+          "parried_hp": 163,
+          "if_parry_preceded_armor_hp": 897
+        }
+      }
+    }
+  },
+  "roster_skill_damage_controls": {
+    "source": "installed-1c0961b6-top-gear-damage-matrix.json",
+    "sha256": "5c1375faf0e404a09c95da24cf9b576cdba00c89d95883ccd7d898bb61687833",
+    "scope": "Single direct physical root/charged impact, no critical roll on PARRY, temporary effects and unlisted actions excluded.",
+    "counts": {
+      "all_projected": 24,
+      "active": 10,
+      "saved": 20
+    },
+    "positive_parry_damage_rows": [
+      402014
+    ],
+    "rows": [
+      {
+        "hero": "Hierionguard",
+        "stance": 140004,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 141067,
+        "name": "Destroy",
+        "phase": "root",
+        "raw": [
+          513.5985,
+          579.13425,
+          644.67
+        ],
+        "ordinary": [
+          201,
+          226,
+          252
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Hierionguard",
+        "stance": 140004,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 141074,
+        "name": "Draw Sword",
+        "phase": "root",
+        "raw": [
+          112.328,
+          125.85125,
+          139.3745
+        ],
+        "ordinary": [
+          44,
+          49,
+          54
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Hierionguard",
+        "stance": 140001,
+        "active_stance": false,
+        "stance_in_deck": false,
+        "cid": 141001,
+        "name": "Draw Sword",
+        "phase": "root",
+        "raw": [
+          118.24,
+          132.475,
+          146.71
+        ],
+        "ordinary": [
+          46,
+          52,
+          57
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Hierionguard",
+        "stance": 140001,
+        "active_stance": false,
+        "stance_in_deck": false,
+        "cid": 141009,
+        "name": "Shield Attack",
+        "phase": "root",
+        "raw": [
+          304.78,
+          342.01,
+          379.24
+        ],
+        "ordinary": [
+          119,
+          134,
+          148
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Hierionguard",
+        "stance": 140002,
+        "active_stance": false,
+        "stance_in_deck": false,
+        "cid": 141024,
+        "name": "Charge",
+        "phase": "root",
+        "raw": [
+          322.36,
+          361.78,
+          401.2
+        ],
+        "ordinary": [
+          126,
+          141,
+          157
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Hierionguard",
+        "stance": 140002,
+        "active_stance": false,
+        "stance_in_deck": false,
+        "cid": 141032,
+        "name": "Draw Sword",
+        "phase": "root",
+        "raw": [
+          118.24,
+          132.475,
+          146.71
+        ],
+        "ordinary": [
+          46,
+          52,
+          57
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Paladin",
+        "stance": 700010,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 751150,
+        "name": "Strike",
+        "phase": "root",
+        "raw": [
+          174.94,
+          188.14,
+          201.34
+        ],
+        "ordinary": [
+          68,
+          74,
+          79
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400010,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 401010,
+        "name": "Fire",
+        "phase": "root",
+        "raw": [
+          285.6,
+          337.47,
+          389.34
+        ],
+        "ordinary": [
+          112,
+          132,
+          152
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400010,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 401210,
+        "name": "Binding Arrow",
+        "phase": "root",
+        "raw": [
+          171.9,
+          193.845,
+          215.79
+        ],
+        "ordinary": [
+          67,
+          76,
+          84
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400010,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 401111,
+        "name": "[Temp] Focused Shot",
+        "phase": "charge_release",
+        "raw": [
+          210.0,
+          247.905,
+          285.81
+        ],
+        "ordinary": [
+          82,
+          97,
+          112
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400010,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 401112,
+        "name": "[Temp] Focused Shot",
+        "phase": "charge_release",
+        "raw": [
+          992.0,
+          1179.53,
+          1367.06
+        ],
+        "ordinary": [
+          388,
+          461,
+          535
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400020,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 402210,
+        "name": "Poison Arrow",
+        "phase": "root",
+        "raw": [
+          364.9,
+          432.73,
+          500.56
+        ],
+        "ordinary": [
+          143,
+          169,
+          196
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400020,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 402011,
+        "name": "[Temp] Snipe",
+        "phase": "charge_release",
+        "raw": [
+          131.725,
+          155.8645,
+          180.004
+        ],
+        "ordinary": [
+          52,
+          61,
+          70
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400020,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 402012,
+        "name": "[Temp] Snipe",
+        "phase": "charge_release",
+        "raw": [
+          672.375,
+          799.656,
+          926.937
+        ],
+        "ordinary": [
+          263,
+          313,
+          362
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400020,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 402013,
+        "name": "[Temp] Snipe",
+        "phase": "charge_release",
+        "raw": [
+          1297.835,
+          1543.619,
+          1789.403
+        ],
+        "ordinary": [
+          507,
+          604,
+          700
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400020,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 402014,
+        "name": "[Temp] Snipe",
+        "phase": "charge_release",
+        "raw": [
+          2372.315,
+          2822.1875,
+          3272.06
+        ],
+        "ordinary": [
+          928,
+          1103,
+          1279
+        ],
+        "parried_848": [
+          80,
+          255,
+          431
+        ],
+        "parried_890": [
+          38,
+          213,
+          389
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400020,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 402111,
+        "name": "[Temp] Focused Shot",
+        "phase": "charge_release",
+        "raw": [
+          231.0,
+          272.6955,
+          314.391
+        ],
+        "ordinary": [
+          90,
+          107,
+          123
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "Bobby",
+        "stance": 400020,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 402112,
+        "name": "[Temp] Focused Shot",
+        "phase": "charge_release",
+        "raw": [
+          1091.2,
+          1297.483,
+          1503.766
+        ],
+        "ordinary": [
+          427,
+          507,
+          588
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "atsasin",
+        "stance": 300020,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 1310220,
+        "name": "Ambush",
+        "phase": "root",
+        "raw": [
+          550.234,
+          711.8695,
+          873.505
+        ],
+        "ordinary": [
+          215,
+          278,
+          342
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "atsasin",
+        "stance": 300020,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 1310290,
+        "name": "Hack",
+        "phase": "root",
+        "raw": [
+          172.198,
+          220.5505,
+          268.903
+        ],
+        "ordinary": [
+          67,
+          86,
+          105
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "atsasin",
+        "stance": 300020,
+        "active_stance": true,
+        "stance_in_deck": true,
+        "cid": 1310360,
+        "name": "Massacre",
+        "phase": "root",
+        "raw": [
+          353.262,
+          436.152,
+          519.042
+        ],
+        "ordinary": [
+          138,
+          171,
+          203
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "atsasin",
+        "stance": 300010,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 1320010,
+        "name": "Mutilate",
+        "phase": "root",
+        "raw": [
+          255.4,
+          330.7685,
+          406.137
+        ],
+        "ordinary": [
+          100,
+          129,
+          159
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "atsasin",
+        "stance": 300010,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 1310080,
+        "name": "Strangulate",
+        "phase": "root",
+        "raw": [
+          363.844,
+          471.601,
+          579.358
+        ],
+        "ordinary": [
+          142,
+          184,
+          227
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "hero": "atsasin",
+        "stance": 300010,
+        "active_stance": false,
+        "stance_in_deck": true,
+        "cid": 1310150,
+        "name": "Shadow Slash",
+        "phase": "root",
+        "raw": [
+          182.422,
+          236.3005,
+          290.179
+        ],
+        "ordinary": [
+          71,
+          92,
+          113
+        ],
+        "parried_848": [
+          0,
+          0,
+          0
+        ],
+        "parried_890": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

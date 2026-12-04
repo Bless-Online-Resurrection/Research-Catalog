@@ -1,0 +1,545 @@
+{
+  "steam_build": 3910747,
+  "donor_cl": 63683,
+  "donor_binary_sha256": "553d835063b8c9ea1dc38b6a04879a67194c5d400bdc49ce9db39e55bb11a609",
+  "donor_enum_param_43": {
+    "name": "EParam_T_ADD_RC_STRENGTH",
+    "intrinsic_zero_rva": "0x1f53e0",
+    "enum_entry_rva": "0x1fc6990",
+    "value_reader_rva": "0xcc0dd0"
+  },
+  "donor_scope": "For selected active record, two branch families compare capped integer strength. No donor rating-to-chance mapping established.",
+  "native_instructions": {
+    "input_threshold_primary": [
+      {
+        "rva": "0xb71d87",
+        "insn": "cmp rdi, rcx",
+        "bytes": "483bf9"
+      },
+      {
+        "rva": "0xb71d8a",
+        "insn": "je 0x140b71dc8",
+        "bytes": "743c"
+      },
+      {
+        "rva": "0xb71d8c",
+        "insn": "mov rax, qword ptr [r15 + 0x10]",
+        "bytes": "498b4710"
+      },
+      {
+        "rva": "0xb71d90",
+        "insn": "mov edx, 0x2b",
+        "bytes": "ba2b000000"
+      },
+      {
+        "rva": "0xb71d95",
+        "insn": "mov rcx, qword ptr [rax + 0x528]",
+        "bytes": "488b8828050000"
+      },
+      {
+        "rva": "0xb71d9c",
+        "insn": "call 0x140cc0dd0",
+        "bytes": "e82ff01400"
+      },
+      {
+        "rva": "0xb71da1",
+        "insn": "vcvttss2si ecx, xmm0",
+        "bytes": "c5fa2cc8"
+      },
+      {
+        "rva": "0xb71da5",
+        "insn": "mov eax, dword ptr [rdi + 0x20]",
+        "bytes": "8b4720"
+      },
+      {
+        "rva": "0xb71da8",
+        "insn": "cmp eax, -1",
+        "bytes": "83f8ff"
+      },
+      {
+        "rva": "0xb71dab",
+        "insn": "je 0x140b71e37",
+        "bytes": "0f8486000000"
+      },
+      {
+        "rva": "0xb71db1",
+        "insn": "add eax, ecx",
+        "bytes": "03c1"
+      },
+      {
+        "rva": "0xb71db3",
+        "insn": "mov ecx, 0x63",
+        "bytes": "b963000000"
+      },
+      {
+        "rva": "0xb71db8",
+        "insn": "cmp eax, ecx",
+        "bytes": "3bc1"
+      },
+      {
+        "rva": "0xb71dba",
+        "insn": "cmovle ecx, eax",
+        "bytes": "0f4ec8"
+      },
+      {
+        "rva": "0xb71dbd",
+        "insn": "cmp r14d, -1",
+        "bytes": "4183feff"
+      },
+      {
+        "rva": "0xb71dc1",
+        "insn": "je 0x140b71dc8",
+        "bytes": "7405"
+      },
+      {
+        "rva": "0xb71dc3",
+        "insn": "cmp ecx, r14d",
+        "bytes": "413bce"
+      },
+      {
+        "rva": "0xb71dc6",
+        "insn": "jg 0x140b71e37",
+        "bytes": "7f6f"
+      }
+    ],
+    "input_threshold_repeat": [
+      {
+        "rva": "0xb732e6",
+        "insn": "mov rsi, qword ptr [rbp - 0x20]",
+        "bytes": "488b75e0"
+      },
+      {
+        "rva": "0xb732ea",
+        "insn": "mov rax, qword ptr [rsi]",
+        "bytes": "488b06"
+      },
+      {
+        "rva": "0xb732ed",
+        "insn": "cmp dword ptr [rax + 0x1c], -1",
+        "bytes": "83781cff"
+      },
+      {
+        "rva": "0xb732f1",
+        "insn": "je 0x140b7331f",
+        "bytes": "742c"
+      },
+      {
+        "rva": "0xb732f3",
+        "insn": "mov qword ptr [rbp + 0x30], rsi",
+        "bytes": "48897530"
+      },
+      {
+        "rva": "0xb732f7",
+        "insn": "lea rcx, [rbp + 0x30]",
+        "bytes": "488d4d30"
+      },
+      {
+        "rva": "0xb732fb",
+        "insn": "call 0x140b70f10",
+        "bytes": "e810dcffff"
+      },
+      {
+        "rva": "0xb73300",
+        "insn": "mov eax, dword ptr [rax]",
+        "bytes": "8b00"
+      },
+      {
+        "rva": "0xb73302",
+        "insn": "add eax, r12d",
+        "bytes": "4103c4"
+      },
+      {
+        "rva": "0xb73305",
+        "insn": "mov ecx, 0x63",
+        "bytes": "b963000000"
+      },
+      {
+        "rva": "0xb7330a",
+        "insn": "cmp eax, ecx",
+        "bytes": "3bc1"
+      },
+      {
+        "rva": "0xb7330c",
+        "insn": "cmovle ecx, eax",
+        "bytes": "0f4ec8"
+      },
+      {
+        "rva": "0xb7330f",
+        "insn": "cmp r15d, -1",
+        "bytes": "4183ffff"
+      },
+      {
+        "rva": "0xb73313",
+        "insn": "je 0x140b7331a",
+        "bytes": "7405"
+      },
+      {
+        "rva": "0xb73315",
+        "insn": "cmp ecx, r15d",
+        "bytes": "413bcf"
+      },
+      {
+        "rva": "0xb73318",
+        "insn": "jg 0x140b7331f",
+        "bytes": "7f05"
+      },
+      {
+        "rva": "0xb7331a",
+        "insn": "xor r15b, r15b",
+        "bytes": "4532ff"
+      },
+      {
+        "rva": "0xb7331d",
+        "insn": "jmp 0x140b73322",
+        "bytes": "eb03"
+      },
+      {
+        "rva": "0xb7331f",
+        "insn": "mov r15b, 1",
+        "bytes": "41b701"
+      }
+    ],
+    "outcome_immune": [
+      {
+        "rva": "0xe19442",
+        "insn": "mov dword ptr [rsp + 0x20], edi",
+        "bytes": "897c2420"
+      },
+      {
+        "rva": "0xe19446",
+        "insn": "movzx r9d, bpl",
+        "bytes": "440fb6cd"
+      },
+      {
+        "rva": "0xe1944a",
+        "insn": "mov r8d, dword ptr [rsp + 0xa0]",
+        "bytes": "448b8424a0000000"
+      },
+      {
+        "rva": "0xe19452",
+        "insn": "mov edx, r14d",
+        "bytes": "418bd6"
+      },
+      {
+        "rva": "0xe19455",
+        "insn": "mov rcx, qword ptr [rsi + 0x548]",
+        "bytes": "488b8e48050000"
+      },
+      {
+        "rva": "0xe1945c",
+        "insn": "call 0x140b73890",
+        "bytes": "e82fa4d5ff"
+      },
+      {
+        "rva": "0xe19461",
+        "insn": "cmp al, 1",
+        "bytes": "3c01"
+      },
+      {
+        "rva": "0xe19463",
+        "insn": "jne 0x140e194d9",
+        "bytes": "7574"
+      },
+      {
+        "rva": "0xe19465",
+        "insn": "mov dword ptr [rbx + 8], 4",
+        "bytes": "c7430804000000"
+      }
+    ],
+    "separate_outcome_rate": [
+      {
+        "rva": "0xe194d9",
+        "insn": "call 0x1412e79f0",
+        "bytes": "e812e54c00"
+      },
+      {
+        "rva": "0xe194de",
+        "insn": "mov eax, eax",
+        "bytes": "8bc0"
+      },
+      {
+        "rva": "0xe194e0",
+        "insn": "vxorps xmm0, xmm0, xmm0",
+        "bytes": "c5f857c0"
+      },
+      {
+        "rva": "0xe194e4",
+        "insn": "vcvtsi2ss xmm0, xmm0, rax",
+        "bytes": "c4e1fa2ac0"
+      },
+      {
+        "rva": "0xe194e9",
+        "insn": "vmulss xmm1, xmm0, dword ptr [rip + 0xbd9927]",
+        "bytes": "c5fa590d2799bd00"
+      },
+      {
+        "rva": "0xe194f1",
+        "insn": "vcomiss xmm6, xmm1",
+        "bytes": "c5f82ff1"
+      },
+      {
+        "rva": "0xe194f5",
+        "insn": "jae 0x140e19503",
+        "bytes": "730c"
+      },
+      {
+        "rva": "0xe194f7",
+        "insn": "mov dword ptr [rbx + 8], 3",
+        "bytes": "c7430803000000"
+      },
+      {
+        "rva": "0xe194fe",
+        "insn": "jmp 0x140e1946c",
+        "bytes": "e969ffffff"
+      }
+    ]
+  },
+  "offline_backup_sha256": {
+    "old_bless": "a135d7a9cadf6517b244f78461100624554ec43bc21d290f02c84fc68f56ef14",
+    "current_bless": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98",
+    "current_mana": "79d00e4155ddd8de06b346e927307604f05e1848f908702c11843ecf699e2512"
+  },
+  "hero_toughness": {
+    "Hierionguard": {
+      "cls": "guardian",
+      "level": 50,
+      "equipped_rows": 9,
+      "equipment_unchanged_since_57f": true,
+      "saved_mana_balance_unchanged": true,
+      "armor": 5281,
+      "stamina": 510,
+      "vitality_coeff": "1",
+      "toughness_rating_candidate": 1830,
+      "projected_direct_control_resist_chance": "0"
+    },
+    "Rrr": {
+      "cls": "berserker",
+      "level": 50,
+      "equipped_rows": 4,
+      "equipment_unchanged_since_57f": true,
+      "saved_mana_balance_unchanged": true,
+      "armor": 147,
+      "stamina": 198,
+      "vitality_coeff": "1/2",
+      "toughness_rating_candidate": 135,
+      "projected_direct_control_resist_chance": "1/100"
+    },
+    "Bobby": {
+      "cls": "ranger",
+      "level": 50,
+      "equipped_rows": 4,
+      "equipment_unchanged_since_57f": true,
+      "saved_mana_balance_unchanged": true,
+      "armor": 128,
+      "stamina": 170,
+      "vitality_coeff": "1/2",
+      "toughness_rating_candidate": 117,
+      "projected_direct_control_resist_chance": "0"
+    },
+    "MagePedik": {
+      "cls": "mage",
+      "level": 50,
+      "equipped_rows": 4,
+      "equipment_unchanged_since_57f": true,
+      "saved_mana_balance_unchanged": true,
+      "armor": 91,
+      "stamina": 182,
+      "vitality_coeff": "0",
+      "toughness_rating_candidate": 22,
+      "projected_direct_control_resist_chance": "0"
+    },
+    "Paladin": {
+      "cls": "paladin",
+      "level": 50,
+      "equipped_rows": 8,
+      "equipment_unchanged_since_57f": true,
+      "saved_mana_balance_unchanged": true,
+      "armor": 298,
+      "stamina": 213,
+      "vitality_coeff": "1",
+      "toughness_rating_candidate": 287,
+      "projected_direct_control_resist_chance": "0"
+    },
+    "atsasin": {
+      "cls": "assassin",
+      "level": 50,
+      "equipped_rows": 5,
+      "equipment_unchanged_since_57f": true,
+      "saved_mana_balance_unchanged": true,
+      "armor": 147,
+      "stamina": 170,
+      "vitality_coeff": "1/2",
+      "toughness_rating_candidate": 121,
+      "projected_direct_control_resist_chance": "0"
+    }
+  },
+  "bare_toughness_candidate": {
+    "guardian": [
+      {
+        "level": 1,
+        "stamina": 63,
+        "without_armor_or_status": 63
+      },
+      {
+        "level": 5,
+        "stamina": 76,
+        "without_armor_or_status": 76
+      },
+      {
+        "level": 10,
+        "stamina": 91,
+        "without_armor_or_status": 91
+      },
+      {
+        "level": 12,
+        "stamina": 97,
+        "without_armor_or_status": 97
+      },
+      {
+        "level": 50,
+        "stamina": 211,
+        "without_armor_or_status": 211
+      }
+    ],
+    "berserker": [
+      {
+        "level": 1,
+        "stamina": 61,
+        "without_armor_or_status": 30
+      },
+      {
+        "level": 5,
+        "stamina": 72,
+        "without_armor_or_status": 36
+      },
+      {
+        "level": 10,
+        "stamina": 86,
+        "without_armor_or_status": 43
+      },
+      {
+        "level": 12,
+        "stamina": 92,
+        "without_armor_or_status": 46
+      },
+      {
+        "level": 50,
+        "stamina": 198,
+        "without_armor_or_status": 99
+      }
+    ],
+    "assassin": [
+      {
+        "level": 1,
+        "stamina": 58,
+        "without_armor_or_status": 29
+      },
+      {
+        "level": 5,
+        "stamina": 67,
+        "without_armor_or_status": 33
+      },
+      {
+        "level": 10,
+        "stamina": 78,
+        "without_armor_or_status": 39
+      },
+      {
+        "level": 12,
+        "stamina": 83,
+        "without_armor_or_status": 41
+      },
+      {
+        "level": 50,
+        "stamina": 170,
+        "without_armor_or_status": 85
+      }
+    ],
+    "ranger": [
+      {
+        "level": 1,
+        "stamina": 58,
+        "without_armor_or_status": 29
+      },
+      {
+        "level": 5,
+        "stamina": 67,
+        "without_armor_or_status": 33
+      },
+      {
+        "level": 10,
+        "stamina": 78,
+        "without_armor_or_status": 39
+      },
+      {
+        "level": 12,
+        "stamina": 83,
+        "without_armor_or_status": 41
+      },
+      {
+        "level": 50,
+        "stamina": 170,
+        "without_armor_or_status": 85
+      }
+    ],
+    "mage": [
+      {
+        "level": 1,
+        "stamina": 57,
+        "without_armor_or_status": 0
+      },
+      {
+        "level": 5,
+        "stamina": 67,
+        "without_armor_or_status": 0
+      },
+      {
+        "level": 10,
+        "stamina": 80,
+        "without_armor_or_status": 0
+      },
+      {
+        "level": 12,
+        "stamina": 85,
+        "without_armor_or_status": 0
+      },
+      {
+        "level": 50,
+        "stamina": 182,
+        "without_armor_or_status": 0
+      }
+    ],
+    "paladin": [
+      {
+        "level": 1,
+        "stamina": 63,
+        "without_armor_or_status": 63
+      },
+      {
+        "level": 5,
+        "stamina": 76,
+        "without_armor_or_status": 76
+      },
+      {
+        "level": 10,
+        "stamina": 91,
+        "without_armor_or_status": 91
+      },
+      {
+        "level": 12,
+        "stamina": 97,
+        "without_armor_or_status": 97
+      },
+      {
+        "level": 50,
+        "stamina": 213,
+        "without_armor_or_status": 213
+      }
+    ]
+  },
+  "charge_candidate": {
+    "hero": "Hierionguard",
+    "armor_after_10_percent_decrease": 4752,
+    "toughness_rating_after_40_percent_bonus": 2377
+  }
+}

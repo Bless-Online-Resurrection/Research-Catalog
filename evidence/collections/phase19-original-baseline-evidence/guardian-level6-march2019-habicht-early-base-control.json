@@ -1,0 +1,84 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=ssEHxAYNCXk&t=2721s",
+    "title": "BLESS ONLINE ► Старт Расы Habitchts ◄ Класс: Guardian",
+    "uploader": "TLS MMO Game",
+    "upload_date": "2019-03-25",
+    "scope": "Original English Steam, earlier than 3910747. Habicht is identified by the character-creation sequence and Hieron route."
+  },
+  "character": {
+    "name": "RudyGarret",
+    "class": "Guardian",
+    "race": "Habicht",
+    "level": 6
+  },
+  "direct_panel_at_seconds": 2721.0,
+  "direct_panel": {
+    "Gear Score": 587,
+    "Maximum Health": 2884,
+    "Maximum Bravery": 5,
+    "Fighting Power": 59,
+    "Ability Power": 0,
+    "Physical Defense": 447,
+    "Magical Defense": 0
+  },
+  "direct_robe_tooltip": {
+    "seconds": 2724.1,
+    "label": "Imperial Palace Guard Uniform",
+    "type": "Robe",
+    "gear_score": 24,
+    "equip_log": {
+      "Physical Defense": -96,
+      "Strength": -8,
+      "Vitality": -8
+    },
+    "final_steam_item_id": 900012,
+    "item_info_xml_line": 11543,
+    "on_equip_status": "L10_Change_Recognition",
+    "abnormal_status_id": 2001002,
+    "abnormal_status_xml_line": 19443,
+    "canonical_status_primary_or_max_hp_option_count": 0
+  },
+  "matching_equipment_candidate": {
+    "reference": "Aspen displayed GS673 at level 6 with seven medium pieces and its own controls of printed item contributions. Keep that reconstructed loadout and replace the named chest.",
+    "gear_score": "673 - 110 + 24 = 587",
+    "physical_defense": "543 - 96 = 447",
+    "worn_item_vitality": "41 - 8 = 33",
+    "worn_item_strength": "37 - 8 = 29",
+    "medium_armor_pieces": 6,
+    "limits": "The robe and equip log are direct. The other slots match the reference state by the gear and defense totals. The tooltips of those slots are unavailable in this shot."
+  },
+  "reconciliation": {
+    "model": "trunc_i32(f32(25 * total_vitality * f32(1.03)))",
+    "only_integer_total_vitality_matching_equipped_max_hp": 112,
+    "vitality_after_gear_if_zero_other_effects": 79,
+    "hp_normalized_after_gear_and_medium_bonus": 1975,
+    "fighting_power_after_gear_strength": 30,
+    "april_mascu_candidate_vit_at_level6": 79,
+    "may2018_aspen_health_after_gear": 975,
+    "difference_in_normalized_hp_vs_aspen": 1000,
+    "limits": "The difference compares different races and before/after release periods. The official patch confirms a health increase without a published amount. Neither the level-6 sheet nor the derived remainder identifies raw Strength separately from Agility. The raw Vitality calculation still assumes no other health contribution."
+  },
+  "sources": {
+    "separate_equipment_reference": {
+      "file": "guardian-level5-6-may2018-equipment-control.json",
+      "sha256": "5a846bc55db1efb7a5e0a46e60f9eedcd29a405731df0f08d999b9ddb1f4f22a"
+    },
+    "later_guardian_coefficient": {
+      "file": "guardian-level13-april-equipment-calibration.json",
+      "sha256": "2cd40abbcda614a7d4450c2fb580a9bac3f96d11326ae0e0620dbe3435ec0762"
+    },
+    "same_class_april_base": {
+      "file": "guardian-april-abilities-and-early-base-reconciliation.json",
+      "sha256": "4a07fdc6eb7591e141df09c83ad356bb9dd03a98e3bb36c35d689a46c196c0e1"
+    },
+    "official_health_boundary": {
+      "file": "original-2018-06-01-class-hp-patch-boundary.json",
+      "sha256": "4c3a769919c5ff7131b3ea017a1a5087f2ecc099eb199f2c5d5c5e6e6a5f4d44"
+    }
+  },
+  "images": {
+    "guardian-level6-march2019-rudy-panel.png": "ae12918a4422000b154fad90d02c423bdb3afda4b5dad0f73e84af5474cc6144",
+    "guardian-level6-march2019-rudy-robe-tooltip.png": "4f0c6155f49fb09c2bdca68d65b6ec081b991c3debe117a671923e1c1a9e669f"
+  }
+}

@@ -1,0 +1,3260 @@
+{
+  "steam_build": 3910747,
+  "installed_head": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "snapshot": "2026-11-20 16:01 MSK",
+  "steam_source_pcskill_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+  "mage_caps_saved_and_reconstructed": [
+    5000,
+    1596
+  ],
+  "paladin_caps_saved_and_reconstructed": [
+    5000,
+    742
+  ],
+  "heroes": [
+    {
+      "name": "Bobby",
+      "selected_build": 0,
+      "equipped_tactics": [
+        400050,
+        -1
+      ],
+      "active_tactic": 400050,
+      "demo_tactics": [
+        400010,
+        400020
+      ],
+      "nodes": [],
+      "slots": [
+        {
+          "ordinal": 1,
+          "alias": 4401200,
+          "base_cid": 440210,
+          "effective_cid": 440210,
+          "name": "Locate",
+          "base_cooldown_seconds": 15.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.2215,
+          "action_seconds": 0.5,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        },
+        {
+          "ordinal": 2,
+          "alias": 4401700,
+          "base_cid": 440710,
+          "effective_cid": 440710,
+          "name": "High-Angle Fire Stance",
+          "base_cooldown_seconds": 0.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.364,
+          "action_seconds": 0.4256,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        },
+        {
+          "ordinal": 3,
+          "alias": 4401400,
+          "base_cid": 440410,
+          "effective_cid": 440410,
+          "name": "Barrage",
+          "base_cooldown_seconds": 25.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.19,
+          "action_seconds": 0.6,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        },
+        {
+          "ordinal": 4,
+          "alias": 4400100,
+          "base_cid": 440010,
+          "effective_cid": 440010,
+          "name": "Dodge Move",
+          "base_cooldown_seconds": 30.0,
+          "max_charges": 3,
+          "apply_moment_seconds": 0.1,
+          "action_seconds": 0.5,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        }
+      ]
+    },
+    {
+      "name": "Hierionguard",
+      "selected_build": 0,
+      "equipped_tactics": [
+        140004,
+        -1
+      ],
+      "active_tactic": 140004,
+      "demo_tactics": [
+        140001,
+        140002
+      ],
+      "nodes": [
+        102041,
+        102042
+      ],
+      "slots": [
+        {
+          "ordinal": 1,
+          "alias": 130002,
+          "base_cid": 160002,
+          "effective_cid": 160002,
+          "name": "Leap",
+          "base_cooldown_seconds": 16.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.68,
+          "action_seconds": 0.92,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        },
+        {
+          "ordinal": 2,
+          "alias": 130003,
+          "base_cid": 160003,
+          "effective_cid": 160017,
+          "name": "Bravery Boost",
+          "base_cooldown_seconds": 15.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.37,
+          "action_seconds": 0.67,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": [
+            {
+              "element_type": "valor",
+              "count": "1",
+              "is_launch_moment": "true",
+              "rate": "100"
+            }
+          ],
+          "control": {
+            "bravery_gain_at_launch": 1,
+            "buff_if_starting_bravery_at_least": 9,
+            "status": 1430331,
+            "duration_seconds": 3,
+            "armor_and_spell_armor_percent": 25
+          }
+        },
+        {
+          "ordinal": 3,
+          "alias": 130001,
+          "base_cid": 160001,
+          "effective_cid": 160001,
+          "name": "Guardian's Faith",
+          "base_cooldown_seconds": 30.0,
+          "max_charges": 3,
+          "apply_moment_seconds": 0.01,
+          "action_seconds": 3.0,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        },
+        {
+          "ordinal": 4,
+          "alias": 130004,
+          "base_cid": 160004,
+          "effective_cid": 160004,
+          "name": "Iron Will",
+          "base_cooldown_seconds": 60.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.37,
+          "action_seconds": 0.67,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        }
+      ]
+    },
+    {
+      "name": "MagePedik",
+      "selected_build": 0,
+      "equipped_tactics": [
+        504,
+        502
+      ],
+      "active_tactic": 504,
+      "demo_tactics": [
+        501,
+        504
+      ],
+      "nodes": [],
+      "slots": [
+        {
+          "ordinal": 1,
+          "alias": 50008,
+          "base_cid": 550080,
+          "effective_cid": 550080,
+          "name": "Blink",
+          "base_cooldown_seconds": 25.0,
+          "max_charges": 3,
+          "apply_moment_seconds": 0.5,
+          "action_seconds": 0.5,
+          "authored_cost_rows": [
+            {
+              "param_type": "cost",
+              "value": "50",
+              "percent": "0.07"
+            }
+          ],
+          "authored_class_resource_rows": [],
+          "mana_cost_at_saved_and_reconstructed_cap": [
+            400,
+            162
+          ]
+        },
+        {
+          "ordinal": 2,
+          "alias": 50002,
+          "base_cid": 550020,
+          "effective_cid": 550020,
+          "name": "Counterspell",
+          "base_cooldown_seconds": 24.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.43,
+          "action_seconds": 0.5,
+          "authored_cost_rows": [
+            {
+              "param_type": "cost",
+              "value": "50",
+              "percent": "0.02"
+            }
+          ],
+          "authored_class_resource_rows": [],
+          "mana_cost_at_saved_and_reconstructed_cap": [
+            150,
+            82
+          ]
+        },
+        {
+          "ordinal": 3,
+          "alias": 50004,
+          "base_cid": 550040,
+          "effective_cid": 550040,
+          "name": "Sleep",
+          "base_cooldown_seconds": 30.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.01,
+          "action_seconds": 0.4,
+          "authored_cost_rows": [
+            {
+              "param_type": "cost",
+              "value": "100",
+              "percent": "0.05"
+            }
+          ],
+          "authored_class_resource_rows": [],
+          "mana_cost_at_saved_and_reconstructed_cap": [
+            350,
+            180
+          ]
+        },
+        {
+          "ordinal": 4,
+          "alias": 50005,
+          "base_cid": 550050,
+          "effective_cid": 550050,
+          "name": "Mana Shield",
+          "base_cooldown_seconds": 10.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.3,
+          "action_seconds": 0.5,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": [],
+          "mana_cost_at_saved_and_reconstructed_cap": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paladin",
+      "selected_build": 0,
+      "equipped_tactics": [
+        700010,
+        700020
+      ],
+      "active_tactic": 700010,
+      "demo_tactics": [
+        700010,
+        700020
+      ],
+      "nodes": [],
+      "slots": [
+        {
+          "ordinal": 1,
+          "alias": 701108,
+          "base_cid": 760080,
+          "effective_cid": 760080,
+          "name": "Wrath of God",
+          "base_cooldown_seconds": 120.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 1.05,
+          "action_seconds": 1.5,
+          "authored_cost_rows": [
+            {
+              "param_type": "cost",
+              "value": "110",
+              "percent": "0.2"
+            }
+          ],
+          "authored_class_resource_rows": [],
+          "mana_cost_at_saved_and_reconstructed_cap": [
+            1110,
+            259
+          ]
+        },
+        {
+          "ordinal": 2,
+          "alias": 701101,
+          "base_cid": 760010,
+          "effective_cid": 760010,
+          "name": "Endure",
+          "base_cooldown_seconds": 30.0,
+          "max_charges": 3,
+          "apply_moment_seconds": 0.01,
+          "action_seconds": 3.0,
+          "authored_cost_rows": [
+            {
+              "param_type": "cost",
+              "value": "0",
+              "percent": "0.2"
+            }
+          ],
+          "authored_class_resource_rows": [],
+          "mana_cost_at_saved_and_reconstructed_cap": [
+            1000,
+            149
+          ]
+        },
+        {
+          "ordinal": 3,
+          "alias": 701104,
+          "base_cid": 760040,
+          "effective_cid": 760040,
+          "name": "Resurrection",
+          "base_cooldown_seconds": 150.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.01,
+          "action_seconds": 1.1667,
+          "authored_cost_rows": [
+            {
+              "param_type": "cost",
+              "value": "100",
+              "percent": "0.25"
+            }
+          ],
+          "authored_class_resource_rows": [],
+          "mana_cost_at_saved_and_reconstructed_cap": [
+            1350,
+            286
+          ]
+        },
+        {
+          "ordinal": 4,
+          "alias": 701107,
+          "base_cid": 760070,
+          "effective_cid": 760070,
+          "name": "Sacred Ground",
+          "base_cooldown_seconds": 90.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.69,
+          "action_seconds": 0.9,
+          "authored_cost_rows": [
+            {
+              "param_type": "cost",
+              "value": "100",
+              "percent": "0.1"
+            }
+          ],
+          "authored_class_resource_rows": [],
+          "mana_cost_at_saved_and_reconstructed_cap": [
+            600,
+            175
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rrr",
+      "selected_build": 0,
+      "equipped_tactics": [
+        200010,
+        -1
+      ],
+      "active_tactic": 200010,
+      "demo_tactics": [
+        200010,
+        200020
+      ],
+      "nodes": [],
+      "slots": [
+        {
+          "ordinal": 1,
+          "alias": 201050,
+          "base_cid": 220050,
+          "effective_cid": 220050,
+          "name": "Fighting Spirit",
+          "base_cooldown_seconds": 40.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.59,
+          "action_seconds": 0.79,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": [
+            {
+              "element_type": "fight",
+              "count": "40",
+              "is_launch_moment": "true",
+              "rate": "100"
+            }
+          ]
+        },
+        {
+          "ordinal": 2,
+          "alias": 201060,
+          "base_cid": 220060,
+          "effective_cid": 220060,
+          "name": "Fighter's Will",
+          "base_cooldown_seconds": 40.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.69,
+          "action_seconds": 0.89,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        },
+        {
+          "ordinal": 3,
+          "alias": 201070,
+          "base_cid": 220070,
+          "effective_cid": 220070,
+          "name": "Malevolence",
+          "base_cooldown_seconds": 30.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.41,
+          "action_seconds": 0.7,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        },
+        {
+          "ordinal": 4,
+          "alias": 201080,
+          "base_cid": 220080,
+          "effective_cid": 220080,
+          "name": "Forestallment",
+          "base_cooldown_seconds": 15.0,
+          "max_charges": 0,
+          "apply_moment_seconds": 0.4,
+          "action_seconds": 0.8,
+          "authored_cost_rows": [],
+          "authored_class_resource_rows": []
+        }
+      ]
+    },
+    {
+      "name": "atsasin",
+      "selected_build": 0,
+      "equipped_tactics": [
+        300010,
+        300020
+      ],
+      "active_tactic": 300020,
+      "demo_tactics": [
+        300010,
+        300020
+      ],
+      "nodes": [],
+      "slots": [
+        {
+          "ordinal": 1,
+          "alias": null
+        },
+        {
+          "ordinal": 2,
+          "alias": null
+        },
+        {
+          "ordinal": 3,
+          "alias": null
+        },
+        {
+          "ordinal": 4,
+          "alias": null
+        }
+      ]
+    }
+  ],
+  "sacred_ground": {
+    "alias": 701107,
+    "cid": 760070,
+    "original_base": {
+      "seconds": 10,
+      "damage_taken_reduced_percent": 30,
+      "hostile_speed_reduced_percent": 20,
+      "confirmed_steam_radius": null
+    },
+    "source_variants": [
+      {
+        "branch": 1,
+        "statuses": [
+          7540060,
+          7540061
+        ],
+        "seconds": 10,
+        "damage_taken_reduced_percent": 40,
+        "hostile_speed_reduced_percent": 10
+      },
+      {
+        "branch": 2,
+        "statuses": [
+          7540062,
+          7540063
+        ],
+        "seconds": 10,
+        "damage_taken_reduced_percent": 20,
+        "hostile_speed_reduced_percent": 40
+      },
+      {
+        "branch": 3,
+        "statuses": [
+          7540064,
+          7540065
+        ],
+        "seconds": 12,
+        "damage_taken_reduced_percent": 20,
+        "hostile_speed_reduced_percent": 10
+      }
+    ],
+    "installed_untrained_component_1": null,
+    "installed_untrained_component_2": null,
+    "installed_each_specialization_application": "first component on caster, other component on accepted hostile targets once at the impact",
+    "donor_template": {
+      "version": "Unleashed V3 CL63683",
+      "skill": 722260,
+      "trap": 1347,
+      "aura": 446,
+      "area": "HitArea_Ring_0x5_H2",
+      "scope": "spatial lifetime pattern, no claimed original radius",
+      "archive": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-July/Bl_Server_July.zip",
+      "launch_row": "Server/Content/ServerData/SkillHitInfo.xml:26368",
+      "script_spawn": "Server/Content/XBFL/Skill/XBFL_Skill_PC_Priest.lua:182",
+      "trap_row": "Server/Content/ServerData/TrapInfo.xml:1260",
+      "aura_row": "Server/Content/ServerData/AuraInfo.xml:10"
+    }
+  },
+  "mana_shield_and_counterspell_cap_audit": {
+    "release": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "snapshot": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/database-backups",
+    "saved": {
+      "MagePedik": {
+        "level": 50,
+        "sp": 20,
+        "deck": 0,
+        "mp": 5000,
+        "max_mp": 5000,
+        "nodes": [],
+        "selected_codes": [
+          504,
+          502,
+          541001,
+          542001,
+          543001,
+          521001,
+          522001,
+          523001,
+          50008,
+          50002,
+          50004,
+          50005
+        ],
+        "equipped_mana_or_primary_stat_fields": []
+      },
+      "Paladin": {
+        "level": 50,
+        "sp": 0,
+        "deck": 0,
+        "mp": 5000,
+        "max_mp": 5000,
+        "nodes": [],
+        "selected_codes": [
+          700010,
+          700020,
+          721001,
+          722001,
+          723001,
+          711001,
+          712001,
+          713001,
+          701108,
+          701101,
+          701104,
+          701107
+        ],
+        "equipped_mana_or_primary_stat_fields": []
+      }
+    },
+    "max_mp_reconstruction": {
+      "MagePedik": 1596,
+      "Paladin": 742
+    },
+    "paladin_without_wisdom_transfer": 434,
+    "mana_shield": {
+      "selected_alias": 50005,
+      "selected_skill_cid": 550050,
+      "base_cooldown_s": 10,
+      "activation_equal_or_above_10pct": {
+        "current_5000_minimum": 500,
+        "candidate_1596_minimum": 160
+      },
+      "mp_debit_on_activation": 0,
+      "base_conversion_approved_project_only": "1:1",
+      "pair_of_1000_damage_after_defence_no_regen": {
+        "current": [
+          {
+            "input_damage": 1000,
+            "absorbed": 1000,
+            "mp_debit": 1000,
+            "mp_after": 4000,
+            "hp_loss": 0
+          },
+          {
+            "input_damage": 1000,
+            "absorbed": 1000,
+            "mp_debit": 1000,
+            "mp_after": 3000,
+            "hp_loss": 0
+          }
+        ],
+        "candidate": [
+          {
+            "input_damage": 1000,
+            "absorbed": 1000,
+            "mp_debit": 1000,
+            "mp_after": 596,
+            "hp_loss": 0
+          },
+          {
+            "input_damage": 1000,
+            "absorbed": 596,
+            "mp_debit": 596,
+            "mp_after": 0,
+            "hp_loss": 404
+          }
+        ]
+      },
+      "active_below_activation_threshold_candidate_example": [
+        {
+          "input_damage": 400,
+          "absorbed": 159,
+          "mp_debit": 159,
+          "mp_after": 0,
+          "hp_loss": 241
+        }
+      ],
+      "top_variant": {
+        "cid": 550051,
+        "cooldown_s_before_growth": 12,
+        "approved_project_rate_numerator_denominator": [
+          6,
+          5
+        ],
+        "candidate_at_1596": [
+          {
+            "input_damage": 1000,
+            "absorbed": 1000,
+            "mp_debit": 834,
+            "mp_after": 762,
+            "hp_loss": 0
+          },
+          {
+            "input_damage": 1000,
+            "absorbed": 914,
+            "mp_debit": 762,
+            "mp_after": 0,
+            "hp_loss": 86
+          }
+        ],
+        "per_impact_rounding": {
+          "six_hits": [
+            {
+              "input_damage": 1,
+              "absorbed": 1,
+              "mp_debit": 1,
+              "mp_after": 9,
+              "hp_loss": 0
+            },
+            {
+              "input_damage": 1,
+              "absorbed": 1,
+              "mp_debit": 1,
+              "mp_after": 8,
+              "hp_loss": 0
+            },
+            {
+              "input_damage": 1,
+              "absorbed": 1,
+              "mp_debit": 1,
+              "mp_after": 7,
+              "hp_loss": 0
+            },
+            {
+              "input_damage": 1,
+              "absorbed": 1,
+              "mp_debit": 1,
+              "mp_after": 6,
+              "hp_loss": 0
+            },
+            {
+              "input_damage": 1,
+              "absorbed": 1,
+              "mp_debit": 1,
+              "mp_after": 5,
+              "hp_loss": 0
+            },
+            {
+              "input_damage": 1,
+              "absorbed": 1,
+              "mp_debit": 1,
+              "mp_after": 4,
+              "hp_loss": 0
+            }
+          ],
+          "one_hit": [
+            {
+              "input_damage": 6,
+              "absorbed": 6,
+              "mp_debit": 5,
+              "mp_after": 5,
+              "hp_loss": 0
+            }
+          ]
+        }
+      },
+      "mid_variant": {
+        "cid": 550052,
+        "base_pc_skill_cooldown_s": 5,
+        "skillchange_description_discount_percent": 30
+      },
+      "bottom_variant": {
+        "cid": 550053,
+        "status_cid": 460032,
+        "reduction_percent": 75,
+        "current_duration_s": 3,
+        "authored_status_and_four_eng_kor_tooltips_duration_s": 5,
+        "cooldown_s_before_growth": 45,
+        "fixed_raw_1000_at_t_3_5s": {
+          "current_hp_loss": 1000,
+          "five_second_source_candidate_hp_loss": 250
+        }
+      },
+      "original_unknown": [
+        "baseline mana conversion",
+        "whether shield drops at MP 0",
+        "handling damage over time"
+      ]
+    },
+    "counterspell_mana_burn": {
+      "unselected_skill_cid": 550021,
+      "selected_base_cid": 550020,
+      "installed_base_percent": 10,
+      "steam_tooltip_base_percent": 25,
+      "per_following_rank_pp": 2.5,
+      "at_candidate_caps": {
+        "MagePedik": {
+          "installed_first_rank": 159,
+          "installed_rank_5": 319,
+          "tooltip_first_rank": 399,
+          "tooltip_rank_5": 558
+        },
+        "Paladin": {
+          "installed_first_rank": 74,
+          "installed_rank_5": 148,
+          "tooltip_first_rank": 185,
+          "tooltip_rank_5": 259
+        }
+      }
+    }
+  },
+  "installed_1c0961b6_mage_selected_mana_costs": {
+    "starting_mana_amount": 3333,
+    "starting_mana_maximum": 5000,
+    "candidate_maximum": 1596,
+    "neutral_no_bonus_when_resolving_costs": true,
+    "selected_base_cid_order": [
+      550010,
+      550070,
+      550080,
+      550060
+    ],
+    "source_formula": "floor(sum(flat+MaxMP*fraction)+0.5)",
+    "mana_shield_550050_equipped": false,
+    "skills": {
+      "550010": {
+        "input_rows": [
+          {
+            "param_type": "cost",
+            "value": "50",
+            "percent": "0.02"
+          }
+        ],
+        "rounded_mana_cost_by_maximum": {
+          "5000": 150,
+          "1596": 82
+        }
+      },
+      "550060": {
+        "input_rows": [
+          {
+            "param_type": "cost",
+            "value": "50",
+            "percent": "0.03"
+          }
+        ],
+        "rounded_mana_cost_by_maximum": {
+          "5000": 200,
+          "1596": 98
+        }
+      },
+      "550070": {
+        "input_rows": [
+          {
+            "param_type": "cost",
+            "value": "100",
+            "percent": "0.1"
+          }
+        ],
+        "rounded_mana_cost_by_maximum": {
+          "5000": 600,
+          "1596": 260
+        }
+      },
+      "550080": {
+        "input_rows": [
+          {
+            "param_type": "cost",
+            "value": "50",
+            "percent": "0.07"
+          }
+        ],
+        "rounded_mana_cost_by_maximum": {
+          "5000": 400,
+          "1596": 162
+        }
+      }
+    }
+  },
+  "installed_1c0961b6_berserker_assassin_selected_combat_modifiers": {
+    "backup_utc": "2026-11-20T22:34:28.195612+00:00",
+    "backup_sha256": "8120afe33e297c28568c214233fdb0998869a81cae2aaf62cddfbf5903c4720b",
+    "berserker": {
+      "name": "Rrr",
+      "level": 50,
+      "selected_build": 0,
+      "selected_auxiliary_aliases": [
+        201030,
+        201020,
+        201010,
+        201040
+      ],
+      "hp": 4950,
+      "max_hp": 4950,
+      "energy": 100,
+      "skills": [
+        {
+          "alias": 201030,
+          "skill_cid": 220030,
+          "name_key": "$*pcSkillInfo-berserker_nonstanceskill_03_realdata-local_name",
+          "cooldown_s": 40.0,
+          "capacity": 1,
+          "firing_s": 0.7,
+          "application_s": 0.3,
+          "resource_gates": [
+            {
+              "element_type": "fight",
+              "operator_type": "greaterEqual",
+              "count": "30"
+            }
+          ],
+          "costs": [
+            {
+              "element_type": "fight",
+              "count": "30",
+              "rate": "100"
+            }
+          ]
+        },
+        {
+          "alias": 201020,
+          "skill_cid": 220020,
+          "name_key": "$*pcSkillInfo-berserker_nonstanceskill_02_realdata-local_name",
+          "cooldown_s": 40.0,
+          "capacity": 1,
+          "firing_s": 0.9,
+          "application_s": 0.7,
+          "resource_gates": [
+            {
+              "element_type": "fight",
+              "operator_type": "greaterEqual",
+              "count": "30"
+            }
+          ],
+          "costs": [
+            {
+              "element_type": "fight",
+              "count": "30",
+              "rate": "100"
+            }
+          ]
+        },
+        {
+          "alias": 201010,
+          "skill_cid": 220010,
+          "name_key": "$*pcSkillInfo-berserker_nonstanceskill_01_realdata-local_name",
+          "cooldown_s": 30.0,
+          "capacity": 5,
+          "firing_s": 0.5,
+          "application_s": 0.3,
+          "resource_gates": [],
+          "costs": []
+        },
+        {
+          "alias": 201040,
+          "skill_cid": 220040,
+          "name_key": "$*pcSkillInfo-berserker_nonstanceskill_04_realdata-local_name",
+          "cooldown_s": 60.0,
+          "capacity": 1,
+          "firing_s": 0.91,
+          "application_s": 0.9,
+          "resource_gates": [
+            {
+              "element_type": "fight",
+              "operator_type": "greaterEqual",
+              "count": "1"
+            }
+          ],
+          "costs": []
+        }
+      ]
+    },
+    "assassin": {
+      "name": "atsasin",
+      "level": 50,
+      "selected_build": 0,
+      "selected_auxiliary_aliases": [
+        301010,
+        301020,
+        301030,
+        301040
+      ],
+      "hp": 4250,
+      "max_hp": 4250,
+      "energy": 99,
+      "skills": [
+        {
+          "alias": 301010,
+          "skill_cid": 1320011,
+          "name_key": "$*pcSkillInfo-Assassin_nonstanceskill_01_realdata-local_name",
+          "cooldown_s": 30.0,
+          "capacity": 3,
+          "firing_s": 0.5,
+          "application_s": 0.5,
+          "resource_gates": [],
+          "costs": []
+        },
+        {
+          "alias": 301020,
+          "skill_cid": 1320020,
+          "name_key": "$*pcSkillInfo-Assassin_nonstanceskill_02_realdata-local_name",
+          "cooldown_s": 30.0,
+          "capacity": 1,
+          "firing_s": 1.07,
+          "application_s": 0.7,
+          "resource_gates": [],
+          "costs": []
+        },
+        {
+          "alias": 301030,
+          "skill_cid": 1320030,
+          "name_key": "$*pcSkillInfo-Assassin_nonstanceskill_03_realdata-local_name",
+          "cooldown_s": 90.0,
+          "capacity": 1,
+          "firing_s": 0.8,
+          "application_s": 0.5,
+          "resource_gates": [
+            {
+              "element_type": "energy",
+              "operator_type": "greaterEqual",
+              "count": "30"
+            }
+          ],
+          "costs": [
+            {
+              "element_type": "energy",
+              "count": "30",
+              "rate": "100"
+            }
+          ]
+        },
+        {
+          "alias": 301040,
+          "skill_cid": 1320040,
+          "name_key": "$*pcSkillInfo-Assassin_nonstanceskill_04_realdata-local_name",
+          "cooldown_s": 60.0,
+          "capacity": 1,
+          "firing_s": 0.58,
+          "application_s": 0.32,
+          "resource_gates": [],
+          "costs": []
+        }
+      ]
+    },
+    "status_records": {
+      "261013": {
+        "name": "berserker_nonstanceskill_01_attack_power_01",
+        "duration_s": 5.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": []
+      },
+      "261029": {
+        "name": "berserker_nonstanceskill_03_Less_10percent",
+        "duration_s": 3.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "attack_power",
+            "param_change_type": "percent_inc",
+            "value": "40",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "261030": {
+        "name": "berserker_nonstanceskill_03_Grather_10percent",
+        "duration_s": 3.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "attack_power",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "261053": {
+        "name": "berserker_nonstanceskill_04_ParryChance",
+        "duration_s": 0.0,
+        "period_s": 1.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "parry_chance",
+            "param_change_type": "inc",
+            "value": "0.30",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "321105": {
+        "name": "Assassin_Activeskill_Hide_A",
+        "duration_s": 20.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "run_forward_speed",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "run_backward_speed",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "walk_forward_speed",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "walk_backward_speed",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "full_run_forward_speed",
+            "param_change_type": "percent_dec",
+            "value": "20",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "energy_regen",
+            "param_change_type": "percent_dec",
+            "value": "100",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "321106": {
+        "name": "Assassin_nonstanceskill_03_Notdamage",
+        "duration_s": 3.0,
+        "period_s": 0.0,
+        "immunities": [
+          "AllDMG"
+        ],
+        "modifiers": []
+      }
+    },
+    "controls": {
+      "starting_fp_candidate_rrr": 135,
+      "fighting_power_while_both_states_active": [
+        {
+          "hp_at_unyielding_launch": 494,
+          "enemies_counted_by_game_changer": 0,
+          "unyielding_percent": 40,
+          "game_changer_percent": 0,
+          "effective_fighting_power": 189
+        },
+        {
+          "hp_at_unyielding_launch": 494,
+          "enemies_counted_by_game_changer": 1,
+          "unyielding_percent": 40,
+          "game_changer_percent": 2,
+          "effective_fighting_power": 191
+        },
+        {
+          "hp_at_unyielding_launch": 495,
+          "enemies_counted_by_game_changer": 0,
+          "unyielding_percent": 5,
+          "game_changer_percent": 0,
+          "effective_fighting_power": 141
+        },
+        {
+          "hp_at_unyielding_launch": 495,
+          "enemies_counted_by_game_changer": 1,
+          "unyielding_percent": 5,
+          "game_changer_percent": 2,
+          "effective_fighting_power": 144
+        },
+        {
+          "hp_at_unyielding_launch": 4950,
+          "enemies_counted_by_game_changer": 0,
+          "unyielding_percent": 5,
+          "game_changer_percent": 0,
+          "effective_fighting_power": 141
+        },
+        {
+          "hp_at_unyielding_launch": 4950,
+          "enemies_counted_by_game_changer": 1,
+          "unyielding_percent": 5,
+          "game_changer_percent": 2,
+          "effective_fighting_power": 144
+        }
+      ],
+      "game_changer_solo_bonus_percent": 2,
+      "game_changer_bonus_is_conditional_on_target_in_combat_and_admitted": true,
+      "anger_without_gains_modified_only_by_two_skills_and_veteran": [
+        {
+          "initial_anger": 60,
+          "anger_after_two_30_cost_skills": 0,
+          "veteran_interval_s_after_full_cost_if_no_other_changes": 0,
+          "veteran_can_start_after_paying_both": false
+        },
+        {
+          "initial_anger": 61,
+          "anger_after_two_30_cost_skills": 1,
+          "veteran_interval_s_after_full_cost_if_no_other_changes": 1,
+          "veteran_can_start_after_paying_both": true
+        },
+        {
+          "initial_anger": 63,
+          "anger_after_two_30_cost_skills": 3,
+          "veteran_interval_s_after_full_cost_if_no_other_changes": 1,
+          "veteran_can_start_after_paying_both": true
+        },
+        {
+          "initial_anger": 65,
+          "anger_after_two_30_cost_skills": 5,
+          "veteran_interval_s_after_full_cost_if_no_other_changes": 1,
+          "veteran_can_start_after_paying_both": true
+        },
+        {
+          "initial_anger": 100,
+          "anger_after_two_30_cost_skills": 40,
+          "veteran_interval_s_after_full_cost_if_no_other_changes": 8,
+          "veteran_can_start_after_paying_both": true
+        }
+      ],
+      "veteran_direct_parry_pp": 30,
+      "veteran_tick_cost": 5,
+      "veteran_tick_cost_is_project_provisional": true,
+      "assassin_smoke_screen_cost": 30,
+      "smoke_screen_energy_at_saved_99_before_intervening_tick": 69,
+      "stealth_run_and_walk_speed_multiplier": 0.8,
+      "stealth_energy_recovery_multiplier": 0,
+      "stealth_and_smoke_immunity_independent_durations_s": [
+        20,
+        3
+      ],
+      "abrupt_dodge_release_s": 1.07,
+      "abrupt_dodge_distance_backward_m": 8,
+      "abrupt_dodge_existing_reaction_window_relative_to_control_start_and_deadline_ms": {
+        "down_from_start_inclusive": 250,
+        "smash_from_start_inclusive": 300,
+        "ends_before_deadline_exclusive": 500
+      },
+      "shadow_charge_cast_immunity_s_nominal_without_haste": 0.5
+    },
+    "scope": "Static code and binaries against final backup. Parry rating conversion, Steam Veteran cost and hit/protection ordering outside verified cases remain open."
+  },
+  "installed_1c0961b6_paladin_selected_effects": {
+    "backup_utc": "2026-11-20T22:34:28.195612+00:00",
+    "backup_sha256": "8120afe33e297c28568c214233fdb0998869a81cae2aaf62cddfbf5903c4720b",
+    "level": 50,
+    "hp": [
+      5325,
+      5325
+    ],
+    "active_aliases": [
+      701108,
+      701101,
+      701104,
+      701107
+    ],
+    "selected_combat_skills": [
+      {
+        "cid": 760080,
+        "name": "paladin_nonstanceskill_08_realdata",
+        "cooldown_s": 120.0,
+        "cost_rows": [
+          {
+            "param_type": "cost",
+            "value": "110",
+            "percent": "0.2"
+          }
+        ],
+        "cost_by_max_mana": {
+          "5000": 1110,
+          "742": 259
+        },
+        "mechanics": {
+          "applyingType": "self_area",
+          "invokable_distance_upper_limit": "5",
+          "shape_radius_min": "0",
+          "shape_radius_max": "20",
+          "invokable_height": "0",
+          "firing_time": "1.5",
+          "prepare_time": "0",
+          "applyMoment": "1.05",
+          "healingAmount": "0"
+        }
+      },
+      {
+        "cid": 760010,
+        "name": "paladin_nonstanceskill_01_realdata",
+        "cooldown_s": 30.0,
+        "cost_rows": [
+          {
+            "param_type": "cost",
+            "value": "0",
+            "percent": "0.2"
+          }
+        ],
+        "cost_by_max_mana": {
+          "5000": 1000,
+          "742": 149
+        },
+        "mechanics": {
+          "applyingType": "self",
+          "invokable_distance_upper_limit": "0",
+          "shape_radius_min": "0",
+          "shape_radius_max": "0",
+          "invokable_height": "0",
+          "firing_time": "3",
+          "prepare_time": "0",
+          "applyMoment": "0.01",
+          "healingAmount": "0"
+        }
+      },
+      {
+        "cid": 760040,
+        "name": "paladin_nonstanceskill_04_realdata",
+        "cooldown_s": 150.0,
+        "cost_rows": [
+          {
+            "param_type": "cost",
+            "value": "100",
+            "percent": "0.25"
+          }
+        ],
+        "cost_by_max_mana": {
+          "5000": 1350,
+          "742": 286
+        },
+        "mechanics": {
+          "applyingType": "object",
+          "invokable_distance_upper_limit": "15",
+          "shape_radius_min": "0",
+          "shape_radius_max": "0",
+          "invokable_height": "15",
+          "firing_time": "1.1667",
+          "prepare_time": "4",
+          "applyMoment": "0.01",
+          "healingAmount": "0"
+        }
+      },
+      {
+        "cid": 760070,
+        "name": "paladin_nonstanceskill_07_realdata",
+        "cooldown_s": 90.0,
+        "cost_rows": [
+          {
+            "param_type": "cost",
+            "value": "100",
+            "percent": "0.1"
+          }
+        ],
+        "cost_by_max_mana": {
+          "5000": 600,
+          "742": 175
+        },
+        "mechanics": {
+          "applyingType": "self",
+          "invokable_distance_upper_limit": "5",
+          "shape_radius_min": "0",
+          "shape_radius_max": "0",
+          "invokable_height": "0",
+          "firing_time": "0.9",
+          "prepare_time": "0",
+          "applyMoment": "0.69",
+          "healingAmount": "0"
+        }
+      }
+    ],
+    "sacred_ground": {
+      "base_steam_duration_s": 10,
+      "base_steam_incoming_damage_multiplier": 0.7,
+      "base_steam_hostile_movement_multiplier": 0.8,
+      "specialization_records": [
+        {
+          "skill": {
+            "cid": 760270,
+            "name": "paladin_nonstanceskill_07_node1_realdata",
+            "cooldown_s": 90.0,
+            "cost_rows": [
+              {
+                "param_type": "cost",
+                "value": "100",
+                "percent": "0.1"
+              }
+            ],
+            "cost_by_max_mana": {
+              "5000": 600,
+              "742": 175
+            },
+            "mechanics": {
+              "applyingType": "self",
+              "invokable_distance_upper_limit": "5",
+              "shape_radius_min": "0",
+              "shape_radius_max": "0",
+              "invokable_height": "0",
+              "firing_time": "0.9",
+              "prepare_time": "0",
+              "applyMoment": "0.69",
+              "healingAmount": "0"
+            }
+          },
+          "trap_metadata": [
+            {
+              "trap_id": "905",
+              "trap_code_name": "paladin_nonstanceskill_07_node1_realdata_Trap_1"
+            },
+            {
+              "trap_id": "906",
+              "trap_code_name": "paladin_nonstanceskill_07_node1_realdata_Trap_2"
+            }
+          ],
+          "aura_metadata": [
+            {
+              "aura_id": "646",
+              "aura_code_name": "paladin_nonstanceskill_07_node1_realdata_1"
+            },
+            {
+              "aura_id": "647",
+              "aura_code_name": "paladin_nonstanceskill_07_node1_realdata_2"
+            }
+          ],
+          "status_rows": [
+            {
+              "id": 7540060,
+              "name": "paladin_nonstanceskill_07_node1_realdata_1",
+              "period": "0",
+              "immune_list": [],
+              "duration": "10",
+              "mods": [
+                {
+                  "param_type": "receive_deal_amplification",
+                  "param_change_type": "percent_dec",
+                  "value": "40",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "id": 7540061,
+              "name": "paladin_nonstanceskill_07_node1_realdata_2",
+              "period": "0",
+              "immune_list": [],
+              "duration": "10",
+              "mods": [
+                {
+                  "param_type": "run_forward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "run_backward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "walk_forward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "walk_backward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "full_run_forward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            }
+          ],
+          "joining_evidence": "specialization name and effect suffix, not original runtime attachment"
+        },
+        {
+          "skill": {
+            "cid": 760280,
+            "name": "paladin_nonstanceskill_07_node2_realdata",
+            "cooldown_s": 90.0,
+            "cost_rows": [
+              {
+                "param_type": "cost",
+                "value": "100",
+                "percent": "0.1"
+              }
+            ],
+            "cost_by_max_mana": {
+              "5000": 600,
+              "742": 175
+            },
+            "mechanics": {
+              "applyingType": "self",
+              "invokable_distance_upper_limit": "5",
+              "shape_radius_min": "0",
+              "shape_radius_max": "0",
+              "invokable_height": "0",
+              "firing_time": "0.9",
+              "prepare_time": "0",
+              "applyMoment": "0.69",
+              "healingAmount": "0"
+            }
+          },
+          "trap_metadata": [
+            {
+              "trap_id": "907",
+              "trap_code_name": "paladin_nonstanceskill_07_node2_realdata_Trap_1"
+            },
+            {
+              "trap_id": "908",
+              "trap_code_name": "paladin_nonstanceskill_07_node2_realdata_Trap_2"
+            }
+          ],
+          "aura_metadata": [
+            {
+              "aura_id": "648",
+              "aura_code_name": "paladin_nonstanceskill_07_node2_realdata_1"
+            },
+            {
+              "aura_id": "649",
+              "aura_code_name": "paladin_nonstanceskill_07_node2_realdata_2"
+            }
+          ],
+          "status_rows": [
+            {
+              "id": 7540062,
+              "name": "paladin_nonstanceskill_07_node2_realdata_1",
+              "period": "0",
+              "immune_list": [],
+              "duration": "10",
+              "mods": [
+                {
+                  "param_type": "receive_deal_amplification",
+                  "param_change_type": "percent_dec",
+                  "value": "20",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "id": 7540063,
+              "name": "paladin_nonstanceskill_07_node2_realdata_2",
+              "period": "0",
+              "immune_list": [],
+              "duration": "10",
+              "mods": [
+                {
+                  "param_type": "run_forward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "40",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "run_backward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "40",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "walk_forward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "40",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "walk_backward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "40",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "full_run_forward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "40",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            }
+          ],
+          "joining_evidence": "specialization name and effect suffix, not original runtime attachment"
+        },
+        {
+          "skill": {
+            "cid": 760290,
+            "name": "paladin_nonstanceskill_07_node3_realdata",
+            "cooldown_s": 90.0,
+            "cost_rows": [
+              {
+                "param_type": "cost",
+                "value": "80",
+                "percent": "0.08"
+              }
+            ],
+            "cost_by_max_mana": {
+              "5000": 480,
+              "742": 140
+            },
+            "mechanics": {
+              "applyingType": "self",
+              "invokable_distance_upper_limit": "5",
+              "shape_radius_min": "0",
+              "shape_radius_max": "0",
+              "invokable_height": "0",
+              "firing_time": "0.9",
+              "prepare_time": "0",
+              "applyMoment": "0.69",
+              "healingAmount": "0"
+            }
+          },
+          "trap_metadata": [
+            {
+              "trap_id": "909",
+              "trap_code_name": "paladin_nonstanceskill_07_node3_realdata_Trap_1"
+            },
+            {
+              "trap_id": "910",
+              "trap_code_name": "paladin_nonstanceskill_07_node3_realdata_Trap_2"
+            }
+          ],
+          "aura_metadata": [
+            {
+              "aura_id": "650",
+              "aura_code_name": "paladin_nonstanceskill_07_node3_realdata_1"
+            },
+            {
+              "aura_id": "651",
+              "aura_code_name": "paladin_nonstanceskill_07_node3_realdata_2"
+            }
+          ],
+          "status_rows": [
+            {
+              "id": 7540064,
+              "name": "paladin_nonstanceskill_07_node3_realdata_1",
+              "period": "0",
+              "immune_list": [],
+              "duration": "12",
+              "mods": [
+                {
+                  "param_type": "receive_deal_amplification",
+                  "param_change_type": "percent_dec",
+                  "value": "20",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            },
+            {
+              "id": 7540065,
+              "name": "paladin_nonstanceskill_07_node3_realdata_2",
+              "period": "0",
+              "immune_list": [],
+              "duration": "12",
+              "mods": [
+                {
+                  "param_type": "run_forward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "run_backward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "walk_forward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "walk_backward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                },
+                {
+                  "param_type": "full_run_forward_speed",
+                  "param_change_type": "percent_dec",
+                  "value": "10",
+                  "modifyHPorMP": "true"
+                }
+              ]
+            }
+          ],
+          "joining_evidence": "specialization name and effect suffix, not original runtime attachment"
+        }
+      ],
+      "original_shape_radius_found": false,
+      "original_trapsetting_exports_with_cid_905_through_910": [],
+      "original_skillsetting_rectangle_decal_property": {
+        "same_for_four_skill_ids": true,
+        "only_encoded_value": {
+          "Length_Y": 1
+        },
+        "gameplay_geometry_derived": false
+      },
+      "donor": {
+        "donor_build": "Unleashed V3 CL63683",
+        "aura_rows": {
+          "446": {
+            "aura_id": "446",
+            "aura_code_name": "Priest_HolyField",
+            "name_k": "신성한 대지",
+            "title": "신성한 대지",
+            "title_k": "신성한 대지",
+            "complex_apply_area": "nil",
+            "apply_area": "HitArea_Ring_0x5_H2",
+            "apply_area_offset_direction": "0",
+            "apply_area_offset_distance": "0",
+            "apply_area_direction": "0",
+            "target_relationship": "friendly",
+            "aura_effect_apply_abnormal_status": "HolyField_DMG_lv1",
+            "cost_type": "none",
+            "cost_value": "0",
+            "check_territory_id": "nil",
+            "cant_evade": "true",
+            "period": "100"
+          },
+          "459": {
+            "aura_id": "459",
+            "aura_code_name": "Priest_DecayField_slow1",
+            "name_k": "쇠약의 대지_슬로우",
+            "title": "쇠약의 대지_슬로우",
+            "title_k": "쇠약의 대지_슬로우",
+            "complex_apply_area": "nil",
+            "apply_area": "HitArea_Ring_0x5_H2",
+            "apply_area_offset_direction": "0",
+            "apply_area_offset_distance": "0",
+            "apply_area_direction": "0",
+            "target_relationship": "hostile",
+            "aura_effect_apply_abnormal_status": "DecayField_Slow_1",
+            "cost_type": "none",
+            "cost_value": "0",
+            "check_territory_id": "nil",
+            "cant_evade": "true",
+            "period": "100"
+          }
+        },
+        "trap_rows": {
+          "1347": {
+            "trap_id": "1347",
+            "trap_code_name": "Priest_HolyField",
+            "name_k": "신성한 대지",
+            "faction": "General_Mob",
+            "delay_time": "0",
+            "reactive_time": "0",
+            "reactive_max_lifetime": "0",
+            "nonreactive_standby_time": "0",
+            "nonreactive_activated_lifetime": "41",
+            "complex_trigger_area": "nil",
+            "trigger_area": "HitArea_Ring_0x5_H2",
+            "trigger_area_offset_direction": "0",
+            "trigger_area_offset_distance": "0",
+            "trigger_area_direction": "0",
+            "complex_apply_area": "nil",
+            "apply_area": "HitArea_Ring_0x5_H2",
+            "apply_area_offset_direction": "0",
+            "apply_area_offset_distance": "0",
+            "apply_area_direction": "0",
+            "max_hit_target_count": "100",
+            "apply_relationship": "friendly",
+            "apply_aura": "Priest_HolyField",
+            "apply_spreader": "nil",
+            "trap_type": "auto_active",
+            "level": "1",
+            "attack_power": "0",
+            "spell_power": "0",
+            "hit_chance": "1",
+            "spell_hit_chance": "1",
+            "critical_chance": "0",
+            "spell_critical_chance": "0",
+            "damage_type": "magical",
+            "judge_type": "spell",
+            "dealing_amount": "0",
+            "healing_amount": "0",
+            "N_da": "0",
+            "PvP_damage_coefficient": "1",
+            "RC_Setting": "nil",
+            "riot_strength": "-1",
+            "cant_evade": "true",
+            "damage_split_target_count_min": "1",
+            "damage_split_target_count_max": "1",
+            "damage_split_rate": "1",
+            "break_protection": "false",
+            "apply_npc_group": "nil",
+            "override_trap_balance_table_id": "nil",
+            "elemental_damage_split_rate": "1"
+          },
+          "1823": {
+            "trap_id": "1823",
+            "trap_code_name": "Priest_DecayField_lv1",
+            "name_k": "쇠약의 대지_슬로우",
+            "faction": "General_Mob",
+            "delay_time": "0",
+            "reactive_time": "1",
+            "reactive_max_lifetime": "20",
+            "nonreactive_standby_time": "0",
+            "nonreactive_activated_lifetime": "20",
+            "complex_trigger_area": "nil",
+            "trigger_area": "HitArea_Ring_0x5_H2",
+            "trigger_area_offset_direction": "0",
+            "trigger_area_offset_distance": "0",
+            "trigger_area_direction": "0",
+            "complex_apply_area": "nil",
+            "apply_area": "HitArea_Ring_0x5_H2",
+            "apply_area_offset_direction": "0",
+            "apply_area_offset_distance": "0",
+            "apply_area_direction": "0",
+            "max_hit_target_count": "100",
+            "apply_relationship": "hostile",
+            "apply_aura": "Priest_DecayField_slow1",
+            "apply_spreader": "nil",
+            "trap_type": "auto_reactive",
+            "level": "45",
+            "attack_power": "0",
+            "spell_power": "0",
+            "hit_chance": "1",
+            "spell_hit_chance": "1",
+            "critical_chance": "0",
+            "spell_critical_chance": "0",
+            "damage_type": "magical",
+            "judge_type": "spell",
+            "dealing_amount": "1",
+            "healing_amount": "0",
+            "N_da": "0.108",
+            "PvP_damage_coefficient": "0.3",
+            "RC_Setting": "nil",
+            "riot_strength": "-1",
+            "XBFL_activated": "Priest_wolf2_trap();",
+            "cant_evade": "false",
+            "damage_split_target_count_min": "2",
+            "damage_split_target_count_max": "3",
+            "damage_split_rate": "1.213",
+            "break_protection": "false",
+            "apply_npc_group": "nil",
+            "override_trap_balance_table_id": "nil",
+            "elemental_damage_split_rate": "0.05"
+          }
+        },
+        "spawns_from_lua": "XBFL_Skill_PC_Priest.lua:182-201",
+        "source_archive": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-July/Bl_Server_July.zip",
+        "aura_schema_field_distribution": [
+          {
+            "file": "Server/Schema/AuraMapping.xml",
+            "line": 11,
+            "mapping": "<element name=\"apply_area\" distribute=\"server\" />"
+          },
+          {
+            "file": "Server/Schema/AuraMapping.xml",
+            "line": 15,
+            "mapping": "<element name=\"target_relationship\" parsername=\"parser_list\" distribute=\"server\" />"
+          },
+          {
+            "file": "Server/Schema/AuraMapping.xml",
+            "line": 16,
+            "mapping": "<element name=\"aura_effect_apply_abnormal_status\" parsername=\"parser_list\" />"
+          },
+          {
+            "file": "Server/Schema/AuraMapping.xml",
+            "line": 22,
+            "mapping": "<element name=\"period\" distribute=\"server\" />"
+          }
+        ]
+      },
+      "adaptation_candidate": {
+        "operational_radius_m": 5,
+        "source_for_horizontal_radius": "existing project for 760070 and donor 0x5 shape name; Steam skill invocation limit also5 but authored area radius max0",
+        "suggested_reevaluate_interval_ms": 100,
+        "donor_period_raw": 100,
+        "donor_period_unit_verified_in_native": false,
+        "anchor": "authoritative caster position at effect phase, stationary during its lifetime",
+        "check_current_friendly_and_hostile_scope": true,
+        "separate_owned_effects": true,
+        "expires_at_zone_end": true,
+        "outside_multipliers": [
+          1,
+          1
+        ],
+        "existing_placement_relative_to_unhasted_skill_start_s": 0.69,
+        "no_claim_of_original_server_geometry": true
+      }
+    },
+    "endure": {
+      "immunity": {
+        "id": 7540050,
+        "name": "paladin_nonstanceskill_01_normal",
+        "period": "0",
+        "immune_list": [
+          "AllDMG",
+          "cc",
+          "AllRC",
+          "debuff"
+        ],
+        "duration": "0",
+        "mods": []
+      },
+      "extra_present_in_release": {
+        "id": 7540001,
+        "name": "paladin_nonstanceskill_01_abnormal",
+        "period": "0",
+        "immune_list": [],
+        "duration": "0",
+        "mods": [
+          {
+            "param_type": "deal_amplification",
+            "param_change_type": "percent_dec",
+            "value": "80",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "armor",
+            "param_change_type": "percent_inc",
+            "value": "80",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "spell_armor",
+            "param_change_type": "percent_inc",
+            "value": "80",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "periodic_heal_missing_in_release": {
+        "id": 7540051,
+        "name": "paladin_nonstanceskill_01_normal_hot",
+        "period": "1",
+        "immune_list": [],
+        "duration": "0",
+        "mods": []
+      },
+      "source_heal_amount": null,
+      "release_armor_before": [
+        357,
+        0
+      ],
+      "release_armor_during": [
+        642,
+        0
+      ],
+      "outgoing_damage_multiplier_separate_if_no_other_effects": 0.2,
+      "base_incoming_direct_hit_during_all_damage_immunity": 0
+    },
+    "wrath_of_god": {
+      "release_base_before_shared_percent": [
+        74,
+        127
+      ],
+      "release_neutral_mid_set_wire": [
+        76,
+        130
+      ],
+      "release_mid_set_and_wrath_wire": [
+        94,
+        162
+      ],
+      "candidate_base_with_wisdom_transfer_before_shared_percent": [
+        96.5,
+        138.5
+      ],
+      "candidate_wisdom_transfer_and_mid_set_wire": [
+        99,
+        142
+      ],
+      "candidate_wisdom_transfer_mid_set_and_wrath_wire": [
+        123,
+        177
+      ],
+      "wrath_source": {
+        "id": 7540004,
+        "name": "paladin_nonstanceskill_08_abnormal",
+        "period": "0",
+        "immune_list": [],
+        "duration": "25",
+        "mods": [
+          {
+            "param_type": "attack_power",
+            "param_change_type": "percent_inc",
+            "value": "25",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "spell_power",
+            "param_change_type": "percent_inc",
+            "value": "25",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "steam_radius_m": 20
+    },
+    "mp_saved": [
+      5000,
+      5000
+    ]
+  },
+  "installed_1c0961b6_mage_selected_defense_and_elements": {
+    "backup_utc": "2026-11-20T22:34:28.195612+00:00",
+    "backup_sha256": "8120afe33e297c28568c214233fdb0998869a81cae2aaf62cddfbf5903c4720b",
+    "character": "MagePedik",
+    "level": 50,
+    "current_hp_and_max": [
+      1764,
+      5000
+    ],
+    "current_mp_and_max": [
+      3333,
+      5000
+    ],
+    "selected_aliases": [
+      50001,
+      50007,
+      50008,
+      50006
+    ],
+    "mage_armor_steam_status_rows": {
+      "420080": {
+        "duration_s": 30.0,
+        "name": "Mage_Activeskill_15",
+        "group_code": "protection",
+        "modifiers": [
+          {
+            "param_type": "receive_deal_amplification",
+            "param_change_type": "percent_dec",
+            "value": "15",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "420081": {
+        "duration_s": 5.0,
+        "name": "Mage_Activeskill_15_1",
+        "group_code": "nil",
+        "modifiers": [
+          {
+            "param_type": "receive_deal_amplification",
+            "param_change_type": "percent_dec",
+            "value": "30",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "420082": {
+        "duration_s": 3.0,
+        "name": "Mage_Activeskill_15_2",
+        "group_code": "stun",
+        "modifiers": []
+      }
+    },
+    "elemental_armor_threshold_controls": [
+      {
+        "scenario": "installed_saved",
+        "max_hp": 5000,
+        "current_hp": 1764,
+        "hp_loss_needed": 1250,
+        "minimum_current_hp_to_trigger_and_survive": 1251,
+        "minimum_input_integer_damage_at_elemental_armor_stage_before_rounding": 1470,
+        "damage_after_armor_for_boundary_inputs": [
+          [
+            1469,
+            1249
+          ],
+          [
+            1470,
+            1250
+          ]
+        ],
+        "trigger_while_surviving_possible_at_given_hp_on_full_charge": true
+      },
+      {
+        "scenario": "pr1769_preserve_deficit_shadow",
+        "max_hp": 4186,
+        "current_hp": 950,
+        "hp_loss_needed": 1047,
+        "minimum_current_hp_to_trigger_and_survive": 1048,
+        "minimum_input_integer_damage_at_elemental_armor_stage_before_rounding": 1232,
+        "damage_after_armor_for_boundary_inputs": [
+          [
+            1231,
+            1046
+          ],
+          [
+            1232,
+            1047
+          ]
+        ],
+        "trigger_while_surviving_possible_at_given_hp_on_full_charge": false
+      },
+      {
+        "scenario": "pr1769_preserve_absolute_candidate",
+        "max_hp": 4186,
+        "current_hp": 1764,
+        "hp_loss_needed": 1047,
+        "minimum_current_hp_to_trigger_and_survive": 1048,
+        "minimum_input_integer_damage_at_elemental_armor_stage_before_rounding": 1232,
+        "damage_after_armor_for_boundary_inputs": [
+          [
+            1231,
+            1046
+          ],
+          [
+            1232,
+            1047
+          ]
+        ],
+        "trigger_while_surviving_possible_at_given_hp_on_full_charge": true
+      }
+    ],
+    "elemental_release": {
+      "skill_cid": 550010,
+      "resource_rows": [
+        {
+          "element_type": "fire",
+          "count": "200",
+          "is_launch_moment": "true",
+          "rate": "100"
+        },
+        {
+          "element_type": "ice",
+          "count": "200",
+          "is_launch_moment": "true",
+          "rate": "100"
+        },
+        {
+          "element_type": "air",
+          "count": "200",
+          "is_launch_moment": "true",
+          "rate": "100"
+        }
+      ],
+      "pool_capacity_each": 1000,
+      "in_out_examples": [
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            200,
+            200,
+            200
+          ]
+        ],
+        [
+          [
+            950,
+            400,
+            0
+          ],
+          [
+            1000,
+            600,
+            200
+          ]
+        ]
+      ],
+      "pool_order": [
+        "fire",
+        "ice",
+        "air"
+      ]
+    },
+    "disenchant": {
+      "skill_cid": 550060,
+      "friendly_range_m": 18,
+      "allowed_groups": [
+        "burning",
+        "curse",
+        "wound"
+      ],
+      "max_removed_per_group": 1,
+      "oldest_instance_local_rule": true
+    },
+    "phantasmal_armor": {
+      "periodic_damage_in_installed_arena_uses_generic_receive_multiplier": true,
+      "periodic_tick_consumes_phantasmal_armor_in_release": false,
+      "base_does_not_resume_after_phantom_exits": true,
+      "direct_miss_dodge_immune_leave_phantom_alone": true,
+      "unshielded_incoming_stage_example": {
+        "two_periodic_ticks_input": [
+          100,
+          100
+        ],
+        "installed_hp_loss_on_those_ticks": [
+          70,
+          70
+        ],
+        "then_direct_hit_input": 1000,
+        "installed_direct_hp_loss": 700,
+        "next_direct_hp_loss_after_phantom_consumed": 1000
+      },
+      "source_ambiguity": "Steam short skill ENG says a chance to stun. Status ENG and skill KOR describe a stun after a melee hit. Local 20 percent remains a candidate.",
+      "project_local_stun_probability": 0.2,
+      "proposed_separate_eligible_next_direct_hit_scope": true,
+      "source_does_not_isolate_periodic_tick_interaction": true
+    }
+  },
+  "installed_1c0961b6_bobby_selected_defense_and_distance": {
+    "backup_utc": "2026-11-20T22:34:28.195612+00:00",
+    "backup_sha256": "8120afe33e297c28568c214233fdb0998869a81cae2aaf62cddfbf5903c4720b",
+    "level": 50,
+    "race_id": 11,
+    "gender_id": 0,
+    "hp": [
+      3910,
+      3910
+    ],
+    "energy": 100,
+    "selected_stances": [
+      400010,
+      400020
+    ],
+    "selected_auxiliary": [
+      {
+        "alias": 4401200,
+        "cid": 440210,
+        "cooldown_s": 15.0,
+        "capacity": 1,
+        "firing_s": 0.5,
+        "apply_s": 0.2215,
+        "shape_radius_max_m": 15.0,
+        "invocation_upper_limit_m": 0.0,
+        "resource_cost_rows": []
+      },
+      {
+        "alias": 4401700,
+        "cid": 440710,
+        "cooldown_s": 0.0,
+        "capacity": 1,
+        "firing_s": 0.4256,
+        "apply_s": 0.364,
+        "shape_radius_max_m": 0.0,
+        "invocation_upper_limit_m": 0.0,
+        "resource_cost_rows": []
+      },
+      {
+        "alias": 4401400,
+        "cid": 440410,
+        "cooldown_s": 25.0,
+        "capacity": 1,
+        "firing_s": 0.6,
+        "apply_s": 0.19,
+        "shape_radius_max_m": 0.0,
+        "invocation_upper_limit_m": 0.0,
+        "resource_cost_rows": []
+      },
+      {
+        "alias": 4400100,
+        "cid": 440010,
+        "cooldown_s": 30.0,
+        "capacity": 3,
+        "firing_s": 0.5,
+        "apply_s": 0.1,
+        "shape_radius_max_m": 0.0,
+        "invocation_upper_limit_m": 0.0,
+        "resource_cost_rows": []
+      }
+    ],
+    "steam_status_records": {
+      "4040230": {
+        "cid": 4040230,
+        "duration_s": 5.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "receive_deal_amplification",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          }
+        ]
+      },
+      "4040430": {
+        "cid": 4040430,
+        "duration_s": 1.0,
+        "period_s": 0.0,
+        "immunities": [
+          "DealingProjectile"
+        ],
+        "modifiers": []
+      },
+      "4040725": {
+        "cid": 4040725,
+        "duration_s": 0.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "run_forward_speed",
+            "param_change_type": "percent_dec",
+            "value": "30",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "run_backward_speed",
+            "param_change_type": "percent_dec",
+            "value": "30",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "walk_forward_speed",
+            "param_change_type": "percent_dec",
+            "value": "30",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "walk_backward_speed",
+            "param_change_type": "percent_dec",
+            "value": "30",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "full_run_forward_speed",
+            "param_change_type": "percent_dec",
+            "value": "30",
+            "modifyHPorMP": "true"
+          }
+        ]
+      }
+    },
+    "high_angle": {
+      "damage_factor_at_minimum_m": 1.1,
+      "inclusive_minimum_m": 15,
+      "sampling": "server uses current three-dimensional actor positions at impact",
+      "extends_skill_range": false,
+      "movement_factor_for_five_modes": 0.7,
+      "fire_combination_with_locate": [
+        {
+          "distance_m": 14.99,
+          "high_angle_active": true,
+          "detection_active": false,
+          "fire_reference_before_these_effects": 77.77,
+          "result_before_other_defenses": 77.77,
+          "rounded_if_no_other_modifiers": 78
+        },
+        {
+          "distance_m": 14.99,
+          "high_angle_active": true,
+          "detection_active": true,
+          "fire_reference_before_these_effects": 77.77,
+          "result_before_other_defenses": 81.6585,
+          "rounded_if_no_other_modifiers": 82
+        },
+        {
+          "distance_m": 15,
+          "high_angle_active": true,
+          "detection_active": false,
+          "fire_reference_before_these_effects": 77.77,
+          "result_before_other_defenses": 85.547,
+          "rounded_if_no_other_modifiers": 86
+        },
+        {
+          "distance_m": 15,
+          "high_angle_active": true,
+          "detection_active": true,
+          "fire_reference_before_these_effects": 77.77,
+          "result_before_other_defenses": 89.82435,
+          "rounded_if_no_other_modifiers": 90
+        },
+        {
+          "distance_m": 20,
+          "high_angle_active": true,
+          "detection_active": false,
+          "fire_reference_before_these_effects": 77.77,
+          "result_before_other_defenses": 85.547,
+          "rounded_if_no_other_modifiers": 86
+        },
+        {
+          "distance_m": 20,
+          "high_angle_active": true,
+          "detection_active": true,
+          "fire_reference_before_these_effects": 77.77,
+          "result_before_other_defenses": 89.82435,
+          "rounded_if_no_other_modifiers": 90
+        }
+      ]
+    },
+    "barrage": {
+      "observed_via_static_rules": "One-second timed status of the base skill. No charge counter for absorbed projectiles. Enhanced variants out of current loadout.",
+      "steam_first_two_stances_full_44_rows": [
+        {
+          "class": "guardian",
+          "tactic": 140001,
+          "cid": 141001,
+          "name": "Draw Sword",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "guardian",
+          "tactic": 140001,
+          "cid": 141009,
+          "name": "Shield Attack",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "guardian",
+          "tactic": 140001,
+          "cid": 141017,
+          "name": "Shout",
+          "source_kind": "effect_only",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 0.0
+        },
+        {
+          "class": "guardian",
+          "tactic": 140002,
+          "cid": 141024,
+          "name": "Charge",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 17.0
+        },
+        {
+          "class": "guardian",
+          "tactic": 140002,
+          "cid": 141032,
+          "name": "Draw Sword",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "guardian",
+          "tactic": 140002,
+          "cid": 141039,
+          "name": "Breach",
+          "source_kind": "effect_only",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "berserker",
+          "tactic": 200010,
+          "cid": 210010,
+          "name": "Rapid Slash",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "berserker",
+          "tactic": 200010,
+          "cid": 210080,
+          "name": "Skull Crusher",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 0.0
+        },
+        {
+          "class": "berserker",
+          "tactic": 200010,
+          "cid": 210150,
+          "name": "Whirlwind",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 0.0
+        },
+        {
+          "class": "berserker",
+          "tactic": 200020,
+          "cid": 210220,
+          "name": "Brutal Smite",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "berserker",
+          "tactic": 200020,
+          "cid": 210290,
+          "name": "Pull In",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 0.0
+        },
+        {
+          "class": "berserker",
+          "tactic": 200020,
+          "cid": 210860,
+          "name": "Furious Cry",
+          "source_kind": "effect_only",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 0.0
+        },
+        {
+          "class": "paladin",
+          "tactic": 700010,
+          "cid": 751150,
+          "name": "Strike",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "paladin",
+          "tactic": 700010,
+          "cid": 751200,
+          "name": "Retribution",
+          "source_kind": "heal",
+          "projectile": false,
+          "damage_type": "magical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "paladin",
+          "tactic": 700010,
+          "cid": 751250,
+          "name": "Brand",
+          "source_kind": "effect_only",
+          "projectile": false,
+          "damage_type": "magical",
+          "authored_range_m": 25.0
+        },
+        {
+          "class": "paladin",
+          "tactic": 700020,
+          "cid": 751010,
+          "name": "Verdict",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "magical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "paladin",
+          "tactic": 700020,
+          "cid": 751060,
+          "name": "Punishment Chain",
+          "source_kind": "effect_only",
+          "projectile": false,
+          "damage_type": "magical",
+          "authored_range_m": 15.0
+        },
+        {
+          "class": "paladin",
+          "tactic": 700020,
+          "cid": 751110,
+          "name": "Brand",
+          "source_kind": "effect_only",
+          "projectile": false,
+          "damage_type": "magical",
+          "authored_range_m": 25.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400010,
+          "cid": 401010,
+          "name": "Fire",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400010,
+          "cid": 401110,
+          "name": "Focused Shot",
+          "source_kind": "charge_activation",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400010,
+          "cid": 401111,
+          "name": "[Temp] Focused Shot",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400010,
+          "cid": 401112,
+          "name": "[Temp] Focused Shot",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400010,
+          "cid": 401210,
+          "name": "Binding Arrow",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400020,
+          "cid": 402010,
+          "name": "Snipe",
+          "source_kind": "charge_activation",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400020,
+          "cid": 402011,
+          "name": "[Temp] Snipe",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400020,
+          "cid": 402012,
+          "name": "[Temp] Snipe",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400020,
+          "cid": 402013,
+          "name": "[Temp] Snipe",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400020,
+          "cid": 402014,
+          "name": "[Temp] Snipe",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400020,
+          "cid": 402110,
+          "name": "Focused Shot",
+          "source_kind": "charge_activation",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400020,
+          "cid": 402111,
+          "name": "[Temp] Focused Shot",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400020,
+          "cid": 402112,
+          "name": "[Temp] Focused Shot",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "ranger",
+          "tactic": 400020,
+          "cid": 402210,
+          "name": "Poison Arrow",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "physical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "mage",
+          "tactic": 501,
+          "cid": 541010,
+          "name": "Magic Bolt",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "magical",
+          "authored_range_m": 18.0
+        },
+        {
+          "class": "mage",
+          "tactic": 501,
+          "cid": 541080,
+          "name": "Kindle",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "magical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "mage",
+          "tactic": 501,
+          "cid": 541120,
+          "name": "Fiery Eruption",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "magical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "mage",
+          "tactic": 504,
+          "cid": 541360,
+          "name": "Ice Flame",
+          "source_kind": "damage",
+          "projectile": true,
+          "damage_type": "magical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "mage",
+          "tactic": 504,
+          "cid": 541370,
+          "name": "Static Charge",
+          "source_kind": "effect_only",
+          "projectile": false,
+          "damage_type": "magical",
+          "authored_range_m": 20.0
+        },
+        {
+          "class": "mage",
+          "tactic": 504,
+          "cid": 541390,
+          "name": "Chilling Wind",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "magical",
+          "authored_range_m": 0.0
+        },
+        {
+          "class": "assassin",
+          "tactic": 300010,
+          "cid": 1320010,
+          "name": "Mutilate",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "assassin",
+          "tactic": 300010,
+          "cid": 1310080,
+          "name": "Strangulate",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 16.0
+        },
+        {
+          "class": "assassin",
+          "tactic": 300010,
+          "cid": 1310150,
+          "name": "Shadow Slash",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 16.0
+        },
+        {
+          "class": "assassin",
+          "tactic": 300020,
+          "cid": 1310220,
+          "name": "Ambush",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "assassin",
+          "tactic": 300020,
+          "cid": 1310290,
+          "name": "Hack",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        },
+        {
+          "class": "assassin",
+          "tactic": 300020,
+          "cid": 1310360,
+          "name": "Massacre",
+          "source_kind": "damage",
+          "projectile": false,
+          "damage_type": "physical",
+          "authored_range_m": 4.0
+        }
+      ],
+      "flagged_rows": 17,
+      "flagged_rows_with_direct_damage_including_live_releases": 14,
+      "excluded_charge_activation_projectile_rows": [
+        401110,
+        402010,
+        402110
+      ],
+      "generic_npc_hit_no_projectile_flag_consumer": true,
+      "arena_uses_direct_authored_projectile_flag": true
+    },
+    "dodge_move": {
+      "root_bound_world_units": 123.59250693205567,
+      "distance_bound_m": 6.1796253466027835,
+      "bound_is_not_measured_displacement": true,
+      "base_release_immunity_seconds": 0.5,
+      "charges": 3,
+      "cooldown_s_each": 30
+    },
+    "locate": {
+      "status_binding_is_local_owner_approved": true,
+      "damage_received_factor_on_isolated_stage": 1.05,
+      "duration_s": 5,
+      "authored_area_outer_radius_m": 15
+    }
+  },
+  "installed_1c0961b6_guardian_selected_defense": {
+    "backup_utc": "2026-11-20T22:34:28.195612+00:00",
+    "backup_sha256": "8120afe33e297c28568c214233fdb0998869a81cae2aaf62cddfbf5903c4720b",
+    "level": 50,
+    "saved_hp_and_max": [
+      8753,
+      14662
+    ],
+    "saved_stances": [
+      140004,
+      -1
+    ],
+    "equipped_armor_and_spell_armor": [
+      5281,
+      0
+    ],
+    "effective_vitality_reference": 510,
+    "equipment_armor_pieces_confirmed": 7,
+    "skills": {
+      "122170": {
+        "selected_alias": null,
+        "name": "guardian_skill_new027",
+        "cooldown_s": 60.0,
+        "capacity": 1,
+        "mechanics": {
+          "firing_time": "0.67",
+          "applyMoment": "0.37",
+          "invokable_distance_upper_limit": "4",
+          "shape_radius_max": "0",
+          "applyingType": "self"
+        },
+        "resource_rows": []
+      },
+      "160001": {
+        "selected_alias": 130001,
+        "name": "Guardian_NonStance_Skill_basic01",
+        "cooldown_s": 30.0,
+        "capacity": 3,
+        "mechanics": {
+          "firing_time": "3",
+          "applyMoment": "0.01",
+          "invokable_distance_upper_limit": "4",
+          "shape_radius_max": "0",
+          "applyingType": "self"
+        },
+        "resource_rows": []
+      },
+      "160002": {
+        "selected_alias": 130002,
+        "name": "Guardian_NonStance_Skill_basic02",
+        "cooldown_s": 16.0,
+        "capacity": 1,
+        "mechanics": {
+          "firing_time": "0.92",
+          "applyMoment": "0.68",
+          "invokable_distance_upper_limit": "14",
+          "shape_radius_max": "4",
+          "applyingType": "object_area"
+        },
+        "resource_rows": [
+          {
+            "element_type": "valor",
+            "operator_type": "greaterEqual",
+            "count": "2"
+          },
+          {
+            "element_type": "valor",
+            "count": "2",
+            "rate": "100"
+          }
+        ]
+      },
+      "160004": {
+        "selected_alias": 130004,
+        "name": "Guardian_NonStance_Skill_basic04",
+        "cooldown_s": 60.0,
+        "capacity": 1,
+        "mechanics": {
+          "firing_time": "0.67",
+          "applyMoment": "0.37",
+          "invokable_distance_upper_limit": "4",
+          "shape_radius_max": "0",
+          "applyingType": "self"
+        },
+        "resource_rows": [
+          {
+            "element_type": "valor",
+            "operator_type": "greaterEqual",
+            "count": "2"
+          },
+          {
+            "element_type": "valor",
+            "count": "2",
+            "rate": "100"
+          }
+        ]
+      },
+      "160017": {
+        "selected_alias": 130003,
+        "name": "Guardian_NonStance_Skill_basic03_3rd_change",
+        "cooldown_s": 15.0,
+        "capacity": 1,
+        "mechanics": {
+          "firing_time": "0.67",
+          "applyMoment": "0.37",
+          "invokable_distance_upper_limit": "4",
+          "shape_radius_max": "0",
+          "applyingType": "self"
+        },
+        "resource_rows": [
+          {
+            "element_type": "valor",
+            "count": "1",
+            "is_launch_moment": "true",
+            "rate": "100"
+          }
+        ]
+      }
+    },
+    "status_data": {
+      "1102741": {
+        "duration_s": 10.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "max_hp",
+            "param_change_type": "percent_inc",
+            "value": "30",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "name": "guardian_skill_new027"
+      },
+      "1400070": {
+        "duration_s": 0.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "block_chance",
+            "param_change_type": "inc",
+            "value": "0.04",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "max_hp",
+            "param_change_type": "percent_inc",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "attack_power",
+            "param_change_type": "percent_inc",
+            "value": "2",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "name": "Guardian_Heavy_armor_bonus_7"
+      },
+      "1410002": {
+        "duration_s": 0.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [],
+        "name": "guardian_stance01_passive_abnormal"
+      },
+      "1410004": {
+        "duration_s": 0.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "rc_resist_rating",
+            "param_change_type": "percent_inc",
+            "value": "40",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "armor",
+            "param_change_type": "percent_dec",
+            "value": "10",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "spell_armor",
+            "param_change_type": "percent_dec",
+            "value": "10",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "name": "guardian_stance02_passive_abnormal"
+      },
+      "1410010": {
+        "duration_s": 0.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "deal_amplification",
+            "param_change_type": "percent_dec",
+            "value": "5",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "max_hp",
+            "param_change_type": "percent_inc",
+            "value": "10",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "name": "guardian_stance05_passive_abnormal"
+      },
+      "1430100": {
+        "duration_s": 0.0,
+        "period_s": 0.0,
+        "immunities": [
+          "AllDMG",
+          "cc",
+          "AllRC",
+          "debuff"
+        ],
+        "modifiers": [],
+        "name": "Guardian_NonStance_Skill_basic01_Aura"
+      },
+      "1430101": {
+        "duration_s": 0.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "receive_deal_amplification",
+            "param_change_type": "percent_dec",
+            "value": "70",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "name": "Guardian_NonStance_Skill_basic01_Abnormal"
+      },
+      "1430200": {
+        "duration_s": 0.5,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [],
+        "name": "Guardian_NonStance_Skill_basic02_Stun"
+      },
+      "1430331": {
+        "duration_s": 3.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "armor",
+            "param_change_type": "percent_inc",
+            "value": "25",
+            "modifyHPorMP": "true"
+          },
+          {
+            "param_type": "spell_armor",
+            "param_change_type": "percent_inc",
+            "value": "25",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "name": "Guardian_NonStance_Skill_basic03_3rd_change_Node_02"
+      },
+      "1430400": {
+        "duration_s": 5.0,
+        "period_s": 0.0,
+        "immunities": [],
+        "modifiers": [
+          {
+            "param_type": "max_hp",
+            "param_change_type": "percent_inc",
+            "value": "30",
+            "modifyHPorMP": "true"
+          }
+        ],
+        "name": "Guardian_NonStance_Skill_basic04_HP_RateUP"
+      }
+    },
+    "iron_will": [
+      {
+        "stance": 140004,
+        "reference_without_iron": [
+          8753,
+          14662
+        ],
+        "installed_with_iron": [
+          12579,
+          18488
+        ],
+        "installed_hp_increase": 3826,
+        "alternative_based_on_30_percent_precast_maximum": [
+          13152,
+          19061
+        ],
+        "release_after_expiry_without_other_changes": [
+          8753,
+          14662
+        ],
+        "release_expiry_after_9000_hp_loss_while_buffed": [
+          1,
+          14662
+        ]
+      },
+      {
+        "stance": 140001,
+        "reference_without_iron": [
+          7479,
+          13388
+        ],
+        "installed_with_iron": [
+          11303,
+          17212
+        ],
+        "installed_hp_increase": 3824,
+        "alternative_based_on_30_percent_precast_maximum": [
+          11495,
+          17404
+        ],
+        "release_after_expiry_without_other_changes": [
+          7479,
+          13388
+        ],
+        "release_expiry_after_9000_hp_loss_while_buffed": [
+          1,
+          13388
+        ]
+      },
+      {
+        "stance": 140002,
+        "reference_without_iron": [
+          7479,
+          13388
+        ],
+        "installed_with_iron": [
+          11303,
+          17212
+        ],
+        "installed_hp_increase": 3824,
+        "alternative_based_on_30_percent_precast_maximum": [
+          11495,
+          17404
+        ],
+        "release_after_expiry_without_other_changes": [
+          7479,
+          13388
+        ],
+        "release_expiry_after_9000_hp_loss_while_buffed": [
+          1,
+          13388
+        ]
+      }
+    ],
+    "bravery_boost": {
+      "before_and_after": [
+        {
+          "starting_bravery": 8,
+          "after_launch": 9,
+          "armor_bonus_active": false
+        },
+        {
+          "starting_bravery": 9,
+          "after_launch": 10,
+          "armor_bonus_active": true
+        }
+      ],
+      "armor_controls": [
+        {
+          "stance": 140004,
+          "bravery_armor_boost_active": false,
+          "armor": 5281,
+          "spell_armor": 0,
+          "toughness_under_existing_resist_rating_candidate": 1830,
+          "incoming_physical_multiplier_at_attacker_level50_before_other_stages": 0.3881357895956436,
+          "loss_for_stage_input_1000_before_other_stages_and_rounding": 388.1357895956436
+        },
+        {
+          "stance": 140004,
+          "bravery_armor_boost_active": true,
+          "armor": 6601,
+          "spell_armor": 0,
+          "toughness_under_existing_resist_rating_candidate": 2160,
+          "incoming_physical_multiplier_at_attacker_level50_before_other_stages": 0.3366495829564868,
+          "loss_for_stage_input_1000_before_other_stages_and_rounding": 336.64958295648677
+        },
+        {
+          "stance": 140001,
+          "bravery_armor_boost_active": false,
+          "armor": 5281,
+          "spell_armor": 0,
+          "toughness_under_existing_resist_rating_candidate": 1830,
+          "incoming_physical_multiplier_at_attacker_level50_before_other_stages": 0.3881357895956436,
+          "loss_for_stage_input_1000_before_other_stages_and_rounding": 388.1357895956436
+        },
+        {
+          "stance": 140001,
+          "bravery_armor_boost_active": true,
+          "armor": 6601,
+          "spell_armor": 0,
+          "toughness_under_existing_resist_rating_candidate": 2160,
+          "incoming_physical_multiplier_at_attacker_level50_before_other_stages": 0.3366495829564868,
+          "loss_for_stage_input_1000_before_other_stages_and_rounding": 336.64958295648677
+        },
+        {
+          "stance": 140002,
+          "bravery_armor_boost_active": false,
+          "armor": 4752,
+          "spell_armor": 0,
+          "toughness_under_existing_resist_rating_candidate": 2377,
+          "incoming_physical_multiplier_at_attacker_level50_before_other_stages": 0.41347815354233525,
+          "loss_for_stage_input_1000_before_other_stages_and_rounding": 413.47815354233524
+        },
+        {
+          "stance": 140002,
+          "bravery_armor_boost_active": true,
+          "armor": 6073,
+          "spell_armor": 0,
+          "toughness_under_existing_resist_rating_candidate": 2839,
+          "incoming_physical_multiplier_at_attacker_level50_before_other_stages": 0.3555131062294386,
+          "loss_for_stage_input_1000_before_other_stages_and_rounding": 355.5131062294386
+        }
+      ],
+      "valor_spent_by_iron_or_leap": 2
+    },
+    "faith": {
+      "duration_s": 3,
+      "charges": 3,
+      "period_s": 30,
+      "incoming_damage_to_caster_while_immune": 0,
+      "eligible_ally_received_stage_multiplier": 0.3,
+      "friendly_scope_required": true
+    }
+  }
+}

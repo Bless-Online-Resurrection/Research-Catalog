@@ -1,0 +1,18 @@
+{
+  "scope": "Fixed runtime interval, CodeIntegrity only, Bless/BattlEye names only",
+  "matching_events": [
+    {
+      "TimeCreated": "2026-11-11T16:34:48.039956+03:00",
+      "Id": 3077,
+      "ProviderName": "Microsoft-Windows-CodeIntegrity",
+      "Message": "Code Integrity determined that a process (System) attempted to load \\Device\\HarddiskVolume7\\Program Files (x86)\\Common Files\\BattlEye\\BEDaisy.sys that did not meet the Authenticode signing level requirements or violated code integrity policy (Policy ID:{d2bda982-ccf6-4344-ac5b-0b44427b6816})."
+    },
+    {
+      "TimeCreated": "2026-11-11T16:34:48.0287984+03:00",
+      "Id": 3023,
+      "ProviderName": "Microsoft-Windows-CodeIntegrity",
+      "Message": "The driver \\Device\\HarddiskVolume7\\Program Files (x86)\\Common Files\\BattlEye\\BEDaisy.sys is blocked from loading as the driver has been revoked by Microsoft."
+    }
+  ],
+  "query_error_ids": []
+}

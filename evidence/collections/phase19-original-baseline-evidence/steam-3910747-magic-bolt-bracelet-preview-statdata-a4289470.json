@@ -1,0 +1,173 @@
+{
+  "kind": "retail equipment update to tooltip, bracelet StatData controls",
+  "original": {
+    "build": 3910747,
+    "bin_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "equipment_opcode": 357,
+    "wrapper": "0x1F0DC00",
+    "equipped_rows_call": "0x1F0DC34",
+    "equipped_rows_reader": "0x1F03B30",
+    "stat_data_reader_call": "0x1F03ECF",
+    "stat_data_reader": "0x1ECA920",
+    "handler_call": "0x1F0DCC3",
+    "handler": "0x2888C60",
+    "virtual_call": "0x2888C94",
+    "virtual_offset": "0x2F8",
+    "setter": "0x2610AC0",
+    "array_offset": "0x3B0",
+    "copy_call": "0x2610AD9",
+    "weapon_input": "0x25ED610",
+    "magic_internal_pair_enums": [
+      23,
+      24
+    ],
+    "integer_division": "0x25ED6CA",
+    "display_truncation": "0x2606BE7",
+    "skills_coefficients": {
+      "cid": 541010,
+      "physical": 0,
+      "magical": 0.1908,
+      "attack": 0,
+      "ability": 0.1299,
+      "level": 0.6043,
+      "flat": 9
+    },
+    "upgrade": {
+      "item": 70000025,
+      "item_xml_line": 63178,
+      "base_curve_cid": 2117,
+      "base_curve_xml_line": 91459,
+      "upgrade_table_cid": 10072,
+      "selected_level": 8,
+      "selected_upgrade_xml_line": 76970,
+      "status_cid": 7600168,
+      "status_xml_line": 9374,
+      "all_four_weapon_bounds_flat": 35,
+      "stage0_status_cid": 7600160,
+      "stage0_bonus_each": 5
+    }
+  },
+  "installed": {
+    "commit": "a4289470d154b5da514872131f796110d76f84d0",
+    "release_log": "G:/Мой диск/Bless Online Resurrection/BUILD-QA-LOG.md:504",
+    "equipment_wire": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/bless_protocol/equipment.py#L44",
+    "stat_data_producer": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/item_stats.py#L28",
+    "main_only": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/equipment_parameters.py#L27",
+    "main_mean": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/starter_campaign.py#L8997",
+    "example_weapon_pair": [
+      110,
+      165
+    ],
+    "example_magic_weapon_mean": 137.5,
+    "example_post_spellarmor_hp": 64,
+    "example_spellarmor": 1400
+  },
+  "controls": {
+    "AP": 195,
+    "PCLevel": 50,
+    "skill_upgrade_rank": 0,
+    "character_info_pair_is_conditional": true,
+    "archival_before_after_not_observed": true,
+    "Novel_Wand_of_the_Traitor_0": {
+      "item": 11173001,
+      "bracelet": 8,
+      "character_info_if_summed": [
+        145,
+        200
+      ],
+      "rows": [
+        {
+          "layout": "summary only",
+          "pairs": [
+            [
+              110,
+              165
+            ]
+          ],
+          "weapon_mean_truncated": 137,
+          "float32_result": 90.68510437011719,
+          "tooltip": 90
+        },
+        {
+          "layout": "separate bracelet pair",
+          "pairs": [
+            [
+              110,
+              165
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "weapon_mean_truncated": 86,
+          "float32_result": 80.95429992675781,
+          "tooltip": 80
+        },
+        {
+          "layout": "merged weapon pair",
+          "pairs": [
+            [
+              145,
+              200
+            ]
+          ],
+          "weapon_mean_truncated": 172,
+          "float32_result": 97.36309814453125,
+          "tooltip": 97
+        }
+      ]
+    },
+    "Crafted_Wand_of_Binding_3": {
+      "item": 11172003,
+      "bracelet": 0,
+      "character_info_if_summed": [
+        139,
+        206
+      ],
+      "rows": [
+        {
+          "layout": "summary only",
+          "pairs": [
+            [
+              134,
+              201
+            ]
+          ],
+          "weapon_mean_truncated": 167,
+          "float32_result": 96.40910339355469,
+          "tooltip": 96
+        },
+        {
+          "layout": "separate bracelet pair",
+          "pairs": [
+            [
+              134,
+              201
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "weapon_mean_truncated": 86,
+          "float32_result": 80.95429992675781,
+          "tooltip": 80
+        },
+        {
+          "layout": "merged weapon pair",
+          "pairs": [
+            [
+              139,
+              206
+            ]
+          ],
+          "weapon_mean_truncated": 172,
+          "float32_result": 97.36309814453125,
+          "tooltip": 97
+        }
+      ]
+    }
+  },
+  "inference_limit": "Wire-to-tooltip path and static authored upgrade confirmed. Original server's emitted value and combat roll require an independent archived control."
+}

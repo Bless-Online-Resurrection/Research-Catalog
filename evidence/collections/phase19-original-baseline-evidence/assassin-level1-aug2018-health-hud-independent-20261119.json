@@ -1,0 +1,207 @@
+{
+  "scope": "Original Bless Online Steam Early Access, Assassin release window. Widths and pixel thresholds provide sensitivity ranges. Native HUD numerical mode is off in these two recordings.",
+  "sources": [
+    {
+      "title": "Стрим Bless Online. Первый день патча. Ассасин в игре.",
+      "uploader": "Фыр Play",
+      "upload_date": "2018-08-08",
+      "url": "https://www.youtube.com/watch?v=4PB9DK91Wk0&t=700s",
+      "source_resolution": [
+        1920,
+        1080
+      ],
+      "zone": "Eltorn Village",
+      "class": "Assassin",
+      "level": 1,
+      "gear_score": 183,
+      "realm": null,
+      "client_executable_build": null,
+      "samples": [
+        {
+          "hud_source_seconds": 700,
+          "optional_damage_source_seconds": null,
+          "incoming_hits_cumulative": 0,
+          "right_edge_x": 1161
+        },
+        {
+          "hud_source_seconds": 701.75,
+          "optional_damage_source_seconds": 700.85,
+          "incoming_hits_cumulative": 1,
+          "right_edge_x": 1155
+        },
+        {
+          "hud_source_seconds": 704.5,
+          "optional_damage_source_seconds": 703.1,
+          "incoming_hits_cumulative": 3,
+          "right_edge_x": 1143
+        },
+        {
+          "hud_source_seconds": 707,
+          "optional_damage_source_seconds": 706.1,
+          "incoming_hits_cumulative": 4,
+          "right_edge_x": 1137
+        }
+      ],
+      "damage_per_hit": 26,
+      "damage_sum": 104,
+      "regeneration_observation": "Stable plateau x1137 at 706.5–707.0 s, before the observed rise at 707.5 s.",
+      "nominal_HP_using_338_px_and_24_px_drop": 1464.6666666666667,
+      "threshold_sensitivity": {
+        "visible_width_band_px": [
+          337,
+          339
+        ],
+        "net_pixel_drop_band": [
+          22,
+          26
+        ],
+        "estimated_HP": [
+          1348.0,
+          1602.5454545454545
+        ],
+        "conditional_integer_Vitality_at_25_HP_per_point": [
+          54,
+          64
+        ]
+      },
+      "stable_edge_single_pixel_model": {
+        "visible_width_band_px": [
+          337,
+          339
+        ],
+        "net_pixel_drop_band": [
+          23,
+          25
+        ],
+        "estimated_HP": [
+          1401.92,
+          1532.8695652173913
+        ],
+        "conditional_integer_Vitality_at_25_HP_per_point": [
+          57,
+          61
+        ]
+      }
+    },
+    {
+      "title": "Bless Online Revisited: Assassin Class Inspection",
+      "uploader": "GRM Adrian",
+      "upload_date": "2018-08-12",
+      "url": "https://www.youtube.com/watch?v=kzalScDz8cw&t=144s",
+      "source_resolution": [
+        1280,
+        720
+      ],
+      "class": "Assassin",
+      "level": 1,
+      "gear_score": 183,
+      "realm": null,
+      "client_executable_build": null,
+      "samples": [
+        {
+          "hud_source_seconds": 144,
+          "cumulative_incoming_hits": 0,
+          "right_edge_x": 781
+        },
+        {
+          "hud_source_seconds": 146.25,
+          "cumulative_incoming_hits": 1,
+          "right_edge_x": 774
+        },
+        {
+          "hud_source_seconds": 148.5,
+          "cumulative_incoming_hits": 2,
+          "right_edge_x": 767
+        },
+        {
+          "hud_source_seconds": 149.5,
+          "cumulative_incoming_hits": 3,
+          "right_edge_x": 760
+        },
+        {
+          "hud_source_seconds": 151.5,
+          "cumulative_incoming_hits": 4,
+          "right_edge_x": 753
+        },
+        {
+          "hud_source_seconds": 152.48,
+          "cumulative_incoming_hits": 5,
+          "right_edge_x": 746
+        }
+      ],
+      "damage_per_hit": 43,
+      "damage_sum": 215,
+      "earlier_measurement": "assassin-level1-aug2018-five-hit-hp-estimate.json",
+      "nominal_HP_using_239_px_and_35_px_drop": 1468.142857142857,
+      "threshold_sensitivity": {
+        "visible_width_band_px": [
+          237,
+          242
+        ],
+        "net_pixel_drop_band": [
+          34,
+          39
+        ],
+        "estimated_HP": [
+          1306.5384615384614,
+          1530.2941176470588
+        ],
+        "conditional_integer_Vitality_at_25_HP_per_point": [
+          53,
+          61
+        ]
+      },
+      "stable_edge_single_pixel_model": {
+        "visible_width_band_px": [
+          237,
+          242
+        ],
+        "net_pixel_drop_band": [
+          34,
+          36
+        ],
+        "estimated_HP": [
+          1415.4166666666667,
+          1530.2941176470588
+        ],
+        "conditional_integer_Vitality_at_25_HP_per_point": [
+          57,
+          61
+        ]
+      },
+      "edge_threshold_note": "Moderate red thresholds produce a smooth 7px staircase. Sampling only the brightest pixels moves the final right edge inward by up to 3px. The previous manual 37px interpretation remains an alternative edge convention, outside the moderate-red 35px nominal case."
+    }
+  ],
+  "method": {
+    "relation": "HP estimate = damage sum * full display width / observed net red-fill drop",
+    "red_threshold": "Moderate red colours R >= 120 with R at least 35 above G and B; require several contiguous scanlines. Stable line choice and RGB threshold are varied for the sensitivity range. Health bar estimates assume the healing tick remains outside the chosen endpoint window.",
+    "limits": "The HUD supplies fractional health. Width-crop sensitivity, fill animation, encoding, and hidden status effects are not independently calibrated. Estimated Vitality assumes that all of Max HP is 25 times total Vitality, with zero intercept. Gear score equals the starter combination score in 3910747 and the known starting options have no direct HP/VIT, but their exact Early Access IDs and the full lists of race or status modifiers are unobserved."
+  },
+  "conditional_joint_model": {
+    "requires": "Same intrinsic starting HP across these two August recordings, matched gear conditions, no omitted HP effect, and application of the observed linear relation to the level-1 state.",
+    "cross_threshold_candidate_Vitality_1": [
+      54,
+      61
+    ],
+    "stable_edge_one_pixel_candidate_Vitality_1": [
+      57,
+      61
+    ],
+    "no_exact_anchor": true,
+    "nominal_from_stable_edges": "1465–1468 HP, approximately 59 total Vitality if the relation is valid."
+  },
+  "related_evidence": [
+    "assassin-level21-sep2018-ferryn-vitality-hp-20261119.json",
+    "assassin-level45-aug2018-vindice-character-info-20261119.json"
+  ],
+  "frames": {
+    "fyra": {
+      "filename": "assassin-level1-aug2018-health-hud-independent-20261119-fyra-frames.png",
+      "sha256": "178baa6c3b293e30cd8badde32bf77e4dbc390462e76993f8f37d7d8b8183b6a"
+    },
+    "grm": {
+      "filename": "assassin-level1-aug2018-health-hud-independent-20261119-grm-stable-edges.png",
+      "sha256": "445b6bbdb6bbe2ee7bf163c944f828f66b8c3c5bf29982ff3d939c42a09bd289"
+    }
+  }
+}

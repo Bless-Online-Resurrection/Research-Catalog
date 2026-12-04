@@ -1,0 +1,116 @@
+{
+  "steam_context": "Original gameplay recorded during final Steam release window; data values from build 3910747.",
+  "recording": {
+    "source": "https://www.youtube.com/watch?v=fJhIiENODO0&t=2604s",
+    "cached_excerpt_path": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\jony-mp-clip-2583.ts",
+    "cached_excerpt_sha256": "0a550e63eb2b6a7e3c3d18eea71eeb95c1620bcbd46231c2caf2aa526e4a3e9d",
+    "excerpt_metadata_start_seconds": 2578.932994,
+    "sampling_frames_per_second": 20
+  },
+  "skill": {
+    "name": "Kindle",
+    "cid": 541080,
+    "stance": "Flame",
+    "mage_pc_level": 2,
+    "max_mp": 252
+  },
+  "first": {
+    "current_mp_before_after": [
+      252,
+      190
+    ],
+    "displayed_debit_bounds_seconds": [
+      2605.953,
+      2606.003
+    ],
+    "direct_damage_popup_bounds_seconds": [
+      2606.353,
+      2606.403
+    ],
+    "debit_before_popup_bounds_ms": [
+      350,
+      450
+    ],
+    "direct_damage_popup": 32
+  },
+  "second": {
+    "current_mp_before_after": [
+      196,
+      134
+    ],
+    "displayed_debit_bounds_seconds": [
+      2608.603,
+      2608.653
+    ],
+    "direct_damage_popup_bounds_seconds": [
+      2608.853,
+      2608.903
+    ],
+    "debit_before_popup_bounds_ms": [
+      200,
+      300
+    ],
+    "direct_damage_popup": 32
+  },
+  "visual_preparation_first_sample": {
+    "time": 2604.733,
+    "current_mp": 252,
+    "lead_before_earliest_visible_debit_seconds": 1.22
+  },
+  "origin_rows": {
+    "prepare_seconds": 1.8,
+    "firing_seconds": 0.6,
+    "apply_moment_seconds": 0.35,
+    "cost_phase_tag": "cost_for_firing",
+    "source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:6308"
+  },
+  "revival_release": {
+    "commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "payment": "server/starter_campaign.py:7203; commit_mage_skill_mana_cost persists the debit.",
+    "display": "server/starter_campaign.py:7337; SC_UPDATE_PARAM_REP 661 before preparation 549.",
+    "wait_for_cast": "server/starter_campaign.py:7424; preparation 549 followed by await short timer then firing 544.",
+    "preparation_abort": "server/starter_campaign.py:7433 calls abort_current_skill. Cleanup at lines 3670–3719 does not refund spent MP.",
+    "method": "Static release code read; no new gameplay executed."
+  },
+  "limits": [
+    "Bounds refer to first seen HUD update and first seen direct white 32. They are not original network receipt times.",
+    "Second direct hit separated from pre-existing Burn tick of 10.",
+    "Video proves that mana is still shown during first cast preparation and is lower before its visible damage. It does not resolve exact authoritative debit time, reserve/rollback policy, cancel costs, or other skills."
+  ],
+  "montage": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-mage-kindle-firing-payment.png",
+    "sha256": "d678a1d641fa9a26d6100a87da5d226c77acb6b32752d38c1682bf7296d4a8a8"
+  },
+  "cost_tag_crosscheck_pc_skill_info": {
+    "cost_for_firing_sections_all": 585,
+    "mage_mana_cost_for_firing_rows": 193,
+    "cost_for_launch_sections_all": 4,
+    "cost_for_launch_rows": [
+      {
+        "parent_kind": "pcSkillInfo",
+        "cid": 722210,
+        "resource": "HP",
+        "fraction": 0.1
+      },
+      {
+        "parent_kind": "pcSkillInfo",
+        "cid": 751330,
+        "resource": "HP",
+        "fraction": 0.15
+      },
+      {
+        "parent_kind": "pcSkillInfo",
+        "cid": 751440,
+        "resource": "HP",
+        "fraction": 0.15
+      },
+      {
+        "parent_kind": "skillLevelInfo",
+        "cid": 600460,
+        "base_skill_cid": 722210,
+        "resource": "HP",
+        "fraction": 0.1
+      }
+    ]
+  }
+}

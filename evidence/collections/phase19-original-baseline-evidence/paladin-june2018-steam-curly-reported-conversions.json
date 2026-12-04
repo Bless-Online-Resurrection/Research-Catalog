@@ -1,0 +1,56 @@
+{
+  "source": {
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1402839083",
+    "title": "DPS Paladin PvE Guide",
+    "author": "Curly",
+    "reported_server": "Tanara",
+    "posted_date": "2018-06-04",
+    "anchors": [
+      "Stats",
+      "Tactics"
+    ],
+    "snapshot_locator": "Public guide text, Stats currently shown around lines 86–94; Tactics around 117–125.",
+    "historical_context": "Early Access Steam player guide from June 2018. The exact client build and character level are not specified."
+  },
+  "class": "Paladin",
+  "conditions": {
+    "reported_context": "The author gives the conversion ratios while using Interruption Tactic.",
+    "stance_passive": {
+      "basis_stat": "Wisdom",
+      "Strength_fraction": 0.2,
+      "Intelligence_fraction": 0.2,
+      "reported_activation": "Lasting passive when this tactic is configured, even when it is not the active stance."
+    },
+    "guide_tooltip_note": "The author warns that the tooltip labels for the lasting and conversion effects of Protection and Interruption Tactics were swapped in the historical game."
+  },
+  "ratios_per_one_point_reported": {
+    "Strength": {
+      "Fighting Power": 1
+    },
+    "Vitality": {
+      "Maximum Health": 25
+    },
+    "Wisdom": {
+      "Ability Power": 1
+    },
+    "Intelligence": {
+      "Ability Power": 0.5,
+      "Maximum Mana": 14
+    },
+    "Knowledge": {
+      "Critical Hit": 0.5,
+      "Acceleration": 1
+    }
+  },
+  "qualitative_limits": {
+    "Strength": "Also reported to affect Shield Block rate; magnitude absent.",
+    "Wisdom": "Also reported to affect Mana Recovery; magnitude absent.",
+    "Agility": "Reported to affect Fighting Power and Dodge; magnitudes absent.",
+    "Knowledge": "Guide terminology retained. It gives neither underlying unit conventions for Critical Hit nor proof of interchangeability with a differently named primary field."
+  },
+  "evidence_limitations": [
+    "The published guide supplies player-derived ratios and conditions without a visible Character Info / Info panel, before-after records, test inputs, raw observations, or absolute primary values.",
+    "Use this as independent historical corroboration for ratios reproduced in final Steam observations. Other ratios remain historical player-reported estimates until independently isolated.",
+    "The guide does not establish initial values, growth across levels, rounding, or whether the same conversions apply to classes other than Paladin."
+  ]
+}

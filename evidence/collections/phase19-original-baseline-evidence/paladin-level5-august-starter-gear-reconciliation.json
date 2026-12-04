@@ -1,0 +1,133 @@
+{
+  "source": "Lyneaor August 2019 final Steam public period. Item data are from the separately available Steam 3910747 client.",
+  "start_equipment": [
+    "WP_1h_mace_common_10",
+    "WP_1h_shield_common_10",
+    "AR_medium_upper_common_10",
+    "AR_medium_lower_common_10",
+    "AR_medium_boots_common_10"
+  ],
+  "gear_score_creation": 148,
+  "creation_lines": [
+    3274,
+    3447
+  ],
+  "observed_uniform_swap": "paladin-level1-2-august-growth.json",
+  "expected_level5_equipment": [
+    "WP_1h_mace_common_10",
+    "WP_1h_shield_common_10",
+    "medium_goldkey_upper",
+    "AR_medium_lower_common_10",
+    "AR_medium_boots_common_10"
+  ],
+  "gear_score_matched_at_level5": 155,
+  "items": {
+    "medium_goldkey_upper": {
+      "cid": 560037,
+      "item_line": 11468,
+      "gear_score": 21,
+      "named_set": "nil",
+      "item_level": 9,
+      "curve_id": 527,
+      "curve_line": 88430,
+      "curve_parameters": [
+        "armor"
+      ]
+    },
+    "WP_1h_mace_common_10": {
+      "cid": 11111001,
+      "item_line": 39143,
+      "gear_score": 98,
+      "named_set": "nil",
+      "item_level": 6,
+      "curve_id": 996,
+      "curve_line": 90867,
+      "curve_parameters": [
+        "main_weapon_min_damage",
+        "main_weapon_max_damage",
+        "weapon_spell_damage_min",
+        "weapon_spell_damage_max",
+        "main_weapon_attack_period"
+      ]
+    },
+    "WP_1h_shield_common_10": {
+      "cid": 11221001,
+      "item_line": 39173,
+      "gear_score": 15,
+      "named_set": "nil",
+      "item_level": 6,
+      "curve_id": 2090,
+      "curve_line": 91329,
+      "curve_parameters": [
+        "armor",
+        "block_rating",
+        "block_reduce_rating"
+      ]
+    },
+    "AR_medium_upper_common_10": {
+      "cid": 21510013,
+      "item_line": 42141,
+      "gear_score": 14,
+      "named_set": "nil",
+      "item_level": 6,
+      "curve_id": 527,
+      "curve_line": 88430,
+      "curve_parameters": [
+        "armor"
+      ]
+    },
+    "AR_medium_lower_common_10": {
+      "cid": 21510014,
+      "item_line": 42147,
+      "gear_score": 13,
+      "named_set": "nil",
+      "item_level": 6,
+      "curve_id": 528,
+      "curve_line": 88433,
+      "curve_parameters": [
+        "armor"
+      ]
+    },
+    "AR_medium_boots_common_10": {
+      "cid": 21510017,
+      "item_line": 42165,
+      "gear_score": 8,
+      "named_set": "nil",
+      "item_level": 6,
+      "curve_id": 532,
+      "curve_line": 88445,
+      "curve_parameters": [
+        "armor"
+      ]
+    }
+  },
+  "medium_armor_bonus_at_three": {
+    "status_id": 7420100,
+    "effects": [
+      {
+        "param_type": "block_chance",
+        "param_change_type": "inc",
+        "value": "0.02",
+        "modifyHPorMP": "true"
+      },
+      {
+        "param_type": "spell_resist_chance",
+        "param_change_type": "inc",
+        "value": "0.01",
+        "modifyHPorMP": "true"
+      }
+    ]
+  },
+  "level5_observation": {
+    "health": 1900,
+    "mana": 126,
+    "gear_score": 155,
+    "artifact": "paladin-level5-august-boots-delta.json"
+  },
+  "interpretation": "The canonical starter items plus the recorded uniform swap account for all 155 Gear Score points before the boot change. Their curves and three-piece armor bonus contain no primary, HP or MP effects. Only the boots and the earlier uniform swap are independently identified from the live item UI. Temporary modifiers and innate formulas are unresolved.",
+  "sources": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  }
+}

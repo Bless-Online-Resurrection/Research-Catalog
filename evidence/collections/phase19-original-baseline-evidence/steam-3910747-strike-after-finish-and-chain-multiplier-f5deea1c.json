@@ -1,0 +1,222 @@
+{
+  "issue": 1013,
+  "retail_reference_build": 3910747,
+  "installed_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "sources": {
+    "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-f5deea1c\\installed-receipt.json": "8cad1f3757162427b4fc5e3655d5deaa2da5d6e5dab53698c1f8cdf4fe31c643",
+    "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\paladin-mp-ch5-780.ts": "d3d4867444b013536dcc1128e9f3a25dec34ee603c2bee8f9d1e67da4f482fde",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-ordinary-hit-baseline-c8fc7b1a.json": "7f03d596974360fea0197e762af04f9f22af4df57a0ef6e2ab8613d999a80877",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\paladin-strike-terminal-reset-sample.jpg": "965ed6b2d58f51b6f9721d0e3c24b3cec4729989e7889d493fa3961fce547818"
+  },
+  "video": {
+    "id": "Oh92JjgjCuY",
+    "published": "2019-08-30",
+    "region": null,
+    "build_number_visible": false,
+    "scope": "Late Steam window, video PTS as stored in archival segment. Outgoing floating numbers and chain UI, no exact target HP or defense inferred.",
+    "definitive_first_chain_display": {
+      "1CHAIN": 776.35,
+      "2CHAIN": 777.65,
+      "FINISH": 778.016667,
+      "next_1CHAIN": 778.666667
+    }
+  },
+  "paladin_source_root": {
+    "cid": 751150,
+    "alias": 721001,
+    "tactic": 700010,
+    "pc": 20,
+    "known_weapon_bounds": [
+      101,
+      136
+    ],
+    "fighting_power_reconstructed": 152,
+    "raw_base_bounds": [
+      53.72,
+      60.72
+    ]
+  },
+  "paladin_sequences": [
+    {
+      "displayed_root_before": 44,
+      "displayed_root_after": 49,
+      "documented_frame_times": [
+        776.083333,
+        776.616667,
+        777.65,
+        778.45
+      ],
+      "q_if_first_root_has_no_bonus": [
+        0.7164031620553359,
+        0.8376768428890543
+      ],
+      "bounds_for_new_root": {
+        "1.0": {
+          "raw": [
+            38.48517786561265,
+            50.86373790022338
+          ],
+          "final_truncate_or_nearest": [
+            38,
+            51
+          ]
+        },
+        "1.2": {
+          "raw": [
+            46.182213438735175,
+            61.036485480268055
+          ],
+          "final_truncate_or_nearest": [
+            46,
+            61
+          ]
+        },
+        "1.5": {
+          "raw": [
+            57.72776679841897,
+            76.29560685033508
+          ],
+          "final_truncate_or_nearest": [
+            57,
+            76
+          ]
+        }
+      },
+      "maximum_q2_q1_compatible_with_carry_of_1_5": 0.8661343192886058
+    },
+    {
+      "displayed_root_before": 47,
+      "displayed_root_after": 49,
+      "documented_frame_times": [
+        795.5,
+        796.05,
+        797.0,
+        797.95
+      ],
+      "q_if_first_root_has_no_bonus": [
+        0.7658102766798419,
+        0.8935219657483247
+      ],
+      "bounds_for_new_root": {
+        "1.0": {
+          "raw": [
+            41.13932806324111,
+            54.25465376023827
+          ],
+          "final_truncate_or_nearest": [
+            41,
+            54
+          ]
+        },
+        "1.2": {
+          "raw": [
+            49.367193675889325,
+            65.10558451228593
+          ],
+          "final_truncate_or_nearest": [
+            49,
+            65
+          ]
+        },
+        "1.5": {
+          "raw": [
+            61.70899209486166,
+            81.38198064035741
+          ],
+          "final_truncate_or_nearest": [
+            61,
+            81
+          ]
+        }
+      },
+      "maximum_q2_q1_compatible_with_carry_of_1_5": 0.8102546857861151
+    }
+  ],
+  "composition_limit": "Conditional common multiplier across each adjacent pair. Given displayed44 or47, the first unrounded value is bounded below by x−0.5 to support truncation and round-to-nearest. For the second reading49, both rules require an unrounded value below50. +20 possibility is not excluded by the isolated ratio.",
+  "local_source_lines": {
+    "root_bonus": {
+      "skill_chain.py": 102
+    },
+    "applied_no_reset_at_terminal": {
+      "skill_chain.py": 121,
+      "starter_campaign.py": 8341
+    },
+    "add_switch_bonus_to_chain_bonus": {
+      "starter_campaign.py": 7757
+    },
+    "execute_raw_multiplier": {
+      "starter_campaign.py": 8973
+    }
+  },
+  "mage_hypothesis_control": {
+    "stance_exit": 505,
+    "stance_unlock_pc": 46,
+    "stance_enter": 501,
+    "switch_status": 450051,
+    "status_duration_sec": 12,
+    "active_chain_window_sec": 2.5,
+    "input_window_sec": 10,
+    "spell_armor": 521,
+    "caster_pc": 50,
+    "ability_power": 500,
+    "magic_absorption_cid": 541030,
+    "root_keys": "1 R R",
+    "weapon_power": [
+      35,
+      53
+    ],
+    "unrounded_raw": [
+      129.3335,
+      133.3313
+    ],
+    "bands": {
+      "no_bonus": {
+        "raw": [
+          111.92643373805218,
+          115.3861676569362
+        ],
+        "final_truncate_or_nearest": [
+          111,
+          115
+        ],
+        "installed_round_with_midpoint": 114
+      },
+      "one_50_percent_bonus": {
+        "raw": [
+          167.88965060707827,
+          173.07925148540428
+        ],
+        "final_truncate_or_nearest": [
+          167,
+          173
+        ],
+        "installed_round_with_midpoint": 170
+      },
+      "the_two_50_percent_bonuses_added": {
+        "raw": [
+          223.85286747610436,
+          230.7723353138724
+        ],
+        "final_truncate_or_nearest": [
+          223,
+          231
+        ],
+        "installed_round_with_midpoint": 227
+      },
+      "the_two_50_percent_multipliers_separate": {
+        "raw": [
+          251.8344759106174,
+          259.61887722810644
+        ],
+        "final_truncate_or_nearest": [
+          251,
+          260
+        ],
+        "installed_round_with_midpoint": 256
+      }
+    },
+    "scope": "Synthetic arithmetic. Confirm no extra resource-triggered status and same equipment, distance, target state, and no skill growth. Delayed finisher requires visible continuation still available and switch status active. No original series with both bonuses identified."
+  }
+}

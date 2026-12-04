@@ -1,0 +1,392 @@
+{
+  "sha": "24b19928030b37a49e99d2f07bb27db8fe65b00d",
+  "server_pid": 7336,
+  "client_pid": 29932,
+  "character": "Rrr",
+  "character_id": 1313,
+  "scope": "8 new B04 charge profiles only",
+  "result": "4 FULL_RELEASE_APPLIED; 4 BLOCKED_BEFORE_CHARGE",
+  "profiles": [
+    {
+      "stance": 200030,
+      "path": "1YY",
+      "base": 210490,
+      "firing": 210493,
+      "status": "BLOCKED_PRECONDITION",
+      "predecessor": 210460,
+      "reason": "unsupported_target_cone",
+      "rejected_utc": "2026-11-18T04:22:35.621254+00:00"
+    },
+    {
+      "stance": 200030,
+      "path": "root2",
+      "base": 210500,
+      "firing": 210504,
+      "status": "FULL_RELEASE_APPLIED",
+      "release_utc": "2026-11-18T04:24:15.142014+00:00",
+      "elapsed_ms": 2951,
+      "required_ms": 2700,
+      "applied_utc": "2026-11-18T04:24:15.817457+00:00",
+      "anger_after": 25,
+      "evidence": [
+        "24b-bsr-C2root-full-before.jpg",
+        "24b-bsr-C2root-full-after.jpg"
+      ],
+      "gain_observation": "Last previous fresh value15, after25; no isolated during-begin measurement"
+    },
+    {
+      "stance": 200030,
+      "path": "2TT",
+      "base": 210550,
+      "firing": 210553,
+      "status": "BLOCKED_PRECONDITION",
+      "predecessor": 210520,
+      "reason": "unsupported_target_cone",
+      "rejected_utc": "2026-11-18T04:23:35.345620+00:00"
+    },
+    {
+      "stance": 200040,
+      "path": "1YY",
+      "base": 210700,
+      "firing": 210704,
+      "status": "BLOCKED_PRECONDITION",
+      "predecessor": 210670,
+      "reason": "unsupported_target_cone",
+      "rejected_utc": "2026-11-18T04:25:29.694761+00:00"
+    },
+    {
+      "stance": 200040,
+      "path": "root2",
+      "base": 210710,
+      "firing": 210712,
+      "status": "FULL_RELEASE_APPLIED",
+      "release_utc": "2026-11-18T04:25:57.114559+00:00",
+      "elapsed_ms": 1140,
+      "required_ms": 900,
+      "applied_utc": "2026-11-18T04:25:57.709202+00:00",
+      "anger_after": 35,
+      "evidence": [
+        "24b-bsr-D2root-after.jpg"
+      ],
+      "gain_observation": "After35 measured; immediate numeric baseline absent, do not accept isolated +5/begin timing"
+    },
+    {
+      "stance": 200040,
+      "path": "2RR",
+      "base": 210750,
+      "firing": 210752,
+      "status": "FULL_RELEASE_APPLIED",
+      "release_utc": "2026-11-18T04:26:52.426177+00:00",
+      "elapsed_ms": 1152,
+      "required_ms": 900,
+      "applied_utc": "2026-11-18T04:26:53.015370+00:00",
+      "anger_before": 60,
+      "anger_after": 71,
+      "gain": 11,
+      "evidence": [
+        "24b-bsr-D2RR-final-before.jpg",
+        "24b-bsr-D2RR-final-after.jpg"
+      ],
+      "gain_observation": "Fresh isolated +11 after firing; no separate begin capture"
+    },
+    {
+      "stance": 200040,
+      "path": "2YY",
+      "base": 210770,
+      "firing": 210773,
+      "status": "BLOCKED_PRECONDITION",
+      "predecessor": 210740,
+      "reason": "unsupported_target_cone",
+      "rejected_utc": "2026-11-18T04:27:43.673604+00:00"
+    },
+    {
+      "stance": 200050,
+      "path": "1TT",
+      "base": 211040,
+      "firing": 211044,
+      "status": "FULL_RELEASE_APPLIED",
+      "release_utc": "2026-11-18T04:29:08.022125+00:00",
+      "elapsed_ms": 2939,
+      "required_ms": 2700,
+      "applied_utc": "2026-11-18T04:29:08.702762+00:00",
+      "anger_after": 98,
+      "evidence": [
+        "24b-bsr-E1TT-mid.jpg",
+        "24b-bsr-E1TT-full-after.jpg"
+      ],
+      "gain_observation": "After98 measured; no isolated pre-final tooltip, +15 not accepted numerically"
+    }
+  ],
+  "input_corrections": [
+    "Attempt to hold key across separate act calls released at349ms as210501; excluded from full-stage acceptance. Corrected same C2root with one key hold2.95s.",
+    "Initial D2RR final input missed five-second QTE during separate observation. One correction using same route in one request succeeded.",
+    "Initial panel-restore batch entirely stopped on pwsh foreground focus; no game actions executed; fresh Sky activation and exact restoration succeeded."
+  ],
+  "limits": [
+    "No FULL B04 PASS",
+    "Begin-vs-firing resource timing remains unmeasured",
+    "Four finals unreachable due existing unsupported_target_cone, not charged-skill failures",
+    "No damage/CC/geometry19/210780/old6/BSR002/other classes tests"
+  ],
+  "restored": {
+    "primary": 200010,
+    "secondary": "unchanged empty",
+    "common_unchanged": true,
+    "saved_utc": "2026-11-18T04:30:17.118519+00:00",
+    "evidence": "24b-bsr-A-restored-save.jpg"
+  },
+  "exit": {
+    "kind": "normal",
+    "disconnected_utc": "2026-11-18T04:30:45.720439+00:00",
+    "fresh_guard": "2026-11-18T07:31:09.2544658+03:00",
+    "BlessCount": 0,
+    "server7336alive": true
+  },
+  "events": [
+    {
+      "utc": "2026-11-18T04:22:35.204784+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210430,
+      "target_sid": 200931
+    },
+    {
+      "utc": "2026-11-18T04:22:35.621254+00:00",
+      "kind": "starter_skill_rejected",
+      "skill_cid": 210460,
+      "target_sid": 200931,
+      "reason": "unsupported_target_cone"
+    },
+    {
+      "utc": "2026-11-18T04:22:37.538857+00:00",
+      "kind": "starter_skill_rejected",
+      "skill_cid": 210460,
+      "target_sid": 200931,
+      "reason": "unsupported_target_cone"
+    },
+    {
+      "utc": "2026-11-18T04:23:29.637755+00:00",
+      "kind": "ranger_charge_started",
+      "character_id": 1313,
+      "skill_cid": 210500,
+      "charge_base_cid": 210500,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:23:29.983803+00:00",
+      "kind": "ranger_charge_released",
+      "character_id": 1313,
+      "skill_cid": 210501,
+      "target_sid": 0,
+      "elapsed_ms": 349,
+      "required_ms": 0
+    },
+    {
+      "utc": "2026-11-18T04:23:30.666743+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210501,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:23:35.345620+00:00",
+      "kind": "starter_skill_rejected",
+      "skill_cid": 210520,
+      "target_sid": 200931,
+      "reason": "unsupported_target_cone"
+    },
+    {
+      "utc": "2026-11-18T04:24:12.194238+00:00",
+      "kind": "ranger_charge_started",
+      "character_id": 1313,
+      "skill_cid": 210500,
+      "charge_base_cid": 210500,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:24:15.142014+00:00",
+      "kind": "ranger_charge_released",
+      "character_id": 1313,
+      "skill_cid": 210504,
+      "target_sid": 0,
+      "elapsed_ms": 2951,
+      "required_ms": 2700
+    },
+    {
+      "utc": "2026-11-18T04:24:15.817457+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210504,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:25:29.207094+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210640,
+      "target_sid": 200931
+    },
+    {
+      "utc": "2026-11-18T04:25:29.694761+00:00",
+      "kind": "starter_skill_rejected",
+      "skill_cid": 210670,
+      "target_sid": 200931,
+      "reason": "unsupported_target_cone"
+    },
+    {
+      "utc": "2026-11-18T04:25:55.977636+00:00",
+      "kind": "ranger_charge_started",
+      "character_id": 1313,
+      "skill_cid": 210710,
+      "charge_base_cid": 210710,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:25:57.114559+00:00",
+      "kind": "ranger_charge_released",
+      "character_id": 1313,
+      "skill_cid": 210712,
+      "target_sid": 0,
+      "elapsed_ms": 1140,
+      "required_ms": 900
+    },
+    {
+      "utc": "2026-11-18T04:25:57.709202+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210712,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:25:59.373348+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210930,
+      "target_sid": 200931
+    },
+    {
+      "utc": "2026-11-18T04:26:47.409407+00:00",
+      "kind": "ranger_charge_started",
+      "character_id": 1313,
+      "skill_cid": 210710,
+      "charge_base_cid": 210710,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:26:48.555330+00:00",
+      "kind": "ranger_charge_released",
+      "character_id": 1313,
+      "skill_cid": 210712,
+      "target_sid": 0,
+      "elapsed_ms": 1149,
+      "required_ms": 900
+    },
+    {
+      "utc": "2026-11-18T04:26:49.148217+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210712,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:26:50.030178+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210930,
+      "target_sid": 200931
+    },
+    {
+      "utc": "2026-11-18T04:26:51.277082+00:00",
+      "kind": "ranger_charge_started",
+      "character_id": 1313,
+      "skill_cid": 210750,
+      "charge_base_cid": 210750,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:26:52.426177+00:00",
+      "kind": "ranger_charge_released",
+      "character_id": 1313,
+      "skill_cid": 210752,
+      "target_sid": 0,
+      "elapsed_ms": 1152,
+      "required_ms": 900
+    },
+    {
+      "utc": "2026-11-18T04:26:53.015370+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210752,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:27:41.576562+00:00",
+      "kind": "ranger_charge_started",
+      "character_id": 1313,
+      "skill_cid": 210710,
+      "charge_base_cid": 210710,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:27:42.721062+00:00",
+      "kind": "ranger_charge_released",
+      "character_id": 1313,
+      "skill_cid": 210712,
+      "target_sid": 0,
+      "elapsed_ms": 1148,
+      "required_ms": 900
+    },
+    {
+      "utc": "2026-11-18T04:27:43.328685+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210712,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:27:43.673604+00:00",
+      "kind": "starter_skill_rejected",
+      "skill_cid": 210740,
+      "target_sid": 200931,
+      "reason": "unsupported_target_cone"
+    },
+    {
+      "utc": "2026-11-18T04:28:59.816373+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 210990,
+      "target_sid": 200931
+    },
+    {
+      "utc": "2026-11-18T04:29:00.939522+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 211010,
+      "target_sid": 200931
+    },
+    {
+      "utc": "2026-11-18T04:29:05.086219+00:00",
+      "kind": "ranger_charge_started",
+      "character_id": 1313,
+      "skill_cid": 211040,
+      "charge_base_cid": 211040,
+      "target_sid": 0
+    },
+    {
+      "utc": "2026-11-18T04:29:08.022125+00:00",
+      "kind": "ranger_charge_released",
+      "character_id": 1313,
+      "skill_cid": 211044,
+      "target_sid": 0,
+      "elapsed_ms": 2939,
+      "required_ms": 2700
+    },
+    {
+      "utc": "2026-11-18T04:29:08.702762+00:00",
+      "kind": "starter_skill_applied",
+      "character_id": 1313,
+      "skill_cid": 211044,
+      "target_sid": 0
+    }
+  ]
+}

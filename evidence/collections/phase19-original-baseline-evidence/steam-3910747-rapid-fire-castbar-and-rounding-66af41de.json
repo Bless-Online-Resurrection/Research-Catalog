@@ -1,0 +1,142 @@
+{
+  "issue": 1013,
+  "related_issues": [
+    948
+  ],
+  "steam_build": 3910747,
+  "assets": {
+    "upk": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/CookedContent/GameResource/BLUICastingBar.upk",
+      "sha256": "eccbbbf49c997e3e82071cd0504fdf374df008d75fe9b62884e3f17a0905849a",
+      "gfx_offset": 1028,
+      "gfx_bytes": 203704,
+      "gfx_sha256": "dde08487531853761b87f751a4905896cb0265fe11d56b1c2ffb1c402268afc6"
+    },
+    "eng": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/GameStringInfo.ENG",
+      "line": 128,
+      "sha256": "02388594b5c3cb7c30e917e1ef20dd201c4b5853c66be8f1e5c14e5fc3637614",
+      "format": "{0} / {1} Second(s)"
+    },
+    "decompiled_as_sha256": "29b7a8d5033009979885cb27043721e50634c2a2938dec26ce1488f270df370e",
+    "as_lines": {
+      "start": 186,
+      "format": 320,
+      "remaining_then_total": 327
+    }
+  },
+  "native": {
+    "packet": 544,
+    "wrapper": "0x1e2a610",
+    "callback": "0x2891eb0",
+    "body": "0x2891980",
+    "f32_ms_to_seconds": "0x2891a24",
+    "const0_001": "0x418fd38",
+    "local_caster_gate": "0x1bbe5d0",
+    "ui_dispatch": "0x2891e28",
+    "ui_vtable": "0x49ef710",
+    "ui_slots": {
+      "+0x580": "0x1ec9560",
+      "+0x588": "0x1dd6d40"
+    },
+    "channel_bar_call": "0x1ec96b9",
+    "start_casting_script_bridge": "0x1da6660"
+  },
+  "archive": {
+    "shots": [
+      {
+        "name": "rapid-fire-cutedimsum-000.png",
+        "sha256": "f896a43e8a5b41789c881d50737c7476274b4e3152ed0c8a0c28d2d27c888fa1",
+        "timer": "0.0 / 2.5 (s)"
+      },
+      {
+        "name": "rapid-fire-cutedimsum-130.png",
+        "sha256": "efc17bf0f2b730af7e72fc331036a0a795b310a2640298392497fde331e42eea",
+        "timer": "1.3 / 2.5 (s)"
+      }
+    ],
+    "cannot_assign_exact_client_or_arrow": true,
+    "western_retail_label_patch": {
+      "date": "2018-06-21",
+      "source": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1530162478",
+      "before": "Continuous Fire",
+      "after": "Rapid Fire"
+    }
+  },
+  "duration": {
+    "variants": [
+      401070,
+      403070,
+      404180,
+      405150,
+      422100
+    ],
+    "firing_ms": 2632,
+    "affected_by_haste": true,
+    "marks_ms": [
+      400,
+      600,
+      800,
+      1000,
+      1200,
+      1400,
+      1600,
+      1800,
+      2000,
+      2200,
+      2400
+    ],
+    "stock_display_at_authored_duration": "2.6",
+    "wire_ms_showing_2_5": [
+      2450,
+      2549
+    ],
+    "duration_ratio": [
+      0.9308510638297872,
+      0.9684650455927052
+    ],
+    "illustrative_only_if_same_timer_and_schedule": {
+      "fraction_elapsed_bounds": [
+        0.44897959183673475,
+        0.5098039215686274
+      ],
+      "authored_time_bounds_ms": [
+        1181.7142857142858,
+        1341.8039215686274
+      ],
+      "launches_scheduled_before_snapshot": [
+        4,
+        5
+      ]
+    }
+  },
+  "installed": {
+    "sha": "66af41ded2902d228c1d672ceea04941bcb2e164",
+    "firing_ms": 2632,
+    "ranger_cast_haste_applied_by_mage_assassin_branch": false,
+    "ranger_rolled_for_each_scheduled_impact": true,
+    "fixed_input_example": {
+      "attacker_level": 12,
+      "fighting_power": 100,
+      "bow_cid": 11211001,
+      "bow_weapon_damage": [
+        29,
+        60
+      ],
+      "defender_armor": 6338,
+      "K": 880,
+      "raw": [
+        23.19,
+        27.84
+      ],
+      "ready_to_round": [
+        2.827265170407315,
+        3.394181213632585
+      ],
+      "hp_per_arrow": [
+        3,
+        3
+      ]
+    }
+  }
+}

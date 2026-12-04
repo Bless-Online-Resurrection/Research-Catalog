@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Личная библиотека исследований: удобный поиск и отметки о прочитанном.">
+  <title>Каталог исследований</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <script>
+    // ДОБАВЛЕНИЕ ИССЛЕДОВАНИЙ
+    // 1. Положите HTML-файл в папку «исследования» рядом с этим index.html.
+    // 2. Добавьте в список ниже запись по образцу. Между записями нужна запятая.
+    // 3. Сохраните index.html и обновите страницу в браузере.
+    // Поля topic и project — необязательные. Проект можно выбрать и на карточке.
+    // Для сохранения места чтения подключите к новому HTML reader-bridge.js (см. подсказку внизу).
+    // Порядок записей задаёт порядок карточек.
+    //
+    // {
+    //   title: "Название исследования",
+    //   description: "Кратко: о чём оно и что можно в нём найти.",
+    //   file: "исследования/Моё новое исследование.html",
+    //   topic: "Тема",
+    //   project: "Название проекта"
+    // },
+
+    const PROJECTS = ["Pixel Strategic Game", "Архитеон", "ИграМечты", "Bless Online Resurrection"];
+
+    const RESEARCHES = [
+      {
+        title: "Ход восстановления Bless Online",
+        description: "Задачи по классам, монстрам, квестам и игровым системам; отдельные статусы реализации и проверки и ссылки на GitHub.",
+        file: "исследования/Ход восстановления Bless Online.html",
+        topic: "Видеоигры и реверс-инжиниринг",
+        project: "Bless Online Resurrection"
+      },
+      {
+        title: "Восстановление оригинальной Bless Online",
+        description: "Восстановление оригинальной игры, клиенты и серверы; калькулятор навыков на русском, деревья Steam, KR/JP/RU версии, механики, архивные таблицы и источники шести исследователей.",
+        file: "исследования/Bless Online Resurrection.html",
+        topic: "Видеоигры и реверс-инжиниринг",
+        project: "Bless Online Resurrection"
+      },
+      {
+        title: "Пиксельные RPG и стратегии",
+        description: "Что хвалят и критикуют игроки в 12 играх. Оценки, боевые системы, развитие персонажей, сюжет и удобство — с примерами и источниками.",
+        file: "исследования/Пиксельные RPG и стратегии.html#game/dd",
+        topic: "Видеоигры",
+        project: "Pixel Strategic Game"
+      },
+      {
+        title: "Тактические арены для Архитеона",
+        description: "158 досье настольных игр: механики арен, отзывы игроков и сравнение с Архитеоном. Идеи для ускорения партий и улучшения правил.",
+        file: "исследования/Тактические арены для Архитеона.html#feedback",
+        topic: "Настольные игры",
+        project: "Архитеон"
+      },
+      {
+        title: "Аниме: власть, города и большие планы",
+        description: "333 аниме об управлении владениями, политике и экономике. Итоговые средние оценки политики, рейтинги AniList, фильтр по баллу и личные отметки о просмотре.",
+        file: "исследования/Поиск политических аниме.html",
+        topic: "Аниме"
+      },
+      {
+        title: "ИграМечты: конкуренты и развитие",
+        description: "Сравнение ИграМечты с Tabletop Creator и 20 альтернативами. Возможности сервисов, пробелы продукта и предложения по развитию, включая Cozy Quick Packs.",
+        file: "исследования/ИграМечты/competitive-research.html",
+        topic: "Инструменты геймдизайна",
+        project: "ИграМечты"
+      },
+      {
+        title: "Короткие свойства и значки Архитеона",
+        description: "Приёмы девяти игр для коротких формулировок и значков. Исследование и таблица вариантов переработки всех 258 свойств Архитеона.",
+        file: "исследования/Короткие свойства Архитеона/index.html",
+        topic: "Настольные игры",
+        project: "Архитеон"
+      },
+      {
+        title: "План продвижения Архитеона",
+        description: "Стратегия продвижения настольной игры: игры-ориентиры, сообщества, клубы, рекламные площадки и распределение бюджета.",
+        file: "исследования/План продвижения Архитеона.html",
+        topic: "Продвижение",
+        project: "Архитеон"
+      },
+      {
+        title: "Исследование лучших игр Fire Emblem",
+        description: "Какие части серии лидируют по продажам, оценкам критиков и отзывам игроков. Сравнение показателей и ограничения источников.",
+        file: "исследования/Исследование лучших игр Fire Emblem.html",
+        topic: "Видеоигры",
+        project: "Pixel Strategic Game"
+      },
+      {
+        title: "Продажи пиксельных игр",
+        description: "Коммерческие результаты 12 похожих игр: официальные рубежи продаж, платформы, выручка и различия между доступными метриками.",
+        file: "исследования/Продажи пиксельных игр.html",
+        topic: "Видеоигры",
+        project: "Pixel Strategic Game"
+      },
+      {
+        title: "Альтернативы ETL редакторов",
+        description: "Сравнение инструментов обработки данных: Hop, NiFi, KNIME, Loginom, EasyMorph и другие. Возможности API, Python и визуальных редакторов.",
+        file: "исследования/Альтернативы ETL редакторов.html",
+        topic: "Обработка данных"
+      },
+      {
+        title: "Навыки Codex для полного цикла PSG",
+        description: "Конкретные навыки геймдизайна, диалогов, канона, баланса, аналитики и автотестов. Карта работ до выпуска, разбор SKILL.md, версий и ограничений; справочник графики, Godot MCP и подключений. Без установки.",
+        file: "исследования/Инструменты Codex для PSG/index.html",
+        topic: "Инструменты разработки",
+        project: "Pixel Strategic Game"
+      },
+      {
+        title: "Пошаговые RPG: дизайн и материалы для PSG",
+        description: "Dark Deity I–II, Triangle Strategy и Octopath Traveler II: замыслы авторов, критика практиков, карты, роли, баланс, диалоги, аналитика и QA. Лекции, книги, приоритеты Codex и три круга взаимной критики. Без установки и запуска игр.",
+        file: "исследования/Пошаговые RPG — дизайн для PSG/index.html",
+        topic: "Геймдизайн",
+        project: "Pixel Strategic Game"
+      }
+    ];
+  </script>
+
+  <style>
+    :root {
+      --paper: #f4f3ee;
+      --white: #fffefa;
+      --ink: #222e2b;
+      --muted: #626e67;
+      --line: #dcded5;
+      --green: #285c4a;
+      --soft: #e8eee6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.6 "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input, select { font: inherit; }
+    button, a, input { -webkit-tap-highlight-color: transparent; }
+    button { cursor: pointer; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid #639b83; outline-offset: 5px; }
+    [hidden] { display: none !important; }
+    .shell { width: min(1320px, calc(100% - 96px)); margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 600; }
+    .brand-icon { display: flex; gap: 3px; align-items: center; height: 25px; }
+    .brand-icon i { display: block; height: 19px; width: 5px; background: var(--green); border-radius: 1px; }
+    .brand-icon i:last-child { height: 23px; transform: rotate(-13deg); margin-left: 2px; }
+    .local-note { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+    .local-note::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #64836d; }
+    .intro { padding: 48px 0 35px; }
+    .eyebrow { color: var(--green); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { font: 400 clamp(34px, 4vw, 52px)/1.15 Georgia, "Times New Roman", serif; letter-spacing: -.035em; margin: 14px 0 15px; }
+    .intro p { color: var(--muted); margin: 0; max-width: 650px; font-size: 16px; }
+    .toolbar { display: flex; align-items: center; gap: 20px; justify-content: space-between; margin-bottom: 25px; }
+    .search { position: relative; flex: 1; max-width: 470px; }
+    .search svg { position: absolute; left: 17px; top: 17px; width: 19px; height: 19px; color: var(--muted); pointer-events: none; }
+    .search input {
+      display: block; width: 100%; height: 53px; padding: 0 18px 0 47px;
+      background: var(--white); border: 1px solid var(--line); border-radius: 10px; color: var(--ink);
+    }
+    .search input::placeholder { color: #81887f; }
+    .filters { display: flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 10px; }
+    .filter { border: 0; background: transparent; padding: 8px 13px; border-radius: 6px; color: var(--muted); font-size: 13px; white-space: nowrap; }
+    .filter[aria-pressed="true"] { background: var(--green); color: white; }
+    .filter:hover:not([aria-pressed="true"]) { color: var(--green); background: var(--soft); }
+    .list-head { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 14px; color: var(--muted); font-size: 12px; }
+    .list-head h2 { margin: 0; font-size: 12px; font-weight: 500; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: stretch; }
+    .card {
+      --accent: #54775d; --tint: #eaf0e6;
+      display: flex; flex-direction: column; min-width: 0;
+      border: 1px solid var(--line); border-radius: 12px; background: var(--white);
+      overflow: hidden; transition: box-shadow .18s, border-color .18s;
+    }
+    .card:nth-child(3n + 2) { --accent: #9b7049; --tint: #f2ebe1; }
+    .card:nth-child(3n + 3) { --accent: #7e749a; --tint: #eeebf4; }
+    .card:hover { border-color: #b8c4b8; box-shadow: 0 8px 25px #203b2910; }
+    .card-link { display: flex; flex-direction: column; flex: 1; padding: 25px 26px 21px; text-decoration: none; border-top: 4px solid var(--accent); }
+    .card-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 28px; }
+    .topic { color: var(--accent); background: var(--tint); padding: 4px 9px; font-size: 11px; font-weight: 600; border-radius: 5px; }
+    .number { color: #949b91; font-size: 12px; font-variant-numeric: tabular-nums; }
+    .card h3 { font: 400 27px/1.22 Georgia, "Times New Roman", serif; letter-spacing: -.025em; margin: 0 0 17px; overflow-wrap: anywhere; }
+    .description { margin: 0 0 30px; color: var(--muted); font-size: 14px; line-height: 1.75; }
+    .open-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: auto; color: var(--green); font-size: 13px; font-weight: 600; }
+    .open-arrow { font-size: 22px; line-height: 1; font-weight: 400; transition: transform .18s; }
+    .card-link:hover .open-arrow { transform: translate(2px, -2px); }
+    .card-foot { padding: 14px 26px; border-top: 1px solid #e8e9e1; display: grid; gap: 12px; }
+    .project-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: -3px 0 24px; }
+    .project-filter { border: 1px solid var(--line); border-radius: 20px; padding: 6px 13px; background: transparent; color: var(--muted); font-size: 12px; }
+    .project-filter[aria-pressed="true"] { background: var(--soft); border-color: #a0b8a5; color: var(--green); }
+    .project-filter span { margin-left: 7px; opacity: .65; }
+    .card-controls { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+    .field-label { display: grid; gap: 5px; color: var(--muted); font-size: 11px; min-width: 0; }
+    .field-label select { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 6px; padding: 7px 6px; color: var(--ink); background: var(--white); font-size: 12px; }
+    .reading-progress { margin: 0; min-height: 18px; color: var(--muted); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .card[data-status="reading"] { border-color: #8eaf99; }
+    .project-dialog { width: min(440px, calc(100% - 36px)); padding: 28px; border: 1px solid var(--line); border-radius: 13px; background: var(--white); color: var(--ink); }
+    .project-dialog::backdrop { background: #10251c70; }
+    .project-dialog h2 { font: 28px/1.2 Georgia, serif; margin: 0 0 20px; }
+    .project-dialog input { width: 100%; padding: 10px 12px; margin-top: 7px; border: 1px solid var(--line); border-radius: 7px; color: var(--ink); background: white; }
+    .dialog-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; }
+    .dialog-actions button, .reader-button { border: 1px solid var(--line); background: var(--white); color: var(--green); border-radius: 7px; padding: 8px 12px; font-size: 13px; text-decoration: none; }
+    .dialog-actions .primary { background: var(--green); color: white; border-color: var(--green); }
+    .reader { position: fixed; inset: 0; z-index: 100; background: var(--paper); display: grid; grid-template-rows: auto minmax(0, 1fr); }
+    .reader-bar { display: flex; align-items: center; gap: 15px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: var(--white); flex-wrap: wrap; }
+    .reader-info { flex: 1; min-width: 170px; }
+    .reader-title { margin: 0; font-size: 14px; line-height: 1.35; font-weight: 600; }
+    .reader-position { margin: 3px 0 0; color: var(--muted); font-size: 11px; }
+    .reader-controls { display: flex; align-items: center; gap: 12px; }
+    .reader-controls-inner { width: 100%; }
+    .reader-controls .field-label { min-width: 120px; }
+    .reader-tools { display: flex; align-items: center; gap: 9px; }
+    .reader-tools a { font-size: 12px; color: var(--muted); }
+
+    .reader.compact-reader .reader-bar { padding: 6px 20px; gap: 12px; }
+    .reader.compact-reader .reader-position:not(.reader-alert) { display: none; }
+    .reader.compact-reader .reader-controls .field-label { font-size: 0; gap: 0; }
+    .reader.compact-reader .reader-controls .field-label select { font-size: 12px; }
+    .reader.compact-reader .reader-button { padding: 6px 10px; }
+    .reader-frame { min-height: 0; position: relative; }
+    .reader-frame iframe { display: block; width: 100%; height: 100%; border: 0; background: var(--white); }
+    body.reader-open { overflow: hidden; }
+    .read-button { display: inline-flex; gap: 9px; align-items: center; background: transparent; border: 0; padding: 3px 0; color: var(--muted); font-size: 12px; text-align: left; }
+    .check { display: inline-flex; justify-content: center; align-items: center; width: 16px; height: 16px; border: 1px solid #b8c3b6; border-radius: 4px; color: transparent; font-size: 12px; }
+    .read-button[aria-pressed="true"] { color: var(--green); }
+    .read-button[aria-pressed="true"] .check { color: white; background: var(--green); border-color: var(--green); }
+    .empty { text-align: center; padding: 55px 20px; border: 1px dashed #cbd1c6; border-radius: 12px; }
+    .empty h3 { margin: 0 0 8px; font: 26px/1.3 Georgia, serif; }
+    .empty p { margin: 0; color: var(--muted); font-size: 14px; }
+    footer { margin: 40px 0 30px; border-top: 1px solid var(--line); padding-top: 20px; color: var(--muted); font-size: 12px; }
+    .guide summary { width: fit-content; cursor: pointer; font-size: 13px; color: var(--green); }
+    .guide-content { margin-top: 17px; padding: 21px 24px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); max-width: 760px; font-size: 13px; }
+    .guide ol { padding-left: 21px; margin: 0 0 15px; }
+    .guide li + li { margin-top: 7px; }
+    code { font-family: Consolas, monospace; font-size: .95em; }
+    pre { color: var(--ink); background: var(--paper); border-radius: 7px; padding: 16px; overflow-x: auto; line-height: 1.7; margin: 12px 0; }
+    .guide-content p { margin: 12px 0 0; }
+    .footer-note { display: flex; justify-content: space-between; gap: 15px; margin-top: 23px; font-size: 11px; color: #7b8479; }
+    .storage-note { margin: 18px 0 0; color: #80613e; font-size: 12px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    @media (max-width: 1050px) {
+      .shell { width: calc(100% - 56px); }
+      .toolbar { align-items: stretch; flex-direction: column; gap: 13px; }
+      .search { max-width: none; }
+      .filters { width: fit-content; }
+      .grid { gap: 16px; }
+      .card-link { padding: 22px 20px 20px; }
+      .card h3 { font-size: 24px; }
+      .card-foot { padding: 12px 20px; }
+    }
+    @media (max-width: 850px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 580px) {
+      .shell { width: calc(100% - 36px); }
+      .topbar { padding: 21px 0; }
+      .local-note { font-size: 0; }
+      .intro { padding: 32px 0 27px; }
+      .intro p { font-size: 14px; }
+      .grid { grid-template-columns: 1fr; }
+      .filters { width: 100%; }
+      .filter { flex: 1; padding: 8px 9px; font-size: 12px; }
+      .card-meta { margin-bottom: 20px; }
+      .card h3 { font-size: 28px; }
+      .description { margin-bottom: 23px; }
+      .footer-note { flex-direction: column; gap: 5px; }
+      .guide-content { padding: 17px; }
+      .reader-bar { padding: 10px 12px; gap: 10px; }
+      .reader-info { min-width: 140px; }
+      .reader-controls { width: 100%; }
+      .reader-controls .field-label { flex: 1; min-width: 0; }
+      .reader-tools { margin-left: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <div class="shell" id="catalog-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>Личная библиотека</div>
+      <span class="local-note">Локальная коллекция</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="eyebrow">Собрано в одном месте</div>
+        <h1 id="page-title">Каталог исследований</h1>
+        <p>Найти нужное, выбрать следующее, вернуться к интересному.</p>
+      </section>
+
+      <div class="toolbar">
+        <div class="search">
+          <label class="sr-only" for="search">Поиск по названию, описанию и теме</label>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10.8" cy="10.8" r="7.3"/><path d="m16.2 16.2 4.3 4.3"/></svg>
+          <input id="search" type="search" placeholder="Найти исследование…" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="Фильтр по прочитанному">
+          <button class="filter" data-filter="all" aria-pressed="true" type="button">Все</button>
+          <button class="filter" data-filter="unread" aria-pressed="false" type="button">Непрочитанные</button>
+          <button class="filter" data-filter="reading" aria-pressed="false" type="button">Читаю</button>
+          <button class="filter" data-filter="read" aria-pressed="false" type="button">Прочитанные</button>
+        </div>
+      </div>
+
+      <div class="project-filters" id="project-filters" role="group" aria-label="Фильтр по проекту"></div>
+
+      <div class="list-head"><h2 id="result-count" aria-live="polite"></h2><span id="read-count"></span></div>
+      <section class="grid" id="catalog" aria-label="Исследования"></section>
+      <div class="empty" id="empty" hidden><h3 id="empty-title">Ничего не нашлось</h3><p id="empty-text">Попробуйте другой запрос или выберите «Все».</p></div>
+      <p class="storage-note" id="storage-note" hidden>Браузер не разрешил сохранять данные. Проекты, статусы и место чтения будут доступны до закрытия страницы.</p>
+      <noscript><p>Включите JavaScript для поиска и карточек. Файлы исследований также доступны в папке «исследования» рядом с каталогом.</p></noscript>
+    </main>
+
+    <footer>
+      <details class="guide">
+        <summary>Как добавить исследование</summary>
+        <div class="guide-content">
+          <ol>
+            <li>Сохраните HTML-файл в папку <code>исследования</code> рядом с каталогом. Если у него есть отдельная папка с картинками или другими ресурсами, перенесите её вместе с файлом.</li>
+            <li>Откройте <code>index.html</code> в текстовом редакторе. В начале файла найдите список <code>RESEARCHES</code> и добавьте запись по образцу ниже. Разделяйте записи запятыми.</li>
+            <li>Сохраните файл и обновите страницу каталога.</li>
+          </ol>
+          <pre><code>{
+  title: "Название исследования",
+  description: "Краткое описание: о чём исследование.",
+  file: "исследования/Моё новое исследование.html",
+  topic: "Тема",
+  project: "Название проекта"
+},</code></pre>
+          <p>Поля <code>topic</code> и <code>project</code> можно убрать. Проект также выбирается на карточке; пункт «Новый проект…» добавляет свой вариант. Путь в <code>file</code> должен совпадать с именем файла; используйте прямую косую черту <code>/</code>. Кавычки внутри текста записывайте как <code>\"</code> или заменяйте на «ёлочки».</p>
+          <p>Для автоматической закладки добавьте перед <code>&lt;/body&gt;</code> нового исследования строку ниже. Если файл лежит во вложенной папке, добавьте ещё одно <code>../</code> к пути. У всех текущих исследований закладки уже подключены.</p>
+          <pre><code>&lt;script defer src="../assets/reader-bridge.js"&gt;&lt;/script&gt;</code></pre>
+        </div>
+      </details>
+      <div class="footer-note"><span>Проекты, статусы и закладки сохраняются в этом браузере.</span><span>Место чтения сохраняется при просмотре внутри каталога.</span></div>
+    </footer>
+  </div>
+
+  <section class="reader" id="reader" hidden aria-label="Чтение исследования">
+    <header class="reader-bar">
+      <a class="reader-button" id="reader-back" href="#catalog">← Каталог</a>
+      <div class="reader-info"><h2 class="reader-title" id="reader-title"></h2><p class="reader-position" id="reader-position" aria-live="polite">Открываю исследование…</p></div>
+      <div class="reader-controls" id="reader-controls"></div>
+      <div class="reader-tools"><button class="reader-button" id="reader-reset" type="button">Сначала</button><a id="reader-original" target="_blank" rel="noopener" title="Отдельный файл открывается без сохранения места в каталоге">Открыть отдельно ↗</a></div>
+    </header>
+    <div class="reader-frame" id="reader-frame"></div>
+  </section>
+
+  <dialog class="project-dialog" id="project-dialog">
+    <form id="project-form">
+      <h2>Новый проект</h2>
+      <label class="field-label" for="project-name">Название проекта<input id="project-name" name="project" maxlength="80" required autocomplete="off"></label>
+      <div class="dialog-actions"><button id="project-cancel" type="button">Отмена</button><button class="primary" type="submit">Добавить</button></div>
+    </form>
+  </dialog>
+
+  <script defer src="assets/catalog.js"></script>
+</body>
+</html>

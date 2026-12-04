@@ -1,0 +1,643 @@
+{
+  "date": "2026-11-25",
+  "task": 1013,
+  "status": "OWNER_APPROVED_PROJECT_RECONSTRUCTION_NOT_ORIGINAL_FORMULA",
+  "formula": {
+    "base_percent": "100 * R / (R + L*L + 29*L + 110)",
+    "with_additive_bonus_percent": "clamp(base_percent + B, 0, 100)",
+    "R": "Nonnegative effective CriticalRating after rating modifiers, not Frenzy/Stability/Knowledge themselves.",
+    "L": "Own persistent character level; design choice, not original getter recovery.",
+    "B": "Sum of applicable direct additive percentage-point bonuses for the relevant physical or magical critical channel. Other original modifier operations must retain their semantics; multiplicative effects are not silently relabelled as additive.",
+    "coefficient_origin": "Leading quadratic coefficient fixed to 1 as a design simplification. Coefficients 29 and 110 fitted to the historical PC17 and PC45 rounding intervals. Not recovered native constants.",
+    "applicable_classes": [
+      "guardian",
+      "berserker",
+      "assassin",
+      "ranger",
+      "mage",
+      "paladin"
+    ],
+    "domain": "Levels 1 through 50; all numeric operations before display rounding.",
+    "floor_scope": "The accepted base rating formula returns zero at R=0. An extra donor one-percent minimum is not part of this rating term. Applicable direct bonuses are separate.",
+    "crit_damage_scope": "Critical damage multiplier is independent and unchanged."
+  },
+  "observations_and_predictions": [
+    {
+      "class_name": "guardian",
+      "level": 17,
+      "rating": 33,
+      "observed_percent": 3.57,
+      "assumed_direct_bonus_pp": 0,
+      "prediction_unrounded_percent": 3.5675675675675675,
+      "prediction_display_percent": 3.57,
+      "residual_pp": -0.0024324324324322966,
+      "evidence_status": "historical_steam_observed",
+      "source": "https://www.youtube.com/watch?v=I0jaQd47IVQ&t=2302s"
+    },
+    {
+      "class_name": "ranger",
+      "level": 45,
+      "rating": 91,
+      "observed_percent": 2.58,
+      "assumed_direct_bonus_pp": 0,
+      "prediction_unrounded_percent": 2.5771736052109886,
+      "prediction_display_percent": 2.58,
+      "residual_pp": -0.002826394789011477,
+      "evidence_status": "historical_steam_observed",
+      "source": "https://www.youtube.com/watch?v=um3gM-hc1k0&t=538s"
+    },
+    {
+      "class_name": "berserker",
+      "level": 45,
+      "rating": 211,
+      "observed_percent": 5.78,
+      "assumed_direct_bonus_pp": 0,
+      "prediction_unrounded_percent": 5.779238564776773,
+      "prediction_display_percent": 5.78,
+      "residual_pp": -0.000761435223227025,
+      "evidence_status": "historical_steam_observed",
+      "source": "https://www.youtube.com/watch?v=fYaiyznO-Ok&t=141s"
+    },
+    {
+      "class_name": "assassin",
+      "level": 45,
+      "rating": 270,
+      "observed_percent": 9.28,
+      "assumed_direct_bonus_pp": 2,
+      "prediction_unrounded_percent": 9.277628032345014,
+      "prediction_display_percent": 9.28,
+      "residual_pp": -0.002371967654985596,
+      "evidence_status": "conditional_bonus_attribution",
+      "source": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=196s"
+    },
+    {
+      "class_name": "paladin",
+      "level": 17,
+      "rating": 18,
+      "observed_percent": 1.98,
+      "assumed_direct_bonus_pp": 0,
+      "prediction_unrounded_percent": 1.978021978021978,
+      "prediction_display_percent": 1.98,
+      "residual_pp": -0.001978021978021882,
+      "evidence_status": "cbt2_2015_cross_version_consistency_only",
+      "source": "https://www.youtube.com/watch?v=DvsZPPEoUIc&t=334s"
+    },
+    {
+      "class_name": "paladin",
+      "level": 45,
+      "rating": 95,
+      "observed_percent": null,
+      "assumed_direct_bonus_pp": 0,
+      "prediction_unrounded_percent": 2.6874115983026874,
+      "prediction_display_percent": 2.69,
+      "residual_pp": null,
+      "evidence_status": "rating_only_prediction",
+      "source": "https://www.youtube.com/watch?v=riaZPTCzRfg&t=5868s"
+    },
+    {
+      "class_name": "mage",
+      "level": 45,
+      "rating": 226,
+      "observed_percent": null,
+      "assumed_direct_bonus_pp": 0,
+      "prediction_unrounded_percent": 6.164757228587016,
+      "prediction_display_percent": 6.16,
+      "residual_pp": null,
+      "evidence_status": "rating_only_prediction",
+      "source": "https://www.youtube.com/watch?v=34nLfpaF-Gw&t=422s"
+    },
+    {
+      "class_name": "mage",
+      "level": 35,
+      "rating": 202,
+      "observed_percent": null,
+      "assumed_direct_bonus_pp": 0,
+      "prediction_unrounded_percent": 7.915360501567398,
+      "prediction_display_percent": 7.92,
+      "residual_pp": null,
+      "evidence_status": "rating_only_2016_prediction",
+      "source": "https://www.youtube.com/watch?v=vr4bvQVXPlw&t=59s"
+    },
+    {
+      "class_name": "mage",
+      "level": 31,
+      "rating": 59,
+      "observed_percent": null,
+      "assumed_direct_bonus_pp": 0,
+      "prediction_unrounded_percent": 2.9078363725973384,
+      "prediction_display_percent": 2.91,
+      "residual_pp": null,
+      "evidence_status": "rating_only_prediction",
+      "source": "https://www.youtube.com/watch?v=fdL8xUDb2ZA&t=22s"
+    }
+  ],
+  "level_curve": [
+    {
+      "level": 1,
+      "K": 140,
+      "rating100_percent": 41.67,
+      "rating200_percent": 58.82,
+      "rating500_percent": 78.12
+    },
+    {
+      "level": 2,
+      "K": 172,
+      "rating100_percent": 36.76,
+      "rating200_percent": 53.76,
+      "rating500_percent": 74.4
+    },
+    {
+      "level": 3,
+      "K": 206,
+      "rating100_percent": 32.68,
+      "rating200_percent": 49.26,
+      "rating500_percent": 70.82
+    },
+    {
+      "level": 4,
+      "K": 242,
+      "rating100_percent": 29.24,
+      "rating200_percent": 45.25,
+      "rating500_percent": 67.39
+    },
+    {
+      "level": 5,
+      "K": 280,
+      "rating100_percent": 26.32,
+      "rating200_percent": 41.67,
+      "rating500_percent": 64.1
+    },
+    {
+      "level": 6,
+      "K": 320,
+      "rating100_percent": 23.81,
+      "rating200_percent": 38.46,
+      "rating500_percent": 60.98
+    },
+    {
+      "level": 7,
+      "K": 362,
+      "rating100_percent": 21.65,
+      "rating200_percent": 35.59,
+      "rating500_percent": 58.0
+    },
+    {
+      "level": 8,
+      "K": 406,
+      "rating100_percent": 19.76,
+      "rating200_percent": 33.0,
+      "rating500_percent": 55.19
+    },
+    {
+      "level": 9,
+      "K": 452,
+      "rating100_percent": 18.12,
+      "rating200_percent": 30.67,
+      "rating500_percent": 52.52
+    },
+    {
+      "level": 10,
+      "K": 500,
+      "rating100_percent": 16.67,
+      "rating200_percent": 28.57,
+      "rating500_percent": 50.0
+    },
+    {
+      "level": 11,
+      "K": 550,
+      "rating100_percent": 15.38,
+      "rating200_percent": 26.67,
+      "rating500_percent": 47.62
+    },
+    {
+      "level": 12,
+      "K": 602,
+      "rating100_percent": 14.25,
+      "rating200_percent": 24.94,
+      "rating500_percent": 45.37
+    },
+    {
+      "level": 13,
+      "K": 656,
+      "rating100_percent": 13.23,
+      "rating200_percent": 23.36,
+      "rating500_percent": 43.25
+    },
+    {
+      "level": 14,
+      "K": 712,
+      "rating100_percent": 12.32,
+      "rating200_percent": 21.93,
+      "rating500_percent": 41.25
+    },
+    {
+      "level": 15,
+      "K": 770,
+      "rating100_percent": 11.49,
+      "rating200_percent": 20.62,
+      "rating500_percent": 39.37
+    },
+    {
+      "level": 16,
+      "K": 830,
+      "rating100_percent": 10.75,
+      "rating200_percent": 19.42,
+      "rating500_percent": 37.59
+    },
+    {
+      "level": 17,
+      "K": 892,
+      "rating100_percent": 10.08,
+      "rating200_percent": 18.32,
+      "rating500_percent": 35.92
+    },
+    {
+      "level": 18,
+      "K": 956,
+      "rating100_percent": 9.47,
+      "rating200_percent": 17.3,
+      "rating500_percent": 34.34
+    },
+    {
+      "level": 19,
+      "K": 1022,
+      "rating100_percent": 8.91,
+      "rating200_percent": 16.37,
+      "rating500_percent": 32.85
+    },
+    {
+      "level": 20,
+      "K": 1090,
+      "rating100_percent": 8.4,
+      "rating200_percent": 15.5,
+      "rating500_percent": 31.45
+    },
+    {
+      "level": 21,
+      "K": 1160,
+      "rating100_percent": 7.94,
+      "rating200_percent": 14.71,
+      "rating500_percent": 30.12
+    },
+    {
+      "level": 22,
+      "K": 1232,
+      "rating100_percent": 7.51,
+      "rating200_percent": 13.97,
+      "rating500_percent": 28.87
+    },
+    {
+      "level": 23,
+      "K": 1306,
+      "rating100_percent": 7.11,
+      "rating200_percent": 13.28,
+      "rating500_percent": 27.69
+    },
+    {
+      "level": 24,
+      "K": 1382,
+      "rating100_percent": 6.75,
+      "rating200_percent": 12.64,
+      "rating500_percent": 26.57
+    },
+    {
+      "level": 25,
+      "K": 1460,
+      "rating100_percent": 6.41,
+      "rating200_percent": 12.05,
+      "rating500_percent": 25.51
+    },
+    {
+      "level": 26,
+      "K": 1540,
+      "rating100_percent": 6.1,
+      "rating200_percent": 11.49,
+      "rating500_percent": 24.51
+    },
+    {
+      "level": 27,
+      "K": 1622,
+      "rating100_percent": 5.81,
+      "rating200_percent": 10.98,
+      "rating500_percent": 23.56
+    },
+    {
+      "level": 28,
+      "K": 1706,
+      "rating100_percent": 5.54,
+      "rating200_percent": 10.49,
+      "rating500_percent": 22.67
+    },
+    {
+      "level": 29,
+      "K": 1792,
+      "rating100_percent": 5.29,
+      "rating200_percent": 10.04,
+      "rating500_percent": 21.82
+    },
+    {
+      "level": 30,
+      "K": 1880,
+      "rating100_percent": 5.05,
+      "rating200_percent": 9.62,
+      "rating500_percent": 21.01
+    },
+    {
+      "level": 31,
+      "K": 1970,
+      "rating100_percent": 4.83,
+      "rating200_percent": 9.22,
+      "rating500_percent": 20.24
+    },
+    {
+      "level": 32,
+      "K": 2062,
+      "rating100_percent": 4.63,
+      "rating200_percent": 8.84,
+      "rating500_percent": 19.52
+    },
+    {
+      "level": 33,
+      "K": 2156,
+      "rating100_percent": 4.43,
+      "rating200_percent": 8.49,
+      "rating500_percent": 18.83
+    },
+    {
+      "level": 34,
+      "K": 2252,
+      "rating100_percent": 4.25,
+      "rating200_percent": 8.16,
+      "rating500_percent": 18.17
+    },
+    {
+      "level": 35,
+      "K": 2350,
+      "rating100_percent": 4.08,
+      "rating200_percent": 7.84,
+      "rating500_percent": 17.54
+    },
+    {
+      "level": 36,
+      "K": 2450,
+      "rating100_percent": 3.92,
+      "rating200_percent": 7.55,
+      "rating500_percent": 16.95
+    },
+    {
+      "level": 37,
+      "K": 2552,
+      "rating100_percent": 3.77,
+      "rating200_percent": 7.27,
+      "rating500_percent": 16.38
+    },
+    {
+      "level": 38,
+      "K": 2656,
+      "rating100_percent": 3.63,
+      "rating200_percent": 7.0,
+      "rating500_percent": 15.84
+    },
+    {
+      "level": 39,
+      "K": 2762,
+      "rating100_percent": 3.49,
+      "rating200_percent": 6.75,
+      "rating500_percent": 15.33
+    },
+    {
+      "level": 40,
+      "K": 2870,
+      "rating100_percent": 3.37,
+      "rating200_percent": 6.51,
+      "rating500_percent": 14.84
+    },
+    {
+      "level": 41,
+      "K": 2980,
+      "rating100_percent": 3.25,
+      "rating200_percent": 6.29,
+      "rating500_percent": 14.37
+    },
+    {
+      "level": 42,
+      "K": 3092,
+      "rating100_percent": 3.13,
+      "rating200_percent": 6.08,
+      "rating500_percent": 13.92
+    },
+    {
+      "level": 43,
+      "K": 3206,
+      "rating100_percent": 3.02,
+      "rating200_percent": 5.87,
+      "rating500_percent": 13.49
+    },
+    {
+      "level": 44,
+      "K": 3322,
+      "rating100_percent": 2.92,
+      "rating200_percent": 5.68,
+      "rating500_percent": 13.08
+    },
+    {
+      "level": 45,
+      "K": 3440,
+      "rating100_percent": 2.82,
+      "rating200_percent": 5.49,
+      "rating500_percent": 12.69
+    },
+    {
+      "level": 46,
+      "K": 3560,
+      "rating100_percent": 2.73,
+      "rating200_percent": 5.32,
+      "rating500_percent": 12.32
+    },
+    {
+      "level": 47,
+      "K": 3682,
+      "rating100_percent": 2.64,
+      "rating200_percent": 5.15,
+      "rating500_percent": 11.96
+    },
+    {
+      "level": 48,
+      "K": 3806,
+      "rating100_percent": 2.56,
+      "rating200_percent": 4.99,
+      "rating500_percent": 11.61
+    },
+    {
+      "level": 49,
+      "K": 3932,
+      "rating100_percent": 2.48,
+      "rating200_percent": 4.84,
+      "rating500_percent": 11.28
+    },
+    {
+      "level": 50,
+      "K": 4060,
+      "rating100_percent": 2.4,
+      "rating200_percent": 4.69,
+      "rating500_percent": 10.96
+    }
+  ],
+  "level50_examples": [
+    {
+      "rating": 0,
+      "base_percent": 0
+    },
+    {
+      "rating": 50,
+      "base_percent": 1.22
+    },
+    {
+      "rating": 100,
+      "base_percent": 2.4
+    },
+    {
+      "rating": 200,
+      "base_percent": 4.69
+    },
+    {
+      "rating": 300,
+      "base_percent": 6.88
+    },
+    {
+      "rating": 500,
+      "base_percent": 10.96
+    },
+    {
+      "rating": 1000,
+      "base_percent": 19.76
+    }
+  ],
+  "six_class_same_input_control": [
+    {
+      "class_name": "guardian",
+      "level": 50,
+      "rating": 300,
+      "base_percent": 6.88,
+      "status": "arithmetic_example_not_measured_character"
+    },
+    {
+      "class_name": "berserker",
+      "level": 50,
+      "rating": 300,
+      "base_percent": 6.88,
+      "status": "arithmetic_example_not_measured_character"
+    },
+    {
+      "class_name": "assassin",
+      "level": 50,
+      "rating": 300,
+      "base_percent": 6.88,
+      "status": "arithmetic_example_not_measured_character"
+    },
+    {
+      "class_name": "ranger",
+      "level": 50,
+      "rating": 300,
+      "base_percent": 6.88,
+      "status": "arithmetic_example_not_measured_character"
+    },
+    {
+      "class_name": "mage",
+      "level": 50,
+      "rating": 300,
+      "base_percent": 6.88,
+      "status": "arithmetic_example_not_measured_character"
+    },
+    {
+      "class_name": "paladin",
+      "level": 50,
+      "rating": 300,
+      "base_percent": 6.88,
+      "status": "arithmetic_example_not_measured_character"
+    }
+  ],
+  "unidentifiability": {
+    "alternative_formula": "K(L)=3440*(L/45)^alpha",
+    "alpha": 1.387727678270911,
+    "K50": 3981.5977169446883,
+    "scope": "An alternative positive curve also fits the anchors, showing level law is not uniquely identified. Intermediate and PC50 outcomes are predictions."
+  },
+  "client_channel_evidence": {
+    "source_lines": [
+      163,
+      164,
+      165,
+      166,
+      167,
+      168
+    ],
+    "physical": "CriticalChance",
+    "magical": "SpellCriticalChance",
+    "guardian_ranger_berserker_assassin_tooltip": "CriticalChance",
+    "mage_tooltip": "SpellCriticalChance",
+    "paladin_tooltip": [
+      "CriticalChance",
+      "SpellCriticalChance"
+    ],
+    "scope": "These field consumers do not establish one original backend conversion across classes."
+  },
+  "static_boundary": {
+    "level_info": "FPCLevelInfo: 60 empty records; no numeric level scaling recovered.",
+    "class_info": "FPCParameterInfo: level/add_skillpoint rows, no critical denominator.",
+    "reference_info": "Empty class adjustment rows and zero construction defaults do not establish gameplay formula.",
+    "legacy_donor": "V3 rating conversion is a different linear/floored donor rule, not the recovered original Steam curve."
+  },
+  "additional_media_review": [
+    {
+      "id": "iQIhQnTbGc8",
+      "date": "2016-02-19",
+      "pages_reviewed": 13,
+      "result": "No opened critical tooltip in reviewed storyboard frames; not an exhaustive frame review."
+    },
+    {
+      "id": "_6iVA9lIGto",
+      "date": "2015-09-24",
+      "pages_reviewed": 17,
+      "result": "No opened critical tooltip in reviewed storyboard frames; not an exhaustive frame review."
+    }
+  ],
+  "unresolved_empirical_checks": [
+    "Mage rating and SpellCriticalChance in the same controlled original state",
+    "Paladin physical and magical critical percentages in historical Steam",
+    "Independent original PC50 pair for level extrapolation",
+    "Direct-bonus and hidden fractional-rating isolation in historical observations"
+  ],
+  "source_records": [
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Crit-Screens-20261125\\critical-rating-percent-correlation.json",
+      "sha256": "99e7a83aa07eb170f4bd91052a4eb57beced2ed323a7880cee5a9afefa2e2313"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase7-original-default-sources\\generated-record-defaults.json",
+      "sha256": "66e8339b7b9b460c592b436431ded2cacb14ca7a273bcf170a00e3dc3b136a29"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-critical-conditional-inputs.json",
+      "sha256": "521794cbfb22a75a8354a8cf3b145b077fe7edecbb619233a9e0f3f8f37e16e6"
+    },
+    {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+    },
+    {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\class-skills\\player-param-property-map.json",
+      "sha256": "c22139a30126de8f9edcd352dfee111acb821fdf98f94ff264efd213eabdcf20"
+    }
+  ],
+  "restrictions": {
+    "server_changed": false,
+    "source_changed": false,
+    "game_started": false,
+    "tests_run": false,
+    "formula_installed": false
+  },
+  "previous_decision_status": "PROPOSED_RECONSTRUCTION_REQUIRES_OWNER_DECISION_NOT_ORIGINAL_FORMULA",
+  "owner_approval_date": "2026-11-26",
+  "owner_approval_record": "J:\\Relocated\\Artifacts\\Bless-Crit-Screens-20261125\\owner-critical-chance-formula-approval-20261126.json"
+}

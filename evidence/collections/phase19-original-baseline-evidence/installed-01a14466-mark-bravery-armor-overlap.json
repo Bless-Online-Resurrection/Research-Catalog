@@ -1,0 +1,408 @@
+{
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "steam_build": 3910747,
+  "issues": [
+    975,
+    942,
+    943,
+    1013
+  ],
+  "hypothetical_scenario": "Admitted 1x1 fight. No critical, shield reduction, other temporary effects, enemy immunities, parry or HP cap interference.",
+  "source_statuses": {
+    "mark": {
+      "skill": 220070,
+      "status": 261078,
+      "radius_m": 5,
+      "duration_s": 5,
+      "modifier": {
+        "armor": [
+          "percent_dec",
+          20.0
+        ]
+      }
+    },
+    "boost": {
+      "skill": 160017,
+      "status": 1430331,
+      "required_bravery_at_launch": 9,
+      "duration_s": 3,
+      "modifier": {
+        "armor": [
+          "percent_inc",
+          25.0
+        ],
+        "spell_armor": [
+          "percent_inc",
+          25.0
+        ]
+      }
+    }
+  },
+  "five_optional_opponents": [
+    {
+      "hero": "Hierionguard",
+      "base": {
+        "armor": 6338,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 65.42113955408753,
+        "hp_loss_ordinary_from_1000": 346,
+        "raw_toughness_candidate": 2227
+      },
+      "with_mark": {
+        "armor": 5070,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 60.21377672209026,
+        "hp_loss_ordinary_from_1000": 398,
+        "raw_toughness_candidate": 1910
+      }
+    },
+    {
+      "hero": "Paladin",
+      "base": {
+        "armor": 6338,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 65.42113955408753,
+        "hp_loss_ordinary_from_1000": 346,
+        "raw_toughness_candidate": 2229
+      },
+      "with_mark": {
+        "armor": 5070,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 60.21377672209026,
+        "hp_loss_ordinary_from_1000": 398,
+        "raw_toughness_candidate": 1912
+      }
+    },
+    {
+      "hero": "Bobby",
+      "base": {
+        "armor": 3725,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 52.65017667844523,
+        "hp_loss_ordinary_from_1000": 473,
+        "raw_toughness_candidate": 1165
+      },
+      "with_mark": {
+        "armor": 2980,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 47.077409162717224,
+        "hp_loss_ordinary_from_1000": 529,
+        "raw_toughness_candidate": 979
+      }
+    },
+    {
+      "hero": "MagePedik",
+      "base": {
+        "armor": 2313,
+        "spell_armor": 305,
+        "armor_reduce_candidate_percent": 40.84407557831538,
+        "hp_loss_ordinary_from_1000": 592,
+        "raw_toughness_candidate": 578
+      },
+      "with_mark": {
+        "armor": 1850,
+        "spell_armor": 305,
+        "armor_reduce_candidate_percent": 35.57692307692308,
+        "hp_loss_ordinary_from_1000": 644,
+        "raw_toughness_candidate": 462
+      }
+    },
+    {
+      "hero": "atsasin",
+      "base": {
+        "armor": 4283,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 56.11162059478579,
+        "hp_loss_ordinary_from_1000": 439,
+        "raw_toughness_candidate": 1305
+      },
+      "with_mark": {
+        "armor": 3426,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 50.560802833530104,
+        "hp_loss_ordinary_from_1000": 494,
+        "raw_toughness_candidate": 1091
+      }
+    }
+  ],
+  "guardian_overlap": [
+    {
+      "effects": "none",
+      "values": {
+        "armor": 6338,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 65.42113955408753,
+        "hp_loss_ordinary_from_1000": 346,
+        "raw_toughness_candidate": 2227
+      }
+    },
+    {
+      "effects": "mark",
+      "values": {
+        "armor": 5070,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 60.21377672209026,
+        "hp_loss_ordinary_from_1000": 398,
+        "raw_toughness_candidate": 1910
+      }
+    },
+    {
+      "effects": "bravery_boost",
+      "values": {
+        "armor": 7922,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 70.28034066713982,
+        "hp_loss_ordinary_from_1000": 297,
+        "raw_toughness_candidate": 2623
+      }
+    },
+    {
+      "effects": "mark_and_bravery_boost_additive",
+      "values": {
+        "armor": 6654,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 66.51339464214314,
+        "hp_loss_ordinary_from_1000": 335,
+        "raw_toughness_candidate": 2306
+      }
+    },
+    {
+      "effects": "mark_and_bravery_boost_multiplicative_comparison",
+      "values": {
+        "armor": 6338,
+        "spell_armor": 0,
+        "armor_reduce_candidate_percent": 65.42113955408753,
+        "hp_loss_ordinary_from_1000": 346,
+        "raw_toughness_candidate": 2227
+      }
+    }
+  ],
+  "scope_limits": [
+    "Installed physical fight consumes effective integer Armor once. ArmorReduce and Toughness values shown here are candidates for publishing.",
+    "The Armor/4 and Vitality weights for Toughness are inferred. No conversion to a probability is implied.",
+    "The overlap differentiates possible historical stacking. It is not an observed early or final Steam fight."
+  ],
+  "source_sha256": {
+    "combat_parameters.py": "21126c829b6beaec9c87e8739af8000e84982b9b423f4d2f5b3e3e9fb9bf0660",
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab"
+  },
+  "input_sha256": {
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163",
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/installed-1c0961b6-top-gear-stances-and-nodes.json": "d8ec9b6826c40354423b3c8af1db5a3a7e600f4a368c00b2888e64a0cd3bd5f5"
+  },
+  "archived_selected_aux_slots": [
+    {
+      "hero": "Hierionguard",
+      "active_stance": 140004,
+      "slots": [
+        {
+          "slot_index": 8,
+          "alias": 130002,
+          "base_skill_cid": 160002,
+          "name": "Leap",
+          "base_cooldown_s": 16.0
+        },
+        {
+          "slot_index": 9,
+          "alias": 130003,
+          "base_skill_cid": 160003,
+          "name": "Bravery Boost",
+          "base_cooldown_s": 15.0
+        },
+        {
+          "slot_index": 10,
+          "alias": 130001,
+          "base_skill_cid": 160001,
+          "name": "Guardian's Faith",
+          "base_cooldown_s": 30.0
+        },
+        {
+          "slot_index": 11,
+          "alias": 130004,
+          "base_skill_cid": 160004,
+          "name": "Iron Will",
+          "base_cooldown_s": 60.0
+        }
+      ]
+    },
+    {
+      "hero": "Rrr",
+      "active_stance": 200020,
+      "slots": [
+        {
+          "slot_index": 8,
+          "alias": 201030,
+          "base_skill_cid": 220030,
+          "name": "Unyielding Fighter",
+          "base_cooldown_s": 40.0
+        },
+        {
+          "slot_index": 9,
+          "alias": 201020,
+          "base_skill_cid": 220020,
+          "name": "Game Changer",
+          "base_cooldown_s": 40.0
+        },
+        {
+          "slot_index": 10,
+          "alias": 201010,
+          "base_skill_cid": 220010,
+          "name": "Dodge Move",
+          "base_cooldown_s": 30.0
+        },
+        {
+          "slot_index": 11,
+          "alias": 201040,
+          "base_skill_cid": 220040,
+          "name": "Veteran",
+          "base_cooldown_s": 60.0
+        }
+      ]
+    },
+    {
+      "hero": "Paladin",
+      "active_stance": 700010,
+      "slots": [
+        {
+          "slot_index": 8,
+          "alias": 701108,
+          "base_skill_cid": 760080,
+          "name": "Wrath of God",
+          "base_cooldown_s": 120.0
+        },
+        {
+          "slot_index": 9,
+          "alias": 701101,
+          "base_skill_cid": 760010,
+          "name": "Endure",
+          "base_cooldown_s": 30.0
+        },
+        {
+          "slot_index": 10,
+          "alias": 701104,
+          "base_skill_cid": 760040,
+          "name": "Resurrection",
+          "base_cooldown_s": 150.0
+        },
+        {
+          "slot_index": 11,
+          "alias": 701107,
+          "base_skill_cid": 760070,
+          "name": "Sacred Ground",
+          "base_cooldown_s": 90.0
+        }
+      ]
+    },
+    {
+      "hero": "Bobby",
+      "active_stance": 400010,
+      "slots": [
+        {
+          "slot_index": 8,
+          "alias": 4401200,
+          "base_skill_cid": 440210,
+          "name": "Locate",
+          "base_cooldown_s": 15.0
+        },
+        {
+          "slot_index": 9,
+          "alias": 4401700,
+          "base_skill_cid": 440710,
+          "name": "High-Angle Fire Stance",
+          "base_cooldown_s": 0.0
+        },
+        {
+          "slot_index": 10,
+          "alias": 4401400,
+          "base_skill_cid": 440410,
+          "name": "Barrage",
+          "base_cooldown_s": 25.0
+        },
+        {
+          "slot_index": 11,
+          "alias": 4400100,
+          "base_skill_cid": 440010,
+          "name": "Dodge Move",
+          "base_cooldown_s": 30.0
+        }
+      ]
+    },
+    {
+      "hero": "MagePedik",
+      "active_stance": 502,
+      "slots": [
+        {
+          "slot_index": 8,
+          "alias": 50001,
+          "base_skill_cid": 550010,
+          "name": "Elemental Release",
+          "base_cooldown_s": 45.0
+        },
+        {
+          "slot_index": 9,
+          "alias": 50007,
+          "base_skill_cid": 550070,
+          "name": "Elemental Armor",
+          "base_cooldown_s": 45.0
+        },
+        {
+          "slot_index": 10,
+          "alias": 50008,
+          "base_skill_cid": 550080,
+          "name": "Blink",
+          "base_cooldown_s": 25.0
+        },
+        {
+          "slot_index": 11,
+          "alias": 50006,
+          "base_skill_cid": 550060,
+          "name": "Disenchant",
+          "base_cooldown_s": 10.0
+        }
+      ]
+    },
+    {
+      "hero": "atsasin",
+      "active_stance": 300020,
+      "slots": [
+        {
+          "slot_index": 8,
+          "alias": 301010,
+          "base_skill_cid": 1320011,
+          "name": "Shadow Charge",
+          "base_cooldown_s": 30.0
+        },
+        {
+          "slot_index": 9,
+          "alias": 301020,
+          "base_skill_cid": 1320020,
+          "name": "Abrupt Dodge",
+          "base_cooldown_s": 30.0
+        },
+        {
+          "slot_index": 10,
+          "alias": 301030,
+          "base_skill_cid": 1320030,
+          "name": "Smoke Screen",
+          "base_cooldown_s": 90.0
+        },
+        {
+          "slot_index": 11,
+          "alias": 301040,
+          "base_skill_cid": 1320040,
+          "name": "Incognito",
+          "base_cooldown_s": 60.0
+        }
+      ]
+    }
+  ],
+  "mark_entry_scope": {
+    "learned": true,
+    "saved_bar": false,
+    "display_alias": 201070
+  },
+  "roster_archive_sha256": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90",
+  "aux_alias_source_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+  "aux_name_source_sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+}

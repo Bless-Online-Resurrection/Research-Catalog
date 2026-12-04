@@ -1,0 +1,190 @@
+{
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "issue": 1013,
+  "source_build": 3910747,
+  "scenario": "One ordinary PC 11 to 12 progression. No gear, status, inn, timer, or fight effects. Initial HP deficit 100, current MP 100 for mana classes.",
+  "rows": [
+    {
+      "class": "guardian",
+      "label": "Страж",
+      "hp_before": [
+        2250,
+        2350
+      ],
+      "hp_release_after": [
+        2325,
+        2425
+      ],
+      "hp_full_after_if_source_rule_used": [
+        2425,
+        2425
+      ],
+      "mp_before_in_release": null,
+      "mp_release_after": null,
+      "mp_full_after_if_source_rule_and_source_cap_used": null,
+      "max_mp_candidate_before_after": null
+    },
+    {
+      "class": "berserker",
+      "label": "Берсерк",
+      "hp_before": [
+        2125,
+        2225
+      ],
+      "hp_release_after": [
+        2200,
+        2300
+      ],
+      "hp_full_after_if_source_rule_used": [
+        2300,
+        2300
+      ],
+      "mp_before_in_release": null,
+      "mp_release_after": null,
+      "mp_full_after_if_source_rule_and_source_cap_used": null,
+      "max_mp_candidate_before_after": null
+    },
+    {
+      "class": "ranger",
+      "label": "Лучник",
+      "hp_before": [
+        1763,
+        1863
+      ],
+      "hp_release_after": [
+        1809,
+        1909
+      ],
+      "hp_full_after_if_source_rule_used": [
+        1909,
+        1909
+      ],
+      "mp_before_in_release": null,
+      "mp_release_after": null,
+      "mp_full_after_if_source_rule_and_source_cap_used": null,
+      "max_mp_candidate_before_after": null
+    },
+    {
+      "class": "mage",
+      "label": "Маг",
+      "hp_before": [
+        1786,
+        1886
+      ],
+      "hp_release_after": [
+        1855,
+        1955
+      ],
+      "hp_full_after_if_source_rule_used": [
+        1955,
+        1955
+      ],
+      "mp_before_in_release": [
+        100,
+        1100
+      ],
+      "mp_release_after": [
+        100,
+        1200
+      ],
+      "mp_full_after_if_source_rule_and_source_cap_used": [
+        532,
+        532
+      ],
+      "max_mp_candidate_before_after": [
+        504,
+        532
+      ]
+    },
+    {
+      "class": "paladin",
+      "label": "Паладин",
+      "hp_before": [
+        2250,
+        2350
+      ],
+      "hp_release_after": [
+        2325,
+        2425
+      ],
+      "hp_full_after_if_source_rule_used": [
+        2425,
+        2425
+      ],
+      "mp_before_in_release": [
+        100,
+        1100
+      ],
+      "mp_release_after": [
+        100,
+        1200
+      ],
+      "mp_full_after_if_source_rule_and_source_cap_used": [
+        168,
+        168
+      ],
+      "max_mp_candidate_before_after": [
+        168,
+        168
+      ]
+    },
+    {
+      "class": "assassin",
+      "label": "Ассасин",
+      "hp_before": [
+        1925,
+        2025
+      ],
+      "hp_release_after": [
+        1975,
+        2075
+      ],
+      "hp_full_after_if_source_rule_used": [
+        2075,
+        2075
+      ],
+      "mp_before_in_release": null,
+      "mp_release_after": null,
+      "mp_full_after_if_source_rule_and_source_cap_used": null,
+      "max_mp_candidate_before_after": null
+    }
+  ],
+  "confirmed_source_sample": {
+    "class": "paladin",
+    "hp_before": [
+      2365,
+      3450
+    ],
+    "hp_after": [
+      3525,
+      3525
+    ],
+    "mp_before": [
+      347,
+      420
+    ],
+    "mp_after": [
+      420,
+      420
+    ],
+    "recording": "https://youtu.be/FI503O7wcvs?t=707"
+  },
+  "static_failure_window": {
+    "commit_one": "StarterStore.advance commits new level, quest status and fresh skill unlocks.",
+    "yield": "StarterSession.update_quest awaits synchronization before completing status recalculation and level packet.",
+    "retry": "New session already presents the new level. Quest already rewarded. Replaying it does not traverse the qualifying transition.",
+    "existing_life_hp_mp_batch_cannot_be_reused_as_is": [
+      "expects outer transaction ownership",
+      "only permits MP debit",
+      "matches old and final cap to the same maximum"
+    ],
+    "safe_invariant": "Durable commit of new caps and balances belongs to the first effective progression award, before wire publication. Either use the quest transaction or persist recoverable idempotent work with it. Never revive through stat changes."
+  },
+  "source_sha256": {
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "starter_store.py": "8692213af1a26087d3e1073d4369569f51b1421ee3dcecb7b7522da8c7941fd1",
+    "life_store.py": "646cdad04bf00425f36deda605145f1d54e5f876b82ef7332c4ef91602ee7680",
+    "mana_store.py": "d24f80726be93e0d3029c967ccae80df7925ddc31b4538b9c1cd68a93fa5e5c2"
+  },
+  "input_sha256": "6952c36c9fb924e57232d8c5564fd3e4fb226935fd12b0f7349804c7078c557e"
+}

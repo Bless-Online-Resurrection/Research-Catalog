@@ -1,0 +1,148 @@
+{
+  "source_panel": {
+    "file": "ranger-level3-early-access-character-info.json",
+    "sha256": "fa5dc8f6729335dbf2233645de8a05113e64459c439c0aeb84e5462244825607"
+  },
+  "scope": "Chippy, Mascu Ranger level 3, Steam Early Access 2018-05-29. Candidate items from Steam 3910747.",
+  "visible_character_info": {
+    "maximum_health": 506,
+    "maximum_concentration": 100,
+    "fighting_power": 23,
+    "ability_power": 0,
+    "physical_defense": 147,
+    "magical_defense": 0,
+    "gear_score": 163
+  },
+  "equipment_curves": {
+    "light_manewind_1_upper": {
+      "id": 460033,
+      "gear_score": 21,
+      "curve_id": 345,
+      "item_level": 9,
+      "int_options": {
+        "armor": 70
+      }
+    },
+    "light_goldkey_upper": {
+      "id": 460064,
+      "gear_score": 21,
+      "curve_id": 345,
+      "item_level": 9,
+      "int_options": {
+        "armor": 70
+      }
+    },
+    "WP_2h_bow_common_10": {
+      "id": 11211001,
+      "gear_score": 121,
+      "curve_id": 999,
+      "item_level": 6,
+      "int_options": {
+        "main_weapon_min_damage": 29,
+        "main_weapon_max_damage": 60,
+        "main_weapon_attack_period": 1
+      }
+    },
+    "AR_light_upper_common_10": {
+      "id": 21410013,
+      "gear_score": 14,
+      "curve_id": 345,
+      "item_level": 6,
+      "int_options": {
+        "armor": 51
+      }
+    },
+    "AR_light_lower_common_10": {
+      "id": 21410014,
+      "gear_score": 13,
+      "curve_id": 346,
+      "item_level": 6,
+      "int_options": {
+        "armor": 48
+      }
+    },
+    "AR_light_boots_common_10": {
+      "id": 21410017,
+      "gear_score": 8,
+      "curve_id": 350,
+      "item_level": 6,
+      "int_options": {
+        "armor": 29
+      }
+    }
+  },
+  "starting_set": {
+    "items": [
+      "WP_2h_bow_common_10",
+      "AR_light_upper_common_10",
+      "AR_light_lower_common_10",
+      "AR_light_boots_common_10"
+    ],
+    "gear_score": 156,
+    "physical_defense": 128,
+    "magical_defense": 0
+  },
+  "quest_upper_alternatives": [
+    {
+      "items": [
+        "WP_2h_bow_common_10",
+        "light_manewind_1_upper",
+        "AR_light_lower_common_10",
+        "AR_light_boots_common_10"
+      ],
+      "gear_score": 163,
+      "physical_defense": 147,
+      "magical_defense": 0
+    },
+    {
+      "items": [
+        "WP_2h_bow_common_10",
+        "light_goldkey_upper",
+        "AR_light_lower_common_10",
+        "AR_light_boots_common_10"
+      ],
+      "gear_score": 163,
+      "physical_defense": 147,
+      "magical_defense": 0
+    }
+  ],
+  "same_curve_support": "Both faction quest pieces use common_lightUpper_1_ranger, level 9, Gear Score 21. Their replacement of the initial level-6 piece increases armor and Gear Score by 19 and 7. In a separate April recording the Pantera Ranger equipment chat visibly reports those two changes for the Lionsgale chest.",
+  "same_curve_support_file": "ranger-level1-3-april-growth.json",
+  "light_armor_three_piece_effect": {
+    "id": 413112,
+    "stat": "dodge_chance",
+    "operation": "inc",
+    "value": 0.012
+  },
+  "armor_source_refs": {
+    "PCInfo.xml": [
+      3045,
+      3391,
+      4021
+    ],
+    "ItemInfo.xml": [
+      11397,
+      11421,
+      39167,
+      42099,
+      42105,
+      42123,
+      87438
+    ],
+    "AbnormalStatusInfo.xml": [
+      2386,
+      2387
+    ],
+    "QuestInfo.xml": [
+      191,
+      45210
+    ]
+  },
+  "max_hp_constraint": {
+    "observed": 506,
+    "candidate_displayed_vitality_if_max_hp_equals_23_times_vitality": 22,
+    "formula_reference": "original-vitality-maxhp-comparison.json",
+    "raw_primary_values_visible": false,
+    "limits": "Gear matching reproduces the panel totals and these item curves have no direct HP or primary effects. The right Info is collapsed and the exact item IDs remain inferred. 22 is conditional on the no-offset formula and status assumptions in this early context. No level-1 or final-build primary value follows."
+  }
+}

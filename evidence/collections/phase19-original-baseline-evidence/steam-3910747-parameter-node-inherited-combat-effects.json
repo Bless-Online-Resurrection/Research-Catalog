@@ -1,0 +1,3501 @@
+{
+  "issues": [
+    1013,
+    975,
+    941,
+    942,
+    943,
+    944,
+    947,
+    948
+  ],
+  "target_build": 3910747,
+  "archive_sha": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "source_node_join": "steam-3910747-six-class-parameter-growth-nodes.json",
+  "source_node_join_sha256": "b89067643a92d7831ddeb360cd1b7d2434f96ec27d87594cbd87f540244eb6af",
+  "source_status_xml_sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+  "scope": "456 reachable parameter nodes, six classes. Only named combat-relevant fields with a displayed origin and a descendant carrying its exact operation. Excludes reward/craft/market effects and ambiguous sources.",
+  "family_count": 52,
+  "classes": {
+    "guardian": {
+      "normalized_page_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_page_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "families": [
+        {
+          "page_ordinal": 1,
+          "native_page_index": 1,
+          "field": "pvp_deal_amplification",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 103013,
+          "requires_pc": 50,
+          "requires_sp": 1,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 103013,
+              "status_cid": 1440010,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103014,
+              "status_cid": 1440011,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103015,
+              "status_cid": 1440012,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103016,
+              "status_cid": 1440013,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103017,
+              "status_cid": 1440014,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 4,
+          "naive_additive_input_from_this_family": 25.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 2,
+          "native_page_index": 2,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 103029,
+          "requires_pc": 34,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 103029,
+              "status_cid": 1440021,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103030,
+              "status_cid": 1440022,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103031,
+              "status_cid": 1440023,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103032,
+              "status_cid": 1440024,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103033,
+              "status_cid": 1440025,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103034,
+              "status_cid": 1440026,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103035,
+              "status_cid": 1440027,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103036,
+              "status_cid": 1440028,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 80.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "deal_amplification",
+          "operation": "percent_inc",
+          "value": 3.0,
+          "display_origin_cid": 103043,
+          "requires_pc": 23,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 103043,
+              "status_cid": 1440034,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103044,
+              "status_cid": 1440035,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103045,
+              "status_cid": 1440036,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103048,
+              "status_cid": 1440039,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103049,
+              "status_cid": 1440040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103050,
+              "status_cid": 1440041,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103051,
+              "status_cid": 1440042,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103052,
+              "status_cid": 1440043,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103053,
+              "status_cid": 1440044,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103054,
+              "status_cid": 1440045,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103055,
+              "status_cid": 1440046,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 10,
+          "naive_additive_input_from_this_family": 33.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 103049,
+          "requires_pc": 40,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 103049,
+              "status_cid": 1440040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103050,
+              "status_cid": 1440041,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103051,
+              "status_cid": 1440042,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103052,
+              "status_cid": 1440043,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103053,
+              "status_cid": 1440044,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103054,
+              "status_cid": 1440045,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103055,
+              "status_cid": 1440046,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 6,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "receive_deal_amplification",
+          "operation": "percent_dec",
+          "value": 10.0,
+          "display_origin_cid": 103044,
+          "requires_pc": 26,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 103044,
+              "status_cid": 1440035,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103045,
+              "status_cid": 1440036,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103048,
+              "status_cid": 1440039,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103049,
+              "status_cid": 1440040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103050,
+              "status_cid": 1440041,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103051,
+              "status_cid": 1440042,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103052,
+              "status_cid": 1440043,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103053,
+              "status_cid": 1440044,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103054,
+              "status_cid": 1440045,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103055,
+              "status_cid": 1440046,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 9,
+          "naive_additive_input_from_this_family": 100.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 103073,
+          "requires_pc": 50,
+          "requires_sp": 15,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 103073,
+              "status_cid": 1440061,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103074,
+              "status_cid": 1440062,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 1,
+          "naive_additive_input_from_this_family": 20.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 103059,
+          "requires_pc": 13,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 103059,
+              "status_cid": 1440047,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103060,
+              "status_cid": 1440048,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103061,
+              "status_cid": 1440049,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103062,
+              "status_cid": 1440050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103063,
+              "status_cid": 1440051,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103064,
+              "status_cid": 1440052,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103067,
+              "status_cid": 1440055,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103068,
+              "status_cid": 1440056,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103069,
+              "status_cid": 1440057,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103070,
+              "status_cid": 1440058,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103071,
+              "status_cid": 1440059,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103072,
+              "status_cid": 1440060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103073,
+              "status_cid": 1440061,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103074,
+              "status_cid": 1440062,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 13,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "receive_heal_amplification",
+          "operation": "percent_inc",
+          "value": 3.0,
+          "display_origin_cid": 103069,
+          "requires_pc": 45,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 103069,
+              "status_cid": 1440057,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103070,
+              "status_cid": 1440058,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103071,
+              "status_cid": 1440059,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103072,
+              "status_cid": 1440060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103073,
+              "status_cid": 1440061,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 103074,
+              "status_cid": 1440062,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 5,
+          "naive_additive_input_from_this_family": 18.0,
+          "candidate_independent_earned_input": 3.0
+        }
+      ],
+      "family_count": 8
+    },
+    "berserker": {
+      "normalized_page_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_page_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "families": [
+        {
+          "page_ordinal": 1,
+          "native_page_index": 1,
+          "field": "pvp_deal_amplification",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 241110,
+          "requires_pc": 50,
+          "requires_sp": 1,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 241110,
+              "status_cid": 221080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 241120,
+              "status_cid": 221090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 241130,
+              "status_cid": 221100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 241140,
+              "status_cid": 221110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 241150,
+              "status_cid": 221120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 4,
+          "naive_additive_input_from_this_family": 25.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 2,
+          "native_page_index": 2,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 242080,
+          "requires_pc": 34,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 242080,
+              "status_cid": 222050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 242090,
+              "status_cid": 222060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 242100,
+              "status_cid": 222070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 242110,
+              "status_cid": 222080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 242120,
+              "status_cid": 222090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 242130,
+              "status_cid": 222100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 242140,
+              "status_cid": 222110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 242150,
+              "status_cid": 222120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 80.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "deal_amplification",
+          "operation": "percent_inc",
+          "value": 3.0,
+          "display_origin_cid": 243050,
+          "requires_pc": 23,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 243050,
+              "status_cid": 223040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243060,
+              "status_cid": 223050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243070,
+              "status_cid": 223060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243080,
+              "status_cid": 223070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243090,
+              "status_cid": 223080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243100,
+              "status_cid": 223090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243110,
+              "status_cid": 223100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243120,
+              "status_cid": 223110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243130,
+              "status_cid": 223120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 8,
+          "naive_additive_input_from_this_family": 27.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 243090,
+          "requires_pc": 40,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 243090,
+              "status_cid": 223080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243100,
+              "status_cid": 223090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243110,
+              "status_cid": 223100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243120,
+              "status_cid": 223110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243130,
+              "status_cid": 223120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 4,
+          "naive_additive_input_from_this_family": 50.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "receive_deal_amplification",
+          "operation": "percent_dec",
+          "value": 3.0,
+          "display_origin_cid": 243060,
+          "requires_pc": 26,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 243060,
+              "status_cid": 223050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243070,
+              "status_cid": 223060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243080,
+              "status_cid": 223070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243090,
+              "status_cid": 223080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243100,
+              "status_cid": 223090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243110,
+              "status_cid": 223100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243120,
+              "status_cid": 223110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 243130,
+              "status_cid": 223120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 24.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 244140,
+          "requires_pc": 50,
+          "requires_sp": 15,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 244140,
+              "status_cid": 224130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244150,
+              "status_cid": 224140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 1,
+          "naive_additive_input_from_this_family": 20.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 244020,
+          "requires_pc": 13,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 244020,
+              "status_cid": 224010,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244030,
+              "status_cid": 224020,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244040,
+              "status_cid": 224030,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244050,
+              "status_cid": 224040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244060,
+              "status_cid": 224050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244070,
+              "status_cid": 224060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244080,
+              "status_cid": 224070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244090,
+              "status_cid": 224080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244100,
+              "status_cid": 224090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244110,
+              "status_cid": 224100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244120,
+              "status_cid": 224110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244130,
+              "status_cid": 224120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244140,
+              "status_cid": 224130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244150,
+              "status_cid": 224140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 13,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "parry_rating",
+          "operation": "inc",
+          "value": 40.0,
+          "display_origin_cid": 244040,
+          "requires_pc": 20,
+          "requires_sp": 0,
+          "origin_is_direct": true,
+          "origin_carries_status_operation": false,
+          "carriers": [
+            {
+              "node_cid": 244050,
+              "status_cid": 224040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244060,
+              "status_cid": 224050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244070,
+              "status_cid": 224060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244080,
+              "status_cid": 224070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244090,
+              "status_cid": 224080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244100,
+              "status_cid": 224090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244110,
+              "status_cid": 224100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244120,
+              "status_cid": 224110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244130,
+              "status_cid": 224120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244140,
+              "status_cid": 224130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244150,
+              "status_cid": 224140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 11,
+          "naive_additive_input_from_this_family": 480.0,
+          "candidate_independent_earned_input": 40.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "receive_heal_amplification",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 244100,
+          "requires_pc": 45,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 244100,
+              "status_cid": 224090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244110,
+              "status_cid": 224100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244120,
+              "status_cid": 224110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244130,
+              "status_cid": 224120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244140,
+              "status_cid": 224130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 244150,
+              "status_cid": 224140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 5,
+          "naive_additive_input_from_this_family": 60.0,
+          "candidate_independent_earned_input": 10.0
+        }
+      ],
+      "family_count": 9
+    },
+    "ranger": {
+      "normalized_page_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_page_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "families": [
+        {
+          "page_ordinal": 1,
+          "native_page_index": 0,
+          "field": "push_block_amount",
+          "operation": "inc",
+          "value": 1.0,
+          "display_origin_cid": 450080,
+          "requires_pc": 34,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 450080,
+              "status_cid": 4500080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450090,
+              "status_cid": 4500090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450100,
+              "status_cid": 4500100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450110,
+              "status_cid": 4500110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450120,
+              "status_cid": 4500120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450130,
+              "status_cid": 4500130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450140,
+              "status_cid": 4500140,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450150,
+              "status_cid": 4500150,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 8.0,
+          "candidate_independent_earned_input": 1.0
+        },
+        {
+          "page_ordinal": 1,
+          "native_page_index": 0,
+          "field": "pvp_deal_amplification",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 450110,
+          "requires_pc": 50,
+          "requires_sp": 1,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 450110,
+              "status_cid": 4500110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450120,
+              "status_cid": 4500120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450130,
+              "status_cid": 4500130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450140,
+              "status_cid": 4500140,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 450150,
+              "status_cid": 4500150,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 4,
+          "naive_additive_input_from_this_family": 25.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 2,
+          "native_page_index": 1,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 451080,
+          "requires_pc": 34,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 451080,
+              "status_cid": 4501080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 451090,
+              "status_cid": 4501090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 451100,
+              "status_cid": 4501100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 451110,
+              "status_cid": 4501110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 451120,
+              "status_cid": 4501120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 451130,
+              "status_cid": 4501130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 451140,
+              "status_cid": 4501140,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 451150,
+              "status_cid": 4501150,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 80.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 2,
+          "field": "deal_amplification",
+          "operation": "percent_inc",
+          "value": 3.0,
+          "display_origin_cid": 452050,
+          "requires_pc": 23,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 452050,
+              "status_cid": 4502050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452060,
+              "status_cid": 4502060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452070,
+              "status_cid": 4502070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452080,
+              "status_cid": 4502080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452090,
+              "status_cid": 4502090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452100,
+              "status_cid": 4502100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452110,
+              "status_cid": 4502110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452120,
+              "status_cid": 4502120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452130,
+              "status_cid": 4502130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452140,
+              "status_cid": 4502140,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452150,
+              "status_cid": 4502150,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 10,
+          "naive_additive_input_from_this_family": 33.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 2,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 452090,
+          "requires_pc": 40,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 452090,
+              "status_cid": 4502090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452100,
+              "status_cid": 4502100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452110,
+              "status_cid": 4502110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452120,
+              "status_cid": 4502120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452130,
+              "status_cid": 4502130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452140,
+              "status_cid": 4502140,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452150,
+              "status_cid": 4502150,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 6,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 2,
+          "field": "receive_deal_amplification",
+          "operation": "percent_dec",
+          "value": 3.0,
+          "display_origin_cid": 452060,
+          "requires_pc": 26,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 452060,
+              "status_cid": 4502060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452070,
+              "status_cid": 4502070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452080,
+              "status_cid": 4502080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452090,
+              "status_cid": 4502090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452100,
+              "status_cid": 4502100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452110,
+              "status_cid": 4502110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452120,
+              "status_cid": 4502120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452130,
+              "status_cid": 4502130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452140,
+              "status_cid": 4502140,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 452150,
+              "status_cid": 4502150,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 9,
+          "naive_additive_input_from_this_family": 30.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 3,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 453140,
+          "requires_pc": 50,
+          "requires_sp": 15,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 453140,
+              "status_cid": 4503140,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453150,
+              "status_cid": 4503150,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 1,
+          "naive_additive_input_from_this_family": 20.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 3,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 453020,
+          "requires_pc": 13,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 453020,
+              "status_cid": 4503020,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453030,
+              "status_cid": 4503030,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453040,
+              "status_cid": 4503040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453050,
+              "status_cid": 4503050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453060,
+              "status_cid": 4503060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453070,
+              "status_cid": 4503070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453080,
+              "status_cid": 4503080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453090,
+              "status_cid": 4503090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453100,
+              "status_cid": 4503100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453110,
+              "status_cid": 4503110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453120,
+              "status_cid": 4503120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453130,
+              "status_cid": 4503130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453140,
+              "status_cid": 4503140,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453150,
+              "status_cid": 4503150,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 13,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 3,
+          "field": "receive_heal_amplification",
+          "operation": "percent_inc",
+          "value": 2.0,
+          "display_origin_cid": 453100,
+          "requires_pc": 45,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 453100,
+              "status_cid": 4503100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453110,
+              "status_cid": 4503110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453120,
+              "status_cid": 4503120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453130,
+              "status_cid": 4503130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453140,
+              "status_cid": 4503140,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 453150,
+              "status_cid": 4503150,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 5,
+          "naive_additive_input_from_this_family": 12.0,
+          "candidate_independent_earned_input": 2.0
+        }
+      ],
+      "family_count": 9
+    },
+    "paladin": {
+      "normalized_page_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_page_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "families": [
+        {
+          "page_ordinal": 1,
+          "native_page_index": 1,
+          "field": "pvp_deal_amplification",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 741110,
+          "requires_pc": 50,
+          "requires_sp": 1,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 741110,
+              "status_cid": 7510080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 741120,
+              "status_cid": 7510090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 741130,
+              "status_cid": 7510100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 741140,
+              "status_cid": 7510110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 741150,
+              "status_cid": 7510120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 4,
+          "naive_additive_input_from_this_family": 25.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 2,
+          "native_page_index": 2,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 742080,
+          "requires_pc": 34,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 742080,
+              "status_cid": 7511050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 742090,
+              "status_cid": 7511060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 742100,
+              "status_cid": 7511070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 742110,
+              "status_cid": 7511080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 742120,
+              "status_cid": 7511090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 742130,
+              "status_cid": 7511100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 742140,
+              "status_cid": 7511110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 742150,
+              "status_cid": 7511120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 80.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "deal_amplification",
+          "operation": "percent_inc",
+          "value": 3.0,
+          "display_origin_cid": 743050,
+          "requires_pc": 23,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 743050,
+              "status_cid": 7512040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743060,
+              "status_cid": 7512050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743070,
+              "status_cid": 7512060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743080,
+              "status_cid": 7512070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743090,
+              "status_cid": 7512080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743100,
+              "status_cid": 7512090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743110,
+              "status_cid": 7512100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743120,
+              "status_cid": 7512110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743130,
+              "status_cid": 7512120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743140,
+              "status_cid": 7512130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743150,
+              "status_cid": 7512140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 10,
+          "naive_additive_input_from_this_family": 33.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 743090,
+          "requires_pc": 40,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 743090,
+              "status_cid": 7512080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743100,
+              "status_cid": 7512090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743110,
+              "status_cid": 7512100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743120,
+              "status_cid": 7512110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743130,
+              "status_cid": 7512120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743140,
+              "status_cid": 7512130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743150,
+              "status_cid": 7512140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 6,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "receive_deal_amplification",
+          "operation": "percent_dec",
+          "value": 10.0,
+          "display_origin_cid": 743060,
+          "requires_pc": 26,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 743060,
+              "status_cid": 7512050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743070,
+              "status_cid": 7512060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743080,
+              "status_cid": 7512070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743090,
+              "status_cid": 7512080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743100,
+              "status_cid": 7512090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743110,
+              "status_cid": 7512100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743120,
+              "status_cid": 7512110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743130,
+              "status_cid": 7512120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743140,
+              "status_cid": 7512130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 743150,
+              "status_cid": 7512140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 9,
+          "naive_additive_input_from_this_family": 100.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 744140,
+          "requires_pc": 50,
+          "requires_sp": 15,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 744140,
+              "status_cid": 7513130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744150,
+              "status_cid": 7513140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 1,
+          "naive_additive_input_from_this_family": 20.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 744020,
+          "requires_pc": 13,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 744020,
+              "status_cid": 7513010,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744030,
+              "status_cid": 7513020,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744040,
+              "status_cid": 7513030,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744050,
+              "status_cid": 7513040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744060,
+              "status_cid": 7513050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744070,
+              "status_cid": 7513060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744080,
+              "status_cid": 7513070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744090,
+              "status_cid": 7513080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744100,
+              "status_cid": 7513090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744110,
+              "status_cid": 7513100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744120,
+              "status_cid": 7513110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744130,
+              "status_cid": 7513120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744140,
+              "status_cid": 7513130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744150,
+              "status_cid": 7513140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 13,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "receive_heal_amplification",
+          "operation": "percent_inc",
+          "value": 3.0,
+          "display_origin_cid": 744100,
+          "requires_pc": 45,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 744100,
+              "status_cid": 7513090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744110,
+              "status_cid": 7513100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744120,
+              "status_cid": 7513110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744130,
+              "status_cid": 7513120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744140,
+              "status_cid": 7513130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 744150,
+              "status_cid": 7513140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 5,
+          "naive_additive_input_from_this_family": 18.0,
+          "candidate_independent_earned_input": 3.0
+        }
+      ],
+      "family_count": 8
+    },
+    "mage": {
+      "normalized_page_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_page_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "families": [
+        {
+          "page_ordinal": 1,
+          "native_page_index": 1,
+          "field": "push_block_amount",
+          "operation": "inc",
+          "value": 1.0,
+          "display_origin_cid": 541080,
+          "requires_pc": 34,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 541080,
+              "status_cid": 471050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541090,
+              "status_cid": 471060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541100,
+              "status_cid": 471070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541110,
+              "status_cid": 471080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541120,
+              "status_cid": 471090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541130,
+              "status_cid": 471100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541140,
+              "status_cid": 471110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541150,
+              "status_cid": 471120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 8.0,
+          "candidate_independent_earned_input": 1.0
+        },
+        {
+          "page_ordinal": 1,
+          "native_page_index": 1,
+          "field": "pvp_deal_amplification",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 541110,
+          "requires_pc": 50,
+          "requires_sp": 1,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 541110,
+              "status_cid": 471080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541120,
+              "status_cid": 471090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541130,
+              "status_cid": 471100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541140,
+              "status_cid": 471110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 541150,
+              "status_cid": 471120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 4,
+          "naive_additive_input_from_this_family": 25.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 2,
+          "native_page_index": 2,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 542080,
+          "requires_pc": 34,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 542080,
+              "status_cid": 472050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 542090,
+              "status_cid": 472060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 542100,
+              "status_cid": 472070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 542110,
+              "status_cid": 472080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 542120,
+              "status_cid": 472090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 542130,
+              "status_cid": 472100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 542140,
+              "status_cid": 472110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 542150,
+              "status_cid": 472120,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 80.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "deal_amplification",
+          "operation": "percent_inc",
+          "value": 3.0,
+          "display_origin_cid": 543050,
+          "requires_pc": 23,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 543050,
+              "status_cid": 473040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543060,
+              "status_cid": 473050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543070,
+              "status_cid": 473060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543080,
+              "status_cid": 473070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543090,
+              "status_cid": 473080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543100,
+              "status_cid": 473090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543110,
+              "status_cid": 473100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543120,
+              "status_cid": 473110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543130,
+              "status_cid": 473120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543140,
+              "status_cid": 473130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543150,
+              "status_cid": 473140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 10,
+          "naive_additive_input_from_this_family": 33.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 543090,
+          "requires_pc": 40,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 543090,
+              "status_cid": 473080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543100,
+              "status_cid": 473090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543110,
+              "status_cid": 473100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543120,
+              "status_cid": 473110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543130,
+              "status_cid": 473120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543140,
+              "status_cid": 473130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543150,
+              "status_cid": 473140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 6,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 3,
+          "field": "receive_deal_amplification",
+          "operation": "percent_dec",
+          "value": 3.0,
+          "display_origin_cid": 543060,
+          "requires_pc": 26,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 543060,
+              "status_cid": 473050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543070,
+              "status_cid": 473060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543080,
+              "status_cid": 473070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543090,
+              "status_cid": 473080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543100,
+              "status_cid": 473090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543110,
+              "status_cid": 473100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543120,
+              "status_cid": 473110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543130,
+              "status_cid": 473120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543140,
+              "status_cid": 473130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 543150,
+              "status_cid": 473140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 9,
+          "naive_additive_input_from_this_family": 30.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 544140,
+          "requires_pc": 50,
+          "requires_sp": 15,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 544140,
+              "status_cid": 474130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544150,
+              "status_cid": 474140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 1,
+          "naive_additive_input_from_this_family": 20.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 544020,
+          "requires_pc": 13,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 544020,
+              "status_cid": 474010,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544030,
+              "status_cid": 474020,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544040,
+              "status_cid": 474030,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544050,
+              "status_cid": 474040,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544060,
+              "status_cid": 474050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544070,
+              "status_cid": 474060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544080,
+              "status_cid": 474070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544090,
+              "status_cid": 474080,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544100,
+              "status_cid": 474090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544110,
+              "status_cid": 474100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544120,
+              "status_cid": 474110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544130,
+              "status_cid": 474120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544140,
+              "status_cid": 474130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544150,
+              "status_cid": 474140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 13,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 4,
+          "field": "receive_heal_amplification",
+          "operation": "percent_inc",
+          "value": 2.0,
+          "display_origin_cid": 544100,
+          "requires_pc": 45,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 544100,
+              "status_cid": 474090,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544110,
+              "status_cid": 474100,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544120,
+              "status_cid": 474110,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544130,
+              "status_cid": 474120,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544140,
+              "status_cid": 474130,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 544150,
+              "status_cid": 474140,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 5,
+          "naive_additive_input_from_this_family": 12.0,
+          "candidate_independent_earned_input": 2.0
+        }
+      ],
+      "family_count": 9
+    },
+    "assassin": {
+      "normalized_page_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_page_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "families": [
+        {
+          "page_ordinal": 1,
+          "native_page_index": 0,
+          "field": "push_block_amount",
+          "operation": "inc",
+          "value": 1.0,
+          "display_origin_cid": 341080,
+          "requires_pc": 34,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 341080,
+              "status_cid": 321016,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341090,
+              "status_cid": 321017,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341100,
+              "status_cid": 321018,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341110,
+              "status_cid": 321019,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341120,
+              "status_cid": 321020,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341130,
+              "status_cid": 321021,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341140,
+              "status_cid": 321022,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341150,
+              "status_cid": 321023,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 8.0,
+          "candidate_independent_earned_input": 1.0
+        },
+        {
+          "page_ordinal": 1,
+          "native_page_index": 0,
+          "field": "pvp_deal_amplification",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 341110,
+          "requires_pc": 50,
+          "requires_sp": 1,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 341110,
+              "status_cid": 321019,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341120,
+              "status_cid": 321020,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341130,
+              "status_cid": 321021,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341140,
+              "status_cid": 321022,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 341150,
+              "status_cid": 321023,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 4,
+          "naive_additive_input_from_this_family": 25.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 2,
+          "native_page_index": 1,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 342080,
+          "requires_pc": 34,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 342080,
+              "status_cid": 321032,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 342090,
+              "status_cid": 321033,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 342100,
+              "status_cid": 321034,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 342110,
+              "status_cid": 321035,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 342120,
+              "status_cid": 321036,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 342130,
+              "status_cid": 321037,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 342140,
+              "status_cid": 321038,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 342150,
+              "status_cid": 321039,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 7,
+          "naive_additive_input_from_this_family": 80.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 2,
+          "field": "deal_amplification",
+          "operation": "percent_inc",
+          "value": 3.0,
+          "display_origin_cid": 343050,
+          "requires_pc": 23,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 343050,
+              "status_cid": 321044,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343060,
+              "status_cid": 321045,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343070,
+              "status_cid": 321046,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343080,
+              "status_cid": 321049,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343090,
+              "status_cid": 321050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343100,
+              "status_cid": 321051,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343110,
+              "status_cid": 321052,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343120,
+              "status_cid": 321053,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343130,
+              "status_cid": 321054,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343140,
+              "status_cid": 321055,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343150,
+              "status_cid": 321056,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 10,
+          "naive_additive_input_from_this_family": 33.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 2,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 343090,
+          "requires_pc": 40,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 343090,
+              "status_cid": 321050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343100,
+              "status_cid": 321051,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343110,
+              "status_cid": 321052,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343120,
+              "status_cid": 321053,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343130,
+              "status_cid": 321054,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343140,
+              "status_cid": 321055,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343150,
+              "status_cid": 321056,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 6,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 3,
+          "native_page_index": 2,
+          "field": "receive_deal_amplification",
+          "operation": "percent_dec",
+          "value": 3.0,
+          "display_origin_cid": 343060,
+          "requires_pc": 26,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 343060,
+              "status_cid": 321045,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343070,
+              "status_cid": 321046,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343080,
+              "status_cid": 321049,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343090,
+              "status_cid": 321050,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343100,
+              "status_cid": 321051,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343110,
+              "status_cid": 321052,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343120,
+              "status_cid": 321053,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343130,
+              "status_cid": 321054,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343140,
+              "status_cid": 321055,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 343150,
+              "status_cid": 321056,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 9,
+          "naive_additive_input_from_this_family": 30.0,
+          "candidate_independent_earned_input": 3.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 3,
+          "field": "critical_power",
+          "operation": "percent_inc",
+          "value": 10.0,
+          "display_origin_cid": 344140,
+          "requires_pc": 50,
+          "requires_sp": 15,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 344140,
+              "status_cid": 321071,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344150,
+              "status_cid": 321072,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 1,
+          "naive_additive_input_from_this_family": 20.0,
+          "candidate_independent_earned_input": 10.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 3,
+          "field": "hp_regen",
+          "operation": "percent_inc",
+          "value": 5.0,
+          "display_origin_cid": 344020,
+          "requires_pc": 13,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 344020,
+              "status_cid": 321057,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344030,
+              "status_cid": 321058,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344040,
+              "status_cid": 321059,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344050,
+              "status_cid": 321060,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344060,
+              "status_cid": 321061,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344070,
+              "status_cid": 321062,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344080,
+              "status_cid": 321065,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344090,
+              "status_cid": 321066,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344100,
+              "status_cid": 321067,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344110,
+              "status_cid": 321068,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344120,
+              "status_cid": 321069,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344130,
+              "status_cid": 321070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344140,
+              "status_cid": 321071,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344150,
+              "status_cid": 321072,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 13,
+          "naive_additive_input_from_this_family": 70.0,
+          "candidate_independent_earned_input": 5.0
+        },
+        {
+          "page_ordinal": 4,
+          "native_page_index": 3,
+          "field": "receive_heal_amplification",
+          "operation": "percent_inc",
+          "value": 2.0,
+          "display_origin_cid": 344100,
+          "requires_pc": 45,
+          "requires_sp": 0,
+          "origin_is_direct": false,
+          "origin_carries_status_operation": true,
+          "carriers": [
+            {
+              "node_cid": 344100,
+              "status_cid": 321067,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344110,
+              "status_cid": 321068,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344120,
+              "status_cid": 321069,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344130,
+              "status_cid": 321070,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344140,
+              "status_cid": 321071,
+              "group_code": "nil",
+              "duration": "0"
+            },
+            {
+              "node_cid": 344150,
+              "status_cid": 321072,
+              "group_code": "nil",
+              "duration": "0"
+            }
+          ],
+          "inherited_copy_count": 5,
+          "naive_additive_input_from_this_family": 12.0,
+          "candidate_independent_earned_input": 2.0
+        }
+      ],
+      "family_count": 9
+    }
+  },
+  "application_policy_candidate": "Derive one earned operation per explicitly displayed origin CID in this verified set while maintaining every unrelated direct change and the selected branch option. Do not deduplicate equal values across distinct origins. Resynthesize surviving effects from the saved set, not simply the last status row.",
+  "critical_example": {
+    "independent_same_value_origins": [
+      342080,
+      344140
+    ],
+    "naive_if_all_ten_status_records_accumulated": 100,
+    "candidate_additive_input_if_both_paid_for": 20,
+    "limit": "This is the sum of relative Critical Power modifiers as inputs. Base critical damage and exact composition into the final combat multiplier remain open."
+  },
+  "installed_paths": {
+    "assassin_collects_distinct_names": "starter_campaign.py:772 and skill_upgrades.py:1076–1103",
+    "assassin_installs_those_definitions": "starter_campaign.py:1574–1577",
+    "mage_installs_flags_per_node": "skill_upgrades.py:1104–1108 and starter_campaign.py:1597–1602",
+    "others": "Guardian, Berserker, Ranger and Paladin are marked unsupported by the parameterGrowthInfo path in this archived version. This count is static, not a character runtime measurement."
+  },
+  "demo_snapshot_saved_selected_builds": {
+    "Bobby": {
+      "selected_build_index": 0,
+      "active_node_cids": [],
+      "active_nodes_in_repeated_families": []
+    },
+    "Hierionguard": {
+      "selected_build_index": 0,
+      "active_node_cids": [
+        102041,
+        102042
+      ],
+      "active_nodes_in_repeated_families": []
+    },
+    "MagePedik": {
+      "selected_build_index": 0,
+      "active_node_cids": [],
+      "active_nodes_in_repeated_families": []
+    },
+    "Paladin": {
+      "selected_build_index": 0,
+      "active_node_cids": [],
+      "active_nodes_in_repeated_families": []
+    },
+    "Rrr": {
+      "selected_build_index": 0,
+      "active_node_cids": [],
+      "active_nodes_in_repeated_families": []
+    },
+    "atsasin": {
+      "selected_build_index": 0,
+      "active_node_cids": [],
+      "active_nodes_in_repeated_families": []
+    }
+  },
+  "limits": "The source structure and tooltip wording favor copy-forward interpretation. This is not an observed final-server effective-stat series. No runtime formula was changed."
+}

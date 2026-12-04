@@ -1,0 +1,229 @@
+{
+  "source": {
+    "video": "Oh92JjgjCuY",
+    "uploader_date": "2019-08-30",
+    "url": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=776s",
+    "recording": "Late western Steam, exact region and executable unknown",
+    "clip": "J:/Relocated/Temp/Bless-Final-Source-3910747-20261120/paladin-mp-ch5-780.ts",
+    "clip_sha256": "d3d4867444b013536dcc1128e9f3a25dec34ee603c2bee8f9d1e67da4f482fde",
+    "proof": "paladin-final-steam-strike-and-verdict-spread.jpg",
+    "icons": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/CookedContent/GameResource/DataPackage/IconSheet.upk",
+      "sha256": "5e8a472a83026f599c6336ff5802eacecfbf454372469115d43be5d296231164",
+      "paladin_bulk_offset": 655786,
+      "format": "BC3",
+      "tile_px": 48,
+      "verdict": {
+        "id": 2414,
+        "tile": [
+          13,
+          0
+        ]
+      },
+      "rapid_strike": {
+        "id": 2418,
+        "tile": [
+          17,
+          0
+        ]
+      }
+    },
+    "proof_sha256": "a4d1e38978fc8d5c1ce8dfbe6404fe0bf0b46d4c7925382a42f54946c605998d"
+  },
+  "player": {
+    "name": "Lyneaor",
+    "class": "Paladin",
+    "level": 20,
+    "gear_score": 2393,
+    "stance": 700010,
+    "approx_fighting_power": 152,
+    "mace_bounds": [
+      101,
+      136
+    ]
+  },
+  "series": [
+    {
+      "cid": 751150,
+      "popup": 44,
+      "hp_change": [
+        743,
+        699
+      ],
+      "source_before": 775.966667,
+      "proof_time": 776.116667
+    },
+    {
+      "cid": 751170,
+      "popup": 220,
+      "hp_change": [
+        699,
+        479
+      ],
+      "proof_time": 776.716667
+    },
+    {
+      "cid": null,
+      "chain_role": "intervening finisher",
+      "popup": 275,
+      "hp_change": [
+        479,
+        204
+      ],
+      "proof_time": 777.916667
+    },
+    {
+      "cid": 751150,
+      "popup": 49,
+      "hp_change": [
+        204,
+        155
+      ],
+      "popup_time": 778.516667,
+      "hp_debit_visible": 778.666667
+    },
+    {
+      "cid": 751170,
+      "popup": 211,
+      "hp_change": [
+        155,
+        0
+      ],
+      "popup_time": 779.116667,
+      "hp_debit_visible": 779.416667,
+      "overkill": 56
+    }
+  ],
+  "comparisons": {
+    "installed_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+    "world_hp_cap": "server/starter_campaign.py:9231",
+    "attack_source": "server/starter_campaign.py:8932",
+    "strike": {
+      "raw": [
+        53.72,
+        57.22,
+        60.72
+      ],
+      "illustrative_factor": 0.81,
+      "rounded": [
+        44,
+        46,
+        49
+      ]
+    },
+    "verdict": {
+      "raw": [
+        161.41,
+        174.185,
+        186.96
+      ],
+      "authored_second_chain_bonus": 0.2,
+      "other_factor": 1,
+      "rounded": [
+        194,
+        209,
+        224
+      ]
+    },
+    "limitations": [
+      "The two downstream factors are illustrative, not inferred damage or armor values.",
+      "Monotonicity rules out one shared roll over the entire chain when other inputs to each skill remain fixed. It does not distinguish independent weapon rolls from independent total-damage variance."
+    ]
+  },
+  "whole_weapon_scan": {
+    "item_info_sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "authored_items": 213,
+    "deterministic_items": 201,
+    "unique_class_item_evo_upgrade": 3453,
+    "variant_channel_rows": 4905,
+    "zero_evolution_class_item_upgrades": 2221,
+    "equal_weapon_midpoint_different_bounds_same_category_and_channel": 0
+  },
+  "matched_average_controls": {
+    "level": 50,
+    "other_factors": 1,
+    "nearest_rounding": true,
+    "rapid_fire": {
+      "weapon_widths": [
+        31,
+        267
+      ],
+      "effective_FP": [
+        1115,
+        695
+      ],
+      "items": [
+        {
+          "cid": 11211001,
+          "enhance": 0,
+          "W": [
+            29,
+            60
+          ]
+        },
+        {
+          "cid": 11214002,
+          "enhance": 1,
+          "W": [
+            247,
+            514
+          ]
+        }
+      ],
+      "base_mean": 159.475,
+      "weapon_roll_ranges": [
+        [
+          157,
+          162
+        ],
+        [
+          139,
+          180
+        ]
+      ],
+      "installed_uses_independent_weapon_roll": true,
+      "cid": 401070
+    },
+    "magic_bolt": {
+      "cid": 541010,
+      "weapon_widths": [
+        29,
+        116
+      ],
+      "effective_AP": [
+        897,
+        579
+      ],
+      "items": [
+        {
+          "cid": 11172001,
+          "enhance": 0,
+          "W": [
+            58,
+            87
+          ]
+        },
+        {
+          "cid": 11172007,
+          "enhance": 0,
+          "W": [
+            231,
+            347
+          ]
+        }
+      ],
+      "base_mean": 169.5683,
+      "weapon_roll_ranges": [
+        [
+          167,
+          172
+        ],
+        [
+          159,
+          181
+        ]
+      ],
+      "installed_fixed": 170
+    }
+  }
+}

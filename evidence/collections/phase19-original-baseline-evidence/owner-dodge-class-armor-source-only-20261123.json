@@ -1,0 +1,1433 @@
+{
+  "status": "strict_source_bounded_class_armor_inputs_not_final_max_chance",
+  "scope": "Class-recommended armor type and recommendation. One eligible Wind40 per armor piece. Modern stat trees, no legacy+200. No legacy shield rune, duplicate Wind or cross-class armor. +300 Agility upgrade bracelet linked to Steam quest70504. Distinct weapon CIDs for dual daggers. Authored item calculations; actual acquisition and full tree currency budgets not measured.",
+  "source_build": 3910747,
+  "optimization_scope": "All class-matched item-curve subset candidates; constraints for relevant named set thresholds (up to2 sets in7 pieces), pareto in armor Agility versus flat Dodge including1 Wind. Native attribute function unknown, so no single final maximum asserted.",
+  "rows": [
+    {
+      "class": "guardian",
+      "armor_type": "AR_Heavy_",
+      "base_agility": 46,
+      "node_agility": 0,
+      "bracelet_agility": 300,
+      "weapon_agility": 0,
+      "weapons": [
+        {
+          "cid": 11101001,
+          "name": "Blunt Sword",
+          "agility": 0
+        }
+      ],
+      "node_dodge": 400,
+      "configurations_enumerated": 1,
+      "pareto_candidates": [
+        {
+          "agi": 0,
+          "flat": 280,
+          "armor": [
+            {
+              "cid": 21630011,
+              "name": "Sturdy Headband of the Avenger",
+              "slot": "head",
+              "category": "AR_Heavy_helmet",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630012,
+              "name": "Sturdy Spaulders of the Avenger",
+              "slot": "shoulder",
+              "category": "AR_Heavy_shoulder",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630013,
+              "name": "Sturdy Breastplate of the Avenger",
+              "slot": "chest",
+              "category": "AR_Heavy_upper",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630014,
+              "name": "Sturdy Bottoms of the Avenger",
+              "slot": "legging",
+              "category": "AR_Heavy_lower",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630015,
+              "name": "Sturdy Sash of the Avenger",
+              "slot": "belt",
+              "category": "AR_Heavy_belt",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630016,
+              "name": "Sturdy Gauntlets of the Avenger",
+              "slot": "glove",
+              "category": "AR_Heavy_glove",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630017,
+              "name": "Sturdy Shoes of the Avenger",
+              "slot": "boots",
+              "category": "AR_Heavy_boots",
+              "recommended": "guardian",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [],
+          "total_agility": 346,
+          "known_flat_dodge_rating": 680
+        }
+      ],
+      "exact_agility_to_dodge_function": "not recovered; not substituted from earlier empirical coefficients",
+      "passive_supported_by_client_description": true
+    },
+    {
+      "class": "berserker",
+      "armor_type": "AR_Heavy_",
+      "base_agility": 46,
+      "node_agility": 0,
+      "bracelet_agility": 300,
+      "weapon_agility": 0,
+      "weapons": [
+        {
+          "cid": 11141001,
+          "name": "Chipped Axe",
+          "agility": 0
+        }
+      ],
+      "node_dodge": 280,
+      "configurations_enumerated": 1,
+      "pareto_candidates": [
+        {
+          "agi": 0,
+          "flat": 280,
+          "armor": [
+            {
+              "cid": 21630021,
+              "name": "Valiant Headband of the Avenger",
+              "slot": "head",
+              "category": "AR_Heavy_helmet",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630022,
+              "name": "Valiant Spaulders of the Avenger",
+              "slot": "shoulder",
+              "category": "AR_Heavy_shoulder",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630023,
+              "name": "Valiant Chestpiece of the Avenger",
+              "slot": "chest",
+              "category": "AR_Heavy_upper",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630024,
+              "name": "Valiant Legplates of the Avenger",
+              "slot": "legging",
+              "category": "AR_Heavy_lower",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630025,
+              "name": "Valiant Belt of the Avenger",
+              "slot": "belt",
+              "category": "AR_Heavy_belt",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630026,
+              "name": "Valiant Gauntlets of the Avenger",
+              "slot": "glove",
+              "category": "AR_Heavy_glove",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630027,
+              "name": "Valiant Sabatons of the Avenger",
+              "slot": "boots",
+              "category": "AR_Heavy_boots",
+              "recommended": "berserker",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [],
+          "total_agility": 346,
+          "known_flat_dodge_rating": 560
+        }
+      ],
+      "exact_agility_to_dodge_function": "not recovered; not substituted from earlier empirical coefficients",
+      "passive_supported_by_client_description": true
+    },
+    {
+      "class": "ranger",
+      "armor_type": "AR_Medium_",
+      "base_agility": 112,
+      "node_agility": 240,
+      "bracelet_agility": 300,
+      "weapon_agility": 618,
+      "weapons": [
+        {
+          "cid": 11215008,
+          "name": "Loyal Predator's Spine",
+          "agility": 618
+        }
+      ],
+      "node_dodge": 280,
+      "configurations_enumerated": 2076,
+      "pareto_candidates": [
+        {
+          "agi": 310,
+          "flat": 354.0,
+          "armor": [
+            {
+              "cid": 21550071,
+              "name": "Precise Helmet of the Abyss",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 45,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550072,
+              "name": "Precise Shoulder Pads of the Abyss",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 44,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550073,
+              "name": "Precise Armor of the Abyss",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 65,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550074,
+              "name": "Precise Legplates of the Abyss",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 51,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550075,
+              "name": "Precise Belt of the Abyss",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 33,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550076,
+              "name": "Precise Gauntlets of the Abyss",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 51,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550077,
+              "name": "Precise Boots of the Abyss",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 21,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100146,
+              "status": 7410470,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            },
+            {
+              "set": 100146,
+              "status": 7410480,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            }
+          ],
+          "total_agility": 1580,
+          "known_flat_dodge_rating": 634.0
+        },
+        {
+          "agi": 488.0,
+          "flat": 317.0,
+          "armor": [
+            {
+              "cid": 21550071,
+              "name": "Precise Helmet of the Abyss",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 45,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550072,
+              "name": "Precise Shoulder Pads of the Abyss",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 44,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550113,
+              "name": "Gran Batar's Armor",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 120,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550114,
+              "name": "Gran Batar's Legplates",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 95,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550075,
+              "name": "Precise Belt of the Abyss",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 33,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550116,
+              "name": "Gran Batar's Handguards",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 95,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550077,
+              "name": "Precise Boots of the Abyss",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 21,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100146,
+              "status": 7410470,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            },
+            {
+              "set": 400106,
+              "status": 7410590,
+              "stats": {
+                "agility": 35.0
+              }
+            }
+          ],
+          "total_agility": 1758.0,
+          "known_flat_dodge_rating": 597.0
+        },
+        {
+          "agi": 645.0,
+          "flat": 280,
+          "armor": [
+            {
+              "cid": 21550111,
+              "name": "Gran Batar's Helmet",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 84,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550132,
+              "name": "Kurst Warrior's Shoulder Pads",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 88,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550133,
+              "name": "Kurst Warrior's Chestpiece",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 131,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550134,
+              "name": "Kurst Warrior's Trousers",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 103,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550115,
+              "name": "Gran Batar's Belt",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 61,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550136,
+              "name": "Kurst Warrior's Handguards",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 104,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550117,
+              "name": "Gran Batar's Boots",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "ranger",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 39,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 400106,
+              "status": 7410590,
+              "stats": {
+                "agility": 35.0
+              }
+            }
+          ],
+          "total_agility": 1915.0,
+          "known_flat_dodge_rating": 560
+        }
+      ],
+      "exact_agility_to_dodge_function": "not recovered; not substituted from earlier empirical coefficients",
+      "passive_supported_by_client_description": true
+    },
+    {
+      "class": "mage",
+      "armor_type": "AR_Robe_",
+      "base_agility": 39,
+      "node_agility": 0,
+      "bracelet_agility": 300,
+      "weapon_agility": 0,
+      "weapons": [
+        {
+          "cid": 11171001,
+          "name": "Disheveled Staff",
+          "agility": 0
+        }
+      ],
+      "node_dodge": 280,
+      "configurations_enumerated": 430,
+      "pareto_candidates": [
+        {
+          "agi": 0,
+          "flat": 354.0,
+          "armor": [
+            {
+              "cid": 21340031,
+              "name": "Sagacious Crown of Dimensions",
+              "slot": "head",
+              "category": "AR_Robe_helmet",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340032,
+              "name": "Sagacious Mantle of Dimensions",
+              "slot": "shoulder",
+              "category": "AR_Robe_shoulder",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340033,
+              "name": "Sagacious Jacket of Dimensions",
+              "slot": "chest",
+              "category": "AR_Robe_upper",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340034,
+              "name": "Sagacious Bottoms of Dimensions",
+              "slot": "legging",
+              "category": "AR_Robe_lower",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340035,
+              "name": "Sagacious Sash of Dimensions",
+              "slot": "belt",
+              "category": "AR_Robe_belt",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340036,
+              "name": "Sagacious Gloves of Dimensions",
+              "slot": "glove",
+              "category": "AR_Robe_glove",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21340037,
+              "name": "Sagacious Footwraps of Dimensions",
+              "slot": "boots",
+              "category": "AR_Robe_boots",
+              "recommended": "mage",
+              "evolution": 0,
+              "upgrade": 15,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100071,
+              "status": 7410430,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            },
+            {
+              "set": 100071,
+              "status": 7410440,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            }
+          ],
+          "total_agility": 339,
+          "known_flat_dodge_rating": 634.0
+        }
+      ],
+      "exact_agility_to_dodge_function": "not recovered; not substituted from earlier empirical coefficients",
+      "passive_supported_by_client_description": true
+    },
+    {
+      "class": "paladin",
+      "armor_type": "AR_Heavy_",
+      "base_agility": 31,
+      "node_agility": 0,
+      "bracelet_agility": 300,
+      "weapon_agility": 0,
+      "weapons": [
+        {
+          "cid": 11111001,
+          "name": "Curved Mace",
+          "agility": 0
+        }
+      ],
+      "node_dodge": 0,
+      "configurations_enumerated": 1,
+      "pareto_candidates": [
+        {
+          "agi": 0,
+          "flat": 280,
+          "armor": [
+            {
+              "cid": 21630031,
+              "name": "Sacrificial Headband of the Avenger",
+              "slot": "head",
+              "category": "AR_Heavy_helmet",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630032,
+              "name": "Sacrificial Spaulders of the Avenger",
+              "slot": "shoulder",
+              "category": "AR_Heavy_shoulder",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630033,
+              "name": "Sacrificial Breastplate of the Avenger",
+              "slot": "chest",
+              "category": "AR_Heavy_upper",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630034,
+              "name": "Sacrificial Trousers of the Avenger",
+              "slot": "legging",
+              "category": "AR_Heavy_lower",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630035,
+              "name": "Sacrificial Girdle of the Avenger",
+              "slot": "belt",
+              "category": "AR_Heavy_belt",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630036,
+              "name": "Sacrificial Gloves of the Avenger",
+              "slot": "glove",
+              "category": "AR_Heavy_glove",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21630037,
+              "name": "Sacrificial Sabatons of the Avenger",
+              "slot": "boots",
+              "category": "AR_Heavy_boots",
+              "recommended": "paladin",
+              "evolution": 0,
+              "upgrade": 10,
+              "agility": 0,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [],
+          "total_agility": 331,
+          "known_flat_dodge_rating": 280
+        }
+      ],
+      "exact_agility_to_dodge_function": "not recovered; not substituted from earlier empirical coefficients",
+      "passive_supported_by_client_description": false
+    },
+    {
+      "class": "assassin",
+      "armor_type": "AR_Medium_",
+      "base_agility": 112,
+      "node_agility": 240,
+      "bracelet_agility": 300,
+      "weapon_agility": 611,
+      "weapons": [
+        {
+          "cid": 11135008,
+          "name": "Mamutoo's Second Blade",
+          "agility": 309
+        },
+        {
+          "cid": 11135005,
+          "name": "Shadow Hustle",
+          "agility": 302
+        }
+      ],
+      "node_dodge": 280,
+      "configurations_enumerated": 396,
+      "pareto_candidates": [
+        {
+          "agi": 310,
+          "flat": 354.0,
+          "armor": [
+            {
+              "cid": 21550081,
+              "name": "Subtle Helm of the Abyss",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 45,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550082,
+              "name": "Subtle Shoulder Pads of the Abyss",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 44,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550083,
+              "name": "Subtle Cuirass of the Abyss",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 65,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550084,
+              "name": "Subtle Trousers of the Abyss",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 51,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550085,
+              "name": "Subtle Waistband of the Abyss",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 33,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550086,
+              "name": "Subtle Gauntlets of the Abyss",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 51,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550087,
+              "name": "Subtle Boots of the Abyss",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 21,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100145,
+              "status": 7410410,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            },
+            {
+              "set": 100145,
+              "status": 7410420,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            }
+          ],
+          "total_agility": 1573,
+          "known_flat_dodge_rating": 634.0
+        },
+        {
+          "agi": 481,
+          "flat": 317.0,
+          "armor": [
+            {
+              "cid": 21550081,
+              "name": "Subtle Helm of the Abyss",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 45,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550082,
+              "name": "Subtle Shoulder Pads of the Abyss",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 44,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550143,
+              "name": "Liberator of Hell's Chestpiece",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 131,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550144,
+              "name": "Liberator of Hell's Trousers",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 103,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550085,
+              "name": "Subtle Waistband of the Abyss",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 33,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550146,
+              "name": "Liberator of Hell's Handguards",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 104,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550087,
+              "name": "Subtle Boots of the Abyss",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 21,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [
+            {
+              "set": 100145,
+              "status": 7410410,
+              "stats": {
+                "dodge_rating": 37.0
+              }
+            }
+          ],
+          "total_agility": 1744,
+          "known_flat_dodge_rating": 597.0
+        },
+        {
+          "agi": 626,
+          "flat": 280,
+          "armor": [
+            {
+              "cid": 21550141,
+              "name": "Liberator of Hell's Helmet",
+              "slot": "head",
+              "category": "AR_Medium_helmet",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 91,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550142,
+              "name": "Liberator of Hell's Shoulder Pads",
+              "slot": "shoulder",
+              "category": "AR_Medium_shoulder",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 88,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550143,
+              "name": "Liberator of Hell's Chestpiece",
+              "slot": "chest",
+              "category": "AR_Medium_upper",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 131,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550144,
+              "name": "Liberator of Hell's Trousers",
+              "slot": "legging",
+              "category": "AR_Medium_lower",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 103,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550145,
+              "name": "Liberator of Hell's Waistband",
+              "slot": "belt",
+              "category": "AR_Medium_belt",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 67,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550146,
+              "name": "Liberator of Hell's Handguards",
+              "slot": "glove",
+              "category": "AR_Medium_glove",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 104,
+              "wind_slots_current_evo_model": 1
+            },
+            {
+              "cid": 21550147,
+              "name": "Liberator of Hell's Boots",
+              "slot": "boots",
+              "category": "AR_Medium_boots",
+              "recommended": "assassin",
+              "evolution": 1,
+              "upgrade": 15,
+              "agility": 42,
+              "wind_slots_current_evo_model": 1
+            }
+          ],
+          "sets": [],
+          "total_agility": 1889,
+          "known_flat_dodge_rating": 560
+        }
+      ],
+      "exact_agility_to_dodge_function": "not recovered; not substituted from earlier empirical coefficients",
+      "passive_supported_by_client_description": true
+    }
+  ],
+  "guardian_passive_eligibility": {
+    "conclusion": "Client text and nodes only. They do not establish actual original server passive-Dodge operation. Previous affirmative interpretation was too broad. Project owner explicitly excludes Guardian/Mage/Paladin; see direct human receipt.",
+    "source_path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCParam.ENG",
+    "text_records": [
+      {
+        "line": 27,
+        "text": "$*PCParam-Guardian-AGILITY:Desc=<font color='#ffffff'><font size='14'>Increases Fighting Power and Dodge rate.</font></font>"
+      },
+      {
+        "line": 210,
+        "text": "$*PCParam-Default-DodgeRating:Name=Dodge"
+      },
+      {
+        "line": 211,
+        "text": "$*PCParam-Default-DodgeRating:Value=<PC:Param2nd.DodgeRating/>"
+      },
+      {
+        "line": 212,
+        "text": "$*PCParam-Default-DodgeRating:Desc=<font color='#ffffff'><font size='14'>Dodge Rate of <PC:Param3rd.DodgeChance.$mult(100)/>% is applied. <br>Dodge is affected by Agility.</font></font>"
+      },
+      {
+        "line": 213,
+        "text": "$*PCParam-paladin-DodgeRating:Desc=<font color='#ffffff'><font size='14'>Paladins can't Dodge. </font></font>"
+      }
+    ],
+    "guardian_node_source": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-six-class-parameter-growth-nodes.json",
+    "paladin_exception": "PCParam-paladin-DodgeRating:Desc explicitly says Paladins cannot Dodge. Generic Paladin AGILITY text must not override this specific exception.",
+    "nodes": [
+      {
+        "cid": 103024,
+        "name": "guardian_parameter_02_05",
+        "growth_cid": 100024,
+        "growth_name": "guardian_parameter_02_05_paramgrowth",
+        "kind": "base_with_status",
+        "option_of": null,
+        "choices": [],
+        "min_pc_level": 23,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          103023
+        ],
+        "is_root": true,
+        "direct_stat_changes": [
+          {
+            "param_type": "dodge_rating",
+            "value": "40"
+          }
+        ],
+        "displayed_values": [
+          {
+            "display_type": "dodge_rating",
+            "value": "40"
+          }
+        ],
+        "attached_status": {
+          "cid": 1440018,
+          "name": "guardian_parameter_page2_node05_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "cid": 103028,
+        "name": "guardian_parameter_02_07_op2",
+        "growth_cid": 100028,
+        "growth_name": "guardian_parameter_02_07_op2_paramgrowth",
+        "kind": "base_without_status",
+        "option_of": 103026,
+        "choices": [],
+        "min_pc_level": 30,
+        "min_sp_level": 0,
+        "predecessor_cids": [],
+        "is_root": false,
+        "direct_stat_changes": [
+          {
+            "param_type": "dodge_rating",
+            "value": "160"
+          }
+        ],
+        "displayed_values": [
+          {
+            "display_type": "dodge_rating",
+            "value": "160"
+          }
+        ],
+        "attached_status": null,
+        "overlapping_fields": []
+      },
+      {
+        "cid": 103032,
+        "name": "guardian_parameter_02_11",
+        "growth_cid": 100032,
+        "growth_name": "guardian_parameter_02_11_paramgrowth",
+        "kind": "base_with_status",
+        "option_of": null,
+        "choices": [],
+        "min_pc_level": 50,
+        "min_sp_level": 1,
+        "predecessor_cids": [
+          103031
+        ],
+        "is_root": true,
+        "direct_stat_changes": [
+          {
+            "param_type": "dodge_rating",
+            "value": "80"
+          }
+        ],
+        "displayed_values": [
+          {
+            "display_type": "dodge_rating",
+            "value": "80"
+          }
+        ],
+        "attached_status": {
+          "cid": 1440024,
+          "name": "guardian_parameter_page2_node11_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_exp_modifier",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pvp_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "critical_power",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "dp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "cid": 103052,
+        "name": "guardian_parameter_03_12",
+        "growth_cid": 100052,
+        "growth_name": "guardian_parameter_03_12_paramgrowth",
+        "kind": "base_with_status",
+        "option_of": null,
+        "choices": [],
+        "min_pc_level": 50,
+        "min_sp_level": 5,
+        "predecessor_cids": [
+          103051
+        ],
+        "is_root": true,
+        "direct_stat_changes": [
+          {
+            "param_type": "dodge_rating",
+            "value": "80"
+          }
+        ],
+        "displayed_values": [
+          {
+            "display_type": "dodge_rating",
+            "value": "80"
+          }
+        ],
+        "attached_status": {
+          "cid": 1440043,
+          "name": "guardian_parameter_page3_node12_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "smith_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "handiwork_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "smelt_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "cook_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "alchemy_time_modifier",
+              "param_change_type": "percent_dec",
+              "value": "4",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_exp_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "deal_amplification",
+              "param_change_type": "percent_inc",
+              "value": "3",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "receive_deal_amplification",
+              "param_change_type": "percent_dec",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "10",
+              "modifyHPorMP": "true"
+            },
+            {
+              "param_type": "pve_gold_drop_coefficient",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      },
+      {
+        "cid": 103061,
+        "name": "guardian_parameter_04_04",
+        "growth_cid": 100061,
+        "growth_name": "guardian_parameter_04_04_paramgrowth",
+        "kind": "base_with_status",
+        "option_of": null,
+        "choices": [],
+        "min_pc_level": 20,
+        "min_sp_level": 0,
+        "predecessor_cids": [
+          103060
+        ],
+        "is_root": true,
+        "direct_stat_changes": [
+          {
+            "param_type": "dodge_rating",
+            "value": "40"
+          }
+        ],
+        "displayed_values": [
+          {
+            "display_type": "dodge_rating",
+            "value": "40"
+          }
+        ],
+        "attached_status": {
+          "cid": 1440049,
+          "name": "guardian_parameter_page4_node04_paramgrowth",
+          "duration_seconds": "0",
+          "modifiers": [
+            {
+              "param_type": "hp_regen",
+              "param_change_type": "percent_inc",
+              "value": "5",
+              "modifyHPorMP": "true"
+            }
+          ],
+          "other_children": []
+        },
+        "overlapping_fields": []
+      }
+    ]
+  },
+  "unleashed_fallback": {
+    "checked_local_sources": [
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/unleashed-donor-native/UE4Editor-BLShare.dll.bin.exports.json",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/unleashed-donor-native/UE4Editor-Bless.dll.bin.exports.json"
+    ],
+    "findings": "No Agility->passive Dodge rating function recovered from the checked export/material inventory. Evade action functions and MissChanceInfo by level gap were found; neither supplies the missing Online coefficient. Absence of export names is not proof of absence in the whole binary.",
+    "public_primary_source": "https://www.bandainamcoent.com/news/new-spring-update-details",
+    "public_primary_finding": "Official 2021-02-04 update discusses dodge cost, an active action; it does not supply passive Agility conversion. No passive formula was borrowed."
+  },
+  "result_boundary": "Class-appropriate item inputs recalculated. Exact six-class maximum ratings and percentages are NOT closed: Agility->Dodge conversion is not primary-source recovered, relevant armor set tradeoffs depend on it, and the previous numerical M1510 came from excluded build assumptions. Do not silently replace missing factors with .25/.2822/.125/.35.",
+  "base_and_growth_boundary": "Base PC50 Agility and modern maximum node totals retained from existing research/model inputs; no new claim of runtime validation or retail stone-budget proof. Authored item slot/rune possibilities are distinct from measured in-game acquisition.",
+  "project_class_policy_receipt": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\owner-dodge-class-policy-human-20261123.json",
+  "new_project_rule_proposal_reference": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\owner-dodge-designed-agility-class-armor-proposal-20261123.json"
+}

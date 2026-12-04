@@ -1,0 +1,674 @@
+{
+  "steam_source_build": 3910747,
+  "server_reference": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "formula_candidate": "floor((effective_armor/4 + candidate_vitality_coeff*effective_vitality + direct_rating) * (1+percent_rating/100))",
+  "coefficient_bounds_conditional_on_fixed_armor_factor_1_4_and_status_inventory": {
+    "guardian": {
+      "conditional_k_min_inclusive": "1735/1736",
+      "conditional_k_max_exclusive": "7153/7140",
+      "conditional_k_decimal_span": [
+        0.99942396,
+        1.00182073
+      ],
+      "selected_candidate": "1",
+      "qualifying_controls": 3
+    },
+    "berserker": {
+      "conditional_k_min_inclusive": "1/2",
+      "conditional_k_max_exclusive": "435/868",
+      "conditional_k_decimal_span": [
+        0.5,
+        0.50115207
+      ],
+      "selected_candidate": "1/2",
+      "qualifying_controls": 4
+    },
+    "assassin": {
+      "conditional_k_min_inclusive": "1/2",
+      "conditional_k_max_exclusive": "659/1316",
+      "conditional_k_decimal_span": [
+        0.5,
+        0.50075988
+      ],
+      "selected_candidate": "1/2",
+      "qualifying_controls": 3
+    },
+    "ranger": {
+      "conditional_k_min_inclusive": "1/2",
+      "conditional_k_max_exclusive": "1455/2908",
+      "conditional_k_decimal_span": [
+        0.5,
+        0.50034388
+      ],
+      "selected_candidate": "1/2",
+      "qualifying_controls": 3
+    },
+    "mage": {
+      "conditional_k_min_inclusive": "0",
+      "conditional_k_max_exclusive": "1/916",
+      "conditional_k_decimal_span": [
+        0.0,
+        0.0010917
+      ],
+      "selected_candidate": "0",
+      "qualifying_controls": 2
+    },
+    "paladin": {
+      "conditional_k_min_inclusive": "1237/1240",
+      "conditional_k_max_exclusive": "1241/1240",
+      "conditional_k_decimal_span": [
+        0.99758065,
+        1.00080645
+      ],
+      "selected_candidate": "1",
+      "qualifying_controls": 1
+    }
+  },
+  "all_authored_flat_rank_increments_by_class": {
+    "guardian": [
+      {
+        "node_cid": 103010,
+        "growth_cid": 100010,
+        "pc_level": 34,
+        "sp_level": 0,
+        "separate_attached_status_cid": 1440007,
+        "flat_rating": 40
+      },
+      {
+        "node_cid": 103030,
+        "growth_cid": 100030,
+        "pc_level": 40,
+        "sp_level": 0,
+        "separate_attached_status_cid": 1440022,
+        "flat_rating": 40
+      },
+      {
+        "node_cid": 103034,
+        "growth_cid": 100034,
+        "pc_level": 50,
+        "sp_level": 10,
+        "separate_attached_status_cid": 1440026,
+        "flat_rating": 40
+      }
+    ],
+    "berserker": [
+      {
+        "node_cid": 241080,
+        "growth_cid": 210080,
+        "pc_level": 34,
+        "sp_level": 0,
+        "separate_attached_status_cid": 221050,
+        "flat_rating": 40
+      },
+      {
+        "node_cid": 242090,
+        "growth_cid": 220090,
+        "pc_level": 40,
+        "sp_level": 0,
+        "separate_attached_status_cid": 222060,
+        "flat_rating": 40
+      },
+      {
+        "node_cid": 242130,
+        "growth_cid": 220130,
+        "pc_level": 50,
+        "sp_level": 10,
+        "separate_attached_status_cid": 222100,
+        "flat_rating": 40
+      }
+    ],
+    "assassin": [
+      {
+        "node_cid": 342090,
+        "growth_cid": 320090,
+        "pc_level": 40,
+        "sp_level": 0,
+        "separate_attached_status_cid": 321033,
+        "flat_rating": 40
+      },
+      {
+        "node_cid": 342130,
+        "growth_cid": 320130,
+        "pc_level": 50,
+        "sp_level": 10,
+        "separate_attached_status_cid": 321037,
+        "flat_rating": 40
+      }
+    ],
+    "ranger": [
+      {
+        "node_cid": 451090,
+        "growth_cid": 451090,
+        "pc_level": 40,
+        "sp_level": 0,
+        "separate_attached_status_cid": 4501090,
+        "flat_rating": 40
+      },
+      {
+        "node_cid": 451130,
+        "growth_cid": 451130,
+        "pc_level": 50,
+        "sp_level": 10,
+        "separate_attached_status_cid": 4501130,
+        "flat_rating": 40
+      }
+    ],
+    "mage": [
+      {
+        "node_cid": 542090,
+        "growth_cid": 520090,
+        "pc_level": 40,
+        "sp_level": 0,
+        "separate_attached_status_cid": 472060,
+        "flat_rating": 40
+      },
+      {
+        "node_cid": 542130,
+        "growth_cid": 520130,
+        "pc_level": 50,
+        "sp_level": 10,
+        "separate_attached_status_cid": 472100,
+        "flat_rating": 40
+      }
+    ],
+    "paladin": [
+      {
+        "node_cid": 741080,
+        "growth_cid": 710080,
+        "pc_level": 34,
+        "sp_level": 0,
+        "separate_attached_status_cid": 7510050,
+        "flat_rating": 40
+      },
+      {
+        "node_cid": 742090,
+        "growth_cid": 720090,
+        "pc_level": 40,
+        "sp_level": 0,
+        "separate_attached_status_cid": 7511060,
+        "flat_rating": 40
+      },
+      {
+        "node_cid": 742130,
+        "growth_cid": 720130,
+        "pc_level": 50,
+        "sp_level": 10,
+        "separate_attached_status_cid": 7511100,
+        "flat_rating": 40
+      }
+    ]
+  },
+  "selected_16_01_copy": {
+    "atsasin": [],
+    "Hierionguard": [],
+    "Bobby": [],
+    "MagePedik": [],
+    "Rrr": [],
+    "Paladin": []
+  },
+  "all_twelve_target_tactic_projections": [
+    {
+      "hero": "Hierionguard",
+      "cl": "guardian",
+      "tactic_cid": 140001,
+      "armor": 5281,
+      "effective_vitality": 510,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 1830,
+      "current_stable_direct_control_resist_fraction": 0.0
+    },
+    {
+      "hero": "Hierionguard",
+      "cl": "guardian",
+      "tactic_cid": 140002,
+      "armor": 4752,
+      "effective_vitality": 510,
+      "rating_percent_multiplier": 1.4,
+      "rating_candidate": 2377,
+      "current_stable_direct_control_resist_fraction": 0.0
+    },
+    {
+      "hero": "Rrr",
+      "cl": "berserker",
+      "tactic_cid": 200010,
+      "armor": 147,
+      "effective_vitality": 198,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 135,
+      "current_stable_direct_control_resist_fraction": 0.01
+    },
+    {
+      "hero": "Rrr",
+      "cl": "berserker",
+      "tactic_cid": 200020,
+      "armor": 147,
+      "effective_vitality": 198,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 135,
+      "current_stable_direct_control_resist_fraction": 0.01
+    },
+    {
+      "hero": "Bobby",
+      "cl": "ranger",
+      "tactic_cid": 400010,
+      "armor": 128,
+      "effective_vitality": 170,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 117,
+      "current_stable_direct_control_resist_fraction": 0.0
+    },
+    {
+      "hero": "Bobby",
+      "cl": "ranger",
+      "tactic_cid": 400020,
+      "armor": 128,
+      "effective_vitality": 170,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 117,
+      "current_stable_direct_control_resist_fraction": 0.0
+    },
+    {
+      "hero": "Paladin",
+      "cl": "paladin",
+      "tactic_cid": 700010,
+      "armor": 298,
+      "effective_vitality": 213,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 287,
+      "current_stable_direct_control_resist_fraction": 0.0
+    },
+    {
+      "hero": "Paladin",
+      "cl": "paladin",
+      "tactic_cid": 700020,
+      "armor": 298,
+      "effective_vitality": 213,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 287,
+      "current_stable_direct_control_resist_fraction": 0.0
+    },
+    {
+      "hero": "MagePedik",
+      "cl": "mage",
+      "tactic_cid": 501,
+      "armor": 91,
+      "effective_vitality": 182,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 22,
+      "current_stable_direct_control_resist_fraction": 0.0
+    },
+    {
+      "hero": "MagePedik",
+      "cl": "mage",
+      "tactic_cid": 504,
+      "armor": 91,
+      "effective_vitality": 182,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 22,
+      "current_stable_direct_control_resist_fraction": 0.0
+    },
+    {
+      "hero": "atsasin",
+      "cl": "assassin",
+      "tactic_cid": 300010,
+      "armor": 128,
+      "effective_vitality": 170,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 117,
+      "current_stable_direct_control_resist_fraction": 0.0
+    },
+    {
+      "hero": "atsasin",
+      "cl": "assassin",
+      "tactic_cid": 300020,
+      "armor": 147,
+      "effective_vitality": 170,
+      "rating_percent_multiplier": 1.0,
+      "rating_candidate": 121,
+      "current_stable_direct_control_resist_fraction": 0.0
+    }
+  ],
+  "qualifying_control_channels_in_installed_code": {
+    "Arena": "ArenaImpacts.commit:1178-1191",
+    "Player to NPC": "starter_campaign.py:8660-8680",
+    "NPC jump to player": "starter_campaign.py:8983-9005",
+    "Direct code takes chance, not rating": "combat_status.py:546-554; starter_campaign.py:4813-4823"
+  },
+  "rounding_distinguishing_control": {
+    "guardian_A831_v246_percent40": {
+      "before_rounding": 635.25,
+      "end_floor": 635,
+      "early_floor": 634
+    }
+  },
+  "unexplained_berserker_late_flat_residual": {
+    "subject": "Kurama",
+    "observed": 2954,
+    "without_flat_bonus": 2914,
+    "delta": 40,
+    "eligible_source_nodes": [
+      241080,
+      242090,
+      242130
+    ],
+    "selected_node_known": false
+  },
+  "berserker_joint_armor_stamina_four_states": {
+    "source_url": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=127s",
+    "gear_replacement_capture": "berserker-ablove-heavy-four-panel-states.png",
+    "intermediate_removal_capture": "berserker-ablove-july2018-intermediate-hit-and-parry.png",
+    "controls": [
+      {
+        "gear": "neither",
+        "armor": 2222,
+        "stamina": 420,
+        "rating": 765,
+        "seconds": 127.55,
+        "exact_sum_before_rounding": "1531/2",
+        "floor_after_sum": 765,
+        "sum_after_flooring_each_term": 765
+      },
+      {
+        "gear": "shoulders_only",
+        "armor": 2678,
+        "stamina": 431,
+        "rating": 885,
+        "seconds": 128.3,
+        "exact_sum_before_rounding": "885",
+        "floor_after_sum": 885,
+        "sum_after_flooring_each_term": 884
+      },
+      {
+        "gear": "gloves_only",
+        "armor": 2526,
+        "stamina": 434,
+        "rating": 848,
+        "seconds": null,
+        "exact_sum_before_rounding": "1697/2",
+        "floor_after_sum": 848,
+        "sum_after_flooring_each_term": 848
+      },
+      {
+        "gear": "both",
+        "armor": 2982,
+        "stamina": 445,
+        "rating": 968,
+        "seconds": 128.55,
+        "exact_sum_before_rounding": "968",
+        "floor_after_sum": 968,
+        "sum_after_flooring_each_term": 967
+      }
+    ],
+    "min_and_max_scope": "Closed envelopes of simultaneous inequalities. Exact displayed floor uses strict upper inequalities. Both coefficients vary, no additive intercept or unknown rating changes per state.",
+    "ablove_only": {
+      "armor_weight": {
+        "closed_envelope_exact": [
+          "6569/26365",
+          "13311/52730"
+        ],
+        "closed_envelope_decimal": [
+          0.24915608,
+          0.25243694
+        ],
+        "floor_values_in_closed_envelope": [
+          0
+        ]
+      },
+      "stamina_weight": {
+        "closed_envelope_exact": [
+          "64056/131825",
+          "66658/131825"
+        ],
+        "closed_envelope_decimal": [
+          0.48591694,
+          0.50565522
+        ],
+        "floor_values_in_closed_envelope": [
+          0
+        ]
+      },
+      "stamina_weight_if_armor_weight_fixed_1_4": [
+        "1/2",
+        "435/868"
+      ],
+      "bare_levels": {
+        "1": {
+          "closed_envelope_exact": [
+            "3907416/131825",
+            "4066138/131825"
+          ],
+          "closed_envelope_decimal": [
+            29.64093306,
+            30.84496871
+          ],
+          "floor_values_in_closed_envelope": [
+            29,
+            30
+          ]
+        },
+        "5": {
+          "closed_envelope_exact": [
+            "4612032/131825",
+            "4799376/131825"
+          ],
+          "closed_envelope_decimal": [
+            34.98601934,
+            36.40717618
+          ],
+          "floor_values_in_closed_envelope": [
+            34,
+            35,
+            36
+          ]
+        },
+        "10": {
+          "closed_envelope_exact": [
+            "5508816/131825",
+            "5732588/131825"
+          ],
+          "closed_envelope_decimal": [
+            41.78885644,
+            43.48634933
+          ],
+          "floor_values_in_closed_envelope": [
+            41,
+            42,
+            43
+          ]
+        },
+        "12": {
+          "closed_envelope_exact": [
+            "5893152/131825",
+            "6132536/131825"
+          ],
+          "closed_envelope_decimal": [
+            44.70435805,
+            46.52028068
+          ],
+          "floor_values_in_closed_envelope": [
+            44,
+            45,
+            46
+          ]
+        }
+      },
+      "Rrr_925ee55e_armor147_stamina198": {
+        "closed_envelope_exact": [
+          "35149761/263650",
+          "18026499/131825"
+        ],
+        "closed_envelope_decimal": [
+          133.3197838,
+          136.74567798
+        ],
+        "floor_values_in_closed_envelope": [
+          133,
+          134,
+          135,
+          136
+        ]
+      },
+      "vertices": [
+        [
+          "6569/26365",
+          "66658/131825"
+        ],
+        [
+          "862/3449",
+          "24219/48286"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "4749/18902",
+          "4668/9451"
+        ],
+        [
+          "41985/167078",
+          "41100/83539"
+        ],
+        [
+          "13311/52730",
+          "64056/131825"
+        ]
+      ]
+    },
+    "plus_kurama_only_if_direct_40_verified": {
+      "armor_weight": {
+        "closed_envelope_exact": [
+          "10373/41541",
+          "86425/345269"
+        ],
+        "closed_envelope_decimal": [
+          0.24970511,
+          0.25031208
+        ],
+        "floor_values_in_closed_envelope": [
+          0
+        ]
+      },
+      "stamina_weight": {
+        "closed_envelope_exact": [
+          "171965/345269",
+          "438580/872361"
+        ],
+        "closed_envelope_decimal": [
+          0.49806093,
+          0.50275058
+        ],
+        "floor_values_in_closed_envelope": [
+          0
+        ]
+      },
+      "stamina_weight_if_armor_weight_fixed_1_4": [
+        "1/2",
+        "1031/2058"
+      ],
+      "bare_levels": {
+        "1": {
+          "closed_envelope_exact": [
+            "10489865/345269",
+            "438580/14301"
+          ],
+          "closed_envelope_decimal": [
+            30.38171686,
+            30.66778547
+          ],
+          "floor_values_in_closed_envelope": [
+            30
+          ]
+        },
+        "5": {
+          "closed_envelope_exact": [
+            "12381480/345269",
+            "3508640/96929"
+          ],
+          "closed_envelope_decimal": [
+            35.86038712,
+            36.19804187
+          ],
+          "floor_values_in_closed_envelope": [
+            35,
+            36
+          ]
+        },
+        "10": {
+          "closed_envelope_exact": [
+            "14788990/345269",
+            "37717880/872361"
+          ],
+          "closed_envelope_decimal": [
+            42.83324017,
+            43.23655001
+          ],
+          "floor_values_in_closed_envelope": [
+            42,
+            43
+          ]
+        },
+        "12": {
+          "closed_envelope_exact": [
+            "15820780/345269",
+            "40349360/872361"
+          ],
+          "closed_envelope_decimal": [
+            45.82160576,
+            46.2530535
+          ],
+          "floor_values_in_closed_envelope": [
+            45,
+            46
+          ]
+        }
+      },
+      "Rrr_925ee55e_armor147_stamina198": {
+        "closed_envelope_exact": [
+          "46753545/345269",
+          "13206699/96929"
+        ],
+        "closed_envelope_decimal": [
+          135.41193968,
+          136.25126639
+        ],
+        "floor_values_in_closed_envelope": [
+          135,
+          136
+        ]
+      },
+      "vertices": [
+        [
+          "10373/41541",
+          "438580/872361"
+        ],
+        [
+          "862/3449",
+          "24219/48286"
+        ],
+        [
+          "55927/223754",
+          "392706/783139"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "86425/345269",
+          "171965/345269"
+        ]
+      ]
+    },
+    "late_control_evidence": "berserker-bracelet-september-delta.json",
+    "late_control_uncertainty": "The plus 40 could be one of the authored flat nodes. Which node was applied is not established.",
+    "independent_difference": 0,
+    "historical_candidate": {
+      "armor_weight": "1/4",
+      "stamina_weight": "1/2",
+      "rounding": "floor_after_summing",
+      "Rrr_projected_neutral": 135,
+      "does_not_specify_combat_chance": true
+    }
+  }
+}

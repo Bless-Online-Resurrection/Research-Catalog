@@ -1,0 +1,119 @@
+{
+  "issues": [
+    88,
+    975,
+    1013
+  ],
+  "target_build": 3910747,
+  "source": {
+    "video": "https://www.youtube.com/watch?v=gMZBkrylj9s&t=812s",
+    "stream_context": "Final Steam shutdown window; the chat in the footage says the service will end promptly at 24:00 PDT on the day of recording. No executable build ID displayed.",
+    "clip": "J:/Relocated/Temp/Bless-Final-Source-3910747-20261120/mage-l7-final-785.ts",
+    "clip_sha256": "e70881c4f3d47068d900b7d2df17b40da942d88edbc7d80c65cbff7a845d8ff4",
+    "ffprobe_origin_seconds": 780.283333,
+    "sheet": "mage-final-steam-magic-bolt-critical-49.png",
+    "sheet_sha256": "0627a5c71c8a662edfa1908521e5f799a47bb780b71efc20c3e0fa20b4aee75b",
+    "hud_control": "steam-3910747-paladin-strike-critical-hud-control.json"
+  },
+  "attacker": {
+    "character": "Masterbaiter",
+    "class": "Mage",
+    "pc_level": 7,
+    "gear_score": 215,
+    "visible_slots": [
+      1,
+      2
+    ],
+    "stance": {
+      "cid": 501,
+      "code": "mage_stance_01",
+      "attribution": "The bar has Magic Bolt purple in slot 1 and Kindle orange in slot 2. At PC 7, stance 504 does not unlock slot 2 before PC 12."
+    }
+  },
+  "target": {
+    "name": "Subordinate of Red Masks",
+    "pc_level": 8,
+    "area": "Mazzini's Mansion",
+    "identity": "Right-hand NPC at the doorway. The left-hand actor of the same name stays separately visible."
+  },
+  "action": {
+    "cid": 541010,
+    "name": "Magic Bolt",
+    "code": "Ma_NormalAttack1_s1",
+    "slot": 1,
+    "category": "direct magical projectile",
+    "attribution": "Matching one-handed cast and violet impact, with same bar and first-slot QTE choices after the shot. Attribution reconstructed from the recording and static catalogue. No server cast log.",
+    "catalog": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/class-skills/mage-original-catalog.json:19316",
+    "localization": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:881"
+  },
+  "frame_observations": [
+    {
+      "at_s": 812.167,
+      "kind": "precombat",
+      "note": "Right target at full visible HP, both NPCs standing idle, no visible QTE before the shot."
+    },
+    {
+      "at_s": 812.567,
+      "kind": "critical_outgoing",
+      "damage": 49,
+      "target": "right",
+      "include": true,
+      "note": "First observed shot of the encounter."
+    },
+    {
+      "at_s": 813.6,
+      "kind": "critical_outgoing",
+      "damage": 52,
+      "target": "right",
+      "include": false,
+      "note": "Separate follow-up with different visual effect and QTE state."
+    },
+    {
+      "at_s": 814.1,
+      "kind": "ordinary_outgoing",
+      "damage": 26,
+      "target": "left",
+      "include": false,
+      "note": "Separate NPC despite matching display name."
+    },
+    {
+      "at_s": 817.7,
+      "kind": "miss",
+      "target": "left",
+      "note": "MISS displayed before the next compared right-target hit."
+    },
+    {
+      "at_s": 818.433,
+      "kind": "ordinary_outgoing",
+      "damage": 25,
+      "target": "right",
+      "include": true,
+      "note": "Matching violet single hit after MISS."
+    },
+    {
+      "at_s": 825.367,
+      "kind": "chain_break",
+      "note": "CHAIN BREAK displayed immediately before normal hit."
+    },
+    {
+      "at_s": 825.733,
+      "kind": "ordinary_outgoing",
+      "damage": 27,
+      "target": "right",
+      "include": true,
+      "note": "Matching violet single hit after CHAIN BREAK."
+    }
+  ],
+  "comparison": {
+    "critical_divided_by_observed_ordinary": [
+      1.8148148148148149,
+      1.96
+    ],
+    "implied_ordinary_for_multiplier": {
+      "1.30": 37.69230769230769,
+      "2.00": 24.5,
+      "2.10": 23.333333333333332
+    },
+    "limits": "Different damage rolls and combat states. Two controls do not bound the distribution. Approximate doubled damage in this recorded state, not an exact class base or a coefficient for other characters, skills, or equipment."
+  }
+}

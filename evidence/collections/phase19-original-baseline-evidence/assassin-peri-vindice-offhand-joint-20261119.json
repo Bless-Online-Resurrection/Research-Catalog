@@ -1,0 +1,2904 @@
+{
+  "scope": "Original Bless Online Steam. Independent historical durability comparison at PERI Lv35 in Oct 2018, carried to a separate Vindice Lv45 August snapshot under the same hypothesized weapon calculation. Item curves and GS recipe candidates come from final 3910747.",
+  "sources": [
+    {
+      "file": "assassin-peri-oct2018-level35-character-info-and-gear.json",
+      "sha256": "1cdae90e3da75cbbb65d46d1a6b3e3239bc220859ce7977039c9ac35b27f363b"
+    },
+    {
+      "file": "assassin-peri-oct2018-level35-broken-primary-dagger.jpg",
+      "sha256": "385e24e295e805371b1b598f2b6ac33187660b13dafcbce7335a924f6883a552"
+    },
+    {
+      "file": "assassin-peri-oct2018-level35-broken-primary-character-info.jpg",
+      "sha256": "f791a7153d13e5cf7eb1580a9b28d861138134624b7fdb0403a8c92fbef51527"
+    },
+    {
+      "file": "assassin-peri-oct2018-level35-offhand.jpg",
+      "sha256": "87f835d23feec9b73fc10c9382ce27053289f3299508cfdc804583ca2d3ab7f4"
+    },
+    {
+      "file": "assassin-vindice-weapon-damage-gear-score-witnesses-20261119.json",
+      "sha256": "235b1672adf5a3c08d795e4cdf6c261761a840dc96931eab5342ecbfa9d33bd9"
+    },
+    {
+      "file": "assassin-vindice-frenzy1-identifiability-bloodreya-20261119.json",
+      "sha256": "118d577b515fcba3e79a9d10c13bb1b019debf8d85c0c5fe87a88e92394a5cd1"
+    }
+  ],
+  "PERI": {
+    "mainhand": {
+      "id": 50101103,
+      "evo": 0,
+      "stage": 5,
+      "gs": 1396,
+      "lv": 53.0,
+      "tooltip_range": [
+        178,
+        370
+      ],
+      "tooltip_AGI": 66
+    },
+    "offhand": {
+      "id": 50101103,
+      "evo": 0,
+      "stage": 4,
+      "gs": 1385,
+      "lv": 52.599998474121094,
+      "tooltip_range": [
+        177,
+        367
+      ],
+      "tooltip_AGI": 65
+    },
+    "broken_mainhand_weapon_damage": [
+      88,
+      183
+    ],
+    "both_active_weapon_damage": [
+      266,
+      553
+    ],
+    "single_derived_w_intersection_for_integer_cards": "For each endpoint d, stage card m, offhand card o, (d-m)/o <= w < (d+1-m)/o. Use m=0 when broken. Mainhand 178,370 exactly equals the between-state component difference. Both constraints leave [183/367,184/367).",
+    "exact_half": "After truncating card values first, .5 gives [88,183] broken and [266,553] active. With raw 3910747 floating point inputs and only a final truncation .5 gives [88,183] and [266,554].",
+    "scope_caveat": "Historical snapshots have different HP, physical defense, exact GS and context. One fitted formula assumes the same effective offhand and no other effect on the two weapon damage endpoints across that comparison. A common coefficient between Aug and Oct builds is not directly observed."
+  },
+  "Vindice_model": {
+    "target_weapon_damage": [
+      431,
+      897
+    ],
+    "gear_score_residual": 6840,
+    "Agi45_model": 102,
+    "VIT45_range": [
+      158,
+      159,
+      160
+    ],
+    "unaccounted_before_belt_and_daggers_AGI_VIT_Frenzy": [
+      385,
+      191,
+      65
+    ],
+    "model_sources": "See the earlier weapon and Frenzy identifiability artifacts for target equipment domains, RuneInfo pairs, integer stat subtraction assumptions, possible set-threshold rows and the assumed growth inputs.",
+    "GS_sensitivity": "The +146/+292 values are tested offsets informed by a separate BehindYouToo item discrepancy. The exact Vindice increments and legacy set threshold aggregation remain unknown.",
+    "affine_growth_alternative": "Observed early Frenzy steps permit D44=41..47 under the described affine family, so +44 is a separate assumption.",
+    "findings": "With whole cards and no GS filter, two distinct ordered stage/evolution representations fit at shared w including .5 and leave F45 54 or 55, F1 10 or 11 if every level gives +1. With whole cards and cumulative GS for both sets, there is no solution for tested offsets. The highest armor threshold, cumulative Tarasos, and +292 branch leaves two stage/evolution representations with the same effective weapons and F45=54; F1=10 only for +44 or 7..13 for the affine family. Raw-card arithmetic still admits a narrow w below .5 and can leave a different Frenzy result under cumulative GS. Belt, weapon score additions, server rounding and growth past the observed levels are not identified."
+  },
+  "results": {
+    "whole_cards": {
+      "PERI_joint_w": {
+        "lower_inclusive": "183/367",
+        "upper_exclusive": "184/367",
+        "decimal": [
+          0.4986376021798365,
+          0.5013623978201635
+        ]
+      },
+      "vindice": {
+        "no_gs": {
+          "any_w": {
+            "configuration_count": 20,
+            "distinct_ordered_dagger_stage_pairs": 2,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "291/583",
+                "upper_exclusive": "292/583",
+                "decimal": [
+                  0.49914236706689535,
+                  0.5008576329331046
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                158,
+                54
+              ],
+              [
+                102,
+                159,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              54,
+              55
+            ],
+            "Frenzy_1_constant_plus_one": [
+              10,
+              11
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 12,
+                  "gs": 591,
+                  "lv": 76.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  159,
+                  55
+                ]
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 12,
+                  "gs": 591,
+                  "lv": 76.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  159,
+                  55
+                ]
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 20,
+            "distinct_ordered_dagger_stage_pairs": 2,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "291/583",
+                "upper_exclusive": "292/583",
+                "decimal": [
+                  0.49914236706689535,
+                  0.5008576329331046
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                158,
+                54
+              ],
+              [
+                102,
+                159,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              54,
+              55
+            ],
+            "Frenzy_1_constant_plus_one": [
+              10,
+              11
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 12,
+                  "gs": 591,
+                  "lv": 76.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  159,
+                  55
+                ]
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 12,
+                  "gs": 591,
+                  "lv": 76.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  159,
+                  55
+                ]
+              }
+            ]
+          }
+        },
+        "sum/sum/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/sum/146": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/sum/292": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/highest/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/highest/146": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/highest/292": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/base_plus_highest/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/base_plus_highest/146": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/base_plus_highest/292": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/sum/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/sum/146": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/sum/292": {
+          "any_w": {
+            "configuration_count": 2,
+            "distinct_ordered_dagger_stage_pairs": 2,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "291/583",
+                "upper_exclusive": "292/583",
+                "decimal": [
+                  0.49914236706689535,
+                  0.5008576329331046
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                158,
+                54
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              54
+            ],
+            "Frenzy_1_constant_plus_one": [
+              10
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 11,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 2,
+            "distinct_ordered_dagger_stage_pairs": 2,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "291/583",
+                "upper_exclusive": "292/583",
+                "decimal": [
+                  0.49914236706689535,
+                  0.5008576329331046
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                158,
+                54
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              54
+            ],
+            "Frenzy_1_constant_plus_one": [
+              10
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 11,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          }
+        },
+        "highest/highest/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/highest/146": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/highest/292": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/base_plus_highest/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/base_plus_highest/146": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/base_plus_highest/292": {
+          "any_w": {
+            "configuration_count": 2,
+            "distinct_ordered_dagger_stage_pairs": 2,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "291/583",
+                "upper_exclusive": "292/583",
+                "decimal": [
+                  0.49914236706689535,
+                  0.5008576329331046
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                158,
+                54
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              54
+            ],
+            "Frenzy_1_constant_plus_one": [
+              10
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 11,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 2,
+            "distinct_ordered_dagger_stage_pairs": 2,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "291/583",
+                "upper_exclusive": "292/583",
+                "decimal": [
+                  0.49914236706689535,
+                  0.5008576329331046
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                158,
+                54
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              54
+            ],
+            "Frenzy_1_constant_plus_one": [
+              10
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 11,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          }
+        }
+      }
+    },
+    "raw": {
+      "PERI_joint_w": {
+        "lower_inclusive": "374784/753325",
+        "upper_exclusive": "6012683/12053200",
+        "decimal": [
+          0.4975063883450038,
+          0.4988453688646998
+        ]
+      },
+      "vindice": {
+        "no_gs": {
+          "any_w": {
+            "configuration_count": 47,
+            "distinct_ordered_dagger_stage_pairs": 4,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "4767277/9567867",
+                "upper_exclusive": "4942275/9909346",
+                "decimal": [
+                  0.49825912086779633,
+                  0.4987488578963738
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                158,
+                54
+              ],
+              [
+                102,
+                159,
+                55
+              ],
+              [
+                102,
+                159,
+                57
+              ],
+              [
+                102,
+                160,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              54,
+              55,
+              57
+            ],
+            "Frenzy_1_constant_plus_one": [
+              10,
+              11,
+              13
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 14,
+                  "gs": 2444,
+                  "lv": 83.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 5,
+                  "gs": 506,
+                  "lv": 65.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    1,
+                    6
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  159,
+                  57
+                ]
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 14,
+                  "gs": 2444,
+                  "lv": 83.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 5,
+                  "gs": 506,
+                  "lv": 65.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    198,
+                    6
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  159,
+                  57
+                ]
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/sum/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/sum/146": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/sum/292": {
+          "any_w": {
+            "configuration_count": 1,
+            "distinct_ordered_dagger_stage_pairs": 1,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "152741/306523",
+                "upper_exclusive": "1570109/3148483",
+                "decimal": [
+                  0.4983019218786192,
+                  0.4986874631370092
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                160,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              55
+            ],
+            "Frenzy_1_constant_plus_one": [
+              11
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    198,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 10,
+                  "gs": 739,
+                  "lv": 65.0
+                },
+                "modeled_old_armor_set_score": 125,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/highest/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/highest/146": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/highest/292": {
+          "any_w": {
+            "configuration_count": 2,
+            "distinct_ordered_dagger_stage_pairs": 2,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "152741/306523",
+                "upper_exclusive": "4942275/9909346",
+                "decimal": [
+                  0.4983019218786192,
+                  0.4987488578963738
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                159,
+                57
+              ],
+              [
+                102,
+                160,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              55,
+              57
+            ],
+            "Frenzy_1_constant_plus_one": [
+              11,
+              13
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 14,
+                  "gs": 2444,
+                  "lv": 83.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 4,
+                  "gs": 506,
+                  "lv": 65.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    519,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  159,
+                  57
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 4,
+                  "gs": 619,
+                  "lv": 54.0
+                },
+                "modeled_old_armor_set_score": 125,
+                "modeled_Tarasos_score": 66,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    198,
+                    0
+                  ],
+                  [
+                    198,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 10,
+                  "gs": 739,
+                  "lv": 65.0
+                },
+                "modeled_old_armor_set_score": 125,
+                "modeled_Tarasos_score": 66,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/base_plus_highest/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/base_plus_highest/146": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "sum/base_plus_highest/292": {
+          "any_w": {
+            "configuration_count": 1,
+            "distinct_ordered_dagger_stage_pairs": 1,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "152741/306523",
+                "upper_exclusive": "1570109/3148483",
+                "decimal": [
+                  0.4983019218786192,
+                  0.4986874631370092
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                160,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              55
+            ],
+            "Frenzy_1_constant_plus_one": [
+              11
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    198,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 10,
+                  "gs": 739,
+                  "lv": 65.0
+                },
+                "modeled_old_armor_set_score": 125,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/sum/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/sum/146": {
+          "any_w": {
+            "configuration_count": 1,
+            "distinct_ordered_dagger_stage_pairs": 1,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "152741/306523",
+                "upper_exclusive": "1570109/3148483",
+                "decimal": [
+                  0.4983019218786192,
+                  0.4986874631370092
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                160,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              55
+            ],
+            "Frenzy_1_constant_plus_one": [
+              11
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    519,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 4,
+                  "gs": 619,
+                  "lv": 54.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 146
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/sum/292": {
+          "any_w": {
+            "configuration_count": 4,
+            "distinct_ordered_dagger_stage_pairs": 3,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "4767277/9567867",
+                "upper_exclusive": "1570109/3148483",
+                "decimal": [
+                  0.49825912086779633,
+                  0.4986874631370092
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                158,
+                54
+              ],
+              [
+                102,
+                160,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              54,
+              55
+            ],
+            "Frenzy_1_constant_plus_one": [
+              10,
+              11
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    198,
+                    0
+                  ],
+                  [
+                    198,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 2,
+                  "gs": 596,
+                  "lv": 52.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 11,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/highest/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/highest/146": {
+          "any_w": {
+            "configuration_count": 1,
+            "distinct_ordered_dagger_stage_pairs": 1,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "152741/306523",
+                "upper_exclusive": "1570109/3148483",
+                "decimal": [
+                  0.4983019218786192,
+                  0.4986874631370092
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                160,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              55
+            ],
+            "Frenzy_1_constant_plus_one": [
+              11
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    198,
+                    0
+                  ],
+                  [
+                    519,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 4,
+                  "gs": 619,
+                  "lv": 54.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 66,
+                "aggregate_dagger_extra_score": 146
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/highest/292": {
+          "any_w": {
+            "configuration_count": 1,
+            "distinct_ordered_dagger_stage_pairs": 1,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "5128581/10290475",
+                "upper_exclusive": "4942275/9909346",
+                "decimal": [
+                  0.4983813672352345,
+                  0.4987488578963738
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                159,
+                57
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              57
+            ],
+            "Frenzy_1_constant_plus_one": [
+              13
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 14,
+                  "gs": 2444,
+                  "lv": 83.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 4,
+                  "gs": 506,
+                  "lv": 65.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    519,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  159,
+                  57
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 7,
+                  "gs": 674,
+                  "lv": 59.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 66,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/base_plus_highest/0": {
+          "any_w": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/base_plus_highest/146": {
+          "any_w": {
+            "configuration_count": 1,
+            "distinct_ordered_dagger_stage_pairs": 1,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "152741/306523",
+                "upper_exclusive": "1570109/3148483",
+                "decimal": [
+                  0.4983019218786192,
+                  0.4986874631370092
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                160,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              55
+            ],
+            "Frenzy_1_constant_plus_one": [
+              11
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    519,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 4,
+                  "gs": 619,
+                  "lv": 54.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 146
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        },
+        "highest/base_plus_highest/292": {
+          "any_w": {
+            "configuration_count": 4,
+            "distinct_ordered_dagger_stage_pairs": 3,
+            "joint_w_intervals": [
+              {
+                "lower_inclusive": "4767277/9567867",
+                "upper_exclusive": "1570109/3148483",
+                "decimal": [
+                  0.49825912086779633,
+                  0.4986874631370092
+                ]
+              }
+            ],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [
+              [
+                102,
+                158,
+                54
+              ],
+              [
+                102,
+                160,
+                55
+              ]
+            ],
+            "Frenzy_45_remainders": [
+              54,
+              55
+            ],
+            "Frenzy_1_constant_plus_one": [
+              10,
+              11
+            ],
+            "Frenzy_1_affine_gain_41_through_47": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "examples": [
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 15,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 10,
+                  "gs": 2327,
+                  "lv": 79.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 1,
+                  "stage": 8,
+                  "gs": 568,
+                  "lv": 73.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    198,
+                    0
+                  ],
+                  [
+                    198,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  160,
+                  55
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 2,
+                  "gs": 596,
+                  "lv": 52.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              },
+              {
+                "Mainhand": {
+                  "id": 11134005,
+                  "evo": 1,
+                  "stage": 11,
+                  "gs": 2356,
+                  "lv": 80.0
+                },
+                "Offhand": {
+                  "id": 11134005,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 2268,
+                  "lv": 77.0
+                },
+                "Belt": {
+                  "id": 21540145,
+                  "evo": 0,
+                  "stage": 13,
+                  "gs": 599,
+                  "lv": 77.0
+                },
+                "belt_rune_GS_VIT": [
+                  [
+                    273,
+                    0
+                  ]
+                ],
+                "Agi_Vit_Frenzy_L45": [
+                  102,
+                  158,
+                  54
+                ],
+                "Necklace": {
+                  "id": 31840000,
+                  "evo": 0,
+                  "stage": 9,
+                  "gs": 718,
+                  "lv": 63.0
+                },
+                "modeled_old_armor_set_score": 70,
+                "modeled_Tarasos_score": 264,
+                "aggregate_dagger_extra_score": 292
+              }
+            ]
+          },
+          "exact_w_0_5": {
+            "configuration_count": 0,
+            "distinct_ordered_dagger_stage_pairs": 0,
+            "joint_w_intervals": [],
+            "unique_Agi_Vit_Frenzy_L45_remainders": [],
+            "Frenzy_45_remainders": [],
+            "Frenzy_1_constant_plus_one": [],
+            "Frenzy_1_affine_gain_41_through_47": [],
+            "examples": []
+          }
+        }
+      }
+    }
+  },
+  "roster_925ee55e_offhand_controls": {
+    "char_snapshot": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/database-backups/bless.sqlite3",
+    "hands": [
+      {
+        "slot": 0,
+        "cid": 11131001,
+        "durability": 40,
+        "max_durability": 40,
+        "physical_range": [
+          22,
+          46
+        ]
+      },
+      {
+        "slot": 1,
+        "cid": 11131001,
+        "durability": 40,
+        "max_durability": 40,
+        "physical_range": [
+          22,
+          46
+        ]
+      }
+    ],
+    "runtime_physical_range": [
+      22,
+      46
+    ],
+    "historical_half_offhand_candidate_range": [
+      33,
+      69
+    ],
+    "runtime_average": 34,
+    "candidate_average": 51,
+    "preview_equipment_array_average_if_same_pairs": 34,
+    "intact_right_broken_left": [
+      22,
+      46
+    ],
+    "broken_right_intact_left": [
+      11,
+      23
+    ],
+    "broken_both": [
+      0,
+      0
+    ],
+    "source_panel_roll_scope": "PERI historic panel. Applying its displayed effective range to direct skill inputs is a proposed adaptation. No Steam enemy HP test established equality.",
+    "skill_estimates": [
+      {
+        "skill_cid": 1320010,
+        "name": "Mutilate",
+        "N_sw": "0.491",
+        "raw_installed": "50.638",
+        "raw_half_offhand": "58.985",
+        "per_resolution_ordinary_Bobby_if_same_modifiers_and_round_nearest": {
+          "current": 49,
+          "candidate": 57
+        },
+        "chain_bonus": "1"
+      },
+      {
+        "skill_cid": 1310030,
+        "name": "Double Slash",
+        "N_sw": "0.254",
+        "raw_installed": "27.220",
+        "raw_half_offhand": "31.538",
+        "per_resolution_ordinary_Bobby_if_same_modifiers_and_round_nearest": {
+          "current": 31,
+          "candidate": 36
+        },
+        "chain_bonus": "1.2"
+      },
+      {
+        "skill_cid": 1310080,
+        "name": "Strangulate",
+        "N_sw": "0.702",
+        "raw_installed": "71.992",
+        "raw_half_offhand": "83.926",
+        "per_resolution_ordinary_Bobby_if_same_modifiers_and_round_nearest": {
+          "current": 69,
+          "candidate": 81
+        },
+        "chain_bonus": "1"
+      },
+      {
+        "skill_cid": 1310150,
+        "name": "Shadow Slash",
+        "N_sw": "0.351",
+        "raw_installed": "36.496",
+        "raw_half_offhand": "42.463",
+        "per_resolution_ordinary_Bobby_if_same_modifiers_and_round_nearest": {
+          "current": 35,
+          "candidate": 41
+        },
+        "chain_bonus": "1"
+      },
+      {
+        "skill_cid": 1310220,
+        "name": "Ambush",
+        "N_sw": "1.053",
+        "raw_installed": "108.820",
+        "raw_half_offhand": "126.721",
+        "per_resolution_ordinary_Bobby_if_same_modifiers_and_round_nearest": {
+          "current": 105,
+          "candidate": 122
+        },
+        "chain_bonus": "1"
+      },
+      {
+        "skill_cid": 1310290,
+        "name": "Hack",
+        "N_sw": "0.315",
+        "raw_installed": "35.272",
+        "raw_half_offhand": "40.627",
+        "per_resolution_ordinary_Bobby_if_same_modifiers_and_round_nearest": {
+          "current": 34,
+          "candidate": 39
+        },
+        "chain_bonus": "1"
+      },
+      {
+        "skill_cid": 1310360,
+        "name": "Massacre",
+        "N_sw": "0.54",
+        "raw_installed": "76.458",
+        "raw_half_offhand": "85.638",
+        "per_resolution_ordinary_Bobby_if_same_modifiers_and_round_nearest": {
+          "current": 74,
+          "candidate": 82
+        },
+        "chain_bonus": "1"
+      }
+    ]
+  }
+}

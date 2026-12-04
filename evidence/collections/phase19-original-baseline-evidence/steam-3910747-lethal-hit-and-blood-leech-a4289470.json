@@ -1,0 +1,150 @@
+{
+  "kind": "ordinary finishing damage and Blood Leech",
+  "installed": {
+    "commit": "a4289470d154b5da514872131f796110d76f84d0",
+    "log": "G:/Мой диск/Bless Online Resurrection/BUILD-QA-LOG.md:504",
+    "receipt": "J:/Relocated/Artifacts/Bless-Ranger-Focused-Fire-948-20261122/release-a4289470/installed-receipt.json",
+    "code": {
+      "pre_limit": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/starter_campaign.py#L1807",
+      "mode_and_hp": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/arena_impacts.py#L1216",
+      "wire": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/arena_impacts.py#L1277",
+      "score": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/arena_impacts.py#L1293",
+      "reflection": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/arena_impacts.py#L1238",
+      "leech_feed": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/starter_campaign.py#L8497",
+      "leech": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/starter_campaign.py#L2046",
+      "heal_round_and_cap": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/a4289470d154b5da514872131f796110d76f84d0/server/starter_campaign.py#L1981"
+    }
+  },
+  "witness": {
+    "game": "Bless Online Steam NA/EU",
+    "exact_build_visible": false,
+    "region": "individual server not established in these frames",
+    "url": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=779s",
+    "start_sec": 779.117,
+    "end_sec": 779.417,
+    "skill_cid": 751170,
+    "popup": 211,
+    "target_hp_before": 155,
+    "target_hp_after": 0,
+    "source_assessment": "archive proves distinction for this contact; wire ID and relative shield ordering unspecified",
+    "upload_date": "2019-08-30",
+    "attacker": {
+      "name": "Lyneaor",
+      "class": "paladin",
+      "level": 20,
+      "gear_score": 2393,
+      "stance": "Protection"
+    },
+    "record_mode": "ordinary world"
+  },
+  "original": {
+    "build": 3910747,
+    "leech_skill_cid": 220063,
+    "leech_status_cid": 250000,
+    "duration_seconds": 5,
+    "description_damage_heal_factor": 0.1,
+    "description_max_hp_cap": 0.1,
+    "status_xml_has_no_modifier_rows": true,
+    "base_and_rounding_known": false,
+    "skill_string": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:2628",
+    "status_xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:1598",
+    "publisher_preview": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1527263944",
+    "client_uncapped_display_source": "steam-3910747-castra-lethal-display-vs-hp-f5deea1c.json",
+    "description_reduces_skill_damage_by_one_third": true
+  },
+  "projection_assumptions": {
+    "post_mitigation_input": true,
+    "blood_leech_active": true,
+    "current_healing_modifiers": 0,
+    "free_healing_cap_and_missing_attacker_hp_greater_than": 100,
+    "successful_damage_hit": true,
+    "base_mana_shield_debit_ratio": 1
+  },
+  "control_rows": [
+    {
+      "mode": "arena",
+      "incoming": 211,
+      "hp": 155,
+      "shield": 0,
+      "hp_loss": 155,
+      "hp_after": 0,
+      "wire_212_hp_damage": 155
+    },
+    {
+      "mode": "field_duel",
+      "incoming": 211,
+      "hp": 155,
+      "shield": 0,
+      "hp_loss": 154,
+      "hp_after": 1,
+      "wire_212_hp_damage": 154,
+      "ends_duel": true
+    },
+    {
+      "mode": "field_duel",
+      "incoming": 211,
+      "hp": 1,
+      "shield": 0,
+      "hp_loss": 0,
+      "hp_after": 1,
+      "wire_212_hp_damage": 0,
+      "ends_duel": true
+    },
+    {
+      "mode": "arena",
+      "incoming": 2084,
+      "hp": 376,
+      "shield": 0,
+      "hp_loss": 376,
+      "hp_after": 0,
+      "wire_212_hp_damage": 376
+    },
+    {
+      "mode": "arena",
+      "incoming": 1000,
+      "hp": 300,
+      "shield": 0,
+      "hp_loss": 300,
+      "wire_212_hp_damage": 300,
+      "installed_heal": 30,
+      "hypothetical_heal_pre_shield": 100,
+      "hypothetical_heal_post_shield": 100
+    },
+    {
+      "mode": "arena",
+      "incoming": 1000,
+      "hp": 300,
+      "shield": 400,
+      "hp_loss": 300,
+      "wire_212_hp_damage": 300,
+      "installed_heal": 30,
+      "hypothetical_heal_pre_shield": 100,
+      "hypothetical_heal_post_shield": 60
+    },
+    {
+      "mode": "field_duel",
+      "incoming": 1000,
+      "hp": 300,
+      "shield": 0,
+      "hp_loss": 299,
+      "wire_212_hp_damage": 299,
+      "installed_heal": 30,
+      "hypothetical_heal_pre_shield": 100,
+      "hypothetical_heal_post_shield": 100
+    }
+  ],
+  "pvp_witness": {
+    "url": "https://www.youtube.com/watch?v=UXkTZcyhLes&t=1001s",
+    "upload_date": "2019-04-03",
+    "exact_build_visible": false,
+    "region": "individual server not established in these frames",
+    "mode": "Castra",
+    "start_sec": 1001.467,
+    "end_sec": 1001.5,
+    "popup": 2084,
+    "target_hp_before": 376,
+    "target_hp_after": 1,
+    "skill_cid": null,
+    "reason_one_hp": null
+  }
+}

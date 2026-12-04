@@ -1,0 +1,114 @@
+{
+  "issues": [
+    947,
+    975
+  ],
+  "target_build": 3910747,
+  "source": {
+    "url": "https://www.youtube.com/watch?v=FI503O7wcvs&t=4518s",
+    "title": "Bless Online Mascu Playthrough #4 - Son of the Winter Hawk (Chapter 4)",
+    "published": "2019-08-29",
+    "scope": "Final western Steam window. Exact executable hash is not displayed.",
+    "archive": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\paladin-effect130-4500.ts",
+    "archive_sha256": "aebac90a83a16011c9708467de2df11a037284b47abed31e168490fc310d6ecb",
+    "archive_pts_seconds": 4499.216667,
+    "sheet": "paladin-final-steam-shield36-three-impacts.png",
+    "sheet_sha256": "d14aa774d82423f26a7a2ae971aef436e85005cee3e2d467c6d36adab0e74c2c"
+  },
+  "defender": {
+    "name": "Lyneaor",
+    "class": "Paladin",
+    "level": 18,
+    "gear_score": 2023,
+    "hp_cap": 7750,
+    "shield_cid": 11222002,
+    "item_name": "Sturdy Shield of the Apprentice",
+    "gear_context": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+    "panel_context": "paladin-level18-final-steam-stat-panel.json",
+    "shield_absorption_rating": 36
+  },
+  "attacker_context": {
+    "visible_label": "Orc Giant Axeman",
+    "level": 17,
+    "npc_cid": 210014,
+    "declared_skills": [
+      2100141
+    ],
+    "skill_code_name": "L09_Orc_L01_SK_01_Lv17",
+    "damage_type": "physical",
+    "dealing_amount_in_cooked_row": 180,
+    "N_sa": "1.2",
+    "npc_info_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/NPCInfo.xml:37936",
+    "skill_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/NPCSkillInfo.xml:9936"
+  },
+  "visible_impacts": [
+    {
+      "s": 4518.633,
+      "combat_text": "red -264",
+      "hp_before_after": [
+        7750,
+        7486
+      ],
+      "visible_axe_motion": "Raised to the side, then lowered in sweep."
+    },
+    {
+      "s": 4520.967,
+      "combat_text": "white shield 52",
+      "hp_before_after": [
+        7486,
+        7434
+      ],
+      "visible_axe_motion": "Raised to the side, then lowered in sweep. This appearance is closest to the first impact."
+    },
+    {
+      "s": 4522.5,
+      "combat_text": "red -180",
+      "hp_before_after": [
+        7434,
+        7254
+      ],
+      "visible_axe_motion": "Higher axe lift before receiving hit. No combat log identifies source action."
+    }
+  ],
+  "conditional_conversions": [
+    {
+      "normal_input_assumption": 264,
+      "blocked_hp_loss": 52,
+      "effective_reduction_pct": 80.3030303030303,
+      "nearest_integer_rounding_interval_pct": [
+        80.11363636363636,
+        80.49242424242425
+      ]
+    },
+    {
+      "normal_input_assumption": 180,
+      "blocked_hp_loss": 52,
+      "effective_reduction_pct": 71.11111111111111,
+      "nearest_integer_rounding_interval_pct": [
+        70.83333333333333,
+        71.38888888888889
+      ]
+    }
+  ],
+  "other_shield_reference": {
+    "source": "steam-3910747-paladin-block-absorption-hud-control.json",
+    "shield_cid": 11222003,
+    "rating": 43,
+    "blocked_against_observed_ordinary_numbers": [
+      [
+        199,
+        35
+      ],
+      [
+        264,
+        46
+      ],
+      [
+        100,
+        18
+      ]
+    ],
+    "scope": "First pair repeated and exact HP; cave pairs approximate attacker attribution."
+  },
+  "limits": "Exact extra damage rolled before the block is unobservable. The two red amounts show that a single block, same encounter, one coded skill and equipment identity do not determine the reduction by themselves. Do not use the two observed gear states to declare a general curve, player-facing effect of rating 24, or a PvP rule."
+}

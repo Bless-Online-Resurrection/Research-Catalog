@@ -1,0 +1,207 @@
+{
+  "steam_build": 3910747,
+  "script": {
+    "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/CookedContent/Script/BLGame.u",
+    "sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e",
+    "effect_export": 7818,
+    "export_start": 6235690,
+    "export_size": 1238,
+    "converter_export": 19402,
+    "converter_fname_index": 10909,
+    "calls": [
+      {
+        "serialized_offset": "0x16f",
+        "bytecode_offset": "0x13f",
+        "bytes": "1b 9d 2a 00 00 00 00 00 00 38 3d 35 48 18 00 00 49 18 00 00 00 00 10 00 83 1e 00 00 35 4b 18 00 00 50 18 00 00 00 00 00 89 1e 00 00 24 00 27 16",
+        "consumer_offset": "0x1fb",
+        "consumer_export": 13183
+      },
+      {
+        "serialized_offset": "0x27e",
+        "bytecode_offset": "0x24e",
+        "bytes": "1b 9d 2a 00 00 00 00 00 00 38 3d 35 48 18 00 00 49 18 00 00 00 00 10 00 83 1e 00 00 35 4b 18 00 00 50 18 00 00 00 00 00 89 1e 00 00 24 00 27 16",
+        "consumer_offset": "0x2bb",
+        "consumer_export": 37431
+      },
+      {
+        "serialized_offset": "0x3e3",
+        "bytecode_offset": "0x3b3",
+        "bytes": "1b 9d 2a 00 00 00 00 00 00 38 3d 35 48 18 00 00 49 18 00 00 00 00 10 00 83 1e 00 00 35 4b 18 00 00 50 18 00 00 00 00 00 89 1e 00 00 24 00 27 16",
+        "consumer_offset": "0x420",
+        "consumer_export": 37431
+      }
+    ],
+    "arguments": [
+      "HitResult.ChanceType",
+      "HP (0)",
+      "bAbnormalHit=true"
+    ]
+  },
+  "native": {
+    "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-native/Bless.exe",
+    "sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "wire_232_reader": "0x1eff760",
+    "converter": "0x22754a0",
+    "abnormal_branch": "0x22754b3",
+    "wire_to_message": {
+      "0": "14 Miss_DOT",
+      "4": "15 Resist_DOT",
+      "5": "8 Critical_DOT_Hit",
+      "1/2/3/6/7": "9 Ordinary_DOT_Hit"
+    },
+    "scope": "Client mappings only. Original server selection and visibility of the variants remain open."
+  },
+  "installed": {
+    "sha": "66af41ded2902d228c1d672ceea04941bcb2e164",
+    "periodic_input_allowed_wire_chances": [
+      6,
+      7
+    ],
+    "arena_impacts_lines": {
+      "guard": 1195,
+      "late_spell_armor": 1212,
+      "hp_cap": 1224,
+      "wire_232": 1282,
+      "wire_661_mp": 1373
+    },
+    "mana_shield_line": 29,
+    "shield_550051_ratio": [
+      6,
+      5
+    ],
+    "worked_case": {
+      "input_HP": 30,
+      "start_MP": 20,
+      "absorb_HP": 24,
+      "debited_HP": 6,
+      "debited_MP": 20,
+      "wire_232": [
+        6,
+        6
+      ],
+      "wire_661_remaining_MP": 0
+    }
+  },
+  "leech_bracelet": {
+    "item": 70000006,
+    "passive_skill": 9210010,
+    "interval_seconds": 1,
+    "cooldown_seconds": 20,
+    "ranks": [
+      {
+        "rank": 0,
+        "tooltip_amount": 10,
+        "duration_seconds": 10,
+        "child_status": 7600441,
+        "eng_line": 16149
+      },
+      {
+        "rank": 1,
+        "tooltip_amount": 15,
+        "duration_seconds": 10,
+        "child_status": 7600443,
+        "eng_line": 16151
+      },
+      {
+        "rank": 2,
+        "tooltip_amount": 25,
+        "duration_seconds": 10,
+        "child_status": 7600445,
+        "eng_line": 16153
+      },
+      {
+        "rank": 3,
+        "tooltip_amount": 45,
+        "duration_seconds": 10,
+        "child_status": 7600447,
+        "eng_line": 16155
+      },
+      {
+        "rank": 4,
+        "tooltip_amount": 65,
+        "duration_seconds": 10,
+        "child_status": 7600449,
+        "eng_line": 16157
+      },
+      {
+        "rank": 5,
+        "tooltip_amount": 85,
+        "duration_seconds": 11,
+        "child_status": 7600451,
+        "eng_line": 16159
+      },
+      {
+        "rank": 6,
+        "tooltip_amount": 100,
+        "duration_seconds": 11,
+        "child_status": 7600453,
+        "eng_line": 16161
+      },
+      {
+        "rank": 7,
+        "tooltip_amount": 135,
+        "duration_seconds": 11,
+        "child_status": 7600455,
+        "eng_line": 16163
+      },
+      {
+        "rank": 8,
+        "tooltip_amount": 150,
+        "duration_seconds": 12,
+        "child_status": 7600457,
+        "eng_line": 16165
+      },
+      {
+        "rank": 9,
+        "tooltip_amount": 160,
+        "duration_seconds": 12,
+        "child_status": 7600459,
+        "eng_line": 16167
+      },
+      {
+        "rank": 10,
+        "tooltip_amount": 170,
+        "duration_seconds": 12,
+        "child_status": 7600461,
+        "eng_line": 16169
+      },
+      {
+        "rank": 11,
+        "tooltip_amount": 180,
+        "duration_seconds": 13,
+        "child_status": 7600463,
+        "eng_line": 16171
+      },
+      {
+        "rank": 12,
+        "tooltip_amount": 190,
+        "duration_seconds": 13,
+        "child_status": 7600465,
+        "eng_line": 16173
+      },
+      {
+        "rank": 13,
+        "tooltip_amount": 200,
+        "duration_seconds": 14,
+        "child_status": 7600467,
+        "eng_line": 16175
+      },
+      {
+        "rank": 14,
+        "tooltip_amount": 220,
+        "duration_seconds": 14,
+        "child_status": 7600469,
+        "eng_line": 16177
+      },
+      {
+        "rank": 15,
+        "tooltip_amount": 250,
+        "duration_seconds": 15,
+        "child_status": 7600471,
+        "eng_line": 16179
+      }
+    ],
+    "scope": "Tooltip and authored timing. No recovered periodic amount field or archival tick."
+  },
+  "original_archival_hp_mp_pair": null
+}

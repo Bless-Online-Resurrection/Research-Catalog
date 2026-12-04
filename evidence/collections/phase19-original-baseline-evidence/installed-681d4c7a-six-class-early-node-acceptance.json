@@ -1,0 +1,575 @@
+{
+  "release_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "bounds": "Static source trace. Each scenario has one level-10 root node, real equipment and active stance. Existing authorization, price and all other node requirements must be satisfied.",
+  "class_routes": {
+    "assassin": "valid direct effect assembled, execution falls through into unsupported-table branch",
+    "mage": "direct nodes accepted, only stamina consumed",
+    "guardian_berserker_ranger_paladin": "no parameterGrowthInfo handler for the four class roots, generic unsupported-table branch"
+  },
+  "counts": {
+    "rows": 24,
+    "rejected": 20,
+    "accepted_with_effect": 2
+  },
+  "rows": [
+    {
+      "class": "guardian",
+      "hero": "Hierionguard",
+      "active_stance": 140004,
+      "node_cid": 103001,
+      "source_changes": {
+        "strength": 20
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:103001:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 18486,
+        "fighting_power": 551,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 18486,
+        "fighting_power": 572,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "guardian",
+      "hero": "Hierionguard",
+      "active_stance": 140004,
+      "node_cid": 103020,
+      "source_changes": {
+        "stamina": 60
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:103020:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 18486,
+        "fighting_power": 551,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 20211,
+        "fighting_power": 551,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "guardian",
+      "hero": "Hierionguard",
+      "active_stance": 140004,
+      "node_cid": 103039,
+      "source_changes": {
+        "stamina": 60
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:103039:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 18486,
+        "fighting_power": 551,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 20211,
+        "fighting_power": 551,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "guardian",
+      "hero": "Hierionguard",
+      "active_stance": 140004,
+      "node_cid": 103058,
+      "source_changes": {
+        "strength": 20
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:103058:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 18486,
+        "fighting_power": 551,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 18486,
+        "fighting_power": 572,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "berserker",
+      "hero": "Rrr",
+      "active_stance": 200020,
+      "node_cid": 241010,
+      "source_changes": {
+        "strength": 40
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:241010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 12674,
+        "fighting_power": 708,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 12674,
+        "fighting_power": 750,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "berserker",
+      "hero": "Rrr",
+      "active_stance": 200020,
+      "node_cid": 242010,
+      "source_changes": {
+        "stamina": 50
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:242010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 12674,
+        "fighting_power": 708,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 13948,
+        "fighting_power": 708,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "berserker",
+      "hero": "Rrr",
+      "active_stance": 200020,
+      "node_cid": 243010,
+      "source_changes": {
+        "stamina": 50
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:243010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 12674,
+        "fighting_power": 708,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 13948,
+        "fighting_power": 708,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "berserker",
+      "hero": "Rrr",
+      "active_stance": 200020,
+      "node_cid": 244010,
+      "source_changes": {
+        "strength": 40
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:244010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 12674,
+        "fighting_power": 708,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 12674,
+        "fighting_power": 750,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "ranger",
+      "hero": "Bobby",
+      "active_stance": 400010,
+      "node_cid": 450010,
+      "source_changes": {
+        "agility": 40
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:450010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 10787,
+        "fighting_power": 695,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 10787,
+        "fighting_power": 736,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "ranger",
+      "hero": "Bobby",
+      "active_stance": 400010,
+      "node_cid": 451010,
+      "source_changes": {
+        "stamina": 50
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:451010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 10787,
+        "fighting_power": 695,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 11937,
+        "fighting_power": 695,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "ranger",
+      "hero": "Bobby",
+      "active_stance": 400010,
+      "node_cid": 452010,
+      "source_changes": {
+        "stamina": 50
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:452010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 10787,
+        "fighting_power": 695,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 11937,
+        "fighting_power": 695,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "ranger",
+      "hero": "Bobby",
+      "active_stance": 400010,
+      "node_cid": 453010,
+      "source_changes": {
+        "agility": 40
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:453010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 10787,
+        "fighting_power": 695,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 10787,
+        "fighting_power": 736,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "paladin",
+      "hero": "Paladin",
+      "active_stance": 700010,
+      "node_cid": 741010,
+      "source_changes": {
+        "strength": 10,
+        "wisdom": 20
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:741010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 16125,
+        "fighting_power": 494,
+        "ability_power": 548
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 16125,
+        "fighting_power": 504,
+        "ability_power": 569,
+        "installed_max_mp_when_node_only_is_implemented": 5000
+      }
+    },
+    {
+      "class": "paladin",
+      "hero": "Paladin",
+      "active_stance": 700010,
+      "node_cid": 742010,
+      "source_changes": {
+        "stamina": 60
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:742010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 16125,
+        "fighting_power": 494,
+        "ability_power": 548
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 17625,
+        "fighting_power": 494,
+        "ability_power": 548,
+        "installed_max_mp_when_node_only_is_implemented": 5000
+      }
+    },
+    {
+      "class": "paladin",
+      "hero": "Paladin",
+      "active_stance": 700010,
+      "node_cid": 743010,
+      "source_changes": {
+        "stamina": 60
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:743010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 16125,
+        "fighting_power": 494,
+        "ability_power": 548
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 17625,
+        "fighting_power": 494,
+        "ability_power": 548,
+        "installed_max_mp_when_node_only_is_implemented": 5000
+      }
+    },
+    {
+      "class": "paladin",
+      "hero": "Paladin",
+      "active_stance": 700010,
+      "node_cid": 744010,
+      "source_changes": {
+        "strength": 10,
+        "wisdom": 20
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:744010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 16125,
+        "fighting_power": 494,
+        "ability_power": 548
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 16125,
+        "fighting_power": 504,
+        "ability_power": 569,
+        "installed_max_mp_when_node_only_is_implemented": 5000
+      }
+    },
+    {
+      "class": "mage",
+      "hero": "MagePedik",
+      "active_stance": 502,
+      "node_cid": 541010,
+      "source_changes": {
+        "intelligence": 40
+      },
+      "validates_effect_in_681d4c7a": true,
+      "static_rejection_if_other_requirements_met": null,
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 11063,
+        "fighting_power": 0,
+        "ability_power": 579
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 11063,
+        "fighting_power": 0,
+        "ability_power": 612,
+        "installed_max_mp_when_node_only_is_implemented": 5000
+      }
+    },
+    {
+      "class": "mage",
+      "hero": "MagePedik",
+      "active_stance": 502,
+      "node_cid": 542010,
+      "source_changes": {
+        "stamina": 50
+      },
+      "validates_effect_in_681d4c7a": true,
+      "static_rejection_if_other_requirements_met": null,
+      "feeds_runtime_in_681d4c7a": true,
+      "before": {
+        "max_hp": 11063,
+        "fighting_power": 0,
+        "ability_power": 579
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 12213,
+        "fighting_power": 0,
+        "ability_power": 579,
+        "installed_max_mp_when_node_only_is_implemented": 5000
+      }
+    },
+    {
+      "class": "mage",
+      "hero": "MagePedik",
+      "active_stance": 502,
+      "node_cid": 543010,
+      "source_changes": {
+        "stamina": 50
+      },
+      "validates_effect_in_681d4c7a": true,
+      "static_rejection_if_other_requirements_met": null,
+      "feeds_runtime_in_681d4c7a": true,
+      "before": {
+        "max_hp": 11063,
+        "fighting_power": 0,
+        "ability_power": 579
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 12213,
+        "fighting_power": 0,
+        "ability_power": 579,
+        "installed_max_mp_when_node_only_is_implemented": 5000
+      }
+    },
+    {
+      "class": "mage",
+      "hero": "MagePedik",
+      "active_stance": 502,
+      "node_cid": 544010,
+      "source_changes": {
+        "intelligence": 40
+      },
+      "validates_effect_in_681d4c7a": true,
+      "static_rejection_if_other_requirements_met": null,
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 11063,
+        "fighting_power": 0,
+        "ability_power": 579
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 11063,
+        "fighting_power": 0,
+        "ability_power": 612,
+        "installed_max_mp_when_node_only_is_implemented": 5000
+      }
+    },
+    {
+      "class": "assassin",
+      "hero": "atsasin",
+      "active_stance": 300020,
+      "node_cid": 341010,
+      "source_changes": {
+        "agility": 40
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:341010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 11725,
+        "fighting_power": 517,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 11725,
+        "fighting_power": 547,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "assassin",
+      "hero": "atsasin",
+      "active_stance": 300020,
+      "node_cid": 342010,
+      "source_changes": {
+        "stamina": 50
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:342010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 11725,
+        "fighting_power": 517,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 12975,
+        "fighting_power": 517,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "assassin",
+      "hero": "atsasin",
+      "active_stance": 300020,
+      "node_cid": 343010,
+      "source_changes": {
+        "stamina": 50
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:343010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 11725,
+        "fighting_power": 517,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 12975,
+        "fighting_power": 517,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    },
+    {
+      "class": "assassin",
+      "hero": "atsasin",
+      "active_stance": 300020,
+      "node_cid": 344010,
+      "source_changes": {
+        "agility": 40
+      },
+      "validates_effect_in_681d4c7a": false,
+      "static_rejection_if_other_requirements_met": "node_effect_pending:344010:parameterGrowthInfo",
+      "feeds_runtime_in_681d4c7a": false,
+      "before": {
+        "max_hp": 11725,
+        "fighting_power": 517,
+        "ability_power": 0
+      },
+      "if_direct_changes_are_applied_once": {
+        "max_hp": 11725,
+        "fighting_power": 547,
+        "ability_power": 0,
+        "installed_max_mp_when_node_only_is_implemented": null
+      }
+    }
+  ],
+  "source": [
+    "server/skill_upgrades.py:1102",
+    "server/skill_upgrades.py:1137",
+    "server/skill_store.py:173"
+  ]
+}

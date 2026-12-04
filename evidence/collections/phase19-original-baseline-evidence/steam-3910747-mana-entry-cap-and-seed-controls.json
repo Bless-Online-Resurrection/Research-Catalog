@@ -1,0 +1,233 @@
+{
+  "issues": [
+    1013,
+    975,
+    944,
+    947
+  ],
+  "release_commit": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+  "sources": {
+    "starting_values": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/world_entry_data.py#L69",
+    "entry_bundle": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/auth_session.py#L567",
+    "call_before_session_construct": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L1218",
+    "early_validation": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/mana_store.py#L77",
+    "selection_error_path": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/auth_session.py#L641",
+    "current_paladin_mana_rule": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/paladin_mana.py#L11",
+    "current_recompute_mage_paladin": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L4973"
+  },
+  "neutral_early_levels": [
+    {
+      "class": "paladin",
+      "pc_level": 1,
+      "candidate_intelligence_no_nodes_or_gear": 7,
+      "candidate_cap": 98,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": false,
+      "compatible_seed": 98
+    },
+    {
+      "class": "mage",
+      "pc_level": 1,
+      "candidate_intelligence_no_nodes_or_gear": 16,
+      "candidate_cap": 224,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "paladin",
+      "pc_level": 2,
+      "candidate_intelligence_no_nodes_or_gear": 7,
+      "candidate_cap": 98,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": false,
+      "compatible_seed": 98
+    },
+    {
+      "class": "mage",
+      "pc_level": 2,
+      "candidate_intelligence_no_nodes_or_gear": 18,
+      "candidate_cap": 252,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "paladin",
+      "pc_level": 3,
+      "candidate_intelligence_no_nodes_or_gear": 8,
+      "candidate_cap": 112,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "mage",
+      "pc_level": 3,
+      "candidate_intelligence_no_nodes_or_gear": 20,
+      "candidate_cap": 280,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "paladin",
+      "pc_level": 4,
+      "candidate_intelligence_no_nodes_or_gear": 8,
+      "candidate_cap": 112,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "mage",
+      "pc_level": 4,
+      "candidate_intelligence_no_nodes_or_gear": 22,
+      "candidate_cap": 308,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "paladin",
+      "pc_level": 5,
+      "candidate_intelligence_no_nodes_or_gear": 9,
+      "candidate_cap": 126,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "mage",
+      "pc_level": 5,
+      "candidate_intelligence_no_nodes_or_gear": 24,
+      "candidate_cap": 336,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "paladin",
+      "pc_level": 10,
+      "candidate_intelligence_no_nodes_or_gear": 11,
+      "candidate_cap": 154,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "mage",
+      "pc_level": 10,
+      "candidate_intelligence_no_nodes_or_gear": 34,
+      "candidate_cap": 476,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "paladin",
+      "pc_level": 12,
+      "candidate_intelligence_no_nodes_or_gear": 12,
+      "candidate_cap": 168,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    },
+    {
+      "class": "mage",
+      "pc_level": 12,
+      "candidate_intelligence_no_nodes_or_gear": 38,
+      "candidate_cap": 532,
+      "release_initial_mp": 100,
+      "naive_cap_only_entry_valid": true,
+      "compatible_seed": 100
+    }
+  ],
+  "cases": [
+    {
+      "case": "Paladin PC1 with no saved mana row",
+      "saved_mp": null,
+      "initial_cap_in_wrong_path": 98,
+      "final_cap": 98,
+      "wrong_path_initial_valid": false,
+      "after_first_persist_if_allowed": null,
+      "after_late_final_cap_if_allowed": null,
+      "with_one_final_cap_before_load": 98,
+      "lost_mp_if_wrong_path_can_persist": null
+    },
+    {
+      "case": "Paladin PC2, previously saved MP 70",
+      "saved_mp": 70,
+      "initial_cap_in_wrong_path": 98,
+      "final_cap": 98,
+      "wrong_path_initial_valid": false,
+      "after_first_persist_if_allowed": null,
+      "after_late_final_cap_if_allowed": null,
+      "with_one_final_cap_before_load": 70,
+      "lost_mp_if_wrong_path_can_persist": null
+    },
+    {
+      "case": "Mage PC10 with one +40 Intelligence node",
+      "saved_mp": 1036,
+      "initial_cap_in_wrong_path": 1000,
+      "final_cap": 1036,
+      "wrong_path_initial_valid": true,
+      "after_first_persist_if_allowed": 1000,
+      "after_late_final_cap_if_allowed": 1000,
+      "with_one_final_cap_before_load": 1036,
+      "lost_mp_if_wrong_path_can_persist": 36
+    },
+    {
+      "case": "Mage PC12 with two +40 Intelligence nodes",
+      "saved_mp": 1652,
+      "initial_cap_in_wrong_path": 1200,
+      "final_cap": 1652,
+      "wrong_path_initial_valid": true,
+      "after_first_persist_if_allowed": 1200,
+      "after_late_final_cap_if_allowed": 1200,
+      "with_one_final_cap_before_load": 1652,
+      "lost_mp_if_wrong_path_can_persist": 452
+    },
+    {
+      "case": "Paladin PC50 with both stances in deck",
+      "saved_mp": 700,
+      "initial_cap_in_wrong_path": 434,
+      "final_cap": 742,
+      "wrong_path_initial_valid": true,
+      "after_first_persist_if_allowed": 434,
+      "after_late_final_cap_if_allowed": 434,
+      "with_one_final_cap_before_load": 700,
+      "lost_mp_if_wrong_path_can_persist": 266
+    },
+    {
+      "case": "MagePedik PC50 snapshot, lower final cap",
+      "saved_mp": 3333,
+      "initial_cap_in_wrong_path": 5000,
+      "final_cap": 1596,
+      "wrong_path_initial_valid": true,
+      "after_first_persist_if_allowed": 3333,
+      "after_late_final_cap_if_allowed": 1596,
+      "with_one_final_cap_before_load": 1596,
+      "lost_mp_if_wrong_path_can_persist": 0
+    }
+  ],
+  "saved_named_heroes": {
+    "Paladin": {
+      "amount": 5000,
+      "max_mp": 5000
+    },
+    "MagePedik": {
+      "amount": 3333,
+      "max_mp": 5000
+    },
+    "named_refill_applies_in_release": true,
+    "numerical_cases_exclude_named_refill": true
+  },
+  "implementation_inputs": [
+    "Resolve the final cap from class, PCLevel, equipment and the selected build before ManaStore.load can clamp the current MP.",
+    "Keep the trusted store validation. Hand it an in-range entry seed derived from the existing seed and final cap. The existing seed is not proof of retail initial current MP.",
+    "Use one cap resolver for entry, equipment/passive/level updates and actual skill admission/cost.",
+    "Preserve the approved named refill only where it already applies, and apply it after resolving the final authoritative cap."
+  ],
+  "boundary": "Static proof of what would fail if only the cap formula changes. The installed formula still gives Paladin PC1/2 100/200 without equipment. There is no current login regression from this proposed cap. The source evidence for 98 concerns a reconstructed neutral maximum, not a new claim about level-one equipped current MP."
+}

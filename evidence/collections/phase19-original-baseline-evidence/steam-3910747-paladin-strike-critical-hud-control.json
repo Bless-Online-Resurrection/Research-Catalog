@@ -1,0 +1,123 @@
+{
+  "issues": [
+    88,
+    975,
+    1013
+  ],
+  "target_build": 3910747,
+  "art_source": {
+    "upk_file": "BLUIBattleMessage.upk",
+    "upk_sha256": "1e7a769022bee12c310b6b709ee718e46ff35938d9c4ef5861cdae167bee63b2",
+    "embedded_gfx_offset": 1508,
+    "embedded_gfx_length": 218016,
+    "gfx_sha256": "e93d9a3c0c90b952a9d3e34b5fc4563efa5d86aaad7e3fe6804d724d282fcf70",
+    "decompiler": "JPEXS FFDec 26.5.0",
+    "paths": {
+      "enum": "bless/constants/BattleMessageType.as",
+      "renderer": "bless/ui/BattleMessageView.as",
+      "enum_export_sha256": "5d43c06f71cd2e09262a610cce3805d329c3cfd5749eb2e4b6ad1257e7f83121",
+      "renderer_export_sha256": "82a293aacc0b81ed7b45f21761d0623a7807c073b4dfeb55963288985c733367"
+    },
+    "ordinary_and_critical": {
+      "ordinary_direct": 6,
+      "ordinary_periodic": 9,
+      "critical_direct": 5,
+      "critical_periodic": 8
+    },
+    "ordinary_outgoing": {
+      "frame": 3,
+      "sprite": 13,
+      "text": 11,
+      "color": "#f7f7f7",
+      "font_size": 26
+    },
+    "critical_outgoing": {
+      "frame": 4,
+      "sprite": 19,
+      "text": 17,
+      "color": "#f6ff00",
+      "font_size": 48
+    },
+    "scope": "Вид цифры подтверждает исходящий крит. По одному оформлению нельзя различить прямой удар и крит тика."
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=776s",
+    "published": "2019-08-30",
+    "archive_sha256": "d3d4867444b013536dcc1128e9f3a25dec34ee603c2bee8f9d1e67da4f482fde",
+    "segment_start_sec": 775.216667,
+    "hero": "Lyneaor",
+    "level": 20,
+    "gear_score": 2393,
+    "stance": 700010,
+    "mob_label": "Plagued Beast",
+    "window": "Последнее публичное окно Steam, хеш клиента в видео отсутствует."
+  },
+  "strike": {
+    "cid": 751150,
+    "slot_alias": 721001,
+    "inference": "Распознан по первым корням Protection, анимации, значку перезарядки слота 1 и двум вариантам QTE. Сетевой CID видео не содержит.",
+    "critical": {
+      "time": 783.96,
+      "shown_damage": 93
+    },
+    "ordinary": [
+      {
+        "time": 776.09,
+        "shown_damage": 44
+      },
+      {
+        "time": 778.5,
+        "shown_damage": 49
+      },
+      {
+        "time": 795.58,
+        "shown_damage": 47
+      },
+      {
+        "time": 798.0,
+        "shown_damage": 49
+      },
+      {
+        "time": 805.96,
+        "shown_damage": 48
+      }
+    ],
+    "post_finish_controls": [
+      {
+        "time": 783.96,
+        "critical": true,
+        "damage": 93
+      },
+      {
+        "time": 795.58,
+        "critical": false,
+        "damage": 47
+      },
+      {
+        "time": 805.96,
+        "critical": false,
+        "damage": 48
+      }
+    ],
+    "capture": {
+      "file": "paladin-final-steam-strike-critical-93.png",
+      "sha256": "489091e5495bd996719a206b536129f18b750b4bf873d855ab82b6826a10cbf2"
+    }
+  },
+  "sensitivity": {
+    "sample_ordinary_minmax": [
+      44,
+      49
+    ],
+    "ratio_of_rendered_numbers_using_sample_envelope": [
+      1.8979591836734695,
+      2.1136363636363638
+    ],
+    "required_uncritical_amount_for_given_multiplier_no_rounding": {
+      "1.3": 71.5385,
+      "2.0": 46.5,
+      "2.1": 44.2857
+    },
+    "limits": "Числовая огибающая наблюдений не обязана совпасть с полным диапазоном. Прямые эффекты и внутренний Chain Bonus в момент каждого применения неизвестны. Это ориентир около ×2 для экипированного Паладина, не точная база 3910747 для всех классов."
+  }
+}

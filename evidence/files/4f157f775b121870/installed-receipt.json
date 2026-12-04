@@ -1,0 +1,960 @@
+{
+  "head": "74d6966d84e346b2f1b117383b0a5bf3fb57765d",
+  "base": "1c1b0db52a2bb86c767a5e215610772327f5fe9c",
+  "tree": "0880cad8b17a337e27fbadae944eca0a1e6862eb",
+  "files": [
+    {
+      "relative": "server/ability_growth.py",
+      "before_sha256": "4a4a9ef6194d6f71077b22383975b68a38b6af61755a679585f8371d14f76a5f",
+      "target_sha256": "79b1d5f97b99f25a46b41024c92b49994265dcba513050bda236c4b1be3d7bd8"
+    },
+    {
+      "relative": "server/arena_impacts.py",
+      "before_sha256": "6fd2b0ba57e3f6d2d1a893ae370c0e53f6cd90494b64b23c97a9fc65035d7ddf",
+      "target_sha256": "9cfc8645d2071a13a63dcfff7b3f3f177e870081f432ee6b39f102fc1ba56e4d"
+    },
+    {
+      "relative": "server/bless_protocol/repair.py",
+      "before_sha256": null,
+      "target_sha256": "7aee312c36cdf23a194c34f5eb26b7a47c0ea826c061561d6eb5ab9c697359b0"
+    },
+    {
+      "relative": "server/combat_parameters.py",
+      "before_sha256": "2097d590fcc99a6cf0ec5dd3af0a017f7105fb4ddf2f65955938d278d13fda79",
+      "target_sha256": "17c9adb389bd3c575449420d2f2d8ef5af71265455a99b3cd1a8ccd7f86bf808"
+    },
+    {
+      "relative": "server/item_repair_store.py",
+      "before_sha256": null,
+      "target_sha256": "b662c7c23265b1aa0808479f8ab38914f7300a46b369ffb741b44db31d824cc2"
+    },
+    {
+      "relative": "server/ranger_poisons.py",
+      "before_sha256": "243cb1e08658e84eaafb6dd6520485eb89850bb46d6482165ca924aa1184bd2a",
+      "target_sha256": "e3ffe68f54be3f1784936061b5079bd53ce78bcb92d86f59a2a2ce7bf4fb6b5a"
+    },
+    {
+      "relative": "server/ranger_prudence.py",
+      "before_sha256": "fce18553c3c2deecf69ab0d4f56bb17588857645cdcb111a7a8c4089aeb9ff49",
+      "target_sha256": "562f7091379ebf2fcf37f8a91b2ab260daf4b8f9165791ecf39c268e717eeccb"
+    },
+    {
+      "relative": "server/starter_campaign.py",
+      "before_sha256": "279479299ffbfe2d85c7af4f556eb36e5b61662604ba2b6fedcead0a59d7cd03",
+      "target_sha256": "e874425259be18e645e140bd92ca335b95dc238d0a6bfacdcfa5751ceff964a1"
+    }
+  ],
+  "protected": [
+    {
+      "relative": "server/accepted_effects.py",
+      "sha256": "2ccd6c246f1d7286fb1e55c6c3937759922038074cec433822929e50b66d6cf0"
+    },
+    {
+      "relative": "server/account_store.py",
+      "sha256": "8e676d8d31e377b27c1182ae12e27e7a6a19f4dea699f26af4ac0f8f5a263663"
+    },
+    {
+      "relative": "server/admin_bootstrap.py",
+      "sha256": "633ac46b3814eaf9061bcc9f3abc0186e09f5ca3db9d9ee7c398efb8eb547bbf"
+    },
+    {
+      "relative": "server/admin_bots.py",
+      "sha256": "72c8d1f366c5795ffc0663380ee8c6389ed82aaceb1085223e122f0160813368"
+    },
+    {
+      "relative": "server/admin_client_config.py",
+      "sha256": "8abfc59a993ea33bf1af74007100c2e0eaa6e026f3f5f4081b82de30e0c85d76"
+    },
+    {
+      "relative": "server/admin_gameplay.py",
+      "sha256": "cabeb839f0d8d68d5f020e57fc0b8402635a84ea44cee5a170f6358c39d249b8"
+    },
+    {
+      "relative": "server/admin_hotkey.py",
+      "sha256": "ad50f65e89edf413ca9028ccacf103b4f2e2116a3b7e075a9720ced14e338d11"
+    },
+    {
+      "relative": "server/admin_live.py",
+      "sha256": "843d95b25158bb3057b430729c84e4393804df73cef0573a5b95f4f35234ddac"
+    },
+    {
+      "relative": "server/admin_open.py",
+      "sha256": "df67dca4fccf5eeb215aa485cec394745a0d136f4c8b902484a9e928e116ed0f"
+    },
+    {
+      "relative": "server/admin_panel.py",
+      "sha256": "53568b2983af23502f0968179846371374d5c308311288178e095ce2c30e4a5a"
+    },
+    {
+      "relative": "server/admin_receipts.py",
+      "sha256": "e6aa547c735eb7f93dddfbd9796acef13749313fd67756a2f05f492cfdc2cf98"
+    },
+    {
+      "relative": "server/arena_clock.py",
+      "sha256": "75c46b0ef135d8699ca25928fd9537f764e20e2884b2e93f74137f29bdfb0396"
+    },
+    {
+      "relative": "server/arena_match.py",
+      "sha256": "3b4d2d2798ab4238e7f9f804a8cea0c41ce9764a39b75bab1f9b988579657b49"
+    },
+    {
+      "relative": "server/arena_messages.py",
+      "sha256": "f5ac001117c06cec471622c907920f1fde6566f83c64c699a78ee067992293d4"
+    },
+    {
+      "relative": "server/arena_protocol.py",
+      "sha256": "9030af279e97b712926c1388f0fc5ee7018899c1a458c4bed431b271848424d3"
+    },
+    {
+      "relative": "server/arena_queue.py",
+      "sha256": "4ac3e2f8f225e29c1f1f26edb6aef552cecda140582910b31dea35e42f23bb58"
+    },
+    {
+      "relative": "server/arena_return_store.py",
+      "sha256": "26f9bc35216eccd755cadf33980c488175ec2620a5c1c4b5deb0135e447b60b1"
+    },
+    {
+      "relative": "server/arena_reward_store.py",
+      "sha256": "472fcd4fc97021b65d26be4c70ef95953aea280eca12d7c554fe0ad6f34c684b"
+    },
+    {
+      "relative": "server/arena_world.py",
+      "sha256": "f8a163c907948a4e5b21e3d3bd6bd7f0c49699496fc9ab41dff0d9092df59b7d"
+    },
+    {
+      "relative": "server/armor_bonuses.py",
+      "sha256": "e7a6a894fb5caf7b7c2f9766db3df9ae517ad7344108f2fba5edf94dd9e7cc24"
+    },
+    {
+      "relative": "server/assassin_envenom.py",
+      "sha256": "f01f2309a6ad5afc0671fac04120e5835cf5b97535e4004cac042811a0a647b6"
+    },
+    {
+      "relative": "server/assassin_periodic.py",
+      "sha256": "c1585a2a20c4e88ed680a7e4e71bd109f0c952005b8e540e9a31286ef3833ac4"
+    },
+    {
+      "relative": "server/assassin_raid.py",
+      "sha256": "5db70c81a30b0912d697e63dc4256aa968804e29222b603fe1f7ff39e43735ed"
+    },
+    {
+      "relative": "server/assassin_shadow_raid.py",
+      "sha256": "078a3017208360a282fefa555ac092a85d42da0260973d5d042cce8b74a2ddd8"
+    },
+    {
+      "relative": "server/assassin_stacks.py",
+      "sha256": "88646280da785d4217ef5b47720d02b3bf711055d7e261de9dd608a6ba84e897"
+    },
+    {
+      "relative": "server/assassin_throw.py",
+      "sha256": "aa5c6ee0c14cb814739e243bb0d56358791944435f9d28c2177b873aa29080a9"
+    },
+    {
+      "relative": "server/auth_session.py",
+      "sha256": "33066d56a16c69452d2019de307b903b8745887be08848ab6fc03f2c1c1fe437"
+    },
+    {
+      "relative": "server/berserker_dodge.py",
+      "sha256": "069e2768a440c93cbbb901852daefc5fe3ba47329234028db807c0b358fcbe7c"
+    },
+    {
+      "relative": "server/berserker_periodic.py",
+      "sha256": "88922c74fe97ed3d720cf43124f3f8e423517f34913ccbd23d2015ba11359cf7"
+    },
+    {
+      "relative": "server/bot_chat.py",
+      "sha256": "de7f2d959c35fa67db0d49c6553119516a99ee4072cda2218dc8bb7ce7aa1017"
+    },
+    {
+      "relative": "server/bot_chat_policy.py",
+      "sha256": "2d1ebfad865c65c9a9d0fc68d092921987800d7b3237b13633520669b2a7ad3e"
+    },
+    {
+      "relative": "server/bot_chat_templates.py",
+      "sha256": "bbf733f0a9810b28447ba56a8c6089fa9606fecb1efe2889b4baee75f66444d0"
+    },
+    {
+      "relative": "server/bot_combat.py",
+      "sha256": "c395e62312880e8ead393dac358ab18e1cc5da7a690be3a338890b792ed92e1a"
+    },
+    {
+      "relative": "server/bot_controller.py",
+      "sha256": "973adb6388630874163ce79095f3d89868f721e92daeef5fe7b5b384801cee7f"
+    },
+    {
+      "relative": "server/bot_delivery.py",
+      "sha256": "b4d4e00427d3a08a19c497ddbdd1ea5c10528de0b5180b2f7b2e637e3dba0ab7"
+    },
+    {
+      "relative": "server/bot_duels.py",
+      "sha256": "9202abca5b4eade0a9f90dea7e91cde50c30caf41efe21c932298ceba845d144"
+    },
+    {
+      "relative": "server/bot_duel_controller.py",
+      "sha256": "7f9e94f888d1ad2032287fcb25caa75285ded8ca59dec93f54ffb6904326927d"
+    },
+    {
+      "relative": "server/bot_duel_state.py",
+      "sha256": "bb799b4e8f188016053c42f2484339c296a66cec38e4144474b811907c671a88"
+    },
+    {
+      "relative": "server/bot_metrics.py",
+      "sha256": "616c8592fc5114e6a2ac53bc3438361acb42c4c304e9d1dbab251fb14c9cf86e"
+    },
+    {
+      "relative": "server/bot_navigation.py",
+      "sha256": "05307e15bd5e9b0a6a079511512d0ceb737bb58095fa9f563867713c2329ca0d"
+    },
+    {
+      "relative": "server/bot_party_controller.py",
+      "sha256": "04dee9c25c74ffefddea3961490f323e3cb53bdd598c38868f37769be5ac6f76"
+    },
+    {
+      "relative": "server/bot_profiles.py",
+      "sha256": "78dde34602387d0f354dd176fdc8cf971ba2976eff1cd4cd660f15fe6a7882bd"
+    },
+    {
+      "relative": "server/bot_public.py",
+      "sha256": "3891c32badac8debf54b23647de3712e9da2b44f054746e7f03d5ddee4106fc1"
+    },
+    {
+      "relative": "server/bot_scenario.py",
+      "sha256": "98cc494bbf0911bdee73e9bdd42dd5917c28366c0f92745c871f563d47a83199"
+    },
+    {
+      "relative": "server/bot_settings.py",
+      "sha256": "c4344432a8a818b7641b7ccdfe3cc8e1ed8ca89654c6eff0d8f83411c7299f06"
+    },
+    {
+      "relative": "server/character_progression.py",
+      "sha256": "82f65d60025d258455acabaac220b87e8763be8d76fe8b2cafc32390d317efc7"
+    },
+    {
+      "relative": "server/character_store.py",
+      "sha256": "e073d613321aeb59293201e3f412c39227bd529cbfe1b1abbc7dc6423fdfaa9e"
+    },
+    {
+      "relative": "server/class_progression_stats.py",
+      "sha256": "98bf6344c3cc0885aea167c7b4c43c4c9f5c0731dd3ba3eac8f119e56f38e8f1"
+    },
+    {
+      "relative": "server/class_skill_data.py",
+      "sha256": "3223f44569ad2e95701d8c0b8518f98af686ed3d2e94f580bd5c12e9a2163ec1"
+    },
+    {
+      "relative": "server/combat_accuracy.py",
+      "sha256": "0c5ce2493d204b009e3f66083bad3213947da81d4118e66384205a9a3b6cbfaf"
+    },
+    {
+      "relative": "server/combat_builds.py",
+      "sha256": "f651860af41a1135c7efcca1287e5850c66a8c7b42c676d72d931465a137b5f2"
+    },
+    {
+      "relative": "server/combat_control.py",
+      "sha256": "3346eb6b6f8ff83c5c2b47dc08ee493463aade8f417ab72071c13c35d9f7fa38"
+    },
+    {
+      "relative": "server/combat_status.py",
+      "sha256": "817bf5bb80af645ed55891a8e6d72abad39331288e2daa4733d4d2efa4e4d94c"
+    },
+    {
+      "relative": "server/combat_targeting.py",
+      "sha256": "1a2287e54faa8331510f76c11950432d4cba576c0943975c14ca8f9156e52b5a"
+    },
+    {
+      "relative": "server/control_motion.py",
+      "sha256": "fe73e6504176f02b722f66645499f398b148c9a86ec2efa866bbb47292c38016"
+    },
+    {
+      "relative": "server/dark_phase_store.py",
+      "sha256": "e8539938d9d7da6f2071f2f693f5d93ab29529c80e8ced39045b42bae8dce490"
+    },
+    {
+      "relative": "server/energy_store.py",
+      "sha256": "4ce17e569deea1a2f0c48c1e87d88698762a5e89a46967e10f8994468305f7c4"
+    },
+    {
+      "relative": "server/enhancement_store.py",
+      "sha256": "9b8c2d60cfe9221072e94d293d6f9581c7c60d29b72b9ed11a6b2de271f3b6e9"
+    },
+    {
+      "relative": "server/equipment_parameters.py",
+      "sha256": "b94b788471fbc0a6d7227d481feb18dd02f1169ab535a6105f8413c83fc98783"
+    },
+    {
+      "relative": "server/equipment_store.py",
+      "sha256": "0026f0a7d1d45b5d378c8a34e7f7ec651f72eb269eafd43735c590eb781eb68d"
+    },
+    {
+      "relative": "server/gem_exchange.py",
+      "sha256": "2524e00a22d3177571038c7e5ccc07103223c2274cb4b93a5fec0e5e0a493e87"
+    },
+    {
+      "relative": "server/gem_store.py",
+      "sha256": "2d26816056c3e7cc27a55116bc3f2f7be3b97c61eac71cf29cb8de5efe502e9a"
+    },
+    {
+      "relative": "server/gm_items.py",
+      "sha256": "4f1556424be7dbd2232cffd5fdef0721643679a07499d2c88f8fb2454ab45ba9"
+    },
+    {
+      "relative": "server/guardian_arena_socket_verification.py",
+      "sha256": "2d33f9da746e08f74bd621b4e396b563616f83635f810d3a5d4c29e0b917991c"
+    },
+    {
+      "relative": "server/guardian_auth_verification.py",
+      "sha256": "626cb3bb2635bb10c172b0d788b2f79890b3fbf0639e3aac2cc52fcd410d9402"
+    },
+    {
+      "relative": "server/guardian_chain_effects.py",
+      "sha256": "5ff27d8a55860df7d47d244da45dfd3ce54a6f576cd09d163e5e92278bb7732b"
+    },
+    {
+      "relative": "server/guardian_cheer.py",
+      "sha256": "49842e9b38697658fba0ccfe9db32bdec6c4ab05cc1123b2bdfff6cde2636b61"
+    },
+    {
+      "relative": "server/guardian_contract.py",
+      "sha256": "01f79f6341cf8f3fe3851c787a05f8f43c14da677e099ce3082f135e30f990fd"
+    },
+    {
+      "relative": "server/guardian_darkness.py",
+      "sha256": "0620ceab9b2e73e76fa36ddb8da813488e32ed7e6c9c6a375a511cb1af5ae16f"
+    },
+    {
+      "relative": "server/guardian_dark_phase.py",
+      "sha256": "2b138795774a2944fa86f59c079ea7bce6bd0b2f3d76dbb50a49858e7edb141a"
+    },
+    {
+      "relative": "server/guardian_dark_skills.py",
+      "sha256": "0b33f92166b6216ff529834b8d7996f2b826607dddf9696c2374465aea6e3527"
+    },
+    {
+      "relative": "server/guardian_effect_verification.py",
+      "sha256": "745c48008366bbc3af4554c453ce6cfdbae754581dfad4556058618a9dad7a85"
+    },
+    {
+      "relative": "server/guardian_enhancement.py",
+      "sha256": "458c8b1af19a02c3f0325a9067e849e1d1bbd2403eec4797c6773f8e77ffd52a"
+    },
+    {
+      "relative": "server/guardian_entry_verification.py",
+      "sha256": "489f8ea02137d32d9fa2d0b2672eb2ee588d252c3d5b8cae8a6183407bd676a8"
+    },
+    {
+      "relative": "server/guardian_faith.py",
+      "sha256": "c56b1ebd7147a8b0ed67795a4cfe8afa04d27d061304be1d1e45577b3a8cfe1c"
+    },
+    {
+      "relative": "server/guardian_growth_verification.py",
+      "sha256": "5be91eac86612de1334a4aa7adbe68cef0bfdad672b22e413ef53684bb44b3b9"
+    },
+    {
+      "relative": "server/guardian_motion_verification.py",
+      "sha256": "a2c24c9eddcdecf1c4777dcec430b979ce2a7d224376004620c55c1b00abfbb0"
+    },
+    {
+      "relative": "server/guardian_npc_challenge.py",
+      "sha256": "0e9eb50b57e55199c7427da59ce33c59a27a278e9c4969c6627b5d513c9643f0"
+    },
+    {
+      "relative": "server/guardian_reflection.py",
+      "sha256": "b6def6cdde0d7de355223867d75e0a256af191df49c231b7a868fb89943801ab"
+    },
+    {
+      "relative": "server/guardian_route_verification.py",
+      "sha256": "678276d4e01a2bbb6681fd705ecbd67aa7abb678ca382df6d899f574e8c77dac"
+    },
+    {
+      "relative": "server/guardian_stance_verification.py",
+      "sha256": "5f8f5bf03214224d88a7a8ea7e1eabddb318fc7ccb905bd28a0074995e9093d9"
+    },
+    {
+      "relative": "server/guardian_taunt.py",
+      "sha256": "735cf00f751a782e8753567ec7f03e3d4a5b04794e1d068ef5f58d7337f3a62f"
+    },
+    {
+      "relative": "server/guardian_verification.py",
+      "sha256": "ba7f97a7b7a10920ba93e0e1f6b684fe3aa660527ea30e0a0eb49e89188a2d1e"
+    },
+    {
+      "relative": "server/item_capacity.py",
+      "sha256": "ed01353a74a9a94090142036a99d69c7a4d0c36e9af5dfef908ae901ee3db0ae"
+    },
+    {
+      "relative": "server/item_definitions.py",
+      "sha256": "2e75859294675baa3f237cfacf35668c4ecc725e6b50f125aa8e8de4a9e4ff6c"
+    },
+    {
+      "relative": "server/item_restrictions.py",
+      "sha256": "bc98cd07e6435cbc75524cd85618c857835dfebc1b567751c93d7e46045d45b2"
+    },
+    {
+      "relative": "server/item_stats.py",
+      "sha256": "71611cf75dccd4eed83cfb99df5706580f4b393b006f68f2dc12123b1be07d48"
+    },
+    {
+      "relative": "server/item_store.py",
+      "sha256": "ea0b02677c4662053046f7588b212573cbdf6b8df62e1d9404acd4fb31db2631"
+    },
+    {
+      "relative": "server/launcher_accounts.py",
+      "sha256": "77cbaeeaa9984cd52a39374588c33ffebd09f2c8e266b4fd05fdd3c84a5e2d1a"
+    },
+    {
+      "relative": "server/launcher_gateway.py",
+      "sha256": "8a349a56ce4b4150121071a41039c22f61223b9afe4de5df24122176a3b737f4"
+    },
+    {
+      "relative": "server/launcher_releases.py",
+      "sha256": "790474570a28d1d3f4b385feadc2f8222a4839890fba85a381d95f9016619cc8"
+    },
+    {
+      "relative": "server/life_store.py",
+      "sha256": "646cdad04bf00425f36deda605145f1d54e5f876b82ef7332c4ef91602ee7680"
+    },
+    {
+      "relative": "server/local_control.py",
+      "sha256": "dfc0b24d646de74eab6bb2351d1e10b65289a556c75823050985c06d01c58b12"
+    },
+    {
+      "relative": "server/local_launch_profiles.py",
+      "sha256": "b42b419b13f32c53035cb23918b3dc343944fcff02410397c0162760beefead3"
+    },
+    {
+      "relative": "server/local_process_launch.py",
+      "sha256": "a43abce125789891416de061bb07fe9b2c11623bafc249b825017e2b15e5bd6f"
+    },
+    {
+      "relative": "server/mage_armor.py",
+      "sha256": "59816a509d242e9ab6cfa64e9217a31b8c9f80fbe48f2e50644ffba8677760e8"
+    },
+    {
+      "relative": "server/mage_counterspell.py",
+      "sha256": "8eeacf65cc771de88c2a2b4f06ff73e69eee2340f2ad97c70d0c8206e86f80aa"
+    },
+    {
+      "relative": "server/mage_dust.py",
+      "sha256": "c0932ffacb8114c1b84acd36ff29d7c37f3c876f24ca3019f88e815b0ede1328"
+    },
+    {
+      "relative": "server/mage_freeze.py",
+      "sha256": "3354c0b1e24cc70a8510d571f0cd264fed94db88f17086aa41b65ba6dcebbc91"
+    },
+    {
+      "relative": "server/mage_frostbite.py",
+      "sha256": "57898900cdcd6c654871d943734fdf2ef8f3c026dd2ee9621c2bd7ea789ed3f3"
+    },
+    {
+      "relative": "server/mage_mana_shield.py",
+      "sha256": "c8cdcfc5baeb3f37378d5659628d0e925e2057ddd7c030035c9b72d6a6183861"
+    },
+    {
+      "relative": "server/mage_mixed_hits.py",
+      "sha256": "ef92d1a2ab4fd8ff0b7f41606bc06aa4832da5bd96eee87a3034f94206ebbd23"
+    },
+    {
+      "relative": "server/mage_periodic.py",
+      "sha256": "f1e34ba2e481e54e23960bc8cd85895e94493e0c38fa87706c421a0e0d65c3b0"
+    },
+    {
+      "relative": "server/mage_sleep.py",
+      "sha256": "8c3f7ac14e8a209e64f2bde883a4f48ece1b5a4eef4e1371bec07b12cbcd05c4"
+    },
+    {
+      "relative": "server/mage_spellclear.py",
+      "sha256": "21ba62f0424df417519a4fa4983f8eb63e947acefc4141e377e975166927f79c"
+    },
+    {
+      "relative": "server/mage_stance_runtime.py",
+      "sha256": "be300997e4d5d31aba74e98063e4454c5b3e9aa070f16bf5569d4e528b50b6b8"
+    },
+    {
+      "relative": "server/mage_static_charge.py",
+      "sha256": "0e67a11d18696ecb720ffce5ce2d24c37f5c6284607ea5a4f95cf5e76326e9c5"
+    },
+    {
+      "relative": "server/mage_thunderbolt.py",
+      "sha256": "734657f72c81709a1846d5f0fe1aa00bc4f98f542d48bd029d89141bbc544a8b"
+    },
+    {
+      "relative": "server/mage_vitals.py",
+      "sha256": "0ae5091c6dfcda4f8598351d1ed6def3e91367b0142ba5fca349fcf5218058bb"
+    },
+    {
+      "relative": "server/mana_store.py",
+      "sha256": "d24f80726be93e0d3029c967ccae80df7925ddc31b4538b9c1cd68a93fa5e5c2"
+    },
+    {
+      "relative": "server/mob_content.py",
+      "sha256": "6c1033877e669ae2b00cc490e3e900fb2b8b40cfde111a343928c4890ccc8d36"
+    },
+    {
+      "relative": "server/paladin_arena_healing.py",
+      "sha256": "f36c6572e29ac3847a2cb5503ad7133d28fdf84f63dc59051acc31708ddd5198"
+    },
+    {
+      "relative": "server/paladin_mana.py",
+      "sha256": "f8bc867a5c39c905fd2daad3479ff8c87bea837cadd2d146627a485343444148"
+    },
+    {
+      "relative": "server/paladin_purification.py",
+      "sha256": "801a8fa7ac67ef334b795d3644b69dd96594b3db8668562c2dd507587cd94f92"
+    },
+    {
+      "relative": "server/paladin_threshold_shield.py",
+      "sha256": "35ef90fcc0871ed6437865d57c33ac5398549be81bb96076402782b6c8825c40"
+    },
+    {
+      "relative": "server/party_effects.py",
+      "sha256": "dd5e50d98c97eeb407371dcee8542a8f6c56be117f7e1737d6cd96b303c0f924"
+    },
+    {
+      "relative": "server/party_marks.py",
+      "sha256": "815563a52c4978ff1b2840e2a6ef5d8b1b2694557822712a40cf7e5285fa5938"
+    },
+    {
+      "relative": "server/party_npc.py",
+      "sha256": "64d5b2b82ef5353d8985ab02b9702a7782513d68f75b491b113d6024c6212e52"
+    },
+    {
+      "relative": "server/party_protocol.py",
+      "sha256": "e4b934e608f3439dbdd2cddcb88c343249c147888608603a84486e600463de85"
+    },
+    {
+      "relative": "server/party_state.py",
+      "sha256": "c90f4b2453d016688904ad0716985d4b8838731aec8303fd525e4b97a78bf264"
+    },
+    {
+      "relative": "server/party_view.py",
+      "sha256": "3cc7bd9c7969d2b68cc36ac36a181485b33f3141c151c91b491ec7d942312529"
+    },
+    {
+      "relative": "server/pawn_state.py",
+      "sha256": "2b12960513cf57957df75aa7d2d1cef05665bd1550ef8151589572738ed5b956"
+    },
+    {
+      "relative": "server/player_settings.py",
+      "sha256": "d8e652d79d7a2c04b853b5679c8c81f40b8277eb512d449d5151c86acf9b2704"
+    },
+    {
+      "relative": "server/player_skill_events.py",
+      "sha256": "614d7dbda1ca4d353ffe2515f3e0fa9d3ea50ef88729ac7a56eb511cc39cc8c5"
+    },
+    {
+      "relative": "server/player_status_events.py",
+      "sha256": "b53884551bee9b700c6f8fa2fe7c90e2a5846f4b3f88e7483ef2209edcf571fe"
+    },
+    {
+      "relative": "server/player_view.py",
+      "sha256": "9b0905af1b7d3de6ac8d98ce1831241384ce9caa93c5737e3455c5180079fa0b"
+    },
+    {
+      "relative": "server/player_visibility.py",
+      "sha256": "2d31c0d2e9ae9773459e041c69bc5d2002bba32e2c12632fc2b2d511038699e5"
+    },
+    {
+      "relative": "server/private_duel_invites.py",
+      "sha256": "ae1c39a18dd29bb0008ed8204194f93359a27923e4f851b0067019eec6acd09a"
+    },
+    {
+      "relative": "server/ranger_backstep.py",
+      "sha256": "5a9b0945cd25255df4fbf824f4f7a3bdceddae878f317f830055a6c7a35bc029"
+    },
+    {
+      "relative": "server/ranger_chain_effects.py",
+      "sha256": "6394d9be1057aa057f9c5c1056e2a9ee6b6f63b882ba470e84e124bdc754307c"
+    },
+    {
+      "relative": "server/ranger_conditional_damage.py",
+      "sha256": "f5f6e4182e0bc56a46fa51e368de2ff75146cc40ca65331aead904a7d4500cd1"
+    },
+    {
+      "relative": "server/ranger_control_growth.py",
+      "sha256": "d3423163d6073aa790baae3b60b56ffb3b8c82ae5534b4b314a435c578cfd215"
+    },
+    {
+      "relative": "server/ranger_critical_buffs.py",
+      "sha256": "b0b9be97cb0765d1b950c8a82e0debc5f6ba88eab3dbc7648419a15158a6b740"
+    },
+    {
+      "relative": "server/ranger_critical_heals.py",
+      "sha256": "cb2850e69c5464c046a59a86d41ca974a586773037d74f43e6b4484c9f79ade5"
+    },
+    {
+      "relative": "server/ranger_debuffs.py",
+      "sha256": "5fcf1b59ab8873d13990f5993ff2601186b8ad9dc2900844c7c6490006e61fce"
+    },
+    {
+      "relative": "server/ranger_destiny_buffs.py",
+      "sha256": "3216f29859f8eaa75a56150ccb83b3319e8f8faa809e4b38c473d480138156dd"
+    },
+    {
+      "relative": "server/ranger_dodge.py",
+      "sha256": "e7027df090a800c8cb5d6c0477cc8f94ce3781ad83f4184c5cba9d8ebd21e4fe"
+    },
+    {
+      "relative": "server/ranger_focus_recovery.py",
+      "sha256": "5ab5cab6bf1847651a973781eb9b4037173914ceab4defc4ec513777a9be38f1"
+    },
+    {
+      "relative": "server/ranger_focus_store.py",
+      "sha256": "68214857d16dc47b11868b4fe958cec394af8b0f1e761b42627e82c940fc97bc"
+    },
+    {
+      "relative": "server/ranger_ground_effects.py",
+      "sha256": "e51099639328fbcb08a07d646bf01a13b8af73dd122272031d55f3a189dc2db5"
+    },
+    {
+      "relative": "server/ranger_haste.py",
+      "sha256": "ba38be125ed25e2d9c64c12523a4552150305820a475b09d13dcf0c11c67ac4e"
+    },
+    {
+      "relative": "server/ranger_haste_recovery.py",
+      "sha256": "6825e6255a6b131aeb05470e6af059c2cdbb3735d18ba570cc16d8d83afbaae9"
+    },
+    {
+      "relative": "server/ranger_hp_regen.py",
+      "sha256": "bf7477f77c96e7fbab1dc5d3bfd46999a954a6e002658e37620758d5d84da64f"
+    },
+    {
+      "relative": "server/ranger_locate.py",
+      "sha256": "f6db6beb78274fffbf52037abbf8bce043acd396c93a647daee908d44f014f36"
+    },
+    {
+      "relative": "server/ranger_nerve_wrack.py",
+      "sha256": "f348331b653517de9476717c8f1b5253f84106e66db7458cd963bf70cf7f5fac"
+    },
+    {
+      "relative": "server/ranger_nonstance.py",
+      "sha256": "79350d883758c20667ed5dc7408d25943e99de91b11fadf2ccaf87e1669dbd48"
+    },
+    {
+      "relative": "server/ranger_owner_formulas.py",
+      "sha256": "364545e4035bda23324503d4907b1a10f24bc1800d3d2e4bef487a6faf27e2ef"
+    },
+    {
+      "relative": "server/ranger_poison_mana.py",
+      "sha256": "25a6f5cc723e9285b741f7f503610670eb41e62a9cf7ebd31f960a83359cde3c"
+    },
+    {
+      "relative": "server/ranger_position_buff.py",
+      "sha256": "409f9446e6e86304650212594aa23b642685e8959aa0c55f4572b74c55e6389f"
+    },
+    {
+      "relative": "server/ranger_precise_aim.py",
+      "sha256": "2c0c940d0cf14f8822d880d6f11ffce0a57f0a3026a8183d112e2a344623e25e"
+    },
+    {
+      "relative": "server/ranger_precise_aim_owner.py",
+      "sha256": "8b426408960063a5cab1574a13cdb2942ce930636ca4755c640d427fd70c2be7"
+    },
+    {
+      "relative": "server/ranger_prudence_growth.py",
+      "sha256": "2235adf3b92b46565c497c1222e253d4750524ade32c7e018f9c616df68213b0"
+    },
+    {
+      "relative": "server/ranger_safeguard_growth.py",
+      "sha256": "c5b57572a2f7dfbd26042f8c628c0694ce7c2c92081abdf81a16f1bf5a5015c7"
+    },
+    {
+      "relative": "server/ranger_skill_resources.py",
+      "sha256": "fdb0cf0ecbbcb2603df88347136a0db8e9efb39b0d03362fb927a075c46d78fb"
+    },
+    {
+      "relative": "server/ranger_use_buffs.py",
+      "sha256": "b7e3409a2a774fa7190ecd8782d0606164da776d9170f86bc7b4fe99f14baaeb"
+    },
+    {
+      "relative": "server/semantic_reveal.py",
+      "sha256": "1ef067221c5790a27e43cba7bd9082841a8cef1c97ff80fba64816ecb2fad7d7"
+    },
+    {
+      "relative": "server/skill_chain.py",
+      "sha256": "7252423c232a8da3c9c74e3adc48f7caa4bc99969cec4bf1a04ac5fbd0522892"
+    },
+    {
+      "relative": "server/skill_mobility.py",
+      "sha256": "a4f0fdbe645fa239098f1311e93ea7e786fa9fc3f00029ab363c192709ea2f74"
+    },
+    {
+      "relative": "server/skill_recovery.py",
+      "sha256": "f397e7905b378ce640cf5a3b52d933c87602e952a5b0a05bd9d67f7ca4d8d541"
+    },
+    {
+      "relative": "server/skill_resources.py",
+      "sha256": "2ac56f28e51f2d8d96a0bd89e4dd0d27897b52251b5bdfdb186f9e5e79a25ea2"
+    },
+    {
+      "relative": "server/skill_store.py",
+      "sha256": "6ba4da97608a699dac4eece2afce5e00ba13edc870678567d672b791fe04e3c7"
+    },
+    {
+      "relative": "server/skill_upgrades.py",
+      "sha256": "00b2ec02b4a0305ba9290737d6b38cd8d41fde6f45edae62e67c806a1f14c752"
+    },
+    {
+      "relative": "server/specialization_store.py",
+      "sha256": "d48ccff4c09eb85e16178f9026537ef0a4a529be480f4c4064588f01ed731f46"
+    },
+    {
+      "relative": "server/starter_data.py",
+      "sha256": "c2751a24e445fc973fd831b83696d396a056485a756d337b2b88cdac615a52bd"
+    },
+    {
+      "relative": "server/starter_store.py",
+      "sha256": "6e37e6ec38d4efcbac39cdf93f6c2ed8e4845e328d8910cda2c68d77935eb030"
+    },
+    {
+      "relative": "server/story_route.py",
+      "sha256": "377ac055bab7afce7dcc8937d7108b7eadcf0213a7f4ca053403c732fef3b4ba"
+    },
+    {
+      "relative": "server/version_session.py",
+      "sha256": "1a377c26071e6505819abff20c72a1ec0118eca3af7081eabd51ad18d340114a"
+    },
+    {
+      "relative": "server/world_entry_data.py",
+      "sha256": "2835b3750010706e31158b4e1fbce194577c0df3779336d3e126c279cd7df00f"
+    },
+    {
+      "relative": "server/world_frame_failure.py",
+      "sha256": "8b9af99cfa3de515d9fd680f34723dbb75a63a638e737618250c9513860685d2"
+    },
+    {
+      "relative": "server/world_geometry.py",
+      "sha256": "0f4ecd2e768c0f626d488d77277b2b8eea9747fc9933ce2fc29d1565419620f9"
+    },
+    {
+      "relative": "server/world_geometry_catalog.py",
+      "sha256": "294dc27d5e61a844d347106ca25b74be6410b6392d36e071da797662ced6b286"
+    },
+    {
+      "relative": "server/world_movement.py",
+      "sha256": "b02dd698efd7bbc9b93b85876150acd043cfa1d42d00176ac79a53bbaf10fc8d"
+    },
+    {
+      "relative": "server/world_npcs.py",
+      "sha256": "b3e2cd135a2bc23a8511880e12e4882b821e81a3e007024b54f7dbd898fa205b"
+    },
+    {
+      "relative": "server/world_npc_actor.py",
+      "sha256": "bb3a4342173a8d879eb7a1429496f2cb90e16a9b1e021c01a0d9bb18240caa03"
+    },
+    {
+      "relative": "server/world_players.py",
+      "sha256": "3705b0942c74f2d1680c5377f9f9a407e2664d274f67229bd290952cc491f5b4"
+    },
+    {
+      "relative": "server/world_sessions.py",
+      "sha256": "dfc07cf5b03b0c11552faff44a7cf9751533bdc1aaebf59e54b0d58a443917e8"
+    },
+    {
+      "relative": "server/world_warp.py",
+      "sha256": "361d2906ee6b9b2deb981029e4c2d5ff5e5032fd0dfc937d68204db410e4664d"
+    },
+    {
+      "relative": "server/bless_protocol/abnormal_results.py",
+      "sha256": "310550ec6061dbe3934ff92dfb855159d4d0d06ddff0ef98e8d420597b157905"
+    },
+    {
+      "relative": "server/bless_protocol/abnormal_status.py",
+      "sha256": "5f54751fa524129afdc9627238fb4ab98c223c8927a2e5d1af4ae5b73ca8489b"
+    },
+    {
+      "relative": "server/bless_protocol/admin_bot_input.py",
+      "sha256": "2a8d4afb29453403cb509ba7cda6cdc024bb58935beca033642ca029045d013f"
+    },
+    {
+      "relative": "server/bless_protocol/arena.py",
+      "sha256": "e53d96f13ef6fa2bac0580e6d5b978183ac9fc3e3735e8d0177267de1dfbcb34"
+    },
+    {
+      "relative": "server/bless_protocol/attack_chance.py",
+      "sha256": "204fc2ab0890fa9ee8450308aae9cf77bc857afcb790ba27f6ba4af5950b55a5"
+    },
+    {
+      "relative": "server/bless_protocol/bitxor.py",
+      "sha256": "ecfacab39a4d51c947e7c69d020a37a5e515a03e8d2e6de7f4a056c8752d3b3f"
+    },
+    {
+      "relative": "server/bless_protocol/characters.py",
+      "sha256": "d4cfea5c2cffdcb78550634b297ca9ea289399e2b0f51514f1394a77073e9f64"
+    },
+    {
+      "relative": "server/bless_protocol/chat.py",
+      "sha256": "52ab6ef4abaff221ca3228f552a630e74e02075e340a6ff0c6f1955e5d87e14e"
+    },
+    {
+      "relative": "server/bless_protocol/combat_points.py",
+      "sha256": "bde46622903ec5795e8dc7ab945a1cedcd0ddb789c8c8784f38d2eb0982d17c1"
+    },
+    {
+      "relative": "server/bless_protocol/combat_skills.py",
+      "sha256": "0cbbfb7d3ee5a04462ca58652a925426d6600a0d8e075ad2ed95203ceb9b3c59"
+    },
+    {
+      "relative": "server/bless_protocol/damage_floatter.py",
+      "sha256": "365662d4410e3e8e2fd02376f24885ece9e5ac054b99f6148fc5357d780f3d5c"
+    },
+    {
+      "relative": "server/bless_protocol/duel.py",
+      "sha256": "02808403cbfed2482ae1a70e7db45cc35aaa38ebfb2f9fe62157163ecdfc61f9"
+    },
+    {
+      "relative": "server/bless_protocol/equipment.py",
+      "sha256": "54b02f0300fee35a1f4f4758b1a00a5395391021cca6f597e36da3ce843e1546"
+    },
+    {
+      "relative": "server/bless_protocol/framing.py",
+      "sha256": "f2ef39e519a572e9e9ec0dea0e02faab8b991d0afdb1efda9af50862a858e86f"
+    },
+    {
+      "relative": "server/bless_protocol/gem_exchange.py",
+      "sha256": "ec3109a22fbcecf867bb1859fa39128309a5dfa57c57bf3a64f446b06783ead8"
+    },
+    {
+      "relative": "server/bless_protocol/item_use.py",
+      "sha256": "27c50e80214883de7a9a1ebd220e27d46446fad5d72dc0601796f44f7f6a6e43"
+    },
+    {
+      "relative": "server/bless_protocol/movement.py",
+      "sha256": "ebf386c4e62621a717a98c3fa7a9032ee05df9ab217c2f04a10c2399114793fc"
+    },
+    {
+      "relative": "server/bless_protocol/npcs.py",
+      "sha256": "ea07d17b270628ebcbf06efb195cea63a53f36c4e872e97f7527b727b6408312"
+    },
+    {
+      "relative": "server/bless_protocol/npc_action_wire.py",
+      "sha256": "fc7a7659a94a2070d4e2144070987b30386918ca6bad5e544c6afb6fbb9fac4f"
+    },
+    {
+      "relative": "server/bless_protocol/npc_skill_start.py",
+      "sha256": "5ff75f2e81a4c45bcaef52af5b2ea98acbd659cea060a9a9119400ce3f15e606"
+    },
+    {
+      "relative": "server/bless_protocol/parameter_updates.py",
+      "sha256": "4f923d8c05c08d5e135ac9025eaf2176e1e1cc38a8f14b43779968e6a41ff101"
+    },
+    {
+      "relative": "server/bless_protocol/party.py",
+      "sha256": "2ac2195cfab3b8d56d1e8f78da58440ed346a01d9c95d58d86944eec4b74d4d3"
+    },
+    {
+      "relative": "server/bless_protocol/party_marks.py",
+      "sha256": "cf909c33ce19767010c13aa33527dd2d807a6b5d0f63c8f2ab5933d4bca5890a"
+    },
+    {
+      "relative": "server/bless_protocol/party_snapshot.py",
+      "sha256": "34c0f20ee6893a7bf7f6a867e82ef74dec3b83e5edd6fce40f76304721326f31"
+    },
+    {
+      "relative": "server/bless_protocol/pawn_state.py",
+      "sha256": "824bc14974ad714a4c8624daedfb982fe7ccb5f9fa95b4c01471297a557e8509"
+    },
+    {
+      "relative": "server/bless_protocol/player_environment.py",
+      "sha256": "51a48ce52b5fd54284444bbc4838e67ec6d89a4c78ab1cc51a8a67f08f6073a5"
+    },
+    {
+      "relative": "server/bless_protocol/player_visibility.py",
+      "sha256": "d918580e0f4e452e5e7f086b87ec0c787ad42624dac94af770034f177ff7d645"
+    },
+    {
+      "relative": "server/bless_protocol/progression.py",
+      "sha256": "8990edfec69e27eb2b970a1a37c79a87578afbc821302f1d9e8e12833a745bef"
+    },
+    {
+      "relative": "server/bless_protocol/rank_progression.py",
+      "sha256": "348af6d13b6a8dadbed663e078693989ce0a3953082340260227cd59742a019b"
+    },
+    {
+      "relative": "server/bless_protocol/revival.py",
+      "sha256": "80c23f1e5e40be19ef0f81a3071b12b80c2e5dbcc38a4c7b18eab7ce2de37b6a"
+    },
+    {
+      "relative": "server/bless_protocol/riot_control.py",
+      "sha256": "6d2d4fa5a3a449892bae97a3728f44abb43c388e8710c25428796af3f29a20df"
+    },
+    {
+      "relative": "server/bless_protocol/server_list.py",
+      "sha256": "43c019db155c61dcd361d5337be72f2e3de6064ee5b2829d75fd093d431976ff"
+    },
+    {
+      "relative": "server/bless_protocol/skill_results.py",
+      "sha256": "61e68f2cf6d46d27a635aca15afabde96bb43fbdf892df0316ac41ddfa9e5b61"
+    },
+    {
+      "relative": "server/bless_protocol/starter_items.py",
+      "sha256": "24892b6c72449e4e8dfdc4052c891e253e36fbf156aa1871d30c5196bdc8b993"
+    },
+    {
+      "relative": "server/bless_protocol/starter_quests.py",
+      "sha256": "db27cff5e5b4fa828fa26c47fe632a71f0248451b22360ba9a119388d5798f6a"
+    },
+    {
+      "relative": "server/bless_protocol/starting_skills.py",
+      "sha256": "8c65fbd770d8f55e136fc597b846c2f3111ab1fd1192f7e34094e10224117245"
+    },
+    {
+      "relative": "server/bless_protocol/traps.py",
+      "sha256": "06ebfeee5eaece9f5fb678fbd11188984afc716c6d14a5001e42f769fa029072"
+    },
+    {
+      "relative": "server/bless_protocol/version.py",
+      "sha256": "b7c4769d0a8f7a63622dad081bd9feb9242f2c11b8aed598d7a26e7c94d47a5e"
+    },
+    {
+      "relative": "server/bless_protocol/voluntary_action.py",
+      "sha256": "9e0f1e04a44ff651e070431ad9f17782e613c1e04564592ef9bfdb0504ef9a4b"
+    },
+    {
+      "relative": "server/bless_protocol/wire.py",
+      "sha256": "b8a391ddf29cc6e4f2d5830b4d568c3318c9f367f9c6f85467d78cadcd23f930"
+    },
+    {
+      "relative": "server/bless_protocol/world_entry.py",
+      "sha256": "52828bf51b875d17c37f345dc90349c72b047e8f6d2aa064d339b3725c48ab2b"
+    },
+    {
+      "relative": "server/bless_protocol/world_framing.py",
+      "sha256": "575b2a929ef7a2c1bda5d793e2966a555f9800c6e4b03a31d1663e3a8f1eaeaa"
+    },
+    {
+      "relative": "server/bless_protocol/world_messages.py",
+      "sha256": "7e768060d3f7bd70f03a24d951642096783ff040ef9ef6f0bc6ea0c9cd7fae27"
+    }
+  ],
+  "reviews": [
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Ranger-Remaining-20261201\\SAFE-REPAIR-e0ff5606-ROOT-REVIEW.txt",
+      "sha256": "6e3faafcacc290ecde2cef18b083037539b06274be4b071dde2776d991bceca2"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Ranger-Remaining-20261201\\D-EXIT-BLEED-d0b038aa-REVIEW.txt",
+      "sha256": "1fcaf00008dd51f40c5067d26f1da3c957bade3d48c266c0761403f3291fac2a"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Ranger-Remaining-20261201\\REPAIR-BLEED-COMPOSITION-74d6966d-REVIEW.txt",
+      "sha256": "fdeca204b4443f9160ae747a4df29108265d1dbc54d7d21aebb09895267197cc"
+    }
+  ],
+  "installed": true,
+  "game_run": false,
+  "tests_run": false,
+  "installed_source": true,
+  "installed_utc": "2026-12-01T18:41:54.276115+00:00",
+  "protected_files_changed": [],
+  "database_backup": "J:\\Relocated\\Artifacts\\Bless-Ranger-Remaining-20261201\\release-repair-bleed\\database-backup",
+  "server_started": true,
+  "pid": 38108,
+  "runtime": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261201-184154-ed391527",
+  "ready": true,
+  "status": "listening",
+  "stderr_bytes": 0,
+  "client_sequence": 18,
+  "bootstrap_sha256": "72489c4bbe2808102cd4eb0f6285ca337330e8f1d292804e692d8a15ed8e5cb8",
+  "bootstrap_refreshed": true,
+  "gameplay_acceptance": false
+}

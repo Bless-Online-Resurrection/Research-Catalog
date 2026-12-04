@@ -1,0 +1,457 @@
+{
+  "issues": [
+    1013,
+    975
+  ],
+  "target_build": 3910747,
+  "source": {
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1402839083",
+    "title": "DPS Paladin PvE Guide",
+    "author": "Curly",
+    "author_server": "Tanara",
+    "posted_date_displayed": "2018-06-04",
+    "source_section": "Stats / Scaling",
+    "stance_context": "Interruption Tactic as named in the guide; author also warns of swapped stance effect tooltips.",
+    "retrieval": "Public Steam guide text returned by web source. Later direct HTTP fetch returned429; no raw HTML capture hash is claimed.",
+    "version_limit": "No build ID, explicit measurement method, controlled HP recording, exact gear, rank, nodes or chain state. Current edit date is not exposed in the retrieved metadata. Publication date does not prove the present text is unchanged."
+  },
+  "guide_reported_scaling": [
+    {
+      "skill": "Verdict",
+      "input": "FP",
+      "damage_per_unit_as_reported": "0.32"
+    },
+    {
+      "skill": "Conviction",
+      "input": "FP",
+      "damage_per_unit_as_reported": "0.47"
+    },
+    {
+      "skill": "Execute",
+      "input": "FP",
+      "damage_per_unit_as_reported": "0.82"
+    },
+    {
+      "skill": "Judgment",
+      "input": "AP",
+      "damage_per_unit_as_reported": "0.39"
+    },
+    {
+      "skill": "Sacred Verdict",
+      "input": "AP",
+      "damage_per_unit_as_reported": "0.33"
+    }
+  ],
+  "final_definition_source": {
+    "xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+    "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "localization": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCSkillInfo.ENG",
+    "localization_sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+  },
+  "final_name_matches": [
+    {
+      "cid": 722089,
+      "name": "Judgment",
+      "code": "CB1_paladin_skill_new010",
+      "definition_family": "legacy_CB1",
+      "xml_line": 7690,
+      "damage_type": "magical",
+      "N_sw": "0",
+      "N_sws": "1.4",
+      "N_sa": "0",
+      "N_sps": "0.75",
+      "N_lv": "0",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 722090,
+      "name": "Verdict",
+      "code": "CB1_paladin_skill_new012",
+      "definition_family": "legacy_CB1",
+      "xml_line": 7697,
+      "damage_type": "magical",
+      "N_sw": "1.1",
+      "N_sws": "0",
+      "N_sa": "0.67",
+      "N_sps": "0",
+      "N_lv": "1.5",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 722110,
+      "name": "Conviction",
+      "code": "CB1_paladin_skill_new014",
+      "definition_family": "legacy_CB1",
+      "xml_line": 7709,
+      "damage_type": "physical",
+      "N_sw": "1.5",
+      "N_sws": "0",
+      "N_sa": "0.9",
+      "N_sps": "0",
+      "N_lv": "2",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 722200,
+      "name": "Sacred Verdict",
+      "code": "CB1_paladin_skill_new023",
+      "definition_family": "legacy_CB1",
+      "xml_line": 7756,
+      "damage_type": "magical",
+      "N_sw": "0",
+      "N_sws": "0.88",
+      "N_sa": "0",
+      "N_sps": "0.536",
+      "N_lv": "1.2",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 722250,
+      "name": "Execute",
+      "code": "CB1_paladin_skill_new028",
+      "definition_family": "legacy_CB1",
+      "xml_line": 7782,
+      "damage_type": "physical",
+      "N_sw": "2.25",
+      "N_sws": "0",
+      "N_sa": "1.6",
+      "N_sps": "0",
+      "N_lv": "4",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751010,
+      "name": "Verdict",
+      "code": "paladin_stance_01_startskill01_realdata",
+      "definition_family": "stance",
+      "xml_line": 7932,
+      "damage_type": "magical",
+      "N_sw": "0.73",
+      "N_sws": "0",
+      "N_sa": "0.44",
+      "N_sps": "0",
+      "N_lv": "0.99",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751020,
+      "name": "Judgment",
+      "code": "paladin_stance_01_startskill01_qte01_realdata",
+      "definition_family": "stance",
+      "xml_line": 7940,
+      "damage_type": "magical",
+      "N_sw": "0",
+      "N_sws": "0.9",
+      "N_sa": "0",
+      "N_sps": "0.49",
+      "N_lv": "0",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751030,
+      "name": "Conviction",
+      "code": "paladin_stance_01_startskill01_qte02_realdata",
+      "definition_family": "stance",
+      "xml_line": 7947,
+      "damage_type": "physical",
+      "N_sw": "0.99",
+      "N_sws": "0",
+      "N_sa": "0.59",
+      "N_sps": "0",
+      "N_lv": "1.3",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751040,
+      "name": "Sacred Verdict",
+      "code": "paladin_stance_01_startskill01_finish01_realdata",
+      "definition_family": "stance",
+      "xml_line": 7954,
+      "damage_type": "magical",
+      "N_sw": "0",
+      "N_sws": "0.57",
+      "N_sa": "0",
+      "N_sps": "0.36",
+      "N_lv": "0.77",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751050,
+      "name": "Execute",
+      "code": "paladin_stance_01_startskill01_finish02_realdata",
+      "definition_family": "stance",
+      "xml_line": 7961,
+      "damage_type": "physical",
+      "N_sw": "1.46",
+      "N_sws": "0",
+      "N_sa": "1.04",
+      "N_sps": "0",
+      "N_lv": "2.61",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751070,
+      "name": "Judgment",
+      "code": "paladin_stance_01_startskill02_qte01_realdata",
+      "definition_family": "stance",
+      "xml_line": 7975,
+      "damage_type": "magical",
+      "N_sw": "0",
+      "N_sws": "0.9",
+      "N_sa": "0",
+      "N_sps": "0.49",
+      "N_lv": "0",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751090,
+      "name": "Execute",
+      "code": "paladin_stance_01_startskill02_finish01_realdata",
+      "definition_family": "stance",
+      "xml_line": 7989,
+      "damage_type": "physical",
+      "N_sw": "1.46",
+      "N_sws": "0",
+      "N_sa": "1.04",
+      "N_sps": "0",
+      "N_lv": "2.61",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751170,
+      "name": "Verdict",
+      "code": "paladin_stance_02_startskill01_qte02_realdata",
+      "definition_family": "stance",
+      "xml_line": 8030,
+      "damage_type": "magical",
+      "N_sw": "0.73",
+      "N_sws": "0",
+      "N_sa": "0.44",
+      "N_sps": "0",
+      "N_lv": "0.99",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751190,
+      "name": "Conviction",
+      "code": "paladin_stance_02_startskill01_finish02_realdata",
+      "definition_family": "stance",
+      "xml_line": 8044,
+      "damage_type": "physical",
+      "N_sw": "0.99",
+      "N_sws": "0",
+      "N_sa": "0.59",
+      "N_sps": "0",
+      "N_lv": "1.3",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751210,
+      "name": "Verdict",
+      "code": "paladin_stance_02_startskill02_qte01_realdata",
+      "definition_family": "stance",
+      "xml_line": 8058,
+      "damage_type": "magical",
+      "N_sw": "0.73",
+      "N_sws": "0",
+      "N_sa": "0.44",
+      "N_sps": "0",
+      "N_lv": "0.99",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751220,
+      "name": "Execute",
+      "code": "paladin_stance_02_startskill02_qte02_realdata",
+      "definition_family": "stance",
+      "xml_line": 8066,
+      "damage_type": "physical",
+      "N_sw": "1.46",
+      "N_sws": "0",
+      "N_sa": "1.04",
+      "N_sps": "0",
+      "N_lv": "2.61",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751230,
+      "name": "Sacred Verdict",
+      "code": "paladin_stance_02_startskill02_finish01_realdata",
+      "definition_family": "stance",
+      "xml_line": 8073,
+      "damage_type": "magical",
+      "N_sw": "0",
+      "N_sws": "0.57",
+      "N_sa": "0",
+      "N_sps": "0.36",
+      "N_lv": "0.77",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751530,
+      "name": "Verdict",
+      "code": "paladin_stance_04_startskill02_finish02_realdata",
+      "definition_family": "stance",
+      "xml_line": 8262,
+      "damage_type": "magical",
+      "N_sw": "0.73",
+      "N_sws": "0",
+      "N_sa": "0.44",
+      "N_sps": "0",
+      "N_lv": "0.99",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751600,
+      "name": "Conviction",
+      "code": "paladin_stance_05_startskill01_qte02_realdata",
+      "definition_family": "stance",
+      "xml_line": 8300,
+      "damage_type": "physical",
+      "N_sw": "0.99",
+      "N_sws": "0",
+      "N_sa": "0.59",
+      "N_sps": "0",
+      "N_lv": "1.3",
+      "dealingAmount": "1"
+    },
+    {
+      "cid": 751650,
+      "name": "Execute",
+      "code": "paladin_stance_05_startskill02_qte02_realdata",
+      "definition_family": "stance",
+      "xml_line": 8336,
+      "damage_type": "physical",
+      "N_sw": "1.46",
+      "N_sws": "0",
+      "N_sa": "1.04",
+      "N_sps": "0",
+      "N_lv": "2.61",
+      "dealingAmount": "1"
+    }
+  ],
+  "comparison": [
+    {
+      "name": "Verdict",
+      "guide_resource": "FP",
+      "guide_reported_slope": "0.32",
+      "final_plain_coefficient_field": "N_sa",
+      "final_plain_coefficients": [
+        "0.44"
+      ],
+      "final_active_cids": [
+        751010,
+        751170,
+        751210,
+        751530
+      ],
+      "guide_over_final_plain_coefficient": [
+        "0.727273"
+      ],
+      "comparison_limit": "Reported guide slope and a final bare definition derivative are different observables; do not label their difference an original HP bug."
+    },
+    {
+      "name": "Conviction",
+      "guide_resource": "FP",
+      "guide_reported_slope": "0.47",
+      "final_plain_coefficient_field": "N_sa",
+      "final_plain_coefficients": [
+        "0.59"
+      ],
+      "final_active_cids": [
+        751030,
+        751190,
+        751600
+      ],
+      "guide_over_final_plain_coefficient": [
+        "0.796610"
+      ],
+      "comparison_limit": "Reported guide slope and a final bare definition derivative are different observables; do not label their difference an original HP bug."
+    },
+    {
+      "name": "Execute",
+      "guide_resource": "FP",
+      "guide_reported_slope": "0.82",
+      "final_plain_coefficient_field": "N_sa",
+      "final_plain_coefficients": [
+        "1.04"
+      ],
+      "final_active_cids": [
+        751050,
+        751090,
+        751220,
+        751650
+      ],
+      "guide_over_final_plain_coefficient": [
+        "0.788462"
+      ],
+      "comparison_limit": "Reported guide slope and a final bare definition derivative are different observables; do not label their difference an original HP bug."
+    },
+    {
+      "name": "Judgment",
+      "guide_resource": "AP",
+      "guide_reported_slope": "0.39",
+      "final_plain_coefficient_field": "N_sps",
+      "final_plain_coefficients": [
+        "0.49"
+      ],
+      "final_active_cids": [
+        751020,
+        751070
+      ],
+      "guide_over_final_plain_coefficient": [
+        "0.795918"
+      ],
+      "comparison_limit": "Reported guide slope and a final bare definition derivative are different observables; do not label their difference an original HP bug."
+    },
+    {
+      "name": "Sacred Verdict",
+      "guide_resource": "AP",
+      "guide_reported_slope": "0.33",
+      "final_plain_coefficient_field": "N_sps",
+      "final_plain_coefficients": [
+        "0.36"
+      ],
+      "final_active_cids": [
+        751040,
+        751230
+      ],
+      "guide_over_final_plain_coefficient": [
+        "0.916667"
+      ],
+      "comparison_limit": "Reported guide slope and a final bare definition derivative are different observables; do not label their difference an original HP bug."
+    }
+  ],
+  "early_primary_stat_ratios": {
+    "context": "Source says these ratios are under its named Interruption Tactic. Do not import them as six-class or final-build base equations.",
+    "STR_to_FP": "1",
+    "VIT_to_HP": "25",
+    "INT_to_AP": "0.5",
+    "INT_to_Mana": "14",
+    "Knowledge_to_CritRating": "0.5",
+    "Knowledge_to_Acceleration": "1",
+    "Wisdom_as_described": {
+      "AbilityPower": "1",
+      "Strength": "0.2",
+      "Intelligence": "0.2"
+    },
+    "limit": "It is unclear whether the stated Wisdom→AP figure includes the AP from stance-derived Intelligence. Do not count both effects twice without a controlled attribute change; Knowledge is an old source label."
+  },
+  "critical_and_channel_observation": {
+    "source_claim": "Guide assigns magical critical chance to Verdict while also identifying its FP scaling. Other listed magical skills use AP.",
+    "scope": "Independent early Steam corroboration that FP/AP input channel and physical/magical hit category need not be the same axis. Does not establish the final mitigation path.",
+    "multiplier_limit": "Its200% critical wording is ambiguous between total multiplier and bonus; no exact final multiplier is inferred."
+  },
+  "periodic_snapshot_witness": {
+    "source_claim": "Author describes applying dots during Fanaticism and losing the extra50% critical chance when refreshed without that buff.",
+    "scope": "Early firsthand written snapshot/refresh claim. It supplies no counted series or final-build proof.",
+    "not_proven": [
+      "Final3910747 snapshot or refresh behavior",
+      "Whether50% means percentage points or another modifier in the actual formula",
+      "Which other offensive inputs are snapshotted",
+      "Whether each tick has an independent chance roll"
+    ]
+  },
+  "research_result": "New numeric primary guide slopes and an explicit early dot-snapshot witness recovered. They do not replace final3910747 authored coefficients or close the complete known-input video comparisons.",
+  "next_control": "Source-matched tooltip/HP change under known FP or AP change with the same skill variant, rank, stance, chain and target. For final periodic behavior, source-matched original application and refresh on both sides of Fanaticism expiry with counted tick outcomes."
+}

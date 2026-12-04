@@ -1,0 +1,141 @@
+{
+  "source": {
+    "video_path": "J:\\Relocated\\Artifacts\\Bless-Native-Stats\\mage-level10-hd-start.mp4",
+    "video_sha256": "bfc3e9de9dd556c2dd850d27a5afa4ba915dee9b598038c6ac9870ac259666e0",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "sampled_hd_seconds": 1800,
+    "public_candidate": "https://www.youtube.com/watch?v=pexAPdaSBiI",
+    "public_candidate_date": "2018-12-21",
+    "identity": "Matching title and subject only; local MP4 has no attribution metadata. Exact recording build is unverified."
+  },
+  "scope": "Historical Bless Online observed effective Mage level 1 MaxHP with equipment and effects visible. No naked primary defaults or target-build values are established.",
+  "context": {
+    "class": "Mage",
+    "level": 1,
+    "gear_score": 156,
+    "gear": "Starter-looking robe and staff visible, item IDs and effects are not directly shown.",
+    "event_notice": "Weekly unique buff event visible at 112 s. End shown as 1/15; attached effects not identified from the video."
+  },
+  "selector": {
+    "image_coordinate_origin": "top-left, zero-based",
+    "crop_xywh": [
+      808,
+      974,
+      374,
+      10
+    ],
+    "red_min_exclusive": 205,
+    "red_minus_green_min_exclusive": 39,
+    "red_minus_blue_min_exclusive": 72,
+    "qualifying_rows_per_column": 5,
+    "landmarks_seconds": [
+      {
+        "t": 302.5,
+        "end_x": 1173,
+        "role": "first pre-hit plateau"
+      },
+      {
+        "t": 302.95,
+        "floating_text": -27
+      },
+      {
+        "t": 303.8,
+        "end_x": 1165,
+        "role": "first post-hit plateau"
+      },
+      {
+        "t": 369.5,
+        "end_x": 1173,
+        "role": "second sequence pre-hit plateau"
+      },
+      {
+        "t": 369.8,
+        "floating_text": -27
+      },
+      {
+        "t": 370.7,
+        "end_x": 1165,
+        "role": "first post-hit plateau"
+      },
+      {
+        "t": 371.85,
+        "floating_text": -27
+      },
+      {
+        "t": 372.1,
+        "end_x": 1157,
+        "role": "second post-hit sample"
+      },
+      {
+        "t": 372.3,
+        "end_x": 1157,
+        "role": "second post-hit sample"
+      }
+    ],
+    "bright_full_span_x_inclusive": [
+      814,
+      1173
+    ]
+  },
+  "estimate": {
+    "equation": "observed damage * full red span / lost pixels",
+    "single_hit": {
+      "damage": 27,
+      "delta_pixels": 8,
+      "estimate": 1215
+    },
+    "two_hits": {
+      "damage": 54,
+      "delta_pixels": 16,
+      "estimate": 1215
+    },
+    "conservative_display_sensitivity": {
+      "delta_pixels_range": [
+        13.5,
+        18.5
+      ],
+      "max_hp_range_rounded": [
+        1051,
+        1440
+      ]
+    },
+    "conditional_on": "Starting HP full and reported damage applied. No unseen heal or other HP change within the sampled two-hit interval. Actual edge rounding can vary; the interval is a sensitivity check, not a certified bound."
+  },
+  "target_client_ui": {
+    "artifact": "steam-hud-baseline-source-check.json",
+    "setHP": "PCView.as lines 640–654: width = round(initial_width * currentHP / maxHP). Exact archived video UI version unverified."
+  },
+  "visual_evidence": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\mage-level1-historical-hp-frames.jpg",
+    "sha256": "a6711c022395e6f338210fc2ab7878c092f28d0d2433ac1943538d2b1b061e87"
+  },
+  "missing": [
+    "all naked primary rows",
+    "same-build matching measurements",
+    "growth curve",
+    "gear, passive and event contributions"
+  ],
+  "video_index": {
+    "hd_marker_at_16_min": {
+      "level": 3,
+      "gear_score": 156
+    },
+    "hd_markers_18_to_22_min": {
+      "level": 3,
+      "gear_score": 163
+    },
+    "hd_markers_23_to_29_min": {
+      "level": 4,
+      "gear_score": 163
+    },
+    "low_resolution_copy": "J:/Relocated/Artifacts/Bless-Native-Stats/mage-level10.mp4",
+    "low_resolution_size": [
+      256,
+      144
+    ],
+    "low_resolution_duration_seconds": 6247.466667
+  }
+}

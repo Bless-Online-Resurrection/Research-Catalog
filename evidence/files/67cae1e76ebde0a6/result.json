@@ -1,0 +1,387 @@
+{
+  "scope": "local original auth and world-arrival observation",
+  "started_utc": "2026-11-11T16:13:48.326931+00:00",
+  "bind": "127.0.0.1:9993",
+  "world_bind": "127.0.0.1:9994",
+  "status": "world_error",
+  "events": [
+    {
+      "utc": "2026-11-11T16:14:34.172871+00:00",
+      "kind": "auth_connected"
+    },
+    {
+      "utc": "2026-11-11T16:14:34.173611+00:00",
+      "kind": "auth_sent",
+      "message": "AC_VERSION_REQ",
+      "opcode": 0,
+      "body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:14:34.282744+00:00",
+      "kind": "auth_received",
+      "opcode": 0,
+      "body_length": 12
+    },
+    {
+      "utc": "2026-11-11T16:14:34.283463+00:00",
+      "kind": "version_received",
+      "versions": [
+        500113,
+        500113
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:14:34.749392+00:00",
+      "kind": "auth_received",
+      "opcode": 11,
+      "body_length": 996
+    },
+    {
+      "utc": "2026-11-11T16:14:34.751252+00:00",
+      "kind": "login_received",
+      "field_utf16_bytes": [
+        0,
+        0,
+        988
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:14:34.751999+00:00",
+      "kind": "auth_sent",
+      "message": "AC_LOGIN_ACK",
+      "opcode": 11,
+      "body_length": 65
+    },
+    {
+      "utc": "2026-11-11T16:14:34.766120+00:00",
+      "kind": "auth_received",
+      "opcode": 8,
+      "body_length": 8
+    },
+    {
+      "utc": "2026-11-11T16:14:34.766823+00:00",
+      "kind": "server_login_received",
+      "server_id": 1
+    },
+    {
+      "utc": "2026-11-11T16:14:34.767328+00:00",
+      "kind": "auth_sent",
+      "message": "AC_SERVER_LOGIN_ACK",
+      "opcode": 8,
+      "body_length": 82
+    },
+    {
+      "utc": "2026-11-11T16:14:34.783146+00:00",
+      "kind": "world_connected"
+    },
+    {
+      "utc": "2026-11-11T16:14:34.783867+00:00",
+      "kind": "world_sent",
+      "message": "SC_VERSION_REQ",
+      "opcode": 0,
+      "body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:14:35.226730+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 12
+    },
+    {
+      "utc": "2026-11-11T16:14:35.227534+00:00",
+      "kind": "world_received",
+      "opcode": 0,
+      "body_length": 12
+    },
+    {
+      "utc": "2026-11-11T16:14:35.228144+00:00",
+      "kind": "world_version_received",
+      "versions": [
+        500113,
+        500113
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:14:35.228684+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 1059
+    },
+    {
+      "utc": "2026-11-11T16:14:35.276888+00:00",
+      "kind": "world_received",
+      "opcode": 138,
+      "body_length": 1059
+    },
+    {
+      "utc": "2026-11-11T16:14:35.277693+00:00",
+      "kind": "world_login_received",
+      "server_key_matches": true,
+      "field_utf16_bytes": [
+        64,
+        988
+      ]
+    },
+    {
+      "utc": "2026-11-11T16:14:35.278332+00:00",
+      "kind": "world_sent",
+      "message": "SC_LOGIN_ACK",
+      "opcode": 138,
+      "body_length": 44
+    },
+    {
+      "utc": "2026-11-11T16:14:35.293480+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:14:35.294329+00:00",
+      "kind": "world_received",
+      "opcode": 309,
+      "body_length": 4
+    },
+    {
+      "utc": "2026-11-11T16:14:35.294868+00:00",
+      "kind": "character_list_requested"
+    },
+    {
+      "utc": "2026-11-11T16:14:35.295483+00:00",
+      "kind": "world_sent",
+      "message": "SC_SELECT_PC_DATA_LIST_ACK",
+      "opcode": 309,
+      "body_length": 13
+    },
+    {
+      "utc": "2026-11-11T16:15:04.186009+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:15:04.187151+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:15:04.188127+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:15:34.199926+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:15:34.200849+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:15:34.201384+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:16:04.187783+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:16:04.188743+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:16:04.189285+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:16:34.199084+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:16:34.200147+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:16:34.200565+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:16:34.781152+00:00",
+      "kind": "auth_receive_timeout"
+    },
+    {
+      "utc": "2026-11-11T16:17:04.190206+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:17:04.191182+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:17:04.191896+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:17:34.203153+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:17:34.204267+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:17:34.204849+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:18:04.193427+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:18:04.194100+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:18:04.194543+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:18:34.207789+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:18:34.208770+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:18:34.209538+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:19:04.199019+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:19:04.199696+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:19:04.200111+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:19:34.213022+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:19:34.213954+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:19:34.214552+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:20:04.205051+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:20:04.205927+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:20:04.206601+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:20:34.214962+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:20:34.215800+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:20:34.216349+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:21:04.215358+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:21:04.216314+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:21:04.216948+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:21:34.227701+00:00",
+      "kind": "world_frame_header",
+      "declared_body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:21:34.228568+00:00",
+      "kind": "world_received",
+      "opcode": 233,
+      "body_length": 28
+    },
+    {
+      "utc": "2026-11-11T16:21:34.229157+00:00",
+      "kind": "unsupported_world_opcode",
+      "opcode": 233
+    },
+    {
+      "utc": "2026-11-11T16:21:34.561155+00:00",
+      "kind": "world_error",
+      "error_type": "ConnectionResetError"
+    }
+  ],
+  "raw_payloads_saved": false
+}

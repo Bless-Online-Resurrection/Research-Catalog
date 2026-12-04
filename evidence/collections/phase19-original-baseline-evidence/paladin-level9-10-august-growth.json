@@ -1,0 +1,73 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1118s",
+    "uploader": "Lyneaor",
+    "episode": 3,
+    "public_client_release_window": "steam-3910747-public-release-window.json"
+  },
+  "character": {
+    "class": "Paladin",
+    "race": "Mascu",
+    "location": "Tenebricus Pit",
+    "quest_completed_at_level_up": "Suspicious Pit"
+  },
+  "before": {
+    "video_seconds_approx": 1118.0,
+    "level": 9,
+    "gear_score": 741,
+    "hp_current": 803,
+    "hp_maximum": 3225,
+    "mana_current": 322,
+    "mana_maximum": 322,
+    "image": "paladin-level9-august-gs741-before-growth.png"
+  },
+  "after": {
+    "video_seconds_approx": 1208.5,
+    "level": 10,
+    "gear_score": 741,
+    "hp_current": 3300,
+    "hp_maximum": 3300,
+    "mana_current": 336,
+    "mana_maximum": 336,
+    "image": "paladin-level10-august-gs741-after-growth.png"
+  },
+  "level_up_event_video": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1207s",
+  "level_up_log": {
+    "Strength": 2,
+    "Intelligence": 1,
+    "Wisdom": 2,
+    "Vitality": 3,
+    "Knowledge": 1
+  },
+  "observed_maximum_deltas": {
+    "hp": 75,
+    "mana": 14
+  },
+  "subsequent_same_level_mana_observations": [
+    {
+      "video_seconds_approx": 1211.2,
+      "context": "Tactic window visible",
+      "gear_score": 741,
+      "hp_maximum": 3300,
+      "mana_maximum": 336,
+      "image": "paladin-level10-august-tactic-open-mana336.png"
+    },
+    {
+      "video_seconds_approx": 1212.3,
+      "context": "Tactic window closed",
+      "gear_score": 741,
+      "hp_maximum": 3300,
+      "mana_maximum": 392,
+      "image": "paladin-level10-august-tactic-closed-mana392.png"
+    }
+  ],
+  "controls": "Before and after Gear Score is 741. The system log and banner explicitly mark level 10. Numeric HP and mana are both visible. The cutscene hides the intervening interval until the level-up animation.",
+  "limits": "The immediate level-up delta is +14 MaxMP, with +1 Intelligence and +2 Wisdom printed. The subsequent maximum of 392 appears after a video edit with the same displayed level, Gear Score and MaxHP. The later value was not triggered on screen by closing the Tactic window. The trigger and intervening actions are unavailable.",
+  "image_sha256": {
+    "paladin-level9-august-gs741-before-growth.png": "cd166347696c15fe62639a59bccc7ab5a7ac509f80e2d7f783d89173fe3183a5",
+    "paladin-level10-august-gs741-after-growth.png": "9031b985f71017891c81cf2973a15a648368847d3ee1aebe7da0b9b20e79c68f",
+    "paladin-level10-august-tactic-open-mana336.png": "13919e3c1ba0c24c88dfa37c835b5930e839d976c747a8f283a267fa3a99a4d0",
+    "paladin-level10-august-tactic-closed-mana392.png": "2852dd16b09532c50fea01e228982b8fc1236199cb8872090454853c60714976"
+  },
+  "later_same_level_crossfade_evidence": "paladin-mana-fixed-level-video-edit-controls.json"
+}

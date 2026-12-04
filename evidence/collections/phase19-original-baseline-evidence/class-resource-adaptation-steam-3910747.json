@@ -1,0 +1,429 @@
+{
+  "target": "Bless Online Steam 3910747",
+  "donor": "Bless Unleashed V3 server 63683, client 64408",
+  "current_source_commit": "eab67277d40d9e7c451508085bb5d41863a20663",
+  "author_decision": "G:/Мой диск/Bless Online Resurrection/OWNER-DECISIONS.md:26",
+  "sources": {
+    "steam_ui_text": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e",
+      "lines": [
+        [
+          39,
+          56
+        ],
+        [
+          100,
+          131
+        ]
+      ]
+    },
+    "steam_ui_text_kor": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/KOR/PCParam.KOR",
+      "sha256": "653abc6668d4122a7d9b93800c76a9ad5ae94237f464c6fbc3370ed14384de83",
+      "lines": [
+        [
+          100,
+          131
+        ]
+      ]
+    },
+    "steam_skill_text": {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f",
+      "lines": [
+        [
+          3168,
+          3170
+        ],
+        [
+          4361,
+          4362
+        ],
+        [
+          4412,
+          4455
+        ]
+      ]
+    },
+    "steam_flair_ids": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/CombatFlairInfo.xml",
+      "sha256": "6841c9f5a3e0020c544bf2acc07fc85beb740c75f55ec330827d52b32bd0108e",
+      "lines": [
+        [
+          9,
+          15
+        ]
+      ]
+    },
+    "steam_resource_api": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase5-original-resources/resource-contract.json",
+      "sha256": "9997078cea7afcb7856aa40ba2c48e6f2f033bec80ef97547bb12e652b393f06"
+    },
+    "steam_skill_amounts": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase5-original-resources/six-class-resource-source-rows.json",
+      "sha256": "bc48a43631e56bc2034ec4a0c64420cd14d4b62ae02c7fa3eb033ac3daef9460"
+    },
+    "donor_v3": {
+      "path": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-v3-MediaFire/live-measurements/stat-growth/v3-six-class-parameters.json",
+      "sha256": "13c6cab25a10b919494a0b21c944d9996ecb2a77709f4e1e3b4ec2e2ba637fd6"
+    },
+    "steam_resource_tick_calibration": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-calibration.json",
+      "sha256": "9f7fbe6e01574967848eac5ec334d29e7dd8d12dfed4d45c8fb5aa419c0c632c"
+    }
+  },
+  "shared_semantics": {
+    "resource_pool": "Steam PCParam.ENG 108–111 связывает текущий классовый запас с SkillResources[0].Count/MaxCount. Панель Maximum для четырёх классов использует константы строк 123–126. Maximum Mana читает ParamData.MaxMP.",
+    "producer": "UpdateCombatFlairs берёт Count из piledCount и MaxCount из storageCountMax. Контейнер CombatFlair, элемент и класс имеют отдельные идентификаторы.",
+    "rules": "Порог и расход по выбранному CID и рангу. Приросты с is_launch_moment=true выдаются на запуске, остальные по результату. Метки привязаны к цели. Сохранение, пересчёт капа, принятые попадания, смерть и публикация используют существующих владельцев состояния."
+  },
+  "classes": {
+    "guardian": {
+      "issue": 943,
+      "flair_container": 12,
+      "element_ordinal": 15,
+      "resource": "Bravery / valor",
+      "steam": {
+        "panel_literal": 5,
+        "flash_display_limit": 10,
+        "source_threshold": 9,
+        "gain": "По выбранному навыку 1–3. Boost II/III проверяют 9 до своего +1.",
+        "spend": "Исходный расход по навыку. Умеющие тратить весь запас требуют отдельного правила.",
+        "passive_regen": null,
+        "frame": {
+          "image": {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level13-april-character-info-stores.png",
+            "sha256": "53076dba5e471f5eea073cbfa2ea4bec419cbf230c5158cc33815f663b893bc5"
+          },
+          "observation": "Maximum Bravery 5 и десять делений HUD на одном кадре.",
+          "recording": {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level13-april-character-info.json",
+            "sha256": "622190c6e4c6bd69ce78d66aee49e510cda5474c1b4291f832de146914e65a57"
+          }
+        },
+        "client_binding_evidence": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/class-skills/bravery-gfx-source.json",
+          "sha256": "98aa183c6941f76f8fc19edff6fe80383d8b4aa9b72802eb245458d53de651f3"
+        },
+        "boost_threshold_evidence": {
+          "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/class-skills/bravery-boost-source-conflicts.json",
+          "sha256": "1857e2e7bdc2d4a33ff79ce81a75d5f09b0261f2fe24da1629e23fb70586e4ab"
+        },
+        "numeric_hud_control": {
+          "level": 14,
+          "before": [
+            10,
+            10
+          ],
+          "after": [
+            10,
+            10
+          ],
+          "character_info_max_literal_in_both": 5,
+          "source": {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level14-july2018-shayan-controlled-chest-swap.json",
+            "sha256": "a92212b54685a83ebeb01c6735a4fa44d83d2ebabc0fcf2d55af39b638fdd3d1"
+          },
+          "images": [
+            {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level14-july2018-shayan-controlled-chest-swap-before.jpg",
+              "sha256": "4816aee8c6710d474aeef52adc1512f89c712a7fe75feb605c880bc731c36b09"
+            },
+            {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/guardian-level14-july2018-shayan-controlled-chest-swap-after.jpg",
+              "sha256": "a88f406cf4f77ac595d171a549d8e6a67a7f770e6bb47833ab67f8bc1c259852"
+            }
+          ],
+          "interpretation": "В Steam штатный HUD действительно показывает 10/10, даже когда Character Info печатает 5. Точный хеш исторической клиентской версии не виден."
+        }
+      },
+      "donor_v3": {
+        "Guardian_Gauge": 100,
+        "Guardian_bubble": 10
+      },
+      "project": {
+        "initial": 0,
+        "cap": 10,
+        "source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L1336"
+      },
+      "adaptation": "Сохранить ёмкость 10. Её подтверждает исторический Steam HUD и поддерживают финальные Flash, порог 9 у Boost II/III и донорский bubble. Значение Character Info берётся из литерала."
+    },
+    "berserker": {
+      "issue": 942,
+      "flair_container": 11,
+      "element_ordinal": 14,
+      "resource": "Anger / fight",
+      "steam": {
+        "panel_literal": 100,
+        "gain": "По атакующим действиям. В выборке 177 строк приобретения, от 1 до 100.",
+        "spend": "19 исходных строк расхода: 20 либо 30. Для отдельных навыков описан расход всего запаса.",
+        "out_of_combat_decay": "Steam 3910747 описывает задержанный спад. В двух числовых записях Steam октября 2018 виден шаг −10 Anger раз в секунду, в непрерывном контрольном отрезке от 100 до нуля. Покадрово первый шаг примерно через 9,8 с после появления опыта за убийство. Для PvE предложено 10 с после серверного выхода из боя. Финальная серверная задержка и переход в бою 1×1 открыты.",
+        "frame": {
+          "image": {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-level4-early-access-character-info.png",
+            "sha256": "b807948b57d951bf8de9c1bc98079107712b5fb7cecbb804ec7662c6bf7342a8"
+          },
+          "observation": "Maximum Anger 100 на 4-м уровне.",
+          "recording": {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-level4-early-access-character-info.json",
+            "sha256": "beb3f03f9d4e647a7f3607e23e5a1b5042bb8dd4ea643110e92bc962111a1479"
+          }
+        }
+      },
+      "donor_v3": {
+        "cap": 100,
+        "relogin_amount": 0,
+        "periodic_rules": []
+      },
+      "project": {
+        "initial": 0,
+        "cap": 100,
+        "source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L1339",
+        "veteran_drain": {
+          "amount": 5,
+          "seconds": 1,
+          "source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L5247"
+        }
+      },
+      "adaptation": "Сохранить предел и расходы по строкам навыков. Veteran расходует 5/с внутри отдельного статуса. Для обычного внебоевого уменьшения предлагаются 10 с до первого тика и затем −10 Anger/с. Измерения и границы применения приведены в STEAM-3910747-ANGER-DECAY.md."
+    },
+    "assassin": {
+      "issue": 941,
+      "flair_container": 14,
+      "element_ordinal": 17,
+      "resource": "Malevolence / energy",
+      "steam": {
+        "panel_literal": 100,
+        "gain": "Естественное восполнение +10 за 1 с до 100 по двум полным сериям Steam 2019; сопоставимый шаг виден в бою Steam 2018 и 2019. Отдельно действуют исходные навыки.",
+        "observed_recovery": {"amount": 10, "seconds": 1, "source": "steam-3910747-assassin-malevolence-recovery.json"},
+        "spend": "82 исходные строки, от 4 до 100. Шесть ранних корней требуют 19/23/26.",
+        "frame": {
+          "image": {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-bloodreya-oct2018-level5-character-info.png",
+            "sha256": "68b4a8749c75f86818f41f332f49f34a0f5a607c9c7a409311eb253feb2a7f8d"
+          },
+          "observation": "Maximum Malevolence 100 и HUD 100/100.",
+          "recording": {
+            "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-bloodreya-oct2018-level1-level5-hp-and-fp.json",
+            "sha256": "eeec4f20c1d80b7b3b7acd9c0783a74fec9bdd3aaa416e9aac599e23c9dad090"
+          }
+        },
+        "mobile_energy_boundary": "Malevolence берётся из SkillResources. Энергия движения выводится из отдельного PawnParamData.Energy/MaxEnergy. Две клиентские привязки не определяют устройство исходного серверного хранилища.",
+        "movement_energy_item_control": {
+          "character": "Vindice, 45-й уровень, Steam 2018",
+          "displayed_malevolence": [
+            100,
+            100
+          ],
+          "same_visible_loadout_gear_score": 16187,
+          "item": "Tarasos Prairie Hawk Link +4",
+          "item_max_energy_bonus": 31,
+          "evidence": [
+            {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-character-info-20261119.json",
+              "sha256": "ff43719a0802abf17af8695748b6d6a0e478e20b4fe76203f003f1d766085f19"
+            },
+            {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-character-info-20261119-panel-hud.png",
+              "sha256": "f1705ef6a6e4d9a1b57002abea7a5aad5a938a07c8d1ca5af9e0561da8eeff34"
+            },
+            {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-level45-aug2018-vindice-character-info-20261119-accessory-set-tooltip.png",
+              "sha256": "6791f52d643c7ecaea19c57735ced11dd0b46b75d3fe92cdc44da3367de9a819"
+            }
+          ],
+          "interpretation": "Панель при видимом том же комплекте и рейтинге показывает 100/100 Malevolence. Эффект Max Energy +31 на предмете поддерживает раздельный расчёт пределов. Значение шкалы движения в этом кадре отдельно не измерено."
+        }
+      },
+      "donor_v3": {
+        "separate_legacy_resources": [
+          "BloodPower",
+          "Shadow"
+        ]
+      },
+      "project": {
+        "initial": 100,
+        "cap": 100,
+        "regen": {
+          "amount": 10,
+          "seconds": 1
+        },
+        "source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/energy_store.py#L15",
+        "flair_transport": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/docs/assassin-energy-flair-20261117.md#L14"
+      },
+      "target_marks": {
+        "initial_per_target": 0,
+        "effect_tiers": 5,
+        "storage_limit": null,
+        "source_skill_rules": "36 строк приобретения с 0, 1 или 2. Проверка цели по dependencyActor. Финишеры описывают расход всех и Euphoria при 5.",
+        "count_commit": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L4359",
+        "effect_tier": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/starter_campaign.py#L4445",
+        "adaptation": "Хранить отдельно по цели. Пять ступеней эффектов. Жёсткий предел хранения не установлен."
+      },
+      "adaptation": "Сохранить предел 100, исходные расходы и базовые +10/с для Malevolence. Темп совпадает с записями Steam. V3 BloodPower и Shadow имеют собственные правила."
+    },
+    "ranger": {
+      "issue": 948,
+      "flair_container": 10,
+      "element_ordinal": 13,
+      "resource": "Concentration / rangerfocus",
+      "steam": {
+        "panel_literal": 100,
+        "regen": {
+          "amount": 10,
+          "seconds": 1
+        },
+        "spend": "206 исходных строк от 1 до 55. Closer по исходному тексту расходует весь остаток.",
+        "frames": [
+          {
+            "image": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level3-early-access-character-info.png",
+              "sha256": "23c7d122c9004b90a849a6311a5f66a9d4c611c6633d5d767d4d9710a985be8b"
+            },
+            "observation": "Maximum Concentration 100 на уровне 3.",
+            "recording": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level3-early-access-character-info.json",
+              "sha256": "fa5dc8f6729335dbf2233645de8a05113e64459c439c0aeb84e5462244825607"
+            }
+          },
+          {
+            "image": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level45-june2018-steam-texasranger-info.png",
+              "sha256": "6991f226af22bb4aa5781c70fd06ded5cd32da82b11c5f72a0de3e26d3a174ab"
+            },
+            "observation": "Maximum Concentration 100 и HUD 100/100.",
+            "recording": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level45-june2018-steam-info-hp-conversion.json",
+              "sha256": "dce0014ff1213c07bed978b91750b50e1b2e22dc61bd07d055958b04a4ffb7b1"
+            }
+          },
+          {
+            "image": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-character-info.png",
+              "sha256": "af90b35d37abec9e5ef5946f9d19467e93a62e99da9597a8561f63729c76d8aa"
+            },
+            "observation": "Maximum Concentration 100 на уровне 50 в финальном окне публикации Steam.",
+            "recording": {
+              "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-character-info.json",
+              "sha256": "cb59aac63cdadb01f77c75825c9fbe9cf7c66ba3c6bd0ae48f190a86ce2d3ab1"
+            }
+          }
+        ]
+      },
+      "donor_v3": {
+        "cap": 200,
+        "regen": {
+          "amount": 5,
+          "seconds": 1
+        },
+        "relogin": "present"
+      },
+      "project": {
+        "initial": 100,
+        "cap": 100,
+        "regen": {
+          "amount": 10,
+          "seconds": 1
+        },
+        "config": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/auth_session.py#L103",
+        "recovery": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/ranger_focus_store.py#L11"
+      },
+      "adaptation": "Сохранить 100 и +10/с по Steam. Сохранить действующий локальный полный старт, проценты, ранги и контракт записи."
+    },
+    "mage": {
+      "issue": 944,
+      "flair_container": 7,
+      "resource": "Mana and Fire/Ice/Air Elements",
+      "steam": {
+        "mp_candidate": "14 × effective Intelligence + прямой бонус MaxCost",
+        "mp_delta_evidence": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/mage-level1-5-september2019-jony-resources-and-growth.json",
+          "sha256": "9a30fb28d4ca170d62ae1c3e0559fdf3bc80dd8f03dfb2e5b7d2a6be57799950"
+        },
+        "regen": "Прямой HUD финального окна Steam даёт +2/+5 и +3/+6 на Lv1/Lv2 в бою и после. По шкале Lv6 даёт примерно +9 после боя, Lv7 примерно +4/+9. Модели floor(эффективная Мудрость/2) вне боя и floor(мирный тик/2) в бою согласуются с этими наблюдениями при реконструированной Мудрости. Исторический контроль на Lv31 с WIS49/137 дал +24/+68. Период порядка секунды. Точная серверная задержка, боевой флаг манекена и применение бонуса семи роб требуют отдельного подтверждения.",
+        "elements": {
+          "active_ui_types": [
+            "fire",
+            "ice",
+            "air"
+          ],
+          "gains_by_source": 192,
+          "power_up_cost": 100,
+          "power_up_cids": [
+            512010,
+            512020,
+            512030
+          ],
+          "direct_consume_cost": 1000,
+          "direct_consume_cids": [
+            540010,
+            540020,
+            540030
+          ],
+          "fourth_type": "В выборке один thunder, SpearOfThunder CID15011. Текущая ветвь HUD строит три отношения count/max."
+        },
+        "regen_controls_and_mage_robe_effect": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-resource-tick-calibration.json",
+          "sha256": "9f7fbe6e01574967848eac5ec334d29e7dd8d12dfed4d45c8fb5aa419c0c632c"
+        }
+      },
+      "donor_v3": {
+        "ManaGauge": [
+          1000,
+          1500
+        ],
+        "ManaBubble": 100,
+        "ordinary_MaxCost": "14 × INT",
+        "CostRegenInput": "STR"
+      },
+      "project": {
+        "mp_cap": "max(1, round(100 × PCLevel + equipped MaxCost))",
+        "mp_source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/mage_vitals.py#L9",
+        "mp_regen_named_only": {
+          "MagePedik": [
+            34,
+            1
+          ]
+        },
+        "initial_element_amount": 0,
+        "element_cap": 1000,
+        "element_source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/skill_resources.py#L37"
+      },
+      "adaptation": "Сохранить три отдельных ресурса и предел 1000 как рабочую адаптацию. Source-ряды расхода 1000 дают числовое основание с оговоркой об их достижимости. Для маны 14 × INT подтверждён на разностях двух переходов одного персонажа. Абсолютная формула и применение прямого бонуса проверяются отдельно. Для общего тика есть два ранних числовых контроля и два поздних сравнения по ширине шкалы. Связь с эффективной Wisdom при смене экипировки ещё проверяется."
+    },
+    "paladin": {
+      "issue": 947,
+      "flair_container": null,
+      "resource": "Mana",
+      "steam": {
+        "mp_candidate": "14 × effective Intelligence + прямой бонус MaxCost",
+        "mp_evidence": {
+          "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/paladin-maxmp-intelligence-tactic-evidence.json",
+          "sha256": "2bfa6d10601f40e37c2dc5a33726e97cdb152ad01fe68e3042fbb08aab46aa11"
+        },
+        "regen": "Тик около 1 с. Реконструкция мирного тика floor(0,30 × effective Wisdom × multiplier) воспроизводит шесть сцен 9–20 уровней. У комплекта семи средних доспехов подтверждены +5% из CID7420140. Бонус до округления даёт точные 41 на уровне 19. Боевой тик — floor(мирный тик / 2) во всех шести замерах.",
+        "spend": "Обычный skillCost: фиксированная часть и доля MaxMP. В выбранных исходных строках 183 навыков нет CombatFlair приобретения или расхода."
+      },
+      "donor_v3": {
+        "MaxCost": "14 × INT",
+        "CostRegenInput": "0.3 × STR",
+        "paladin_flair": null,
+        "HolyPower_class": "priest"
+      },
+      "project": {
+        "mp_cap": "max(1, round(100 × PCLevel + equipped MaxCost))",
+        "author_rule_issue": 1619,
+        "mp_regen_named_only": {
+          "Paladin": [
+            5,
+            1
+          ]
+        },
+        "mp_source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/paladin_mana.py#L10",
+        "regen_source": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/eab67277d40d9e7c451508085bb5d41863a20663/server/auth_session.py#L115"
+      },
+      "adaptation": "Сохранить действующее авторское решение №1619 и пересчёт при входе, уровне и экипировке. Кандидат 14 × INT совпадает с проверенными разностями и донорской конверсией. Возможная замена временного лимита требует сверки стоимости навыков и закрепления решения."
+    }
+  }
+}

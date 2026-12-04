@@ -1,0 +1,72 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=JbHr_sHU6wQ",
+    "uploader": "TLS MMO Game",
+    "upload_date": "2019-04-04",
+    "earlier_events": "mage-level1-3-april-steam-growth.json",
+    "version": "Historical Steam client. Exact build unverified. This video predates 3910747."
+  },
+  "character": {
+    "class": "Mage",
+    "race": "Mascu"
+  },
+  "events": [
+    {
+      "before": {
+        "level": 3,
+        "gear_score": 163,
+        "second_approx": 1553,
+        "image": "mage-level3-april-steam-before-airship.png"
+      },
+      "after": {
+        "level": 5,
+        "gear_score": 163,
+        "second_approx": 1582,
+        "image": "mage-level5-april-steam-after-airship-map.png"
+      },
+      "timestamp_url": "https://www.youtube.com/watch?v=JbHr_sHU6wQ&t=1553s",
+      "interval_observation": "Between these frames, the Forbidden Experiments quest completes and the Assault by Grandezza quest starts while a full-screen world map obscures the HUD and chat. The first visible chat afterwards has rewards and learned skills. No primary delta or separate level 4 observation was recovered in this interval."
+    },
+    {
+      "before": {
+        "level": 5,
+        "gear_score": 163,
+        "second_approx": 2014,
+        "image": "mage-level5-april-steam-before-level6.png"
+      },
+      "after": {
+        "level": 6,
+        "gear_score": 163,
+        "second_approx": 2045,
+        "image": "mage-level6-april-steam-growth-log.png"
+      },
+      "timestamp_url": "https://www.youtube.com/watch?v=JbHr_sHU6wQ&t=2044s",
+      "trigger": "Mathias and Leoni quest turn-in (960 EXP).",
+      "displayed_delta": {
+        "Agility": 1,
+        "Intelligence": 2,
+        "Wisdom": 2,
+        "Vitality": 3,
+        "Frenzy": 1
+      },
+      "absent_from_log": [
+        "Strength"
+      ],
+      "comparison": "Exactly matches the displayed 1 to 2 vector in the same source."
+    }
+  ],
+  "limitations": [
+    "The right Info pane is closed. These frames do not recover absolute primary attributes or the underlying growth formula.",
+    "No level 1 numerical MaxHP or MaxMP was printed in the nearby HUD samples examined."
+  ],
+  "image_resolution": [
+    1280,
+    720
+  ],
+  "image_sha256": {
+    "mage-level3-april-steam-before-airship.png": "13b512fd960946015172ffd23e1f24d4ce15ac56402c7579dbf99367db85f72e",
+    "mage-level5-april-steam-after-airship-map.png": "ff09418abe521685b347151c10a4f1611f296eb71fc07ad0fb96f2c22c6e7d74",
+    "mage-level5-april-steam-before-level6.png": "8a33f20f81601af8526b8c986a7fe4d8351e9062c3291c968c4b0fcbeb49e095",
+    "mage-level6-april-steam-growth-log.png": "16d506d59e519b47b9f4d8e00fd311b1caffc3cd49bace638238f53b62bb556b"
+  }
+}

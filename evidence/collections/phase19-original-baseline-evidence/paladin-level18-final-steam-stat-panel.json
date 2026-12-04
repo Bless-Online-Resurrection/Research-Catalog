@@ -1,0 +1,97 @@
+{
+  "source": {
+    "title": "Bless Online Mascu Playthrough #4 - Son of the Winter Hawk (Chapter 4)",
+    "uploader": "Lyneaor",
+    "upload_date": "2019-08-29",
+    "url": "https://www.youtube.com/watch?v=FI503O7wcvs&t=4191s",
+    "source_window": "Final Western Steam service. Executable version is not displayed in the recording.",
+    "version_reference": "steam-3910747-public-release-window.json"
+  },
+  "context": {
+    "character": "Lyneaor",
+    "class": "Paladin",
+    "race": "Mascu",
+    "level": 18,
+    "gear_score": 2023,
+    "location": "Carta University",
+    "comparison": "Same equipped state is visible with Inventory open and closed. Repair Trial Jacket is repaired inside Inventory; worn armor remains distinct and stats do not change.",
+    "same_character_level12": "paladin-level12-august-hud.json"
+  },
+  "displayed_primary": {
+    "Strength": 134,
+    "Agility": 15,
+    "Intelligence": 41,
+    "Wisdom": 130,
+    "Vitality": 310,
+    "Frenzy": null,
+    "Stability": null,
+    "Knowledge": 39
+  },
+  "primary_coverage": "Frenzy and Stability are omitted by this Paladin class summary. The footage cannot resolve their values.",
+  "displayed_secondary": {
+    "Maximum Health": 7750,
+    "Maximum Mana": 574,
+    "Fighting Power": 145,
+    "Ability Power": 155,
+    "Physical Defense": 1043,
+    "Magical Defense": 0,
+    "Weapon Damage": [
+      70,
+      95
+    ],
+    "Weapon Power": [
+      52,
+      63
+    ],
+    "Hit": 0,
+    "Critical Hit": 19,
+    "Acceleration": 39,
+    "Dodge": 0,
+    "Parry": 0,
+    "Block": 147,
+    "Shield Absorption": 36,
+    "Magic Resistance": 48,
+    "Toughness": 570
+  },
+  "directly_identified_equipment": {
+    "time_seconds_approx": 4189,
+    "item": "Enduring Breastplate of the Traitor",
+    "slot": "Chest",
+    "weight": "Medium Armor",
+    "equipment_score": 240,
+    "minimum_level": 14,
+    "item_options": {
+      "Physical Defense": 182,
+      "Strength": 12,
+      "Wisdom": 12,
+      "Vitality": 12
+    },
+    "set": "Enduring Armor Set of the Traitor",
+    "active_piece_count": 2,
+    "pieces_in_set": 7,
+    "shown_set_threshold": {
+      "pieces": 3,
+      "Knowledge": 14,
+      "Defense": 98
+    },
+    "context": "Equipped item identified by the comparison tooltip with Repair Trial Jacket in Inventory."
+  },
+  "exact_arithmetic_in_this_snapshot": {
+    "Maximum Health": "25 * 310 = 7750",
+    "Maximum Mana": "14 * 41 = 574",
+    "Critical Hit": "floor(39 / 2) = 19",
+    "Acceleration": "39 = 39",
+    "notes": "The two resource ratios combine with direct per-point health deltas at level 7 and the Intelligence-to-MP level 9 to 10 check. Critical and acceleration are one snapshot plus a separate June 2018 guide reporting these rates. Other equipment and effects remain required for the full conversion functions.",
+    "controls": [
+      "paladin-level7-august-equipment-vitality-control.json",
+      "paladin-maxmp-intelligence-tactic-evidence.json",
+      "paladin-june2018-steam-curly-reported-conversions.json"
+    ]
+  },
+  "scope": "Final-window equipped primary and secondary snapshot from the same character previously sampled at levels 1, 5, 10, 12. A literal absolute naked primary row, an effect-free intercept across all levels and raw contributions of the unidentified equipment cannot be inferred from this screenshot alone.",
+  "image_sha256": {
+    "paladin-level18-final-steam-equipped-chest-tooltip.png": "3308e4445ee8d75b518869c9a659dcbc58a11e9cb937a739bc17373db2c9bb7c",
+    "paladin-level18-final-steam-character-info.png": "6131c4e31cfa46bb5b46e124a99e7bd197eeb468341e7f99a691be8ae1515a39",
+    "paladin-level18-final-steam-character-info-inventory.png": "2a865c12361788ddddff7e030aeaf0f7871b37a7cae7bcd1ca2e500814cd155a"
+  }
+}

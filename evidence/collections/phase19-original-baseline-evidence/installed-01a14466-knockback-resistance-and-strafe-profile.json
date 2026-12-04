@@ -1,0 +1,146 @@
+{
+  "steam_build": 3910747,
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "source_sha256": {
+    "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/ClientContent/ClientData/CookedInfo/PCSkill_PCSkillInfo.blinfo": "06f4df45cc3510ecbbca508364df1c3f2ddd13ad5ce8c564a03c857b7ec84004",
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e",
+    "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f",
+    "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/AbnormalStatusInfo.ENG": "9547cfc5ef2218136f4204d9f2c32412d1631d6cbad3bfeac9f83fefbed4a6d4"
+  },
+  "wire_75": {
+    "name": "CEParam_T_PUSH_BLOCK_AMOUNT",
+    "unit": "m",
+    "client_row": "RCResistRating",
+    "displayed_wires": [
+      37,
+      47
+    ],
+    "authored_abnormal_operations_including_repetitions": 52,
+    "pc34_nodes": [
+      {
+        "class": "Ranger",
+        "tree_node": 450080,
+        "growth": 450080,
+        "abnormal": 4500080,
+        "inc_m": 1
+      },
+      {
+        "class": "Mage",
+        "tree_node": 541080,
+        "growth": 510080,
+        "abnormal": 471050,
+        "inc_m": 1
+      },
+      {
+        "class": "Assassin",
+        "tree_node": 341080,
+        "growth": 310080,
+        "abnormal": 321016,
+        "inc_m": 1
+      }
+    ],
+    "bracelet_cids": [
+      7601100,
+      7601101,
+      7601102,
+      7601103,
+      7601104,
+      7601105,
+      7601106,
+      7601107,
+      7601108,
+      7601109,
+      7601110,
+      7601111,
+      7601112,
+      7601113,
+      7601114,
+      7601115
+    ],
+    "bracelet_inc_m": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.8,
+      1.2,
+      1.6,
+      2,
+      2.5,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+    ],
+    "open": [
+      "base numeric value",
+      "native reduction order and motion timing",
+      "status stacking",
+      "sign conflict on 730013"
+    ]
+  },
+  "strafe": {
+    "issue_refs": [
+      948,
+      975,
+      1013
+    ],
+    "saved_hero": "Bobby",
+    "stance": 400020,
+    "chain": [
+      402010,
+      402030,
+      402060
+    ],
+    "chain_keys": [
+      "T",
+      "T"
+    ],
+    "shape": {
+      "origin": "self",
+      "geometry": "forward cone",
+      "radius_m": 17,
+      "angle_degrees": 90
+    },
+    "xml_push": [
+      0,
+      3,
+      10
+    ],
+    "cooked": {
+      "record_offset": 216409,
+      "rc_array_offset": 216660,
+      "rc_array_hex": "0100000002000000000000704200004843",
+      "distance_native": 60,
+      "speed_native_per_s": 200,
+      "duration_ms": 300,
+      "identical_guardian_141013_rc_array_offset": 772596
+    },
+    "release": {
+      "general_tuple_passes": true,
+      "per_skill_profile_present": false,
+      "error": "Unreviewed PUSH motion profile",
+      "condition": "Landed nonlethal strike without position-control resistance.",
+      "timing": "Before health batch write.",
+      "links": [
+        "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/01a14466af87349da9d157a6a654eddca5f2487e/server/control_motion.json",
+        "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/01a14466af87349da9d157a6a654eddca5f2487e/server/combat_control.py#L336-L362",
+        "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/01a14466af87349da9d157a6a654eddca5f2487e/server/arena_impacts.py#L1174-L1230"
+      ]
+    },
+    "bobby_pc50_to_saved_paladin_ordinary_hit": {
+      "physical_scale": 3350,
+      "armor": 6338,
+      "raw": 967.865,
+      "after_chain": 1451.7975000000001,
+      "after_armor": 502.01503148224606,
+      "hp_before_motion_failure": 502,
+      "accepted": false
+    }
+  }
+}

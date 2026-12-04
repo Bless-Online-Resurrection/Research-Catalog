@@ -1,0 +1,123 @@
+{
+  "source": {
+    "title": "Assassin PvP Guide",
+    "uploader": "Vinbaka",
+    "upload_date": "2018-08-13",
+    "url": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=197s",
+    "scope": "Original Bless Online Steam Early Access, release window of the Assassin class.",
+    "source_video_resolution": [
+      1920,
+      1080
+    ],
+    "client_build": null,
+    "realm": null,
+    "official_release_notes": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1533880904"
+  },
+  "character": {
+    "name": "Vindice",
+    "guild": "Lethal",
+    "class": "Assassin",
+    "level": 45,
+    "gear_score": 16187,
+    "visible_zone": "Military District",
+    "current_merit": 1410,
+    "duel_wins": 41
+  },
+  "snapshot": {
+    "left_panel_and_hud": {
+      "Maximum Health": 14525,
+      "Maximum Malevolence": 100
+    },
+    "right_panel": {
+      "Strength": 53,
+      "Intelligence": 29,
+      "Vitality": 581,
+      "Agility": 711,
+      "Wisdom": 29,
+      "Frenzy": 126,
+      "Weapon Damage": [
+        431,
+        897
+      ],
+      "Weapon Power": [
+        0,
+        0
+      ],
+      "Hit": 101,
+      "Critical Hit": 270,
+      "Acceleration": 336,
+      "Dodge": 522,
+      "Parry": 0,
+      "Block": 0,
+      "Shield Absorption": 0,
+      "Magic Resistance": 56,
+      "Toughness": 1223
+    },
+    "critical_hit_tooltip": {
+      "displayed_rating": 270,
+      "displayed_chance_percent": 9.28,
+      "displayed_critical_damage_percent": 230,
+      "tooltip_explicitly_mentions_frenzy": true
+    }
+  },
+  "equipment_state": {
+    "visible": {
+      "armor_slots_filled": 7,
+      "daggers": 2,
+      "Tarasos Prairie Hawk Accessory set_items": [
+        "Necklace",
+        "Link",
+        "Ring"
+      ]
+    },
+    "same_visible_gear_score_earlier_gear_tooltip": {
+      "item": "Tarasos Prairie Hawk Link +4",
+      "item_gear_score": 484,
+      "item_gear_score_parts": [
+        346,
+        138
+      ],
+      "item_Max_Energy": 31,
+      "full_set_enhancement_stage_0_Vitality_add": 21,
+      "url": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=39s"
+    },
+    "boundaries": "Exact armor IDs, weights in all seven slots, complete accessory modifiers and active effect tooltips are unobserved."
+  },
+  "inference": {
+    "exact_equality": "14525 = 25 * 581",
+    "scope": "An equipped point consistent with Maximum Health = 25 * total Vitality. This point alone does not identify the complete formula, any gear-free base or a final-build coefficient.",
+    "final_client_comparison_only": {
+      "build": 3910747,
+      "worn_effect_ID": 350070,
+      "options": {
+        "dodge_chance_inc": 0.03,
+        "attack_power_percent_inc": 3,
+        "critical_power_inc": 0.1,
+        "critical_chance_inc": 0.02
+      },
+      "source": "../phase6-original-equipment-bridge/original-worn-bonus-cooked-status.json",
+      "boundary": "Final-client 7-piece light armor status has no Max HP or Vitality option. Exact values and activation in this video are not established."
+    }
+  },
+  "limits": "Author overlay covers lower left Fighting Power, Ability Power, Physical Defense and Magical Defense. Full health and Malevolence are read independently in the numerical bottom HUD. The player and character class are visible; realm and precise executable build are unresolved. Equipment and status contributions cannot be removed from this snapshot.",
+  "frames": {
+    "panel-hud": {
+      "filename": "assassin-level45-aug2018-vindice-character-info-20261119-panel-hud.png",
+      "seconds": 197.5,
+      "note": "Uncropped frame. Character Info right panel and numerical HP/resource HUD.",
+      "sha256": "f1705ef6a6e4d9a1b57002abea7a5aad5a938a07c8d1ca5af9e0561da8eeff34"
+    },
+    "critical-hit-tooltip": {
+      "filename": "assassin-level45-aug2018-vindice-character-info-20261119-critical-hit-tooltip.png",
+      "seconds": 196.3,
+      "note": "Crop of right panel, with Critical Hit tooltip.",
+      "sha256": "2ed39e751f53bee61148e47300bf4484c6e157da7f8d4230569b0ddb90f364a8"
+    },
+    "accessory-set-tooltip": {
+      "filename": "assassin-level45-aug2018-vindice-character-info-20261119-accessory-set-tooltip.png",
+      "seconds": 39.5,
+      "note": "Crop of left panel and the equipped accessory tooltip.",
+      "sha256": "6791f52d643c7ecaea19c57735ced11dd0b46b75d3fe92cdc44da3367de9a819"
+    }
+  }
+}

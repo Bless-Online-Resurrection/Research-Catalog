@@ -1,0 +1,65 @@
+{
+  "issues": [
+    87,
+    975,
+    1013
+  ],
+  "steam_build_under_research": 3910747,
+  "historical_scope": "ABLove PC45. Video labeled Steam 1.2.0.1 and dated July 2018.",
+  "source_records": {
+    "steam-3910747-hit-chance-curve-bounds.json": "4b497f40517b9490f8c64eb170a272522b43f10bcd2f448eca4f838bf459a63d",
+    "steam-3910747-aspen-seven-direct-combat-tooltips.json": "0db63e78fa1aa9a52e0c2d3bbf5c185977d91a32fca9075ad6c13c3b83acaf2a"
+  },
+  "frames": [
+    {
+      "time_s": 93.856976,
+      "url": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=94s",
+      "hit_rating": 134,
+      "hit_percent": 100.0,
+      "gear": "Both blue Wolf patterns equipped."
+    },
+    {
+      "time_s_approx": 97,
+      "url": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=97s",
+      "hit_rating": 72,
+      "hit_percent": null,
+      "gear": "One of the two pieces with Wolf patterns removed. Panel visible, chance tooltip closed."
+    },
+    {
+      "time_s": 103.856976,
+      "url": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=104s",
+      "hit_rating": 10,
+      "hit_percent": 96.99,
+      "gear": "Both Wolf-pattern pieces removed."
+    }
+  ],
+  "url_correction": {
+    "older_approximate_comparison_url": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=93s",
+    "state_at_older_link": "Hit 134 and 100.00% early in the equipment comparison.",
+    "verified_replacement_for_hit10": "https://www.youtube.com/watch?v=Hgh_hv6Yeig&t=104s"
+  },
+  "assumptions": [
+    "Ratings are the displayed integers and actual probabilities are in [0,1].",
+    "Nearest display at 0.01 percentage point. 100.00% permits an uncapped result in [99.995%,100%].",
+    "The two endpoint gear states use the same other chance modifiers, which the archive does not fully establish.",
+    "Each numerical bound takes the respective mathematical family as a condition."
+  ],
+  "simple_concavity_min_H72_pct": 98.49,
+  "exponential_miss": {
+    "formula": "1-H(R)=A*exp(-k*R)",
+    "k_min_per_rating": 0.051601572052703285,
+    "min_H72_pct": 99.87721970842192,
+    "geometric_mean_at_midpoint": true
+  },
+  "reciprocal_power_miss": {
+    "formula": "1-H(R)=A/(K+R)^n",
+    "K_min": 0,
+    "n_min_necessary": 2.465497863228249,
+    "max_H134_pct_if_n_at_most_2": 99.98326464691468,
+    "n3_necessary_k_range_if_H0_between_0_and_1": [
+      4.511593010895467,
+      6.668885175941108
+    ]
+  },
+  "comparison_limits": "The midpoint separates the two simple sample curves from an exponential or another rapidly saturating model if a clean second reading is found. Showing 100.00 percent does not distinguish a hard cap from rounding near 100 percent. No magic chance is observed."
+}

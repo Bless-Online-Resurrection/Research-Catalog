@@ -1,0 +1,191 @@
+{
+  "issue": 1013,
+  "related_issue": 975,
+  "original_build": "Steam 3910747",
+  "release": {
+    "commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+    "receipt": "J:/Relocated/Artifacts/Bless-Mana-Shield-20261122/release-b9701713/installed-receipt.json"
+  },
+  "original": [
+    {
+      "skill_ids": [
+        522370,
+        550050,
+        550051,
+        550052
+      ],
+      "status_id": 460031,
+      "mechanic": "Requires 10% MaxMP to activate. Repeat to deactivate. Absorption consumes MP. The status lacks a numerical conversion modifier.",
+      "sources": [
+        "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:3137",
+        "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:3322",
+        "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:2914"
+      ]
+    },
+    {
+      "skill_id": 550051,
+      "change_id": 525010,
+      "relative_mana_damage_ratio_percent": 20,
+      "sources": [
+        "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:27120",
+        "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:17345"
+      ]
+    },
+    {
+      "gear_option_id": 20310,
+      "status_id": 999344,
+      "code": "Itemoption_Mage_nonstance_combatFlair_05",
+      "description": "25% lower Mana Shield MP consumption, no stacking.",
+      "numeric_child_modifier": false,
+      "sources": [
+        "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:66669",
+        "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:41896",
+        "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/ItemInfo.ENG:22233",
+        "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/AbnormalStatusInfo.ENG:26354"
+      ]
+    },
+    {
+      "skill_id": 550053,
+      "status_id": 460032,
+      "receive_deal_amplification_percent": -75,
+      "status_seconds": 5,
+      "eng_seconds": 5,
+      "skill_change_id": 525030,
+      "skill_change_text_seconds": 3,
+      "sources": [
+        "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:2916",
+        "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:27122",
+        "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:3325",
+        "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG:17355"
+      ]
+    }
+  ],
+  "local": {
+    "ratio_damage_per_mp": {
+      "default": [
+        1,
+        1
+      ],
+      "skill_550051": [
+        6,
+        5
+      ]
+    },
+    "absorption": "min(damage_after_defenses_and_rounding, floor(available_mp * ratio))",
+    "mp_cost": "ceil(absorbed_damage / ratio)",
+    "hp_loss": "Clamp remaining damage to current HP after absorption. Field duel preserves the last HP.",
+    "applies_to_arena_periodic_ticks": true,
+    "miss_dodge_immune_no_debit": true,
+    "dispassion_applied": false,
+    "skill_550053_duration": 3,
+    "sources": [
+      "server/mage_mana_shield.py:29",
+      "server/arena_impacts.py:1165",
+      "server/starter_campaign.py:1831",
+      "server/starter_campaign.py:6072"
+    ]
+  },
+  "comparison": {
+    "kind": "Synthetic arithmetic only, with all other modifiers held fixed.",
+    "dispassion_hypothesis": "Reduce unrounded MP cost by 25% once, including when 550051 is active. Ratio = base ratio / 0.75.",
+    "duration_probe": {
+      "time_sec": 3.5,
+      "damage_before_burst_modifier": 1000,
+      "current_hp_loss": 1000,
+      "hp_loss_under_original_status_candidate": 250
+    },
+    "cases": [
+      {
+        "variant": "local_base",
+        "ratio": [
+          1,
+          1
+        ],
+        "full_absorption": {
+          "incoming_damage": 120,
+          "available_mp": 200,
+          "absorbed": 120,
+          "hp_loss": 0,
+          "mp_loss": 120
+        },
+        "limited_mp": {
+          "incoming_damage": 200,
+          "available_mp": 100,
+          "absorbed": 100,
+          "hp_loss": 100,
+          "mp_loss": 100
+        }
+      },
+      {
+        "variant": "local_top",
+        "ratio": [
+          6,
+          5
+        ],
+        "full_absorption": {
+          "incoming_damage": 120,
+          "available_mp": 200,
+          "absorbed": 120,
+          "hp_loss": 0,
+          "mp_loss": 100
+        },
+        "limited_mp": {
+          "incoming_damage": 200,
+          "available_mp": 100,
+          "absorbed": 120,
+          "hp_loss": 80,
+          "mp_loss": 100
+        }
+      },
+      {
+        "variant": "candidate_dispassion_base",
+        "ratio": [
+          4,
+          3
+        ],
+        "full_absorption": {
+          "incoming_damage": 120,
+          "available_mp": 200,
+          "absorbed": 120,
+          "hp_loss": 0,
+          "mp_loss": 90
+        },
+        "limited_mp": {
+          "incoming_damage": 200,
+          "available_mp": 100,
+          "absorbed": 133,
+          "hp_loss": 67,
+          "mp_loss": 100
+        }
+      },
+      {
+        "variant": "candidate_dispassion_top",
+        "ratio": [
+          8,
+          5
+        ],
+        "full_absorption": {
+          "incoming_damage": 120,
+          "available_mp": 200,
+          "absorbed": 120,
+          "hp_loss": 0,
+          "mp_loss": 75
+        },
+        "limited_mp": {
+          "incoming_damage": 200,
+          "available_mp": 100,
+          "absorbed": 160,
+          "hp_loss": 40,
+          "mp_loss": 100
+        }
+      }
+    ]
+  },
+  "open": [
+    "Exact original base MP/damage ratio",
+    "Original shield order and rounding",
+    "Original behavior at 0 MP and periodic hit handling",
+    "Interaction of 550051 and option 20310 in original runtime",
+    "Runtime duration of 550053 despite contradictory source text"
+  ]
+}

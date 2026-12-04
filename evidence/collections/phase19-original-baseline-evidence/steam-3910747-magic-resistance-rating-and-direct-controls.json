@@ -1,0 +1,522 @@
+{
+  "steam_build": 3910747,
+  "server_reference": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "formula_equal_weight_rating_candidate": "floor(9*(intelligence+wisdom)/32) + flat_rating",
+  "equal_weighting_sensitivity_only": {
+    "k_min_inclusive": "16/57",
+    "k_max_exclusive": "80/283"
+  },
+  "mage_two_armor_swap_bound_if_direct_constant": {
+    "intelligence_wisdom_rebalance": 88,
+    "displayed_magic_resistance_both": 79,
+    "absolute_difference_between_linear_coefficients_less_than": "1/88"
+  },
+  "equal_weight_rating_by_level": {
+    "guardian": {
+      "1": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      },
+      "5": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      },
+      "10": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      },
+      "12": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      },
+      "50": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      }
+    },
+    "berserker": {
+      "1": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      },
+      "5": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      },
+      "10": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      },
+      "12": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      },
+      "50": {
+        "rating_9_32_candidate": null,
+        "historical_without_direct_rating_0_provisional": true
+      }
+    },
+    "assassin": {
+      "1": {
+        "intelligence": 7,
+        "wisdom": 7,
+        "rating_9_32_candidate": 3,
+        "rating_span_under_equal_weight_model": [
+          3,
+          3
+        ]
+      },
+      "5": {
+        "intelligence": 9,
+        "wisdom": 9,
+        "rating_9_32_candidate": 5,
+        "rating_span_under_equal_weight_model": [
+          5,
+          5
+        ]
+      },
+      "10": {
+        "intelligence": 11,
+        "wisdom": 11,
+        "rating_9_32_candidate": 6,
+        "rating_span_under_equal_weight_model": [
+          6,
+          6
+        ]
+      },
+      "12": {
+        "intelligence": 12,
+        "wisdom": 12,
+        "rating_9_32_candidate": 6,
+        "rating_span_under_equal_weight_model": [
+          6,
+          6
+        ]
+      },
+      "50": {
+        "intelligence": 31,
+        "wisdom": 31,
+        "rating_9_32_candidate": 17,
+        "rating_span_under_equal_weight_model": [
+          17,
+          17
+        ]
+      }
+    },
+    "ranger": {
+      "1": {
+        "intelligence": 7,
+        "wisdom": 7,
+        "rating_9_32_candidate": 3,
+        "rating_span_under_equal_weight_model": [
+          3,
+          3
+        ]
+      },
+      "5": {
+        "intelligence": 9,
+        "wisdom": 9,
+        "rating_9_32_candidate": 5,
+        "rating_span_under_equal_weight_model": [
+          5,
+          5
+        ]
+      },
+      "10": {
+        "intelligence": 11,
+        "wisdom": 11,
+        "rating_9_32_candidate": 6,
+        "rating_span_under_equal_weight_model": [
+          6,
+          6
+        ]
+      },
+      "12": {
+        "intelligence": 12,
+        "wisdom": 12,
+        "rating_9_32_candidate": 6,
+        "rating_span_under_equal_weight_model": [
+          6,
+          6
+        ]
+      },
+      "50": {
+        "intelligence": 31,
+        "wisdom": 31,
+        "rating_9_32_candidate": 17,
+        "rating_span_under_equal_weight_model": [
+          17,
+          17
+        ]
+      }
+    },
+    "mage": {
+      "1": {
+        "intelligence": 16,
+        "wisdom": 11,
+        "rating_9_32_candidate": 7,
+        "rating_span_under_equal_weight_model": [
+          7,
+          7
+        ]
+      },
+      "5": {
+        "intelligence": 24,
+        "wisdom": 16,
+        "rating_9_32_candidate": 11,
+        "rating_span_under_equal_weight_model": [
+          11,
+          11
+        ]
+      },
+      "10": {
+        "intelligence": 34,
+        "wisdom": 23,
+        "rating_9_32_candidate": 16,
+        "rating_span_under_equal_weight_model": [
+          16,
+          16
+        ]
+      },
+      "12": {
+        "intelligence": 38,
+        "wisdom": 25,
+        "rating_9_32_candidate": 17,
+        "rating_span_under_equal_weight_model": [
+          17,
+          17
+        ]
+      },
+      "50": {
+        "intelligence": 114,
+        "wisdom": 73,
+        "rating_9_32_candidate": 52,
+        "rating_span_under_equal_weight_model": [
+          52,
+          52
+        ]
+      }
+    },
+    "paladin": {
+      "1": {
+        "intelligence": 7,
+        "wisdom": 14,
+        "rating_9_32_candidate": 5,
+        "rating_span_under_equal_weight_model": [
+          5,
+          5
+        ]
+      },
+      "5": {
+        "intelligence": 9,
+        "wisdom": 22,
+        "rating_9_32_candidate": 8,
+        "rating_span_under_equal_weight_model": [
+          8,
+          8
+        ]
+      },
+      "10": {
+        "intelligence": 11,
+        "wisdom": 32,
+        "rating_9_32_candidate": 12,
+        "rating_span_under_equal_weight_model": [
+          12,
+          12
+        ]
+      },
+      "12": {
+        "intelligence": 12,
+        "wisdom": 36,
+        "rating_9_32_candidate": 13,
+        "rating_span_under_equal_weight_model": [
+          13,
+          13
+        ]
+      },
+      "50": {
+        "intelligence": 31,
+        "wisdom": 112,
+        "rating_9_32_candidate": 40,
+        "rating_span_under_equal_weight_model": [
+          40,
+          40
+        ]
+      }
+    }
+  },
+  "assassin_vindice_new_conditional_cross_check": {
+    "observed": 56,
+    "intelligence": 29,
+    "wisdom": 29,
+    "visible_ability_resistance": 40,
+    "matches_total_if_no_other_sources": true,
+    "possible_only_plus40_node": 342050
+  },
+  "ranger_hirundo_direct_bonus_component": {
+    "ability_bonus": 200,
+    "unique_authored_combination": [
+      451050,
+      451071
+    ],
+    "four_piece_rating": 37,
+    "observed": 254
+  },
+  "authored_flat_rating_changes_by_class": {
+    "guardian": [],
+    "berserker": [],
+    "assassin": [
+      {
+        "cid": 342050,
+        "effect": 40,
+        "min_level": 23,
+        "min_sp": 0,
+        "parent_choice": null,
+        "parent_ids": [
+          342040
+        ],
+        "attached_status": 321027
+      },
+      {
+        "cid": 342071,
+        "effect": 160,
+        "min_level": 30,
+        "min_sp": 0,
+        "parent_choice": 342070,
+        "parent_ids": [],
+        "attached_status": 321030
+      },
+      {
+        "cid": 343120,
+        "effect": 80,
+        "min_level": 50,
+        "min_sp": 5,
+        "parent_choice": null,
+        "parent_ids": [
+          343110
+        ],
+        "attached_status": 321053
+      }
+    ],
+    "ranger": [
+      {
+        "cid": 451050,
+        "effect": 40,
+        "min_level": 23,
+        "min_sp": 0,
+        "parent_choice": null,
+        "parent_ids": [
+          451040
+        ],
+        "attached_status": 4501050
+      },
+      {
+        "cid": 451071,
+        "effect": 160,
+        "min_level": 30,
+        "min_sp": 0,
+        "parent_choice": 451070,
+        "parent_ids": [],
+        "attached_status": 4501071
+      },
+      {
+        "cid": 452120,
+        "effect": 80,
+        "min_level": 50,
+        "min_sp": 5,
+        "parent_choice": null,
+        "parent_ids": [
+          452110
+        ],
+        "attached_status": 4502120
+      }
+    ],
+    "mage": [
+      {
+        "cid": 542050,
+        "effect": 40,
+        "min_level": 23,
+        "min_sp": 0,
+        "parent_choice": null,
+        "parent_ids": [
+          542040
+        ],
+        "attached_status": 472020
+      },
+      {
+        "cid": 542071,
+        "effect": 160,
+        "min_level": 30,
+        "min_sp": 0,
+        "parent_choice": 542070,
+        "parent_ids": [],
+        "attached_status": null
+      },
+      {
+        "cid": 543120,
+        "effect": 80,
+        "min_level": 50,
+        "min_sp": 5,
+        "parent_choice": null,
+        "parent_ids": [
+          543110
+        ],
+        "attached_status": 473110
+      }
+    ],
+    "paladin": [
+      {
+        "cid": 742050,
+        "effect": 20,
+        "min_level": 23,
+        "min_sp": 0,
+        "parent_choice": null,
+        "parent_ids": [
+          742040
+        ],
+        "attached_status": 7511020
+      },
+      {
+        "cid": 742071,
+        "effect": 80,
+        "min_level": 30,
+        "min_sp": 0,
+        "parent_choice": 742070,
+        "parent_ids": [],
+        "attached_status": null
+      },
+      {
+        "cid": 743120,
+        "effect": 10,
+        "min_level": 50,
+        "min_sp": 5,
+        "parent_choice": null,
+        "parent_ids": [
+          743110
+        ],
+        "attached_status": 7512110
+      }
+    ]
+  },
+  "selected_nodes_in_16_01_backup": {
+    "Hierionguard": [],
+    "Bobby": [],
+    "MagePedik": [],
+    "Paladin": [],
+    "atsasin": [],
+    "Rrr": []
+  },
+  "equipped_item_rows_without_direct_magic_resist_rating_or_chance": 34,
+  "intelligence_variation_controls": {
+    "mage_pedik": [
+      {
+        "intelligence_bonus": 0,
+        "calculation": {
+          "intelligence": 114,
+          "wisdom": 73,
+          "rating_9_32_candidate": 52,
+          "rating_span_under_equal_weight_model": [
+            52,
+            52
+          ]
+        }
+      },
+      {
+        "intelligence_bonus": 40,
+        "calculation": {
+          "intelligence": 154,
+          "wisdom": 73,
+          "rating_9_32_candidate": 63,
+          "rating_span_under_equal_weight_model": [
+            63,
+            64
+          ]
+        }
+      },
+      {
+        "intelligence_bonus": 80,
+        "calculation": {
+          "intelligence": 194,
+          "wisdom": 73,
+          "rating_9_32_candidate": 75,
+          "rating_span_under_equal_weight_model": [
+            74,
+            75
+          ]
+        }
+      },
+      {
+        "intelligence_bonus": 160,
+        "calculation": {
+          "intelligence": 274,
+          "wisdom": 73,
+          "rating_9_32_candidate": 97,
+          "rating_span_under_equal_weight_model": [
+            97,
+            98
+          ]
+        }
+      },
+      {
+        "intelligence_bonus": 200,
+        "calculation": {
+          "intelligence": 314,
+          "wisdom": 73,
+          "rating_9_32_candidate": 108,
+          "rating_span_under_equal_weight_model": [
+            108,
+            109
+          ]
+        }
+      },
+      {
+        "intelligence_bonus": 240,
+        "calculation": {
+          "intelligence": 354,
+          "wisdom": 73,
+          "rating_9_32_candidate": 120,
+          "rating_span_under_equal_weight_model": [
+            119,
+            120
+          ]
+        }
+      }
+    ],
+    "paladin": [
+      {
+        "intelligence_bonus": 0,
+        "calculation": {
+          "intelligence": 31,
+          "wisdom": 112,
+          "rating_9_32_candidate": 40,
+          "rating_span_under_equal_weight_model": [
+            40,
+            40
+          ]
+        }
+      },
+      {
+        "intelligence_bonus": 22,
+        "calculation": {
+          "intelligence": 53,
+          "wisdom": 112,
+          "rating_9_32_candidate": 46,
+          "rating_span_under_equal_weight_model": [
+            46,
+            46
+          ]
+        }
+      }
+    ]
+  },
+  "current_direct_gear_spell_resist_chance": {
+    "mage_pedik": 0.02,
+    "paladin": 0.02,
+    "spell_damage_roll_implemented": false
+  },
+  "limits": [
+    "Armor, rank statuses, flat item rating and the chance field are separate.",
+    "Berserker and Guardian historical controls show 0 without known direct rating; a hard class cap is not established.",
+    "Observations constrain rating, not chance or amount of damage in a successful resist."
+  ]
+}

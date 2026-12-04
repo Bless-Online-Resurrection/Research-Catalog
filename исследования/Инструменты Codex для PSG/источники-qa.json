@@ -1,0 +1,367 @@
+{
+  "checked_on": "2026-11-09",
+  "scope": "Документальное исследование QA Godot/PSG. Установка, активация навыков, создание и выполнение тестов не выполнялись.",
+  "compatibility_meaning": "Версии отражают upstream claims/metadata. Это не проверка запуска PSG. Наличие библиотек в локальном проекте не исследовалось.",
+  "sets": [
+    {
+      "name": "GUT",
+      "license": "MIT",
+      "versions": "GUT 9.6.1 -> Godot 4.6.x; 9.7.1 -> 4.7.x",
+      "sources": [
+        {
+          "url": "https://github.com/bitwes/Gut",
+          "read_depth": "Полный актуальный README, таблица версий"
+        },
+        {
+          "url": "https://github.com/bitwes/Gut/blob/main/CHANGES.md",
+          "read_depth": "Разделы 9.6.1/9.6.0 и соседние release notes"
+        },
+        {
+          "url": "https://gut.readthedocs.io/en/v9.6.1/Command-Line.html",
+          "read_depth": "CLI, config defaults, exit statuses, pending"
+        },
+        {
+          "url": "https://gut.readthedocs.io/en/v9.6.1/Mocking-Input.html",
+          "read_depth": "Object/Input receivers, retained input state"
+        },
+        {
+          "url": "https://github.com/bitwes/Gut/blob/main/addons/gut/LICENSE.md",
+          "read_depth": "MIT подтверждена README; сам текст лицензии отдельно не перечитывался"
+        }
+      ]
+    },
+    {
+      "name": "GdUnit4",
+      "license": "MIT",
+      "versions": "6.1.x/6.2.x explicit Godot 4.6.2; master 7.0.0 requires 4.7+",
+      "sources": [
+        {
+          "url": "https://github.com/godot-gdunit-labs/gdUnit4",
+          "read_depth": "Полный README/compatibility table"
+        },
+        {
+          "url": "https://godot-gdunit-labs.github.io/gdUnit4/latest/advanced_testing/fuzzing/",
+          "read_depth": "GDScript-only, built-in/custom fuzzers, iterations, seed"
+        },
+        {
+          "url": "https://godot-gdunit-labs.github.io/gdUnit4/latest/advanced_testing/sceneRunner/",
+          "read_depth": "Scene Runner definition, frame/time/input capabilities"
+        },
+        {
+          "url": "https://godot-gdunit-labs.github.io/gdUnit4/latest/advanced_testing/cmd/",
+          "read_depth": "Windows runner, reports, return codes"
+        },
+        {
+          "url": "https://godot-gdunit-labs.github.io/gdUnit4/latest/faq/solutions/",
+          "read_depth": "Engine state, export exclusion and development-only warning"
+        },
+        {
+          "url": "https://github.com/godot-gdunit-labs/gdUnit4/blob/v6.2.2/addons/gdUnit4/src/core/runners/GdUnitTestCIRunner.gd",
+          "read_depth": "Source reading: headless guard, ignoreHeadlessMode, zero-tests SUCCESS, result exits"
+        },
+        {
+          "url": "https://github.com/godot-gdunit-labs/gdUnit4/blob/v6.2.2/addons/gdUnit4/runtest.cmd",
+          "read_depth": "Windows wrapper source: binary selection and process invocations; not executed"
+        }
+      ]
+    },
+    {
+      "name": "Hypothesis",
+      "license": "MPL-2.0",
+      "versions": "Current docs 6.170.15; CPython/PyPy 3.11+; Windows tested",
+      "sources": [
+        {
+          "url": "https://hypothesis.readthedocs.io/en/latest/stateful.html",
+          "read_depth": "State machines, rules/bundles/preconditions/invariants"
+        },
+        {
+          "url": "https://hypothesis.readthedocs.io/en/latest/compatibility.html",
+          "read_depth": "Python/OS/test framework support"
+        },
+        {
+          "url": "https://hypothesis.readthedocs.io/en/latest/tutorial/replaying-failures.html",
+          "read_depth": "ExampleDatabase, explicit examples, failure blobs/version caveats"
+        },
+        {
+          "url": "https://hypothesis.readthedocs.io/en/latest/reference/api.html",
+          "read_depth": "Given/settings/phases; not entire API"
+        },
+        {
+          "url": "https://github.com/HypothesisWorks/hypothesis/blob/master/LICENSE.txt",
+          "read_depth": "Full repository license notice"
+        }
+      ]
+    },
+    {
+      "name": "Godot static typing/warnings + gdtoolkit",
+      "license": "Godot MIT; gdtoolkit MIT",
+      "versions": "Godot docs 4.6; PyPI gdtoolkit 4.5.0 requires Python >=3.7; exact full 4.6.2 grammar not established",
+      "sources": [
+        {
+          "url": "https://docs.godotengine.org/en/4.6/tutorials/scripting/gdscript/static_typing.html",
+          "read_depth": "Typing capabilities and limits"
+        },
+        {
+          "url": "https://docs.godotengine.org/en/4.6/tutorials/scripting/gdscript/warning_system.html",
+          "read_depth": "Complete short warning guide"
+        },
+        {
+          "url": "https://github.com/Scony/godot-gdscript-toolkit",
+          "read_depth": "Full README"
+        },
+        {
+          "url": "https://pypi.org/project/gdtoolkit/",
+          "read_depth": "Author package metadata; JSON metadata version/requires_python/license"
+        },
+        {
+          "url": "https://github.com/Scony/godot-gdscript-toolkit/blob/master/setup.py",
+          "read_depth": "License/Python requirements"
+        }
+      ]
+    },
+    {
+      "name": "Superpowers QA skills",
+      "license": "MIT",
+      "versions": "Current main; explicit Codex App/CLI in README; no Godot runner bundled by these skills",
+      "sources": [
+        {
+          "url": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md",
+          "read_depth": "Full SKILL; includes deletion-before-test and whole-suite requirement"
+        },
+        {
+          "url": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
+          "read_depth": "Full SKILL; supporting separate files not loaded"
+        },
+        {
+          "url": "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md",
+          "read_depth": "Full SKILL"
+        },
+        {
+          "url": "https://github.com/obra/superpowers",
+          "read_depth": "README Codex integration/license/workflow sections"
+        }
+      ]
+    },
+    {
+      "name": "BMAD Game Dev Studio QA",
+      "license": "MIT plus trademark notice",
+      "versions": "BMad v6 workflow 1.0; Python >=3.11/uv; Godot templates require adaptation to 4.6.2",
+      "sources": [
+        {
+          "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/main/src/workflows/gametest/gds-test-design/SKILL.md",
+          "read_depth": "Full SKILL"
+        },
+        {
+          "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/main/src/workflows/gametest/gds-test-framework/SKILL.md",
+          "read_depth": "Full SKILL; config_version and GUT config issues"
+        },
+        {
+          "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/main/src/workflows/gametest/gds-performance-test/SKILL.md",
+          "read_depth": "Goals/workflow, Godot benchmark and budget/platform examples"
+        },
+        {
+          "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/main/src/workflows/gametest/gds-e2e-scaffold/SKILL.md",
+          "read_depth": "Workflow and Godot generation branch"
+        },
+        {
+          "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/main/src/workflows/gametest/gds-test-review/SKILL.md",
+          "read_depth": "Metrics/quality criteria and coverage/infrastructure review sections"
+        },
+        {
+          "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/main/src/agents/gds-agent-game-dev/gametest/knowledge/godot-testing.md",
+          "read_depth": "Relevant Godot input/config/CI/E2E excerpts; pressed.emit bypass found"
+        },
+        {
+          "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/main/src/agents/gds-agent-game-dev/gametest/knowledge/save-testing.md",
+          "read_depth": "Categories, version compatibility and examples through Migration Testing heading"
+        },
+        {
+          "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio/blob/main/LICENSE",
+          "read_depth": "Full MIT and trademark notice"
+        },
+        {
+          "url": "https://github.com/bmad-code-org/bmad-module-game-dev-studio",
+          "read_depth": "README requirements/limits"
+        }
+      ]
+    },
+    {
+      "name": "godot-e2e and skill",
+      "license": "Apache-2.0",
+      "versions": "Current pyproject 1.3.0 Alpha, Python >=3.9; README table says 1.2.x -> Godot4.5+; README main also claims standard4.5+ binaries",
+      "sources": [
+        {
+          "url": "https://github.com/RandallLiuXin/godot-e2e",
+          "read_depth": "Current README; compatibility, features, autoload, Windows/Linux CI"
+        },
+        {
+          "url": "https://github.com/RandallLiuXin/godot-e2e/blob/main/pyproject.toml",
+          "read_depth": "Version/license/Python/dependency/status metadata"
+        },
+        {
+          "url": "https://github.com/RandallLiuXin/godot-e2e/blob/main/skills/godot-e2e/SKILL.md",
+          "read_depth": "Full SKILL; explicit no-headless, behavioral standards and CI"
+        },
+        {
+          "url": "https://github.com/RandallLiuXin/godot-e2e/blob/main/skills/godot-e2e/references/testing-patterns.md",
+          "read_depth": "Fixtures isolation/global persistence and screenshot patterns"
+        },
+        {
+          "url": "https://github.com/RandallLiuXin/godot-e2e/blob/main/docs/getting-started.md",
+          "read_depth": "Windows/project/binary configuration"
+        }
+      ]
+    },
+    {
+      "name": "Godot QA",
+      "license": "MIT",
+      "versions": "Godot4.4+, tested upstream4.6.1; local Windows/macOS/Linux; exact PSG4.6.2 not tested",
+      "sources": [
+        {
+          "url": "https://github.com/youichi-uda/godot-qa",
+          "read_depth": "Full README including standalone/free, scenario steps, rendering modes, injected addon, requirements"
+        }
+      ]
+    },
+    {
+      "name": "satelliteoflove/godot-mcp",
+      "license": "MIT",
+      "versions": "Godot4.5+, Node20+ claim; not connected",
+      "sources": [
+        {
+          "url": "https://github.com/satelliteoflove/godot-mcp",
+          "read_depth": "Full README capabilities/requirements/architecture"
+        },
+        {
+          "url": "https://github.com/satelliteoflove/godot-mcp/blob/main/docs/tools/game-time.md",
+          "read_depth": "Full tool reference"
+        },
+        {
+          "url": "https://github.com/satelliteoflove/godot-mcp/blob/main/docs/tools/input.md",
+          "read_depth": "Full tool reference; explicit no absolute cursor and no pad detection"
+        },
+        {
+          "url": "https://github.com/satelliteoflove/godot-mcp/blob/main/docs/tools/profiler.md",
+          "read_depth": "Full reference; 300-frame ring and whole-run aggregates"
+        },
+        {
+          "url": "https://github.com/satelliteoflove/godot-mcp/blob/main/docs/runtime-state-guide.md",
+          "read_depth": "Opt-in watch/method/fallback state-exposure sections"
+        }
+      ]
+    },
+    {
+      "name": "Godot Profiler/Performance",
+      "license": "Godot MIT",
+      "versions": "Official docs4.6",
+      "sources": [
+        {
+          "url": "https://docs.godotengine.org/en/4.6/tutorials/scripting/debug/the_profiler.html",
+          "read_depth": "Complete short profiler guide"
+        },
+        {
+          "url": "https://docs.godotengine.org/en/4.6/classes/class_performance.html",
+          "read_depth": "Monitors, debug/release and refresh caveats"
+        },
+        {
+          "url": "https://docs.godotengine.org/en/4.6/tutorials/scripting/debug/custom_performance_monitors.html",
+          "read_depth": "Custom monitor purpose/setup/update limitations"
+        }
+      ]
+    },
+    {
+      "name": "Native accessibility QA",
+      "license": "Godot MIT; Accessibility Insights Windows MIT",
+      "versions": "Godot docs4.6; Windows tool; no installed-state check",
+      "sources": [
+        {
+          "url": "https://docs.godotengine.org/en/4.6/tutorials/ui/creating_applications.html#screen-reader-integration",
+          "read_depth": "AccessKit/NVDA/labels/forced activation sections"
+        },
+        {
+          "url": "https://docs.godotengine.org/en/4.6/classes/class_control.html",
+          "read_depth": "Accessibility property sections"
+        },
+        {
+          "url": "https://docs.godotengine.org/en/4.6/tutorials/ui/gui_navigation.html",
+          "read_depth": "Complete short focus/navigation guide"
+        },
+        {
+          "url": "https://accessibilityinsights.io/docs/windows/overview/",
+          "read_depth": "Full overview"
+        },
+        {
+          "url": "https://accessibilityinsights.io/docs/windows/getstarted/automatedchecks/",
+          "read_depth": "Automated checks/UIA/stable-state requirements"
+        },
+        {
+          "url": "https://github.com/microsoft/accessibility-insights-windows/blob/main/license.txt",
+          "read_depth": "Full MIT text"
+        }
+      ]
+    },
+    {
+      "name": "webapp-testing + Playwright",
+      "license": "Skill Apache-2.0",
+      "versions": "Skill designed for Claude; instructions reusable in Codex after adaptation; browser only, not nativePSG",
+      "sources": [
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
+          "read_depth": "Full SKILL; not activated"
+        },
+        {
+          "url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/LICENSE.txt",
+          "read_depth": "Apache2.0 identification/full license page fetched"
+        },
+        {
+          "url": "https://playwright.dev/python/docs/intro",
+          "read_depth": "Official support/install/prerequisite sections"
+        },
+        {
+          "url": "https://playwright.dev/python/docs/library",
+          "read_depth": "Library/browser-binary requirements"
+        },
+        {
+          "url": "https://playwright.dev/docs/test-snapshots",
+          "read_depth": "Screenshot baseline feature and environment caveats"
+        },
+        {
+          "url": "https://playwright.dev/docs/accessibility-testing",
+          "read_depth": "Browser accessibility scope"
+        }
+      ]
+    }
+  ],
+  "additional_sources": [
+    {
+      "url": "https://github.com/makifbaysal/tasktrooper/blob/main/catalog/agents/game-developer/skills/godot-testing/SKILL.md",
+      "license": "Apache-2.0 repository",
+      "read_depth": "Full SKILL"
+    },
+    {
+      "url": "https://github.com/Randroids-Dojo/PlayGodot",
+      "license": "Not separately assessed for recommendation",
+      "read_depth": "README custom-engine-build requirement"
+    },
+    {
+      "url": "https://docs.godotengine.org/en/4.6/classes/class_randomnumbergenerator.html",
+      "license": "Godot docs",
+      "read_depth": "Seed/state and implementation-detail caveats"
+    },
+    {
+      "url": "https://docs.godotengine.org/en/4.6/tutorials/io/saving_games.html",
+      "license": "Godot docs",
+      "read_depth": "Persistence example and serialization scope"
+    },
+    {
+      "url": "https://docs.godotengine.org/en/4.6/classes/class_engine.html#class-engine-method-get-version-info",
+      "license": "Godot docs",
+      "read_depth": "Engine version metadata"
+    },
+    {
+      "url": "https://developers.openai.com/plugins/build/skills",
+      "license": "Official OpenAI documentation",
+      "read_depth": "Skills/workflow vs tools distinction"
+    }
+  ]
+}

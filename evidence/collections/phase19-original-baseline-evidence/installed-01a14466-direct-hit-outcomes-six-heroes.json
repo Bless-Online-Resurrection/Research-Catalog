@@ -1,0 +1,1118 @@
+{
+  "release": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "source_build": 3910747,
+  "issues": [
+    87,
+    88,
+    975,
+    1013
+  ],
+  "inputs": {
+    "installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json",
+      "sha256": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163"
+    },
+    "installed-681d4c7a-critical-rating-floor-and-skill-order.json": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-critical-rating-floor-and-skill-order.json",
+      "sha256": "9d027c0f28e46bd7d67aef09c304ba4b66d88f703f67c444486d4c7b56a8aaa9"
+    },
+    "PCSkillInfo.xml": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    "PCSkillInfo.ENG": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    "bless.sqlite3": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\database-backups\\bless.sqlite3",
+      "sha256": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90"
+    }
+  },
+  "scope": "Static distribution after active Arena target and skill admission, positive direct raw damage, all level 50; no timed effect, damage immunity, guarding position, skill-specific chance or other status. A channel row is conditional; it does not grant every class an admitted skill of that channel.",
+  "local_outcome_order": [
+    "level_gap_miss",
+    "dodge",
+    "physical_block",
+    "physical_parry",
+    "critical",
+    "ordinary"
+  ],
+  "ordered_pair_channel_baselines": [
+    {
+      "attacker": "Hierionguard",
+      "defender": "Rrr",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 5.0,
+        "critical": 0.0,
+        "ordinary": 95.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 848
+    },
+    {
+      "attacker": "Hierionguard",
+      "defender": "Rrr",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Hierionguard",
+      "defender": "Paladin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 5.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 95.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Hierionguard",
+      "defender": "Paladin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Hierionguard",
+      "defender": "Bobby",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Hierionguard",
+      "defender": "Bobby",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Hierionguard",
+      "defender": "MagePedik",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 94.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Hierionguard",
+      "defender": "MagePedik",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 94.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Hierionguard",
+      "defender": "atsasin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 90.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Hierionguard",
+      "defender": "atsasin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 90.0
+      },
+      "base_critical_multiplier": 1.3,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "Hierionguard",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 4.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 96.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "Hierionguard",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "Paladin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 5.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 95.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "Paladin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "Bobby",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "Bobby",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "MagePedik",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 94.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "MagePedik",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 94.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "atsasin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 90.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Rrr",
+      "defender": "atsasin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 90.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "Hierionguard",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 4.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 96.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "Hierionguard",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "Rrr",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 5.0,
+        "critical": 0.0,
+        "ordinary": 95.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 848
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "Rrr",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "Bobby",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "Bobby",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "MagePedik",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 94.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "MagePedik",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 94.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "atsasin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 90.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Paladin",
+      "defender": "atsasin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 90.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "Hierionguard",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 4.0,
+        "parry": 0.0,
+        "critical": 1.92,
+        "ordinary": 94.08
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "Hierionguard",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "Rrr",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 5.0,
+        "critical": 1.9,
+        "ordinary": 93.1
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 848
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "Rrr",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "Paladin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 5.0,
+        "parry": 0.0,
+        "critical": 1.9,
+        "ordinary": 93.1
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "Paladin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "MagePedik",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 1.88,
+        "ordinary": 92.12
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "MagePedik",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 94.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "atsasin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 1.8,
+        "ordinary": 88.2
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "Bobby",
+      "defender": "atsasin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 90.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "Hierionguard",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 4.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 96.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "Hierionguard",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "Rrr",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 5.0,
+        "critical": 0.0,
+        "ordinary": 95.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 848
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "Rrr",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "Paladin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 5.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 95.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "Paladin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "Bobby",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "Bobby",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "atsasin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 90.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "MagePedik",
+      "defender": "atsasin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 10.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 90.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "Hierionguard",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 4.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 96.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "Hierionguard",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "Rrr",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 5.0,
+        "critical": 0.0,
+        "ordinary": 95.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 848
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "Rrr",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "Paladin",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 5.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 95.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "Paladin",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "Bobby",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "Bobby",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 0.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 100.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "MagePedik",
+      "damage_type": "physical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 94.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    },
+    {
+      "attacker": "atsasin",
+      "defender": "MagePedik",
+      "damage_type": "magical",
+      "p_percent": {
+        "miss": 0.0,
+        "dodge": 6.0,
+        "block": 0.0,
+        "parry": 0.0,
+        "critical": 0.0,
+        "ordinary": 94.0
+      },
+      "base_critical_multiplier": 1,
+      "parry_flat_hp_when_selected": 0
+    }
+  ],
+  "assassin_paired_names": {
+    "scope": "Assassin-only skill chance separated from hit admission and damage. MagePedik has 6% combat Dodge, no physical block/parry, no temporary effects. V3 low-floor route is a project adaptation. Assassinate timed entry shown only as a separate conditional scenario.",
+    "saved_active_stance": 300020,
+    "saved_secondary_stance": 300010,
+    "rows": [
+      {
+        "stance": 300010,
+        "skill_cid": 1310210,
+        "label": "Massacre",
+        "authored_alias": 313007,
+        "required_pc": 24,
+        "name_line": 2138,
+        "description_line": 4428,
+        "intrinsic_critical_chance_pp": 10.0,
+        "route_cids": [
+          1310150,
+          1310180,
+          1310210
+        ],
+        "route_keys": [
+          "Y",
+          "Y"
+        ],
+        "critical_chance_per_attempt_vs_magepedik_percent": {
+          "installed_no_timed_buff": 9.4,
+          "v3_floor_and_candidate_medium_no_timed_buff": 12.22,
+          "installed_during_assassinate_entry_7s": 23.5,
+          "v3_floor_medium_during_assassinate_entry_7s": 26.32
+        },
+        "critical_chance_among_hits_percent": {
+          "installed_no_timed_buff": 10.0,
+          "v3_floor_and_candidate_medium_no_timed_buff": 13.0
+        }
+      },
+      {
+        "stance": 300020,
+        "skill_cid": 1310280,
+        "label": "Massacre",
+        "authored_alias": 321007,
+        "required_pc": 9,
+        "name_line": 2145,
+        "description_line": 4435,
+        "intrinsic_critical_chance_pp": 10.0,
+        "route_cids": [
+          1310220,
+          1310250,
+          1310280
+        ],
+        "route_keys": [
+          "Y",
+          "Y"
+        ],
+        "critical_chance_per_attempt_vs_magepedik_percent": {
+          "installed_no_timed_buff": 9.4,
+          "v3_floor_and_candidate_medium_no_timed_buff": 10.34
+        },
+        "critical_chance_among_hits_percent": {
+          "installed_no_timed_buff": 10.0,
+          "v3_floor_and_candidate_medium_no_timed_buff": 11.0
+        }
+      },
+      {
+        "stance": 300020,
+        "skill_cid": 1310330,
+        "label": "Pierce",
+        "authored_alias": 322005,
+        "required_pc": 12,
+        "name_line": 2150,
+        "description_line": 4440,
+        "intrinsic_critical_chance_pp": 10.0,
+        "route_cids": [
+          1310290,
+          1310300,
+          1310330
+        ],
+        "route_keys": [
+          "R",
+          "R"
+        ],
+        "critical_chance_per_attempt_vs_magepedik_percent": {
+          "installed_no_timed_buff": 9.4,
+          "v3_floor_and_candidate_medium_no_timed_buff": 10.34
+        },
+        "critical_chance_among_hits_percent": {
+          "installed_no_timed_buff": 10.0,
+          "v3_floor_and_candidate_medium_no_timed_buff": 11.0
+        }
+      },
+      {
+        "stance": 300020,
+        "skill_cid": 1310360,
+        "label": "Massacre",
+        "authored_alias": 323001,
+        "required_pc": 20,
+        "name_line": 2153,
+        "description_line": 4443,
+        "intrinsic_critical_chance_pp": 0.0,
+        "route_cids": [
+          1310360
+        ],
+        "route_keys": [],
+        "critical_chance_per_attempt_vs_magepedik_percent": {
+          "installed_no_timed_buff": 0.0,
+          "v3_floor_and_candidate_medium_no_timed_buff": 0.94
+        },
+        "critical_chance_among_hits_percent": {
+          "installed_no_timed_buff": 0.0,
+          "v3_floor_and_candidate_medium_no_timed_buff": 1.0
+        }
+      },
+      {
+        "stance": 300020,
+        "skill_cid": 1310380,
+        "label": "Pierce",
+        "authored_alias": 323003,
+        "required_pc": 22,
+        "name_line": 2155,
+        "description_line": 4445,
+        "intrinsic_critical_chance_pp": 0.0,
+        "route_cids": [
+          1310360,
+          1310380
+        ],
+        "route_keys": [
+          "T"
+        ],
+        "critical_chance_per_attempt_vs_magepedik_percent": {
+          "installed_no_timed_buff": 0.0,
+          "v3_floor_and_candidate_medium_no_timed_buff": 0.94
+        },
+        "critical_chance_among_hits_percent": {
+          "installed_no_timed_buff": 0.0,
+          "v3_floor_and_candidate_medium_no_timed_buff": 1.0
+        }
+      }
+    ]
+  },
+  "bobby_saved_fire": {
+    "skill_cid": 401010,
+    "stance_cid": 400010,
+    "base_critical_chance_pp": 2,
+    "selected_nodes": [
+      401005,
+      401006,
+      401007,
+      401008
+    ],
+    "extra_critical_chance_pp_per_node": 4,
+    "chance_among_ordinary_gate_pp": 18,
+    "notes": "Read final selected ENG node descriptions, not old internal XML display. Crit outcome is separate even at current 1.00 damage multiplier.",
+    "outcomes": [
+      {
+        "defender": "MagePedik",
+        "p_percent": {
+          "miss": 0.0,
+          "dodge": 6.0,
+          "block": 0.0,
+          "parry": 0.0,
+          "critical": 16.92,
+          "ordinary": 77.08
+        }
+      },
+      {
+        "defender": "Rrr",
+        "p_percent": {
+          "miss": 0.0,
+          "dodge": 0.0,
+          "block": 0.0,
+          "parry": 5.0,
+          "critical": 17.1,
+          "ordinary": 77.9
+        }
+      }
+    ]
+  }
+}

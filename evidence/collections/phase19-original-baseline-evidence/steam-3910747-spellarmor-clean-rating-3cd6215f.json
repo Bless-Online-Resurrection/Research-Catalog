@@ -1,0 +1,282 @@
+{
+  "steam_build": 3910747,
+  "installed_sha": "3cd6215fc3a62a7b37f00fb2fbc1096274524c94",
+  "receipt": "J:/Relocated/Artifacts/Bless-Trap-948-Native-20261119/release-3cd6215f/installed-receipt.json",
+  "scope": "Static comparison for direct PvP impacts. No server, client, or tests were run.",
+  "official_data": {
+    "item_file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+    "item_sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "skill_file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+    "skill_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+  },
+  "provenance": {
+    "ordinary_initialization": "server/item_store.py:39",
+    "item_level_stat_curve": "server/item_stats.py:28",
+    "equipped_parameter_aggregation": "server/equipment_parameters.py:27",
+    "equip_action": "server/starter_campaign.py:4119",
+    "direct_magical_route": "server/arena_impacts.py:295"
+  },
+  "equipment": [
+    {
+      "cid": 11111001,
+      "english_name": "Curved Mace",
+      "player_min_level": 1,
+      "slot": "WP_1h_mace",
+      "stage": 0,
+      "item_level_after_stage": 6.0,
+      "stats": {
+        "main_weapon_min_damage": 29,
+        "main_weapon_max_damage": 39,
+        "weapon_spell_damage_min": 21,
+        "weapon_spell_damage_max": 26,
+        "main_weapon_attack_period": 1
+      },
+      "gear_score": 98,
+      "item_info_line": 39143,
+      "item_set": "nil",
+      "stat_curve": "common_1hMace_1",
+      "stage_table": "rare_1h_weapon_01",
+      "separate_stage_effect": false
+    },
+    {
+      "cid": 11171001,
+      "english_name": "Disheveled Staff",
+      "player_min_level": 1,
+      "slot": "WP_2h_staff",
+      "stage": 0,
+      "item_level_after_stage": 6.0,
+      "stats": {
+        "main_weapon_min_damage": 29,
+        "main_weapon_max_damage": 39,
+        "weapon_spell_damage_min": 35,
+        "weapon_spell_damage_max": 53,
+        "main_weapon_attack_period": 1
+      },
+      "gear_score": 121,
+      "item_info_line": 39161,
+      "item_set": "nil",
+      "stat_curve": "common_2hStaff_1",
+      "stage_table": "rare_staff_01",
+      "separate_stage_effect": false
+    },
+    {
+      "cid": 31840001,
+      "english_name": "Tarasos Prairie Hawk Link",
+      "player_min_level": 1,
+      "slot": "EE_etc_ring",
+      "stage": 15,
+      "item_level_after_stage": 70.0,
+      "stats": {
+        "max_energy": 95
+      },
+      "gear_score": 1038,
+      "item_info_line": 58868,
+      "item_set": "Acc_Item_Set_001_A",
+      "stat_curve": "epic_ring_45_a",
+      "stage_table": "epic_ringA_01",
+      "separate_stage_effect": false
+    },
+    {
+      "cid": 31850021,
+      "english_name": "Queen Ariane's Necklace",
+      "player_min_level": 50,
+      "slot": "EE_etc_necklace",
+      "stage": 0,
+      "item_level_after_stage": 65.0,
+      "stats": {
+        "spell_armor": 521
+      },
+      "gear_score": 828,
+      "item_info_line": 59071,
+      "item_set": "DG_BattleFortress_Poison_Legendary_Set",
+      "stat_curve": "legendary_necklace_45",
+      "stage_table": "legendary_necklace_01",
+      "separate_stage_effect": false
+    },
+    {
+      "cid": 31850021,
+      "english_name": "Queen Ariane's Necklace",
+      "player_min_level": 50,
+      "slot": "EE_etc_necklace",
+      "stage": 14,
+      "item_level_after_stage": 84.0,
+      "stats": {
+        "spell_armor": 667
+      },
+      "gear_score": 1038,
+      "item_info_line": 59071,
+      "item_set": "DG_BattleFortress_Poison_Legendary_Set",
+      "stat_curve": "legendary_necklace_45",
+      "stage_table": "legendary_necklace_01",
+      "separate_stage_effect": false
+    }
+  ],
+  "conditions": {
+    "attacker_level": 50,
+    "victim_level": 50,
+    "armor": 0,
+    "K": 3350,
+    "other_multiplier": 1,
+    "source_effect": "For normal generated items, the deployed item/equip path calculates base attributes and armor material bonuses. No bracelet upgrade effect is applied there.",
+    "equal_gear_score_case": "Only one of the two listed accessories is equipped, no other piece of either same set, victim fixed and ordinary hit.",
+    "known_limits": "The original 3910747 PvP channel and SpellArmor level input remain to be established from a clean actual impact."
+  },
+  "controls": [
+    {
+      "name": "Magic Bolt",
+      "cid": 541010,
+      "original_line": 6098,
+      "authoring_damage_type": "magical",
+      "attacker_class": "mage",
+      "weapon_cid": 11171001,
+      "fp": null,
+      "ap": 500,
+      "D_raw": [
+        "110.8430",
+        "114.2774"
+      ],
+      "cases": {
+        "0": {
+          "after_typed_armor_range_in_hp": [
+            "110.8430",
+            "114.2774"
+          ],
+          "full_range_under_nearest_or_truncation": [
+            110,
+            114
+          ],
+          "hypothetical_typed_armor_mean_rounded": 113,
+          "installed_mean_rounded": 113
+        },
+        "521": {
+          "after_typed_armor_range_in_hp": [
+            "95.92458021183156807026608111",
+            "98.89674244381296822526478946"
+          ],
+          "full_range_under_nearest_or_truncation": [
+            95,
+            99
+          ],
+          "hypothetical_typed_armor_mean_rounded": 97,
+          "installed_mean_rounded": 97
+        },
+        "667": {
+          "after_typed_armor_range_in_hp": [
+            "92.43815036096589494647747075",
+            "95.30228777694797112272840428"
+          ],
+          "full_range_under_nearest_or_truncation": [
+            92,
+            95
+          ],
+          "hypothetical_typed_armor_mean_rounded": 94,
+          "installed_mean_rounded": 94
+        }
+      }
+    },
+    {
+      "name": "Divine Explosion",
+      "cid": 760060,
+      "original_line": 8411,
+      "authoring_damage_type": "magical",
+      "attacker_class": "paladin",
+      "weapon_cid": 11111001,
+      "fp": 400,
+      "ap": 400,
+      "D_raw": [
+        "123.6",
+        "126.6"
+      ],
+      "cases": {
+        "0": {
+          "after_typed_armor_range_in_hp": [
+            "123.6",
+            "126.6"
+          ],
+          "full_range_under_nearest_or_truncation": [
+            123,
+            127
+          ],
+          "hypothetical_typed_armor_mean_rounded": 125,
+          "installed_mean_rounded": 125
+        },
+        "521": {
+          "after_typed_armor_range_in_hp": [
+            "106.9646086282614311547403772",
+            "109.5608369930250581245156290"
+          ],
+          "full_range_under_nearest_or_truncation": [
+            106,
+            110
+          ],
+          "hypothetical_typed_armor_mean_rounded": 108,
+          "installed_mean_rounded": 125
+        },
+        "667": {
+          "after_typed_armor_range_in_hp": [
+            "103.0769230769230769230769231",
+            "105.5787901418969380134428678"
+          ],
+          "full_range_under_nearest_or_truncation": [
+            103,
+            106
+          ],
+          "hypothetical_typed_armor_mean_rounded": 104,
+          "installed_mean_rounded": 125
+        }
+      }
+    },
+    {
+      "name": "Strike",
+      "cid": 751150,
+      "original_line": 8022,
+      "authoring_damage_type": "physical",
+      "attacker_class": "paladin",
+      "weapon_cid": 11111001,
+      "fp": 400,
+      "ap": 400,
+      "D_raw": [
+        "91.30",
+        "93.30"
+      ],
+      "cases": {
+        "0": {
+          "after_typed_armor_range_in_hp": [
+            "91.30",
+            "93.30"
+          ],
+          "full_range_under_nearest_or_truncation": [
+            91,
+            93
+          ],
+          "hypothetical_typed_armor_mean_rounded": 92,
+          "installed_mean_rounded": 92
+        },
+        "521": {
+          "after_typed_armor_range_in_hp": [
+            "91.30",
+            "93.30"
+          ],
+          "full_range_under_nearest_or_truncation": [
+            91,
+            93
+          ],
+          "hypothetical_typed_armor_mean_rounded": 92,
+          "installed_mean_rounded": 92
+        },
+        "667": {
+          "after_typed_armor_range_in_hp": [
+            "91.30",
+            "93.30"
+          ],
+          "full_range_under_nearest_or_truncation": [
+            91,
+            93
+          ],
+          "hypothetical_typed_armor_mean_rounded": 92,
+          "installed_mean_rounded": 92
+        }
+      }
+    }
+  ]
+}

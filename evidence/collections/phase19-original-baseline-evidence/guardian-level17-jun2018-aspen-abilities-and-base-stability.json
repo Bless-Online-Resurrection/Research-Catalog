@@ -1,0 +1,179 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=I0jaQd47IVQ",
+    "publisher": "DoctorDDub",
+    "publication_date": "2018-06-02",
+    "scope": "Original Steam English Early Access. Executable hash unavailable."
+  },
+  "character": {
+    "class": "Guardian",
+    "name": "Aspen",
+    "race": "Lupus",
+    "level": 17
+  },
+  "same_character_abilities": [
+    {
+      "seconds_approx": 2062,
+      "gear_score": 2023,
+      "active": {
+        "Vitality": 60
+      },
+      "selected": {},
+      "tooltip": {
+        "label": "Strengthen Stability",
+        "required_level": 13,
+        "required_beryls": 72,
+        "Stability": 20
+      }
+    },
+    {
+      "seconds_approx": 2070,
+      "gear_score": 2023,
+      "active": {
+        "Vitality": 60
+      },
+      "selected": {
+        "Stability": 20
+      }
+    },
+    {
+      "seconds_approx": 4102,
+      "gear_score": 2075,
+      "active": {
+        "Vitality": 60,
+        "Stability": 20,
+        "Hit": 10
+      },
+      "selected": {}
+    }
+  ],
+  "matching_final_cooked_nodes": {
+    "source": "../phase7-original-node-cache/original-parameter-growth-cooked-inputs.json",
+    "sha256": "2fdd8b16e6b941648edd6e58faa9ae43873e491b629f5594d7d4a50ee6076f8e",
+    "rows": [
+      {
+        "cid": 103020,
+        "access": {
+          "Cid": 103020,
+          "RequireLevel": 10,
+          "RequireSPLevel": 0,
+          "GemCost": 37,
+          "GoldCost": 50000,
+          "Activated": false,
+          "ActiveIconIndex": 360047,
+          "DeactiveIconIndex": 360403,
+          "SkillChangeInfoCid": -1,
+          "ParentNodeCid": -1,
+          "ChildNodeCid": -1,
+          "SelectionOriginNodeCid": -1,
+          "SelectionNodeCidList": []
+        },
+        "predecessor": -1,
+        "parameters": {
+          "stamina": "60"
+        }
+      },
+      {
+        "cid": 103021,
+        "access": {
+          "Cid": 103021,
+          "RequireLevel": 13,
+          "RequireSPLevel": 0,
+          "GemCost": 72,
+          "GoldCost": 50000,
+          "Activated": false,
+          "ActiveIconIndex": 360052,
+          "DeactiveIconIndex": 360408,
+          "SkillChangeInfoCid": -1,
+          "ParentNodeCid": -1,
+          "ChildNodeCid": -1,
+          "SelectionOriginNodeCid": -1,
+          "SelectionNodeCidList": []
+        },
+        "predecessor": 103020,
+        "parameters": {
+          "balance": "20"
+        }
+      },
+      {
+        "cid": 103022,
+        "access": {
+          "Cid": 103022,
+          "RequireLevel": 16,
+          "RequireSPLevel": 0,
+          "GemCost": 106,
+          "GoldCost": 50000,
+          "Activated": false,
+          "ActiveIconIndex": 360057,
+          "DeactiveIconIndex": 360413,
+          "SkillChangeInfoCid": -1,
+          "ParentNodeCid": -1,
+          "ChildNodeCid": -1,
+          "SelectionOriginNodeCid": -1,
+          "SelectionNodeCidList": []
+        },
+        "predecessor": 103021,
+        "parameters": {
+          "hit_rating": "10"
+        }
+      }
+    ]
+  },
+  "conditional_stability_reconciliation": {
+    "state_model": [
+      {
+        "level": 17,
+        "GS": 2023,
+        "observed": 45,
+        "active_ability": 20,
+        "honest_set": 0,
+        "belt": 2,
+        "gloves": 2,
+        "head": 0,
+        "observed_or_candidate_level_growth_from_1": 12,
+        "result_if_other_effects_zero": 9
+      },
+      {
+        "level": 17,
+        "GS": 2075,
+        "observed": 59,
+        "active_ability": 20,
+        "honest_set": 14,
+        "belt": 2,
+        "gloves": 2,
+        "head": 0,
+        "observed_or_candidate_level_growth_from_1": 12,
+        "result_if_other_effects_zero": 9
+      },
+      {
+        "level": 18,
+        "GS": 2010,
+        "observed": 61,
+        "active_ability": 20,
+        "honest_set": 14,
+        "belt": 2,
+        "gloves": 2,
+        "head": 1,
+        "observed_or_candidate_level_growth_from_1": 13,
+        "result_if_other_effects_zero": 9
+      }
+    ],
+    "head_support": "When Aspen equips Stalwart Bandana of the Traitor before the level-18 panel, the equip log shows Stability +1. The final cooked uncommon Guardian helmet curve has zero Balance; the rare Stalwart helmet yields 1 at item level 19.",
+    "candidate_rows": {
+      "1": 9,
+      "5": 12,
+      "10": 16,
+      "12": 17
+    },
+    "limits": "The observed Ability explains +20, the shown belt +2, the gloves +2, and the three-piece traitor set +14. The earlier helmet is consistent with zero Stability; the remaining equipment and effects have not been fully removed. Both stability panels precede or follow the second inspection in the same stream, and the first control is after the choice but before the saved Ability summary. Historical growth beyond the observed early levels is conditional."
+  },
+  "references": {
+    "guardian-level17-18-jun2018-aspen-expanded-info.json": "4e9c850fc78110aeafffe2b92d868a2575dbeee20a22d616c4c8fb6b28705718",
+    "guardian-level17-18-jun2018-aspen-belt-and-stability-control.json": "4a4a490574716b82fb0cab48482e7e833dacf012080dcc8f9e5cb2630de6aa6e"
+  },
+  "image_sha256": {
+    "guardian-level17-jun2018-aspen-stability-node-tooltip.png": "5c4f6692850881873683136b5207d8e655b1881bd043252e64f7e72f979d93c8",
+    "guardian-level17-jun2018-aspen-stability-node-selected.png": "35925f9087794ef8c5efe02cdea3b7c297cac4c223e5450de796d7a2108738ed",
+    "guardian-level17-jun2018-aspen-abilities-active.png": "76cf70e378aab719a2f1d41d25860e967d4d14f4344a722bf47a3f7ff3a30333"
+  }
+}

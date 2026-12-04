@@ -1,0 +1,160 @@
+{
+  "steam_build": 3910747,
+  "reference_server": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "xml_hashes": {
+    "PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  },
+  "flame_critical_status_ranks": [
+    {
+      "rank": 0,
+      "node_cid": null,
+      "source_status": 450011,
+      "duration_sec": 8,
+      "minimum_pc_level_from_node": 0,
+      "minimum_sp_level_from_node": 0,
+      "flat_spell_critical_chance": 0.2,
+      "field": "spell_critical_chance"
+    },
+    {
+      "rank": 1,
+      "node_cid": 511011,
+      "source_status": 451110,
+      "duration_sec": 8,
+      "minimum_pc_level_from_node": 0,
+      "minimum_sp_level_from_node": 0,
+      "flat_spell_critical_chance": 0.24,
+      "field": "spell_critical_chance"
+    },
+    {
+      "rank": 2,
+      "node_cid": 511012,
+      "source_status": 451111,
+      "duration_sec": 8,
+      "minimum_pc_level_from_node": 0,
+      "minimum_sp_level_from_node": 0,
+      "flat_spell_critical_chance": 0.28,
+      "field": "spell_critical_chance"
+    },
+    {
+      "rank": 3,
+      "node_cid": 511013,
+      "source_status": 451112,
+      "duration_sec": 8,
+      "minimum_pc_level_from_node": 0,
+      "minimum_sp_level_from_node": 0,
+      "flat_spell_critical_chance": 0.32,
+      "field": "spell_critical_chance"
+    },
+    {
+      "rank": 4,
+      "node_cid": 511014,
+      "source_status": 451113,
+      "duration_sec": 8,
+      "minimum_pc_level_from_node": 45,
+      "minimum_sp_level_from_node": 0,
+      "flat_spell_critical_chance": 0.36,
+      "field": "spell_critical_chance"
+    },
+    {
+      "rank": 5,
+      "node_cid": 511015,
+      "source_status": 451114,
+      "duration_sec": 8,
+      "minimum_pc_level_from_node": 50,
+      "minimum_sp_level_from_node": 40,
+      "flat_spell_critical_chance": 0.4,
+      "field": "spell_critical_chance"
+    }
+  ],
+  "flame_special_marker": {
+    "status": 450012,
+    "need_fire_at_exit": 1000,
+    "does_not_gate_general_450011": true
+  },
+  "mage_pedik_current_build": {
+    "selected_flame_right_ranks": 0,
+    "pc_level": 50,
+    "sp_level": 20,
+    "current_ordinary_spell_critical_chance": 0,
+    "current_flame_exit_spell_critical_chance": 0.2,
+    "candidate_v3_ordinary_spell_critical_chance": 0.01,
+    "candidate_v3_exit_valid_spell_critical_chance": 0.21
+  },
+  "legacy_rows": [
+    {
+      "cid": 532010,
+      "tree_skill": "Ma_PassiveSkill_01",
+      "linked_legacy_trigger": 512010
+    },
+    {
+      "cid": 532070,
+      "tree_skill": "Ma_PassiveSkill_07",
+      "linked_legacy_trigger": 512030
+    }
+  ],
+  "legacy_rows_have_direct_stance_nonstance_or_acquisition_binding_in_modern_graph": false,
+  "scope": "Controls on six neutral direct hits after the armor stage. No active critical or chain modifiers, no block, parry, dodge or immunity. Critical is assumed for the projected critical columns.",
+  "conditional_six_class_damage_cases": [
+    {
+      "class": "guardian",
+      "skill_cid": 141024,
+      "skill_name": "Charge",
+      "target": "Bobby",
+      "damage_after_armor_before_critical": "172.142611",
+      "ordinary_damage": 172,
+      "critical_as_installed": 224,
+      "critical_if_multiplier_1p3": 224
+    },
+    {
+      "class": "berserker",
+      "skill_cid": 210220,
+      "skill_name": "Brutal Smite",
+      "target": "Bobby",
+      "damage_after_armor_before_critical": "99.999137",
+      "ordinary_damage": 100,
+      "critical_as_installed": 100,
+      "critical_if_multiplier_1p3": 130
+    },
+    {
+      "class": "ranger",
+      "skill_cid": 402014,
+      "skill_name": "[Temp] Snipe",
+      "target": "Rrr",
+      "damage_after_armor_before_critical": "530.879683",
+      "ordinary_damage": 531,
+      "critical_as_installed": 531,
+      "critical_if_multiplier_1p3": 690
+    },
+    {
+      "class": "paladin",
+      "skill_cid": 751010,
+      "skill_name": "Verdict",
+      "target": "Bobby",
+      "damage_after_armor_before_critical": "107.880000",
+      "ordinary_damage": 108,
+      "critical_as_installed": 108,
+      "critical_if_multiplier_1p3": 140
+    },
+    {
+      "class": "mage",
+      "skill_cid": 541010,
+      "skill_name": "Magic Bolt",
+      "target": "Bobby",
+      "damage_after_armor_before_critical": "63.458000",
+      "ordinary_damage": 63,
+      "critical_as_installed": 63,
+      "critical_if_multiplier_1p3": 82
+    },
+    {
+      "class": "assassin",
+      "skill_cid": 1310150,
+      "skill_name": "Shadow Slash",
+      "target": "Bobby",
+      "damage_after_armor_before_critical": "35.152846",
+      "ordinary_damage": 35,
+      "critical_as_installed": 35,
+      "critical_if_multiplier_1p3": 46
+    }
+  ]
+}

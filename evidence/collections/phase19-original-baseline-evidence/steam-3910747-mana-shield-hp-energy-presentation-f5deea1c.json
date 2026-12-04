@@ -1,0 +1,130 @@
+{
+  "scope": "Final Steam 3910747 client. No original Mana Shield impact packet or synchronized HP, MP, and absorbed log in the reviewed archive.",
+  "steam": {
+    "build": 3910747,
+    "executable_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+    "blgame_sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e",
+    "skill_results": {
+      "opcode": 212,
+      "wrapper": "0x1F46550",
+      "stage_reader": "0x1F44430",
+      "target_reader": "0x1F1F2A0",
+      "damage_list_reader": "0x1E6AC10",
+      "count_read": "0x1E6AC30",
+      "amount_read": "0x1E6AC95",
+      "kind_read": "0x1E6ACB5",
+      "target_chance_read": "0x1F1F3A8",
+      "target_chance_convert": "0x1F1F3B6",
+      "actor_read": "0x1F1F3D1",
+      "wire_layout": "count, repeated (i32 signed amount, i32 damage kind), per-target i32 chance, target SID",
+      "nested_entry_size": 8,
+      "script_exports": {
+        "damage_type_enum": 5426,
+        "damage_amount": 6189,
+        "damage_type": 6190,
+        "damage_info": 6191,
+        "battle_message_enum": 2131,
+        "chance_enum": 206
+      },
+      "damage_type": {
+        "HP": 0,
+        "Energy": 1
+      },
+      "battle_message_type": {
+        "HP_critical": 5,
+        "HP_ordinary": 6,
+        "Absorb": 11,
+        "Energy_hit": 16
+      },
+      "native_chance": {
+        "critical": 6,
+        "ordinary": 7
+      },
+      "conversion": {
+        "script_export": 19402,
+        "native_exec_thunk": "0x22F4410",
+        "exec_vcall": "0x22F44E0",
+        "vtable_slot": "0xC00",
+        "vtable_base": "0x4B1EB40",
+        "vtable_slot_address": "0x4B1F740",
+        "native_implementation": "0x22754A0",
+        "energy_return": "0x22754B0",
+        "damage_loop_conversion": "0x1BFB516",
+        "damage_loop_amount": "0x1BFB58E",
+        "damage_loop_render_call": "0x1BFB5A2",
+        "render": "0x1F037C0"
+      },
+      "does_not_establish": "Which types are sent during Mage Mana Shield, the meaning of the Energy amount for that skill, or the server's calculation and ordering."
+    },
+    "system_messages": {
+      "opcode": 416,
+      "reader": "0x1E87620",
+      "parameter_reader": "0x1E6B140",
+      "cid_read": "0x1E8766A",
+      "data_lookup_and_format": "0x29EE440",
+      "formats": [
+        {
+          "id": 23,
+          "key": "sysmsg_attack_dmg_absorb",
+          "params": [
+            "victim",
+            "source",
+            "incoming_damage",
+            "absorbed_damage"
+          ],
+          "native_registration": "0x16AECB4"
+        },
+        {
+          "id": 24,
+          "key": "sysmsg_attack_dmg_absorb_unknown_source",
+          "params": [
+            "victim",
+            "incoming_damage",
+            "absorbed_damage"
+          ],
+          "native_registration": "0x16AED05"
+        }
+      ],
+      "original_shield_dispatch_unverified": true
+    }
+  },
+  "installed": {
+    "commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+    "receipt": "J:/Relocated/Artifacts/Bless-Rapid-Fire-948-20261122/release-f5deea1c/installed-receipt.json",
+    "shield_formula": "server/mage_mana_shield.py:29",
+    "arena_shield_call": "server/arena_impacts.py:1178",
+    "hp_cap": "server/arena_impacts.py:1219",
+    "hp_result": "server/arena_impacts.py:1277",
+    "resource_param": "server/arena_impacts.py:1362",
+    "wire_encoder": "server/bless_protocol/skill_results.py:114",
+    "wire_decoder": "server/bless_protocol/skill_results.py:47",
+    "mana_wire": {
+      "opcode": 661,
+      "param_id": 66
+    }
+  },
+  "controlled_cases": [
+    {
+      "variant": 550051,
+      "post_defense_damage": 120,
+      "mp_before": 150,
+      "mp_after": 50,
+      "absorption": 120,
+      "hp_loss": 0,
+      "hp_wire_amount": 0,
+      "expected_if_energy_is_mp_cost": 100,
+      "expected_if_energy_is_absorbed_damage": 120
+    },
+    {
+      "variant": 550051,
+      "post_defense_damage": 200,
+      "mp_before": 100,
+      "mp_after": 0,
+      "absorption": 120,
+      "hp_loss": 80,
+      "hp_wire_amount": 80,
+      "expected_if_energy_is_mp_cost": 100,
+      "expected_if_energy_is_absorbed_damage": 120
+    }
+  ]
+}

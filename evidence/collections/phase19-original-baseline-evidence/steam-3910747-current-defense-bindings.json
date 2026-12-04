@@ -1,0 +1,730 @@
+{
+  "steam_build": 3910747,
+  "installed_commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "database_backup_sha256": "314353db8526d7f769f416f9c61b1ce8ec394884264951813b49ee62bc977f98",
+  "source_release_receipt": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/installed-receipt.json",
+  "equipment_rows_read": 34,
+  "equipped_direct_block_and_parry_amount": {
+    "Hierionguard": [
+      {
+        "item_cid": 11221001,
+        "durability": 40,
+        "parameter": "block_rating",
+        "wire_type": 32,
+        "value": 12
+      },
+      {
+        "item_cid": 11221001,
+        "durability": 40,
+        "parameter": "block_reduce_rating",
+        "wire_type": 33,
+        "value": 24
+      }
+    ],
+    "Paladin": [
+      {
+        "item_cid": 11221001,
+        "durability": 40,
+        "parameter": "block_rating",
+        "wire_type": 32,
+        "value": 12
+      },
+      {
+        "item_cid": 11221001,
+        "durability": 40,
+        "parameter": "block_reduce_rating",
+        "wire_type": 33,
+        "value": 24
+      }
+    ],
+    "Rrr": [
+      {
+        "item_cid": 11141001,
+        "durability": 40,
+        "parameter": "parry_amount",
+        "wire_type": 43,
+        "value": 50
+      }
+    ]
+  },
+  "shield_models": {
+    "Hierionguard": {
+      "level": 50,
+      "strength_offline_projection": 385,
+      "equipped_shield_cid": 11221001,
+      "direct_item_block_rating": 12,
+      "direct_item_block_reduce_rating": 24,
+      "installed_neutral_effective_block_reduce": 0.0,
+      "candidate_block_rating_if_no_other_base": 358,
+      "armor_weight_category": "heavy",
+      "armor_piece_count": 7,
+      "armor_status_cid": 1400070,
+      "direct_armor_block_chance": 0.04,
+      "installed_neutral_published_block_rating": 12
+    },
+    "Paladin": {
+      "level": 50,
+      "strength_offline_projection": 59,
+      "equipped_shield_cid": 11221001,
+      "direct_item_block_rating": 12,
+      "direct_item_block_reduce_rating": 24,
+      "installed_neutral_effective_block_reduce": 0.0,
+      "candidate_block_rating_if_no_other_base": 65,
+      "armor_weight_category": "medium",
+      "armor_piece_count": 6,
+      "armor_status_cid": 7420130,
+      "direct_armor_block_chance": 0.04,
+      "strength_offline_projection_scope": "Current release before proposed Wisdom transfer",
+      "with_wisdom_transfer_candidate": {
+        "active_stances_in_same_saved_dual_tactic_build": [
+          700010,
+          700020
+        ],
+        "strength": 81,
+        "block_rating_if_no_other_base": 84,
+        "spell_resist_rating_candidate": 46,
+        "source": "paladin-final-steam-protection-wisdom-transfer-control.json"
+      },
+      "installed_neutral_published_block_rating": 12
+    }
+  },
+  "candidate_scope": "floor(0.9 * Strength) + item BlockRating only. Candidate with separate scenarios before and after Wisdom transfer. No BlockChance curve inferred.",
+  "combat_source_fragments": {
+    "server/starter_campaign.py": {
+      "chance = parameters[\"block_chance\"]": [
+        1633
+      ],
+      "raw_damage *= 1 - parameters['block_reduce']": [
+        1727
+      ]
+    },
+    "server/arena_impacts.py": {
+      "target.resolve_incoming_hit(": [
+        277,
+        698
+      ],
+      "target._last_blocked_at = time.monotonic()": [
+        1278
+      ]
+    },
+    "server/paladin_threshold_shield.py": {
+      "\"heal_amplification\", \"block_chance\", \"resist_rating\"": [
+        64
+      ],
+      "return ((\"percent_inc\", 100.0),)": [
+        68
+      ]
+    }
+  },
+  "defense_client_bindings_source": "steam-3910747-character-info-primary-parameter-bindings.json",
+  "defense_client_bindings": {
+    "DodgeRating": {
+      "index": 18,
+      "wire": {
+        "dodge_rating": 30,
+        "dodge_chance": 41
+      },
+      "refresh_events": [
+        "CEParam_T_DODGE_RATING",
+        "CEParam_T_DODGE_CHANCE"
+      ]
+    },
+    "ParryRating": {
+      "index": 19,
+      "wire": {
+        "parry_rating": 31,
+        "parry_chance": 42,
+        "parry_amount": 43
+      },
+      "refresh_events": [
+        "CEParam_T_PARRY_RATING",
+        "CEParam_T_PARRY_CHANCE",
+        "CEParam_T_PARRY_AMOUNT"
+      ]
+    },
+    "BlockRating": {
+      "index": 20,
+      "wire": {
+        "block_rating": 32,
+        "block_chance": 44
+      },
+      "refresh_events": [
+        "CEParam_T_BLOCK_RATING",
+        "CEParam_T_BLOCK_CHANCE"
+      ]
+    },
+    "BlockReduceRating": {
+      "index": 21,
+      "wire": {
+        "block_reduce_rating": 33,
+        "block_reduce": 45
+      },
+      "refresh_events": [
+        "CEParam_T_BLOCK_REDUCE_RATING",
+        "CEParam_T_BLOCK_REDUCE"
+      ]
+    },
+    "ResistRating": {
+      "index": 22,
+      "wire": {
+        "resist_rating": 36,
+        "spell_resist_chance": 46
+      },
+      "refresh_events": [
+        "CEParam_T_RESIST_RATING",
+        "CEParam_T_SPELL_RESIST_CHANCE"
+      ]
+    },
+    "RCResistRating": {
+      "index": 23,
+      "wire": {
+        "rc_resist_rating": 37,
+        "rc_resist_chance": 47
+      },
+      "refresh_events": [
+        "CEParam_T_RC_RESIST_RATING",
+        "CEParam_T_RC_RESIST_CHANCE",
+        "CEParam_T_PUSH_BLOCK_AMOUNT"
+      ]
+    }
+  },
+  "paladin_protection_threshold_control": {
+    "steam_stance_cid": 700010,
+    "steam_active_status_cids": [
+      7520161,
+      7520162,
+      7520163,
+      7520164,
+      7520165,
+      7520166
+    ],
+    "steam_active_seconds": 4,
+    "steam_cooldown_status_cid": 7520167,
+    "steam_cooldown_seconds": 90,
+    "active_modifiers": [
+      [
+        "heal_amplification",
+        "percent_inc",
+        100
+      ],
+      [
+        "block_chance",
+        "inc",
+        1
+      ],
+      [
+        "spell_resist_chance",
+        "inc",
+        1
+      ]
+    ],
+    "active_status_immune_list": null,
+    "release_helper_has_no_production_imports_or_calls": true,
+    "local_after_mitigation_threshold_control": {
+      "max_hp": 5325,
+      "minimum_committed_nonlethal_loss": 2130,
+      "below_threshold_example": 2129,
+      "remaining_hp_if_full_before_threshold_hit": 3195
+    },
+    "current_gear_active_chance_math_without_other_statuses": {
+      "block_chance_before_clamp": 1.04,
+      "block_chance_after_unit_clamp": 1.0,
+      "spell_resist_chance_before_clamp": 1.02,
+      "spell_resist_chance_after_unit_clamp": 1.0,
+      "discarded_helper_modifier_would_give_block_chance": 0.08
+    },
+    "retribution_751200_neutral_raw_vs_with_shield": {
+      "release_stats": {
+        "without": 597.975,
+        "with": 1195.95
+      },
+      "wisdom_transfer_candidate": {
+        "without": 630.645,
+        "with": 1261.29
+      },
+      "scope": "Statically calculated outgoing healing before receive-heal modifiers, rounding and target HP ceiling. Shield is not presently active in shipped runtime."
+    },
+    "open": [
+      "Steam exact absorbed HP capacity",
+      "original trigger ordering before/after mitigation",
+      "original interaction with passive block and full resist"
+    ]
+  },
+  "shield_reduction_input_audit": {
+    "steam_xml_sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "same_snapshot": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/database-backups/bless.sqlite3",
+    "xml_operation_counts": {
+      "block_chance": {
+        "inc": 154,
+        "percent_dec": 16,
+        "percent_inc": 17
+      },
+      "block_rating": {
+        "percent_inc": 21,
+        "inc": 6
+      },
+      "block_reduce": {},
+      "block_reduce_rating": {
+        "inc": 3,
+        "percent_inc": 16
+      },
+      "push_block_amount": {
+        "inc": 52
+      }
+    },
+    "raw_flat_absorption_rating_sources": [
+      {
+        "cid": 710006,
+        "parameter": "block_reduce_rating",
+        "operation": "inc",
+        "amount": 8.0
+      },
+      {
+        "cid": 710075,
+        "parameter": "block_reduce_rating",
+        "operation": "inc",
+        "amount": 4.0
+      },
+      {
+        "cid": 7511121,
+        "parameter": "block_reduce_rating",
+        "operation": "inc",
+        "amount": 500.0
+      }
+    ],
+    "bracelet": {
+      "item_cid": 70000012,
+      "upgrade_group": 10088,
+      "rank_rows": [
+        {
+          "rank": 0,
+          "cid": 7600600,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 0.5
+        },
+        {
+          "rank": 0,
+          "cid": 7600600,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 0.5
+        },
+        {
+          "rank": 1,
+          "cid": 7600601,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 1.0
+        },
+        {
+          "rank": 1,
+          "cid": 7600601,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 1.0
+        },
+        {
+          "rank": 2,
+          "cid": 7600602,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 2.0
+        },
+        {
+          "rank": 2,
+          "cid": 7600602,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 2.0
+        },
+        {
+          "rank": 3,
+          "cid": 7600603,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 4.0
+        },
+        {
+          "rank": 3,
+          "cid": 7600603,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 3.0
+        },
+        {
+          "rank": 4,
+          "cid": 7600604,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 6.0
+        },
+        {
+          "rank": 4,
+          "cid": 7600604,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 4.0
+        },
+        {
+          "rank": 5,
+          "cid": 7600605,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 8.0
+        },
+        {
+          "rank": 5,
+          "cid": 7600605,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 5.0
+        },
+        {
+          "rank": 6,
+          "cid": 7600606,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 10.0
+        },
+        {
+          "rank": 6,
+          "cid": 7600606,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 6.0
+        },
+        {
+          "rank": 7,
+          "cid": 7600607,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 13.0
+        },
+        {
+          "rank": 7,
+          "cid": 7600607,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 7.0
+        },
+        {
+          "rank": 8,
+          "cid": 7600608,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 16.0
+        },
+        {
+          "rank": 8,
+          "cid": 7600608,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 8.0
+        },
+        {
+          "rank": 9,
+          "cid": 7600609,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 19.0
+        },
+        {
+          "rank": 9,
+          "cid": 7600609,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 9.0
+        },
+        {
+          "rank": 10,
+          "cid": 7600610,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 22.0
+        },
+        {
+          "rank": 10,
+          "cid": 7600610,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 10.0
+        },
+        {
+          "rank": 11,
+          "cid": 7600611,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 25.0
+        },
+        {
+          "rank": 11,
+          "cid": 7600611,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 12.0
+        },
+        {
+          "rank": 12,
+          "cid": 7600612,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 28.0
+        },
+        {
+          "rank": 12,
+          "cid": 7600612,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 14.0
+        },
+        {
+          "rank": 13,
+          "cid": 7600613,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 32.0
+        },
+        {
+          "rank": 13,
+          "cid": 7600613,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 16.0
+        },
+        {
+          "rank": 14,
+          "cid": 7600614,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 36.0
+        },
+        {
+          "rank": 14,
+          "cid": 7600614,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 18.0
+        },
+        {
+          "rank": 15,
+          "cid": 7600615,
+          "parameter": "block_rating",
+          "operation": "percent_inc",
+          "amount": 40.0
+        },
+        {
+          "rank": 15,
+          "cid": 7600615,
+          "parameter": "block_reduce_rating",
+          "operation": "percent_inc",
+          "amount": 20.0
+        }
+      ],
+      "equipped_by_six_count": 0,
+      "total_equipped_by_six": 34,
+      "integer_examples_at_max_rank": {
+        "BlockRating_84": 117,
+        "ShieldAbsorptionRating_24": 28
+      }
+    },
+    "flat_block_food": {
+      "rows": [
+        {
+          "cid": 640028,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.05
+        },
+        {
+          "cid": 640043,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.07
+        },
+        {
+          "cid": 640055,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.095
+        },
+        {
+          "cid": 640064,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.159
+        },
+        {
+          "cid": 640079,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.198
+        },
+        {
+          "cid": 640091,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.241
+        },
+        {
+          "cid": 640100,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.198
+        },
+        {
+          "cid": 640115,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.241
+        },
+        {
+          "cid": 640127,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.288
+        },
+        {
+          "cid": 640143,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.036
+        },
+        {
+          "cid": 640144,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.159
+        },
+        {
+          "cid": 640145,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.036
+        },
+        {
+          "cid": 640167,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.07
+        },
+        {
+          "cid": 640168,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.241
+        },
+        {
+          "cid": 640169,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.05
+        },
+        {
+          "cid": 640191,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.159
+        },
+        {
+          "cid": 640192,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.45
+        },
+        {
+          "cid": 640193,
+          "parameter": "block_chance",
+          "operation": "inc",
+          "amount": 0.095
+        }
+      ],
+      "example_item": 9910206,
+      "effect": 640028,
+      "block_chance_pp": 5,
+      "class_gate_missing_in_925ee55e_block_roll": true,
+      "scope": "Synthetic positive input only. No live effect on these characters inferred."
+    },
+    "bounds": {
+      "scope": "Conditional on same underlying hit, same global rounding class and full rated R. Player levels, exact raw ordinary equivalents and all active modifiers in clips may differ.",
+      "controls": [
+        {
+          "rating": 36,
+          "observed_ordinary": 264,
+          "observed_block": 52,
+          "nearest": {
+            "reduction_pct": [
+              80.07590132827325,
+              80.52930056710775
+            ],
+            "fixedK_in_R_over_R_plus_K": [
+              8.704225352112676,
+              8.957345971563981
+            ]
+          },
+          "truncate": {
+            "reduction_pct": [
+              79.92424242424244,
+              80.37735849056604
+            ],
+            "fixedK_in_R_over_R_plus_K": [
+              8.788732394366196,
+              9.042654028436017
+            ]
+          }
+        },
+        {
+          "rating": 36,
+          "observed_ordinary": 180,
+          "observed_block": 52,
+          "nearest": {
+            "reduction_pct": [
+              70.75208913649024,
+              71.46814404432133
+            ],
+            "fixedK_in_R_over_R_plus_K": [
+              14.372093023255813,
+              14.88188976377953
+            ]
+          },
+          "truncate": {
+            "reduction_pct": [
+              70.55555555555554,
+              71.2707182320442
+            ],
+            "fixedK_in_R_over_R_plus_K": [
+              14.511627906976743,
+              15.023622047244096
+            ]
+          }
+        },
+        {
+          "rating": 43,
+          "observed_ordinary": 199,
+          "observed_block": 35,
+          "nearest": {
+            "reduction_pct": [
+              82.11586901763224,
+              82.70676691729324
+            ],
+            "fixedK_in_R_over_R_plus_K": [
+              8.990909090909089,
+              9.365030674846626
+            ]
+          },
+          "truncate": {
+            "reduction_pct": [
+              81.90954773869346,
+              82.5
+            ],
+            "fixedK_in_R_over_R_plus_K": [
+              9.121212121212121,
+              9.496932515337424
+            ]
+          }
+        }
+      ],
+      "known_shield_rating_24_no_inferred_conversion": true
+    }
+  }
+}

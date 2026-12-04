@@ -1,0 +1,24 @@
+D EXIT / THIRD-ROW BLEED — independent bounded source-review
+HEAD d0b038aa2923d2a794dec7160f66c7ba8314a198
+BASE 1c1b0db52a2bb86c767a5e215610772327f5fe9c
+TREE 2c465280e7c45ced60210e12c81615c017461278
+Worktree J:/Relocated/Workspaces/Bless-Ranger-D-Lower-Bleed-20261201
+4files185+/13−: ranger_poisons.py,ranger_prudence.py,starter_campaign.py,arena_impacts.py.
+
+Результат: bounded static PASS. НовыхP1/P2 в полной дельте и прочитанных непосредственных связях не найдено. Это не wholeRanger/41effects/runtime/install PASS.
+
+Проверено:
+- remember_d_exit регистрирует только previous400040 и реально committed existing source state. Окно не создаётся/не продлевается новым helper и не выдается самостоятельно F; общий D/F native naming не превращён в freeFgrant.
+- Primary AS4101420..4101430 совпадают с strict11name/CID/5s/period0/5speed20% guards. AS4101450 реально empty debuff/bleeding3s/period1; runtime5%FP — прямое проектное owner-решение, не исходная retail-формула. Startup REQUIRED_STATUS_NAMES и PERIODIC_CIDS связаны с действующими status owners.
+- Depth2 строится BFS от трёх roots текущего admitted chain.stances[stance] по реальным next_qte. Не используется AcceptedUse.last/no-next/packetordinal. Existing SkillChain берёт только catalog.available(level,sp) links/stances. Charge variant нормализуется через class_catalog.charge_skill_bases, selectedreplacement через upgrades.base_cid, затем сравнивается с actual ChainStep.skill_cid. В частности alias404270 остаётся PC404280; selfactions не получают выдуманного enemy hit.
+- Captured BleedingUse хранит exact state/context/upgrades/chain/weak task. Arm идёт после real launch+apply costs и successful existing Precise commit, с current task/cid/profile/chain/interruption/context/source identity. В HP consumer нужен реальный positive damage, живой admitted target и тот же исходный5s state; replacement/cleanse не позволяет старому projectile взять новое окно.
+- NPC post-HP accepted_hit caller сохраняет chance/life guards и требует npc.hp>0; dummy дополнительно исключён. Arena идёт из принятой actual receipt с postshield/capped damage, первоначальным actor/source application; periodic application не создаёт новый bleed. No extra HPwriter/RNG/crit/resource/cooldown grants.
+- Claims ставятся до callback/status mutation: Arena weak application→target set, NPC fixed impacttime+target identity. Existing authoritative hit replay owners остаются действующими. Same caster/target/source−9400005 replace_source обновляет только свой экземпляр; другие caster/poison source не удаляются.
+- FP берётся один раз при наложении из effective_parameters.attack_power, amount=FP*.05. Bleed periodic_raw возвращает этот snapshot напрямую: без weaponroll/crit/Scars/Ranged bonus. Armor/received/PvP/AllDMG/admin/faith/shield/HP CAS остаются в действующих periodic owners.
+- RangerOrigin сохраняет life/world/warp/scope/round и target life. Уже принятому3s bleed не нужен продолжающийсяDcarrier или живой casttask. Смена жизни/мира/раунда/уход/закрытие не допускает старые тики. _arena_action_scope здесь является roster-bound context (ArenaWorld bind/unbind), не кратковременной переменной одного cast.
+- Arena новая periodic application связывается WeakKeyDictionary с точным attached bleed-state. Нижний commit проверяет issued app, target/caster/CID, exact active state/context/admission, один target и periodic_status_cid4101450. Старый общий HIT_CIDS проход исключает новый bleedCID: расширения допуска только по RangerCID нет. Остальные poison whitelist/source proofs сохранены.
+- Refresh использует existing consume_admit и settle old due periodics, после settlement повторно проверяет life/state/иммунитет. Existing expire clock допускает due_at==deadline, затем удаляет state: tick1/2/3, не пропуск последнего и не четвёртый. Alreadyaccepted target death при settlement не получает новый refreshed state.
+
+Прямое чтение: весь exact diff4files; SkillChain/ChainStep current normalized links; RangerPrudence accepted/action; PreciseAim.context/commit; CombatStatuses.commit_many replace_source/consume_admit/settle/expire; RangerOrigin.capture/admits/live; existing NPC periodic dispatch; Arena postHP status consumer/periodic dispatch/commit authorization; startup state loading; primary AbnormalStatusInfo.xml12records и ранее подтверждённая XML lower-row mapping.
+
+Без tests/smoke/sourcecheckers/AST/импортов игровых модулей/компиляции/SQL/БД/игры/сервера. Код/ветки/GitHub/live не менялись. Этот отзыв подтверждает только статическое соответствие точной новой дельты указанному owner-контракту; установку и игровое поведение не подтверждает.

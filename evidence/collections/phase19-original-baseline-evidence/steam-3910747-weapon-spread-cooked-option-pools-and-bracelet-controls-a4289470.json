@@ -1,0 +1,286 @@
+{
+  "steam_build": 3910747,
+  "installed": {
+    "commit": "a4289470d154b5da514872131f796110d76f84d0",
+    "receipt": "J:/Relocated/Artifacts/Bless-Ranger-Focused-Fire-948-20261122/release-a4289470/installed-receipt.json",
+    "equipment_slot_filter_source_line": 34,
+    "spell_weapon_read_source_line": 9004
+  },
+  "source": {
+    "item_xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+    "item_xml_sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "option_table": {
+      "name": "Item_ItemLegendOptionInfo.blinfo",
+      "sha256": "e4ab4826204ea3a19f3bc44deba913382a24703931daee191cfce87c10707d2e",
+      "record_count": 730,
+      "byte_count": 112849,
+      "unconsumed_bytes": 0
+    },
+    "pool_table": {
+      "name": "Item_ItemLegendOptionPoolInfo.blinfo",
+      "sha256": "2e122e692209586f92c89b027d3e5be7764f6a2d510eacddfed4eafec6cdd3dd",
+      "record_count": 372,
+      "byte_count": 26522,
+      "unconsumed_bytes": 0,
+      "distinct_listed_options": 329
+    }
+  },
+  "former_staff": {
+    "item": 11174006,
+    "item_xml_line": 41627,
+    "pool_at_both_evolutions": "mage_001",
+    "pool_cid": 10401,
+    "pool_xml_line": 69147,
+    "pool_offset": 24002,
+    "option_cids": [
+      20301,
+      20302,
+      20303,
+      20304,
+      20305,
+      20306,
+      20307,
+      20308,
+      20309,
+      20311,
+      20312,
+      20313,
+      20314,
+      20315,
+      20316
+    ],
+    "missing_from_all_pools": [
+      10021,
+      10022,
+      10025,
+      10026
+    ],
+    "raw_option_offsets": {
+      "10021": 42649,
+      "10022": 42814,
+      "10025": 43309,
+      "10026": 43474
+    },
+    "boundary": "All numeric authored option pools checked. A server-only grant, an already issued instance, or a separate assignment mechanism is outside this result."
+  },
+  "bracelet": {
+    "item": 70000025,
+    "item_xml_line": 63178,
+    "drop_table_lines": [
+      11590,
+      11658
+    ],
+    "type": "upgrade_abnormal",
+    "upgrade_table_line": 76945,
+    "stages": {
+      "0": {
+        "cid": 7600160,
+        "each_bound": 5
+      },
+      "8": {
+        "cid": 7600168,
+        "each_bound": 35
+      },
+      "15": {
+        "cid": 7600175,
+        "each_bound": 150
+      }
+    }
+  },
+  "scan": {
+    "distinct_mage_staves": 50,
+    "deterministic_evolution_upgrade_states": 947,
+    "bracelet_stages": 16,
+    "equal_mean_different_width_distinct_items_pairings_same_int_wis_and_ap": 706,
+    "float32_native_noise0_period1": true
+  },
+  "magic_bolt": {
+    "cid": 541010,
+    "level": 50,
+    "level_coefficient": 0.6043,
+    "spell_weapon_coefficient": 0.1908,
+    "ap_coefficient": 0.1299,
+    "dealing_amount": 9,
+    "conditioned_effective_ap": 195,
+    "target_spellarmor": 1400,
+    "uses_local_spellarmor_factor": "3350/(3350+1400)"
+  },
+  "exact_pair": {
+    "case_a": {
+      "item": 11173001,
+      "xml_line": 39335,
+      "name": "Novel Wand of the Traitor",
+      "weapon_upgrade": 0,
+      "bracelet_upgrade": 8,
+      "intelligence": 52,
+      "wisdom": 0,
+      "direct_ap": 0
+    },
+    "case_b": {
+      "item": 11172003,
+      "xml_line": 40250,
+      "name": "Crafted Wand of Binding",
+      "weapon_upgrade": 3,
+      "bracelet_upgrade": 0,
+      "intelligence": 52,
+      "wisdom": 0,
+      "direct_ap": 0
+    },
+    "basis_mean_copied_both": 172.5
+  },
+  "high_contrast_pair": {
+    "case_a": {
+      "item": 11171001,
+      "xml_line": 39161,
+      "name": "Disheveled Staff",
+      "weapon_upgrade": 0,
+      "bracelet_upgrade": 15,
+      "intelligence": 0,
+      "spell_clear": 550063,
+      "spell_clear_status": 460033,
+      "spell_clear_condition": "Active AP +30%; use this case only if measured panel reads AP 195."
+    },
+    "case_b": {
+      "item": 11172004,
+      "xml_line": 40306,
+      "name": "Twinkling Wand of Dawn",
+      "weapon_upgrade": 0,
+      "bracelet_upgrade": 0,
+      "intelligence": 60,
+      "spell_clear": null,
+      "condition": "Use comparison only at measured AP 195."
+    },
+    "basis_mean_copied_both": 194
+  },
+  "projections": [
+    {
+      "name": "exact_a",
+      "ap": 195,
+      "w": [
+        145,
+        200
+      ],
+      "bare": [
+        110,
+        165
+      ],
+      "raw": [
+        92.2115,
+        102.7055
+      ],
+      "mean": 97.4585,
+      "rawWidth": 10.494,
+      "shownRangeQ": [
+        65,
+        72
+      ],
+      "shownRangeFloorOrRoundQ": [
+        65,
+        72
+      ],
+      "projectRollAllMeanQ": 69,
+      "localRaw": 90.78049999999999,
+      "localHP": 64,
+      "roundedPerRange": 7
+    },
+    {
+      "name": "exact_b",
+      "ap": 195,
+      "w": [
+        139,
+        206
+      ],
+      "bare": [
+        134,
+        201
+      ],
+      "raw": [
+        91.0667,
+        103.8503
+      ],
+      "mean": 97.4585,
+      "rawWidth": 12.783600000000007,
+      "shownRangeQ": [
+        64,
+        73
+      ],
+      "shownRangeFloorOrRoundQ": [
+        64,
+        73
+      ],
+      "projectRollAllMeanQ": 69,
+      "localRaw": 96.5045,
+      "localHP": 68,
+      "roundedPerRange": 9
+    },
+    {
+      "name": "contrast_a",
+      "ap": 195,
+      "w": [
+        185,
+        203
+      ],
+      "bare": [
+        35,
+        53
+      ],
+      "raw": [
+        99.8435,
+        103.27789999999999
+      ],
+      "mean": 101.5607,
+      "rawWidth": 3.4343999999999824,
+      "shownRangeQ": [
+        70,
+        73
+      ],
+      "shownRangeFloorOrRoundQ": [
+        70,
+        73
+      ],
+      "projectRollAllMeanQ": 72,
+      "localRaw": 72.94069999999999,
+      "localHP": 51,
+      "roundedPerRange": 3
+    },
+    {
+      "name": "contrast_b",
+      "ap": 195,
+      "w": [
+        156,
+        232
+      ],
+      "bare": [
+        151,
+        227
+      ],
+      "raw": [
+        94.31029999999998,
+        108.81109999999998
+      ],
+      "mean": 101.56069999999998,
+      "rawWidth": 14.500799999999998,
+      "shownRangeQ": [
+        67,
+        77
+      ],
+      "shownRangeFloorOrRoundQ": [
+        66,
+        77
+      ],
+      "projectRollAllMeanQ": 72,
+      "localRaw": 100.60669999999999,
+      "localHP": 71,
+      "roundedPerRange": 10
+    }
+  ],
+  "limits": [
+    "Static comparison. Retail weapons and bracelet statuses should be verified in the panel before comparing. A live per-hit roll and RNG distribution remain unconfirmed.",
+    "Target and all other combat modifiers fixed; additional PvP normalization and independent gear score effects would require separate control. The listed HP predictions use the installed armor curve for numerical comparison.",
+    "No game run, test, server change or NPC parameters."
+  ],
+  "report": {
+    "name": "STEAM-3910747-PVP-ORDINARY-HIT.md",
+    "line": 682
+  }
+}

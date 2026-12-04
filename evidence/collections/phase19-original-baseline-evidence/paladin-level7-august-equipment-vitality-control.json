@@ -1,0 +1,162 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=lXdahIvVIHY&t=1019s",
+    "uploader": "Lyneaor",
+    "episode": 2,
+    "upload_date": "2019-08-27",
+    "period": "Final public Steam window"
+  },
+  "class": "Paladin",
+  "race": "Mascu",
+  "level": 7,
+  "states": [
+    {
+      "seconds_approx": 1019.0,
+      "gear_score": 212,
+      "maximum_hp": 2200,
+      "maximum_mp": 140,
+      "equipment_change": null
+    },
+    {
+      "seconds_approx": 1022.0,
+      "gear_score": 420,
+      "maximum_hp": 2200,
+      "maximum_mp": 140,
+      "equipment_change": {
+        "item": "Club of the Trainee",
+        "canon": "WP_1h_mace_uncommon_10",
+        "Strength": 18,
+        "Wisdom": 18
+      }
+    },
+    {
+      "seconds_approx": 1025.0,
+      "gear_score": 560,
+      "maximum_hp": 2650,
+      "maximum_mp": 140,
+      "equipment_change": {
+        "item": "Stout Shield of the Apprentice",
+        "canon": "WP_1h_shield_uncommon_10",
+        "Vitality": 18,
+        "Physical Defense": 39
+      }
+    },
+    {
+      "seconds_approx": 1030.0,
+      "gear_score": 646,
+      "maximum_hp": 2850,
+      "maximum_mp": 140,
+      "equipment_change": {
+        "item": "Trainee's Armor of Wisdom",
+        "canon": "AR_medium_upper_uncommon_11",
+        "Vitality": 8,
+        "Strength": 8,
+        "Wisdom": 8,
+        "Physical Defense": 96
+      }
+    },
+    {
+      "seconds_approx": 1036.0,
+      "gear_score": 741,
+      "maximum_hp": 3075,
+      "maximum_mp": 140,
+      "equipment_change": {
+        "item": "Trainee's Greaves of Wisdom",
+        "canon": "AR_medium_lower_uncommon_11",
+        "Vitality": 9,
+        "Strength": 6,
+        "Wisdom": 6,
+        "Physical Defense": 35
+      }
+    },
+    {
+      "seconds_approx": 1037.0,
+      "gear_score": 741,
+      "maximum_hp": 3075,
+      "maximum_mp": 308,
+      "equipment_change": null
+    }
+  ],
+  "hp_local_observations": {
+    "item_vitality_deltas": [
+      18,
+      8,
+      9
+    ],
+    "max_hp_deltas": [
+      450,
+      200,
+      225
+    ],
+    "all_three_slope": 25,
+    "mana_during_gear_changes": 140
+  },
+  "later_mana_event": {
+    "before_seconds": 1036,
+    "after_seconds": 1037,
+    "after_last_equipment_event": true,
+    "before_and_after_gear_score": 741,
+    "before_and_after_max_hp": 3075,
+    "max_mp": [
+      140,
+      308
+    ],
+    "limit": "The after-state follows an edited crossfade. The in-game delay, intervening actions, and trigger are unavailable. Do not attach this mana change to the documented item or attribute deltas.",
+    "followup_crossfade_evidence": "paladin-mana-fixed-level-video-edit-controls.json"
+  },
+  "canonical_item_curves_3910747": {
+    "WP_1h_mace_uncommon_10": {
+      "cid": 11112001,
+      "curve_id": 990,
+      "curve_parameters": [
+        "main_weapon_min_damage",
+        "main_weapon_max_damage",
+        "weapon_spell_damage_min",
+        "weapon_spell_damage_max",
+        "main_weapon_attack_period",
+        "wisdom",
+        "strength"
+      ],
+      "item_set": "nil"
+    },
+    "WP_1h_shield_uncommon_10": {
+      "cid": 11222001,
+      "curve_id": 2093,
+      "curve_parameters": [
+        "stamina",
+        "armor",
+        "block_rating",
+        "block_reduce_rating"
+      ],
+      "item_set": "nil"
+    },
+    "AR_medium_upper_uncommon_11": {
+      "cid": 21520023,
+      "curve_id": 513,
+      "curve_parameters": [
+        "armor",
+        "wisdom",
+        "strength",
+        "stamina"
+      ],
+      "item_set": "nil"
+    },
+    "AR_medium_lower_uncommon_11": {
+      "cid": 21520024,
+      "curve_id": 514,
+      "curve_parameters": [
+        "armor",
+        "wisdom",
+        "strength",
+        "stamina"
+      ],
+      "item_set": "nil"
+    }
+  },
+  "canonical_xml_sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+  "historical_independent_report": "paladin-june2018-steam-curly-reported-conversions.json",
+  "limits": "This is a local conversion with an unchanged character level. No absolute Vita, Intelligence, Wisdom, intercept or identity of the delayed mana modifier is inferred.",
+  "image_sha256": {
+    "paladin-level7-august-equipment-vitality-control.png": "d06e567eea8cb9beb9d79dc5c0abf6b08b9c6b6edfe351d1989c8bb524a7b509"
+  }
+}

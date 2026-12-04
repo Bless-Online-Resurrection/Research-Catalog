@@ -1,0 +1,58 @@
+{
+  "scope": "Steam-3910747 original client localization; no runtime/server validation",
+  "evidence": [
+    {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\ENG\\PCParam.ENG",
+      "line": 116,
+      "text": "$*PCParam-ranger-SR:Desc=<font color='#ffffff'><font size='14'>Concentration naturally recovers over time.</font></font>"
+    },
+    {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\ENG\\PCParam.ENG",
+      "line": 126,
+      "text": "$*PCParam-ranger-MaxSR:Value=100"
+    },
+    {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\ENG\\PCParam.ENG",
+      "line": 131,
+      "text": "$*PCParam-ranger-MaxSR:Desc=<font color='#ffffff'><font size='14'>Maximum Concentration is 100. Recovers by 10 every second.</font></font>"
+    },
+    {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\KOR\\PCParam.KOR",
+      "line": 116,
+      "text": "$*PCParam-ranger-SR:Desc=<font color='#ffffff'><font size='14'>집중은 시간이 지남에 따라 자연히 회복됩니다.</font></font>"
+    },
+    {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\KOR\\PCParam.KOR",
+      "line": 126,
+      "text": "$*PCParam-ranger-MaxSR:Value=100"
+    },
+    {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\KOR\\PCParam.KOR",
+      "line": 131,
+      "text": "$*PCParam-ranger-MaxSR:Desc=<font color='#ffffff'><font size='14'>최대 집중은 100입니다. 1초마다 10씩 회복합니다.</font></font>"
+    },
+    {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\RUS\\PCParam.RUS",
+      "line": 116,
+      "text": "$*PCParam-ranger-SR:Desc=<font color='#ffffff'><font size='14'>Со временем концентрация восстанавливается.</font></font>"
+    },
+    {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\RUS\\PCParam.RUS",
+      "line": 126,
+      "text": "$*PCParam-ranger-MaxSR:Value=100"
+    },
+    {
+      "file": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\Localization\\RUS\\PCParam.RUS",
+      "line": 131,
+      "text": "$*PCParam-ranger-MaxSR:Desc=<font color='#ffffff'><font size='14'>Макс. концентрации - 100 ед. Каждую секунду восстанавливаются 10 ед.</font></font>"
+    }
+  ],
+  "conclusion": "ENG and KOR tooltip explicitly says natural recovery 10 per second, max100. Combat state restrictions/delay not specified. Localization is not executable server rule.",
+  "remaining_unknowns": [
+    "Combat/non-combat applicability not stated in resource tooltip.",
+    "No post-shot delay or first-tick scheduling stated.",
+    "Server-side natural regeneration implementation/config not recovered in this pass."
+  ],
+  "excluded_confusion": "Stance Prudence +1/2 seconds while stationary in combat is a separate mechanic from natural Focus +10/1 second.",
+  "xml_scope": "Existing clientdata-xml contains CombatFlairInfo, PCInfo, AbnormalStatusInfo, PCSkillInfo; no PCParam.xml. No literal rangerfocus in AbnormalStatusInfo. These negative searches do not establish absence of server regeneration."
+}

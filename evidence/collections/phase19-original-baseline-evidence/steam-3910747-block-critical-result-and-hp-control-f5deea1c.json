@@ -1,0 +1,102 @@
+{
+  "issues": [
+    1013,
+    975,
+    947
+  ],
+  "steam_build": 3910747,
+  "current_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "sources": {
+    "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\Script\\BLGame.u": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-start-map\\script-tables.json": "4a19c39f7bd878161d10a8d6055504d5843e2151384c97de3b19fd7e18ac2bac",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\class-skills\\attack-chance-wire-map.json": "9cd4e2b5a4e3d0c0a92ac60af9508ebf84a1b9f18f242ffe4aeca5272c6a45a8",
+    "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-paladin-block-absorption-hud-control.json": "aa592d2394995e01f6c8edc55988b84fa52f33fa1dfd81778accf8921b206f69",
+    "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-f5deea1c\\installed-receipt.json": "8cad1f3757162427b4fc5e3655d5deaa2da5d6e5dab53698c1f8cdf4fe31c643"
+  },
+  "native_enum_metadata": {
+    "ordinary": {
+      "offset": 5753146,
+      "values": [
+        "CEAttackChance_T_NONE",
+        "CEAttackChance_T_MISS",
+        "CEAttackChance_T_DODGE",
+        "CEAttackChance_T_PARRY",
+        "CEAttackChance_T_BLOCK",
+        "CEAttackChance_T_RESIST",
+        "CEAttackChance_T_CRITICAL_HIT",
+        "CEAttackChance_T_ORDINARY_HIT",
+        "CEAttackChance_T_IMMUNE",
+        "CEAttackChance_T_BEGIN",
+        "CEAttackChance_T_END",
+        "CEAttackChance_T_NIL",
+        "CEAttackChance_T_MAX"
+      ]
+    },
+    "extended": {
+      "offset": 5753062,
+      "values": [
+        "CEExtendAttackChance_T_NONE",
+        "CEExtendAttackChance_T_PROTECT",
+        "CEExtendAttackChance_T_REFLECT",
+        "CEExtendAttackChance_T_SHIFT_DAMAGE",
+        "CEExtendAttackChance_T_BEGIN",
+        "CEExtendAttackChance_T_END",
+        "CEExtendAttackChance_T_NIL",
+        "CEExtendAttackChance_T_MAX"
+      ]
+    }
+  },
+  "target_result_fields": [
+    "RiotControlApplyData",
+    "DamageList",
+    "AttackChance",
+    "Sid"
+  ],
+  "damage_entry_fields": [
+    "Damage",
+    "DamageType"
+  ],
+  "scope": "One displayable primary category per target result record. This does not establish whether a blocked retail HP amount already includes critical math.",
+  "archived_debits": [
+    {
+      "scene": "Plagued Beast",
+      "second": 777.65,
+      "result": "shield",
+      "damage_taken": 35,
+      "hp_before": 8000,
+      "hp_after": 7965
+    },
+    {
+      "scene": "Plagued Beast",
+      "second": 783.95,
+      "result": "ordinary",
+      "damage_taken": 199,
+      "hp_before": 8000,
+      "hp_after": 7801
+    }
+  ],
+  "block_fraction_without_hidden_critical_at_matched_input": 0.8241206030150754,
+  "block_fraction_if_hidden_critical_two_at_matched_input": 0.9120603015075377,
+  "conditional_illustration": {
+    "post_armor_damage": [
+      95,
+      105
+    ],
+    "block_reduction": 0.8,
+    "critical_multiplier": 2.0,
+    "unscaled_block": [
+      19,
+      21
+    ],
+    "crit_in_block": [
+      38,
+      42
+    ]
+  },
+  "installed_source_lines": [
+    1704,
+    1794,
+    1801
+  ],
+  "limits": "Same pre-block input for archival examples is an assumption. No observed retail combination or absence thereof. No game or tests run."
+}

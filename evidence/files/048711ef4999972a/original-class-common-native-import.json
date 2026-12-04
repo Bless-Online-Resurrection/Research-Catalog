@@ -1,0 +1,2081 @@
+{
+  "source_native_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+  "source_native": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-native\\Bless.exe",
+  "source_xml": {
+    "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml",
+    "sha256": "e2d5f4e727b36f038c8c3949eb8dded6f15ba7d9fd4296539cf30fb57f880d5f"
+  },
+  "source_cooked_class": {
+    "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\ClientContent\\ClientData\\CookedInfo\\PC_PCClassConstantValueInfo.blinfo",
+    "sha256": "ee0f725534fee92c6808c2c08e817dd8e45eca460f370ec824a2ba325fd5873c"
+  },
+  "class": {
+    "xml_parser_rva": "0x1a8cf10",
+    "native_fill_rva": "0x270ce80",
+    "fields": [
+      {
+        "field": "ClassType",
+        "xml_name_rva": "0x1a8cf3c",
+        "record_offset": "0x58",
+        "data_instruction": {
+          "rva": "0x1a8cf73",
+          "bytes": "4c8d4358",
+          "instruction": "lea r8, [rbx + 0x58]"
+        },
+        "xml_values": {
+          "guardian": "guardian",
+          "berserker": "berserker",
+          "assassin": "assassin",
+          "ranger": "ranger",
+          "mage": "mage",
+          "paladin": "paladin"
+        }
+      },
+      {
+        "field": "N_as",
+        "xml_name_rva": "0x1a8cf8a",
+        "record_offset": "0x60",
+        "data_instruction": {
+          "rva": "0x1a8cfc4",
+          "bytes": "f30f114b60",
+          "instruction": "movss dword ptr [rbx + 0x60], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_aa",
+        "xml_name_rva": "0x1a8cfcd",
+        "record_offset": "0x68",
+        "data_instruction": {
+          "rva": "0x1a8d007",
+          "bytes": "f30f114b68",
+          "instruction": "movss dword ptr [rbx + 0x68], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_si",
+        "xml_name_rva": "0x1a8d010",
+        "record_offset": "0x70",
+        "data_instruction": {
+          "rva": "0x1a8d04a",
+          "bytes": "f30f114b70",
+          "instruction": "movss dword ptr [rbx + 0x70], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_sw",
+        "xml_name_rva": "0x1a8d053",
+        "record_offset": "0x78",
+        "data_instruction": {
+          "rva": "0x1a8d08d",
+          "bytes": "f30f114b78",
+          "instruction": "movss dword ptr [rbx + 0x78], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_da",
+        "xml_name_rva": "0x1a8d096",
+        "record_offset": "0x80",
+        "data_instruction": {
+          "rva": "0x1a8d0d3",
+          "bytes": "f30f118b80000000",
+          "instruction": "movss dword ptr [rbx + 0x80], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_ps",
+        "xml_name_rva": "0x1a8d0df",
+        "record_offset": "0x88",
+        "data_instruction": {
+          "rva": "0x1a8d11c",
+          "bytes": "f30f118b88000000",
+          "instruction": "movss dword ptr [rbx + 0x88], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_bs",
+        "xml_name_rva": "0x1a8d128",
+        "record_offset": "0x90",
+        "data_instruction": {
+          "rva": "0x1a8d165",
+          "bytes": "f30f118b90000000",
+          "instruction": "movss dword ptr [rbx + 0x90], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_ct",
+        "xml_name_rva": "0x1a8d171",
+        "record_offset": "0x98",
+        "data_instruction": {
+          "rva": "0x1a8d1ae",
+          "bytes": "f30f118b98000000",
+          "instruction": "movss dword ptr [rbx + 0x98], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_mi",
+        "xml_name_rva": "0x1a8d1ba",
+        "record_offset": "0xa0",
+        "data_instruction": {
+          "rva": "0x1a8d1f7",
+          "bytes": "f30f118ba0000000",
+          "instruction": "movss dword ptr [rbx + 0xa0], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_mrw",
+        "xml_name_rva": "0x1a8d203",
+        "record_offset": "0xa8",
+        "data_instruction": {
+          "rva": "0x1a8d240",
+          "bytes": "f30f118ba8000000",
+          "instruction": "movss dword ptr [rbx + 0xa8], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_ri",
+        "xml_name_rva": "0x1a8d24c",
+        "record_offset": "0xb0",
+        "data_instruction": {
+          "rva": "0x1a8d289",
+          "bytes": "f30f118bb0000000",
+          "instruction": "movss dword ptr [rbx + 0xb0], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_rw",
+        "xml_name_rva": "0x1a8d295",
+        "record_offset": "0xb8",
+        "data_instruction": {
+          "rva": "0x1a8d2d2",
+          "bytes": "f30f118bb8000000",
+          "instruction": "movss dword ptr [rbx + 0xb8], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_ht",
+        "xml_name_rva": "0x1a8d2de",
+        "record_offset": "0xc0",
+        "data_instruction": {
+          "rva": "0x1a8d31b",
+          "bytes": "f30f118bc0000000",
+          "instruction": "movss dword ptr [rbx + 0xc0], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_hs",
+        "xml_name_rva": "0x1a8d327",
+        "record_offset": "0xc8",
+        "data_instruction": {
+          "rva": "0x1a8d364",
+          "bytes": "f30f118bc8000000",
+          "instruction": "movss dword ptr [rbx + 0xc8], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_rs",
+        "xml_name_rva": "0x1a8d370",
+        "record_offset": "0xd0",
+        "data_instruction": {
+          "rva": "0x1a8d3ad",
+          "bytes": "f30f118bd0000000",
+          "instruction": "movss dword ptr [rbx + 0xd0], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_ra",
+        "xml_name_rva": "0x1a8d3b9",
+        "record_offset": "0xd8",
+        "data_instruction": {
+          "rva": "0x1a8d3f6",
+          "bytes": "f30f118bd8000000",
+          "instruction": "movss dword ptr [rbx + 0xd8], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_dwm",
+        "xml_name_rva": "0x1a8d402",
+        "record_offset": "0xe0",
+        "data_instruction": {
+          "rva": "0x1a8d43f",
+          "bytes": "f30f118be0000000",
+          "instruction": "movss dword ptr [rbx + 0xe0], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "N_dwo",
+        "xml_name_rva": "0x1a8d44b",
+        "record_offset": "0xe8",
+        "data_instruction": {
+          "rva": "0x1a8d488",
+          "bytes": "f30f118be8000000",
+          "instruction": "movss dword ptr [rbx + 0xe8], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "class_concept_stat",
+        "xml_name_rva": "0x1a8d494",
+        "record_offset": "0xf0",
+        "data_instruction": {
+          "rva": "0x1a8d4c4",
+          "bytes": "4c8d83f0000000",
+          "instruction": "lea r8, [rbx + 0xf0]"
+        },
+        "xml_values": {
+          "guardian": "balance",
+          "berserker": "technique",
+          "assassin": "technique",
+          "ranger": "balance",
+          "mage": "technique",
+          "paladin": "quickness"
+        }
+      },
+      {
+        "field": "attack_judge_type",
+        "xml_name_rva": "0x1a8d4de",
+        "record_offset": "0xf8",
+        "data_instruction": {
+          "rva": "0x1a8d50e",
+          "bytes": "4c8d83f8000000",
+          "instruction": "lea r8, [rbx + 0xf8]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "attack_damage_type",
+        "xml_name_rva": "0x1a8d528",
+        "record_offset": "0x100",
+        "data_instruction": {
+          "rva": "0x1a8d558",
+          "bytes": "4c8d8300010000",
+          "instruction": "lea r8, [rbx + 0x100]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "attackable_distance",
+        "xml_name_rva": "0x1a8d572",
+        "record_offset": "0x108",
+        "data_instruction": {
+          "rva": "0x1a8d5af",
+          "bytes": "f30f118b08010000",
+          "instruction": "movss dword ptr [rbx + 0x108], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "attackable_height_difference",
+        "xml_name_rva": "0x1a8d5bb",
+        "record_offset": "0x110",
+        "data_instruction": {
+          "rva": "0x1a8d5f8",
+          "bytes": "f30f118b10010000",
+          "instruction": "movss dword ptr [rbx + 0x110], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "attackable_angle",
+        "xml_name_rva": "0x1a8d604",
+        "record_offset": "0x118",
+        "data_instruction": {
+          "rva": "0x1a8d63d",
+          "bytes": "898318010000",
+          "instruction": "mov dword ptr [rbx + 0x118], eax"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "hp_regen_period",
+        "xml_name_rva": "0x1a8d647",
+        "record_offset": "0x120",
+        "data_instruction": {
+          "rva": "0x1a8d684",
+          "bytes": "f30f118b20010000",
+          "instruction": "movss dword ptr [rbx + 0x120], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "mp_regen_period",
+        "xml_name_rva": "0x1a8d690",
+        "record_offset": "0x128",
+        "data_instruction": {
+          "rva": "0x1a8d6cd",
+          "bytes": "f30f118b28010000",
+          "instruction": "movss dword ptr [rbx + 0x128], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "hit_chance",
+        "xml_name_rva": "0x1a8d6d9",
+        "record_offset": "0x130",
+        "data_instruction": {
+          "rva": "0x1a8d716",
+          "bytes": "f30f118b30010000",
+          "instruction": "movss dword ptr [rbx + 0x130], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "spell",
+        "xml_name_rva": "0x1a8d722",
+        "record_offset": "0x138",
+        "data_instruction": {
+          "rva": "0x1a8d75f",
+          "bytes": "f30f118b38010000",
+          "instruction": "movss dword ptr [rbx + 0x138], xmm1"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "enable_dualweapon",
+        "xml_name_rva": "0x1a8d76b",
+        "record_offset": "0x140",
+        "data_instruction": {
+          "rva": "0x1a8d77d",
+          "bytes": "488d9340010000",
+          "instruction": "lea rdx, [rbx + 0x140]"
+        },
+        "xml_values": {
+          "guardian": "false",
+          "berserker": "true",
+          "assassin": "true",
+          "ranger": "false",
+          "mage": "false",
+          "paladin": "false"
+        }
+      },
+      {
+        "field": "enable_dodge",
+        "xml_name_rva": "0x1a8d79a",
+        "record_offset": "0x148",
+        "data_instruction": {
+          "rva": "0x1a8d7ac",
+          "bytes": "488d9348010000",
+          "instruction": "lea rdx, [rbx + 0x148]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "enable_parry",
+        "xml_name_rva": "0x1a8d7c9",
+        "record_offset": "0x150",
+        "data_instruction": {
+          "rva": "0x1a8d7db",
+          "bytes": "488d9350010000",
+          "instruction": "lea rdx, [rbx + 0x150]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "enable_block",
+        "xml_name_rva": "0x1a8d7f8",
+        "record_offset": "0x158",
+        "data_instruction": {
+          "rva": "0x1a8d80a",
+          "bytes": "488d9358010000",
+          "instruction": "lea rdx, [rbx + 0x158]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "enable_resist",
+        "xml_name_rva": "0x1a8d827",
+        "record_offset": "0x160",
+        "data_instruction": {
+          "rva": "0x1a8d839",
+          "bytes": "488d9360010000",
+          "instruction": "lea rdx, [rbx + 0x160]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "adjust_cooltime",
+        "xml_name_rva": "0x1a8d856",
+        "record_offset": "0x168",
+        "data_instruction": {
+          "rva": "0x1a8d868",
+          "bytes": "488d9368010000",
+          "instruction": "lea rdx, [rbx + 0x168]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "GCD_haste",
+        "xml_name_rva": "0x1a8d885",
+        "record_offset": "0x170",
+        "data_instruction": {
+          "rva": "0x1a8d897",
+          "bytes": "488d9370010000",
+          "instruction": "lea rdx, [rbx + 0x170]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "combatflairlist",
+        "xml_name_rva": "0x1a8d8b4",
+        "record_offset": "0x178",
+        "data_instruction": {
+          "rva": "0x1a8d8c6",
+          "bytes": "488d9378010000",
+          "instruction": "lea rdx, [rbx + 0x178]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": null,
+          "paladin": null
+        }
+      },
+      {
+        "field": "voluntary_action_list",
+        "xml_name_rva": "0x1a8d8e3",
+        "record_offset": "0x19c",
+        "data_instruction": {
+          "rva": "0x1a8d8f5",
+          "bytes": "488d939c010000",
+          "instruction": "lea rdx, [rbx + 0x19c]"
+        },
+        "xml_values": {
+          "guardian": "Voluntary_Guardian_test1",
+          "berserker": "Voluntary_Berserker_instant",
+          "assassin": "VA_assassin",
+          "ranger": "Voluntary_Ranger_instant",
+          "mage": "VA_Mage",
+          "paladin": "Voluntary_Paladin_Hold"
+        }
+      },
+      {
+        "field": "default_targeting_mode",
+        "xml_name_rva": "0x1a8d912",
+        "record_offset": "0x1c0",
+        "data_instruction": {
+          "rva": "0x1a8d942",
+          "bytes": "4c8d83c0010000",
+          "instruction": "lea r8, [rbx + 0x1c0]"
+        },
+        "xml_values": {
+          "guardian": "Classic",
+          "berserker": "Aim",
+          "assassin": "Classic",
+          "ranger": "Classic",
+          "mage": "Classic",
+          "paladin": "Classic"
+        }
+      },
+      {
+        "field": "shake_on_va",
+        "xml_name_rva": "0x1a8d95c",
+        "record_offset": "0x1c8",
+        "data_instruction": {
+          "rva": "0x1a8d96e",
+          "bytes": "488d93c8010000",
+          "instruction": "lea rdx, [rbx + 0x1c8]"
+        },
+        "xml_values": {
+          "guardian": "true",
+          "berserker": "false",
+          "assassin": "false",
+          "ranger": "false",
+          "mage": "false",
+          "paladin": "true"
+        }
+      },
+      {
+        "field": "aim_target_max_distance",
+        "xml_name_rva": "0x1a8d98b",
+        "record_offset": "0x1d0",
+        "data_instruction": {
+          "rva": "0x1a8d9c8",
+          "bytes": "f30f118bd0010000",
+          "instruction": "movss dword ptr [rbx + 0x1d0], xmm1"
+        },
+        "xml_values": {
+          "guardian": "30",
+          "berserker": "20",
+          "assassin": "20",
+          "ranger": "28",
+          "mage": "20",
+          "paladin": "20"
+        }
+      },
+      {
+        "field": "can_dispel_group",
+        "xml_name_rva": "0x1a8d9d4",
+        "record_offset": "0x1d8",
+        "data_instruction": {
+          "rva": "0x1a8d9e6",
+          "bytes": "488d93d8010000",
+          "instruction": "lea rdx, [rbx + 0x1d8]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": null,
+          "mage": "burning curse wound",
+          "paladin": "wound curse poison"
+        }
+      },
+      {
+        "field": "max_sp_for_item",
+        "xml_name_rva": "0x1a8da03",
+        "record_offset": "0x1fc",
+        "data_instruction": {
+          "rva": "0x1a8da3c",
+          "bytes": "8983fc010000",
+          "instruction": "mov dword ptr [rbx + 0x1fc], eax"
+        },
+        "xml_values": {
+          "guardian": "880",
+          "berserker": "880",
+          "assassin": "880",
+          "ranger": "880",
+          "mage": "880",
+          "paladin": "880"
+        }
+      },
+      {
+        "field": "login_abnormal_list",
+        "xml_name_rva": "0x1a8da46",
+        "record_offset": "0x204",
+        "data_instruction": {
+          "rva": "0x1a8da62",
+          "bytes": "488d9304020000",
+          "instruction": "lea rdx, [rbx + 0x204]"
+        },
+        "xml_values": {
+          "guardian": null,
+          "berserker": null,
+          "assassin": null,
+          "ranger": "Ranger_CombatState_Check",
+          "mage": null,
+          "paladin": null
+        }
+      }
+    ],
+    "reads": [
+      {
+        "field": "ClassType",
+        "offset": "0x58",
+        "source_instruction": {
+          "rva": "0x270ce97",
+          "bytes": "8b4a58",
+          "instruction": "mov ecx, dword ptr [rdx + 0x58]"
+        }
+      },
+      {
+        "field": "default_targeting_mode",
+        "offset": "0x1c0",
+        "source_instruction": {
+          "rva": "0x270ceb9",
+          "bytes": "418b8c24c0010000",
+          "instruction": "mov ecx, dword ptr [r12 + 0x1c0]"
+        }
+      },
+      {
+        "field": "max_sp_for_item",
+        "offset": "0x1fc",
+        "source_instruction": {
+          "rva": "0x270cec9",
+          "bytes": "418b8424fc010000",
+          "instruction": "mov eax, dword ptr [r12 + 0x1fc]"
+        }
+      },
+      {
+        "field": "enable_dualweapon",
+        "offset": "0x140",
+        "source_instruction": {
+          "rva": "0x270ced4",
+          "bytes": "410fb6842440010000",
+          "instruction": "movzx eax, byte ptr [r12 + 0x140]"
+        }
+      },
+      {
+        "field": "voluntary_action_list",
+        "offset": "0x19c",
+        "source_instruction": {
+          "rva": "0x270cee0",
+          "bytes": "498b9c249c010000",
+          "instruction": "mov rbx, qword ptr [r12 + 0x19c]"
+        }
+      },
+      {
+        "field": null,
+        "offset": "0x1a4",
+        "source_instruction": {
+          "rva": "0x270cee8",
+          "bytes": "493b9c24a4010000",
+          "instruction": "cmp rbx, qword ptr [r12 + 0x1a4]"
+        }
+      },
+      {
+        "field": null,
+        "offset": "0x1a4",
+        "source_instruction": {
+          "rva": "0x270cf62",
+          "bytes": "493b9c24a4010000",
+          "instruction": "cmp rbx, qword ptr [r12 + 0x1a4]"
+        }
+      },
+      {
+        "field": "can_dispel_group",
+        "offset": "0x1d8",
+        "source_instruction": {
+          "rva": "0x270cf6c",
+          "bytes": "498b9c24d8010000",
+          "instruction": "mov rbx, qword ptr [r12 + 0x1d8]"
+        }
+      },
+      {
+        "field": null,
+        "offset": "0x1e0",
+        "source_instruction": {
+          "rva": "0x270cf74",
+          "bytes": "493b9c24e0010000",
+          "instruction": "cmp rbx, qword ptr [r12 + 0x1e0]"
+        }
+      },
+      {
+        "field": null,
+        "offset": "0x1e0",
+        "source_instruction": {
+          "rva": "0x270cff2",
+          "bytes": "493b9c24e0010000",
+          "instruction": "cmp rbx, qword ptr [r12 + 0x1e0]"
+        }
+      },
+      {
+        "field": "class_concept_stat",
+        "offset": "0xf0",
+        "source_instruction": {
+          "rva": "0x270cffc",
+          "bytes": "418b8c24f0000000",
+          "instruction": "mov ecx, dword ptr [r12 + 0xf0]"
+        }
+      },
+      {
+        "field": "shake_on_va",
+        "offset": "0x1c8",
+        "source_instruction": {
+          "rva": "0x270d01b",
+          "bytes": "410fb68424c8010000",
+          "instruction": "movzx eax, byte ptr [r12 + 0x1c8]"
+        }
+      },
+      {
+        "field": "aim_target_max_distance",
+        "offset": "0x1d0",
+        "source_instruction": {
+          "rva": "0x270d027",
+          "bytes": "418b8424d0010000",
+          "instruction": "mov eax, dword ptr [r12 + 0x1d0]"
+        }
+      }
+    ],
+    "selected_class_concept": [
+      {
+        "class": "guardian",
+        "xml_token": "balance",
+        "cooked_class": {
+          "export": 4519,
+          "name": "ClassType",
+          "kind": "ByteProperty",
+          "file_offset": 24,
+          "value": 1
+        },
+        "cooked_concept": {
+          "export": 4517,
+          "name": "PCClassConceptStat",
+          "kind": "ByteProperty",
+          "file_offset": 26,
+          "value": 14
+        },
+        "cooked_distance": {
+          "export": 4511,
+          "name": "AimTargetMaxDistance",
+          "kind": "FloatProperty",
+          "file_offset": 45,
+          "value": 30.0
+        }
+      },
+      {
+        "class": "berserker",
+        "xml_token": "technique",
+        "cooked_class": {
+          "export": 4519,
+          "name": "ClassType",
+          "kind": "ByteProperty",
+          "file_offset": 69,
+          "value": 2
+        },
+        "cooked_concept": {
+          "export": 4517,
+          "name": "PCClassConceptStat",
+          "kind": "ByteProperty",
+          "file_offset": 71,
+          "value": 13
+        },
+        "cooked_distance": {
+          "export": 4511,
+          "name": "AimTargetMaxDistance",
+          "kind": "FloatProperty",
+          "file_offset": 90,
+          "value": 20.0
+        }
+      },
+      {
+        "class": "assassin",
+        "xml_token": "technique",
+        "cooked_class": {
+          "export": 4519,
+          "name": "ClassType",
+          "kind": "ByteProperty",
+          "file_offset": 114,
+          "value": 9
+        },
+        "cooked_concept": {
+          "export": 4517,
+          "name": "PCClassConceptStat",
+          "kind": "ByteProperty",
+          "file_offset": 116,
+          "value": 13
+        },
+        "cooked_distance": {
+          "export": 4511,
+          "name": "AimTargetMaxDistance",
+          "kind": "FloatProperty",
+          "file_offset": 135,
+          "value": 20.0
+        }
+      },
+      {
+        "class": "ranger",
+        "xml_token": "balance",
+        "cooked_class": {
+          "export": 4519,
+          "name": "ClassType",
+          "kind": "ByteProperty",
+          "file_offset": 159,
+          "value": 4
+        },
+        "cooked_concept": {
+          "export": 4517,
+          "name": "PCClassConceptStat",
+          "kind": "ByteProperty",
+          "file_offset": 161,
+          "value": 14
+        },
+        "cooked_distance": {
+          "export": 4511,
+          "name": "AimTargetMaxDistance",
+          "kind": "FloatProperty",
+          "file_offset": 180,
+          "value": 28.0
+        }
+      },
+      {
+        "class": "mage",
+        "xml_token": "technique",
+        "cooked_class": {
+          "export": 4519,
+          "name": "ClassType",
+          "kind": "ByteProperty",
+          "file_offset": 204,
+          "value": 5
+        },
+        "cooked_concept": {
+          "export": 4517,
+          "name": "PCClassConceptStat",
+          "kind": "ByteProperty",
+          "file_offset": 206,
+          "value": 13
+        },
+        "cooked_distance": {
+          "export": 4511,
+          "name": "AimTargetMaxDistance",
+          "kind": "FloatProperty",
+          "file_offset": 237,
+          "value": 20.0
+        }
+      },
+      {
+        "class": "paladin",
+        "xml_token": "quickness",
+        "cooked_class": {
+          "export": 4519,
+          "name": "ClassType",
+          "kind": "ByteProperty",
+          "file_offset": 302,
+          "value": 7
+        },
+        "cooked_concept": {
+          "export": 4517,
+          "name": "PCClassConceptStat",
+          "kind": "ByteProperty",
+          "file_offset": 304,
+          "value": 15
+        },
+        "cooked_distance": {
+          "export": 4511,
+          "name": "AimTargetMaxDistance",
+          "kind": "FloatProperty",
+          "file_offset": 335,
+          "value": 20.0
+        }
+      }
+    ],
+    "concept_native_copy": [
+      {
+        "rva": "0x270cffc",
+        "bytes": "418b8c24f0000000",
+        "instruction": "mov ecx, dword ptr [r12 + 0xf0]"
+      },
+      {
+        "rva": "0x270d004",
+        "bytes": "e88752ddff",
+        "instruction": "call 0x24e2290"
+      },
+      {
+        "rva": "0x270d009",
+        "bytes": "488b742440",
+        "instruction": "mov rsi, qword ptr [rsp + 0x40]"
+      },
+      {
+        "rva": "0x270d00e",
+        "bytes": "488b6c2438",
+        "instruction": "mov rbp, qword ptr [rsp + 0x38]"
+      },
+      {
+        "rva": "0x270d013",
+        "bytes": "488b5c2430",
+        "instruction": "mov rbx, qword ptr [rsp + 0x30]"
+      },
+      {
+        "rva": "0x270d018",
+        "bytes": "884736",
+        "instruction": "mov byte ptr [rdi + 0x36], al"
+      }
+    ],
+    "combat_gap": "The mapped client import stores the concept enum at record+0x36. Its stat value and role in combat derivation are not established by the write."
+  },
+  "common": {
+    "xml_parser_rva": "0x1a8c470",
+    "movement_xml_parser_rva": "0x1a504d0",
+    "movement_xml_member_offset": "0x8",
+    "native_fill_rva": "0x272cb70",
+    "fields": [
+      {
+        "field": "N_a",
+        "xml_name_rva": "0x1a8c4a1",
+        "record_offset": "0x78",
+        "data_instruction": {
+          "rva": "0x1a8c4e5",
+          "bytes": "f30f114b78",
+          "instruction": "movss dword ptr [rbx + 0x78], xmm1"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "N_spa",
+        "xml_name_rva": "0x1a8c4ee",
+        "record_offset": "0x80",
+        "data_instruction": {
+          "rva": "0x1a8c52b",
+          "bytes": "f30f118b80000000",
+          "instruction": "movss dword ptr [rbx + 0x80], xmm1"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "sprint_cost_per_sec",
+        "xml_name_rva": "0x1a8c537",
+        "record_offset": "0x88",
+        "data_instruction": {
+          "rva": "0x1a8c574",
+          "bytes": "f30f118b88000000",
+          "instruction": "movss dword ptr [rbx + 0x88], xmm1"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "energy_max_min",
+        "xml_name_rva": "0x1a8c580",
+        "record_offset": "0x90",
+        "data_instruction": {
+          "rva": "0x1a8c5b9",
+          "bytes": "898390000000",
+          "instruction": "mov dword ptr [rbx + 0x90], eax"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "energy_max_normal",
+        "xml_name_rva": "0x1a8c5c3",
+        "record_offset": "0x98",
+        "data_instruction": {
+          "rva": "0x1a8c5fc",
+          "bytes": "898398000000",
+          "instruction": "mov dword ptr [rbx + 0x98], eax"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "energy_max_max",
+        "xml_name_rva": "0x1a8c606",
+        "record_offset": "0xa0",
+        "data_instruction": {
+          "rva": "0x1a8c63f",
+          "bytes": "8983a0000000",
+          "instruction": "mov dword ptr [rbx + 0xa0], eax"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "energy_logoutinc_per_min",
+        "xml_name_rva": "0x1a8c649",
+        "record_offset": "0xa8",
+        "data_instruction": {
+          "rva": "0x1a8c686",
+          "bytes": "f30f118ba8000000",
+          "instruction": "movss dword ptr [rbx + 0xa8], xmm1"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "energy_logindec_per_min",
+        "xml_name_rva": "0x1a8c692",
+        "record_offset": "0xb0",
+        "data_instruction": {
+          "rva": "0x1a8c6cf",
+          "bytes": "f30f118bb0000000",
+          "instruction": "movss dword ptr [rbx + 0xb0], xmm1"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "energy_regen",
+        "xml_name_rva": "0x1a8c6db",
+        "record_offset": "0xb8",
+        "data_instruction": {
+          "rva": "0x1a8c718",
+          "bytes": "f30f118bb8000000",
+          "instruction": "movss dword ptr [rbx + 0xb8], xmm1"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "combat_energy_regen_ratio",
+        "xml_name_rva": "0x1a8c724",
+        "record_offset": "0xc0",
+        "data_instruction": {
+          "rva": "0x1a8c761",
+          "bytes": "f30f118bc0000000",
+          "instruction": "movss dword ptr [rbx + 0xc0], xmm1"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "energy_regen_period",
+        "xml_name_rva": "0x1a8c76d",
+        "record_offset": "0xc8",
+        "data_instruction": {
+          "rva": "0x1a8c7aa",
+          "bytes": "f30f118bc8000000",
+          "instruction": "movss dword ptr [rbx + 0xc8], xmm1"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "miss_chance_cap",
+        "xml_name_rva": "0x1a8c7b6",
+        "record_offset": "0xd0",
+        "data_instruction": {
+          "rva": "0x1a8c7f3",
+          "bytes": "f30f118bd0000000",
+          "instruction": "movss dword ptr [rbx + 0xd0], xmm1"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "grade_ability",
+        "xml_name_rva": "0x1a8c7ff",
+        "record_offset": "0xd8",
+        "data_instruction": {
+          "rva": "0x1a8c83c",
+          "bytes": "f30f118bd8000000",
+          "instruction": "movss dword ptr [rbx + 0xd8], xmm1"
+        },
+        "xml_values": {
+          "common": "55"
+        }
+      },
+      {
+        "field": "combatReleaseTime",
+        "xml_name_rva": "0x1a8c848",
+        "record_offset": "0xe0",
+        "data_instruction": {
+          "rva": "0x1a8c881",
+          "bytes": "8983e0000000",
+          "instruction": "mov dword ptr [rbx + 0xe0], eax"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "skilldeck_swap_time",
+        "xml_name_rva": "0x1a8c88b",
+        "record_offset": "0xe8",
+        "data_instruction": {
+          "rva": "0x1a8c8c4",
+          "bytes": "8983e8000000",
+          "instruction": "mov dword ptr [rbx + 0xe8], eax"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "pc_max_level",
+        "xml_name_rva": "0x1a8c8ce",
+        "record_offset": "0xf0",
+        "data_instruction": {
+          "rva": "0x1a8c907",
+          "bytes": "8983f0000000",
+          "instruction": "mov dword ptr [rbx + 0xf0], eax"
+        },
+        "xml_values": {
+          "common": "50"
+        }
+      },
+      {
+        "field": "lumena_party_summon",
+        "xml_name_rva": "0x1a8c911",
+        "record_offset": "0xf8",
+        "data_instruction": {
+          "rva": "0x1a8c94a",
+          "bytes": "8983f8000000",
+          "instruction": "mov dword ptr [rbx + 0xf8], eax"
+        },
+        "xml_values": {
+          "common": "10"
+        }
+      },
+      {
+        "field": "pc_level_visible_TOD",
+        "xml_name_rva": "0x1a8c954",
+        "record_offset": "0x100",
+        "data_instruction": {
+          "rva": "0x1a8c98d",
+          "bytes": "898300010000",
+          "instruction": "mov dword ptr [rbx + 0x100], eax"
+        },
+        "xml_values": {
+          "common": "11"
+        }
+      },
+      {
+        "field": "dungeonpartyposition_tanker",
+        "xml_name_rva": "0x1a8c997",
+        "record_offset": "0x108",
+        "data_instruction": {
+          "rva": "0x1a8c9a9",
+          "bytes": "488d9308010000",
+          "instruction": "lea rdx, [rbx + 0x108]"
+        },
+        "xml_values": {
+          "common": "guardian"
+        }
+      },
+      {
+        "field": "dungeonpartyposition_dealer",
+        "xml_name_rva": "0x1a8c9c6",
+        "record_offset": "0x12c",
+        "data_instruction": {
+          "rva": "0x1a8c9d8",
+          "bytes": "488d932c010000",
+          "instruction": "lea rdx, [rbx + 0x12c]"
+        },
+        "xml_values": {
+          "common": "guardian berserker ranger mage paladin assassin mystic"
+        }
+      },
+      {
+        "field": "dungeonpartyposition_healer",
+        "xml_name_rva": "0x1a8c9f5",
+        "record_offset": "0x150",
+        "data_instruction": {
+          "rva": "0x1a8ca07",
+          "bytes": "488d9350010000",
+          "instruction": "lea rdx, [rbx + 0x150]"
+        },
+        "xml_values": {
+          "common": "paladin mystic"
+        }
+      },
+      {
+        "field": "dungeonparty_base_position_tanker",
+        "xml_name_rva": "0x1a8ca24",
+        "record_offset": "0x174",
+        "data_instruction": {
+          "rva": "0x1a8ca36",
+          "bytes": "488d9374010000",
+          "instruction": "lea rdx, [rbx + 0x174]"
+        },
+        "xml_values": {
+          "common": "guardian"
+        }
+      },
+      {
+        "field": "dungeonparty_base_position_dealer",
+        "xml_name_rva": "0x1a8ca53",
+        "record_offset": "0x198",
+        "data_instruction": {
+          "rva": "0x1a8ca65",
+          "bytes": "488d9398010000",
+          "instruction": "lea rdx, [rbx + 0x198]"
+        },
+        "xml_values": {
+          "common": "berserker ranger mage assassin"
+        }
+      },
+      {
+        "field": "dungeonparty_base_position_healer",
+        "xml_name_rva": "0x1a8ca82",
+        "record_offset": "0x1bc",
+        "data_instruction": {
+          "rva": "0x1a8ca94",
+          "bytes": "488d93bc010000",
+          "instruction": "lea rdx, [rbx + 0x1bc]"
+        },
+        "xml_values": {
+          "common": "paladin mystic"
+        }
+      },
+      {
+        "field": "dungeonpartybalance",
+        "xml_name_rva": "0x1a8cab1",
+        "record_offset": "0x1e0",
+        "data_instruction": {
+          "rva": "0x1a8cac3",
+          "bytes": "488d93e0010000",
+          "instruction": "lea rdx, [rbx + 0x1e0]"
+        },
+        "xml_values": {
+          "common": "1 1 3"
+        }
+      },
+      {
+        "field": "normalraidpartybalance",
+        "xml_name_rva": "0x1a8cae0",
+        "record_offset": "0x204",
+        "data_instruction": {
+          "rva": "0x1a8caf2",
+          "bytes": "488d9304020000",
+          "instruction": "lea rdx, [rbx + 0x204]"
+        },
+        "xml_values": {
+          "common": "2 2 6"
+        }
+      },
+      {
+        "field": "teleport_dungeon_entrance",
+        "xml_name_rva": "0x1a8cb0f",
+        "record_offset": "0x228",
+        "data_instruction": {
+          "rva": "0x1a8cb21",
+          "bytes": "488d9328020000",
+          "instruction": "lea rdx, [rbx + 0x228]"
+        },
+        "xml_values": {
+          "common": "true"
+        }
+      },
+      {
+        "field": "lumena_dungeon_entrance",
+        "xml_name_rva": "0x1a8cb3e",
+        "record_offset": "0x230",
+        "data_instruction": {
+          "rva": "0x1a8cb77",
+          "bytes": "898330020000",
+          "instruction": "mov dword ptr [rbx + 0x230], eax"
+        },
+        "xml_values": {
+          "common": "10"
+        }
+      },
+      {
+        "field": "max_sp_level",
+        "xml_name_rva": "0x1a8cb81",
+        "record_offset": "0x238",
+        "data_instruction": {
+          "rva": "0x1a8cbba",
+          "bytes": "898338020000",
+          "instruction": "mov dword ptr [rbx + 0x238], eax"
+        },
+        "xml_values": {
+          "common": "20"
+        }
+      },
+      {
+        "field": "default_companion_slot",
+        "xml_name_rva": "0x1a8cbc4",
+        "record_offset": "0x240",
+        "data_instruction": {
+          "rva": "0x1a8cbfd",
+          "bytes": "898340020000",
+          "instruction": "mov dword ptr [rbx + 0x240], eax"
+        },
+        "xml_values": {
+          "common": "40"
+        }
+      },
+      {
+        "field": "max_sp",
+        "xml_name_rva": "0x1a8cc07",
+        "record_offset": "0x248",
+        "data_instruction": {
+          "rva": "0x1a8cc40",
+          "bytes": "898348020000",
+          "instruction": "mov dword ptr [rbx + 0x248], eax"
+        },
+        "xml_values": {
+          "common": "344"
+        }
+      },
+      {
+        "field": "basic_character_slot_count",
+        "xml_name_rva": "0x1a8cc4a",
+        "record_offset": "0x250",
+        "data_instruction": {
+          "rva": "0x1a8cc83",
+          "bytes": "898350020000",
+          "instruction": "mov dword ptr [rbx + 0x250], eax"
+        },
+        "xml_values": {
+          "common": "4"
+        }
+      },
+      {
+        "field": "expansion_character_slot_count",
+        "xml_name_rva": "0x1a8cc8d",
+        "record_offset": "0x258",
+        "data_instruction": {
+          "rva": "0x1a8ccc6",
+          "bytes": "898358020000",
+          "instruction": "mov dword ptr [rbx + 0x258], eax"
+        },
+        "xml_values": {
+          "common": "6"
+        }
+      },
+      {
+        "field": "full_character_slot_count",
+        "xml_name_rva": "0x1a8ccd0",
+        "record_offset": "0x260",
+        "data_instruction": {
+          "rva": "0x1a8cd09",
+          "bytes": "898360020000",
+          "instruction": "mov dword ptr [rbx + 0x260], eax"
+        },
+        "xml_values": {
+          "common": "10"
+        }
+      },
+      {
+        "field": "stance_swap_play_time",
+        "xml_name_rva": "0x1a8cd13",
+        "record_offset": "0x268",
+        "data_instruction": {
+          "rva": "0x1a8cd50",
+          "bytes": "f30f118b68020000",
+          "instruction": "movss dword ptr [rbx + 0x268], xmm1"
+        },
+        "xml_values": {
+          "common": "0.5"
+        }
+      },
+      {
+        "field": "stance_chain_state_abnormal",
+        "xml_name_rva": "0x1a8cd5c",
+        "record_offset": "0x270",
+        "data_instruction": {
+          "rva": "0x1a8cd9f",
+          "bytes": "898370020000",
+          "instruction": "mov dword ptr [rbx + 0x270], eax"
+        },
+        "xml_values": {
+          "common": "PC_Stance_Change_Start"
+        }
+      },
+      {
+        "field": "tutorial_apply_build",
+        "xml_name_rva": "0x1a8cda9",
+        "record_offset": "0x278",
+        "data_instruction": {
+          "rva": "0x1a8cdc0",
+          "bytes": "488d9378020000",
+          "instruction": "lea rdx, [rbx + 0x278]"
+        },
+        "xml_values": {
+          "common": "true"
+        }
+      },
+      {
+        "field": "abnormal_status_in_equip_state_advanced_level",
+        "xml_name_rva": "0x1a8cddd",
+        "record_offset": "0x280",
+        "data_instruction": {
+          "rva": "0x1a8ce16",
+          "bytes": "898380020000",
+          "instruction": "mov dword ptr [rbx + 0x280], eax"
+        },
+        "xml_values": {
+          "common": null
+        }
+      },
+      {
+        "field": "QTE_Action_bar_Slot_Becoming_Time",
+        "xml_name_rva": "0x1a8ce20",
+        "record_offset": "0x288",
+        "data_instruction": {
+          "rva": "0x1a8ce5d",
+          "bytes": "f30f118b88020000",
+          "instruction": "movss dword ptr [rbx + 0x288], xmm1"
+        },
+        "xml_values": {
+          "common": "0.2"
+        }
+      },
+      {
+        "field": "QTE_Action_bar_Slot_Delete_Time",
+        "xml_name_rva": "0x1a8ce69",
+        "record_offset": "0x290",
+        "data_instruction": {
+          "rva": "0x1a8cea6",
+          "bytes": "f30f118b90020000",
+          "instruction": "movss dword ptr [rbx + 0x290], xmm1"
+        },
+        "xml_values": {
+          "common": "0.1"
+        }
+      },
+      {
+        "field": "lumena_character_name_change",
+        "xml_name_rva": "0x1a8ceb2",
+        "record_offset": "0x298",
+        "data_instruction": {
+          "rva": "0x1a8ceeb",
+          "bytes": "898398020000",
+          "instruction": "mov dword ptr [rbx + 0x298], eax"
+        },
+        "xml_values": {
+          "common": "200"
+        }
+      }
+    ],
+    "movement_fields": [
+      {
+        "field": "run_forward_speed",
+        "xml_name_rva": "0x1a504fc",
+        "record_offset": "0x8",
+        "data_instruction": {
+          "rva": "0x1a50540",
+          "bytes": "f30f114b08",
+          "instruction": "movss dword ptr [rbx + 8], xmm1"
+        },
+        "xml_values": {
+          "common": "6.3"
+        }
+      },
+      {
+        "field": "run_backward_speed",
+        "xml_name_rva": "0x1a50549",
+        "record_offset": "0x10",
+        "data_instruction": {
+          "rva": "0x1a50583",
+          "bytes": "f30f114b10",
+          "instruction": "movss dword ptr [rbx + 0x10], xmm1"
+        },
+        "xml_values": {
+          "common": "3.78"
+        }
+      },
+      {
+        "field": "walk_forward_speed",
+        "xml_name_rva": "0x1a5058c",
+        "record_offset": "0x18",
+        "data_instruction": {
+          "rva": "0x1a505c6",
+          "bytes": "f30f114b18",
+          "instruction": "movss dword ptr [rbx + 0x18], xmm1"
+        },
+        "xml_values": {
+          "common": "1.575"
+        }
+      },
+      {
+        "field": "walk_backward_speed",
+        "xml_name_rva": "0x1a505cf",
+        "record_offset": "0x20",
+        "data_instruction": {
+          "rva": "0x1a50609",
+          "bytes": "f30f114b20",
+          "instruction": "movss dword ptr [rbx + 0x20], xmm1"
+        },
+        "xml_values": {
+          "common": "0.945"
+        }
+      },
+      {
+        "field": "full_run_forward_speed",
+        "xml_name_rva": "0x1a50612",
+        "record_offset": "0x28",
+        "data_instruction": {
+          "rva": "0x1a5064c",
+          "bytes": "f30f114b28",
+          "instruction": "movss dword ptr [rbx + 0x28], xmm1"
+        },
+        "xml_values": {
+          "common": "9"
+        }
+      },
+      {
+        "field": "jump_ability",
+        "xml_name_rva": "0x1a50655",
+        "record_offset": "0x30",
+        "data_instruction": {
+          "rva": "0x1a5068f",
+          "bytes": "f30f114b30",
+          "instruction": "movss dword ptr [rbx + 0x30], xmm1"
+        },
+        "xml_values": {
+          "common": "2"
+        }
+      },
+      {
+        "field": "max_step_height",
+        "xml_name_rva": "0x1a50698",
+        "record_offset": "0x38",
+        "data_instruction": {
+          "rva": "0x1a506d2",
+          "bytes": "f30f114b38",
+          "instruction": "movss dword ptr [rbx + 0x38], xmm1"
+        },
+        "xml_values": {
+          "common": "12"
+        }
+      },
+      {
+        "field": "swim_forward_speed",
+        "xml_name_rva": "0x1a506db",
+        "record_offset": "0x40",
+        "data_instruction": {
+          "rva": "0x1a50715",
+          "bytes": "f30f114b40",
+          "instruction": "movss dword ptr [rbx + 0x40], xmm1"
+        },
+        "xml_values": {
+          "common": "4"
+        }
+      },
+      {
+        "field": "swim_backward_speed",
+        "xml_name_rva": "0x1a5071e",
+        "record_offset": "0x48",
+        "data_instruction": {
+          "rva": "0x1a50758",
+          "bytes": "f30f114b48",
+          "instruction": "movss dword ptr [rbx + 0x48], xmm1"
+        },
+        "xml_values": {
+          "common": "2.4"
+        }
+      },
+      {
+        "field": "spirit_run_forward_speed",
+        "xml_name_rva": "0x1a50761",
+        "record_offset": "0x50",
+        "data_instruction": {
+          "rva": "0x1a5079b",
+          "bytes": "f30f114b50",
+          "instruction": "movss dword ptr [rbx + 0x50], xmm1"
+        },
+        "xml_values": {
+          "common": "8"
+        }
+      },
+      {
+        "field": "spirit_run_backward_speed",
+        "xml_name_rva": "0x1a507a4",
+        "record_offset": "0x58",
+        "data_instruction": {
+          "rva": "0x1a507de",
+          "bytes": "f30f114b58",
+          "instruction": "movss dword ptr [rbx + 0x58], xmm1"
+        },
+        "xml_values": {
+          "common": "3.78"
+        }
+      },
+      {
+        "field": "flying_forward_speed",
+        "xml_name_rva": "0x1a507e7",
+        "record_offset": "0x60",
+        "data_instruction": {
+          "rva": "0x1a50821",
+          "bytes": "f30f114b60",
+          "instruction": "movss dword ptr [rbx + 0x60], xmm1"
+        },
+        "xml_values": {
+          "common": "6.3"
+        }
+      },
+      {
+        "field": "flying_backward_speed",
+        "xml_name_rva": "0x1a5082a",
+        "record_offset": "0x68",
+        "data_instruction": {
+          "rva": "0x1a50864",
+          "bytes": "f30f114b68",
+          "instruction": "movss dword ptr [rbx + 0x68], xmm1"
+        },
+        "xml_values": {
+          "common": "3.78"
+        }
+      }
+    ],
+    "reads": [
+      {
+        "field": "run_forward_speed",
+        "offset": "0x10",
+        "source_instruction": {
+          "rva": "0x272cbac",
+          "bytes": "8b4210",
+          "instruction": "mov eax, dword ptr [rdx + 0x10]"
+        }
+      },
+      {
+        "field": "run_backward_speed",
+        "offset": "0x18",
+        "source_instruction": {
+          "rva": "0x272cbb2",
+          "bytes": "8b4218",
+          "instruction": "mov eax, dword ptr [rdx + 0x18]"
+        }
+      },
+      {
+        "field": "walk_forward_speed",
+        "offset": "0x20",
+        "source_instruction": {
+          "rva": "0x272cbb8",
+          "bytes": "8b4220",
+          "instruction": "mov eax, dword ptr [rdx + 0x20]"
+        }
+      },
+      {
+        "field": "walk_backward_speed",
+        "offset": "0x28",
+        "source_instruction": {
+          "rva": "0x272cbbe",
+          "bytes": "8b4228",
+          "instruction": "mov eax, dword ptr [rdx + 0x28]"
+        }
+      },
+      {
+        "field": "full_run_forward_speed",
+        "offset": "0x30",
+        "source_instruction": {
+          "rva": "0x272cbc4",
+          "bytes": "8b4230",
+          "instruction": "mov eax, dword ptr [rdx + 0x30]"
+        }
+      },
+      {
+        "field": "swim_forward_speed",
+        "offset": "0x48",
+        "source_instruction": {
+          "rva": "0x272cbca",
+          "bytes": "8b4248",
+          "instruction": "mov eax, dword ptr [rdx + 0x48]"
+        }
+      },
+      {
+        "field": "swim_backward_speed",
+        "offset": "0x50",
+        "source_instruction": {
+          "rva": "0x272cbd0",
+          "bytes": "8b4250",
+          "instruction": "mov eax, dword ptr [rdx + 0x50]"
+        }
+      },
+      {
+        "field": "flying_forward_speed",
+        "offset": "0x68",
+        "source_instruction": {
+          "rva": "0x272cbd6",
+          "bytes": "8b4268",
+          "instruction": "mov eax, dword ptr [rdx + 0x68]"
+        }
+      },
+      {
+        "field": "flying_backward_speed",
+        "offset": "0x70",
+        "source_instruction": {
+          "rva": "0x272cbdc",
+          "bytes": "8b4270",
+          "instruction": "mov eax, dword ptr [rdx + 0x70]"
+        }
+      },
+      {
+        "field": "jump_ability",
+        "offset": "0x38",
+        "source_instruction": {
+          "rva": "0x272cbe2",
+          "bytes": "8b4238",
+          "instruction": "mov eax, dword ptr [rdx + 0x38]"
+        }
+      },
+      {
+        "field": "max_step_height",
+        "offset": "0x40",
+        "source_instruction": {
+          "rva": "0x272cbe8",
+          "bytes": "8b4240",
+          "instruction": "mov eax, dword ptr [rdx + 0x40]"
+        }
+      },
+      {
+        "field": "grade_ability",
+        "offset": "0xd8",
+        "source_instruction": {
+          "rva": "0x272cbee",
+          "bytes": "8b82d8000000",
+          "instruction": "mov eax, dword ptr [rdx + 0xd8]"
+        }
+      },
+      {
+        "field": "lumena_party_summon",
+        "offset": "0xf8",
+        "source_instruction": {
+          "rva": "0x272cbf7",
+          "bytes": "8b82f8000000",
+          "instruction": "mov eax, dword ptr [rdx + 0xf8]"
+        }
+      },
+      {
+        "field": "pc_level_visible_TOD",
+        "offset": "0x100",
+        "source_instruction": {
+          "rva": "0x272cc00",
+          "bytes": "8b8200010000",
+          "instruction": "mov eax, dword ptr [rdx + 0x100]"
+        }
+      },
+      {
+        "field": "pc_max_level",
+        "offset": "0xf0",
+        "source_instruction": {
+          "rva": "0x272cc09",
+          "bytes": "8b82f0000000",
+          "instruction": "mov eax, dword ptr [rdx + 0xf0]"
+        }
+      },
+      {
+        "field": "lumena_dungeon_entrance",
+        "offset": "0x230",
+        "source_instruction": {
+          "rva": "0x272cc12",
+          "bytes": "8b8230020000",
+          "instruction": "mov eax, dword ptr [rdx + 0x230]"
+        }
+      },
+      {
+        "field": "max_sp_level",
+        "offset": "0x238",
+        "source_instruction": {
+          "rva": "0x272cc1b",
+          "bytes": "8b8238020000",
+          "instruction": "mov eax, dword ptr [rdx + 0x238]"
+        }
+      },
+      {
+        "field": "default_companion_slot",
+        "offset": "0x240",
+        "source_instruction": {
+          "rva": "0x272cc24",
+          "bytes": "8b8240020000",
+          "instruction": "mov eax, dword ptr [rdx + 0x240]"
+        }
+      },
+      {
+        "field": "QTE_Action_bar_Slot_Becoming_Time",
+        "offset": "0x288",
+        "source_instruction": {
+          "rva": "0x272cc2d",
+          "bytes": "8b8288020000",
+          "instruction": "mov eax, dword ptr [rdx + 0x288]"
+        }
+      },
+      {
+        "field": "QTE_Action_bar_Slot_Delete_Time",
+        "offset": "0x290",
+        "source_instruction": {
+          "rva": "0x272cc39",
+          "bytes": "8b8290020000",
+          "instruction": "mov eax, dword ptr [rdx + 0x290]"
+        }
+      },
+      {
+        "field": "dungeonparty_base_position_dealer",
+        "offset": "0x198",
+        "source_instruction": {
+          "rva": "0x272cd08",
+          "bytes": "498d9798010000",
+          "instruction": "lea rdx, [r15 + 0x198]"
+        }
+      },
+      {
+        "field": "dungeonparty_base_position_healer",
+        "offset": "0x1bc",
+        "source_instruction": {
+          "rva": "0x272cdbd",
+          "bytes": "498d97bc010000",
+          "instruction": "lea rdx, [r15 + 0x1bc]"
+        }
+      },
+      {
+        "field": "dungeonpartyposition_tanker",
+        "offset": "0x108",
+        "source_instruction": {
+          "rva": "0x272ce78",
+          "bytes": "498d9708010000",
+          "instruction": "lea rdx, [r15 + 0x108]"
+        }
+      },
+      {
+        "field": "dungeonpartyposition_dealer",
+        "offset": "0x12c",
+        "source_instruction": {
+          "rva": "0x272cf2d",
+          "bytes": "498d972c010000",
+          "instruction": "lea rdx, [r15 + 0x12c]"
+        }
+      },
+      {
+        "field": "dungeonpartyposition_healer",
+        "offset": "0x150",
+        "source_instruction": {
+          "rva": "0x272cfe8",
+          "bytes": "498d9750010000",
+          "instruction": "lea rdx, [r15 + 0x150]"
+        }
+      },
+      {
+        "field": "full_character_slot_count",
+        "offset": "0x260",
+        "source_instruction": {
+          "rva": "0x272d09a",
+          "bytes": "418b8760020000",
+          "instruction": "mov eax, dword ptr [r15 + 0x260]"
+        }
+      },
+      {
+        "field": "basic_character_slot_count",
+        "offset": "0x250",
+        "source_instruction": {
+          "rva": "0x272d0a4",
+          "bytes": "418b8750020000",
+          "instruction": "mov eax, dword ptr [r15 + 0x250]"
+        }
+      },
+      {
+        "field": "lumena_character_name_change",
+        "offset": "0x298",
+        "source_instruction": {
+          "rva": "0x272d0b1",
+          "bytes": "418b8798020000",
+          "instruction": "mov eax, dword ptr [r15 + 0x298]"
+        }
+      }
+    ],
+    "gap": "Field presence in XML and direct consumption by this particular importer are separate. Other readers are not excluded."
+  }
+}

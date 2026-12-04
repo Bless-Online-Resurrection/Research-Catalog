@@ -1,0 +1,281 @@
+{
+  "source": {
+    "title": "Bless Online Mascu Playthrough #4 - Son of the Winter Hawk (Chapter 4)",
+    "author": "Lyneaor",
+    "url": "https://www.youtube.com/watch?v=FI503O7wcvs&t=1753s",
+    "upload_date": "2019-08-29",
+    "period": "Final public Steam service window. Executable ID is not displayed."
+  },
+  "character": {
+    "name": "Lyneaor",
+    "class": "Paladin",
+    "race": "Mascu"
+  },
+  "level_13_crossfade_before_item_sequence": {
+    "gear_score_before_and_after": 1018,
+    "before_seconds": 1751,
+    "crossfade_seconds": 1752.4,
+    "after_seconds": 1753,
+    "maximum_health": [
+      3600,
+      6600
+    ],
+    "maximum_mana": [
+      448,
+      448
+    ],
+    "limits": "The earlier street and later indoor inventory overlap in a video crossfade. The later chat has purchases but the first equip occurs later. The source of the +3000 difference and the elapsed in-game interval are unknown.",
+    "image": {
+      "file": "paladin-level13-final-hp-crossfade.jpg",
+      "sha256": "c42057ec6d4dd3499093bd50bc5267ff0ad69fb9a9625f669fa68ba64cac8d38"
+    }
+  },
+  "level_13_item_sequence": {
+    "before": {
+      "seconds": 1753,
+      "gear_score": 1018,
+      "maximum_health": 6600,
+      "maximum_mana": 448
+    },
+    "steps": [
+      {
+        "slot": "Head",
+        "name": "Prowler's Bandana of Faith",
+        "seconds": 1756,
+        "gear_score": 1155,
+        "printed_item_deltas": {
+          "Physical Defense": 122,
+          "Strength": 7,
+          "Wisdom": 7,
+          "Vitality": 7
+        },
+        "maximum_health": 6775,
+        "maximum_mana": 462,
+        "hp_delta": 175,
+        "mana_delta": 14
+      },
+      {
+        "slot": "Shoulder",
+        "name": "Bloodbinder's Mantle of the Bachelor",
+        "seconds": 1759,
+        "gear_score": 1269,
+        "printed_item_deltas": {
+          "Physical Defense": 113,
+          "Strength": 6,
+          "Wisdom": 6,
+          "Vitality": 4
+        },
+        "maximum_health": 6875,
+        "maximum_mana": 476,
+        "hp_delta": 100,
+        "mana_delta": 14
+      },
+      {
+        "slot": "Chest",
+        "name": "Floorwing Breastplate of Rebuke",
+        "seconds": 1763,
+        "gear_score": 1346,
+        "printed_item_deltas": {
+          "Physical Defense": 54,
+          "Strength": 2,
+          "Wisdom": 2,
+          "Vitality": 2
+        },
+        "maximum_health": 6925,
+        "maximum_mana": 490,
+        "hp_delta": 50,
+        "mana_delta": 14
+      },
+      {
+        "slot": "Leg",
+        "name": "Rockpiece Greaves of the Bachelor",
+        "seconds": 1766,
+        "gear_score": 1422,
+        "printed_item_deltas": {
+          "Physical Defense": 51,
+          "Strength": 1,
+          "Wisdom": 1,
+          "Vitality": 2
+        },
+        "maximum_health": 6975,
+        "maximum_mana": 490,
+        "hp_delta": 50,
+        "mana_delta": 0
+      },
+      {
+        "slot": "Waist",
+        "name": "Harvester's Sash of the Pilgrim",
+        "seconds": 1768,
+        "gear_score": 1523,
+        "printed_item_deltas": {
+          "Physical Defense": 65,
+          "Strength": 5,
+          "Wisdom": 5,
+          "Vitality": 6
+        },
+        "maximum_health": 7125,
+        "maximum_mana": 504,
+        "hp_delta": 150,
+        "mana_delta": 14
+      },
+      {
+        "slot": "Hand",
+        "name": "Exploiter's Gloves of Wisdom",
+        "seconds": 1772,
+        "gear_score": 1647,
+        "printed_item_deltas": {
+          "Physical Defense": 75,
+          "Strength": 8,
+          "Wisdom": 8,
+          "Vitality": 5
+        },
+        "maximum_health": 7250,
+        "maximum_mana": 518,
+        "hp_delta": 125,
+        "mana_delta": 14
+      },
+      {
+        "slot": "Foot",
+        "name": "Bluffer's Sabatons of Enlightenment",
+        "seconds": 1775,
+        "gear_score": 1691,
+        "printed_item_deltas": {
+          "Physical Defense": 30,
+          "Strength": 1,
+          "Wisdom": 1,
+          "Vitality": 1
+        },
+        "maximum_health": 7275,
+        "maximum_mana": 532,
+        "hp_delta": 25,
+        "mana_delta": 14
+      }
+    ],
+    "image": {
+      "file": "paladin-level13-final-armor-steps.jpg",
+      "sha256": "904dd81a2efa6373acdd6d61689f3c9138a447d402913dce38194e503651d1a2"
+    },
+    "printed_total_vitality": 27,
+    "matches_25_hp_per_printed_vitality_in_each_step": true,
+    "measurements_scope": "Visual chat deltas and numeric HUD after each gear operation. No item delta line in these steps includes Intelligence or MaxMana. The total effect of current passives is not directly read."
+  },
+  "wisdom_to_mana_candidate": {
+    "cumulative_wisdom": [
+      0,
+      7,
+      13,
+      15,
+      16,
+      21,
+      29,
+      30
+    ],
+    "cumulative_mana": [
+      0,
+      14,
+      28,
+      42,
+      42,
+      56,
+      70,
+      84
+    ],
+    "cumulative_intelligence_equivalents": [
+      0,
+      1,
+      2,
+      3,
+      3,
+      4,
+      5,
+      6
+    ],
+    "formula": "MaxMP_after = 448 + 14 * (floor((W0 + deltaWisdom)/5) - floor(W0/5)) for the selected state",
+    "integer_W0_remainders_modulo_5_consistent_with_the_floor_model": [
+      0
+    ],
+    "tooltip_context_source": "paladin-maxmp-intelligence-tactic-evidence.json",
+    "armor_status_reference": {
+      "file": "AbnormalStatusInfo.xml",
+      "lines": [
+        23907,
+        23935
+      ],
+      "max_hp_mana_or_wisdom_effects": []
+    },
+    "limits": "Exact empirical fit under the tooltip rate of one fifth and the independently observed 14 MP per effective Intelligence. The on-screen active loadout and base Wisdom are not displayed here. The data do not identify the global rounding rule or which effect enables this conversion."
+  },
+  "grow_observations": [
+    {
+      "from": 12,
+      "to": 13,
+      "before_seconds": 1698.55,
+      "after_seconds": 1698.75,
+      "gear_score": 1018,
+      "health": [
+        3525,
+        3600
+      ],
+      "mana": [
+        420,
+        448
+      ],
+      "log": {
+        "Strength": 2,
+        "Agility": 1,
+        "Intelligence": 2,
+        "Wisdom": 2,
+        "Vitality": 3,
+        "Knowledge": 2
+      }
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "before_seconds": 1952,
+      "after_seconds": 1953,
+      "gear_score": 1691,
+      "health": [
+        7275,
+        7350
+      ],
+      "mana": [
+        532,
+        532
+      ],
+      "log": {
+        "Strength": 1,
+        "Wisdom": 2,
+        "Vitality": 3,
+        "Knowledge": 1
+      }
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "before_seconds": 2585,
+      "after_seconds": 2585.63,
+      "gear_score": 1780,
+      "health": [
+        7425,
+        7500
+      ],
+      "mana": [
+        518,
+        532
+      ],
+      "log": {
+        "Strength": 1,
+        "Agility": 1,
+        "Intelligence": 1,
+        "Wisdom": 2,
+        "Vitality": 3,
+        "Knowledge": 2
+      }
+    }
+  ],
+  "growth_image": {
+    "file": "paladin-final-level12-15-growth-frames.jpg",
+    "sha256": "e03115b006ab6728558789f35f81d234e63ac5b80038e1d0074dbf0f54b5a699"
+  }
+}

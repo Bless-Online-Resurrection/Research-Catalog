@@ -1,0 +1,161 @@
+{
+  "issues": [
+    975,
+    947
+  ],
+  "source": {
+    "video": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=775s",
+    "date": "2019-08-30",
+    "scope": "Позднее окно Steam. Точный хеш исходной сборки в самом ролике не показан.",
+    "segments": [
+      {
+        "file": "paladin-mp-ch5-700.ts",
+        "sha256": "de86e78a00b89f4dacbd795128983647624b6e72c72ed5db74821aee4b7d7aef"
+      },
+      {
+        "file": "paladin-mp-ch5-780.ts",
+        "sha256": "d3d4867444b013536dcc1128e9f3a25dec34ee603c2bee8f9d1e67da4f482fde"
+      }
+    ]
+  },
+  "defender": {
+    "name": "Lyneaor",
+    "class": "Paladin",
+    "level": 20,
+    "gear_score": 2393,
+    "active_tactic": 700010,
+    "hp_cap": 8000,
+    "shield": 11222003,
+    "shield_absorption_rating_from_shield": 43,
+    "scope": "43 в источнике предмета. Открытая панель полного рейтинга в бою не записана."
+  },
+  "direct_hp_controls": [
+    {
+      "scene": "Cave",
+      "second": 704.72,
+      "result": "shield",
+      "damage_taken": 46,
+      "hp_before": 6495,
+      "hp_after": 6449
+    },
+    {
+      "scene": "Cave",
+      "second": 705.93,
+      "result": "shield",
+      "damage_taken": 18,
+      "hp_before": 6449,
+      "hp_after": 6431
+    },
+    {
+      "scene": "Cave",
+      "second": 706.76,
+      "result": "ordinary",
+      "damage_taken": 264,
+      "hp_before": 6431,
+      "hp_after": 6167
+    },
+    {
+      "scene": "Cave",
+      "second": 707.88,
+      "result": "ordinary",
+      "damage_taken": 100,
+      "hp_before": 6167,
+      "hp_after": 6067
+    },
+    {
+      "scene": "Plagued Beast",
+      "second": 777.65,
+      "result": "shield",
+      "damage_taken": 35,
+      "hp_before": 8000,
+      "hp_after": 7965
+    },
+    {
+      "scene": "Plagued Beast",
+      "second": 783.95,
+      "result": "ordinary",
+      "damage_taken": 199,
+      "hp_before": 8000,
+      "hp_after": 7801
+    },
+    {
+      "scene": "Plagued Beast",
+      "second": 793.87,
+      "result": "shield",
+      "damage_taken": 35,
+      "hp_before": 8000,
+      "hp_after": 7965
+    },
+    {
+      "scene": "Plagued Beast",
+      "second": 795.61,
+      "result": "shield",
+      "damage_taken": 35,
+      "hp_before": 7965,
+      "hp_after": 7930
+    },
+    {
+      "scene": "Plagued Beast",
+      "second": 797.96,
+      "result": "shield",
+      "damage_taken": 35,
+      "hp_before": 7930,
+      "hp_after": 7895
+    }
+  ],
+  "matched_pair_hypothesis": {
+    "ordinary_to_blocked": [
+      [
+        264,
+        46
+      ],
+      [
+        100,
+        18
+      ],
+      [
+        199,
+        35
+      ]
+    ],
+    "remaining_fraction_nearest": [
+      "7/40",
+      "31/176"
+    ],
+    "absorption_percent_nearest": [
+      82.38636363636364,
+      82.5
+    ],
+    "point_82p5_reproduces_all": true,
+    "uniform_final_floor_on_visible_inputs_fits_all": false,
+    "limits": "Парность определяется по повторяемости отрядов и одиночному Plagued Beast, без серверных CID попаданий. В пещере два противника. Само видимое целое обычного урона также может быть уже округлено. Строгий порог 82,5% и вид округления оригинала из этого не следуют."
+  },
+  "steam_npc_identity": {
+    "npc_info_sha256": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+    "plagued_beast_candidates": [
+      220005,
+      220006,
+      220007
+    ],
+    "all_candidate_levels": 18,
+    "underground_cave_guard_candidates": [
+      220019,
+      220020
+    ],
+    "blood_alliance_captain_cid": 220004,
+    "scope": "Имя на экране допускает варианты, из видео нельзя установить SID и конкретную строку NPC."
+  },
+  "implementation_boundary": {
+    "installed_direct_block_reduce": 0,
+    "current_hero_shield_rating": 24,
+    "action": "Использовать наблюдение для контрольного входа на сопоставимом комплекте. Глобальный перевод BlockReduceRating→BlockReduce остаётся отдельной задачей."
+  },
+  "images": {
+    "file": "paladin-final-steam-block-losses-controls.png",
+    "sha256": "7273e91c1cd57213a85593d27e8a348452779b221a94a84477447ec154e9bac9"
+  },
+  "equipment_source": {
+    "file": "paladin-level18-20-final-steam-growth-and-gear-control.json",
+    "sha256": "3c719929856dfc2cb07c126242d83d2d6ca657f79e3b1e9f7beda2fe3658b1ae"
+  }
+}

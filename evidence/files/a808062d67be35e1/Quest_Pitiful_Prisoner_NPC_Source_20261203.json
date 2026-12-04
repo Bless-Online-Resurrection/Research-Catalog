@@ -1,0 +1,169 @@
+{
+  "quest_candidate": "22064 L08N040",
+  "npc": {
+    "giver": {
+      "id": 221538,
+      "code": "L08_AnOldWoman",
+      "name": "Pamela"
+    },
+    "target": {
+      "id": 221565,
+      "code": "L08_Gran_Prisoner",
+      "name": "Grandezza Prisoner"
+    }
+  },
+  "level_info_source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml",
+  "map_volume_source": "J:\\Relocated\\Artifacts\\Bless-M08-Mob-Balance-20261201\\L08-FACTORY-VOLUME-ACTOR-SOURCE-20261202.json",
+  "map_source_hashes": {
+    "J:\\Relocated\\Artifacts\\Bless-M08-Mob-Balance-20261201\\NPC-LEVELINFO-REFERENCES-20261202.json": "1f32039337b7fb1cb390e2e282f515b72e40c69713a22d8ba065e3206a15c8b9",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\client\\Steam-3910747\\BLGame\\CookedContent\\GameResource\\LV_L08_LD.umap": "db9cf269afc5824d796e0cd042a2bc066958feb815ef52757ae4a7b1218e84b5"
+  },
+  "level_records": [
+    {
+      "level": {
+        "level_id": "12270025",
+        "name": "L08_FC_S018",
+        "worldMap_type": "instantField",
+        "instant_field_code_name": "Bless_Field_L08_IN4",
+        "volume_field_code_name": "L08_Floreen",
+        "instant_field_stage_index": "1",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "L08_FloreenCastle_NPC_005"
+      },
+      "spawn": {
+        "objectType": "npc",
+        "name": "",
+        "spawnNpcType": "L08_Gran_Prisoner",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12270044",
+        "name": "L08_FloreenCastle",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "L08_Floreen",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "L08_FloreenCastle_NPC_005"
+      },
+      "spawn": {
+        "objectType": "npc",
+        "name": "",
+        "spawnNpcType": "L08_Gran_Prisoner",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "true",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    },
+    {
+      "level": {
+        "level_id": "12270044",
+        "name": "L08_FloreenCastle",
+        "worldMap_type": "field",
+        "field_code_name": "Bless_Field_Default",
+        "volume_field_code_name": "L08_Floreen",
+        "allspawn": "true",
+        "respawn": "true",
+        "hide_all_in_instance_field": "false",
+        "hide_all_in_phase_field": "false"
+      },
+      "territory": {
+        "territory": "L08_FloreenCastle_NPC_011"
+      },
+      "spawn": {
+        "objectType": "npc",
+        "name": "",
+        "spawnNpcType": "L08_AnOldWoman",
+        "except_from_allspawn": "false",
+        "pos_type": "random",
+        "count": "1",
+        "respawn_time": "30",
+        "hide_in_instance_field_spawn": "false",
+        "hide_in_phase_field_spawn": "false",
+        "share_HP": "false",
+        "HP_sharing_group_name": ""
+      }
+    }
+  ],
+  "volumes": [
+    {
+      "territory": "L08_FloreenCastle_NPC_011",
+      "volume_export": 1634,
+      "origin": [
+        36870.0,
+        -70550.0,
+        326.3998718261719
+      ],
+      "parsed_bytes": 1749,
+      "export_bytes": 1749,
+      "actors": [
+        {
+          "ref": 462,
+          "class": "BLNpcFactoryActor",
+          "fname_number": 17,
+          "location": [
+            36877.5,
+            -70542.5,
+            316.94580078125
+          ],
+          "rotation": null
+        }
+      ],
+      "levelinfo_references": []
+    },
+    {
+      "territory": "L08_FloreenCastle_NPC_005",
+      "volume_export": 1768,
+      "origin": [
+        36915.0,
+        -70155.0,
+        327.9998474121094
+      ],
+      "parsed_bytes": 2910,
+      "export_bytes": 2910,
+      "actors": [
+        {
+          "ref": 9,
+          "class": "BLNpcFactoryActor",
+          "fname_number": 1,
+          "location": [
+            36922.5,
+            -70147.5,
+            322.1164245605469
+          ],
+          "rotation": [
+            0,
+            11968,
+            0
+          ]
+        }
+      ],
+      "levelinfo_references": []
+    }
+  ],
+  "video_source": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\Quest_Pitiful_Prisoner_Mune_710_20261203.json",
+  "limits": "Каждая из двух областей содержит по одному привязанному BLNpcFactoryActor, но spawn pos_type=random; точный серверный выбор, фаза и преобразование координат не подтверждены. Для пленника field hide_in_instance_field_spawn=true, отдельная instantField стадия 1; не объединять как одновременные экземпляры. На видео ID и координаты не видны."
+}

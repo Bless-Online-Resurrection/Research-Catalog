@@ -1,0 +1,226 @@
+{
+  "scope": "Static comparison of exact Steam table and local installed commit, no gameplay",
+  "steam_build": 3910747,
+  "commit": "c73076809b27f093a0a07e936d46e75f4775f396",
+  "receipt": "J:/Relocated/Artifacts/Bless-Double-Slash-1013-20261123/release-c7307680/installed-receipt.json",
+  "variants": [
+    {
+      "cid": 1310030,
+      "stance": [
+        300010
+      ],
+      "slot": 311003,
+      "parent_slot": 311001,
+      "parent": "Mutilate",
+      "key": "T",
+      "pc": 5,
+      "source_line": 12870,
+      "qte_line": 24845,
+      "acquire_line": 27494,
+      "cost": 8,
+      "source_launch_ms": [
+        180.0,
+        457.0
+      ],
+      "local_default_impact_ms": [
+        180,
+        457
+      ]
+    },
+    {
+      "cid": 1310160,
+      "stance": [
+        300010
+      ],
+      "slot": 313002,
+      "parent_slot": 313001,
+      "parent": "Shadow Slash",
+      "key": "R",
+      "pc": 19,
+      "source_line": 13000,
+      "qte_line": 24878,
+      "acquire_line": 27508,
+      "cost": 4,
+      "source_launch_ms": [
+        180.0,
+        457.0
+      ],
+      "local_default_impact_ms": [
+        200
+      ]
+    },
+    {
+      "cid": 1310310,
+      "stance": [
+        300020
+      ],
+      "slot": 322003,
+      "parent_slot": 322001,
+      "parent": "Hack",
+      "key": "T",
+      "pc": 15,
+      "source_line": 13161,
+      "qte_line": 24913,
+      "acquire_line": 27504,
+      "cost": 11,
+      "source_launch_ms": [
+        180.0,
+        457.0
+      ],
+      "local_default_impact_ms": [
+        200
+      ]
+    },
+    {
+      "cid": 1310670,
+      "stance": [
+        300040,
+        300060
+      ],
+      "slot": 341004,
+      "parent_slot": 341001,
+      "parent": "Venomous Strike",
+      "key": "Y",
+      "pc": 32,
+      "source_line": 13538,
+      "qte_line": 24999,
+      "acquire_line": 27521,
+      "cost": 4,
+      "source_launch_ms": [
+        180.0,
+        457.0
+      ],
+      "local_default_impact_ms": [
+        200
+      ]
+    }
+  ],
+  "archived": {
+    "url": "https://www.youtube.com/watch?v=ObcI1luEnb0&t=50s",
+    "date": "2018-09-22",
+    "scope": "historical Western Steam, exact build unresolved",
+    "mixed_pair": [
+      2268,
+      1115
+    ],
+    "delay_ms": 300
+  },
+  "old_variant": {
+    "cid": 320020,
+    "stance_refs": [],
+    "xml_line": 2603,
+    "cost": 35,
+    "source_launch_ms": [
+      180.0,
+      457.0
+    ],
+    "local_default_impact_ms": null
+  },
+  "rank_resources": {
+    "source_rows": [
+      50085,
+      50120,
+      50640,
+      50675,
+      51915,
+      51950
+    ],
+    "haste_status": {
+      "ids": [
+        321368,
+        321369,
+        321370,
+        321371,
+        321372
+      ],
+      "type": "haste_rating",
+      "duration": 5,
+      "rank_increments": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "status_xml_line": 43889,
+      "local_timing_input": "haste"
+    },
+    "sp_cap": 20,
+    "fifth_rank_sp": 40
+  },
+  "chain_scope": "In local Arena the missed set includes MISS/DODGE and removes targets present in any non-missed result.",
+  "coverage": {
+    "source": 56,
+    "before": 29,
+    "now": 30,
+    "assassin_source": 22,
+    "assassin_now": 1,
+    "still_one_impact": [
+      210970,
+      211160,
+      401253,
+      405020,
+      405050,
+      1310020,
+      1310040,
+      1310110,
+      1310130,
+      1310150,
+      1310160,
+      1310230,
+      1310290,
+      1310300,
+      1310310,
+      1310410,
+      1310540,
+      1310590,
+      1310620,
+      1310630,
+      1310650,
+      1310670,
+      1310780,
+      1310830,
+      1310870,
+      1311030
+    ],
+    "baseline_file": "steam-3910747-stance-multi-impact-coverage-66af41de.json"
+  },
+  "static_example": {
+    "W": 34,
+    "FP": 98,
+    "PC": 50,
+    "Armor": 128,
+    "chain_percent": 20,
+    "raw": 27.22,
+    "full_hp_each": 31,
+    "full_total_hp": 62,
+    "old_total_hp": 31,
+    "half_per_hit_hp": 16,
+    "rank4_left_raw": 31.064,
+    "rank4_left_full_hp_each": 36,
+    "at_direct_haste_20_percent_ms": [
+      150,
+      381
+    ],
+    "rank4_right_malevolence_examples": {
+      "1310030": [
+        50,
+        42,
+        50,
+        58
+      ],
+      "1310670_now": [
+        50,
+        46,
+        54
+      ],
+      "1310670_two_hits_candidate": [
+        50,
+        46,
+        54,
+        62
+      ]
+    }
+  },
+  "receipt_sha256": "3fc34f1de58a87f586b52614d12e8e4220faa7f53ef20bc79707d49ac7e16f57"
+}

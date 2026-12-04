@@ -1,0 +1,657 @@
+{
+  "issue": 1013,
+  "target_build": 3910747,
+  "scope": "Maximum and current HP during normal stat changes, growth events and separately scoped effects.",
+  "paladin_equipment": {
+    "source": "https://www.youtube.com/watch?v=FI503O7wcvs&t=1753s",
+    "class": "Paladin",
+    "actor": "Lyneaor",
+    "level": 13,
+    "captured_window": "Final public Steam window; exact executable ID not in frames.",
+    "source_measurements": "paladin-level13-final-armor-wisdom-mana-control.json",
+    "source_sheet": "paladin-level13-final-armor-steps.jpg",
+    "source_sheet_sha256": "904dd81a2efa6373acdd6d61689f3c9138a447d402913dce38194e503651d1a2",
+    "enlarged_hud_sheet": "paladin-level13-final-equipment-current-hp-numbers.png",
+    "enlarged_hud_sheet_sha256": "f1cda66bc653df40f4a441ebfe607a7d05c3983a96a00acc1eb482e3f01ffec6",
+    "hypothesis": "Current HP changes only by floor(MaxHP/100) per passive tick and the alternative instant equip policy. Enumerate up to eight total ticks in each interval (2–4 video seconds). No damage or separate healing is visible in these clips. Rounding alternatives apply only at the equipment transition.",
+    "fits": {
+      "absolute": 7,
+      "missing": 0,
+      "ratio_floor": 0,
+      "ratio_nearest": 0,
+      "ratio_ceil": 0
+    },
+    "total_ticks_matching_current_hp_preservation": 22,
+    "total_sample_span_video_seconds": 22,
+    "rows": [
+      {
+        "interval_video_seconds": [
+          1753,
+          1756
+        ],
+        "equipped": "Prowler’s Bandana of Faith",
+        "new_gear_score": 1155,
+        "current_hp_before_after": [
+          4920,
+          5120
+        ],
+        "max_hp_before_after": [
+          6600,
+          6775
+        ],
+        "candidate_passive_hp_tick_before_after": [
+          66,
+          67
+        ],
+        "observed_current_hp_delta": 200,
+        "policies": {
+          "absolute": {
+            "exact_tick_pairs_before_after": [
+              [
+                1,
+                2
+              ]
+            ],
+            "nearest_miss_hp": 0
+          },
+          "missing": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 25
+          },
+          "ratio_floor": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 2
+          },
+          "ratio_nearest": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 2
+          },
+          "ratio_ceil": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 1
+          }
+        }
+      },
+      {
+        "interval_video_seconds": [
+          1756,
+          1759
+        ],
+        "equipped": "Bloodbinder’s Mantle of the Bachelor",
+        "new_gear_score": 1269,
+        "current_hp_before_after": [
+          5120,
+          5322
+        ],
+        "max_hp_before_after": [
+          6775,
+          6875
+        ],
+        "candidate_passive_hp_tick_before_after": [
+          67,
+          68
+        ],
+        "observed_current_hp_delta": 202,
+        "policies": {
+          "absolute": {
+            "exact_tick_pairs_before_after": [
+              [
+                2,
+                1
+              ]
+            ],
+            "nearest_miss_hp": 0
+          },
+          "missing": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 32
+          },
+          "ratio_floor": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 9
+          },
+          "ratio_nearest": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 10
+          },
+          "ratio_ceil": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 10
+          }
+        }
+      },
+      {
+        "interval_video_seconds": [
+          1759,
+          1763
+        ],
+        "equipped": "Floorwing Breastplate of Rebuke",
+        "new_gear_score": 1346,
+        "current_hp_before_after": [
+          5322,
+          5596
+        ],
+        "max_hp_before_after": [
+          6875,
+          6925
+        ],
+        "candidate_passive_hp_tick_before_after": [
+          68,
+          69
+        ],
+        "observed_current_hp_delta": 274,
+        "policies": {
+          "absolute": {
+            "exact_tick_pairs_before_after": [
+              [
+                2,
+                2
+              ]
+            ],
+            "nearest_miss_hp": 0
+          },
+          "missing": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 17
+          },
+          "ratio_floor": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 29
+          },
+          "ratio_nearest": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 28
+          },
+          "ratio_ceil": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 28
+          }
+        }
+      },
+      {
+        "interval_video_seconds": [
+          1763,
+          1766
+        ],
+        "equipped": "Rockpiece Greaves of the Bachelor",
+        "new_gear_score": 1422,
+        "current_hp_before_after": [
+          5596,
+          5734
+        ],
+        "max_hp_before_after": [
+          6925,
+          6975
+        ],
+        "candidate_passive_hp_tick_before_after": [
+          69,
+          69
+        ],
+        "observed_current_hp_delta": 138,
+        "policies": {
+          "absolute": {
+            "exact_tick_pairs_before_after": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "nearest_miss_hp": 0
+          },
+          "missing": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 19
+          },
+          "ratio_floor": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 29
+          },
+          "ratio_nearest": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 28
+          },
+          "ratio_ceil": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 28
+          }
+        }
+      },
+      {
+        "interval_video_seconds": [
+          1766,
+          1768
+        ],
+        "equipped": "Harvester’s Sash of the Pilgrim",
+        "new_gear_score": 1523,
+        "current_hp_before_after": [
+          5734,
+          5945
+        ],
+        "max_hp_before_after": [
+          6975,
+          7125
+        ],
+        "candidate_passive_hp_tick_before_after": [
+          69,
+          71
+        ],
+        "observed_current_hp_delta": 211,
+        "policies": {
+          "absolute": {
+            "exact_tick_pairs_before_after": [
+              [
+                1,
+                2
+              ]
+            ],
+            "nearest_miss_hp": 0
+          },
+          "missing": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 8
+          },
+          "ratio_floor": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 17
+          },
+          "ratio_nearest": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 17
+          },
+          "ratio_ceil": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 16
+          }
+        }
+      },
+      {
+        "interval_video_seconds": [
+          1768,
+          1772
+        ],
+        "equipped": "Exploiter’s Gloves of Wisdom",
+        "new_gear_score": 1647,
+        "current_hp_before_after": [
+          5945,
+          6160
+        ],
+        "max_hp_before_after": [
+          7125,
+          7250
+        ],
+        "candidate_passive_hp_tick_before_after": [
+          71,
+          72
+        ],
+        "observed_current_hp_delta": 215,
+        "policies": {
+          "absolute": {
+            "exact_tick_pairs_before_after": [
+              [
+                1,
+                2
+              ]
+            ],
+            "nearest_miss_hp": 0
+          },
+          "missing": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 18
+          },
+          "ratio_floor": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 33
+          },
+          "ratio_nearest": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 33
+          },
+          "ratio_ceil": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 34
+          }
+        }
+      },
+      {
+        "interval_video_seconds": [
+          1772,
+          1775
+        ],
+        "equipped": "Bluffer’s Sabatons of Enlightenment",
+        "new_gear_score": 1691,
+        "current_hp_before_after": [
+          6160,
+          6448
+        ],
+        "max_hp_before_after": [
+          7250,
+          7275
+        ],
+        "candidate_passive_hp_tick_before_after": [
+          72,
+          72
+        ],
+        "observed_current_hp_delta": 288,
+        "policies": {
+          "absolute": {
+            "exact_tick_pairs_before_after": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "nearest_miss_hp": 0
+          },
+          "missing": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 25
+          },
+          "ratio_floor": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 21
+          },
+          "ratio_nearest": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 21
+          },
+          "ratio_ceil": {
+            "exact_tick_pairs_before_after": [],
+            "nearest_miss_hp": 22
+          }
+        }
+      }
+    ],
+    "excluded": [
+      "The previous 1752.4 s video crossfade changes MaxHP from 3600 to 6600 and hides the source.",
+      "The 1784 s red bar is saturated and cannot measure exact tick sequence."
+    ]
+  },
+  "mage_tactic_save": {
+    "source": "https://www.youtube.com/watch?v=VfgJMGfzIaM&t=248s",
+    "actor": "Kukusik",
+    "level": 12,
+    "gear_score": 1301,
+    "tactic_delta": {
+      "intelligence": 40,
+      "stamina": 50
+    },
+    "before_fraction_hp": 1.0,
+    "after_settled_fraction_hp_approx": 0.7916666666666666,
+    "frame": "mage-level12-final-steam-kukusik-abilities-bars.jpg",
+    "measurement": "mage-conditional-early-primary-growth-node-reconciliation.json",
+    "conclusion": "Raising max through the saved points did not keep a full bar. A rule that preserves missing HP or preserves fraction on a full old bar would keep it full. Exact before/after HP is not shown."
+  },
+  "different_level_up_control": {
+    "source": "paladin-level11-12-august-growth.json",
+    "level_before_after": [
+      11,
+      12
+    ],
+    "current_hp_before_after": [
+      2365,
+      3525
+    ],
+    "max_hp_before_after": [
+      3450,
+      3525
+    ],
+    "mana_before_after": [
+      [
+        347,
+        420
+      ],
+      [
+        420,
+        420
+      ]
+    ],
+    "interpretation": "Observed full refill concurrent with the level event. Preserve-missing would give 2440/3525. Evidence is one held-gear Paladin scene."
+  },
+  "installed_and_pr": {
+    "installed_sha": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "generic_commit": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L5039",
+    "equipment_commit": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L3924",
+    "tactic_status_and_current_values": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L5155",
+    "quest_level_up_path": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/starter_campaign.py#L2580",
+    "life_store_save": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/life_store.py#L68",
+    "pr_1769_head": "1e4658883943188d2b87a0ace86111bbbb044ae0",
+    "pr_1769": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/pull/1769",
+    "pr_1769_scope": "Changed the effective Stamina formula and left the shared current-HP policy untouched.",
+    "illustrative_mage_no_explicit_hp_grant": {
+      "before_hp_max": [
+        3000,
+        4186
+      ],
+      "new_stamina": 232,
+      "new_max_hp": 5336,
+      "installed_policy_new_hp": 4150,
+      "current_hp_preservation_new_hp": 3000
+    }
+  },
+  "next_package": "For ordinary same-level equipment and saving passive nodes, preserve the current absolute HP up to the cap. Keep the existing LifeStore compare-and-swap and corpse semantics. Review level-up restoration, temporary HP grants, stance changes, entry/migration separately. This is evidence and a proposed adaptation, not a request to alter exact HEAD scope.",
+  "limits": "The equipment series tests increases. Clamp on a decrease is a project-state invariant, not a quantitatively reconstructed original transition. The original policy for stance changes, temporary effects and class-wide level-up is open.",
+  "separate_temporary_effect_example": {
+    "class": "Guardian",
+    "skill": "Iron Will",
+    "skill_id": 122170,
+    "status_id": 1102741,
+    "seconds": 10,
+    "status_parameter": "max_hp",
+    "status_percent_increase": 30,
+    "source_cooked": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:18755",
+    "source_korean": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/KOR/PCSkillInfo.KOR:2665",
+    "scope": "Original Korean tooltip explicitly mentions both current and maximum HP. The effect must be kept distinct from ordinary equipment or learned-node maximum increases. Exact current HP arithmetic and expiration are unmeasured."
+  },
+  "flag_and_current_snapshot_reconciliation": {
+    "target_build": 3910747,
+    "release_commit": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+    "status_xml_sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "status_hp_flag_counts": {
+      "true": 16754,
+      "false": 12
+    },
+    "true_maxhp_rows": 83,
+    "true_max_cost_rows": 9,
+    "false_maxhp_rows": [
+      {
+        "cid": 700006,
+        "name": "item_Lgnd_opt_006",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "1"
+      },
+      {
+        "cid": 700007,
+        "name": "item_Lgnd_opt_007",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "1.25"
+      },
+      {
+        "cid": 700008,
+        "name": "item_Lgnd_opt_008",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "1.5"
+      },
+      {
+        "cid": 700009,
+        "name": "item_Lgnd_opt_009",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "1.75"
+      },
+      {
+        "cid": 700010,
+        "name": "item_Lgnd_opt_010",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "2"
+      },
+      {
+        "cid": 700134,
+        "name": "item_Lgnd_opt_134",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "2"
+      },
+      {
+        "cid": 7000162,
+        "name": "item_Lgnd_opt_016_2",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "0.6"
+      },
+      {
+        "cid": 7000172,
+        "name": "item_Lgnd_opt_017_2",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "0.7"
+      },
+      {
+        "cid": 7000182,
+        "name": "item_Lgnd_opt_018_2",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "0.8"
+      },
+      {
+        "cid": 7000192,
+        "name": "item_Lgnd_opt_019_2",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "0.9"
+      },
+      {
+        "cid": 7000202,
+        "name": "item_Lgnd_opt_020_2",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "1"
+      },
+      {
+        "cid": 901190,
+        "name": "DG_PatalaRuins_Raid_MaxHPBuffAura_Effect",
+        "parameter": "max_hp",
+        "operation": "percent_inc",
+        "value": "2500"
+      }
+    ],
+    "loader_preserves_flag": false,
+    "source_flag_consumer_v3": {
+      "source": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase6-donor-equipment-modifiers\\native\\named-item-source-fields\\function-4f76d0.asm",
+      "rva": "0x4f76d0",
+      "offset": "0x18",
+      "writer_to_current_hp_not_established": true
+    },
+    "equipped_temporary_migration_control_cases": {
+      "MagePedik_pr_1769": {
+        "before": [
+          1764,
+          5000
+        ],
+        "new_cap": 4186,
+        "current_installed_update": [
+          950,
+          4186
+        ],
+        "current_hp_preserved_comparison": [
+          1764,
+          4186
+        ]
+      },
+      "Hierionguard_target_tactics": {
+        "before": [
+          8753,
+          14662
+        ],
+        "new_cap": 13388,
+        "current_installed_update": [
+          7479,
+          13388
+        ],
+        "current_hp_preserved_comparison": [
+          8753,
+          13388
+        ]
+      },
+      "legendary_option_700006": {
+        "before": [
+          4000,
+          5000
+        ],
+        "new_cap": 5050,
+        "current_installed_update": [
+          4050,
+          5050
+        ],
+        "current_hp_preserved_comparison": [
+          4000,
+          5050
+        ]
+      }
+    },
+    "historical_ablove_rounding": {
+      "before_maxhp": 11125,
+      "observed_after_maxhp": 11347,
+      "unrounded": "22695/2",
+      "with_installed_round": 11348
+    },
+    "limits": "Current transition is a static calculation. Archive does not select a general policy for migration, tactic changes or temporary vitality buffers.",
+    "explicit_pc_level_up_comparison": {
+      "from_pc": 11,
+      "to_pc": 12,
+      "archive_record": "paladin-level11-12-august-growth.json",
+      "before_hp": [
+        2365,
+        3450
+      ],
+      "before_mp": [
+        347,
+        420
+      ],
+      "observed_after_hp": [
+        3525,
+        3525
+      ],
+      "observed_after_mp": [
+        420,
+        420
+      ],
+      "with_installed_quest_level_path_before_recovery_hp": [
+        2440,
+        3525
+      ],
+      "with_installed_quest_level_path_before_recovery_mp": [
+        347,
+        420
+      ],
+      "limits": "Single archived equipped Paladin transition. Installed comparison intentionally holds the same maximum outputs and excludes recovery timers."
+    }
+  }
+}

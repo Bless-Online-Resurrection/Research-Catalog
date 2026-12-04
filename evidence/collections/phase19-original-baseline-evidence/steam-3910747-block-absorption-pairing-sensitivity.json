@@ -1,0 +1,1141 @@
+{
+  "steam_build_under_reconstruction": 3910747,
+  "current_control_release": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "issues": [
+    975,
+    1013,
+    947
+  ],
+  "sources": {
+    "steam-3910747-block-absorption-attack-level-discriminator.json": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-block-absorption-attack-level-discriminator.json",
+      "sha256": "dec3381cb37b9a8adf7066c60859bc77b5a2ec955e42cd5e14faff6953049474"
+    },
+    "NPCSkillInfo.xml": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCSkillInfo.xml",
+      "sha256": "d9affb3accf6ccd19c897f8a08bf3f28000d945e74848ddbcdaf378e627751be"
+    },
+    "NPCInfo.xml": {
+      "path": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml",
+      "sha256": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161"
+    },
+    "installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-six-heroes-character-info-and-candidate-overlays.json",
+      "sha256": "43f3a4f85eb3409921b13c018c325782678bc818a3887cf759384719a8820163"
+    }
+  },
+  "model_scope": "Conditional sensitivity of R/(R+K), K=aL+b, a>=0. The footage is PvE and does not expose the server skill IDs or establish the formula shape. Alternative attacker skills assume equal nonnegative effective NPC attack power and unchanged multiplicative damage modifiers before block.",
+  "defender_level20_rating43": {
+    "attributed_pairs": [
+      [
+        "Plagued Beast",
+        199,
+        35
+      ],
+      [
+        "Blood Alliance Captain",
+        264,
+        46
+      ],
+      [
+        "Underground Cave Guard",
+        100,
+        18
+      ]
+    ],
+    "compatible_common_absorption_fraction": {
+      "exact": [
+        "14/17",
+        "166/201"
+      ],
+      "float": [
+        0.8235294117647058,
+        0.8258706467661692
+      ]
+    },
+    "fixed_damage_subtraction_per_pair": [
+      {
+        "exact": [
+          "163",
+          "165"
+        ],
+        "float": [
+          163.0,
+          165.0
+        ]
+      },
+      {
+        "exact": [
+          "217",
+          "219"
+        ],
+        "float": [
+          217.0,
+          219.0
+        ]
+      },
+      {
+        "exact": [
+          "81",
+          "83"
+        ],
+        "float": [
+          81.0,
+          83.0
+        ]
+      }
+    ],
+    "common_fixed_subtraction_is_compatible": false
+  },
+  "attendant": {
+    "npc_ids": [
+      241027,
+      241096
+    ],
+    "skills": {
+      "2410271": {
+        "name": "K09_Gran_Entourage_01_osw-shi_08_Lv10",
+        "base": 76,
+        "npc_attack_power_coeff": "1",
+        "apply_moment_seconds": "0.4591"
+      },
+      "2410272": {
+        "name": "K09_Gran_Entourage_01_osw-shi_03_Lv10",
+        "base": 67,
+        "npc_attack_power_coeff": "0.9",
+        "apply_moment_seconds": "0.1327"
+      }
+    },
+    "stronger_over_weaker_pre_armor_interval": {
+      "exact": [
+        "10/9",
+        "76/67"
+      ],
+      "float": [
+        1.1111111111111112,
+        1.1343283582089552
+      ]
+    },
+    "mixed_skill_scenarios": {
+      "ordinary_skill_2410271_block_skill_2410272": {
+        "equivalent_ordinary_interval": {
+          "exact": [
+            "18425/152",
+            "2493/20"
+          ],
+          "float": [
+            121.21710526315789,
+            124.65
+          ]
+        },
+        "k_bounds": {
+          "exact": [
+            "15680/2003",
+            "124032/14549"
+          ],
+          "float": [
+            7.8282576135796305,
+            8.525122001512132
+          ]
+        },
+        "fitted_level_inputs": {
+          "defender": {
+            "vertices_exact": [
+              [
+                "3815/70052",
+                "279405/35026"
+              ],
+              [
+                "411635/3657478",
+                "24926965/3657478"
+              ],
+              [
+                "477190/3803697",
+                "2831290/422633"
+              ]
+            ],
+            "k50_bounds_exact": [
+              "187390/17513",
+              "49341110/3803697"
+            ],
+            "rating129_absorption_pct": [
+              90.86306236116123,
+              92.34069616732344
+            ],
+            "rating129_hp_loss_nearest": [
+              26,
+              32
+            ]
+          },
+          "attacker": {
+            "vertices_exact": [
+              [
+                "3815/35026",
+                "248885/35026"
+              ],
+              [
+                "759/5908",
+                "40017/5908"
+              ],
+              [
+                "86/581",
+                "7439/1162"
+              ]
+            ],
+            "k50_bounds_exact": [
+              "439635/35026",
+              "16039/1162"
+            ],
+            "rating129_absorption_pct": [
+              90.33428349313293,
+              91.13279597836946
+            ],
+            "rating129_hp_loss_nearest": [
+              31,
+              33
+            ]
+          },
+          "min": {
+            "vertices_exact": [
+              [
+                "3815/35026",
+                "248885/35026"
+              ],
+              [
+                "759/5908",
+                "40017/5908"
+              ],
+              [
+                "411635/2992482",
+                "2191245/332498"
+              ],
+              [
+                "38867/280420",
+                "1845397/280420"
+              ]
+            ],
+            "k50_bounds_exact": [
+              "439635/35026",
+              "3788747/280420"
+            ],
+            "rating129_absorption_pct": [
+              90.51934559247874,
+              91.13279597836946
+            ],
+            "rating129_hp_loss_nearest": [
+              31,
+              33
+            ]
+          },
+          "max": {
+            "vertices_exact": [
+              [
+                "3815/70052",
+                "279405/35026"
+              ],
+              [
+                "82327/664996",
+                "2191245/332498"
+              ],
+              [
+                "759/5908",
+                "19629/2954"
+              ],
+              [
+                "38867/280420",
+                "180653/28042"
+              ]
+            ],
+            "k50_bounds_exact": [
+              "187390/17513",
+              "187494/14021"
+            ],
+            "rating129_absorption_pct": [
+              90.60746827852678,
+              92.34069616732344
+            ],
+            "rating129_hp_loss_nearest": [
+              26,
+              32
+            ]
+          }
+        }
+      },
+      "ordinary_skill_2410272_block_skill_2410271": {
+        "equivalent_ordinary_interval": {
+          "exact": [
+            "1375/9",
+            "10526/67"
+          ],
+          "float": [
+            152.77777777777777,
+            157.1044776119403
+          ]
+        },
+        "k_bounds": {
+          "exact": [
+            "105056/17769",
+            "14688/2291"
+          ],
+          "float": [
+            5.912319207608757,
+            6.411174159755565
+          ]
+        },
+        "fitted_level_inputs": {
+          "defender": {
+            "vertices_exact": [
+              [
+                "124330/487983",
+                "669858/162661"
+              ],
+              [
+                "89907/352814",
+                "1452789/352814"
+              ],
+              [
+                "507/1988",
+                "4089/994"
+              ]
+            ],
+            "k50_bounds_exact": [
+              "8226074/487983",
+              "8382/497"
+            ],
+            "rating129_absorption_pct": [
+              88.43782329815849,
+              88.44261021510924
+            ],
+            "rating129_hp_loss_nearest": [
+              40,
+              40
+            ]
+          }
+        }
+      }
+    }
+  },
+  "fits_all_original_pairs_nearest": {
+    "defender": {
+      "vertices_exact": [
+        [
+          "2069/12782",
+          "74505/12782"
+        ],
+        [
+          "27/154",
+          "879/154"
+        ],
+        [
+          "4267/23572",
+          "64185/11786"
+        ],
+        [
+          "7394/36423",
+          "20438/4047"
+        ],
+        [
+          "1865/8778",
+          "43583/8778"
+        ]
+      ],
+      "k50_bounds_exact": [
+        "177955/12782",
+        "45611/2926"
+      ],
+      "rating129_absorption_pct": [
+        89.21891435122262,
+        90.25882497195967
+      ],
+      "rating129_hp_loss_nearest": [
+        34,
+        37
+      ]
+    },
+    "max": {
+      "vertices_exact": [
+        [
+          "2069/11620",
+          "6397/1162"
+        ],
+        [
+          "4267/23572",
+          "64185/11786"
+        ],
+        [
+          "27/140",
+          "75/14"
+        ],
+        [
+          "3697/16188",
+          "12393/2698"
+        ],
+        [
+          "373/1596",
+          "3623/798"
+        ]
+      ],
+      "k50_bounds_exact": [
+        "8371/581",
+        "2158/133"
+      ],
+      "rating129_absorption_pct": [
+        88.82733626714989,
+        89.95319251080173
+      ],
+      "rating129_hp_loss_nearest": [
+        35,
+        39
+      ]
+    }
+  },
+  "leave_one_pair_out": {
+    "Grandezza Attendant": {
+      "nearest": {
+        "defender": {
+          "vertices_exact": [
+            [
+              "3815/70052",
+              "279405/35026"
+            ],
+            [
+              "759/5908",
+              "19629/2954"
+            ],
+            [
+              "4267/23572",
+              "64185/11786"
+            ],
+            [
+              "507/1988",
+              "4089/994"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "187390/17513",
+            "8382/497"
+          ],
+          "rating129_absorption_pct": [
+            88.43782329815849,
+            92.34069616732344
+          ],
+          "rating129_hp_loss_nearest": [
+            26,
+            40
+          ]
+        },
+        "attacker": {
+          "vertices_exact": [
+            [
+              "3815/35026",
+              "248885/35026"
+            ],
+            [
+              "759/5908",
+              "40017/5908"
+            ],
+            [
+              "86/581",
+              "7439/1162"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "439635/35026",
+            "16039/1162"
+          ],
+          "rating129_absorption_pct": [
+            90.33428349313293,
+            91.13279597836946
+          ],
+          "rating129_hp_loss_nearest": [
+            31,
+            33
+          ]
+        },
+        "min": {
+          "vertices_exact": [
+            [
+              "3815/35026",
+              "248885/35026"
+            ],
+            [
+              "759/5908",
+              "40017/5908"
+            ],
+            [
+              "86/581",
+              "7439/1162"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "439635/35026",
+            "16039/1162"
+          ],
+          "rating129_absorption_pct": [
+            90.33428349313293,
+            91.13279597836946
+          ],
+          "rating129_hp_loss_nearest": [
+            31,
+            33
+          ]
+        },
+        "max": {
+          "vertices_exact": [
+            [
+              "3815/70052",
+              "279405/35026"
+            ],
+            [
+              "759/5908",
+              "19629/2954"
+            ],
+            [
+              "4267/23572",
+              "64185/11786"
+            ],
+            [
+              "507/1988",
+              "4089/994"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "187390/17513",
+            "8382/497"
+          ],
+          "rating129_absorption_pct": [
+            88.43782329815849,
+            92.34069616732344
+          ],
+          "rating129_hp_loss_nearest": [
+            26,
+            40
+          ]
+        }
+      },
+      "floor": {}
+    },
+    "Orc Giant Axeman": {
+      "nearest": {
+        "defender": {
+          "vertices_exact": [
+            [
+              "2069/12782",
+              "74505/12782"
+            ],
+            [
+              "27/154",
+              "879/154"
+            ],
+            [
+              "1883/9462",
+              "48125/9462"
+            ],
+            [
+              "1865/8778",
+              "43583/8778"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "177955/12782",
+            "45611/2926"
+          ],
+          "rating129_absorption_pct": [
+            89.21891435122262,
+            90.25882497195967
+          ],
+          "rating129_hp_loss_nearest": [
+            34,
+            37
+          ]
+        },
+        "max": {
+          "vertices_exact": [
+            [
+              "2069/11620",
+              "6397/1162"
+            ],
+            [
+              "27/140",
+              "75/14"
+            ],
+            [
+              "20713/94620",
+              "44359/9462"
+            ],
+            [
+              "373/1596",
+              "3623/798"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "8371/581",
+            "2158/133"
+          ],
+          "rating129_absorption_pct": [
+            88.82733626714989,
+            89.95319251080173
+          ],
+          "rating129_hp_loss_nearest": [
+            35,
+            39
+          ]
+        }
+      },
+      "floor": {}
+    },
+    "Plagued Beast": {
+      "nearest": {
+        "defender": {
+          "vertices_exact": [
+            [
+              "2069/12782",
+              "74505/12782"
+            ],
+            [
+              "27/154",
+              "879/154"
+            ],
+            [
+              "4267/23572",
+              "64185/11786"
+            ],
+            [
+              "7394/36423",
+              "20438/4047"
+            ],
+            [
+              "1865/8778",
+              "43583/8778"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "177955/12782",
+            "45611/2926"
+          ],
+          "rating129_absorption_pct": [
+            89.21891435122262,
+            90.25882497195967
+          ],
+          "rating129_hp_loss_nearest": [
+            34,
+            37
+          ]
+        },
+        "max": {
+          "vertices_exact": [
+            [
+              "2069/11620",
+              "6397/1162"
+            ],
+            [
+              "4267/23572",
+              "64185/11786"
+            ],
+            [
+              "27/140",
+              "75/14"
+            ],
+            [
+              "3697/16188",
+              "12393/2698"
+            ],
+            [
+              "373/1596",
+              "3623/798"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "8371/581",
+            "2158/133"
+          ],
+          "rating129_absorption_pct": [
+            88.82733626714989,
+            89.95319251080173
+          ],
+          "rating129_hp_loss_nearest": [
+            35,
+            39
+          ]
+        }
+      },
+      "floor": {}
+    },
+    "Blood Alliance Captain": {
+      "nearest": {
+        "defender": {
+          "vertices_exact": [
+            [
+              "2069/12782",
+              "74505/12782"
+            ],
+            [
+              "4267/23572",
+              "64185/11786"
+            ],
+            [
+              "823/4431",
+              "8292/1477"
+            ],
+            [
+              "7394/36423",
+              "20438/4047"
+            ],
+            [
+              "28043/137572",
+              "363753/68786"
+            ],
+            [
+              "46229/204402",
+              "989651/204402"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "177955/12782",
+            "1100367/68134"
+          ],
+          "rating129_absorption_pct": [
+            88.87355299523654,
+            90.25882497195967
+          ],
+          "rating129_hp_loss_nearest": [
+            34,
+            38
+          ]
+        },
+        "attacker": {
+          "vertices_exact": [
+            [
+              "2069/9296",
+              "23519/4648"
+            ],
+            [
+              "2469/10339",
+              "50637/10339"
+            ],
+            [
+              "20713/75696",
+              "52241/12616"
+            ],
+            [
+              "3574/12027",
+              "46972/12027"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "18811/1162",
+            "75224/4009"
+          ],
+          "rating129_absorption_pct": [
+            87.30150155726427,
+            88.8500317114084
+          ],
+          "rating129_hp_loss_nearest": [
+            39,
+            44
+          ]
+        },
+        "min": {
+          "vertices_exact": [
+            [
+              "2069/10458",
+              "6397/1162"
+            ],
+            [
+              "2469/11816",
+              "63867/11816"
+            ],
+            [
+              "20713/85158",
+              "44359/9462"
+            ],
+            [
+              "12509/48108",
+              "218267/48108"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "161023/10458",
+            "281239/16036"
+          ],
+          "rating129_absorption_pct": [
+            88.03178711450741,
+            89.33696663477043
+          ],
+          "rating129_hp_loss_nearest": [
+            37,
+            41
+          ]
+        },
+        "max": {
+          "vertices_exact": [
+            [
+              "2069/11620",
+              "6397/1162"
+            ],
+            [
+              "4267/23572",
+              "64185/11786"
+            ],
+            [
+              "949/4564",
+              "11881/2282"
+            ],
+            [
+              "3697/16188",
+              "12393/2698"
+            ],
+            [
+              "46229/185820",
+              "81563/18582"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "8371/581",
+            "52118/3097"
+          ],
+          "rating129_absorption_pct": [
+            88.46004813664253,
+            89.95319251080173
+          ],
+          "rating129_hp_loss_nearest": [
+            35,
+            40
+          ]
+        }
+      },
+      "floor": {
+        "defender": {
+          "vertices_exact": [
+            [
+              "1102/6391",
+              "37558/6391"
+            ],
+            [
+              "2384/13293",
+              "8588/1477"
+            ],
+            [
+              "10918/52041",
+              "266938/52041"
+            ],
+            [
+              "24356/108243",
+              "60044/12027"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "92658/6391",
+            "1758196/108243"
+          ],
+          "rating129_absorption_pct": [
+            88.81664477844191,
+            89.89659763362
+          ],
+          "rating129_hp_loss_nearest": [
+            35,
+            39
+          ]
+        },
+        "attacker": {
+          "vertices_exact": [
+            [
+              "4950/17513",
+              "74214/17513"
+            ],
+            [
+              "5459/18924",
+              "13035/3154"
+            ],
+            [
+              "24356/84189",
+              "347240/84189"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "321714/17513",
+            "521680/28063"
+          ],
+          "rating129_absorption_pct": [
+            87.40453140380515,
+            87.53476996897584
+          ],
+          "rating129_hp_loss_nearest": [
+            43,
+            44
+          ]
+        },
+        "max": {
+          "vertices_exact": [
+            [
+              "551/2905",
+              "3214/581"
+            ],
+            [
+              "298/1477",
+              "7992/1477"
+            ],
+            [
+              "7812/34393",
+              "170388/34393"
+            ],
+            [
+              "5459/23655",
+              "22282/4731"
+            ],
+            [
+              "11518/46455",
+              "42164/9291"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "8724/581",
+            "52448/3097"
+          ],
+          "rating129_absorption_pct": [
+            88.39545890021485,
+            89.57369760854756
+          ],
+          "rating129_hp_loss_nearest": [
+            36,
+            40
+          ]
+        }
+      }
+    },
+    "Underground Cave Guard": {
+      "nearest": {
+        "defender": {
+          "vertices_exact": [
+            [
+              "235/1491",
+              "2916/497"
+            ],
+            [
+              "27/154",
+              "879/154"
+            ],
+            [
+              "7394/36423",
+              "20438/4047"
+            ],
+            [
+              "1865/8778",
+              "43583/8778"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "20498/1491",
+            "45611/2926"
+          ],
+          "rating129_absorption_pct": [
+            89.21891435122262,
+            90.36915573889878
+          ],
+          "rating129_hp_loss_nearest": [
+            33,
+            37
+          ]
+        },
+        "attacker": {
+          "vertices_exact": [
+            [
+              "1313/6160",
+              "3175/616"
+            ],
+            [
+              "3/14",
+              "36/7"
+            ],
+            [
+              "86/385",
+              "3827/770"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "2435/154",
+            "12427/770"
+          ],
+          "rating129_absorption_pct": [
+            88.88033859176606,
+            89.08120712075691
+          ],
+          "rating129_hp_loss_nearest": [
+            38,
+            38
+          ]
+        },
+        "min": {
+          "vertices_exact": [
+            [
+              "1313/6930",
+              "4297/770"
+            ],
+            [
+              "27/140",
+              "111/20"
+            ],
+            [
+              "86/385",
+              "3827/770"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "104323/6930",
+            "12427/770"
+          ],
+          "rating129_absorption_pct": [
+            88.88033859176606,
+            89.54986161377471
+          ],
+          "rating129_hp_loss_nearest": [
+            36,
+            38
+          ]
+        },
+        "max": {
+          "vertices_exact": [
+            [
+              "705/3976",
+              "10959/1988"
+            ],
+            [
+              "27/140",
+              "75/14"
+            ],
+            [
+              "3697/16188",
+              "12393/2698"
+            ],
+            [
+              "373/1596",
+              "3623/798"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "7146/497",
+            "2158/133"
+          ],
+          "rating129_absorption_pct": [
+            88.82733626714989,
+            89.97179303666906
+          ],
+          "rating129_hp_loss_nearest": [
+            35,
+            39
+          ]
+        }
+      },
+      "floor": {
+        "defender": {
+          "vertices_exact": [
+            [
+              "391/2541",
+              "5119/847"
+            ],
+            [
+              "779/4686",
+              "4527/781"
+            ],
+            [
+              "409/2387",
+              "14051/2387"
+            ],
+            [
+              "7168/36423",
+              "21232/4047"
+            ],
+            [
+              "28397/136059",
+              "699227/136059"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "34907/2541",
+            "706359/45353"
+          ],
+          "rating129_absorption_pct": [
+            89.22723495995666,
+            90.37568652535457
+          ],
+          "rating129_hp_loss_nearest": [
+            33,
+            37
+          ]
+        },
+        "min": {
+          "vertices_exact": [
+            [
+              "391/2079",
+              "1325/231"
+            ],
+            [
+              "409/2170",
+              "1777/310"
+            ],
+            [
+              "1376/7161",
+              "40549/7161"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "31475/2079",
+            "109349/7161"
+          ],
+          "rating129_absorption_pct": [
+            89.41563306418047,
+            89.49663959207918
+          ],
+          "rating129_hp_loss_nearest": [
+            36,
+            37
+          ]
+        },
+        "max": {
+          "vertices_exact": [
+            [
+              "169/994",
+              "2847/497"
+            ],
+            [
+              "409/2170",
+              "1203/217"
+            ],
+            [
+              "896/4047",
+              "6480/1349"
+            ],
+            [
+              "28397/123690",
+              "58403/12369"
+            ]
+          ],
+          "k50_bounds_exact": [
+            "7072/497",
+            "66796/4123"
+          ],
+          "rating129_absorption_pct": [
+            88.84247063874,
+            90.06532275057948
+          ],
+          "rating129_hp_loss_nearest": [
+            34,
+            39
+          ]
+        }
+      }
+    }
+  },
+  "pc50_reference": {
+    "incoming_before_armor": 1000,
+    "armor": 6338,
+    "block_reduce_rating": 129,
+    "published_block_reduce": 0,
+    "installed_hp_loss_on_block": 346,
+    "scenario_range_for_nearest_and_only_attendant_skill_attribution_changed": [
+      26,
+      40
+    ],
+    "rounding_note": "HP endpoints use nearest as a sensitivity control. PC50 PvP remains unmeasured."
+  }
+}

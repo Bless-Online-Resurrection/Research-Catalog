@@ -1,0 +1,103 @@
+{
+  "source_scope": "Static installed source archive compared with original Steam 3910747 source data. No game operation. A result presupposes that the loaded source row is the checked one and that a valid victim is selected.",
+  "release": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "server_archive": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\candidate-pr-1784-978e82a2\\server-source.zip",
+  "server_archive_sha256": "b8491985411945a5075807bedf087cacdc1d6f2a8af68c604d61de0566434d0d",
+  "source_members_sha256": {
+    "combat_control.py": "bcbd2b5d62981b228bc81a2d453307e2253cd7877566a59b3c739bee9303e2a2",
+    "arena_impacts.py": "9e37a8d98d50ab80482ea9ca83a9555eb1c0c29947ba899988ba64aa14b5ef7d",
+    "starter_data.py": "4193e0cf90d792f275f17068b493d4fc5e534230258cd2e611a7ced565e1e298",
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "character_store.py": "e073d613321aeb59293201e3f412c39227bd529cbfe1b1abbc7dc6423fdfaa9e"
+  },
+  "original_pcskill_xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+  "original_pcskill_xml_sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+  "roster_matrix_sha256": "5c1375faf0e404a09c95da24cf9b576cdba00c89d95883ccd7d898bb61687833",
+  "source_controls": {
+    "210290": [
+      "pull",
+      0,
+      1,
+      20
+    ],
+    "541351": [
+      "push",
+      0,
+      4,
+      5
+    ],
+    "541390": [
+      "push",
+      0,
+      6,
+      15
+    ],
+    "751010": [
+      "pushDown",
+      2,
+      6,
+      9
+    ],
+    "751210": [
+      "pushDown",
+      2,
+      6,
+      9
+    ]
+  },
+  "source_mana_cost_at_5000_before_modifiers": {
+    "210290": [],
+    "541351": [
+      300.0
+    ],
+    "541390": [
+      150.0
+    ],
+    "751010": [
+      260.0
+    ],
+    "751210": [
+      260.0
+    ]
+  },
+  "unhandled": {
+    "751010": {
+      "coverage": "Interruption saved root",
+      "issue": 1716,
+      "status": "ValueError before receipt",
+      "earlier_pre_commit_mean_with_brand": 646
+    },
+    "751210": {
+      "coverage": "Protection direct follow-up, not a root",
+      "issue": 1716,
+      "status": "ValueError before receipt"
+    },
+    "541390": {
+      "coverage": "Mixed Elements A saved root",
+      "issue": 944,
+      "status": "ValueError before receipt"
+    },
+    "541351": {
+      "coverage": "same unhandled push shape, outside the shown saved roots",
+      "issue": 944
+    }
+  },
+  "mage_history": {
+    "old_branch_commit": "d1b183a8",
+    "merged_pr": 1457,
+    "merge": "f54630bf0509088b6b4e71c145af7bd37a2c8085",
+    "old_branch_comment": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/issues/944#issuecomment-6904076034",
+    "wind_push_profile_absent_in_merged_selected_source": true
+  },
+  "supported_pull_health_separation": {
+    "cid": 210290,
+    "caster": "Rrr",
+    "target": "MagePedik",
+    "mean_hp_if_hit": 309,
+    "neutral_dodge": 0.06,
+    "neutral_rc_resist_chance": 0,
+    "local_robe_proc": "+10 energy only after a separate accepted probabilistic positional resist, seven robes, access to Energy Recovery equipment, resource deficit, current target owner. No credit on Dodge or AllRC. No credit from general spell resist, unimplemented.",
+    "ordinary_mage_rolls_rc_without_base_chance": false
+  },
+  "source_boundary": "MP and cooldown are committed before general impact calculation. Unsupported profile raises before HP receipt. Expected error type ValueError in task path. Delay/timeout and sums after voluntary cancel are not implied."
+}

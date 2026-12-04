@@ -1,0 +1,262 @@
+{
+  "skill": "Shadow Dance",
+  "final_steam_build": 3910747,
+  "original": {
+    "variants": [
+      {
+        "tactic": "Assassinate",
+        "cid": 1310130,
+        "slot": 312006,
+        "unlock_pc_level": 14,
+        "source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:12976"
+      },
+      {
+        "tactic": "Raid",
+        "cid": 1310620,
+        "source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:13488"
+      },
+      {
+        "tactic": "Throw",
+        "cid": 1311030,
+        "source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:14201"
+      }
+    ],
+    "launch_moments_seconds": [
+      0.078,
+      0.3211,
+      0.5953,
+      0.919,
+      1.2793,
+      2.05
+    ],
+    "apply_moment_seconds": 0.1,
+    "firing_time_seconds": 2.3,
+    "affected_by_haste": true,
+    "damage_type": "physical",
+    "damage_preview": {
+      "weapon_coefficient": 0.585,
+      "attack_power_coefficient": 0.243,
+      "level_coefficient": 0.315,
+      "constant": 1,
+      "dealing_amount": 1
+    },
+    "mark_effect": {
+      "source": "Final ENG key Assassin_stance_01_startskill02_finish02_realdata-description",
+      "consumes_all": true,
+      "damage_depends_on_consumed": true,
+      "euphoria_threshold": 5,
+      "euphoria_ignores_malevolence": true,
+      "mark_refund_at_five": false,
+      "patch": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1535132204"
+    },
+    "left_rank": {
+      "growth_ids": [
+        311251,
+        311252,
+        311253,
+        311254,
+        311255
+      ],
+      "params": [
+        "nSw",
+        "nSws",
+        "nSa",
+        "nSps",
+        "dealingAmount"
+      ],
+      "per_rank_percent_inc": 5
+    },
+    "right_rank": {
+      "growth_ids": [
+        311261,
+        311262,
+        311263,
+        311264,
+        311265
+      ],
+      "native_attachment_field": "nil",
+      "local_exact_status_ids": [
+        321383,
+        321384,
+        321385,
+        321386,
+        321387
+      ],
+      "trigger": "landed_hit",
+      "duration_seconds": 5,
+      "crit_percentage_points_by_rank": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    }
+  },
+  "historical_match": {
+    "source": "https://www.youtube.com/watch?v=ObcI1luEnb0&t=78s",
+    "published": "2018-09-22",
+    "local_capture": "assassin-steam-aeo-shadow-dance-hit-phases.png",
+    "tooltip_time_seconds": 30.3,
+    "tooltip_damage_preview": 723,
+    "target": "Training Scarecrow",
+    "chain_count": 3,
+    "preceding_note": "Shadow Charge before Shadow Dance",
+    "visible_critical_damage": [
+      {
+        "visible_at_seconds": 78.8,
+        "value": 12763
+      },
+      {
+        "visible_at_seconds": 79.1,
+        "value": 15314
+      },
+      {
+        "visible_at_seconds": 79.5,
+        "value": 13157
+      },
+      {
+        "visible_at_seconds": 80.1,
+        "value": 17959
+      },
+      {
+        "visible_at_seconds": 80.333,
+        "value": 18082
+      }
+    ],
+    "last_to_first_visual_ratio": 1.416751547441824,
+    "excluded_preceding_critical": 3481,
+    "excluded_unassigned_white_damage": [
+      4315,
+      3551
+    ],
+    "known_per_launch_weights": null,
+    "known_mark_curve": null,
+    "later_official_balance": {
+      "archive": "../context/steam-news-response.json",
+      "producer_letter_gid": "2530366080599564740",
+      "confirmed_scope": "Later chain stages strengthened and selected Mark of Death finisher effects changed; no numeric Shadow Dance row found."
+    }
+  },
+  "donor": {
+    "version": "V3 CL63683",
+    "archive": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-July/Bl_Server_July.zip",
+    "rows": "Server/Content/ServerData/SkillHitInfo.xml",
+    "controls": [
+      {
+        "cid": 622251,
+        "skill": "Quick Slash",
+        "firing_time_seconds": 1.84,
+        "at": [
+          0.35,
+          0.4,
+          0.55,
+          0.6,
+          0.93,
+          1.3,
+          1.6
+        ],
+        "n_da": [
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489
+        ],
+        "dealing_amount": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "cid": 622361,
+        "skill": "Phantom Slash",
+        "firing_time_seconds": 2,
+        "at": [
+          0.7,
+          1.1,
+          1.2,
+          1.3,
+          1.4,
+          1.5,
+          1.6,
+          1.7,
+          1.8,
+          1.9,
+          2,
+          2.5
+        ],
+        "n_da": [
+          1,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          2.4
+        ],
+        "dealing_amount": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "note": "The final authored row is after the nominal firing time. Confirmed as authored, runtime dispatch after the nominal firing window is unestablished."
+      },
+      {
+        "cid": 622341,
+        "skill": "Eviscerate",
+        "at": [
+          0.37,
+          0.5,
+          0.62,
+          0.75,
+          1.3
+        ],
+        "n_da": [
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489,
+          0.7489
+        ],
+        "desperate_stance_consumption_script_launch_index": 5,
+        "script": "Server/Content/XBFL/Skill/XBFL_Skill_PC_Assassin.lua:142"
+      }
+    ]
+  },
+  "installed_static": {
+    "commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+    "scheduled_ms": [
+      100
+    ],
+    "has_mark_damage_curve_for_cid_1310130": false,
+    "finisher_reads_current_target_marks_on_each_eligible_impact": true
+  },
+  "open": [
+    "damage weights for six launches",
+    "numeric Mark of Death multiplier",
+    "per-target AoE mark snapshot and consume time",
+    "buff order for same-skill later strikes"
+  ]
+}

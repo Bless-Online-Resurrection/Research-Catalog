@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Рекламная стратегия для Архитеона: целевые сообщества, клубы, площадки, бюджет, метрики и план запуска кампании.">
+<title>План продвижения Архитеона</title>
+<style>
+:root{--paper:#f4f3ee;--white:#fffefa;--ink:#222e2b;--muted:#626e67;--line:#dcded5;--accent:#285c4a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 "Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #639b83;outline-offset:5px}
+.shell{width:min(1100px,calc(100% - 64px));margin:0 auto}.top{padding:24px 0;border-bottom:1px solid var(--line)}.back{text-decoration:none;font-size:14px}
+header{padding:40px 0 27px}.eyebrow{color:var(--accent);font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}h1{font:400 clamp(32px,4.4vw,49px)/1.18 Georgia,"Times New Roman",serif;letter-spacing:-.025em;margin:13px 0 17px;max-width:940px}
+.lead{color:var(--muted);font-size:17px;max-width:850px;margin:0 0 20px}.source{display:flex;flex-wrap:wrap;align-items:center;gap:14px;font-size:13px;color:var(--muted)}.source-button{display:inline-block;background:var(--accent);color:white;text-decoration:none;padding:8px 15px;border-radius:7px;font-weight:600}
+.notice{color:var(--muted);font-size:13px;border-left:3px solid #a5b59d;padding:12px 17px;margin:0 0 25px;background:#ebeee6}.notice p{margin:0}.notice p+p{margin-top:5px}
+.toc{margin:0 0 25px;padding:19px 24px;border:1px solid var(--line);border-radius:10px;background:var(--white);font-size:14px}.toc h2{font:600 13px/1.5 "Segoe UI",Arial,sans-serif;color:var(--muted);margin:0 0 9px}.toc ol{padding-left:23px;margin:0}.toc li+li{margin-top:5px}
+.section{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:35px 42px;margin:0 0 26px;scroll-margin-top:20px}.section-title{font:400 30px/1.3 Georgia,"Times New Roman",serif;letter-spacing:-.02em;margin:0 0 7px}.section-date{font-size:12px;color:var(--muted);margin:0 0 23px}
+.question{border:1px solid #e2e5db;border-radius:8px;background:#f6f7f0;padding:12px 17px;margin:0 0 28px;color:var(--muted);font-size:14px}.question summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:600}.question-content{padding-top:9px}.question-content>:first-child{margin-top:0}.question-content>:last-child{margin-bottom:0}
+.body{overflow-wrap:anywhere}.body>:first-child{margin-top:0}.body>:last-child{margin-bottom:0}.body p{margin:0 0 18px}.body h2,.body h3,.body h4,.body h5,.body h6{color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.35;letter-spacing:-.015em;margin:32px 0 15px}.body h2,.body h3{font-size:27px}.body h4{font-size:23px}.body h5,.body h6{font-size:20px}.body strong{font-weight:650}.body li{padding-left:3px}.body li+li{margin-top:7px}.body li p{margin:7px 0}.body ul,.body ol{padding-left:26px;margin:0 0 22px}.body hr{border:0;border-top:1px solid var(--line);margin:28px 0}.body blockquote{border-left:3px solid #a1b59c;margin:21px 0;padding:8px 19px;color:var(--muted);background:#f3f5ed}.body blockquote p:last-child{margin-bottom:0}
+.body code,.question code{font-family:Consolas,"Courier New",monospace;font-size:.9em;background:#ecefe5;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}.body pre{background:#edf0e8;padding:18px 20px;border-radius:8px;overflow-x:auto;line-height:1.6;white-space:pre}.body pre code{background:none;padding:0;overflow-wrap:normal}.table-wrap{overflow-x:auto;margin:20px 0 25px;border:1px solid var(--line);border-radius:8px}.body table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}.body th,.body td{text-align:left;vertical-align:top;padding:13px 16px;border-bottom:1px solid var(--line);min-width:125px}.body th{background:#edf1e8;color:var(--accent);font-weight:650}.body tbody tr:last-child td{border-bottom:0}.body tbody tr:nth-child(even){background:#f8f9f3}.cite{font:10px/1 "Segoe UI",Arial,sans-serif;color:#7b8476;white-space:nowrap;margin-left:3px}
+footer{padding:0 0 33px;color:var(--muted);font-size:12px}footer p{margin:0 0 8px}
+@media(max-width:700px){.shell{width:calc(100% - 30px)}header{padding:29px 0 22px}.lead{font-size:15px}.section{padding:24px 21px}.section-title{font-size:26px}.body h2,.body h3{font-size:24px}.body h4{font-size:21px}.body{font-size:15px}.notice{font-size:12px}.body th,.body td{padding:10px 12px}.toc{padding:17px 20px}}
+@media print{html{scroll-behavior:auto}body{background:white;font-size:11pt;line-height:1.5}.shell{width:100%;max-width:none}.top,.toc,.source-button{display:none}.section{padding:0;margin-bottom:28px;border:0;break-before:auto}.notice{background:none}header{padding:0 0 20px}.table-wrap{overflow:visible}.body table{font-size:9pt}.body a{text-decoration:underline}.body h2,.body h3,.body h4{break-after:avoid}.body pre{white-space:pre-wrap}footer{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="shell">
+<div class="top"><a class="back" href="../index.html">← Каталог исследований</a></div>
+<header>
+<div class="eyebrow">Исследование из переписки</div>
+<h1>План продвижения Архитеона</h1>
+<p class="lead">Рекламная стратегия для Архитеона: целевые сообщества, клубы, площадки, бюджет, метрики и план запуска кампании.</p>
+<div class="source"><a class="source-button" href="https://chatgpt.com/c/6ab37349-d64c-83ed-a656-af4de0466cd1" target="_blank" rel="noopener noreferrer">Исходный чат ↗</a><span>23.09.2026</span></div>
+</header>
+<aside class="notice"><p>Текст содержательных ответов перенесён полностью. Даты, цены и выводы относятся к исходной переписке.</p><p>Номера источников сохранены; ссылки на них раскрываются в исходном чате. Иллюстрации чата не включены в эту текстовую копию.</p></aside>
+
+<main><section class="section" id="section-1" aria-labelledby="title-1"><h2 class="section-title" id="title-1">Стратегия продвижения и база площадок</h2><p class="section-date">Исходный ответ · 23.09.2026</p><details class="question"><summary>Вопрос автора</summary><div class="question-content"><p>У меня задача запустить новую рекламную маркетинговую компанию на яндексе и в соцсетях для моей настольной игры Архитеон.
+Я хочу найти каким-то образом почты конкретных участников сообществ по варгеймам, стратегиям итд у меня есть конкретный список игр, которые интересуют.
+В прошлый раз делали ассоциативнй поиск, т.е. если игрок когда то искал одну из этих игр, то ему показывалась реклама. Но это было не так эффективно как хотелось бы.
+Еще я думаю надо как-то трагетить конкретные клубы настолок. не знаю можно ли выбрать конкретные адреса и показывать там людям рекламу?
+В общем мне нужна какая-то стратегия от тебя и помощь в сборе данных</p>
+</div></details><div class="body"><p><strong>Для «Архитеона» я бы строил кампанию не вокруг почт игроков, а вокруг трёх источников аудитории: сообществ конкретных игр, организаторов турниров и людей, уже познакомившихся с твоей игрой.</strong> Адреса клубов тоже можно использовать, но как дополнительный тест — геолокация не даёт точного списка посетителей.</p>
+<p>Я уже собрал начальную базу площадок и подготовил рабочую таблицу:</p>
+<p><strong><sup class="cite">[ист. 12]</sup>План продвижения «Архитеона» и базу площадок — <code>Architeon_marketing_plan_2026-09-23.xlsx</code> (файл в исходном чате)</strong></p>
+<p>Внутри — <strong>12 игр-ориентиров, 5 сообществ и площадок, 4 адреса клубов с источниками и ещё один кандидат без подтверждённого адреса</strong>, план экспериментов, распределение бюджета и таблица результатов. У каждой площадки указано, что подтверждено, а что ещё нужно проверить. Это начало сбора, а не готовая база для импорта в рекламный кабинет.</p>
+<h3>1. Как попасть в нужных игроков без поиска их почт</h3>
+<p><strong>Во VK есть нативный таргетинг на подписчиков сообществ.</strong> То есть сначала нужны ссылки на подходящие группы, а не адреса их участников. Саму доступность каждой группы, размер аудитории и настройки её расширения нужно проверить в текущем рекламном кабинете. Наличие группы не означает, что получится гарантированно показать рекламу всем её подписчикам. <sup class="cite">[ист. 0]</sup></p>
+<p>Для тебя я бы разделил источники так:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Источник аудитории</th>
+<th>Что с ним делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сообщества конкретных близких игр</td>
+<td>Проверить возможность нативного таргетинга во VK</td>
+</tr>
+<tr>
+<td>Сообщества клубов, турниров и лиг</td>
+<td>Отдельно тестировать рекламу; обсуждать демонстрации и партнёрские публикации</td>
+</tr>
+<tr>
+<td>Собственные посетители сайта, заинтересовавшиеся игрой</td>
+<td>Создать отдельные сценарии ретаргетинга</td>
+</tr>
+<tr>
+<td>Собственная база покупателей и подписчиков</td>
+<td>Использовать для рекламных сегментов, когда основания и согласия покрывают такое использование</td>
+</tr>
+</tbody>
+</table></div>
+<p>Для CRM-сегмента Яндекс принимает файл с телефонами или email, минимум 100 записей. Это <strong>не означает, что все записи обязательно сопоставятся с пользователями рекламной системы</strong>. <sup class="cite">[ист. 1]</sup></p>
+<p>Личные почты участников сообществ я не буду собирать и связывать с их профилями. Вместо этого собираем публичные контакты <strong>клубов, организаторов и рекламных отделов</strong>, а свою базу игроков пополняем добровольными регистрациями. Для рекламной email-рассылки требуется предварительное согласие получателя; публично размещённый адрес сам по себе такого согласия не даёт. <sup class="cite">[ист. 2]</sup></p>
+<h3>2. Кого я считаю приоритетной аудиторией «Архитеона»</h3>
+<p>Из прежнего обсуждения у нас уже есть ориентиры: <strong>Aristeia!, Unmatched, Super Fantasy Brawl, Ascension Tactics, Krosmaster Arena, «Бестиарий Сигиллума», «Нейрошима Хекс»</strong> и несколько более широких конфликтных стратегий.</p>
+<p>Моя рабочая гипотеза: <strong>интерес к тактической дуэли и комбинациям героев важнее, чем принадлежность к варгеймам вообще</strong>. Это надо проверять результатами, а не принимать как факт.</p>
+<p>Поэтому я бы выделил три самостоятельных направления:</p>
+<p><strong>Первая очередь — герои и тактические сражения.</strong> Aristeia!, Super Fantasy Brawl, «Бестиарий Сигиллума», Ascension Tactics, Krosmaster. Здесь я бы проверял предложение про отряд, позиционирование и комбинации.</p>
+<p><strong>Отдельный тест — Unmatched.</strong> Не объединял бы его со всеми остальными сразу: хочется отдельно понять, насколько этой аудитории подходит именно твоя сложность, длительность и формат управления героями.</p>
+<p><strong>Вторая очередь — смежные стратегии и варгеймы.</strong> «Нейрошима Хекс», Hoplomachus, Blood Rage, «Войны чёрной розы», исторические варгеймы. Их стоит проверять отдельно, чтобы результат широкой аудитории не скрывал результат близкой.</p>
+<p>При маленьком бюджете это не призыв создавать десятки рекламных групп: сначала выбираем несколько наиболее перспективных источников.</p>
+<h3>3. Можно ли таргетировать конкретные адреса клубов?</h3>
+<p><strong>Да. В Яндекс Аудиториях можно создавать геосегменты по адресам, кругам и полигонам.</strong> Для кругов минимальный радиус — <strong>500 метров</strong>, максимальный — 10 км. Есть режимы регулярного посещения, посещения заданное число дней за период и нахождения в месте сейчас. У полигонов набор режимов отличается. Для готового сегмента требуется не менее 100 анонимных идентификаторов. <sup class="cite">[ист. 3]</sup></p>
+<p>Но тут принципиальное различие:</p>
+<blockquote>
+<p><strong>«Бывает в районе клуба» — не то же самое, что «играет в этом клубе».</strong></p>
+</blockquote>
+<p>Особенно это заметно с клубом в торговом центре: в предполагаемую аудиторию могут попадать посетители соседних магазинов и сотрудники. По одному адресу нельзя надёжно отделить нужный этаж и помещение.</p>
+<p>Я бы проверял геолокацию следующим образом: подтверждённые клубы одного города → отдельный сегмент → небольшой бюджет → сравнение с сообществами близких игр. Например, гипотезу «посещал место в два разных дня за последний месяц» можно проверить отдельно от разового посещения. Это именно гипотеза: повторные посещения могут также выделять сотрудников.</p>
+<p><strong>И важная техническая ловушка:</strong> в РСЯ сегмент аудитории и другие условия показа могут объединяться через <strong>«ИЛИ»</strong>. Добавить сегмент клубов к ключевым фразам — не обязательно сузить аудиторию до «интересуется настолками И бывает в клубах». Можно, наоборот, расширить её. Для чистого теста нужны отдельные группы и проверка включённого расширения аудитории. <sup class="cite">[ист. 4]</sup></p>
+<h3>4. Какие площадки уже нашёл</h3>
+<p>Это не просто перечень магазинов — я искал основания, почему площадка может подойти именно твоей игре.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Площадка</th>
+<th>Что найдено</th>
+<th>Как я бы использовал</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>WarBand</strong></td>
+<td>Организатор опубликовал анонс турнира Unmatched на 19 сентября 2026 года и свежий анонс Underworlds</td>
+<td><strong>Первый кандидат</strong> для обсуждения демо и работы с тематическим сообществом. <sup class="cite">[ист. 5]</sup></td>
+</tr>
+<tr>
+<td><strong>Hobby Games «Европолис», Москва</strong></td>
+<td>В анонсе Unmatched указан адрес: проспект Мира, 211, корпус 2, ТРЦ «Европолис», 2 этаж</td>
+<td>Сначала контакт через организатора и магазин, а не геореклама на весь торговый центр. <sup class="cite">[ист. 6]</sup></td>
+</tr>
+<tr>
+<td><strong>Hobby Games «Аннино», Москва</strong></td>
+<td>В анонсе Underworlds указан адрес: Варшавское шоссе, 160, ТРЦ «Галерея Атлантис»</td>
+<td>Отдельный тест смежной аудитории и возможность демонстрации. <sup class="cite">[ист. 7]</sup></td>
+</tr>
+<tr>
+<td><strong>GoldFish, Москва</strong></td>
+<td>На собственном сайте: Земляной Вал, 52/16, строение 1; есть деловая почта</td>
+<td>Уточнить состав игровой аудитории и условия проведения демо. <sup class="cite">[ист. 8]</sup></td>
+</tr>
+<tr>
+<td><strong>Playloft GaGa, Санкт-Петербург</strong></td>
+<td>Малая Морская, 15/7; есть контакт клуба</td>
+<td>Обсудить тематическую игротеку, отдельно выяснив интерес к стратегическим дуэлям. <sup class="cite">[ист. 9]</sup></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Адреса двух Hobby Games подтверждены анонсами организатора, но перед использованием их нужно уточнить у магазинов.</strong> Проведение анонсированного мероприятия я отдельно не подтверждал.</p>
+<p>В таблице также оставлены кандидаты <strong>ANY KEY</strong> и <strong>«Суровые варгеймы»</strong>, но с пометками о недостающих данных. Их нельзя считать уже проверенными рекламными площадками.</p>
+<h4>Почему я бы начал с организаторов</h4>
+<p>Моя приоритетная гипотеза для «Архитеона» — такая последовательность:</p>
+<p><strong>Тематический организатор → демонстрационная партия → интерес к игре → покупка.</strong></p>
+<p>Для проверки я бы предложил организатору демо-комплект, обучение ведущего и небольшую демонстрационную сессию. Публикации и столу — отдельные QR-ссылки или промокод, чтобы можно было посчитать результат. <strong>Передача базы участников для этого не нужна.</strong></p>
+<p>При этом бесплатная коробка, доставка и время ведущего — тоже затраты кампании. Их важно включать в стоимость привлечения, а не считать клубные продажи «бесплатными».</p>
+<h3>5. Какую кампанию я предлагаю запустить</h3>
+<p>В файле заложено следующее <strong>предварительное</strong> распределение. Это не нормативы рынка, а стартовая конструкция для проверки гипотез.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Направление</th>
+<th style="text-align:right">Доля тестового бюджета</th>
+<th>Что проверяем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VK: сообщества близких игр</td>
+<td style="text-align:right"><strong>35%</strong></td>
+<td>Даёт ли конкретная игровая аудитория качественные обращения и покупки</td>
+</tr>
+<tr>
+<td>Клубы и организаторы: демо и размещения</td>
+<td style="text-align:right"><strong>25%</strong></td>
+<td>Окупается ли знакомство с игрой через организованную партию</td>
+</tr>
+<tr>
+<td>Яндекс: узкий поисковый спрос</td>
+<td style="text-align:right"><strong>20%</strong></td>
+<td>Есть ли результат от текущего намерения выбрать подходящую настолку</td>
+</tr>
+<tr>
+<td>Собственный ретаргетинг</td>
+<td style="text-align:right"><strong>10%</strong></td>
+<td>Получается ли довести заинтересовавшихся до покупки</td>
+</tr>
+<tr>
+<td>Геосегменты клубов</td>
+<td style="text-align:right"><strong>10%</strong></td>
+<td>Даёт ли посещение релевантных мест дополнительную аудиторию</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>При небольшом бюджете я бы не запускал все пять направлений одновременно.</strong> Сначала — сообщества, один клубный эксперимент и ограниченный поиск. Гео перенёс бы на второй этап. Ретаргетинг тоже не обязан расходовать свою долю, если собственной аудитории пока мало.</p>
+<p>В поиске я бы разделил <strong>коммерческие запросы о подходящем типе игры</strong> и <strong>названия конкретных игр</strong>. Запрос «правила Unmatched» не стоит автоматически считать намерением приобрести новую настолку. А неоднозначные названия вроде «Спартак» и «Герои меча и магии» требуют уточнения настольной тематики.</p>
+<h4>Что показывать в рекламе</h4>
+<p>Я бы проверил два разных акцента:</p>
+<blockquote>
+<p><strong>«Тактическая дуэль без кубиков. Победу решают план и комбинации героев».</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>«Собери отряд. Перехвати ключевые точки. Переиграй соперника».</strong></p>
+</blockquote>
+<p>К ним — короткий реальный эпизод партии: <strong>решение игрока → ответ соперника → результат</strong>. Для первого теста я бы предпочёл это красивой демонстрации коробки без объяснения игрового интереса.</p>
+<p>На посадочной странице нужны актуальные цена, наличие и доставка, понятное объяснение формата игры и <strong>один главный призыв</strong>. Продажа коробки и запись на демо — разные цели, их лучше не смешивать в одном эксперименте.</p>
+<h3>6. Что именно собирать дальше</h3>
+<p><strong>По сообществам:</strong> точная ссылка, какие игры обсуждаются, свежесть тематических публикаций, география, открытые показатели активности, условия размещения и деловой контакт. Охват, которого не видно публично, запрашиваем у администратора — не придумываем по количеству подписчиков.</p>
+<p><strong>По клубам:</strong> фактический игровой адрес, подтверждение работы, недавние турниры и игротеки, профиль аудитории, возможность провести демо, условия и контакт организатора. Отдельно отмечаем торговые центры и другие места, где геотаргетинг особенно неточен.</p>
+<p><strong>По собственной воронке:</strong> источник визита, интерес к продукту, подтверждённая запись на демо, оплаченный заказ, расходы и выручка. Для платных публикаций заранее согласуем маркировку и отчётность; в Директе часть этих действий автоматизирована при предоставлении необходимых данных рекламодателя. <sup class="cite">[ист. 10]</sup></p>
+<h3>7. Как понять, что стало лучше прошлой кампании</h3>
+<p>Без статистики прошлой кампании я не буду утверждать, что проблема была именно в аудитории. Я бы проверил четыре возможные причины: <strong>слишком широкий отбор, расширение условий показа, неубедительный креатив и потери на посадочной странице</strong>.</p>
+<p>Главный показатель — <strong>стоимость оплаченного заказа</strong>. Для отдельного демо-эксперимента — стоимость подтверждённого участника и последующая конверсия в покупку. Дешёвый клик сам по себе успехом не считаем.</p>
+<p>В файле уже есть лист «Метрики»: вводишь расходы и результаты — рассчитываются стоимость перехода, обращения и заказа. На листе «Старт» можно ввести бюджет, после чего рассчитаются лимиты экспериментов.</p>
+<p><strong>Для следующего шага нужны четыре вводные: география рекламы, бюджет первого теста, актуальная страница и цель кампании — покупка или запись на демо — и обезличенная статистика прошлых размещений.</strong> Список игр уже взят за основу; достаточно отметить, что в нём изменилось.</p>
+</div></section></main>
+<footer><p>Источник: <a href="https://chatgpt.com/c/6ab37349-d64c-83ed-a656-af4de0466cd1" target="_blank" rel="noopener noreferrer">Стратегия рекламы игры</a>.</p><a href="../index.html">← Каталог исследований</a></footer>
+</div>
+<script src="../assets/reader-bridge.js"></script>
+</body>
+</html>

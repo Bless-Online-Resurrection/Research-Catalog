@@ -1,0 +1,176 @@
+{
+  "issues": [
+    948,
+    947,
+    975,
+    1013
+  ],
+  "commit": "1c0961b6e2324e57b61c1f1ea68d44892b12b8ec",
+  "network_result": {
+    "wire": 4,
+    "steam_internal_ordinal": 5
+  },
+  "original_localizations": {
+    "ENG": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e",
+      "lines": {
+        "213": "$*PCParam-paladin-DodgeRating:Desc=<font color='#ffffff'><font size='14'>Paladins can't Dodge. </font></font>",
+        "236": "$*PCParam-Default-ResistRating:Desc=<font color='#ffffff'><font size='14'><PC:Param3rd.SpellResistChance.$mult(100)/>% chance to resist magic damage taken is applied. <br>Magic Resistance is affected by Intelligence and Wisdom.</font></font>",
+        "237": "$*PCParam-Guardian-ResistRating:Desc=<font color='#939393'>Guardians are not subject to high Magic Resistance.</font></font></font>",
+        "238": "$*PCParam-berserker-ResistRating:Desc=<font color='#939393'>Berserkers are not subject to high Magic Resistance.</font></font></font>"
+      }
+    },
+    "GER": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\GER\\PCParam.GER",
+      "sha256": "60d7f5e71198c05be8c231f98abd30f23f91225004c67c38da8447f10d144ea5",
+      "lines": {
+        "213": "$*PCParam-paladin-DodgeRating:Desc=<font color='#ffffff'><font size='14'>Paladine können nicht ausweichen. </font></font>",
+        "236": "$*PCParam-Default-ResistRating:Desc=<font color='#ffffff'><font size='14'>Chance auf Resistenz gegen erlittenen Schaden von <PC:Param3rd.SpellResistChance.$mult(100)/>%. <br>Magieresistenz wird von Intelligenz und Weisheit beeinflusst.</font></font>",
+        "237": "$*PCParam-Guardian-ResistRating:Desc=<font color='#939393'>Wächter unterliegen keiner hohen Magieresistenz.</font></font></font>",
+        "238": "$*PCParam-berserker-ResistRating:Desc=<font color='#939393'>Berserker unterliegen keiner hohen Magieresistenz.</font></font></font>"
+      }
+    },
+    "KOR": {
+      "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\KOR\\PCParam.KOR",
+      "sha256": "653abc6668d4122a7d9b93800c76a9ad5ae94237f464c6fbc3370ed14384de83",
+      "lines": {
+        "213": "$*PCParam-paladin-DodgeRating:Desc=<font color='#ffffff'><font size='14'>팔라딘은 회피 행동을 할 수 없습니다. </font></font>",
+        "236": "$*PCParam-Default-ResistRating:Desc=<font color='#ffffff'><font size='14'>받는 마법 피해를 저항할 확률 <PC:Param3rd.SpellResistChance.$mult(100)/>%가 적용됩니다. <br>마법 저항은 지능과 지혜의 영향을 받습니다.</font></font>",
+        "237": "$*PCParam-Guardian-ResistRating:Desc=<font color='#939393'>가디언은 마법 완전 저항이 발생하지 않습니다.</font></font></font>",
+        "238": "$*PCParam-berserker-ResistRating:Desc=<font color='#939393'>버서커는 마법 완전 저항이 발생하지 않습니다.</font></font></font>"
+      }
+    }
+  },
+  "processing_stages": [
+    {
+      "stage": "shared_code_id",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/bless_protocol/attack_chance.py#L9",
+      "release_behavior": "No installed constant for native-proven result four."
+    },
+    {
+      "stage": "wire_212",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/bless_protocol/skill_results.py#L99",
+      "release_behavior": "Writer packs chance int32 from per-target map, including four if supplied."
+    },
+    {
+      "stage": "owner_admission",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/arena_impacts.py#L1145",
+      "release_behavior": "Chance must be in explicit accepted tuple. Four fails with arena_invalid_resolved_damage before HP/MP persistence. Periodic admits only ordinary and immune."
+    },
+    {
+      "stage": "incoming_hp",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L1732",
+      "release_behavior": "If a new outcome were produced here, damage is forced to zero only by MISS/DODGE or AllDMG. A zero-damage RESIST reconstruction needs its own policy."
+    },
+    {
+      "stage": "recovery_on_contact",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/arena_impacts.py#L293",
+      "release_behavior": "Contact counters filter only MISS/DODGE/IMMUNE. The generic precommit path can enter skill-specific recovery handlers before impact validation."
+    },
+    {
+      "stage": "ranger_contact",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/arena_impacts.py#L394",
+      "release_behavior": "Focus-related accepted contact excludes only MISS/DODGE/IMMUNE."
+    },
+    {
+      "stage": "status_and_marks",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/arena_impacts.py#L430",
+      "release_behavior": "The generic landed-target branch includes ordinary status applications, mark additions and related proc work. Four would look landed if only the outer validator were changed."
+    },
+    {
+      "stage": "mana_shield_and_burn",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/arena_impacts.py#L1136",
+      "release_behavior": "Mana Shield reads resulting positive damage. Counterspell separate burn checks result category, independent of HP damage, at line 1170. Zero damage alone cannot serve as a universal no-contact marker."
+    },
+    {
+      "stage": "positional_control",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/arena_impacts.py#L1178",
+      "release_behavior": "Control excludes MISS/DODGE with separate immune policy, then tests Toughness and AllRC independently. Spell resist and positional-control result can therefore diverge in a future policy."
+    },
+    {
+      "stage": "magic_resource_on_hit",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L7849",
+      "release_behavior": "Paladin on-hit gain checks positive damage. Mage on-hit gain checks outcome categories only. These consumers need different treatment depending on the authored effect."
+    },
+    {
+      "stage": "chain_bookkeeping",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/starter_campaign.py#L7858",
+      "release_behavior": "The chain miss set contains only MISS and DODGE. Four will not reset via this set with only the validation change."
+    },
+    {
+      "stage": "target_specific_source_exceptions",
+      "code": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/1c0961b6e2324e57b61c1f1ea68d44892b12b8ec/server/arena_impacts.py#L1310",
+      "release_behavior": "Counterspell interrupt uses category rather than HP amount. A generic full-resist policy needs named exceptions where authored."
+    }
+  ],
+  "localization_implication": {
+    "dodge": "All three languages exclude Paladin from passive Dodge in this table.",
+    "spell_resist": "Korean explicitly says complete magic resistance does not occur for Guardian and Berserker; English and German refer more generally to high magic resistance. This identifies complete resistance as a distinct case. It does not establish residual HP on every event classified as Resist.",
+    "scope": "Magical defense rating and position-control resistance are separate; a class restriction for complete spell resistance does not imply discarding every resistance input."
+  },
+  "roster_direct_inputs": [
+    {
+      "character": "Hierionguard",
+      "stance_scope": "first_two",
+      "installed_direct_dodge": 0,
+      "candidate_equipment_or_stance_direct_dodge": 0,
+      "candidate_ready_spell_resist_fraction_from_known_modifiers": 0
+    },
+    {
+      "character": "Rrr",
+      "stance_scope": "first_two",
+      "installed_direct_dodge": 0,
+      "candidate_equipment_or_stance_direct_dodge": 0,
+      "candidate_ready_spell_resist_fraction_from_known_modifiers": 0
+    },
+    {
+      "character": "Bobby",
+      "stance_scope": "first_two",
+      "installed_direct_dodge": 0,
+      "candidate_equipment_or_stance_direct_dodge": 0.012,
+      "candidate_ready_spell_resist_fraction_from_known_modifiers": 0
+    },
+    {
+      "character": "Paladin",
+      "stance_scope": "first_two",
+      "installed_direct_dodge": 0,
+      "candidate_equipment_or_stance_direct_dodge": 0,
+      "candidate_ready_spell_resist_fraction_from_known_modifiers": 0.03
+    },
+    {
+      "character": "MagePedik",
+      "stance_scope": "first_two",
+      "installed_direct_dodge": 0.02,
+      "candidate_equipment_or_stance_direct_dodge": 0.02,
+      "candidate_ready_spell_resist_fraction_from_known_modifiers": 0.02
+    },
+    {
+      "character": "atsasin",
+      "stance_scope": "Assassinate",
+      "installed_direct_dodge": 0,
+      "candidate_equipment_or_stance_direct_dodge": 0.012,
+      "candidate_ready_spell_resist_fraction_from_known_modifiers": 0
+    },
+    {
+      "character": "atsasin",
+      "stance_scope": "Withstand",
+      "installed_direct_dodge": 0.1,
+      "candidate_equipment_or_stance_direct_dodge": 0.112,
+      "candidate_ready_spell_resist_fraction_from_known_modifiers": 0
+    }
+  ],
+  "ranger_PR_1649": {
+    "head": "e45990b1abae32b5d6e9c22500ee03b6f4e0dafb",
+    "observed_state": "open",
+    "changes": "Adds Ranger to the existing dodge class tuple without a damage_type condition. Covers physical and magical if merged. Does not add DodgeChance to the parameter publisher.",
+    "url": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/pull/1649/files"
+  },
+  "sources": {
+    "roster": "../DEMO-2026-11-21-STAT-HANDOFF.json",
+    "original_result_and_amount": "steam-3910747-resist-popup-amount-visibility.json",
+    "spell_bypass_and_reactors": "steam-3910747-spell-resist-reactive-effects.json",
+    "dodge": "steam-3910747-direct-dodge-equipment-and-publication.json"
+  },
+  "boundaries": "No server or skill launched. Complete-vs-partial outcome, application of magic statuses, partial mitigation, and chance conversion in original are not assumed. The candidate direct bonuses used for the roster are not installed Resist probabilities."
+}

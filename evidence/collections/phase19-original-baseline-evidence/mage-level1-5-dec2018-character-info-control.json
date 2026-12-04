@@ -1,0 +1,103 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=pexAPdaSBiI&t=111s",
+    "uploader": "Jplays",
+    "upload_date": "2018-12-21",
+    "local_archive": "J:/Relocated/Artifacts/Bless-Native-Stats/mage-level10-hd-start.mp4",
+    "local_archive_sha256": "bfc3e9de9dd556c2dd850d27a5afa4ba915dee9b598038c6ac9870ac259666e0",
+    "archive_identity_evidence": "mage-level4-dec2018-growth.json",
+    "scope": "Original historical Steam. Exact executable build is unavailable."
+  },
+  "character": {
+    "name": "jstiered",
+    "class": "Mage",
+    "race": "Sylvan Elf inferred from tutorial route and appearance"
+  },
+  "level_1": {
+    "timestamp_s": 111,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "nameplate_gear_score": 156,
+    "exact_visible_stats": {
+      "maximum_health": 1311,
+      "maximum_mana": 224,
+      "fighting_power": 0,
+      "ability_power": 17,
+      "physical_defense": 91,
+      "magical_defense": 10
+    },
+    "primary_info_expanded": false,
+    "frame_file": "mage-level1-dec2018-character-info.png",
+    "frame_sha256": "a7298191749726907089db1147418a06bade8f5a8832a70b2ee76e6073c4f4ff"
+  },
+  "same_character_level_5": {
+    "file": "mage-level5-character-info.json",
+    "sha256": "dea02e051a55c51425f3968f272f6dabd88f1dc820905379daffe119175ec3fa",
+    "gear_score": 156,
+    "exact_visible_stats": {
+      "maximum_health": 1541,
+      "maximum_mana": 336,
+      "fighting_power": 0,
+      "ability_power": 26,
+      "physical_defense": 91,
+      "magical_defense": 10
+    }
+  },
+  "observed_delta": {
+    "maximum_health": 230,
+    "maximum_mana": 112,
+    "fighting_power": 0,
+    "ability_power": 9,
+    "physical_defense": 0,
+    "magical_defense": 0
+  },
+  "equipment": {
+    "the_same_four_slots_visible_at_both_levels": true,
+    "unchanged_gear_score_and_defenses": true,
+    "candidate_items_with_no_hp_mana_or_primary_from_3910747": [
+      "WP_2h_staff_common_10",
+      "AR_robe_upper_common_10",
+      "AR_robe_lower_common_10",
+      "AR_robe_boots_common_10"
+    ],
+    "limits": "The same loadout accounts for the gear score and both defenses. Exact item IDs are inferred. The displayed gear score changed at intervening levels."
+  },
+  "contemporaneous_server_announcement": {
+    "url": "https://store.steampowered.com/oldnews/?appgroupname=Bless+Online&appids=681660&enddate=1546329600&feed=steam_community_announcements",
+    "title": "Server Consolidation - Buff Event, 2018-12-19",
+    "context": "The level-1 frame announces a weekly buff ending January 15. The matching official event lists hunt EXP, repair and crafting for the first week, without HP, mana or primary stats. This does not identify every status on the character."
+  },
+  "conditional_models": {
+    "per_vitality_candidate": 23,
+    "per_intelligence_candidate": 14,
+    "effective_vitality_if_no_flat_hp_term": {
+      "1": 57,
+      "5": 67
+    },
+    "effective_intelligence_if_no_flat_mana_term": {
+      "1": 16,
+      "5": 24
+    },
+    "implied_gain_if_models_and_other_inputs_hold": {
+      "vitality": 10,
+      "intelligence": 8
+    },
+    "direct_growth_through_level4": {
+      "vitality": 8,
+      "intelligence": 6,
+      "files": [
+        "mage-level1-3-dec2018-growth.json",
+        "mage-level4-dec2018-growth.json"
+      ]
+    },
+    "implied_level4_to5_if_models_hold": {
+      "vitality": 2,
+      "intelligence": 2
+    },
+    "limits": "HP and mana are direct readings. Primary attribute values and the 4 to 5 delta are conditional on these coefficients and unchanged modifiers. The rapid level-1 panel opening did not expose the primary area."
+  },
+  "earlier_same_video_estimated_hp": "mage-level1-historical-hp-estimate.json",
+  "interpretation": "Use the exact Character Info value at 111 s for level 1. Other combat moments can still vary in mode or active effects."
+}

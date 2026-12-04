@@ -1,0 +1,322 @@
+{
+  "issues": [
+    1013,
+    947
+  ],
+  "steam_scope": "Каталог клиента 3910747 и видео финального окна Steam. Исполняемый манифест на записи не показан.",
+  "catalog": {
+    "source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\class-skills\\paladin-original-catalog.json",
+    "sha256": "f5fb317b12e29a7ee210f17c733e1b98faf27c85b8c913f53bc250e1d2e9d124",
+    "Protection": {
+      "cid": 700010,
+      "available_pc_level": 1,
+      "roots": [
+        {
+          "slot": 1,
+          "alias": 721001,
+          "icon_index": 2817,
+          "unlocks_pc_level": 1
+        },
+        {
+          "slot": 2,
+          "alias": 722001,
+          "icon_index": 2806,
+          "unlocks_pc_level": 1
+        },
+        {
+          "slot": 3,
+          "alias": 723001,
+          "icon_index": 2822,
+          "unlocks_pc_level": 17
+        }
+      ]
+    },
+    "Interruption": {
+      "cid": 700020,
+      "available_pc_level": 4,
+      "roots": [
+        {
+          "slot": 1,
+          "alias": 711001,
+          "icon_index": 2814,
+          "unlocks_pc_level": 4
+        },
+        {
+          "slot": 2,
+          "alias": 712001,
+          "icon_index": 2845,
+          "unlocks_pc_level": 12
+        },
+        {
+          "slot": 3,
+          "alias": 713001,
+          "icon_index": 2822,
+          "unlocks_pc_level": 19
+        }
+      ]
+    }
+  },
+  "screens": [
+    {
+      "level": 3,
+      "video": "https://www.youtube.com/watch?v=7z331gr5vno&t=1753s",
+      "s": 1753,
+      "active": 700010,
+      "basis": "Interruption открывается только с PC 4; совпадают первые две иконки ветки."
+    },
+    {
+      "level": 18,
+      "video": "https://www.youtube.com/watch?v=FI503O7wcvs&t=4191s",
+      "s": 4191,
+      "active": 700010,
+      "wisdom": 130,
+      "intelligence": 41,
+      "maxmp": 574,
+      "basis": "Набор иконок совпадает с PC 3; третий корень Brand уже открыт на PC 18, Interruption открывает его на PC 19."
+    },
+    {
+      "level": 19,
+      "video": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=601s",
+      "s": 601,
+      "active": 700010,
+      "maxmp": 588
+    },
+    {
+      "level": 20,
+      "video": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=730s",
+      "s": 730,
+      "active": 700010,
+      "maxmp": 602
+    }
+  ],
+  "same_level_gear_control": {
+    "level": 20,
+    "video": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=668s",
+    "maxmp_before_after": [
+      588,
+      602
+    ],
+    "mace_before_after": [
+      11112002,
+      11112003
+    ],
+    "wisdom_before_after_reconstructed": [
+      134,
+      138
+    ],
+    "flat_intelligence_delta_on_item": 0,
+    "flat_maxmp_delta_on_item": 0,
+    "wisdom_only_projection_for_maxmp_delta": "14 * (floor(138/5) - floor(134/5)) = 14",
+    "sequence": "На 668,2 и 678,1 видны числа до и после надевания. На 705–730 с защита однозначно опознаётся по HUD и всё ещё виден тот же предел 602."
+  },
+  "scope": "Поддерживает перенос Wisdom в Protection. Вариант с бонусом только при активной Interruption с этими наблюдениями расходится при неизменности прочих эффектов. По видео нельзя полностью исключить скрытый бонус. Однозначный момент установления или снятия бонуса при изменении второго слота не снят.",
+  "current_hero_candidate": {
+    "hero": "Paladin",
+    "equipment": "Снимок 925ee55e, 16:01 МСК, обе тактики в наборе, активна 700010, шесть средних вещей",
+    "without_transfer": {
+      "str": 59,
+      "int": 31,
+      "maxmp": 434,
+      "fighting_power": 74,
+      "ability_power": 127,
+      "block_rating_candidate": 65,
+      "magic_resistance_rating_candidate": 40
+    },
+    "with_transfer": {
+      "str": 81,
+      "int": 53,
+      "maxmp": 742,
+      "fighting_power": 96,
+      "ability_power": 138,
+      "block_rating_candidate": 84,
+      "magic_resistance_rating_candidate": 46
+    },
+    "wisdom": 112,
+    "transfer_amount": 22,
+    "regen_peace_combat_candidate": [
+      33,
+      16
+    ],
+    "consequence": "При смене активной тактики в том же уже настроенном наборе основная реконструкция сохраняет эти первичные/производные значения. Временные эффекты переключения считаются отдельно.",
+    "neutral_skill_raw_before_after": {
+      "751150": [
+        40.14,
+        43.66
+      ],
+      "751200": [
+        597.975,
+        630.645
+      ],
+      "751010": [
+        107.88,
+        117.56
+      ]
+    },
+    "current_installed_maxmp": 5000
+  },
+  "image": {
+    "file": "paladin-final-steam-protection-hud-and-maxmp.png",
+    "sha256": "7cec80d4d01694afe780d37d149cde393aa1c2350fec0e99b8c34990aa86d72e"
+  },
+  "other_source": "https://steamcommunity.com/sharedfiles/filedetails/?id=1402839083",
+  "tactic_1_selected_marker_and_wisdom_transfer_scope": {
+    "source_build": 3910747,
+    "files": {
+      "asset": {
+        "filename": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\CookedContent\\GameResource\\BLUISkillDeck.upk",
+        "sha256": "64279900592a54d3a5b8558752da855bc8b43802fd0aa85f4ca211b4b15fe3f7",
+        "gfx_offset": 2401,
+        "gfx_bytes": 485741,
+        "gfx_sha256": "a644c978ae7dcbceebc51b706902f05543d9043a9f493f211bdd8becab962d0d"
+      },
+      "localization": {
+        "filename": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\GameStringInfo.ENG",
+        "sha256": "02388594b5c3cb7c30e917e1ef20dd201c4b5853c66be8f1e5c14e5fc3637614",
+        "Selected": 3748,
+        "Change_OK": 3756
+      },
+      "exported_sources": [
+        {
+          "path": "ui\\SkillDeckView.as",
+          "sha256": "7faf53b9213a5788c71a25219ec5d3bd6d81d32fda665c1e689f4bdfd1e8aed2",
+          "line_numbers": [
+            139,
+            241,
+            249,
+            260,
+            264,
+            308,
+            310
+          ]
+        },
+        {
+          "path": "ui\\skillDeck\\SkillDeck_SkillSlot.as",
+          "sha256": "b06e3db457b3c32ad80456152e13134e2c4f84cf23f342500dc5036fdd72c6dc",
+          "line_numbers": [
+            35,
+            36,
+            37,
+            38,
+            54,
+            113,
+            246,
+            272
+          ]
+        },
+        {
+          "path": "ui\\skillDeck\\SkillDeck_StanceSkill_Container.as",
+          "sha256": "5ff4be188e2b306c4b2837d0dae9160b9c880a9d60e9a1cb21f3d303078f7929",
+          "line_numbers": [
+            91,
+            99,
+            106,
+            109,
+            331,
+            344,
+            348
+          ]
+        }
+      ],
+      "exporter": "JPEXS FFDec 26.5.0"
+    },
+    "early_steam_frame": {
+      "video_url": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1211s",
+      "seconds_approx": 1211.2,
+      "pc_level": 10,
+      "gear_score": 741,
+      "displayed_mp": 336,
+      "selected_markers": [
+        700010,
+        700020
+      ],
+      "active_HUD_stance": 700010,
+      "open_skill_tree": 700020,
+      "displayed_preset_number": 1,
+      "other_two_preset_tabs_locked": true,
+      "Change_OK_visually_disabled": true,
+      "status_frame": "paladin-level10-august-tactic-open-mana336.png",
+      "sha256": "13919e3c1ba0c24c88dfa37c835b5930e839d976c747a8f283a267fa3a99a4d0",
+      "reproducing_effective_values": {
+        "intelligence_without_transfer": 11,
+        "wisdom": 66,
+        "effective_intelligence": 24,
+        "maxmp": 336
+      }
+    },
+    "ui_semantics": {
+      "Selected": "Top slot SetSlot receives isUse; the text is displayed for isUse > USE_NONE, separate from the highlighted tree and isLock.",
+      "Change_OK": "SkillDeckView.UA_SkillDeck_Activate_Btns disables submit when native submit flag is false.",
+      "active_profile_boundary": "Only Tactic 1 is open in the frame, and actual active branch remains identified by its two blue HUD icons."
+    },
+    "known_distinction": {
+      "only_active_Interruption": "Contradicted by late final Protection mace swap and the level 10 screenshot, under the reconstructed transfer and observed sources.",
+      "all_learned_at_unlock": "Incompatible with continuous PC7 early gear changes in the model. Interruption is already unlocked at PC4, 140 MP persists at Wisdom 60 and would instead be 308 MP for the fully applied transfer.",
+      "selected_set_gate": "Recommended for reconstruction: when 700020 is in the committed current preset, apply floor(effective Wisdom / 5) to Strength and Intelligence in both reviewed stances. Mere unlock produces no bonus in the reconstruction.",
+      "no_defined_historical_transition": "An isolated removal from the loaded slot, effects of changing presets, and interaction with late Healing Tactic 700030 are not shown."
+    },
+    "no_gear_level_controls": [
+      {
+        "pc_level": 1,
+        "base_intelligence": 7,
+        "base_wisdom": 14,
+        "base_maxmp": 98,
+        "available_transfer": 0,
+        "with_Interruption_selected_maxmp": null,
+        "with_Interruption_selected_fighting_power": null,
+        "with_Interruption_selected_ability_power_before_other_modifiers": null
+      },
+      {
+        "pc_level": 5,
+        "base_intelligence": 9,
+        "base_wisdom": 22,
+        "base_maxmp": 126,
+        "available_transfer": 4,
+        "with_Interruption_selected_maxmp": 182,
+        "with_Interruption_selected_fighting_power": 22,
+        "with_Interruption_selected_ability_power_before_other_modifiers": 28
+      },
+      {
+        "pc_level": 10,
+        "base_intelligence": 11,
+        "base_wisdom": 32,
+        "base_maxmp": 154,
+        "available_transfer": 6,
+        "with_Interruption_selected_maxmp": 238,
+        "with_Interruption_selected_fighting_power": 30,
+        "with_Interruption_selected_ability_power_before_other_modifiers": 40
+      },
+      {
+        "pc_level": 12,
+        "base_intelligence": 12,
+        "base_wisdom": 36,
+        "base_maxmp": 168,
+        "available_transfer": 7,
+        "with_Interruption_selected_maxmp": 266,
+        "with_Interruption_selected_fighting_power": 34,
+        "with_Interruption_selected_ability_power_before_other_modifiers": 45
+      }
+    ],
+    "current_profile_example": {
+      "Paladin_925ee55e_maxmp_by_active_stance_with_700020_selected": {
+        "Protection_700010": 742,
+        "Interruption_700020": 742
+      },
+      "Paladin_without_transfer_target": 434,
+      "current_mp_preservation_example": [
+        {
+          "current": 700,
+          "max": 742
+        },
+        {
+          "current": 434,
+          "max": 434
+        },
+        {
+          "current": 434,
+          "max": 742
+        }
+      ],
+      "current_mp_scope": "Neutral projection with bounded current MP. Does not prescribe change to the separate named admin login override."
+    }
+  }
+}

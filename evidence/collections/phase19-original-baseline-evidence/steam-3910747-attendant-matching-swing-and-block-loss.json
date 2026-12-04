@@ -1,0 +1,160 @@
+{
+  "steam_target_build": 3910747,
+  "issues": [
+    1013,
+    975,
+    947
+  ],
+  "source_video": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1079s",
+  "source_scene": {
+    "place": "Tenebricus Pit",
+    "two_separable_visible_attackers": [
+      "Grandezza Leader, center",
+      "Grandezza Attendant, right"
+    ],
+    "attacker_motion": "Both blocked and matched normal damage arise after the right-hand Attendant winds up and releases a horizontal sword swing. Other incoming hits in this fight are excluded.",
+    "npc_candidates": {
+      "known_attendant_combat_profiles": [
+        241027,
+        241096
+      ],
+      "declared_physical_skills": [
+        2410271,
+        2410272
+      ],
+      "source_note": "Several NPC records share the display name. The two referenced attack records are physical. Current clip cannot identify runtime skill ID."
+    }
+  },
+  "reference_defender": {
+    "character": "Lyneaor",
+    "class": "Paladin",
+    "level": 9,
+    "gear_score": 741,
+    "max_hp": 3225,
+    "offhand_cid": null,
+    "effective_shield_absorption_rating": null
+  },
+  "matching_cues": [
+    "Neutral pose with sword held across the body, body turns as sword moves up and back, blade goes overhead, then wide white horizontal slash.",
+    "Tilt, posture sequence and delay to HP change align in the first selected normal and blocked result. No network cast ID is visible. Same visual animation or presentation does not exclude server CIDs sharing the asset.",
+    "Player attack animations differ across the pair and exact defensive status state is unobserved. For a reduction estimate assume equivalent pre-block damage."
+  ],
+  "timing_label_order": [
+    "last_neutral_pose",
+    "first_draw_pose",
+    "last_old_hp",
+    "first_new_hp"
+  ],
+  "pair": [
+    {
+      "outcome": "block",
+      "hp_before": 2547,
+      "hp_after": 2522,
+      "samples_at_60_fps": [
+        64757,
+        64759,
+        64777,
+        64779
+      ],
+      "seconds": {
+        "last_neutral_pose": 1079.2833333333333,
+        "first_draw_pose": 1079.3166666666666,
+        "last_old_hp": 1079.6166666666666,
+        "first_new_hp": 1079.65
+      },
+      "delay_bounds_from_visible_draw_seconds": [
+        0.3,
+        0.36666666666666664
+      ],
+      "loss": 25
+    },
+    {
+      "outcome": "ordinary",
+      "hp_before": 2390,
+      "hp_after": 2252,
+      "samples_at_60_fps": [
+        64885,
+        64887,
+        64905,
+        64907
+      ],
+      "seconds": {
+        "last_neutral_pose": 1081.4166666666667,
+        "first_draw_pose": 1081.45,
+        "last_old_hp": 1081.75,
+        "first_new_hp": 1081.7833333333333
+      },
+      "delay_bounds_from_visible_draw_seconds": [
+        0.3,
+        0.36666666666666664
+      ],
+      "loss": 138
+    }
+  ],
+  "relative_alignment_seconds": 2.1333333333333333,
+  "attack_cid_candidates": [
+    {
+      "cid": 2410271,
+      "applyMoment": "0.4591",
+      "firing_time": "1.5",
+      "damage_type": "physical",
+      "N_sa": "1",
+      "dealingAmount": "76"
+    },
+    {
+      "cid": 2410272,
+      "applyMoment": "0.1327",
+      "firing_time": "1.2667",
+      "damage_type": "physical",
+      "N_sa": "0.9",
+      "dealingAmount": "67"
+    }
+  ],
+  "not_a_cast_timestamp": "Delay from the first visible departure from neutral pose to the HP label change is a video measurement. The engine applyMoment is a different clock origin and cannot name either CID from absolute elapsed time.",
+  "shield_reduction_if_equal_preblock_damage": {
+    "nominal_from_hp_losses": 0.8188405797101449,
+    "if_round_to_nearest_both_losses": [
+      0.8145454545454546,
+      0.8231046931407943
+    ],
+    "if_truncate_both_losses": [
+      0.8115942028985508,
+      0.8201438848920863
+    ],
+    "round_bounds_exact": [
+      "224/275",
+      "228/277"
+    ],
+    "floor_bounds_exact": [
+      "56/69",
+      "114/139"
+    ]
+  },
+  "pc50_sensitivity": {
+    "conditional_same_attack_k_model_hp_from_1000": [
+      34,
+      39
+    ],
+    "unknown_attack_identity_prior_sensitivity": [
+      26,
+      40
+    ],
+    "reference_release_loss": 346,
+    "inference_boundary": "Equivalent animation favors comparing the same attack. The narrow PC50 range still depends on R/(R+K), the assumed level 9 shield rating, and cross-level modeling. The Steam PvP curve is unobserved."
+  },
+  "atlas_sampling": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\paladin-level9-attendant-matching-swing-atlas.png",
+    "order": "Blocked sequence above, ordinary below. Each panel is 8 columns, sample spacing 1/30 seconds. Blank final two cells in each region.",
+    "source_first_frame_seconds": [
+      1079.1833333333334,
+      1081.2833333333333
+    ]
+  },
+  "source_sha256": {
+    "paladin-mp-clip-1068.ts": "6119638a6b86428eb30fb4c8ca85036e8ddd75184e31dac64177de209b3d15c6",
+    "paladin-level9-attendant-matching-swing-atlas.png": "ef1dd696a0fb5c833dc61b037777a8bf283ca60acdbea6d699246261d491426a",
+    "steam-3910747-paladin-level9-attendant-block-control.json": "f86b6e247506c7c268fde718c9d763e8058759c6035ecc51e0ec19eb9d215bb3",
+    "steam-3910747-block-absorption-pairing-sensitivity.json": "6a02d79ebba6ad23b936271e55e00e92b52781213598aa50a25e5cf095659483",
+    "NPCSkillInfo.xml": "d9affb3accf6ccd19c897f8a08bf3f28000d945e74848ddbcdaf378e627751be"
+  }
+}

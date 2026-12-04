@@ -1,0 +1,264 @@
+{
+  "release_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "installed_source_hashes": {
+    "combat_parameters.py": "21126c829b6beaec9c87e8739af8000e84982b9b423f4d2f5b3e3e9fb9bf0660",
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "arena_impacts.py": "9e37a8d98d50ab80482ea9ca83a9555eb1c0c29947ba899988ba64aa14b5ef7d",
+    "bless_protocol/item_stat_types.json": "f1fda60c82b1dbf1f651086372611f949c37241facd33357e6007bb7700b1d46"
+  },
+  "battle_input_fields": {
+    "critical_rating": 34,
+    "critical_power": 35,
+    "physical_critical_chance": 48,
+    "critical_modifier": 49,
+    "magical_critical_chance": 50
+  },
+  "current_full_roster_equipment_operated_critical_power": {
+    "atsasin": {
+      "status_cid_candidate": 350170,
+      "field_35_release": 0,
+      "field_35_after_enabling_350170": 0.1,
+      "field_49_current": 1.0,
+      "reason": "Steam 350170 is authored for seven medium pieces. Installed class_armor_bonuses[assassin] is None and the saved atsasin has no selected parameter-growth statuses."
+    }
+  },
+  "scope": "Static same-level controls, no weapon roll, caps, low-HP passives except where named, flags selected only as stated. Probabilities apply to attempts after skill admission. Alternative multipliers are sensitivity, not recovered Steam formulas.",
+  "rows": [
+    {
+      "caster": "Hierionguard",
+      "target": "Rrr",
+      "skill_cid": 141024,
+      "skill_name": "Charge",
+      "damage_type": "physical",
+      "conditions": "Gladiatorial exit state while charge tactic is active, needs two stances absent from actual saved deck.",
+      "after_defense_pre_round": "141.45226",
+      "ordinary_hp": 141,
+      "block_hp_if_branch_applies": 141,
+      "parry_hp_if_branch_applies": 0,
+      "dodge_probability": "0",
+      "block_probability": "0",
+      "parry_probability": "0.05",
+      "conditional_critical_chance": "0.2",
+      "critical_result_probability_after_defense_draws": "0.190",
+      "ordinary_result_probability": "0.760",
+      "variants": {
+        "installed": {
+          "multiplier": "1.3",
+          "unique_critical_hp": 184,
+          "expected_hp_per_positive_damage_attempt": "142.1200"
+        },
+        "donor_minimum_uniform_sensitivity": {
+          "multiplier": "1.3",
+          "unique_critical_hp": 184,
+          "expected_hp_per_positive_damage_attempt": "142.1200"
+        },
+        "historic_twofold_sensitivity": {
+          "multiplier": "2",
+          "unique_critical_hp": 283,
+          "expected_hp_per_positive_damage_attempt": "160.9300"
+        }
+      }
+    },
+    {
+      "caster": "Rrr",
+      "target": "Paladin",
+      "skill_cid": 210220,
+      "skill_name": "Brutal Smite",
+      "damage_type": "physical",
+      "conditions": "Anger Tactic, attacker is at 50% HP.",
+      "after_defense_pre_round": "224.74185",
+      "ordinary_hp": 225,
+      "block_hp_if_branch_applies": 225,
+      "parry_hp_if_branch_applies": 225,
+      "dodge_probability": "0",
+      "block_probability": "0.05",
+      "parry_probability": "0.00",
+      "conditional_critical_chance": "0.05",
+      "critical_result_probability_after_defense_draws": "0.0475",
+      "ordinary_result_probability": "0.9025",
+      "variants": {
+        "installed": {
+          "multiplier": "1",
+          "unique_critical_hp": 225,
+          "expected_hp_per_positive_damage_attempt": "225.0000"
+        },
+        "donor_minimum_uniform_sensitivity": {
+          "multiplier": "1.3",
+          "unique_critical_hp": 292,
+          "expected_hp_per_positive_damage_attempt": "228.1825"
+        },
+        "historic_twofold_sensitivity": {
+          "multiplier": "2",
+          "unique_critical_hp": 449,
+          "expected_hp_per_positive_damage_attempt": "235.6400"
+        }
+      }
+    },
+    {
+      "caster": "Paladin",
+      "target": "MagePedik",
+      "skill_cid": 751010,
+      "skill_name": "Verdict",
+      "damage_type": "magical",
+      "conditions": "Interruption with active base Fanaticism 7541006. Full health target and no other modifiers.",
+      "after_defense_pre_round": "587.60000",
+      "ordinary_hp": 588,
+      "block_hp_if_branch_applies": 588,
+      "parry_hp_if_branch_applies": 588,
+      "dodge_probability": "0.06",
+      "block_probability": "0.00",
+      "parry_probability": "0.00",
+      "conditional_critical_chance": "0.4",
+      "critical_result_probability_after_defense_draws": "0.376",
+      "ordinary_result_probability": "0.564",
+      "variants": {
+        "installed": {
+          "multiplier": "1",
+          "unique_critical_hp": 588,
+          "expected_hp_per_positive_damage_attempt": "552.7200"
+        },
+        "donor_minimum_uniform_sensitivity": {
+          "multiplier": "1.3",
+          "unique_critical_hp": 764,
+          "expected_hp_per_positive_damage_attempt": "618.8960"
+        },
+        "historic_twofold_sensitivity": {
+          "multiplier": "2",
+          "unique_critical_hp": 1175,
+          "expected_hp_per_positive_damage_attempt": "773.4320"
+        }
+      }
+    },
+    {
+      "caster": "Bobby",
+      "target": "Hierionguard",
+      "skill_cid": 401010,
+      "skill_name": "Fire",
+      "damage_type": "physical",
+      "conditions": "Ranged, seven Medium pieces +2 pp and four Fire nodes +16 pp.",
+      "after_defense_pre_round": "116.69328",
+      "ordinary_hp": 117,
+      "block_hp_if_branch_applies": 117,
+      "parry_hp_if_branch_applies": 117,
+      "dodge_probability": "0",
+      "block_probability": "0.04",
+      "parry_probability": "0.00",
+      "conditional_critical_chance": "0.18",
+      "critical_result_probability_after_defense_draws": "0.1728",
+      "ordinary_result_probability": "0.7872",
+      "variants": {
+        "installed": {
+          "multiplier": "1",
+          "unique_critical_hp": 117,
+          "expected_hp_per_positive_damage_attempt": "117.0000"
+        },
+        "donor_minimum_uniform_sensitivity": {
+          "multiplier": "1.3",
+          "unique_critical_hp": 152,
+          "expected_hp_per_positive_damage_attempt": "123.0480"
+        },
+        "historic_twofold_sensitivity": {
+          "multiplier": "2",
+          "unique_critical_hp": 233,
+          "expected_hp_per_positive_damage_attempt": "137.0448"
+        }
+      }
+    },
+    {
+      "caster": "MagePedik",
+      "target": "Bobby",
+      "skill_cid": 541180,
+      "skill_name": "Biting Cold",
+      "damage_type": "magical",
+      "conditions": "Current Frost, no temporary chance buff.",
+      "after_defense_pre_round": "679.04781",
+      "ordinary_hp": 679,
+      "block_hp_if_branch_applies": 679,
+      "parry_hp_if_branch_applies": 679,
+      "dodge_probability": "0",
+      "block_probability": "0",
+      "parry_probability": "0",
+      "conditional_critical_chance": "0",
+      "critical_result_probability_after_defense_draws": "0",
+      "ordinary_result_probability": "1",
+      "variants": {
+        "installed": {
+          "multiplier": "1",
+          "unique_critical_hp": 679,
+          "expected_hp_per_positive_damage_attempt": "679.0000"
+        },
+        "donor_minimum_uniform_sensitivity": {
+          "multiplier": "1.3",
+          "unique_critical_hp": 883,
+          "expected_hp_per_positive_damage_attempt": "679.0000"
+        },
+        "historic_twofold_sensitivity": {
+          "multiplier": "2",
+          "unique_critical_hp": 1358,
+          "expected_hp_per_positive_damage_attempt": "679.0000"
+        }
+      }
+    },
+    {
+      "caster": "atsasin",
+      "target": "MagePedik",
+      "skill_cid": 1320010,
+      "skill_name": "Mutilate",
+      "damage_type": "physical",
+      "conditions": "Entered Assassinate after Withstand without Euphoria; +15 pp for 7 s. Medium status 350170 is inactive. Attack from front.",
+      "after_defense_pre_round": "195.66916",
+      "ordinary_hp": 196,
+      "block_hp_if_branch_applies": 196,
+      "parry_hp_if_branch_applies": 196,
+      "dodge_probability": "0.06",
+      "block_probability": "0.00",
+      "parry_probability": "0.00",
+      "conditional_critical_chance": "0.15",
+      "critical_result_probability_after_defense_draws": "0.1410",
+      "ordinary_result_probability": "0.7990",
+      "variants": {
+        "installed": {
+          "multiplier": "1",
+          "unique_critical_hp": 196,
+          "expected_hp_per_positive_damage_attempt": "184.2400"
+        },
+        "donor_minimum_uniform_sensitivity": {
+          "multiplier": "1.3",
+          "unique_critical_hp": 254,
+          "expected_hp_per_positive_damage_attempt": "192.4180"
+        },
+        "historic_twofold_sensitivity": {
+          "multiplier": "2",
+          "unique_critical_hp": 391,
+          "expected_hp_per_positive_damage_attempt": "211.7350"
+        }
+      },
+      "after_enabling_steam_medium_status_350170": {
+        "conditions": "Entered Assassinate after Withstand without Euphoria; +15 pp for 7 s and +2 pp from Medium; attack from front.",
+        "ordinary_hp": 197,
+        "variants": {
+          "installed": {
+            "multiplier": "1",
+            "unique_critical_hp": 197,
+            "expected_hp_per_positive_damage_attempt": "185.1800"
+          },
+          "donor_minimum_uniform_sensitivity": {
+            "multiplier": "1.3",
+            "unique_critical_hp": 257,
+            "expected_hp_per_positive_damage_attempt": "194.7680"
+          },
+          "historic_twofold_sensitivity": {
+            "multiplier": "2",
+            "unique_critical_hp": 395,
+            "expected_hp_per_positive_damage_attempt": "216.8204"
+          },
+          "installed_plus_equipment_only_sensitivity": {
+            "multiplier": "1.1",
+            "unique_critical_hp": 217,
+            "expected_hp_per_positive_damage_attempt": "188.3760"
+          }
+        }
+      }
+    }
+  ]
+}

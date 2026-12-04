@@ -1,0 +1,255 @@
+{
+  "release_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "issues": [
+    1013,
+    947
+  ],
+  "source_archive": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\server-source.zip",
+  "source_member_sha256": {
+    "auth_session.py": "043905080e07ef40ce7facfd99dfab27d321e85a6715f6c9b683771acece83d8",
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "mana_store.py": "d24f80726be93e0d3029c967ccae80df7925ddc31b4538b9c1cd68a93fa5e5c2",
+    "combat_parameters.py": "21126c829b6beaec9c87e8739af8000e84982b9b423f4d2f5b3e3e9fb9bf0660",
+    "bless_protocol/world_entry_fields.json": "cd7fd31a01e9703c6a12b20b6311a58649b8b1f3e33679fadac3137065184f84",
+    "bless_protocol/level_update_fields.json": "235e7941c83b9d574702763ed9ca2c06cabb6bfd9d016765d0dd6a528d2afe2f",
+    "bless_protocol/item_stat_types.json": "f1fda60c82b1dbf1f651086372611f949c37241facd33357e6007bb7700b1d46"
+  },
+  "steam_sources": {
+    "build": 3910747,
+    "observations": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-resource-tick-calibration.json",
+    "locales": {
+      "ENG": {
+        "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\ENG\\PCParam.ENG",
+        "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+      },
+      "KOR": {
+        "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\KOR\\PCParam.KOR",
+        "sha256": "653abc6668d4122a7d9b93800c76a9ad5ae94237f464c6fbc3370ed14384de83"
+      },
+      "GER": {
+        "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\GER\\PCParam.GER",
+        "sha256": "60d7f5e71198c05be8c231f98abd30f23f91225004c67c38da8447f10d144ea5"
+      },
+      "INT": {
+        "path": "J:\\SteamLibrary\\steamapps\\common\\Bless Online\\BLGame\\Localization\\INT\\PCParam.INT",
+        "sha256": "76cae4a0e9ddd06d7f112e205c35891ac620d18cda3b76e5cc0c1cd517040c11"
+      }
+    },
+    "formatter": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase5-original-stat-presentation\\formatter-native-contract.json",
+    "exported_pawn_struct": "J:\\Relocated\\Temp\\blgame-unrealscript\\Exported-BLGame\\Classes\\ABLSDLTypes.uc",
+    "blgame_sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e"
+  },
+  "publication": {
+    "cost_regen_type": 59,
+    "sc912": [
+      "PawnParam3rd.CostRegen"
+    ],
+    "sc748": [
+      "InprevPawnParam.PawnParam3rd.CostRegen",
+      "InpawnParam.PawnParam3rd.CostRegen"
+    ],
+    "period_property_exists": false,
+    "period_wire_types": [],
+    "formatter_missing_property": "Empty string in the existing tag evaluation path",
+    "default_float_print": "%.2f",
+    "scope": "A real one-second server period can be reconstructed from the Steam tick timings. The original tooltip reference to the period does not create a field. The original in-combat vs peaceful tooltip amount is not directly observed."
+  },
+  "clock": {
+    "configured_period_s": 1,
+    "named_amounts": {
+      "MagePedik": 34,
+      "Paladin": 5
+    },
+    "default_no_other_characters": true,
+    "fractional_amount_branch": "floor(existing_fraction + raw_per_tick * due_ticks), keep the remainder.",
+    "reconstructed_integer_amount_branch": "Compute effective value with status/gear and current combat mode. Floor each tick value before it is consumed by the clock. Multiple due intervals at unchanged rate multiply that integer.",
+    "combat_factor_candidate": "0.5; observation confirms the listed cases and does not determine how every effect combines.",
+    "absolute_mana_cap_case": "MaxMP and current MP remain separate from the scalar rate."
+  },
+  "observations": [
+    {
+      "scene": "Mage PC1 in combat",
+      "source": "https://www.youtube.com/watch?v=fJhIiENODO0&t=1883s",
+      "values": [
+        137,
+        139,
+        141,
+        143,
+        145,
+        147,
+        149,
+        151,
+        153,
+        155,
+        157
+      ],
+      "ticks": 10,
+      "deltas": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "observed_total": 20,
+      "candidate_independent_floor_total": 20,
+      "if_carry_is_kept": [
+        {
+          "raw": "2.75",
+          "delta": 27
+        },
+        {
+          "raw": "2.50",
+          "delta": 25
+        }
+      ]
+    },
+    {
+      "scene": "Mage PC1 outside combat",
+      "source": "https://www.youtube.com/watch?v=fJhIiENODO0&t=1883s",
+      "values": [
+        101,
+        106,
+        111,
+        116,
+        121,
+        126,
+        131
+      ],
+      "ticks": 6,
+      "deltas": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "observed_total": 30,
+      "candidate_independent_floor_total": 30,
+      "if_carry_is_kept": [
+        {
+          "raw": "5.50",
+          "delta": 33
+        }
+      ]
+    },
+    {
+      "scene": "Paladin PC9 in combat",
+      "source": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1082s",
+      "values": [
+        248,
+        257,
+        266,
+        275,
+        284,
+        293
+      ],
+      "ticks": 5,
+      "deltas": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "observed_total": 45,
+      "candidate_independent_floor_total": 45,
+      "if_carry_is_kept": [
+        {
+          "raw": "9.60",
+          "delta": 48
+        },
+        {
+          "raw": "9.50",
+          "delta": 47
+        }
+      ]
+    }
+  ],
+  "equipped_controls": [
+    {
+      "hero": "MagePedik",
+      "wisdom": 73,
+      "modifier_policy": "Steam PCInfo status 440016 only",
+      "current_named_tick": [
+        34,
+        34
+      ],
+      "current_published_cost_regen_without_timed_flat": 0,
+      "peace_and_combat_raw": [
+        "182.5",
+        "91.25"
+      ],
+      "candidate_tick": [
+        182,
+        91
+      ],
+      "ten_ticks_no_carry": [
+        1820,
+        910
+      ],
+      "ten_ticks_with_carry": [
+        1825,
+        912
+      ]
+    },
+    {
+      "hero": "MagePedik",
+      "wisdom": 73,
+      "modifier_policy": "Installed aggregation of both robe statuses; candidate if kept",
+      "current_named_tick": [
+        34,
+        34
+      ],
+      "current_published_cost_regen_without_timed_flat": 0,
+      "peace_and_combat_raw": [
+        "184.325",
+        "92.1625"
+      ],
+      "candidate_tick": [
+        184,
+        92
+      ],
+      "ten_ticks_no_carry": [
+        1840,
+        920
+      ],
+      "ten_ticks_with_carry": [
+        1843,
+        921
+      ]
+    },
+    {
+      "hero": "Paladin",
+      "wisdom": 518,
+      "modifier_policy": "Seven heavy pieces and no timed modifier",
+      "current_named_tick": [
+        5,
+        5
+      ],
+      "current_published_cost_regen_without_timed_flat": 0,
+      "peace_and_combat_raw": [
+        "163.1700",
+        "81.5850"
+      ],
+      "candidate_tick": [
+        163,
+        81
+      ],
+      "ten_ticks_no_carry": [
+        1630,
+        810
+      ],
+      "ten_ticks_with_carry": [
+        1631,
+        815
+      ]
+    }
+  ]
+}

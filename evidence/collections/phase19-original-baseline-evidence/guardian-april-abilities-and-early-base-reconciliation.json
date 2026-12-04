@@ -1,0 +1,211 @@
+{
+  "source": {
+    "video_url": "https://www.youtube.com/watch?v=3Fs18y_FCW0",
+    "title": "GhostViz - Playing Bless Online Guardian Class",
+    "upload_date": "2019-04-14",
+    "scope": "April 2019 English Steam footage. Final 3910747 cooked data corroborate the node sizes separately."
+  },
+  "character": {
+    "name": "Chardilan",
+    "class": "Guardian",
+    "race": "Mascu"
+  },
+  "direct_abilities": {
+    "level": 12,
+    "gear_score": 1225,
+    "time_seconds": [
+      6883,
+      6887,
+      6896
+    ],
+    "bonus_before_pending_selection": {
+      "Strength": 0,
+      "Vitality": 0
+    },
+    "selected": {
+      "Strength": 40,
+      "Vitality": 120
+    },
+    "tooltips": {
+      "Strength Enhancement": 20,
+      "Vitality Enhancement": 60,
+      "required_level": 10,
+      "required_beryls_per_node": 37
+    },
+    "save_message": "Tactic 1 Tactics have been saved.",
+    "stable_red_bar_edge_x_before_and_initially_after": [
+      240,
+      138
+    ],
+    "edge_origin_screen_x": 541,
+    "width_before_px": 241,
+    "retention": "The same-level bar change confirms a changed health maximum. Repeated level-13 panels with GS1225 show 7158 HP and 139 Fighting Power. Abilities were not reopened in the cited level-13 observations.",
+    "matching_final_node_cids": {
+      "Strength": [
+        103001,
+        103058
+      ],
+      "Vitality": [
+        103020,
+        103039
+      ]
+    }
+  },
+  "direct_level13_control": {
+    "level": 13,
+    "gear_score": 1225,
+    "maximum_health": 7158,
+    "fighting_power": 139,
+    "max_hp_pre_medium_armor_percent": 6950,
+    "medium_armor_hp_percent": 3,
+    "item_vitality": 58,
+    "item_strength": 52
+  },
+  "reconciliation": {
+    "normalized_hp_at_level13": 2500,
+    "hp_normalization": "6950 - 25 * 58 (equipped Vitality) - 25 * 120 (Tactic Abilities) = 2500",
+    "fighting_power_level13_after_strength_from_gear_and_nodes": 47,
+    "fighting_power_limit": "PCParam.ENG lines 16 and 27 name both Strength and Agility as contributors. The remainder of 47 can also include effects that did not vary.",
+    "vitality_equation_if_zero_other_terms": "63 + 3 * (level - 1) + (1 if level > 1 else 0)",
+    "candidate_normalized_by_level": {
+      "1": {
+        "max_health_after_removing_traced_equipment_and_abilities": 1575,
+        "vitality_if_25_hp_per_point_and_zero_other_terms": 63,
+        "cumulative_primary_growth_candidate": {
+          "Strength": 0,
+          "Agility": 0,
+          "Intelligence": 0,
+          "Wisdom": 0,
+          "Vitality": 0,
+          "Stability": 0
+        }
+      },
+      "5": {
+        "max_health_after_removing_traced_equipment_and_abilities": 1900,
+        "vitality_if_25_hp_per_point_and_zero_other_terms": 76,
+        "cumulative_primary_growth_candidate": {
+          "Strength": 8,
+          "Agility": 3,
+          "Intelligence": 2,
+          "Wisdom": 2,
+          "Vitality": 13,
+          "Stability": 3
+        }
+      },
+      "10": {
+        "max_health_after_removing_traced_equipment_and_abilities": 2275,
+        "vitality_if_25_hp_per_point_and_zero_other_terms": 91,
+        "cumulative_primary_growth_candidate": {
+          "Strength": 18,
+          "Agility": 7,
+          "Intelligence": 4,
+          "Wisdom": 4,
+          "Vitality": 28,
+          "Stability": 7
+        }
+      },
+      "12": {
+        "max_health_after_removing_traced_equipment_and_abilities": 2425,
+        "vitality_if_25_hp_per_point_and_zero_other_terms": 97,
+        "cumulative_primary_growth_candidate": {
+          "Strength": 22,
+          "Agility": 8,
+          "Intelligence": 5,
+          "Wisdom": 5,
+          "Vitality": 34,
+          "Stability": 8
+        }
+      },
+      "13": {
+        "max_health_after_removing_traced_equipment_and_abilities": 2500,
+        "vitality_if_25_hp_per_point_and_zero_other_terms": 100,
+        "cumulative_primary_growth_candidate": {
+          "Strength": 24,
+          "Agility": 9,
+          "Intelligence": 6,
+          "Wisdom": 6,
+          "Vitality": 37,
+          "Stability": 9
+        }
+      }
+    }
+  },
+  "independent_level5_hp_bar": {
+    "level": 5,
+    "gear_score": 155,
+    "url": "https://www.youtube.com/watch?v=3Fs18y_FCW0&t=1788s",
+    "times_seconds": {
+      "full": 1786.3,
+      "before_four_hits": 1788.5,
+      "after_four_hits": 1796.5
+    },
+    "hit_times_seconds": [
+      1789.5,
+      1791.5,
+      1793.6,
+      1795.7
+    ],
+    "four_incoming_damage_readings": [
+      100,
+      101,
+      101,
+      102
+    ],
+    "edge_x_relative_to_roi": [
+      241,
+      228,
+      178
+    ],
+    "pixel_width": 242,
+    "decline_pixels": 50,
+    "estimator": "width * total damage / decline",
+    "approximate_maximum_health": 1955,
+    "plausible_hp_interval_allowing_2px_decline_error_and_width_240_to_242": [
+      1865,
+      2037
+    ],
+    "prediction_if_GS155_matches_3_medium_zero_flat_vitality_kit": 1919,
+    "limits": "Bar smoothing, regeneration and framing may affect the estimate. The full GS155 item set was not reproduced from April tooltips. The three-medium reference comes from a separate source."
+  },
+  "limits": [
+    "Raw base Vitality requires zero other HP effects and no flat intercept after the gear and abilities corrections. The April growth log misses 11 to 12 and the candidate pattern fills it.",
+    "The April character is Mascu. The May 2018 Lupus panels differ. No live measurement on final 3910747 is asserted.",
+    "The character right Info and remaining absolute primary starting values have not been observed."
+  ],
+  "sources": {
+    "growth_1_to_5": {
+      "file": "guardian-level3-5-and9-10-april-growth.json",
+      "sha256": "2b9d2ed1c2fee74504fc165ece09c2bdc474ed87627307d764b1236aa1c65a98"
+    },
+    "growth_5_to_11": {
+      "file": "guardian-level5-11-april-growth-followup.json",
+      "sha256": "f0826a4239c0d8e2a9c6c2d0aed3fc854df1cbaedcd98ac4adbcaaf2d6f4463b"
+    },
+    "growth_12_to_13": {
+      "file": "guardian-level12-13-april-growth.json",
+      "sha256": "7f45021ff0cd1634dfa51dd4cd320f6cef84d12b6ea9f899272bc2a3c2154644"
+    },
+    "level13_panel": {
+      "file": "guardian-level13-april-character-info.json",
+      "sha256": "622190c6e4c6bd69ce78d66aee49e510cda5474c1b4291f832de146914e65a57"
+    },
+    "level13_gear": {
+      "file": "guardian-level13-april-equipment-calibration.json",
+      "sha256": "2cd40abbcda614a7d4450c2fb580a9bac3f96d11326ae0e0620dbe3435ec0762"
+    },
+    "separate_may2018_result": {
+      "file": "guardian-level5-6-may2018-equipment-control.json",
+      "sha256": "5a846bc55db1efb7a5e0a46e60f9eedcd29a405731df0f08d999b9ddb1f4f22a"
+    },
+    "final_cooked_nodes": {
+      "file": "../phase7-original-node-cache/original-parameter-growth-cooked-inputs.json",
+      "sha256": "2fdd8b16e6b941648edd6e58faa9ae43873e491b629f5594d7d4a50ee6076f8e"
+    }
+  },
+  "image_sha256": {
+    "guardian-april-level12-strength-enhancement.png": "ee228fcaac5d97ab8eeb5b25a3988b2f7588f970a7df8b9a1f0dff8705e0082f",
+    "guardian-april-level12-vitality-enhancement.png": "08592aedf8af4e9d8fabc846c34f0b8d8c605729630378aa49387f2f73c3f65d",
+    "guardian-april-level12-tactic-saved.png": "f66d13085585abc446873a82e65be868a976282b9905d9aa1327c85ae26c9a86",
+    "guardian-level5-april-155-hp-edge-crops.png": "3701da9604f2e0e00ef9fe3f312494c6bfb03f13914769890fa224b85afdbee1"
+  }
+}

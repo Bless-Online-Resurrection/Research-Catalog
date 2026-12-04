@@ -1,0 +1,76 @@
+{
+  "scope": "Observed equipped-state control. Publication belongs to the original Steam 3910747 window. The capture does not display its exact build number.",
+  "source": {
+    "upload_date": "2019-08-10",
+    "uploader": "Gojira",
+    "video_id": "6ym1Ui9IBHU",
+    "video": "https://www.youtube.com/watch?v=6ym1Ui9IBHU",
+    "before": "https://www.youtube.com/watch?v=6ym1Ui9IBHU&t=2920s",
+    "after": "https://www.youtube.com/watch?v=6ym1Ui9IBHU&t=2959s"
+  },
+  "character": {
+    "name": "Kuta",
+    "class": "Berserker",
+    "level": 50
+  },
+  "before": {
+    "hud_maximum_health": 40009,
+    "rounded_hud_gear_score": "33K"
+  },
+  "observed_unequip_messages": [
+    "Eisenbrute Headguard",
+    "Eisenbrute Gauntlets",
+    "Eisenbrute Shoes"
+  ],
+  "after": {
+    "Gear Score": 27136,
+    "Maximum Health": 32450,
+    "Maximum Anger": 100,
+    "Fighting Power": 2274,
+    "Ability Power": 0,
+    "Physical Defense": 6508,
+    "Magical Defense": 912
+  },
+  "observed_maximum_health_change": -7559,
+  "unequipped_boots": {
+    "name": "<Awareness> Eisenbrute Shoes +15",
+    "weight": "Heavy Armor",
+    "gear_score": 2008,
+    "physical_defense": 1073,
+    "strength": 39,
+    "vitality": 91,
+    "wolf_pattern": {
+      "fighting_power": 46,
+      "hit": 93
+    },
+    "set": "Eisenbrute",
+    "equipped_set_after_removal": "4/7",
+    "three_piece_set": {
+      "Frenzy": 43,
+      "Vitality": 35
+    }
+  },
+  "additional_visible_context": {
+    "party_effects_window_open": true,
+    "item_spirit_line": "Mysterious Bear Spirit, Fighting Power +93",
+    "limits": "The pane shows a spirit on the selected object. Attribution to the persistent active stat total is not isolated."
+  },
+  "limits": "Right Info stays closed in the sampled windows. These frames do not give clean primary stats. Tooltips for the other two removed items and actual composition of Party Effects are unavailable in the sampled clips. The health difference is a combined change across the three removals.",
+  "frames": [
+    {
+      "file": "berserker-kuta-aug2019-three-piece-unequip-control-before.png",
+      "sha256": "28073fde64736ffc52497c31a1efd3f5ad7ca208cad5c9b95f6eb24998c73e0e",
+      "description": "2920–2926 seconds. Original HUD before the three unequip lines."
+    },
+    {
+      "file": "berserker-kuta-aug2019-three-piece-unequip-control-after-spirit.png",
+      "sha256": "af32e530e1b099547230aff3241bc1efaeb03c15e1b338cef7fd2bf5936569e2",
+      "description": "2959–2965 seconds. Post-removal panel and Spirit window."
+    },
+    {
+      "file": "berserker-kuta-aug2019-three-piece-unequip-control-boot-tooltip.png",
+      "sha256": "34d0ef1aff5c98e99d50ed4b5cde1a33e9e904ac1edf59162522fb3451a857b3",
+      "description": "2959–2965 seconds. Post-removal panel and the unequipped boot tooltip."
+    }
+  ]
+}

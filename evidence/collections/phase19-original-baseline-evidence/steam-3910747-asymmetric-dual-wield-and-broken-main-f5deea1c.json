@@ -1,0 +1,274 @@
+{
+  "scope": "Retail archived Character Info only, final Steam item-stat survey and f5deea1c code. Combat model variants are calculated and not fitted to source HP.",
+  "source_evidence": [
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+      "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805"
+    },
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/assassin-peri-oct2018-level35-character-info-and-gear.json",
+      "sha256": "1cdae90e3da75cbbb65d46d1a6b3e3239bc220859ce7977039c9ac35b27f363b"
+    }
+  ],
+  "item_info_curve_counts": {
+    "Weapon+one_hand+WP_1h_sword": 41,
+    "Weapon+one_hand+WP_1h_mace": 41,
+    "Weapon+one_hand+WP_1h_dagger": 42,
+    "Weapon+both_hand+WP_2h_axe": 41,
+    "Weapon+both_hand+WP_2h_staff": 72,
+    "Weapon+both_hand+WP_2h_bow": 41,
+    "Weapon+both_hand+WP_2h_wand": 1
+  },
+  "damage_curve_count": 103,
+  "weapon_pair": {
+    "11131001": {
+      "range": [
+        "22",
+        "46"
+      ],
+      "agility": 0,
+      "authored_curve": "common_1hDagger_1"
+    },
+    "11135008": {
+      "range": [
+        "284",
+        "591"
+      ],
+      "agility": 133,
+      "authored_curve": "legendary_1hDagger_45"
+    }
+  },
+  "mutilate": {
+    "cid": 1320010,
+    "coefficients": {
+      "N_sw": "0.491",
+      "N_sws": "0",
+      "N_sa": "0.203",
+      "N_sps": "0",
+      "N_lv": "0.261",
+      "dealingAmount": "1"
+    },
+    "requires_slots": [
+      "main_hand",
+      "off_hand"
+    ],
+    "authored_one_hit_apply_seconds": "0.19"
+  },
+  "asymmetric_pair": {
+    "constant_assumed_inputs": {
+      "PCLevel": 50,
+      "FP": 500,
+      "target_Armor": 128,
+      "no_other_impact_modifiers": true
+    },
+    "orientation_models": [
+      {
+        "orientation": "strong_right",
+        "variants": {
+          "main_only": {
+            "weapon": [
+              "284",
+              "591"
+            ],
+            "raw_bounds": [
+              "254.994",
+              "405.731"
+            ],
+            "raw_at_midpoint": "330.3625",
+            "predicted_hp_midpoint": 318,
+            "hp_bounds": [
+              245,
+              391
+            ]
+          },
+          "symmetric_item_mean": {
+            "weapon": [
+              "153",
+              "318.5"
+            ],
+            "raw_bounds": [
+              "190.673",
+              "271.9335"
+            ],
+            "raw_at_midpoint": "231.30325",
+            "predicted_hp_midpoint": 223,
+            "hp_bounds": [
+              183,
+              262
+            ]
+          },
+          "historic_panel_left_half": {
+            "weapon": [
+              "295",
+              "614"
+            ],
+            "raw_bounds": [
+              "260.395",
+              "417.024"
+            ],
+            "raw_at_midpoint": "338.7095",
+            "predicted_hp_midpoint": 326,
+            "hp_bounds": [
+              250,
+              402
+            ]
+          }
+        }
+      },
+      {
+        "orientation": "strong_left",
+        "variants": {
+          "main_only": {
+            "weapon": [
+              "22",
+              "46"
+            ],
+            "raw_bounds": [
+              "126.352",
+              "138.136"
+            ],
+            "raw_at_midpoint": "132.244",
+            "predicted_hp_midpoint": 127,
+            "hp_bounds": [
+              121,
+              133
+            ]
+          },
+          "symmetric_item_mean": {
+            "weapon": [
+              "153",
+              "318.5"
+            ],
+            "raw_bounds": [
+              "190.673",
+              "271.9335"
+            ],
+            "raw_at_midpoint": "231.30325",
+            "predicted_hp_midpoint": 223,
+            "hp_bounds": [
+              183,
+              262
+            ]
+          },
+          "historic_panel_left_half": {
+            "weapon": [
+              "164",
+              "341"
+            ],
+            "raw_bounds": [
+              "196.074",
+              "282.981"
+            ],
+            "raw_at_midpoint": "239.5275",
+            "predicted_hp_midpoint": 231,
+            "hp_bounds": [
+              188,
+              273
+            ]
+          }
+        }
+      }
+    ],
+    "tooltip_W_from_two_positive_pairs": 235,
+    "range_model_scope": "Free bounds for W; fixed-row arithmetic assumes average. No assumption about distribution of actual retail hit."
+  },
+  "historical_peri": {
+    "date": "2018-10-29",
+    "region": null,
+    "exact_build": null,
+    "frame_provenance": {
+      "open_info": {
+        "file": "assassin-peri-oct2018-level35-character-info.jpg",
+        "sha256": "501f52dcc6cf3d9bee555a3ff9d7bb05a1c39bc487662c4af16740fda206a91c",
+        "url": "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=6542s",
+        "hls_seek_seconds": 6542,
+        "resolution": [
+          1920,
+          1080
+        ]
+      },
+      "broken_primary_character_info": {
+        "file": "assassin-peri-oct2018-level35-broken-primary-character-info.jpg",
+        "sha256": "f791a7153d13e5cf7eb1580a9b28d861138134624b7fdb0403a8c92fbef51527",
+        "url": "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=4906s",
+        "hls_seek_seconds": 4906,
+        "resolution": [
+          1920,
+          1080
+        ]
+      },
+      "broken_primary_dagger": {
+        "file": "assassin-peri-oct2018-level35-broken-primary-dagger.jpg",
+        "sha256": "385e24e295e805371b1b598f2b6ac33187660b13dafcbce7335a924f6883a552",
+        "url": "https://www.youtube.com/watch?v=EcNRBBzcmTo&t=4902s",
+        "hls_seek_seconds": 4902,
+        "resolution": [
+          1920,
+          1080
+        ]
+      }
+    },
+    "observed_and_calculated": [
+      {
+        "condition": "both_intact",
+        "observed_panel": [
+          266,
+          553
+        ],
+        "FP": 291,
+        "synthetic_examples": [
+          {
+            "model": "right_slot_f5deea1c_if_retained",
+            "weapon_midpoint": "274",
+            "raw": "203.742",
+            "hypothetical_hp": 193
+          },
+          {
+            "model": "historical_panel_as_weapon",
+            "weapon_midpoint": "409.5",
+            "raw": "270.2725",
+            "hypothetical_hp": 256
+          }
+        ]
+      },
+      {
+        "condition": "broken_main",
+        "observed_panel": [
+          88,
+          183
+        ],
+        "FP": 240,
+        "synthetic_examples": [
+          {
+            "model": "right_slot_f5deea1c_if_retained",
+            "weapon_midpoint": "274",
+            "raw": "193.389",
+            "hypothetical_hp": 183
+          },
+          {
+            "model": "historical_panel_as_weapon",
+            "weapon_midpoint": "135.5",
+            "raw": "125.3855",
+            "hypothetical_hp": 119
+          }
+        ]
+      }
+    ],
+    "note": "Two entries show the corresponding attack inputs. Different armor/HP on PERI and time between frames. No observed HP against a target."
+  },
+  "local": {
+    "commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+    "existing_0_durability_in_equipped_slot": "equipment_parameters and skill_equipment_error do not filter it; newly equipping it is separately rejected by EquipmentStore.validate.",
+    "lines": {
+      "equipment_gate": 16,
+      "equip_sum": 27,
+      "validate_equip": 96,
+      "attack_gate": 7177,
+      "weapon_formula": 8932
+    }
+  }
+}

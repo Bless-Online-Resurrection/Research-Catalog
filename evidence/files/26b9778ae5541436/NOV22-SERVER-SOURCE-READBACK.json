@@ -1,0 +1,876 @@
+[
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Abilities-1013-20261122\\release-64ab1a83\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-abilities-local-64ab1a83",
+      "issue": 1013,
+      "pr": 1789,
+      "previous_commit": "344bedb0aed3818171a4b83e73f7d731ec54f6a7",
+      "server_commit": "64ab1a831e5df9556399449249ab04d1a88a3cd4",
+      "installed_commit": "64ab1a831e5df9556399449249ab04d1a88a3cd4",
+      "source_commit": "f2b54dc6bc72348a675782ba0b9a4395db2ccdae",
+      "installed_utc": "2026-11-22T09:29:57.474996+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Abilities-1013-20261122\\release-64ab1a83\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-abilities-local-64ab1a83",
+      "issue": 1013,
+      "pr": 1789,
+      "previous_commit": "344bedb0aed3818171a4b83e73f7d731ec54f6a7",
+      "server_commit": "64ab1a831e5df9556399449249ab04d1a88a3cd4",
+      "installed_commit": "64ab1a831e5df9556399449249ab04d1a88a3cd4",
+      "source_commit": "f2b54dc6bc72348a675782ba0b9a4395db2ccdae",
+      "tree": "94725f7bab1ba751afafaa788f581aafc1a6e013",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "64ab1a83 Persist Abilities and apply learned parameters across classes\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Duel-186-In-Place-20261119\\release-e0c012e8\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-field-duel-local-e0c012e8",
+      "issues": [
+        186
+      ],
+      "previous_commit": "d2b07026cde60975f30f57c0dcf4ed61bfa52c22",
+      "server_commit": "e0c012e823f5e29f7d510fd62c7bfbc139a49b9e",
+      "installed_commit": "e0c012e823f5e29f7d510fd62c7bfbc139a49b9e",
+      "installed_utc": "2026-11-22T10:33:02.960669+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Duel-186-In-Place-20261119\\release-e0c012e8\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-field-duel-local-e0c012e8",
+      "issues": [
+        186
+      ],
+      "previous_commit": "d2b07026cde60975f30f57c0dcf4ed61bfa52c22",
+      "server_commit": "e0c012e823f5e29f7d510fd62c7bfbc139a49b9e",
+      "installed_commit": "e0c012e823f5e29f7d510fd62c7bfbc139a49b9e",
+      "tree": "daa89a179eb76000707cdf5a5778759904b92758",
+      "client_source": "J:\\Relocated\\Artifacts\\Bless-Duel-186-In-Place-20261119\\release-6e63a98b\\rollback\\client\\Steam-3910747\\BLGame\\CookedContent\\Script\\BLGame.u",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "e0c012e8 Run private field duels with a native flag and nonlethal outcome\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Duel-186-In-Place-20261119\\release-c8fc7b1a\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-post-duel-recovery-local-c8fc7b1a",
+      "issues": [
+        186
+      ],
+      "previous_commit": "e0c012e823f5e29f7d510fd62c7bfbc139a49b9e",
+      "server_commit": "c8fc7b1a40ba2e788ee7586f9c07939d39707730",
+      "installed_commit": "c8fc7b1a40ba2e788ee7586f9c07939d39707730",
+      "installed_utc": "2026-11-22T11:01:53.768796+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Duel-186-In-Place-20261119\\release-c8fc7b1a\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-post-duel-recovery-local-c8fc7b1a",
+      "issues": [
+        186
+      ],
+      "previous_commit": "e0c012e823f5e29f7d510fd62c7bfbc139a49b9e",
+      "server_commit": "c8fc7b1a40ba2e788ee7586f9c07939d39707730",
+      "installed_commit": "c8fc7b1a40ba2e788ee7586f9c07939d39707730",
+      "tree": "c8f915b576c66803e71e599297c5cc63f7e2cc64",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "c8fc7b1a Recover health in peace after private duels\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Duel-186-In-Place-20261119\\release-6e63a98b\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-duel-party-local-6e63a98b",
+      "issues": [
+        165,
+        186,
+        1708,
+        1713
+      ],
+      "prs": [
+        1747,
+        1749,
+        1756,
+        1766,
+        1767
+      ],
+      "previous_commit": "ec6969253ce8dbe6b972692cb02ef3800cd00a73",
+      "server_commit": "6e63a98bbd401ba786c45f5cca68390353fb3fee",
+      "installed_commit": "6e63a98bbd401ba786c45f5cca68390353fb3fee",
+      "installed_utc": "2026-11-22T09:58:31.887559+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Duel-186-In-Place-20261119\\release-6e63a98b\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-duel-party-local-6e63a98b",
+      "issues": [
+        165,
+        186,
+        1708,
+        1713
+      ],
+      "prs": [
+        1747,
+        1749,
+        1756,
+        1766,
+        1767
+      ],
+      "previous_commit": "ec6969253ce8dbe6b972692cb02ef3800cd00a73",
+      "server_commit": "6e63a98bbd401ba786c45f5cca68390353fb3fee",
+      "installed_commit": "6e63a98bbd401ba786c45f5cca68390353fb3fee",
+      "tree": "f72520834b614f15db05ec9645c2a62316836c30",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "c4b721c8 fix(M06): restore Prayer 751420 mana\nb8c27280 Classify Assassin NPC periodic tick events\n98ce48a0 fix(M09): refresh party leader for remaining clients\ne80a762b Приватная дуэль №186: сразу завершать бой при разрыве\n6e63a98b Обрабатывать разрыв приватной дуэли во время допуска\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Chain-Finish-20261122\\release-ec696925\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-controls-local-ec696925",
+      "issues": [
+        944,
+        948,
+        1716,
+        1717
+      ],
+      "prs": [
+        1765
+      ],
+      "previous_commit": "abb4706dfc55002cc158f762fb2c72eb3b34ada5",
+      "server_commit": "ec6969253ce8dbe6b972692cb02ef3800cd00a73",
+      "installed_commit": "ec6969253ce8dbe6b972692cb02ef3800cd00a73",
+      "installed_utc": "2026-11-22T09:50:31.650889+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Chain-Finish-20261122\\release-ec696925\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-controls-local-ec696925",
+      "issues": [
+        944,
+        948,
+        1716,
+        1717
+      ],
+      "prs": [
+        1765
+      ],
+      "previous_commit": "abb4706dfc55002cc158f762fb2c72eb3b34ada5",
+      "server_commit": "ec6969253ce8dbe6b972692cb02ef3800cd00a73",
+      "installed_commit": "ec6969253ce8dbe6b972692cb02ef3800cd00a73",
+      "tree": "70dfc2a9b45fa2ccdf1bf03d5a1e55bee8e10444",
+      "client_receipt": "J:\\Relocated\\Artifacts\\Bless-Chain-Finish-20261122\\release-abb4706d\\installed-receipt.json",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "01e45814 Apply magical defense to arena periodic damage\nc95dd815 Preserve immunity in magical periodic damage\nec696925 Bind sourced Strafe and Chilling Wind push profiles\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Chain-Finish-20261122\\release-abb4706d\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-queue-local-abb4706d",
+      "issue": 948,
+      "prs": [
+        1751,
+        1752,
+        1753,
+        1754,
+        1755,
+        1758,
+        1759,
+        1760,
+        1761,
+        1778,
+        1782,
+        1786
+      ],
+      "previous_commit": "64ab1a831e5df9556399449249ab04d1a88a3cd4",
+      "server_commit": "abb4706dfc55002cc158f762fb2c72eb3b34ada5",
+      "installed_commit": "abb4706dfc55002cc158f762fb2c72eb3b34ada5",
+      "installed_utc": "2026-11-22T09:46:09.286780+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Chain-Finish-20261122\\release-abb4706d\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-queue-local-abb4706d",
+      "issue": 948,
+      "prs": [
+        1751,
+        1752,
+        1753,
+        1754,
+        1755,
+        1758,
+        1759,
+        1760,
+        1761,
+        1778,
+        1782,
+        1786
+      ],
+      "previous_commit": "64ab1a831e5df9556399449249ab04d1a88a3cd4",
+      "server_commit": "abb4706dfc55002cc158f762fb2c72eb3b34ada5",
+      "installed_commit": "abb4706dfc55002cc158f762fb2c72eb3b34ada5",
+      "tree": "6fe9479a65a00546b05b8947bab7e1cf060522e4",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "73fcb01d Подготовить передачу точки Explosive Trap по №948\n1408ca69 Подключить отложенный взрыв и точку возврата Лучника по №948\ndfc6ad7d Уточнить допуск и завершение эффектов Лучника по ревью\n25f14f9d Завершать серверный результат взрыва до отправки\nba461729 Ограничить ожидание доставки взрыва на Арене\n60cb5ec0 Согласовать фазы ловушки со штатной анимацией\n92258eb4 Привязать Position Movement к штатной стреле Safeguard\nd5389c17 Сохранить показ Position Movement для наблюдателей\na86acc9d Подключить 11 выстрелов Rapid Fire по №948\n8192e917 Прерывать оставшиеся выстрелы при отмене Rapid Fire\n5f7daaa8 Apply Focused Fire impacts at authored launch moments\n06ba9f7d Merge commit 'd5389c174a770df547517d6b83f5940ba46ff000' into local/m06/ranger-fire-integration-20261122\n5311d118 Compose reviewed Rapid Fire after PR 1751\n5263fe31 Compose reviewed Focused Fire after Rapid Fire\nbd06356c Merge commit '5263fe319401da0d4d035f37c16e3caedfc0f8f3' into release/local-queue-20261122\n82aebe74 Выключать High-Angle повторным нажатием по №948\nd680e4aa Подключить второй выстрел финального Repeated Fire по №948\n1dfc54d4 Лучник №948: ранги длительности Silencing Arrow\na0299b5e Лучник №948: эффекты Shellfire и Vengeful Arrow после крита\nca0dea23 Лучник №948: ранги эффекта после Position Movement\n74ee25d5 Лучник №948: подключить Dodge Move I\n352c5d16 Лучник №948: подключить Locate II и ранги Detection\nd4f2c25f Slow movement throughout held skill charges\n338df51a Cancel held charge when the combat profile replaces its chain\ncc5a955e fix(M04-M10): expire Vortex area after death\nabb4706d fix(M04-M10): isolate Vortex life fence from stack key\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Finishing-Hit-Damage-20261122\\release-bb1d166c\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-finishing-hit-display-local-bb1d166c",
+      "issues": [
+        1013
+      ],
+      "fixes": [
+        "direct_finishing_hit_display"
+      ],
+      "previous_commit": "a4289470d154b5da514872131f796110d76f84d0",
+      "server_commit": "bb1d166c7d8ce51c439824b3907aee5a603e06c0",
+      "installed_commit": "bb1d166c7d8ce51c439824b3907aee5a603e06c0",
+      "installed_utc": "2026-11-22T20:14:39.274819+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Finishing-Hit-Damage-20261122\\release-bb1d166c\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-finishing-hit-display-local-bb1d166c",
+      "issues": [
+        1013
+      ],
+      "fixes": [
+        "direct_finishing_hit_display"
+      ],
+      "previous_commit": "a4289470d154b5da514872131f796110d76f84d0",
+      "server_commit": "bb1d166c7d8ce51c439824b3907aee5a603e06c0",
+      "installed_commit": "bb1d166c7d8ce51c439824b3907aee5a603e06c0",
+      "tree": "afc7597ca3a41f388355c33c9099b9808f4f5384",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "bb1d166c Show resolved finishing hit damage before the HP floor\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Certanon-1459-20261122\\release-66af41de\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-certanon-queue-recovery-local-66af41de",
+      "issues": [
+        1459
+      ],
+      "fixes": [
+        "certanon_queue_session_cleanup"
+      ],
+      "previous_commit": "20692fd5c0cd6d8d75b92d864d66a6c49fa79294",
+      "server_commit": "66af41ded2902d228c1d672ceea04941bcb2e164",
+      "installed_commit": "66af41ded2902d228c1d672ceea04941bcb2e164",
+      "installed_utc": "2026-11-22T21:26:23.266714+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Certanon-1459-20261122\\release-66af41de\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-certanon-queue-recovery-local-66af41de",
+      "issues": [
+        1459
+      ],
+      "fixes": [
+        "certanon_queue_session_cleanup"
+      ],
+      "previous_commit": "20692fd5c0cd6d8d75b92d864d66a6c49fa79294",
+      "server_commit": "66af41ded2902d228c1d672ceea04941bcb2e164",
+      "installed_commit": "66af41ded2902d228c1d672ceea04941bcb2e164",
+      "tree": "8ad152d9ef11affff7b6b80c60bc3ba77f35db00",
+      "migrations": "none",
+      "package": "J:\\Relocated\\Artifacts\\Bless-Certanon-1459-20261122\\release-66af41de\\server-delta.zip",
+      "package_sha256": "c3d9471c06417db0931b8131a3b93949b4a6e36a660a9a8948cc5fecd677c011"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "66af41de Release Certanon queue reservations when a World session closes\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Certanon-1459-20261122\\release-20692fd5\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-certanon-drawn-rounds-local-20692fd5",
+      "issues": [
+        1459
+      ],
+      "fixes": [
+        "certanon_drawn_rounds"
+      ],
+      "previous_commit": "bb1d166c7d8ce51c439824b3907aee5a603e06c0",
+      "server_commit": "20692fd5c0cd6d8d75b92d864d66a6c49fa79294",
+      "installed_commit": "20692fd5c0cd6d8d75b92d864d66a6c49fa79294",
+      "installed_utc": "2026-11-22T20:34:36.701484+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Certanon-1459-20261122\\release-20692fd5\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-certanon-drawn-rounds-local-20692fd5",
+      "issues": [
+        1459
+      ],
+      "fixes": [
+        "certanon_drawn_rounds"
+      ],
+      "previous_commit": "bb1d166c7d8ce51c439824b3907aee5a603e06c0",
+      "server_commit": "20692fd5c0cd6d8d75b92d864d66a6c49fa79294",
+      "installed_commit": "20692fd5c0cd6d8d75b92d864d66a6c49fa79294",
+      "tree": "17f3c39b408704787133c30f004a102b780ec987",
+      "migrations": "none",
+      "package": "J:\\Relocated\\Artifacts\\Bless-Certanon-1459-20261122\\release-20692fd5\\server-delta.zip",
+      "package_sha256": "8d602c5baf94d8cab7b9929e00573190ac4faf3dfc276d592e7b934400d5aa1b"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "20692fd5 Keep drawn Certanon 1v1 rounds inside the best-of-three series\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Certanon-1459-20261122\\installed-receipt.json",
+    "receipt_metadata": {
+      "issue": 1459,
+      "release_id": "bless-certanon-1459-local-926c2d9e",
+      "previous_commit": "e0ef79e9b5e67ed602a1d7135b249e71ada69e04",
+      "server_commit": "926c2d9e80d842c9ce3e29a9684a57c1c927df41",
+      "installed_commit": "926c2d9e80d842c9ce3e29a9684a57c1c927df41",
+      "installed_utc": "2026-11-22T07:57:58.652814+00:00",
+      "ready": true,
+      "gameplay": "pending tester"
+    },
+    "manifest": null,
+    "manifest_metadata": {},
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "926c2d9e Fix Certanon 1v1 rounds, spawn, and score publication\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Mana-Shield-20261122\\release-b9701713\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-mana-shield-local-b9701713",
+      "skills": [
+        550050,
+        550051,
+        550052
+      ],
+      "previous_commit": "d99b7526b5f037c7f18b8bbb617ff14cd98c8595",
+      "server_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+      "installed_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+      "installed_utc": "2026-11-22T12:47:45.065319+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Mana-Shield-20261122\\release-b9701713\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-mana-shield-local-b9701713",
+      "skills": [
+        550050,
+        550051,
+        550052
+      ],
+      "previous_commit": "d99b7526b5f037c7f18b8bbb617ff14cd98c8595",
+      "server_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+      "installed_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+      "tree": "945ed2b492c3ba99b57f4e983b0345f0b7e056b3",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "b9701713 Synchronize Mage Mana Shield switching state\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-QA-20261117\\release-f7da4060\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-mage-chains-projectiles-local-f7da4060",
+      "issues": [
+        944
+      ],
+      "previous_commit": "733bb3bc80bd70d3388a54dd1760f89b82e87eaf",
+      "server_commit": "f7da406010b954afb48bf634a447bb7ca231bfd2",
+      "installed_commit": "f7da406010b954afb48bf634a447bb7ca231bfd2",
+      "installed_utc": "2026-11-22T14:40:52.565575+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-QA-20261117\\release-f7da4060\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-mage-chains-projectiles-local-f7da4060",
+      "issues": [
+        944
+      ],
+      "projectile_families": [
+        "Fireball",
+        "Ice Arrow",
+        "Lightning Arrow"
+      ],
+      "previous_commit": "733bb3bc80bd70d3388a54dd1760f89b82e87eaf",
+      "server_commit": "f7da406010b954afb48bf634a447bb7ca231bfd2",
+      "installed_commit": "f7da406010b954afb48bf634a447bb7ca231bfd2",
+      "tree": "3963d892c24b311e5cb90046e9da3cb76f4c7df7",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "5950b935 Resolve Mage stance aliases and authored target types\nf7da4060 Publish Mage projectile targets before the firing frame\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Ranger-Focused-Fire-948-20261122\\release-a4289470\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-focused-fire-d-local-a4289470",
+      "issues": [
+        948
+      ],
+      "skills": [
+        404052,
+        404053
+      ],
+      "previous_commit": "611068db91d377535c112219fd63014a3326520e",
+      "server_commit": "a4289470d154b5da514872131f796110d76f84d0",
+      "installed_commit": "a4289470d154b5da514872131f796110d76f84d0",
+      "installed_utc": "2026-11-22T18:48:46.030860+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Ranger-Focused-Fire-948-20261122\\release-a4289470\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-focused-fire-d-local-a4289470",
+      "issues": [
+        948
+      ],
+      "skills": [
+        404052,
+        404053
+      ],
+      "previous_commit": "611068db91d377535c112219fd63014a3326520e",
+      "server_commit": "a4289470d154b5da514872131f796110d76f84d0",
+      "installed_commit": "a4289470d154b5da514872131f796110d76f84d0",
+      "tree": "50950070fadc082578055334a06ad169f5fe882f",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "a4289470 Schedule all Focused Fire arrows in Ranger stance D\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Ranger-Rain-Binding-20261122\\release-248f6740\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-rain-binding-local-248f6740",
+      "issues": [
+        948
+      ],
+      "skills": [
+        401280,
+        401210,
+        403270
+      ],
+      "previous_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+      "server_commit": "248f6740350015f806242c3de6f23f147793e1b5",
+      "installed_commit": "248f6740350015f806242c3de6f23f147793e1b5",
+      "installed_utc": "2026-11-22T17:53:15.402437+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Ranger-Rain-Binding-20261122\\release-248f6740\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-rain-binding-local-248f6740",
+      "issues": [
+        948
+      ],
+      "skills": [
+        401280,
+        401210,
+        403270
+      ],
+      "previous_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+      "server_commit": "248f6740350015f806242c3de6f23f147793e1b5",
+      "installed_commit": "248f6740350015f806242c3de6f23f147793e1b5",
+      "tree": "6fc309a78ae0267fa241d0efc081d4360e136516",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "f1c40a20 Roll bow damage separately for each Rain of Arrows impact\n248f6740 Restore movement-only Root for Binding Arrow stance attacks\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-f5deea1c\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-rapid-fire-damage-local-f5deea1c",
+      "issues": [
+        948
+      ],
+      "skills": [
+        401070,
+        403070,
+        404180,
+        405150
+      ],
+      "previous_commit": "f7da406010b954afb48bf634a447bb7ca231bfd2",
+      "server_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+      "installed_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+      "installed_utc": "2026-11-22T14:47:04.336151+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-f5deea1c\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-rapid-fire-damage-local-f5deea1c",
+      "issues": [
+        948
+      ],
+      "skills": [
+        401070,
+        403070,
+        404180,
+        405150
+      ],
+      "previous_commit": "f7da406010b954afb48bf634a447bb7ca231bfd2",
+      "server_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+      "installed_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+      "tree": "d13f04a8556edc76f5841e9371f51dc9a5c9427f",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "f5deea1c Roll bow damage for each Rapid Fire arrow\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-d99b7526\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-high-angle-local-d99b7526",
+      "issues": [
+        948
+      ],
+      "previous_commit": "c8fc7b1a40ba2e788ee7586f9c07939d39707730",
+      "server_commit": "d99b7526b5f037c7f18b8bbb617ff14cd98c8595",
+      "installed_commit": "d99b7526b5f037c7f18b8bbb617ff14cd98c8595",
+      "installed_utc": "2026-11-22T12:40:42.780282+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-d99b7526\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-high-angle-local-d99b7526",
+      "issues": [
+        948
+      ],
+      "previous_commit": "c8fc7b1a40ba2e788ee7586f9c07939d39707730",
+      "server_commit": "d99b7526b5f037c7f18b8bbb617ff14cd98c8595",
+      "installed_commit": "d99b7526b5f037c7f18b8bbb617ff14cd98c8595",
+      "tree": "5472e91693b5be44ae8228b47bb2811cdf75bcb0",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "d99b7526 Fix Ranger High-Angle Fire Stance switching state\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-d2b07026\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-rapid-fire-local-d2b07026",
+      "issues": [
+        948
+      ],
+      "previous_commit": "6e63a98bbd401ba786c45f5cca68390353fb3fee",
+      "server_commit": "d2b07026cde60975f30f57c0dcf4ed61bfa52c22",
+      "installed_commit": "d2b07026cde60975f30f57c0dcf4ed61bfa52c22",
+      "installed_utc": "2026-11-22T10:16:35.825372+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-d2b07026\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-rapid-fire-local-d2b07026",
+      "issues": [
+        948
+      ],
+      "previous_commit": "6e63a98bbd401ba786c45f5cca68390353fb3fee",
+      "server_commit": "d2b07026cde60975f30f57c0dcf4ed61bfa52c22",
+      "installed_commit": "d2b07026cde60975f30f57c0dcf4ed61bfa52c22",
+      "tree": "e95839533cd743784d8fa982227910ff8d0b5d92",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "d2b07026 Apply all Rapid Fire launches to Ranged stance\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Skull-Cleaver-20261122\\release-f462531c\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-skull-cleaver-local-f462531c",
+      "skills": [
+        210140,
+        210141,
+        210142,
+        210143,
+        210770,
+        210771,
+        210772,
+        210773
+      ],
+      "previous_commit": "248f6740350015f806242c3de6f23f147793e1b5",
+      "server_commit": "f462531cd779840ba45d683479bf6c81b696fc32",
+      "installed_commit": "f462531cd779840ba45d683479bf6c81b696fc32",
+      "installed_utc": "2026-11-22T18:02:58.183434+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Skull-Cleaver-20261122\\release-f462531c\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-skull-cleaver-local-f462531c",
+      "skills": [
+        210140,
+        210141,
+        210142,
+        210143,
+        210770,
+        210771,
+        210772,
+        210773
+      ],
+      "previous_commit": "248f6740350015f806242c3de6f23f147793e1b5",
+      "server_commit": "f462531cd779840ba45d683479bf6c81b696fc32",
+      "installed_commit": "f462531cd779840ba45d683479bf6c81b696fc32",
+      "tree": "d7405c962640f3c19e8be79baf3d19de4eccbd70",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "f462531c Include nearby enemies in Skull Cleaver strikes\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Skull-Cleaver-20261122\\release-611068db\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-charge-fixes-local-611068db",
+      "issues": [
+        1777
+      ],
+      "fixes": [
+        "charge_hold_timeout",
+        "skull_cleaver_early_release",
+        "steam_charge_speed"
+      ],
+      "previous_commit": "f462531cd779840ba45d683479bf6c81b696fc32",
+      "server_commit": "611068db91d377535c112219fd63014a3326520e",
+      "installed_commit": "611068db91d377535c112219fd63014a3326520e",
+      "installed_utc": "2026-11-22T18:07:56.438594+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Skull-Cleaver-20261122\\release-611068db\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-charge-fixes-local-611068db",
+      "issues": [
+        1777
+      ],
+      "fixes": [
+        "charge_hold_timeout",
+        "skull_cleaver_early_release",
+        "steam_charge_speed"
+      ],
+      "previous_commit": "f462531cd779840ba45d683479bf6c81b696fc32",
+      "server_commit": "611068db91d377535c112219fd63014a3326520e",
+      "installed_commit": "611068db91d377535c112219fd63014a3326520e",
+      "tree": "46a562c6049219c0c51026704b64b1bc4ca9e71d",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "57261955 Handle an early Skull Cleaver release at zero charge\nd6b6cb1c Expire held skill charges and clear the owned combo prompt\n611068db Use Steam charge movement factors for Snipe and Berserker\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-UI-State-20261122\\release-344bedb0\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-ui-local-344bedb0",
+      "previous_commit": "926c2d9e80d842c9ce3e29a9684a57c1c927df41",
+      "server_commit": "344bedb0aed3818171a4b83e73f7d731ec54f6a7",
+      "installed_commit": "344bedb0aed3818171a4b83e73f7d731ec54f6a7",
+      "installed_utc": "2026-11-22T09:25:07.500988+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-UI-State-20261122\\release-344bedb0\\manifest.json",
+    "manifest_metadata": {
+      "server_commit": "344bedb0aed3818171a4b83e73f7d731ec54f6a7",
+      "previous_commit": "926c2d9e80d842c9ce3e29a9684a57c1c927df41",
+      "server_tree": "ea8b50e6faf4b8bee19bea5de03f20b5f9c7144a"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "fdb8d42e Persist F1-F8 action bar changes\n344bedb0 Apply health potions from inventory and F1-F8\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Trap-948-Native-20261119\\release-a61a3d94\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-ranger-ground-skills-local-a61a3d94",
+      "issues": [
+        948
+      ],
+      "skills": [
+        401280,
+        402280
+      ],
+      "previous_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+      "server_commit": "a61a3d94663d9f2174f1a787d147e56739856718",
+      "installed_commit": "a61a3d94663d9f2174f1a787d147e56739856718",
+      "installed_utc": "2026-11-22T13:49:59.145323+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Trap-948-Native-20261119\\release-a61a3d94\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-ranger-ground-skills-local-a61a3d94",
+      "issues": [
+        948
+      ],
+      "skills": [
+        401280,
+        402280
+      ],
+      "previous_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+      "server_commit": "a61a3d94663d9f2174f1a787d147e56739856718",
+      "installed_commit": "a61a3d94663d9f2174f1a787d147e56739856718",
+      "tree": "c95032b72ee84ee56b5ffc47f37098c4622a84d9",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "a61a3d94 Fix Ranger Rain of Arrows and Explosive Trap placement\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Trap-948-Native-20261119\\release-733bb3bc\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-ranger-ground-skills-local-733bb3bc",
+      "issues": [
+        948
+      ],
+      "skills": [
+        401280,
+        402280
+      ],
+      "previous_commit": "3cd6215fc3a62a7b37f00fb2fbc1096274524c94",
+      "server_commit": "733bb3bc80bd70d3388a54dd1760f89b82e87eaf",
+      "installed_commit": "733bb3bc80bd70d3388a54dd1760f89b82e87eaf",
+      "installed_utc": "2026-11-22T14:30:33.324057+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Trap-948-Native-20261119\\release-733bb3bc\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-ranger-ground-skills-local-733bb3bc",
+      "issues": [
+        948
+      ],
+      "skills": [
+        401280,
+        402280
+      ],
+      "previous_commit": "3cd6215fc3a62a7b37f00fb2fbc1096274524c94",
+      "server_commit": "733bb3bc80bd70d3388a54dd1760f89b82e87eaf",
+      "installed_commit": "733bb3bc80bd70d3388a54dd1760f89b82e87eaf",
+      "tree": "90736b918bcd8ab910552c4f324801f5bdef935d",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "733bb3bc Keep Ranger arrow rain active and align mine blast phases\n",
+      "stderr": ""
+    }
+  },
+  {
+    "receipt": "J:\\Relocated\\Artifacts\\Bless-Trap-948-Native-20261119\\release-3cd6215f\\installed-receipt.json",
+    "receipt_metadata": {
+      "release_id": "bless-skill-impact-correction-local-3cd6215f",
+      "issues": [
+        948
+      ],
+      "previous_commit": "a61a3d94663d9f2174f1a787d147e56739856718",
+      "server_commit": "3cd6215fc3a62a7b37f00fb2fbc1096274524c94",
+      "installed_commit": "3cd6215fc3a62a7b37f00fb2fbc1096274524c94",
+      "installed_utc": "2026-11-22T13:58:56.186639+00:00",
+      "ready": true,
+      "gameplay": "owner pending"
+    },
+    "manifest": "J:\\Relocated\\Artifacts\\Bless-Trap-948-Native-20261119\\release-3cd6215f\\manifest.json",
+    "manifest_metadata": {
+      "release_id": "bless-skill-impact-correction-local-3cd6215f",
+      "issues": [
+        948
+      ],
+      "previous_commit": "a61a3d94663d9f2174f1a787d147e56739856718",
+      "server_commit": "3cd6215fc3a62a7b37f00fb2fbc1096274524c94",
+      "installed_commit": "3cd6215fc3a62a7b37f00fb2fbc1096274524c94",
+      "tree": "9ed94df3ab447027d7c790036ca24615c1a08b78",
+      "migrations": "none"
+    },
+    "source_delta_log": {
+      "exit": 0,
+      "stdout": "3cd6215f Restore ordinary skill impacts after ground targeting change\n",
+      "stderr": ""
+    }
+  }
+]

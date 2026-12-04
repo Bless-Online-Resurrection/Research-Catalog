@@ -1,0 +1,44 @@
+CLIENT15 — data-only candidate handoff for independent review
+
+Статус: подготовлен локальный кандидат и подписанный выпуск. НЕ опубликован, НЕ установлен, current не переключён. При первоначальной data-подготовке staging не создавалась; последующий отдельно порученный штатный stage оформлен в CLIENT15-INSTALLER-REVIEW-HANDOFF.txt. Работающая Bless не закрывалась, процессы/игра/сервер не запускались. Это подготовка согласованного текста, не независимое PASS собственной работы.
+
+Разрешение: переданный root прямой ответ liardy «А» на макет ровно шести строк. Ни новых текстов, ни новых правил в эту работу не добавлено.
+
+Основа / содержимое
+Standalone source: J:/Relocated/Workspaces/Bless-Standalone-Client-20261123/versions/14
+Actual clone: J:/Relocated/Workspaces/BlessOnlineResurrection/client/Steam-3910747
+Исходный PCSkillInfo.RUS обеих копий: e09838cc789cf9f700512c6dcc1107523565faf735a2e4a8a20f720330deba17
+Candidate: candidate/BLGame/Localization/RUS/PCSkillInfo.RUS
+Candidate SHA256: 5437e37f84d0c1ff0213a79b0fbb1c6df762a78ed922d4f4bec4333c44687dd5
+Размер5107492 против5107338. UTF16LE/BOMfffe, исходные окончания каждой строки и все остальные bytes сохранены авторским точным line-to-byte преобразованием.
+
+Ровно шесть ключей PCSkillInfo.RUS:
+1. $*StanceInfo-Ranger_Long_Charge_Stance_B-description (строка6706): только «30 Концентрации или увеличивает» → «30 Концентрации и увеличивает». Все HTML/остальной текст сохранены, в том числе существующие другие пункты.
+2..6. $*nodeInfo-Stance_A_StanceSkill_02_TakeAimShooting_charging_RightNode_01..05-node_description (15800..15804): «Ускорение действий +5/10/15/20/25% на 3с при использовании на максимальном заряде» соответственно.
+Полные before/after и guard-хеши: candidate-authoring.json. A1 Movement Speed3s, D+10, PCParam.RUS, все другие строки не изменены. PCParam обеих копий остаётся c316b63af7b8a3d4df7d806dce861a396eb06fdd2b3296cb697912b3cffa3cb6.
+
+Линия подписанного манифеста
+Sequence14 signed baseline: e5d408fca692e193ae3c2b4d0caa4ab598641d7299be85011d5d8282f6e81c56
+Sequence15 / version ranger-approved-six-descriptions / intended tag client-000015
+Manifest: release/client-000015/client-github/manifest.json
+Manifest SHA256: 6dca08d49d480f87e10880273509fdbc01e6147f2e8777c70f19e24b9917ede3
+Client-info SHA256: ab7a1e6a71827dfe182dd9cfc360275ade4d5dca9c71a290764478eede1f4223
+74147 files total;74146 прежних signed entries неизменны, заменён только один PCSkillInfo.RUS. Один новый pack156944bytes,57 packs reused. На старые исходные native/packs остаются прежние signed ссылки. Штатный helper проверил подписи подготовленного manifest/client-info и точное совпадение unchanged entries.
+Detailed publisher receipt: release/client-000015/client-prepared.json
+Frozen preparation hashes: PREPARATION-RECEIPT.json
+
+Использован прежний pipeline14
+Original adapter: J:/Relocated/Artifacts/Bless-1013-Client-Audit-20261128/client14-release-handoff/release/prepare-client14.py
+Новый тонкий adapter: release/prepare-client15.py
+Exact script delta: release/prepare14-to15.diff
+Изменения adapter: sequence13→14 baseline и14→15 output, previous manifestSHA, tag/version, один входной RUS вместо двух; HERE взят из местонахождения artifact. Перед импортом pinned хеши прежних pack_github_release.py и publish_launcher_release.py. Сам механизм blocks/pack/signature/write_client_info не переписан.
+Authoring entrypoint: release/prepare-rus-candidate.py — только шестиключевой byte-preserving перевод и candidate-inputs/authoring receipt. Это автор подготовки data-артефакта, не игровой source checker или тест.
+Фактически выполнены python -B prepare-rus-candidate.py и python -B prepare-client15.py с TEMP/TMP/TMPDIR наJ и безpycache. Потребление существующего release-signing key — только штатным signer, без вывода/копирования секретов или Admin bootstrap. Git не менялся, remote mutation отсутствует; в prepare есть только read-only gh API check занятого tag.
+
+Передача на независимое ревью
+Рецензенту: сравнить candidate с точным e098 source, шесть before/after/UTF16/line-endings, затем адаптер и signed delta15/14. Авторский publisher receipt не выдаётся за independent PASS.
+Существующий install-client14.py прочитан целиком по релевантным stage/install guard. Он связан со старым exact owner/head/manifest/order и не запускался/не переиспользован с фиктивным старым approval. После отдельного поручения root установщик15 адаптирован и выполнен только штатный stage; exact script/prepared/staging и ожидаемое независимое ревью указаны в CLIENT15-INSTALLER-REVIEW-HANDOFF.txt. Actual install по-прежнему требует точного owner order и сохранённых no_clients/atomic writer/rollback guards. Не запускать старый install14 для15.
+До допуска root: не создавать remote release, не устанавливать, не менять current/manifest-cache/legacy. Для установки оба клиента/launcher должны быть закрыты штатно; работающий PID12860 не закрывался и guard не обходился. Нужна свежая сверка базы перед install, чтобы не затереть последующие изменения.
+
+Нет тестов/smoke/game/AST/projectimports/compile/extraction/SQL/DB/server/restart. Допустимые операции — подготовка локальных RUS и release-data средствами существующего publisher.
+

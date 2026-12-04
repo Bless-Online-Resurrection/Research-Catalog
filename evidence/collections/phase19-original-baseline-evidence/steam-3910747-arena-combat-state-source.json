@@ -1,0 +1,111 @@
+{
+  "steam_build": 3910747,
+  "package_path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/CookedContent/Script/BLGame.u",
+  "package_sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e",
+  "note": "Static decompilation of selected exports. Native declared functions are not interpreted from this text. The client consumes the state; original Arena trigger and delay are not proven.",
+  "server_packet_number": 882,
+  "named_change_type": "StateSituation",
+  "change_type_value": 7,
+  "situation_enum": {
+    "peace": 0,
+    "combat": 1
+  },
+  "ui_combat_status_enum": {
+    "peace": 1,
+    "combat": 2
+  },
+  "exports": [
+    {
+      "ref": 145,
+      "name": "CEStateSituationType",
+      "owner": "ABLCTypeEnum",
+      "code": "enum CEStateSituationType\r\n{\r\n\tCEStateSituation_T_PEACE,       // 0\r\n\tCEStateSituation_T_COMBAT,      // 1\r\n\tCEStateSituation_T_AT_REST,     // 2\r\n\tCEStateSituation_T_RETURN,      // 3\r\n\tCEStateSituation_T_SPAWNNING,   // 4\r\n\tCEStateSituation_T_BEGIN,       // 5\r\n\tCEStateSituation_T_END,         // 6\r\n\tCEStateSituation_T_NIL,         // 7\r\n\tCEStateSituation_T_MAX          // 8\r\n};"
+    },
+    {
+      "ref": 5372,
+      "name": "EParamStatusUpdateType",
+      "owner": "ABLSDLTypes",
+      "code": "enum EParamStatusUpdateType\r\n{\r\n\tEParamStatusUpdateType_HP,      // 0\r\n\tEParamStatusUpdateType_MaxHP,   // 1\r\n\tEParamStatusUpdateType_MP,      // 2\r\n\tEParamStatusUpdateType_MaxMP,   // 3\r\n\tEParamStatusUpdateType_Exp,     // 4\r\n\tEParamStatusUpdateType_SPExp,   // 5\r\n\tEParamStatusUpdateType_IsSheathe,// 6\r\n\tEParamStatusUpdateType_StateSituation,// 7\r\n\tEParamStatusUpdateType_StatePose,// 8\r\n\tEParamStatusUpdateType_TamingExp,// 9\r\n\tEParamStatusUpdateType_MAX      // 10\r\n};"
+    },
+    {
+      "ref": 8533,
+      "name": "BLCombatStatus",
+      "owner": "ABLDef",
+      "code": "enum BLCombatStatus\r\n{\r\n\tBLCS_None,                      // 0\r\n\tBLCS_Peace,                     // 1\r\n\tBLCS_Combat,                    // 2\r\n\tBLCS_MAX                        // 3\r\n};"
+    },
+    {
+      "ref": 19944,
+      "name": "UpdateParamStatus",
+      "owner": "PawnRepInfo",
+      "code": "// Export UPawnRepInfo::execUpdateParamStatus(FFrame&, void* const)\r\nnative function UpdateParamStatus(ABLSDLTypes.EParamStatusUpdateType InType, int InValue);"
+    },
+    {
+      "ref": 20171,
+      "name": "UpdateParamStatus",
+      "owner": "PlayerRepInfo",
+      "code": "// Export UPlayerRepInfo::execUpdateParamStatus(FFrame&, void* const)\r\nnative function UpdateParamStatus(ABLSDLTypes.EParamStatusUpdateType InType, int InValue);"
+    },
+    {
+      "ref": 26845,
+      "name": "SC_SKILL_APPLY_INFO_REP",
+      "owner": "NETHandler",
+      "code": "event SC_SKILL_APPLY_INFO_REP(int InCasterSid, int InSkill_id, int InSkillResultTicket, const out array<@NULL> InApplyInfos)\r\n{\r\n\t//return;\t\r\n}"
+    },
+    {
+      "ref": 27522,
+      "name": "SC_ATTACK_ACTION_APPLY_REP",
+      "owner": "NETHandler",
+      "code": "event SC_ATTACK_ACTION_APPLY_REP(int InAttackerSId, int InTargetSid, ABLCTypeEnum.CEAttackChanceType InAttackChance, int InDamage, int InApplyMomentInMilliSeconds)\r\n{\r\n\t//return;\t\r\n}"
+    },
+    {
+      "ref": 28943,
+      "name": "SC_UPDATE_PARAM_STATE_REP",
+      "owner": "BLNetHandler",
+      "code": "event SC_UPDATE_PARAM_STATE_REP(int InSid, ABLSDLTypes.EParamStatusUpdateType InType, int InValue)\r\n{\r\n\tlocal BLPawn P;\r\n\tlocal ABLCTypeEnum.CEStateSituationType StateSituation;\r\n\tlocal BLUIManager UIManager;\r\n\tlocal BLUIPlayer UIPlayer;\r\n\tlocal bool OpenerDisable;\r\n\r\n\tsuper(NETHandler).SC_UPDATE_PARAM_STATE_REP(InSid, InType, InValue);\r\n\tP = BLPawn(Class'BLGame.BLPawnBase'.static.GetPawnByID(InSid));\r\n\tUIManager = Class'BLGame.BLUIManager'.static.GetUIManager();\r\n\tUIPlayer = Class'BLGame.BLGameEngine'.static.GetUIPlayer();\r\n\t// End:0x50E\r\n\tif(__NFUN_119__(UIPlayer, none))\r\n\t{\r\n\t\t// End:0x487\r\n\t\tif(__NFUN_130__(__NFUN_154__(Outer.PlayerRepInfo.Sid, InSid), __NFUN_154__(int(InType), int(7))))\r\n\t\t{\r\n\t\t\tStateSituation = Class'BLGame.ABLCTypeEnum'.static.GetEStateSituationTypeByValue(InValue);\r\n\t\t\t// End:0x2C0\r\n\t\t\tif(__NFUN_154__(int(StateSituation), int(1)))\r\n\t\t\t{\r\n\t\t\t\t// End:0x22D\r\n\t\t\t\tif(__NFUN_130__(__NFUN_130__(__NFUN_119__(UIManager, none), __NFUN_119__(UIManager.SkillDeckUIManager, none)), UIManager.IsShowUI(27)))\r\n\t\t\t\t{\r\n\t\t\t\t\tClass'BLGame.SystemMessageInfo'.static.Print(\"sysmsg_skilldeck_close_battle\");\r\n\t\t\t\t\tUIManager.SkillDeckUIManager.CloseSkillDeckUI();\r\n\t\t\t\t}\r\n\t\t\t\t// End:0x2C0\r\n\t\t\t\tif(__NFUN_130__(__NFUN_119__(UIManager, none), __NFUN_154__(int(UIManager.UIStateEX), int(2))))\r\n\t\t\t\t{\r\n\t\t\t\t\t// End:0x2C0\r\n\t\t\t\t\tif(__NFUN_119__(UIManager.ItemRepair, none))\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\tUIManager.ItemRepair.SetItemRepairMode(false);\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t\t// End:0x44E\r\n\t\t\tif(__NFUN_132__(__NFUN_154__(int(StateSituation), int(0)), __NFUN_154__(int(StateSituation), int(1))))\r\n\t\t\t{\r\n\t\t\t\t// End:0x3C6\r\n\t\t\t\tif(__NFUN_130__(__NFUN_119__(UIManager, none), UIManager.IsASInitialized(19)))\r\n\t\t\t\t{\r\n\t\t\t\t\tOpenerDisable = ((__NFUN_154__(int(StateSituation), int(1))) ? true : false);\r\n\t\t\t\t\tUIManager.SetDisableOpener(19, OpenerDisable);\r\n\t\t\t\t\tUIManager.SetDisableOpener(7, OpenerDisable);\r\n\t\t\t\t\tUIManager.SetDisableOpener(3, OpenerDisable);\r\n\t\t\t\t}\r\n\t\t\t\t// End:0x44E\r\n\t\t\t\tif(__NFUN_119__(P, none))\r\n\t\t\t\t{\r\n\t\t\t\t\tClass'BLGame.BLGameInfo'.static.DoLogging(false, 'Outline', __NFUN_168__(\"SC_UPDATE_PARAM_STATE_REP\", string(StateSituation)));\r\n\t\t\t\t\tP.OnUpdateCombatState(StateSituation);\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t\tUIPlayer.SetCombatStatus(((__NFUN_154__(int(StateSituation), int(1))) ? 2 : 1));\r\n\t\t}\r\n\t\t// End:0x50E\r\n\t\tif(__NFUN_130__(__NFUN_119__(Outer.PartyRaidManager, none), bool(Outer.PartyRaidManager.IsMember(InSid))))\r\n\t\t{\r\n\t\t\tUIPlayer.RequestCloseMoveToPartyChannelDialog();\r\n\t\t}\r\n\t}\r\n\t// End:0x5A9\r\n\tif(__NFUN_130__(__NFUN_114__(P, none), __NFUN_154__(Outer.PlayerRepInfo.Sid, InSid)))\r\n\t{\r\n\t\tOuter.PlayerRepInfo.UpdateParamStatus(InType, InValue);\t\t\r\n\t}\r\n\telse\r\n\t{\r\n\t\t// End:0x624\r\n\t\tif(__NFUN_130__(__NFUN_119__(P, none), __NFUN_119__(P.PawnRepInfo, none)))\r\n\t\t{\r\n\t\t\tP.PawnRepInfo.UpdateParamStatus(InType, InValue);\r\n\t\t}\r\n\t}\r\n\t//return;\t\r\n}"
+    },
+    {
+      "ref": 31511,
+      "name": "OnUpdateCombatState",
+      "owner": "BLPawn",
+      "code": "function OnUpdateCombatState(ABLCTypeEnum.CEStateSituationType InStateSituation)\r\n{\r\n\tClass'BLGame.BLGameInfo'.static.DoLogging(false, 'Outline', __NFUN_168__(\"OnUpdateCombatState\", string(InStateSituation)));\r\n\t// End:0xC2\r\n\tif(__NFUN_154__(int(InStateSituation), int(1)))\r\n\t{\r\n\t\t// End:0x93\r\n\t\tif(IsShowOutlineInBattle(true))\r\n\t\t{\r\n\t\t\tOutLineComponent.ShowOutLine(5, 7);\t\t\t\r\n\t\t}\r\n\t\telse\r\n\t\t{\r\n\t\t\tOutLineComponent.HideOutLine(5);\r\n\t\t}\r\n\t\tShowTargetOutline(true);\t\t\r\n\t}\r\n\telse\r\n\t{\r\n\t\t// End:0x102\r\n\t\tif(__NFUN_154__(int(InStateSituation), int(0)))\r\n\t\t{\r\n\t\t\tOutLineComponent.HideOutLine(5);\r\n\t\t\tShowTargetOutline(false);\r\n\t\t}\r\n\t}\r\n\t//return;\t\r\n}"
+    }
+  ],
+  "colosseum_phase_exports": [
+    {
+      "ref": 14796,
+      "name": "OnBattleStart",
+      "owner": "BLColosseumWar",
+      "code": "function OnBattleStart(int InColosseum_cid, int InUnion_count, int InHieron_count, QWord InExpire_time)\r\n{\r\n\tColosseumCid = InColosseum_cid;\r\n\tUnionAliveCount = InUnion_count;\r\n\tHieronAliveCount = InHieron_count;\r\n\tBattleEndTime = InExpire_time;\r\n\t__NFUN_113__('ColosseumWarState_Battle');\r\n\t//return;\t\r\n}"
+    },
+    {
+      "ref": 14825,
+      "name": "CheckLocalPlayerCondition_BattleExit",
+      "owner": "BLColosseumWar",
+      "code": "function bool CheckLocalPlayerCondition_BattleExit()\r\n{\r\n\tlocal BLPlayer LocalPawn;\r\n\r\n\tLocalPawn = Class'BLGame.BLGameInfo'.static.GetLocalPlayerPawn();\r\n\t// End:0x3A\r\n\tif(__NFUN_114__(LocalPawn, none))\r\n\t{\r\n\t\treturn false;\r\n\t}\r\n\t// End:0x61\r\n\tif(__NFUN_242__(LocalPawn.IsCombatState(), true))\r\n\t{\r\n\t\treturn false;\r\n\t}\r\n\treturn true;\r\n\t//return ReturnValue;\t\r\n}"
+    },
+    {
+      "ref": 15076,
+      "name": "OnBegin",
+      "owner": "ColosseumWarState_Battle",
+      "code": "function OnBegin()\r\n{\r\n\tlocal BLUIManager UIManager;\r\n\r\n\tUIManager = Class'BLGame.BLUIManager'.static.GetUIManager();\r\n\t// End:0xB9\r\n\tif(__NFUN_130__(__NFUN_119__(UIManager, none), __NFUN_119__(UIManager.SkillDeckUIManager, none)))\r\n\t{\r\n\t\t// End:0xB9\r\n\t\tif(__NFUN_242__(UIManager.IsShowUI(27), true))\r\n\t\t{\r\n\t\t\tUIManager.SkillDeckUIManager.CloseSkillDeckUI();\r\n\t\t}\r\n\t}\r\n\tSetExitButtonDisable(true);\r\n\tLastUpdateExitButton = true;\r\n\tUpdateTeamScore();\r\n\tUpdateScoreList();\r\n\tSetBattleResult(true);\r\n\tUpdateScoreBoardTime();\r\n\tSetVisibleScoreBoard(true);\r\n\t//return;\t\r\n}"
+    },
+    {
+      "ref": 29061,
+      "name": "SC_START_COLOSSEUM_REP",
+      "owner": "BLNetHandler",
+      "code": "event SC_START_COLOSSEUM_REP(int InColosseum_cid, int InUnion_count, int InHieron_count, QWord InExpire_time)\r\n{\r\n\t// End:0x61\r\n\tif(__NFUN_130__(__NFUN_119__(Outer.ConquestManager, none), __NFUN_114__(Outer.ConquestManager.ColosseumWar, none)))\r\n\t{\r\n\t\treturn;\r\n\t}\r\n\tOuter.ConquestManager.ColosseumWar.OnBattleStart(InColosseum_cid, InUnion_count, InHieron_count, InExpire_time);\r\n\tClass'BLGame.BLGameInfo'.static.DoLogging(false, 'Colosseum', __NFUN_168__(__NFUN_168__(__NFUN_168__(__NFUN_168__(__NFUN_168__(__NFUN_168__(\"SC_START_COLOSSEUM_REP [\", string(InColosseum_cid)), \",\"), string(InUnion_count)), \",\"), string(InHieron_count)), \"]\"));\r\n\t//return;\t\r\n}"
+    },
+    {
+      "ref": 31103,
+      "name": "IsCombatState",
+      "owner": "BLPawn",
+      "code": "function bool IsCombatState()\r\n{\r\n\t// End:0x17\r\n\tif(__NFUN_154__(int(GetCombatStatus()), int(2)))\r\n\t{\r\n\t\treturn true;\r\n\t}\r\n\treturn false;\r\n\t//return ReturnValue;\t\r\n}"
+    },
+    {
+      "ref": 31123,
+      "name": "OnUpdateStateSituation",
+      "owner": "BLPawn",
+      "code": "function OnUpdateStateSituation(ABLCTypeEnum.CEStateSituationType InStateSituation)\r\n{\r\n\tlocal BlessPC PC;\r\n\tlocal BlessLocalPlayer LP;\r\n\tlocal ActionMappingManager AMManager;\r\n\r\n\t// End:0x152\r\n\tif(bIsLocalPawn)\r\n\t{\r\n\t\tPC = Class'BLGame.BLGameInfo'.static.GetBlessPC();\r\n\t\t// End:0x6E\r\n\t\tif(__NFUN_119__(PC, none))\r\n\t\t{\r\n\t\t\tAMManager = PC.GetActionMappingManager();\r\n\t\t}\r\n\t\t// End:0xA6\r\n\t\tif(__NFUN_119__(AMManager, none))\r\n\t\t{\r\n\t\t\tAMManager.UpdateCombatStatus(GetCombatStatus());\r\n\t\t}\r\n\t\tLP = ((__NFUN_119__(PC, none)) ? BlessLocalPlayer(PC.Player) : none);\r\n\t\t// End:0x152\r\n\t\tif(__NFUN_130__(__NFUN_119__(LP, none), __NFUN_119__(LP.Channel, none)))\r\n\t\t{\r\n\t\t\tLP.Channel.UpdateChannelMove();\r\n\t\t}\r\n\t}\r\n\t//return;\t\r\n}"
+    }
+  ]
+}

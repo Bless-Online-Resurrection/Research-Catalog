@@ -1,0 +1,304 @@
+{
+  "related_issues": [
+    87,
+    975,
+    1013
+  ],
+  "target_build": 3910747,
+  "screenshot": {
+    "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level45-june2018-steam-inferno-info.png",
+    "sha256": "fdd64414f7f70b3979bfae4410021e433ab153aa96b8de0f0d4011160e6e8114",
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=1409972049",
+    "date": "2018-06-12",
+    "level": 45,
+    "gear_score": 7560,
+    "agility": 446,
+    "dodge_rating": 192,
+    "dodge_percent": 5.31
+  },
+  "icon_analysis": {
+    "method": "Normalized pixel correlation, independent slot crop against exported client icon atlases. Item aliases are separated through rarity, equip category, and set name.",
+    "equipment_candidates": [
+      {
+        "slot": "head",
+        "icon_index": 130090,
+        "matched_correlation": 0.9728,
+        "Precise_candidate": {
+          "cid": 21540011,
+          "line": 45622
+        },
+        "Furtive_candidate": {
+          "cid": 21540021,
+          "line": 45699
+        }
+      },
+      {
+        "slot": "shoulders",
+        "icon_index": 170089,
+        "matched_correlation": 0.9962,
+        "Precise_candidate": {
+          "cid": 21540012,
+          "line": 45633
+        },
+        "Furtive_candidate": {
+          "cid": 21540022,
+          "line": 45710
+        }
+      },
+      {
+        "slot": "legs",
+        "icon_index": 150091,
+        "matched_correlation": 0.9831,
+        "Precise_candidate": {
+          "cid": 21540014,
+          "line": 45655
+        },
+        "Furtive_candidate": {
+          "cid": 21540024,
+          "line": 45732
+        }
+      },
+      {
+        "slot": "belt",
+        "icon_index": 70090,
+        "matched_correlation": 0.8145,
+        "Precise_candidate": {
+          "cid": 21540015,
+          "line": 45666
+        },
+        "Furtive_candidate": {
+          "cid": 21540025,
+          "line": 45743
+        }
+      },
+      {
+        "slot": "gloves",
+        "icon_index": 110090,
+        "matched_correlation": 0.9953,
+        "Precise_candidate": {
+          "cid": 21540016,
+          "line": 45677
+        },
+        "Furtive_candidate": {
+          "cid": 21540026,
+          "line": 45754
+        }
+      },
+      {
+        "slot": "boots",
+        "icon_index": 90091,
+        "matched_correlation": 0.7937,
+        "Precise_candidate": {
+          "cid": 21540017,
+          "line": 45688
+        },
+        "Furtive_candidate": {
+          "cid": 21540027,
+          "line": 45765
+        }
+      }
+    ],
+    "other_slot_candidates": [
+      [
+        "chest",
+        190094,
+        0.9866,
+        [
+          [
+            21520093,
+            48487
+          ],
+          [
+            21520103,
+            48543
+          ]
+        ]
+      ],
+      [
+        "bow",
+        30023,
+        0.7397,
+        [
+          [
+            11213005,
+            40564
+          ],
+          [
+            50101106,
+            60965
+          ]
+        ]
+      ],
+      [
+        "ring_left",
+        210018,
+        0.7702,
+        [
+          [
+            31840001,
+            58868
+          ]
+        ]
+      ],
+      [
+        "necklace",
+        210019,
+        0.7712,
+        [
+          [
+            31840000,
+            58863
+          ]
+        ]
+      ],
+      [
+        "ring_right",
+        210020,
+        0.7958,
+        [
+          [
+            31840002,
+            58873
+          ]
+        ]
+      ]
+    ],
+    "source_item_file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml",
+    "hud_status_family_matches": [
+      {
+        "family": "Premium Membership",
+        "candidate_icons": [
+          360024
+        ],
+        "best_correlation": 0.9832,
+        "CIDs_in_final_matching_family": [
+          100009
+        ],
+        "modifiers_of_dodge_or_agility": []
+      },
+      {
+        "family": "Guild level badge",
+        "candidate_icons": [
+          230197,
+          230198,
+          230199,
+          230200,
+          230201,
+          230202,
+          230203,
+          230204,
+          230205
+        ],
+        "best_correlation": 0.964,
+        "CIDs_in_final_matching_family": [
+          820001,
+          820002,
+          820003,
+          820004,
+          820005,
+          820006,
+          820007,
+          820008,
+          820009
+        ],
+        "modifiers_of_dodge_or_agility": []
+      },
+      {
+        "family": "Party Power Up",
+        "candidate_icons": [
+          230212,
+          230213,
+          230214
+        ],
+        "best_correlation": 0.9709,
+        "CIDs_in_final_matching_family": [
+          820101,
+          820102,
+          820103
+        ],
+        "modifiers_of_dodge_or_agility": []
+      }
+    ],
+    "stance_icons": [
+      {
+        "stance_id": 400010,
+        "name": "Ranged Tactic",
+        "icon": 1671,
+        "score": 0.947,
+        "hud_position": "active"
+      },
+      {
+        "stance_id": 400020,
+        "name": "Snipe Tactic",
+        "icon": 1672,
+        "score": 0.9681,
+        "hud_position": "secondary"
+      }
+    ],
+    "hud_source_file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+    "stance_limits": "No direct Dodge stat in final forms of these two stance passives or the three identified icon families. Ranks in the screenshot and all historical modifiers are not audited."
+  },
+  "matching_4_piece_sets": [
+    {
+      "name": "Precise",
+      "set": 400056,
+      "status": 7410240,
+      "dodge_rating": 27,
+      "resist_rating": 27
+    },
+    {
+      "name": "Furtive",
+      "set": 400055,
+      "status": 7410210,
+      "dodge_rating": 27
+    }
+  ],
+  "scenario": {
+    "inferno_sources_assumed": [
+      {
+        "stat": "4-piece Dodge rating",
+        "value": 27
+      },
+      {
+        "stat": "Ability Dodge rating",
+        "value": 40
+      }
+    ],
+    "inferno_limits": "There are six shared Rider icons. Mixing three Precise and three Furtive pieces would not reach the set threshold. The historical Ability selection and pattern/socket effects are unobserved.",
+    "hirundo_source": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/ranger-level50-june-character-info.json",
+    "hirundo_inputs": {
+      "agility": 1074,
+      "rating": 414,
+      "raw_wind": 34,
+      "raw_set": 37,
+      "raw_abilities": 40
+    },
+    "possible_shared_agility_coefficient_from_hirundo": [
+      0.28212290502793297,
+      0.28305400372439476
+    ],
+    "inferno_fractional_rating_if_inputs_hold_before_display_cut": [
+      192.8268156424581,
+      193
+    ],
+    "inferno_fractional_rating_overlap_with_PC45_joint_dodge_and_parry_curve": [
+      192.8268156424581,
+      192.93330532687713
+    ],
+    "example": {
+      "coefficient": 0.2822,
+      "K_PC45": 3436,
+      "original_live_implementation_proven": false,
+      "inferno_fractional": 192.8612,
+      "inferno_published": 192,
+      "hirundo_fractional": 414.0828,
+      "hirundo_published": 414
+    },
+    "publication_format": {
+      "kind": "signed int32, no rounding in the display helper itself",
+      "RVA": "0x23c4dc0",
+      "source": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase5-original-stat-presentation\\formatter-native-contract.json",
+      "limits": "Any loss of fraction must occur before formatting. The original combat denominator input is not exposed here."
+    }
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "scope": "Original Steam 2018 archival PvE outcome. Source label and interpretation crosschecked with final Steam 3910747 data. Recording does not expose the executable.",
+  "video": {
+    "id": "zbJgjzYgoXM",
+    "author": "Smoky X Seresuta",
+    "upload_date": "2018-10-24",
+    "url": "https://www.youtube.com/watch?v=zbJgjzYgoXM&t=1616s",
+    "clip_start_seconds": 1616.266454,
+    "clip_sha256": "8620b55400a0921587296715563054d3aa5942607ce121b39f8847b5c77f4c95"
+  },
+  "scene": {
+    "level": 3,
+    "class": "Berserker",
+    "gear_score": 163,
+    "max_hp": 1675,
+    "attacker": "Mercenary Bagra",
+    "attacker_level": 4,
+    "attacker_max_hp": 623,
+    "location": "Padana Village"
+  },
+  "hits": [
+    {
+      "visible_before_at": 1616.616,
+      "visible_after_at": 1616.896,
+      "hp_before": 1200,
+      "hp_after": 1136,
+      "damage_number": 64,
+      "outcome": "ordinary"
+    },
+    {
+      "visible_before_at": 1618.716,
+      "visible_after_at": 1618.996,
+      "hp_before": 1136,
+      "hp_after": 1115,
+      "damage_number": 21,
+      "outcome": "parry"
+    },
+    {
+      "visible_before_at": 1620.916,
+      "visible_after_at": 1621.196,
+      "hp_before": 1115,
+      "hp_after": 1051,
+      "damage_number": 64,
+      "outcome": "ordinary"
+    },
+    {
+      "visible_before_at": 1622.966,
+      "visible_after_at": 1623.246,
+      "hp_before": 1051,
+      "hp_after": 987,
+      "damage_number": 64,
+      "outcome": "ordinary"
+    }
+  ],
+  "weapon_icon": {
+    "steam_3910747_message_type": 2,
+    "localization_key": "BattleMessage_Resist_Parry_New_01",
+    "english_value": "<icon#13>",
+    "hud_display": "icon and applied damage caption",
+    "source_file": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/GameStringInfo.ENG:3921"
+  },
+  "npc_crosscheck": {
+    "steam_build": 3910747,
+    "matched_only_hostile_level_4": "I10_AlbertS_02",
+    "npc_cid": 301056,
+    "others_with_same_display_name": [
+      {
+        "cid": 301026,
+        "type": "civilian",
+        "level": 4
+      },
+      {
+        "cid": 301059,
+        "type": "civilian",
+        "level": 5
+      }
+    ],
+    "listed_attack": {
+      "cid": 3000301,
+      "code": "I10_Berserker_TAX_01_Lv05",
+      "damage_type": "physical"
+    },
+    "sources": [
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/NPCInfo.xml:27063",
+      "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/NPCSkillInfo.xml"
+    ]
+  },
+  "amount_control": {
+    "observed_loss_difference": 43,
+    "conditional_post_mitigation_subtraction_if_equal_pre_parry_state": 43,
+    "same_input_64_local_amount_50_remaining": 14,
+    "same_input_64_local_gale_effect_amount_52_remaining": 12,
+    "same_input_64_local_amount_50_if_scaled_before_other_mitigation_ratio_for_observing_delta_43": "0.86",
+    "scope": "Occurrence and exact committed HP were observed. Effective loss difference is not proof of the rating formula, item raw ParryAmount or mitigation order."
+  },
+  "comparison_equipment": {
+    "another_early_Berserker_same_gear_score": "berserker-level4-early-access-character-info.json",
+    "matched_other_player_axe_cid": 11141001,
+    "final_curve_998_parry_unrounded_at_item_level_6": "50.16727272727270",
+    "not_observed": "This historical Berserker did not open the character pane or weapon tooltip during the Bagra fight."
+  },
+  "frames": [
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\berserker-steam-parry-source-mercenary-bagra.png",
+      "sha256": "574c7b2c2130d87afa7077ff43849dfcc9cd6a644d43101f4245c0b1cb3a9963"
+    },
+    {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\berserker-steam-bagra-ordinary-and-parry-hp.jpg",
+      "sha256": "1429a05fd05542aec6a4c6b5f52132f12483ebc8eb363233b477d52966ee4121"
+    }
+  ],
+  "target_build_stance_gate": {
+    "first": "Gale 200010, PC1",
+    "second": "Anger 200020, PC4",
+    "scope": "Steam 3910747 acquisition rows, not a record of 2018 skill selection."
+  },
+  "after_fight": {
+    "at_seconds": 1651.266,
+    "pc_level": 4,
+    "acquired_stance": 200020,
+    "toast": "You have acquired Anger Tactic Combat Stances",
+    "screenshot": {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/berserker-steam-anger-unlock-after-bagra.png",
+      "sha256": "f4de028e3de8f9d2fe78853503cd6b57efb2544527d65c4afa5dc9c98dfb3e97"
+    },
+    "conclusion": "Anger Tactic was acquired after the level 3 trial."
+  },
+  "pre_armor_limit": {
+    "skill_cid": 3000301,
+    "damage_type": "physical",
+    "N_sa": 0.39,
+    "dealingAmount": 11,
+    "N_sw": 0,
+    "N_sws": 0,
+    "N_sps": 0,
+    "N_lv": 0,
+    "missing": [
+      "Bagra attack-power input",
+      "Smoky armor and active defense values"
+    ],
+    "source": {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/NPCSkillInfo.xml",
+      "sha256": "d9affb3accf6ccd19c897f8a08bf3f28000d945e74848ddbcdaf378e627751be"
+    }
+  },
+  "parry_amount_inventory_and_rrr_composition": {
+    "source_sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "steam_status_rows": [
+      {
+        "cid": 213080,
+        "name": "CB1_berserker_abnormalstatus_new009",
+        "duration_s": 0,
+        "op": "percent_inc",
+        "value": 10,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 213170,
+        "name": "CB1_berserker_abnormalstatus_new017",
+        "duration_s": 0,
+        "op": "percent_inc",
+        "value": 100,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 213400,
+        "name": "CB3_berserker_abnormalstatus_new038",
+        "duration_s": 0,
+        "op": "percent_inc",
+        "value": 50,
+        "chance_delta_pp": 20.0
+      },
+      {
+        "cid": 222121,
+        "name": "berserker_parameter_page2_node15_op1_paramgrowth",
+        "duration_s": 0,
+        "op": "inc",
+        "value": 300,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 233030,
+        "name": "berserker_stance_01_stance_change_complete",
+        "duration_s": 5,
+        "op": "percent_inc",
+        "value": 5,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 233031,
+        "name": "berserker_stance_01_stance_change_complete_right_01",
+        "duration_s": 5,
+        "op": "percent_inc",
+        "value": 10,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 233032,
+        "name": "berserker_stance_01_stance_change_complete_right_02",
+        "duration_s": 5,
+        "op": "percent_inc",
+        "value": 15,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 233033,
+        "name": "berserker_stance_01_stance_change_complete_right_03",
+        "duration_s": 5,
+        "op": "percent_inc",
+        "value": 20,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 233034,
+        "name": "berserker_stance_01_stance_change_complete_right_04",
+        "duration_s": 5,
+        "op": "percent_inc",
+        "value": 25,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 233035,
+        "name": "berserker_stance_01_stance_change_complete_right_05",
+        "duration_s": 5,
+        "op": "percent_inc",
+        "value": 30,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 261008,
+        "name": "berserker_nonstanceskill_01_node3_parrychance_01",
+        "duration_s": 3,
+        "op": "percent_inc",
+        "value": 10,
+        "chance_delta_pp": 20.0
+      },
+      {
+        "cid": 261009,
+        "name": "berserker_nonstanceskill_01_node3_parrychance_02",
+        "duration_s": 3,
+        "op": "percent_inc",
+        "value": 20,
+        "chance_delta_pp": 20.0
+      },
+      {
+        "cid": 261010,
+        "name": "berserker_nonstanceskill_01_node3_parrychance_03",
+        "duration_s": 3,
+        "op": "percent_inc",
+        "value": 20,
+        "chance_delta_pp": 30.0
+      },
+      {
+        "cid": 261011,
+        "name": "berserker_nonstanceskill_01_node3_parrychance_04",
+        "duration_s": 4,
+        "op": "percent_inc",
+        "value": 20,
+        "chance_delta_pp": 30.0
+      },
+      {
+        "cid": 261012,
+        "name": "berserker_nonstanceskill_01_node3_parrychance_05",
+        "duration_s": 4,
+        "op": "percent_inc",
+        "value": 30,
+        "chance_delta_pp": 30.0
+      },
+      {
+        "cid": 710003,
+        "name": "item_Lgnd_opt_axe_2h",
+        "duration_s": 0,
+        "op": "inc",
+        "value": 113,
+        "chance_delta_pp": 0
+      },
+      {
+        "cid": 710072,
+        "name": "item_Lgnd_opt_axe_2h_RUS",
+        "duration_s": 0,
+        "op": "inc",
+        "value": 56,
+        "chance_delta_pp": 0
+      }
+    ],
+    "skill_tree_choice": {
+      "node": 242151,
+      "status": 222121,
+      "growth": 220151,
+      "min_pc": 50,
+      "min_sp": 20,
+      "effective_authored_inc": 300,
+      "stale_status_description_inc_both_eng_kor": 10,
+      "equip_or_passive_display_double_count": false
+    },
+    "dodge_move_iii": {
+      "skill": 220013,
+      "status_cids": [
+        261008,
+        261009,
+        261010,
+        261011,
+        261012
+      ],
+      "duration_s": [
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "parry_chance_delta_pp": [
+        20,
+        20,
+        30,
+        30,
+        30
+      ],
+      "parry_amount_percent": [
+        10,
+        20,
+        20,
+        20,
+        30
+      ],
+      "stale_internal_growth_descriptions_ranks_2_5": [
+        70,
+        80
+      ]
+    },
+    "Rrr": {
+      "snapshot": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/database-backups/bless.sqlite3",
+      "pc": 50,
+      "sp": 20,
+      "selected_deck": 0,
+      "nodes": [],
+      "cids": [
+        200010,
+        -1,
+        211001,
+        212001,
+        213001,
+        -1,
+        -1,
+        -1,
+        201050,
+        201060,
+        201070,
+        201080
+      ],
+      "equipment": [
+        {
+          "cid": 11141001,
+          "relevant_stats": [
+            {
+              "parameter": "parry_amount",
+              "wire_type": 43,
+              "value": 50
+            }
+          ]
+        },
+        {
+          "cid": 21510013,
+          "relevant_stats": [
+            {
+              "parameter": "armor",
+              "wire_type": 15,
+              "value": 59
+            }
+          ]
+        },
+        {
+          "cid": 21510014,
+          "relevant_stats": [
+            {
+              "parameter": "armor",
+              "wire_type": 15,
+              "value": 55
+            }
+          ]
+        },
+        {
+          "cid": 21510017,
+          "relevant_stats": [
+            {
+              "parameter": "armor",
+              "wire_type": 15,
+              "value": 33
+            }
+          ]
+        }
+      ],
+      "after_base_gale_switch": 52,
+      "physical_armor": 147,
+      "neutral_parry_amount": 50,
+      "flat_node_counterfactual": 350,
+      "accepted_armor_order_controls": [
+        {
+          "raw_before_armor": 52,
+          "parry_amount": 50,
+          "ordinary_hp": 50,
+          "parry_hp_current_armor_then_amount": 0,
+          "parry_hp_if_amount_then_armor": 2
+        },
+        {
+          "raw_before_armor": 64,
+          "parry_amount": 50,
+          "ordinary_hp": 61,
+          "parry_hp_current_armor_then_amount": 11,
+          "parry_hp_if_amount_then_armor": 13
+        },
+        {
+          "raw_before_armor": 1000,
+          "parry_amount": 50,
+          "ordinary_hp": 958,
+          "parry_hp_current_armor_then_amount": 908,
+          "parry_hp_if_amount_then_armor": 910
+        },
+        {
+          "raw_before_armor": 54,
+          "parry_amount": 52,
+          "ordinary_hp": 52,
+          "parry_hp_current_armor_then_amount": 0,
+          "parry_hp_if_amount_then_armor": 2
+        },
+        {
+          "raw_before_armor": 64,
+          "parry_amount": 52,
+          "ordinary_hp": 61,
+          "parry_hp_current_armor_then_amount": 9,
+          "parry_hp_if_amount_then_armor": 11
+        },
+        {
+          "raw_before_armor": 1000,
+          "parry_amount": 52,
+          "ordinary_hp": 958,
+          "parry_hp_current_armor_then_amount": 906,
+          "parry_hp_if_amount_then_armor": 908
+        },
+        {
+          "raw_before_armor": 100,
+          "parry_amount": 350,
+          "ordinary_hp": 96,
+          "parry_hp_current_armor_then_amount": 0,
+          "parry_hp_if_amount_then_armor": 0
+        },
+        {
+          "raw_before_armor": 400,
+          "parry_amount": 350,
+          "ordinary_hp": 383,
+          "parry_hp_current_armor_then_amount": 33,
+          "parry_hp_if_amount_then_armor": 48
+        },
+        {
+          "raw_before_armor": 1000,
+          "parry_amount": 350,
+          "ordinary_hp": 958,
+          "parry_hp_current_armor_then_amount": 608,
+          "parry_hp_if_amount_then_armor": 623
+        }
+      ]
+    },
+    "bagra_constraints": {
+      "conditional_same_raw_hit_and_same_rounding_true_delta_open": [
+        42,
+        44
+      ],
+      "retained_fraction_if_raw_amount_50_before_armor": [
+        0.84,
+        0.88
+      ],
+      "armor_strict_range_shown_level_4": [
+        49.09090909090913,
+        68.57142857142857
+      ],
+      "defender_armor_168_with_shown_level_4_retained_fraction": 0.6818181818181818,
+      "defender_armor_168_with_raw_amount_50_prearmor_expected_delta": 34.09090909090909
+    }
+  }
+}

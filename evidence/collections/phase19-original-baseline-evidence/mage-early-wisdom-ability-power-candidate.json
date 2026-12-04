@@ -1,0 +1,181 @@
+{
+  "scope": "Candidate reconstruction based on four equipped original Mage panels. Early December 2018 and final-window samples. A derived fit, with independent high-level checks recorded separately.",
+  "candidate_equations": {
+    "wisdom_growth_from_level1": "level - 1 + floor((level + 2) / 4)",
+    "ability_power": "trunc(robe_multiplier * (0.75 * effective_intelligence + 0.50 * effective_wisdom))",
+    "robe_rule": "No Ability Power term in the 3910747 three-piece robe status 440012. The seven-piece robe status 440016 supplies +5% Ability Power. See PCInfo.xml 4045–4058 and AbnormalStatusInfo.xml 2623–2626 / 2639–2643."
+  },
+  "ability_power_fit": [
+    {
+      "level": 1,
+      "gear_score": 156,
+      "displayed_max_mana": 224,
+      "effective_intelligence_at_14_mana_per_point": 16,
+      "candidate_effective_wisdom": 11,
+      "robe_multiplier": 1.0,
+      "displayed_ability_power": 17,
+      "predicted_ability_power": 17,
+      "possible_integer_wisdom_1_with_fixed_formula": [
+        10,
+        11
+      ]
+    },
+    {
+      "level": 5,
+      "gear_score": 156,
+      "displayed_max_mana": 336,
+      "effective_intelligence_at_14_mana_per_point": 24,
+      "candidate_effective_wisdom": 16,
+      "robe_multiplier": 1.0,
+      "displayed_ability_power": 26,
+      "predicted_ability_power": 26,
+      "possible_integer_wisdom_1_with_fixed_formula": [
+        11,
+        12
+      ]
+    },
+    {
+      "level": 8,
+      "gear_score": 215,
+      "displayed_max_mana": 448,
+      "effective_intelligence_at_14_mana_per_point": 32,
+      "candidate_effective_wisdom": 20,
+      "robe_multiplier": 1.0,
+      "displayed_ability_power": 34,
+      "predicted_ability_power": 34,
+      "possible_integer_wisdom_1_with_fixed_formula": [
+        11,
+        12
+      ]
+    },
+    {
+      "level": 13,
+      "gear_score": 1301,
+      "displayed_max_mana": 2786,
+      "effective_intelligence_at_14_mana_per_point": 199,
+      "candidate_effective_wisdom": 26,
+      "robe_multiplier": 1.05,
+      "displayed_ability_power": 170,
+      "predicted_ability_power": 170,
+      "possible_integer_wisdom_1_with_fixed_formula": [
+        11,
+        12
+      ]
+    }
+  ],
+  "common_integer_wisdom_1_with_fixed_formula": [
+    11
+  ],
+  "candidate_base_wisdom_by_level": {
+    "1": 11,
+    "5": 16,
+    "10": 23,
+    "12": 25
+  },
+  "limits": [
+    "The coefficients 0.75 and 0.50 and the index pattern reproduce these original panels. The fit does not independently isolate the two slopes or establish a unique rule.",
+    "The inverse uses effective Intelligence from the observed 14 Mana per point. The inferred Wisdom assumes worn items and unmeasured effects do not add Wisdom in these states. The level-13 set is a traced candidate; the field is not read from its right pane.",
+    "The historical and final-window stages use different characters. The raw progression and its behavior outside the checked interval require independent evidence."
+  ],
+  "sources": [
+    {
+      "file": "mage-level1-5-dec2018-character-info-control.json",
+      "sha256": "a7ce61530bde4a5b81ba1596d018c9fbb3073d48c2e9da58e6ca8006eeee982a"
+    },
+    {
+      "file": "mage-level8-final-steam-gear-reconciliation.json",
+      "sha256": "8ad0d5e8287ef1a85fc51499fceaa5d0d03143b4c1433424a29d6c75355b3c87"
+    },
+    {
+      "file": "mage-level12-13-final-steam-kukusik-gear-reconciliation.json",
+      "sha256": "bddb55a6baba75a35fcfc1b1b64bcf05a59de34675797d6b73b6dc87ca38c579"
+    },
+    {
+      "file": "mage-conditional-early-primary-growth-node-reconciliation.json",
+      "sha256": "98431a3c0ee16ce3f7f604ee8b36f2065d1df051f3b0cd21f42cd12655baac56"
+    },
+    {
+      "file": "mage-level1-3-april-steam-growth.json",
+      "sha256": "616a18ee54ef06d7818123fe094883b3a07a1e16606f951a6498867588046a13"
+    },
+    {
+      "file": "mage-level3-6-april-steam-growth-followup.json",
+      "sha256": "eaef9ac741f01e8a3ebc789c24299543544608db3e40169e46c07d2c9ab14123"
+    },
+    {
+      "file": "mage-level7-final-steam-growth.json",
+      "sha256": "3cbca40bc1d81981ae4a25195d6f9f0527b0147bd575a190fa7614e0e4f6fdfe"
+    },
+    {
+      "file": "mage-level8-final-steam-growth.json",
+      "sha256": "cd4ea0098221460841764e9a584f9f7ac1ac93803361d43de5d2a6d505ff5b0c"
+    },
+    {
+      "file": "mage-level11-12-final-steam-kukusik-growth.json",
+      "sha256": "3257587256f6d731ee23b02f3551a0be623f8d64c0d02778483d28c22daf1174"
+    },
+    {
+      "file": "mage-level12-13-final-steam-log-detail.json",
+      "sha256": "c4ee2a79e88509e642106af54a4d0805e87fd6b861f0582a6297a828c0955198"
+    },
+    {
+      "file": "mage-level31-june2018-elwin-gear-swap-primary-control.json",
+      "sha256": "50d0144dd6e496cfc894ea72272c14f8861da82f3b8897826fe37bd64b8967fb"
+    }
+  ],
+  "level31_independent_primary_control": {
+    "gear_score": 3799,
+    "displayed_wisdom_mage_and_heavy_sets": [
+      49,
+      137
+    ],
+    "heavy_set_wisdom_offset": 88,
+    "wisdom_after_gear_in_both": 49,
+    "candidate_growth_delta_wisdom_from_level1": 38,
+    "level31_derived_after_gear": {
+      "Strength": 22,
+      "Agility": 29,
+      "Intelligence": 76,
+      "Wisdom": 49
+    },
+    "limits": "The paired snapshots and exact inferred loadouts support a gear-independent remainder. Other permanent or active effects and the extension of the low-level growth patterns are conditional."
+  },
+  "other_primary_candidates_joint_model": {
+    "target_levels": [
+      1,
+      5,
+      10,
+      12
+    ],
+    "strength": [
+      7,
+      9,
+      11,
+      12
+    ],
+    "agility": [
+      14,
+      16,
+      19,
+      20
+    ],
+    "frenzy": [
+      14,
+      20,
+      27,
+      30
+    ],
+    "growth": {
+      "Strength": "floor((L−1)/2)",
+      "Agility": "floor(L/2)",
+      "Frenzy": "(L−1) + floor((L−1)/2)"
+    },
+    "frenzy_conditions": [
+      "If Vitality starts at 57 and the previously fitted half-up rate 61/24 ≤ a < 51/20 applies for 30 levels, Vitality gain at Lv31 is exactly 76.",
+      "The equipped Vitality of 229 leaves 133 after subtracting the 96 Vitality from matched robes. Under 57 + 76 = 133 and zero active Vitality contribution, neither ring can add Vitality.",
+      "The only +7 Frenzy ring variant among the matched five candidates also adds +1 Vitality. With neither ring adding Vitality, ring Frenzy is zero.",
+      "With no other Frenzy effects and continuation of the early increments, level-31 Frenzy59 minus 45 growth points gives base Frenzy14."
+    ],
+    "limits": "The growth patterns are compatible with the early printed transitions. Continuation through Lv31, complete absence of character effects, and the disambiguation of the rings by this combined model have not been separately observed. If the Vitality/gear constraints are relaxed, the Frenzy residual after candidate rings is 45, 52 or 59 at Lv31."
+  }
+}

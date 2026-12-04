@@ -1,0 +1,232 @@
+{
+  "steam_build": 3910747,
+  "installed_head": "925ee55e518be92a5d6d36c5385498bbb0234720",
+  "evidence_snapshot_msk": "2026-11-20 16:01",
+  "source_root": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml",
+  "text_root": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG",
+  "original": {
+    "paladin": {
+      "name": "Endure",
+      "shift": {
+        "cid": 6,
+        "pcinfo_line": 4062,
+        "record_line": 13,
+        "tooltip_line": 22,
+        "code_name": "Voluntary_Paladin_Hold",
+        "action_type": "hold",
+        "initial_energy": 30,
+        "periodic_energy": 10,
+        "energy_after_start_from_100": 70,
+        "max_additional_full_debits_without_regen": 7,
+        "damage_immunity_exact_seconds": null,
+        "hp_per_tick": null,
+        "legacy_not_equipped_cid": 10
+      },
+      "non_chain": {
+        "base_cid": 760010,
+        "slot_alias": 701101,
+        "installed_in_selected_deck": true,
+        "selected_branch": null,
+        "cycle_seconds": 3,
+        "apply_seconds": 0.01,
+        "base_recovery_seconds": 30,
+        "charges": 3,
+        "normal_protection_status": 7540050,
+        "normal_periodic_status": 7540051,
+        "enh1_protection_status": 7540052,
+        "enh1_damage_reduction_percent": 80,
+        "enh1_periodic_status": 7540053,
+        "periodic_template_seconds": 1,
+        "hp_per_tick": null,
+        "hot_wired_in_installed_release": false,
+        "installed_channel_applies_legacy_status": 7540001,
+        "mana_cost_uses_project_ceil": true,
+        "mana_control": {
+          "reference_profiles": {
+            "installed_max_mp": 5000,
+            "reconstructed_max_mp": 742
+          },
+          "760010": {
+            "mana_fraction": 0.2,
+            "cooldown_seconds": 30,
+            "cost_at_installed": 1000,
+            "cost_at_reconstructed": 149
+          },
+          "760090": {
+            "base_mana_fraction": 0.05,
+            "extra_node_relative_reduction_percent": 5,
+            "cooldown_seconds": 25,
+            "cost_by_rank_at_installed": [
+              250,
+              238,
+              225,
+              213,
+              200
+            ],
+            "cost_by_rank_at_reconstructed": [
+              38,
+              36,
+              34,
+              32,
+              30
+            ]
+          },
+          "760100": {
+            "mana_fraction": 0.2,
+            "cooldown_seconds_by_rank": [
+              35,
+              33,
+              31,
+              29,
+              27
+            ],
+            "cost_at_installed": 1000,
+            "cost_at_reconstructed": 149
+          },
+          "760110": {
+            "mana_fraction": 0,
+            "cooldown_seconds_by_rank": [
+              30,
+              29,
+              28,
+              27,
+              26
+            ],
+            "cost_at_installed": 0,
+            "cost_at_reconstructed": 0
+          }
+        }
+      }
+    },
+    "mage": {
+      "name": "Blink",
+      "shift": {
+        "cid": 14,
+        "pcinfo_line": 4044,
+        "record_line": 29,
+        "tooltip_line": 30,
+        "code_name": "VA_Mage",
+        "action_seconds": 0.5,
+        "initial_energy": 35,
+        "energy_after_start_from_100": 65,
+        "immune_status_candidate": 440030,
+        "catalog_status_seconds": 5,
+        "actual_immune_seconds": null,
+        "distance": null
+      },
+      "non_chain": {
+        "base_cid": 550080,
+        "slot_alias": 50008,
+        "installed_in_selected_deck": true,
+        "selected_branch": null,
+        "base_recovery_seconds": 25,
+        "charges": 3,
+        "action_seconds": 0.5
+      }
+    },
+    "assassin": {
+      "name": "Shadow Charge",
+      "shift": {
+        "cid": 13,
+        "pcinfo_line": 3998,
+        "record_line": 27,
+        "tooltip_line": 29,
+        "code_name": "VA_assassin",
+        "action_seconds": 0.6,
+        "initial_energy": 25,
+        "energy_after_start_from_100": 75,
+        "immune_status_candidate": 390010,
+        "immune_status_template_seconds": 0,
+        "actual_immune_seconds": null,
+        "buff_status": 390011,
+        "buff_status_seconds": 2,
+        "movement_percent": 30,
+        "damage_taken_percent_change": -20,
+        "distance": null
+      },
+      "non_chain": {
+        "base_cid": 1320011,
+        "slot_alias": 301010,
+        "learned": true,
+        "installed_in_selected_deck": false,
+        "selected_branch": null,
+        "charges": 3,
+        "base_recovery_seconds": 30,
+        "action_seconds": 0.5
+      }
+    }
+  },
+  "v3": {
+    "version": "CL63683",
+    "archive": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-July/Bl_Server_July.zip",
+    "table": "Server/Content/ServerData/VoluntaryActionInfo.xml",
+    "baseline_evades": {
+      "guardian": {
+        "cid": 21,
+        "cost": 30
+      },
+      "berserker": {
+        "cid": 16,
+        "cost": 30
+      },
+      "ranger": {
+        "cid": 26,
+        "cost": 40
+      },
+      "priest": {
+        "cid": 31,
+        "cost": 40
+      },
+      "mage": {
+        "cid": 36,
+        "cost": 40
+      },
+      "assassin": {
+        "cid": 41,
+        "cost": 30
+      }
+    },
+    "baseline_action_seconds": 0.5,
+    "shared_effect": {
+      "id": 0,
+      "name": "PC_VA_basic",
+      "start_seconds": 0.01,
+      "duration_seconds": 0.4,
+      "super_armor_strength": 7
+    },
+    "recovery_delay": {
+      "id": 1,
+      "line": 135,
+      "name": "Evade_Energy_Delay",
+      "status": 191,
+      "start_seconds": 0.01,
+      "duration_seconds": 1.6,
+      "abnormal_template_seconds": 2,
+      "apply_in_terms_only": false,
+      "energy_regen_percent_change": -100
+    },
+    "conditional_return": {
+      "id": 19,
+      "line": 137,
+      "status_check": 152092,
+      "required_status": "brotherhood_union_talent_09",
+      "effect_status": 152091,
+      "attach_probability": 0.1,
+      "recover_energy": 30
+    },
+    "compatibility_scope": "Active base-tree rows only. Do not use legacy 6,13,14 or the Priest move as proof of Steam Shift behavior."
+  },
+  "release": {
+    "blocked_shift_classes": [
+      "paladin",
+      "mage",
+      "assassin"
+    ],
+    "paladin_non_chain_adds_hp_heal": false
+  },
+  "pending": [
+    "precise Endure HP amount and Shift heal schedule",
+    "exact Shift movement distances and status attachment/removal edges",
+    "approval sequence for changes to common action handlers"
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "installed": {
+    "commit": "bb1d166c7d8ce51c439824b3907aee5a603e06c0",
+    "receipt": "J:/Relocated/Artifacts/Bless-Finishing-Hit-Damage-20261122/release-bb1d166c/installed-receipt.json",
+    "checked_scope": "static source and receipt",
+    "gameplay_acceptance": "owner pending",
+    "impact": {
+      "raw": 211,
+      "hp": 155,
+      "open_arena": {
+        "wire212": 211,
+        "hp_loss": 155
+      },
+      "field_duel": {
+        "wire212": 211,
+        "hp_loss": 154,
+        "hp_after": 1
+      },
+      "active_mana_shield_at_zero_mp": {
+        "wire212": 155,
+        "hp_loss": 155
+      },
+      "periodic_232_amount": "actual committed HP loss"
+    }
+  },
+  "retail": {
+    "build": 3910747,
+    "armor_of_insight": {
+      "skill": 751260,
+      "status": 7521038,
+      "status_xml_line": 24861,
+      "modifier": "receive_magical_deal_amplification",
+      "reduction_by_rank": [
+        40,
+        45,
+        50,
+        55,
+        60,
+        65
+      ],
+      "duration_sec": 6,
+      "armor_rating_changed": false,
+      "spell_armor_rating_changed": false
+    },
+    "rating_control": {
+      "necklace": 31850021,
+      "base_spell_armor_addend": 521
+    },
+    "independent_archival_observation_available": false
+  },
+  "model": {
+    "pc_levels": [
+      50,
+      50
+    ],
+    "scale": 3350,
+    "target_armor": 298,
+    "target_spell_armor": [
+      0,
+      521
+    ],
+    "rank": 0,
+    "column_order": [
+      "SpellArmor0, status off",
+      "SpellArmor521, status off",
+      "SpellArmor0, status on",
+      "SpellArmor521, status on"
+    ],
+    "mage_ap": 500,
+    "mage_weapon_power": [
+      35,
+      53
+    ],
+    "paladin_ap_and_fp": 400,
+    "paladin_weapon_power": [
+      21,
+      26
+    ],
+    "paladin_weapon_damage": [
+      29,
+      39
+    ],
+    "rows": [
+      {
+        "cid": 541010,
+        "label": "Magic Bolt",
+        "raw": 112.5602,
+        "actual_rating_factor": [
+          1,
+          0.865409454921209
+        ],
+        "candidate_rating_factor": [
+          1,
+          0.865409454921209
+        ],
+        "buff_factor": 0.6,
+        "installed": [
+          {
+            "before_round": 112.5602,
+            "hp": 113
+          },
+          {
+            "before_round": 97.41066132782227,
+            "hp": 97
+          },
+          {
+            "before_round": 67.53612,
+            "hp": 68
+          },
+          {
+            "before_round": 58.44639679669336,
+            "hp": 58
+          }
+        ],
+        "shared_spellarmor_candidate": [
+          {
+            "before_round": 112.5602,
+            "hp": 113
+          },
+          {
+            "before_round": 97.41066132782227,
+            "hp": 97
+          },
+          {
+            "before_round": 67.53612,
+            "hp": 68
+          },
+          {
+            "before_round": 58.44639679669336,
+            "hp": 58
+          }
+        ]
+      },
+      {
+        "cid": 760060,
+        "label": "Divine Explosion",
+        "raw": 125.1,
+        "actual_rating_factor": [
+          1,
+          1
+        ],
+        "candidate_rating_factor": [
+          1,
+          0.865409454921209
+        ],
+        "buff_factor": 0.6,
+        "installed": [
+          {
+            "before_round": 125.1,
+            "hp": 125
+          },
+          {
+            "before_round": 125.1,
+            "hp": 125
+          },
+          {
+            "before_round": 75.05999999999999,
+            "hp": 75
+          },
+          {
+            "before_round": 75.05999999999999,
+            "hp": 75
+          }
+        ],
+        "shared_spellarmor_candidate": [
+          {
+            "before_round": 125.1,
+            "hp": 125
+          },
+          {
+            "before_round": 108.26272281064324,
+            "hp": 108
+          },
+          {
+            "before_round": 75.05999999999999,
+            "hp": 75
+          },
+          {
+            "before_round": 64.95763368638595,
+            "hp": 65
+          }
+        ]
+      },
+      {
+        "cid": 751150,
+        "label": "Strike",
+        "raw": 92.3,
+        "actual_rating_factor": [
+          0.9183114035087719,
+          0.9183114035087719
+        ],
+        "candidate_rating_factor": [
+          0.9183114035087719,
+          0.9183114035087719
+        ],
+        "buff_factor": 1,
+        "installed": [
+          {
+            "before_round": 84.76014254385964,
+            "hp": 85
+          },
+          {
+            "before_round": 84.76014254385964,
+            "hp": 85
+          },
+          {
+            "before_round": 84.76014254385964,
+            "hp": 85
+          },
+          {
+            "before_round": 84.76014254385964,
+            "hp": 85
+          }
+        ],
+        "shared_spellarmor_candidate": [
+          {
+            "before_round": 84.76014254385964,
+            "hp": 85
+          },
+          {
+            "before_round": 84.76014254385964,
+            "hp": 85
+          },
+          {
+            "before_round": 84.76014254385964,
+            "hp": 85
+          },
+          {
+            "before_round": 84.76014254385964,
+            "hp": 85
+          }
+        ]
+      }
+    ]
+  },
+  "boundary": "Ratings control yields 0.8654095 in the shared SpellArmor candidate, not the recovered original coefficient. Armor of Insight is an independent magic-only modifier."
+}

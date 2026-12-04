@@ -1,0 +1,201 @@
+{
+  "installed_commit": "01a14466af87349da9d157a6a654eddca5f2487e",
+  "steam_build": 3910747,
+  "issues": [
+    944,
+    1013,
+    975
+  ],
+  "nodes_by_source_route": {
+    "flat_only": 70,
+    "status_link_only": 281,
+    "flat_and_status": 105
+  },
+  "attached_unique_unlimited_system_statuses": 386,
+  "numerical_param_change_count": 2007,
+  "attached_rows_by_parameter": {
+    "alchemy_exp_modifier": 78,
+    "alchemy_time_modifier": 82,
+    "block_reduce_rating": 1,
+    "cook_exp_modifier": 78,
+    "cook_time_modifier": 82,
+    "cp_coefficient": 48,
+    "critical_power": 60,
+    "deal_amplification": 70,
+    "dp_coefficient": 46,
+    "full_run_forward_speed": 6,
+    "guild_influence_coefficient": 126,
+    "handiwork_exp_modifier": 78,
+    "handiwork_time_modifier": 82,
+    "hp_regen": 124,
+    "mount_exp_coefficient": 66,
+    "mount_fatigue_consume": 36,
+    "parry_amount": 1,
+    "parry_rating": 11,
+    "pet_exp_coefficient": 60,
+    "pet_fatigue_consume": 24,
+    "push_block_amount": 26,
+    "pve_exp_coefficient": 112,
+    "pve_gold_drop_coefficient": 106,
+    "pvp_deal_amplification": 36,
+    "pvp_exp_coefficient": 76,
+    "pvp_receive_deal_amplification": 6,
+    "receive_deal_amplification": 64,
+    "receive_heal_amplification": 36,
+    "repair_cost_modifier": 42,
+    "run_backward_speed": 6,
+    "run_forward_speed": 6,
+    "smelt_exp_modifier": 78,
+    "smelt_time_modifier": 82,
+    "smith_exp_modifier": 78,
+    "smith_time_modifier": 82,
+    "walk_backward_speed": 6,
+    "walk_forward_speed": 6
+  },
+  "empty_statuses": [
+    {
+      "class": "berserker",
+      "node_cid": 243140,
+      "status_cid": 223130,
+      "source_direct": [
+        {
+          "param_type": "armor",
+          "value": "120"
+        },
+        {
+          "param_type": "spell_armor",
+          "value": "120"
+        }
+      ],
+      "selection_parent": false
+    },
+    {
+      "class": "berserker",
+      "node_cid": 243150,
+      "status_cid": 223140,
+      "source_direct": [],
+      "selection_parent": true
+    },
+    {
+      "class": "mage",
+      "node_cid": 542151,
+      "status_cid": 472121,
+      "source_direct": [],
+      "selection_parent": false
+    },
+    {
+      "class": "ranger",
+      "node_cid": 451071,
+      "status_cid": 4501071,
+      "source_direct": [
+        {
+          "param_type": "resist_rating",
+          "value": "160"
+        }
+      ],
+      "selection_parent": false
+    },
+    {
+      "class": "ranger",
+      "node_cid": 451072,
+      "status_cid": 4501072,
+      "source_direct": [
+        {
+          "param_type": "dodge_rating",
+          "value": "160"
+        }
+      ],
+      "selection_parent": false
+    },
+    {
+      "class": "guardian",
+      "node_cid": 103037,
+      "status_cid": 1440029,
+      "source_direct": [
+        {
+          "param_type": "block_rating",
+          "value": "160"
+        }
+      ],
+      "selection_parent": false
+    },
+    {
+      "class": "assassin",
+      "node_cid": 342071,
+      "status_cid": 321030,
+      "source_direct": [
+        {
+          "param_type": "resist_rating",
+          "value": "160"
+        }
+      ],
+      "selection_parent": false
+    },
+    {
+      "class": "assassin",
+      "node_cid": 342072,
+      "status_cid": 321031,
+      "source_direct": [
+        {
+          "param_type": "dodge_rating",
+          "value": "160"
+        }
+      ],
+      "selection_parent": false
+    }
+  ],
+  "direct_and_status_matching_field_rows": [
+    {
+      "node_cid": 742151,
+      "status_cid": 7511121,
+      "parameter": "block_reduce_rating",
+      "status_op": "inc",
+      "direct_value": "500",
+      "status_value": "500"
+    }
+  ],
+  "max_elements_node": {
+    "node": 542151,
+    "parent": 542150,
+    "other_option": 542152,
+    "pc_sp_gate": [
+      50,
+      20
+    ],
+    "growth": 520151,
+    "status": 472121,
+    "value_in_tree_and_display_info": 200,
+    "value_in_ENG_and_GER_status_tooltip": 100,
+    "runtime_status_has_numeric_rows": false,
+    "current_cap_each": 1000,
+    "candidate_with_tree_bonus": 1200,
+    "comparison_with_status_tooltip": 1100,
+    "fixed_ice_exit_cost": 1000,
+    "ice_full_then_exit_current": 0,
+    "ice_full_then_exit_tree_candidate": 200,
+    "ice_full_then_exit_status_comparison": 100,
+    "saved_mage": {
+      "name": "MagePedik",
+      "pc": 50,
+      "sp": 20,
+      "stances": [
+        502,
+        504
+      ],
+      "selected_nodes": []
+    }
+  },
+  "scope": "Authored presentation and current cap path. Tree candidate does not establish that the original server selected it or that removing the node granted any resources.",
+  "source_sha256": {
+    "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/installed-681d4c7a-full-parameter-node-routing.json": "a5a46316f99710a0a11a7215b88c2fbeff79324bc529bb3fa3c859774b9daa43",
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+    "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-681d4c7a/database-backups/bless.sqlite3": "771caad64df00e10cc8fc24159e8900f87aac24f26346df34b9a479381165a90"
+  },
+  "server_sha256": {
+    "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+    "party_view.py": "167718bb3b55f98b71bf68de08fdc9125057ffcc2b43aa88b96c089c7279f6ac",
+    "skill_resources.py": "c88db56d1b0424ed371acf015dfc90701f887cf9dc6bec2890ed5e7fba9b7c1b",
+    "combat_status.py": "5fa33a81cdb34800472a45f46271dde57be16fccb0a91baa141c9f1a681764f8"
+  }
+}

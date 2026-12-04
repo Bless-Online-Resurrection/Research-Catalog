@@ -1,0 +1,1551 @@
+{
+  "release_commit": "681d4c7a170c9e50e3e9d8188d5f2bb34c2cf79e",
+  "receipt_ready": true,
+  "scope": "Steam 3910747 Character Info mapping reconciled with the installed server archive. Producer presence does not certify formulas. Static read only.",
+  "sources": {
+    "release_receipt": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\installed-receipt.json",
+    "release_source": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\combined-681d4c7a\\server-source.zip",
+    "client_mapping": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-character-info-primary-parameter-bindings.json",
+    "client_parameter_bindings": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\class-skills\\original-pawn-default-stat-bindings-20261112.json",
+    "server_member_sha256": {
+      "combat_parameters.py": "21126c829b6beaec9c87e8739af8000e84982b9b423f4d2f5b3e3e9fb9bf0660",
+      "equipment_parameters.py": "b94b788471fbc0a6d7227d481feb18dd02f1169ab535a6105f8413c83fc98783",
+      "starter_campaign.py": "d5a3d34561b44c56c295b24a4dfa14fff4e4c610848fb2bd19ed913d592db7ab",
+      "bless_protocol/world_entry_fields.json": "cd7fd31a01e9703c6a12b20b6311a58649b8b1f3e33679fadac3137065184f84",
+      "bless_protocol/level_update_fields.json": "235e7941c83b9d574702763ed9ca2c06cabb6bfd9d016765d0dd6a528d2afe2f",
+      "bless_protocol/item_stat_types.json": "f1fda60c82b1dbf1f651086372611f949c37241facd33357e6007bb7700b1d46"
+    }
+  },
+  "counts": {
+    "mapping_rows": 25,
+    "distinct_display_indices": 23,
+    "distinct_scalars": 46,
+    "sc912_carried": 45,
+    "sc748_both_carried": 45,
+    "regular_producers": {
+      "dedicated_pool": 2,
+      "effective_parameters": 30,
+      "equipment_snapshot": 4,
+      "no_regular_scalar_producer": 10
+    }
+  },
+  "client_mapping_rows": [
+    {
+      "index": 6,
+      "client_mapping": "STRENGTH",
+      "scalars": [
+        "strength"
+      ]
+    },
+    {
+      "index": 7,
+      "client_mapping": "INTELLIGENCE",
+      "scalars": [
+        "intelligence"
+      ]
+    },
+    {
+      "index": 8,
+      "client_mapping": "STAMINA",
+      "scalars": [
+        "stamina"
+      ]
+    },
+    {
+      "index": 9,
+      "client_mapping": "AGILITY",
+      "scalars": [
+        "agility"
+      ]
+    },
+    {
+      "index": 10,
+      "client_mapping": "WISDOM",
+      "scalars": [
+        "wisdom"
+      ]
+    },
+    {
+      "index": 5,
+      "client_mapping": "TECHNIQUE",
+      "scalars": [
+        "technique"
+      ]
+    },
+    {
+      "index": 5,
+      "client_mapping": "BALANCE",
+      "scalars": [
+        "balance"
+      ]
+    },
+    {
+      "index": 5,
+      "client_mapping": "QUICKNESS",
+      "scalars": [
+        "quickness"
+      ]
+    },
+    {
+      "index": 0,
+      "client_mapping": "MaxHP",
+      "scalars": [
+        "max_hp",
+        "hp_regen"
+      ]
+    },
+    {
+      "index": 1,
+      "client_mapping": "MaxSR",
+      "scalars": [
+        "max_cost",
+        "cost_regen"
+      ]
+    },
+    {
+      "index": 2,
+      "client_mapping": "AttackPower",
+      "scalars": [
+        "attack_power"
+      ]
+    },
+    {
+      "index": 4,
+      "client_mapping": "SpellPower",
+      "scalars": [
+        "spell_power"
+      ]
+    },
+    {
+      "index": 12,
+      "client_mapping": "WeaponDamage",
+      "scalars": [
+        "main_weapon_min_damage",
+        "main_weapon_max_damage"
+      ]
+    },
+    {
+      "index": 13,
+      "client_mapping": "SpellDamage",
+      "scalars": [
+        "weapon_spell_damage_min",
+        "weapon_spell_damage_max"
+      ]
+    },
+    {
+      "index": 14,
+      "client_mapping": "HitRating",
+      "scalars": [
+        "hit_rating",
+        "hit_chance",
+        "spell_hit_chance"
+      ]
+    },
+    {
+      "index": 15,
+      "client_mapping": "CriticalRating",
+      "scalars": [
+        "critical_rating",
+        "spell_critical_chance",
+        "critical_chance",
+        "critical_power",
+        "critical_modifier"
+      ]
+    },
+    {
+      "index": 16,
+      "client_mapping": "HasteRating",
+      "scalars": [
+        "haste_rating",
+        "haste"
+      ]
+    },
+    {
+      "index": 3,
+      "client_mapping": "Armor",
+      "scalars": [
+        "armor",
+        "armor_reduce"
+      ]
+    },
+    {
+      "index": 11,
+      "client_mapping": "SpellArmor",
+      "scalars": [
+        "spell_armor",
+        "spell_armor_reduce"
+      ]
+    },
+    {
+      "index": 18,
+      "client_mapping": "DodgeRating",
+      "scalars": [
+        "dodge_rating",
+        "dodge_chance"
+      ]
+    },
+    {
+      "index": 19,
+      "client_mapping": "ParryRating",
+      "scalars": [
+        "parry_rating",
+        "parry_chance",
+        "parry_amount"
+      ]
+    },
+    {
+      "index": 20,
+      "client_mapping": "BlockRating",
+      "scalars": [
+        "block_rating",
+        "block_chance"
+      ]
+    },
+    {
+      "index": 21,
+      "client_mapping": "BlockReduceRating",
+      "scalars": [
+        "block_reduce_rating",
+        "block_reduce"
+      ]
+    },
+    {
+      "index": 22,
+      "client_mapping": "ResistRating",
+      "scalars": [
+        "resist_rating",
+        "spell_resist_chance"
+      ]
+    },
+    {
+      "index": 23,
+      "client_mapping": "RCResistRating",
+      "scalars": [
+        "rc_resist_rating",
+        "rc_resist_chance",
+        "push_block_amount"
+      ]
+    }
+  ],
+  "scalars": {
+    "strength": {
+      "scalar": "strength",
+      "type": 8,
+      "property": "PawnParam1st.Strength",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "intelligence": {
+      "scalar": "intelligence",
+      "type": 10,
+      "property": "PawnParam1st.Intelligence",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "stamina": {
+      "scalar": "stamina",
+      "type": 7,
+      "property": "PawnParam1st.Stamina",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "agility": {
+      "scalar": "agility",
+      "type": 9,
+      "property": "PawnParam1st.Agility",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "wisdom": {
+      "scalar": "wisdom",
+      "type": 11,
+      "property": "PawnParam1st.Wisdom",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "technique": {
+      "scalar": "technique",
+      "type": 12,
+      "property": "PawnParam1st.Technique",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "mage"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "balance": {
+      "scalar": "balance",
+      "type": 13,
+      "property": "PawnParam1st.Balance",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      }
+    },
+    "quickness": {
+      "scalar": "quickness",
+      "type": 14,
+      "property": "PawnParam1st.Quickness",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      }
+    },
+    "max_hp": {
+      "scalar": "max_hp",
+      "type": 55,
+      "property": "PawnParamData.MaxHP",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "dedicated_pool",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 661,
+        "condition": "on committed pool cap change"
+      }
+    },
+    "hp_regen": {
+      "scalar": "hp_regen",
+      "type": 56,
+      "property": "PawnParam3rd.HPRegen",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      }
+    },
+    "max_cost": {
+      "scalar": "max_cost",
+      "type": 58,
+      "property": "PawnParamData.MaxMP",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "dedicated_pool",
+      "regular_classes": [
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 661,
+        "condition": "on committed pool cap change"
+      }
+    },
+    "cost_regen": {
+      "scalar": "cost_regen",
+      "type": 59,
+      "property": "PawnParam3rd.CostRegen",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "attack_power": {
+      "scalar": "attack_power",
+      "type": 17,
+      "property": "PawnParam2nd.AttackPower",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "spell_power": {
+      "scalar": "spell_power",
+      "type": 18,
+      "property": "PawnParam2nd.SpellPower",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "main_weapon_min_damage": {
+      "scalar": "main_weapon_min_damage",
+      "type": 19,
+      "property": "PawnParam2nd.MainWeaponMinDamage",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "equipment_snapshot",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": null,
+        "condition": "No standalone range SC329 producer. SC equipment payload is sent; separate client-side refresh has not been verified."
+      }
+    },
+    "main_weapon_max_damage": {
+      "scalar": "main_weapon_max_damage",
+      "type": 20,
+      "property": "PawnParam2nd.MainWeaponMaxDamage",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "equipment_snapshot",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": null,
+        "condition": "No standalone range SC329 producer. SC equipment payload is sent; separate client-side refresh has not been verified."
+      }
+    },
+    "weapon_spell_damage_min": {
+      "scalar": "weapon_spell_damage_min",
+      "type": 24,
+      "property": "PawnParam2nd.WeaponSpellDamageMin",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "equipment_snapshot",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": null,
+        "condition": "No standalone range SC329 producer. SC equipment payload is sent; separate client-side refresh has not been verified."
+      }
+    },
+    "weapon_spell_damage_max": {
+      "scalar": "weapon_spell_damage_max",
+      "type": 25,
+      "property": "PawnParam2nd.WeaponSpellDamageMax",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "equipment_snapshot",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": null,
+        "condition": "No standalone range SC329 producer. SC equipment payload is sent; separate client-side refresh has not been verified."
+      }
+    },
+    "hit_rating": {
+      "scalar": "hit_rating",
+      "type": 29,
+      "property": "PawnParam2nd.HitRating",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "mage"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "hit_chance": {
+      "scalar": "hit_chance",
+      "type": 39,
+      "property": "PawnParam3rd.HitChance",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      }
+    },
+    "spell_hit_chance": {
+      "scalar": "spell_hit_chance",
+      "type": 40,
+      "property": "PawnParam3rd.SpellHitChance",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      }
+    },
+    "critical_rating": {
+      "scalar": "critical_rating",
+      "type": 34,
+      "property": "PawnParam2nd.CriticalRating",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "spell_critical_chance": {
+      "scalar": "spell_critical_chance",
+      "type": 50,
+      "property": "PawnParam3rd.SpellCriticalChance",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "critical_chance": {
+      "scalar": "critical_chance",
+      "type": 48,
+      "property": "PawnParam3rd.CriticalChance",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "critical_power": {
+      "scalar": "critical_power",
+      "type": 35,
+      "property": "PawnParam2nd.CriticalPower",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "critical_modifier": {
+      "scalar": "critical_modifier",
+      "type": 49,
+      "property": "PawnParam3rd.CriticalModifier",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "haste_rating": {
+      "scalar": "haste_rating",
+      "type": 38,
+      "property": "PawnParam2nd.HasteRating",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "mage"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "haste": {
+      "scalar": "haste",
+      "type": 53,
+      "property": "PawnParam3rd.Haste",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "mage",
+        "assassin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      },
+      "regular_classes_note": "Mage uses the selected local rating conversion. Assassin publishes authored direct fractions. Other classes may have separate class-owned skill timing."
+    },
+    "armor": {
+      "scalar": "armor",
+      "type": 15,
+      "property": "PawnParam2nd.Armor",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "armor_reduce": {
+      "scalar": "armor_reduce",
+      "type": 51,
+      "property": "PawnParam3rd.ArmorReduce",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      }
+    },
+    "spell_armor": {
+      "scalar": "spell_armor",
+      "type": 16,
+      "property": "PawnParam2nd.SpellArmor",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "spell_armor_reduce": {
+      "scalar": "spell_armor_reduce",
+      "type": 52,
+      "property": "PawnParam3rd.SpellArmorReduce",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      }
+    },
+    "dodge_rating": {
+      "scalar": "dodge_rating",
+      "type": 30,
+      "property": "PawnParam2nd.DodgeRating",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "mage"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "dodge_chance": {
+      "scalar": "dodge_chance",
+      "type": 41,
+      "property": "PawnParam3rd.DodgeChance",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      },
+      "live_combat_exception": "starter_campaign.py:1626-1631 reads direct equipment/status DodgeChance for Assassin and Mage against NPCs without feeding the tooltip. Arena uses a separate combat path."
+    },
+    "parry_rating": {
+      "scalar": "parry_rating",
+      "type": 31,
+      "property": "PawnParam2nd.ParryRating",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "parry_chance": {
+      "scalar": "parry_chance",
+      "type": 42,
+      "property": "PawnParam3rd.ParryChance",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "parry_amount": {
+      "scalar": "parry_amount",
+      "type": 43,
+      "property": "PawnParam3rd.ParryAmount",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "block_rating": {
+      "scalar": "block_rating",
+      "type": 32,
+      "property": "PawnParam2nd.BlockRating",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "block_chance": {
+      "scalar": "block_chance",
+      "type": 44,
+      "property": "PawnParam3rd.BlockChance",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "block_reduce_rating": {
+      "scalar": "block_reduce_rating",
+      "type": 33,
+      "property": "PawnParam2nd.BlockReduceRating",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "block_reduce": {
+      "scalar": "block_reduce",
+      "type": 45,
+      "property": "PawnParam3rd.BlockReduce",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "resist_rating": {
+      "scalar": "resist_rating",
+      "type": 36,
+      "property": "PawnParam2nd.ResistRating",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "mage"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "spell_resist_chance": {
+      "scalar": "spell_resist_chance",
+      "type": 46,
+      "property": "PawnParam3rd.SpellResistChance",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      }
+    },
+    "rc_resist_rating": {
+      "scalar": "rc_resist_rating",
+      "type": 37,
+      "property": "PawnParam2nd.RCResistRating",
+      "sc912_field": "i",
+      "sc748_previous": "i",
+      "sc748_current": "i",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "rc_resist_chance": {
+      "scalar": "rc_resist_chance",
+      "type": 47,
+      "property": "PawnParam3rd.RCResistChance",
+      "sc912_field": "f",
+      "sc748_previous": "f",
+      "sc748_current": "f",
+      "regular_producer": "effective_parameters",
+      "regular_classes": [
+        "guardian",
+        "berserker",
+        "assassin",
+        "ranger",
+        "mage",
+        "paladin"
+      ],
+      "live": {
+        "packet": 329,
+        "condition": "on effective value change for listed classes"
+      }
+    },
+    "push_block_amount": {
+      "scalar": "push_block_amount",
+      "type": 75,
+      "property": null,
+      "sc912_field": null,
+      "sc748_previous": null,
+      "sc748_current": null,
+      "regular_producer": "no_regular_scalar_producer",
+      "regular_classes": [],
+      "live": {
+        "packet": null,
+        "condition": "No regular producer in the shared character calculator, equipment scalar path, or pool sync."
+      },
+      "binding_limit": "Character Info requests refresh type 75 for the Toughness row. No Pawn scalar binding for this type was found; English CharInfo does not interpolate a separate PushBlockAmount field."
+    }
+  },
+  "neutral_controls": {
+    "guardian": {
+      "1": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          9,
+          6,
+          6
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "5": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          12,
+          9,
+          9
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "10": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          16,
+          12,
+          12
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "12": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          17,
+          12,
+          12
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "50": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          46,
+          34,
+          34
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "berserker": {
+      "1": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          12,
+          12,
+          6
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "5": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          18,
+          18,
+          9
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "10": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          25,
+          25,
+          12
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "12": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          28,
+          28,
+          14
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "50": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          85,
+          85,
+          42
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "ranger": {
+      "1": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          11,
+          8,
+          8
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "5": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          15,
+          11,
+          11
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "10": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          20,
+          15,
+          15
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "12": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          22,
+          16,
+          16
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "50": {
+        "candidate_concept": "Stability",
+        "candidate_values_concept_critical_haste": [
+          60,
+          45,
+          45
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "mage": {
+      "1": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          14,
+          14,
+          7
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "5": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          20,
+          20,
+          10
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "10": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          27,
+          27,
+          13
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "12": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          30,
+          30,
+          15
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "50": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          87,
+          87,
+          43
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "paladin": {
+      "1": {
+        "candidate_concept": "Knowledge",
+        "candidate_values_concept_critical_haste": [
+          12,
+          6,
+          12
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "5": {
+        "candidate_concept": "Knowledge",
+        "candidate_values_concept_critical_haste": [
+          18,
+          9,
+          18
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "10": {
+        "candidate_concept": "Knowledge",
+        "candidate_values_concept_critical_haste": [
+          25,
+          12,
+          25
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "12": {
+        "candidate_concept": "Knowledge",
+        "candidate_values_concept_critical_haste": [
+          28,
+          14,
+          28
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "50": {
+        "candidate_concept": "Knowledge",
+        "candidate_values_concept_critical_haste": [
+          85,
+          42,
+          85
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "assassin": {
+      "1": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          11,
+          11,
+          5
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "5": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          15,
+          15,
+          7
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "10": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          20,
+          20,
+          10
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "12": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          22,
+          22,
+          11
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      },
+      "50": {
+        "candidate_concept": "Frenzy",
+        "candidate_values_concept_critical_haste": [
+          60,
+          60,
+          30
+        ],
+        "installed_values_concept_critical_haste": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "boundaries": {
+    "class_concept_slots": {
+      "guardian": "balance",
+      "ranger": "balance",
+      "berserker": "technique",
+      "assassin": "technique",
+      "mage": "technique",
+      "paladin": "quickness"
+    },
+    "guardian_bravery": "Character Info contains a literal 5. Combat Flair/HUD has its own published count and capacity; no change of class resource follows from this label.",
+    "weapon_ranges": "SC912 and SC748 fill four equipment range scalars. Equipment changes also publish item list SC357. Client refresh through SC357 is unverified. The actual server calculation reads only main-hand weapon scalars; the PERI half-offhand candidate is separately sourced.",
+    "case_by_case_percents": "Raw ratings and displayed fractions are distinct fields. Combat consumers must use the shared chosen value or its documented conditional resolver. A routed field alone does not give its original numeric formula.",
+    "mana_regen": "Field 59 is a separate float. Installed fixed 34/5 timers do not consume it, so effective body and displayed amount can disagree. Original consecutive observed ticks support independently quantizing each tick.",
+    "hp_regen": "Tooltip reads HPRegen 56. No shared authoritative periodic HP amount is implemented in this release.",
+    "arming": "This report never runs tests, client, server code, or gameplay.",
+    "entry_zero_fill": "SC912 defaults absent numeric properties to zero. pawn_parameter_snapshot carries those zeros into SC748 until an authoritative value replaces them.",
+    "cost_regen_period": "The localization placeholder points to an undeclared PawnParam3rd field. ENG/GER/KOR retain it, INT comments it, reflected Steam structure and network enum omit it. The existing property evaluation returns an empty string. This does not alter the server clock cadence."
+  },
+  "weapon_client_followup": {
+    "source": "Previously exported UnrealScript plus the registered native wrapper for SC357",
+    "equipment_ack": {
+      "handlers": [
+        "SC_EQUIP_INVEN_ITEM_ACK",
+        "SC_TAKEOFF_SLOT_ITEM_ACK"
+      ],
+      "source_path": "J:/Relocated/Temp/blgame-unrealscript/Exported-BLGame/Classes/BLNetHandler.uc",
+      "source_lines": [
+        402,
+        495
+      ],
+      "observed": "OnUpdateItems, conditional native ResetEquipmentsByInventory, and CharInfo.UpdateDataProvider(true). This confirms a panel refresh request after the ACK, but the native writer of all four PawnParam2nd ranges has not been established."
+    },
+    "equipment_list": {
+      "opcode": 357,
+      "wrapper_rva": "0x1f0dc00",
+      "wrapper_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/world-handshake/equipment-replies.asm",
+      "observed": "NETHandler.uc:1670 is a stub. Native wrapper and ACK remain separate; the wrapper has not been shown to derive the four range scalars."
+    },
+    "item_list_native_chain": {
+      "artifact": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\installed-681d4c7a-weapon-range-publication.json",
+      "notes": [
+        "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\STEAM-3910747-CHARACTER-INFO-PRIMARY-STATS.md",
+        53
+      ],
+      "proved": "SC357 and native local reset converge on the item list setter and equipment-list callback. A range-scalar writer has not been identified in that path.",
+      "release_defect": "After takeoff without reconnect, both SC748 halves can inherit stale range and attack period from the entry snapshot."
+    }
+  },
+  "mana_clock_and_tooltip_controls": "installed-681d4c7a-mana-clock-and-tooltip-controls.json"
+}

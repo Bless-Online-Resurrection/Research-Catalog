@@ -1,0 +1,4049 @@
+{
+  "kind": "Readiness ledger: accepted working scope and original fidelity are recorded separately",
+  "client_build": 3910747,
+  "network_versions": [
+    500113,
+    500113
+  ],
+  "class_name": "guardian",
+  "counts": {
+    "catalog_variants": 141,
+    "base": 117,
+    "replacement": 24,
+    "fully_verified": 0,
+    "partial_component_records": 4,
+    "disabled": 2,
+    "not_assessed": 90,
+    "working_ready": 45
+  },
+  "definitions": {
+    "partial": "Only the specifically linked component is modeled; not a complete skill",
+    "not_assessed": "Implementation may exist; full per-skill evidence has not been reconciled",
+    "disabled": "Known replacement activation gate remains closed",
+    "fully_verified": "All authored effects/branches/resources/timing/chain/persistence and permitted end-to-end proof; none yet",
+    "working_ready": "Full first-two PC50/SP20 contract passed under the acceptance method authorized by the user on 2026-11-14; exact retail fidelity and full native360 are separate"
+  },
+  "scope_extras": {
+    "stances": [
+      140001,
+      140002,
+      140003,
+      140004,
+      140005
+    ],
+    "class_action": "Standfast and stance passives/conversion effects remain required outside the141 active catalog variants",
+    "growth": "Nodes are not additional completed skills; all class growth remains in scope"
+  },
+  "shared_unresolved": [
+    "Retail stat curves and damage/armor/block-rating/critical-rating conversions",
+    "Original CriticalPower-to-CriticalModifier conversion and target base multiplier; local Guardian minimum1.3 reconstructed from traced July calculator",
+    "Local first-two-stance Balance/haste/critical conversion and launch timing installed and exercised in two-cast RAM cycle; original formula/non-stance/native acceptance unknown",
+    "Solid Will capacity and bleed periodic damage",
+    "Whole Guardian cast/chain/build progression/persistence acceptance; manual models cover named components only",
+    "Original Low Slash hit shape remains unproven; a local4m forward half-disc is installed and exercised in one RAM front/rear configuration; original shape/native presentation not verified",
+    "Original BlockReduce baseline and rating conversion; local Guardian r/(r+100+65*own-level) reconstruction installed and RAM exercised, not retail proof",
+    "Standfast recipient CID/range/native acceptance unknown; bounded two-account CS766 energy/self/party and owner race models passed; not all cap/replay/scheduling cases",
+    "Original SpellArmor curve and stronger NPC effect unknown; local Guardian normalized magic defense installed and exercised in bounded raw-damage model",
+    "Local Strength/Vitality/Balance and flat growth installed; bounded CS767 cycles passed, other unsupported effects still block the full parameter page",
+    "Original Toughness/Vitality/physical-defense coefficients and rating curve unknown; local Guardian conversion and actual player HitUp resistance passed bounded RAM cycles",
+    "Original cross-caster overlap/strongest/stacking rules unknown; four reviewed hit families now use explicit local target-wide last-accepted refresh with bounded three-account RAM owner/publication proof"
+  ],
+  "skills": [
+    {
+      "cid": 141001,
+      "code_name": "Guardian_Stance_01_Skill_01_realdata",
+      "english_name": "Draw Sword",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-cast-cycle-20261113.md",
+        "analysis/class-skills/guardian-first-two-cast-cycle-model-20261113.json",
+        "evidence/guardian-typed-skill-growth-20261113.md",
+        "analysis/class-skills/guardian-typed-skill-growth-model-20261113.json",
+        "evidence/guardian-first-two-critical-node-cycle-20261113.md",
+        "analysis/class-skills/guardian-first-two-critical-node-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 8,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141002,
+      "code_name": "Guardian_Stance_01_QTE_11A_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-cast-cycle-20261113.md",
+        "analysis/class-skills/guardian-first-two-cast-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141003,
+      "code_name": "Guardian_Stance_01_QTE_11B_realdata",
+      "english_name": "Punish",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-punish-silence-20261113.md",
+        "analysis/class-skills/guardian-punish-silence-model-20261113.json",
+        "evidence/guardian-defend-crush-slows-20261113.md",
+        "analysis/class-skills/guardian-defend-crush-slows-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "remaining": "",
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141004,
+      "code_name": "Guardian_Stance_01_QTE_11C_realdata",
+      "english_name": "Continuous Slash",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-critical-node-cycle-20261113.md",
+        "analysis/class-skills/guardian-first-two-critical-node-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141005,
+      "code_name": "Guardian_Stance_01_QTE_12A_realdata",
+      "english_name": "Dauntless Strike",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-cast-cycle-20261113.md",
+        "analysis/class-skills/guardian-first-two-cast-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141006,
+      "code_name": "Guardian_Stance_01_QTE_12B_realdata",
+      "english_name": "Defend the Line",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-defend-crush-slows-20261113.md",
+        "analysis/class-skills/guardian-defend-crush-slows-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141007,
+      "code_name": "Guardian_Stance_01_QTE_12C_realdata",
+      "english_name": "Stab",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-critical-node-cycle-20261113.md",
+        "analysis/class-skills/guardian-first-two-critical-node-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141008,
+      "code_name": "Guardian_Stance_01_QTE_13A_realdata",
+      "english_name": "Dauntless Strike",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-dauntless-missing-hp-20261113.md",
+        "evidence/guardian-authorized-two-stance-model-20261113.md",
+        "evidence/guardian-authorized-two-stance-followup-20261113.md",
+        "evidence/guardian-authorized-scenario-completion-20261113.md",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 32,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141009,
+      "code_name": "Guardian_Stance_01_Skill_02_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-armor-cancel-20261113.md",
+        "analysis/class-skills/guardian-first-two-armor-cancel-model-20261113.json",
+        "evidence/guardian-concentrated-strike-root-20261113.md",
+        "analysis/class-skills/guardian-concentrated-strike-root-model-20261113.json",
+        "evidence/guardian-defend-crush-slows-20261113.md",
+        "analysis/class-skills/guardian-defend-crush-slows-model-20261113.json",
+        "evidence/guardian-shield-shoulder-defense-chain-20261113.md",
+        "analysis/class-skills/guardian-shield-shoulder-defense-chain-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "cancellation_path_exercised": true,
+      "remaining": "",
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 8,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141010,
+      "code_name": "Guardian_Stance_01_QTE_21A_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-concentrated-strike-root-20261113.md",
+        "analysis/class-skills/guardian-concentrated-strike-root-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141011,
+      "code_name": "Guardian_Stance_01_QTE_21B_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-shield-shoulder-defense-chain-20261113.md",
+        "analysis/class-skills/guardian-shield-shoulder-defense-chain-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141012,
+      "code_name": "Guardian_Stance_01_QTE_21C_realdata",
+      "english_name": "Crush",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-defend-crush-slows-20261113.md",
+        "analysis/class-skills/guardian-defend-crush-slows-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141013,
+      "code_name": "Guardian_Stance_01_QTE_22A_realdata",
+      "english_name": "Concentrated Strike",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-concentrated-strike-root-20261113.md",
+        "analysis/class-skills/guardian-concentrated-strike-root-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141014,
+      "code_name": "Guardian_Stance_01_QTE_22B_realdata",
+      "english_name": "Shoulder Block",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-shield-shoulder-defense-chain-20261113.md",
+        "analysis/class-skills/guardian-shield-shoulder-defense-chain-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141015,
+      "code_name": "Guardian_Stance_01_QTE_22C_realdata",
+      "english_name": "Break",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-break-stun-20261113.md",
+        "evidence/guardian-authorized-two-stance-model-20261113.md",
+        "evidence/guardian-authorized-two-stance-followup-20261113.md",
+        "evidence/guardian-authorized-scenario-completion-20261113.md",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141016,
+      "code_name": "Guardian_Stance_01_QTE_23C_realdata",
+      "english_name": "Shred",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-shred-npc-periodic-20261113.md",
+        "evidence/guardian-abnormal-hit-wire-20261113.md",
+        "evidence/guardian-shred-player-periodic-20261113.md",
+        "evidence/guardian-authorized-scenario-completion-20261113.md",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-suppress-full-casts-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "periodic_damage_source_gap": {
+        "source": "analysis/class-skills/original-shred-bleeding-records-20261113.json",
+        "result": "six cooked status payloads identical; XML/three localizations do not supply base tick damage",
+        "status": "unresolved, no damage amount invented"
+      },
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 32,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141017,
+      "code_name": "Guardian_Stance_01_Skill_03_realdata",
+      "english_name": "Shout",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-challenge-direct-range-20261113.md",
+        "analysis/class-skills/guardian-challenge-direct-range-model-20261113.json",
+        "evidence/guardian-cheer-hp-commit-20261113.md",
+        "analysis/class-skills/guardian-cheer-hp-commit-model-20261113.json",
+        "evidence/guardian-overpower-retaliation-20261113.md",
+        "analysis/class-skills/guardian-overpower-retaliation-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 8,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "remaining": "",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141018,
+      "code_name": "Guardian_Stance_01_QTE_31A_realdata",
+      "english_name": "Draw Sword",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-cheer-hp-commit-20261113.md",
+        "analysis/class-skills/guardian-cheer-hp-commit-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141019,
+      "code_name": "Guardian_Stance_01_QTE_31B_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-overpower-retaliation-20261113.md",
+        "analysis/class-skills/guardian-overpower-retaliation-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141020,
+      "code_name": "Guardian_Stance_01_QTE_31C_realdata",
+      "english_name": "Continuous Slash",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-challenge-direct-range-20261113.md",
+        "analysis/class-skills/guardian-challenge-direct-range-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "remaining": "",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141021,
+      "code_name": "Guardian_Stance_01_QTE_32A_realdata",
+      "english_name": "Encouraging Cheer",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-cheer-hp-commit-20261113.md",
+        "analysis/class-skills/guardian-cheer-hp-commit-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-cheer-two-account-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141022,
+      "code_name": "Guardian_Stance_01_QTE_32B_realdata",
+      "english_name": "Overpower",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-overpower-retaliation-20261113.md",
+        "analysis/class-skills/guardian-overpower-retaliation-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141023,
+      "code_name": "Guardian_Stance_01_QTE_32C_realdata",
+      "english_name": "Challenge",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-challenge-20261113.md",
+        "analysis/class-skills/guardian-first-two-challenge-model-20261113.json",
+        "evidence/guardian-challenge-direct-range-20261113.md",
+        "analysis/class-skills/guardian-challenge-direct-range-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "remaining": "",
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141024,
+      "code_name": "Guardian_Stance_02_Skill_01_realdata",
+      "english_name": "Charge",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-cast-cycle-20261113.md",
+        "analysis/class-skills/guardian-first-two-cast-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-enhancement.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 8,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141025,
+      "code_name": "Guardian_Stance_02_QTE_11A_realdata",
+      "english_name": "Shield Strike",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-cast-cycle-20261113.md",
+        "analysis/class-skills/guardian-first-two-cast-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141026,
+      "code_name": "Guardian_Stance_02_QTE_11B_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-charge-armor-critical-shout-20261113.md",
+        "analysis/class-skills/guardian-charge-armor-critical-shout-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-armor-wound-player-effects-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141027,
+      "code_name": "Guardian_Stance_02_QTE_11C_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-sever-two-effects-20261113.md",
+        "analysis/class-skills/guardian-sever-two-effects-model-20261113.json",
+        "evidence/guardian-first-two-armor-cancel-20261113.md",
+        "analysis/class-skills/guardian-first-two-armor-cancel-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "cancellation_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141028,
+      "code_name": "Guardian_Stance_02_QTE_12A_realdata",
+      "english_name": "Punish",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-cast-cycle-20261113.md",
+        "analysis/class-skills/guardian-first-two-cast-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141029,
+      "code_name": "Guardian_Stance_02_QTE_12B_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-charge-armor-critical-shout-20261113.md",
+        "analysis/class-skills/guardian-charge-armor-critical-shout-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-armor-wound-player-effects-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141030,
+      "code_name": "Guardian_Stance_02_QTE_12C_realdata",
+      "english_name": "Sever",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-sever-two-effects-20261113.md",
+        "analysis/class-skills/guardian-sever-two-effects-model-20261113.json",
+        "evidence/guardian-pve-hit-effects-commit-20261113.md",
+        "analysis/class-skills/guardian-suppress-sever-domain-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-armor-wound-player-effects-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141031,
+      "code_name": "Guardian_Stance_02_QTE_13A_realdata",
+      "english_name": "Suppress",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-suppress-bleeding-growth-20261113.md",
+        "analysis/class-skills/original-suppress-bleeding-growth-20261113.json",
+        "analysis/class-skills/guardian-suppress-sever-domain-model-20261113.json",
+        "evidence/guardian-suppress-full-casts-20261113.md",
+        "analysis/class-skills/guardian-suppress-full-casts-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "remaining": "",
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 32,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141032,
+      "code_name": "Guardian_Stance_02_Skill_02_realdata",
+      "english_name": "Draw Sword",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-suppress-full-casts-20261113.md",
+        "analysis/class-skills/guardian-suppress-full-casts-model-20261113.json",
+        "evidence/guardian-dominate-desperate-stuns-20261113.md",
+        "analysis/class-skills/guardian-dominate-desperate-stuns-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 8,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141033,
+      "code_name": "Guardian_Stance_02_QTE_21A_realdata",
+      "english_name": "Shoulder Block",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-dominate-desperate-stuns-20261113.md",
+        "analysis/class-skills/guardian-dominate-desperate-stuns-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141034,
+      "code_name": "Guardian_Stance_02_QTE_21B_realdata",
+      "english_name": "Suppress",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-suppress-bleeding-growth-20261113.md",
+        "analysis/class-skills/original-suppress-bleeding-growth-20261113.json",
+        "analysis/class-skills/guardian-suppress-sever-domain-model-20261113.json",
+        "evidence/guardian-suppress-full-casts-20261113.md",
+        "analysis/class-skills/guardian-suppress-full-casts-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "remaining": "",
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141035,
+      "code_name": "Guardian_Stance_02_QTE_21C_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-dominate-desperate-stuns-20261113.md",
+        "analysis/class-skills/guardian-dominate-desperate-stuns-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141036,
+      "code_name": "Guardian_Stance_02_QTE_22A_realdata",
+      "english_name": "Dominate",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-dominate-desperate-stuns-20261113.md",
+        "analysis/class-skills/guardian-dominate-desperate-stuns-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141037,
+      "code_name": "Guardian_Stance_02_QTE_22B_realdata",
+      "english_name": "Low Slash",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-low-slash-area-source-review-20261113.md",
+        "evidence/guardian-authorized-scenario-completion-20261113.md",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "remaining": "",
+      "local_area_reconstruction": {
+        "radius_source": "exact invokable_distance_upper_limit4m, supported by historical tooltip",
+        "shape": "forward horizontal half-disc",
+        "original_shape_verified": false,
+        "installed": false,
+        "runtime_validated": false,
+        "source": "evidence/guardian-low-slash-area-source-review-20261113.md"
+      },
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141038,
+      "code_name": "Guardian_Stance_02_QTE_22C_realdata",
+      "english_name": "Desperate Strike",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-dominate-desperate-stuns-20261113.md",
+        "analysis/class-skills/guardian-dominate-desperate-stuns-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141039,
+      "code_name": "Guardian_Stance_02_Skill_03_realdata",
+      "english_name": "Breach",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-gladiator-build-cycle-20261113.md",
+        "analysis/class-skills/guardian-gladiator-build-cycle-model-20261113.json",
+        "evidence/guardian-challenge-direct-range-20261113.md",
+        "analysis/class-skills/guardian-challenge-direct-range-model-20261113.json",
+        "evidence/guardian-charge-armor-critical-shout-20261113.md",
+        "analysis/class-skills/guardian-charge-armor-critical-shout-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-breach.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 8,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141040,
+      "code_name": "Guardian_Stance_02_QTE_31A_realdata",
+      "english_name": "Continuous Slash",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-charge-armor-critical-shout-20261113.md",
+        "analysis/class-skills/guardian-charge-armor-critical-shout-model-20261113.json",
+        "evidence/guardian-first-two-rank-caps-20261113.md",
+        "analysis/class-skills/guardian-continuous-slash-max-rank-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141041,
+      "code_name": "Guardian_Stance_02_QTE_31B_realdata",
+      "english_name": "Continuous Slash",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-gladiator-build-cycle-20261113.md",
+        "analysis/class-skills/guardian-gladiator-build-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141042,
+      "code_name": "Guardian_Stance_02_QTE_31C_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-challenge-direct-range-20261113.md",
+        "analysis/class-skills/guardian-challenge-direct-range-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 16,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "remaining": "",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141043,
+      "code_name": "Guardian_Stance_02_QTE_32A_realdata",
+      "english_name": "Shout",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-charge-armor-critical-shout-20261113.md",
+        "analysis/class-skills/guardian-charge-armor-critical-shout-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141044,
+      "code_name": "Guardian_Stance_02_QTE_32B_realdata",
+      "english_name": "Gladiator",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-gladiator-build-cycle-20261113.md",
+        "analysis/class-skills/guardian-gladiator-build-cycle-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "domain_cast_path_exercised": true,
+      "remaining": "",
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141045,
+      "code_name": "Guardian_Stance_02_QTE_32C_realdata",
+      "english_name": "Challenge",
+      "catalog_kind": "base",
+      "readiness": "working_ready",
+      "component_evidence": [
+        "evidence/guardian-first-two-challenge-20261113.md",
+        "analysis/class-skills/guardian-first-two-challenge-model-20261113.json",
+        "evidence/guardian-challenge-direct-range-20261113.md",
+        "analysis/class-skills/guardian-challenge-direct-range-model-20261113.json",
+        "evidence/guardian-current-45-base-cycle-20261113.md",
+        "evidence/guardian-current-45-rank4-cycle-20261113.md",
+        "evidence/guardian-first-two-completion-package-20261113.md",
+        "evidence/guardian-first-two-contract.json",
+        "evidence/guardian-growth-verification.json",
+        "evidence/guardian-first-two-installed-manifest.json",
+        "evidence/guardian-first-two-release-20261114.md"
+      ],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": true,
+      "remaining": "",
+      "domain_cast_path_exercised": true,
+      "current_base_cast_exercised": true,
+      "current_rank4_cast_exercised": true,
+      "isolated_branch_cycle": {
+        "variants": 8,
+        "ranks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branches": 2,
+        "casts": 24,
+        "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+        "scope": "Real CS767 isolated build/reload/withdraw and CS630 authored path; fixtures and limits in report; readiness remains partial"
+      },
+      "working_readiness": "passed: original source contract plus documented reconstruction",
+      "original_fidelity": "Original data retained; unknown original rules explicitly reconstructed in working-v3",
+      "accepted_scope": "First two stances, PC50/SP20, under-the-hood acceptance authorized 2026-11-14"
+    },
+    {
+      "cid": 141046,
+      "code_name": "Guardian_Stance_04_Skill_01_realdata",
+      "english_name": "Shield Blast",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141047,
+      "code_name": "Guardian_Stance_04_QTE_11A_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141048,
+      "code_name": "Guardian_Stance_04_QTE_11B_realdata",
+      "english_name": "Continuous Slash",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141049,
+      "code_name": "Guardian_Stance_04_QTE_11C_realdata",
+      "english_name": "Shield Strike",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141050,
+      "code_name": "Guardian_Stance_04_QTE_12A_realdata",
+      "english_name": "Sever",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141051,
+      "code_name": "Guardian_Stance_04_QTE_12B_realdata",
+      "english_name": "Desperate Strike",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141052,
+      "code_name": "Guardian_Stance_04_QTE_12C_realdata",
+      "english_name": "Punish",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141053,
+      "code_name": "Guardian_Stance_04_Skill_02_realdata",
+      "english_name": "Challenge",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141054,
+      "code_name": "Guardian_Stance_04_QTE_21A_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141055,
+      "code_name": "Guardian_Stance_04_QTE_21B_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141056,
+      "code_name": "Guardian_Stance_04_QTE_21C_realdata",
+      "english_name": "Shield Blast",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141057,
+      "code_name": "Guardian_Stance_04_QTE_22A_realdata",
+      "english_name": "Defend the Line",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141058,
+      "code_name": "Guardian_Stance_04_QTE_22B_realdata",
+      "english_name": "Low Slash",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141059,
+      "code_name": "Guardian_Stance_04_QTE_22C_realdata",
+      "english_name": "Dominate",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141060,
+      "code_name": "Guardian_Stance_04_Skill_03_realdata",
+      "english_name": "Overpower",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141061,
+      "code_name": "Guardian_Stance_04_QTE_31A_realdata",
+      "english_name": "Continuous Slash",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141062,
+      "code_name": "Guardian_Stance_04_QTE_31B_realdata",
+      "english_name": "Defend the Line",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141063,
+      "code_name": "Guardian_Stance_04_QTE_31C_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141064,
+      "code_name": "Guardian_Stance_04_QTE_32A_realdata",
+      "english_name": "Shout",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141065,
+      "code_name": "Guardian_Stance_04_QTE_32B_realdata",
+      "english_name": "Encouraging Cheer",
+      "catalog_kind": "base",
+      "readiness": "partial",
+      "component_evidence": [
+        "evidence/guardian-encouraging-cheer-20261113.md",
+        "analysis/class-skills/guardian-encouraging-cheer-model-20261113.json"
+      ],
+      "full_class_acceptance": false,
+      "remaining": "Cheer application/rank/recipients model only; temporary HP interpretation local",
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141066,
+      "code_name": "Guardian_Stance_04_QTE_32C_realdata",
+      "english_name": "Challenge",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141067,
+      "code_name": "Guardian_Stance_05_Skill_01_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141068,
+      "code_name": "Guardian_Stance_05_QTE_11A_realdata",
+      "english_name": "Swift Defense",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141069,
+      "code_name": "Guardian_Stance_05_QTE_11B_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141070,
+      "code_name": "Guardian_Stance_05_QTE_11C_realdata",
+      "english_name": "Shield Counter",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141071,
+      "code_name": "Guardian_Stance_05_QTE_12A_realdata",
+      "english_name": "Defend the Line",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141072,
+      "code_name": "Guardian_Stance_05_QTE_12B_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141073,
+      "code_name": "Guardian_Stance_05_QTE_12C_realdata",
+      "english_name": "Swift Defense",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141074,
+      "code_name": "Guardian_Stance_05_Skill_02_realdata",
+      "english_name": "Draw Sword",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141075,
+      "code_name": "Guardian_Stance_05_QTE_21A_realdata",
+      "english_name": "Swift Defense",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141076,
+      "code_name": "Guardian_Stance_05_QTE_21B_realdata",
+      "english_name": "Continuous Slash",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141077,
+      "code_name": "Guardian_Stance_05_QTE_21C_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141078,
+      "code_name": "Guardian_Stance_05_QTE_22A_realdata",
+      "english_name": "Shield Counter",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141079,
+      "code_name": "Guardian_Stance_05_QTE_22B_realdata",
+      "english_name": "Stab",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141080,
+      "code_name": "Guardian_Stance_05_QTE_22C_realdata",
+      "english_name": "Shield Counter",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141081,
+      "code_name": "Guardian_Stance_05_Skill_03_realdata",
+      "english_name": "Encouraging Cheer",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141082,
+      "code_name": "Guardian_Stance_05_QTE_31A_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141083,
+      "code_name": "Guardian_Stance_05_QTE_31B_realdata",
+      "english_name": "Swift Defense",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141084,
+      "code_name": "Guardian_Stance_05_QTE_31C_realdata",
+      "english_name": "Continuous Slash",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141085,
+      "code_name": "Guardian_Stance_05_QTE_32A_realdata",
+      "english_name": "Challenge",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141086,
+      "code_name": "Guardian_Stance_05_QTE_32B_realdata",
+      "english_name": "Protector",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 141087,
+      "code_name": "Guardian_Stance_05_QTE_32C_realdata",
+      "english_name": "Overpower",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142000,
+      "code_name": "Guardian_Stance_05_StartSkill01_realdata",
+      "english_name": "Suppress",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142001,
+      "code_name": "Guardian_Stance_05_StartSkill01_QTE_01_realdata",
+      "english_name": "Shoulder Block",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142002,
+      "code_name": "Guardian_Stance_05_StartSkill01_QTE_02_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142003,
+      "code_name": "Guardian_Stance_05_StartSkill01_QTE_03_realdata",
+      "english_name": "Shield Strike",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142004,
+      "code_name": "Guardian_Stance_05_StartSkill01_Finish_01_realdata",
+      "english_name": "Protector",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142005,
+      "code_name": "Guardian_Stance_05_StartSkill01_Finish_02_realdata",
+      "english_name": "Shield Counter",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142006,
+      "code_name": "Guardian_Stance_05_StartSkill01_Finish_03_realdata",
+      "english_name": "Challenge",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142100,
+      "code_name": "Guardian_Stance_05_StartSkill02_realdata",
+      "english_name": "Gladiator",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142101,
+      "code_name": "Guardian_Stance_05_StartSkill02_QTE_01_realdata",
+      "english_name": "Crush",
+      "catalog_kind": "base",
+      "readiness": "partial",
+      "component_evidence": [
+        "evidence/guardian-crush-critical-20261113.md",
+        "analysis/class-skills/guardian-crush-critical-model-20261113.json"
+      ],
+      "full_class_acceptance": false,
+      "remaining": "Per-cast critical input and coefficients model; retail critical multiplier unknown",
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142102,
+      "code_name": "Guardian_Stance_05_StartSkill02_QTE_02_realdata",
+      "english_name": "Shield Blast",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142103,
+      "code_name": "Guardian_Stance_05_StartSkill02_QTE_03_realdata",
+      "english_name": "Shield Attack",
+      "catalog_kind": "base",
+      "readiness": "partial",
+      "component_evidence": [
+        "evidence/guardian-dark-shared-defense-20261113.md",
+        "analysis/class-skills/guardian-dark-shared-defense-model-20261113.json"
+      ],
+      "full_class_acceptance": false,
+      "remaining": "Shared defense binding reconstructed; armor mitigation unknown",
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142104,
+      "code_name": "Guardian_Stance_05_StartSkill02_Finish_01_realdata",
+      "english_name": "Swift Defense",
+      "catalog_kind": "base",
+      "readiness": "partial",
+      "component_evidence": [
+        "evidence/guardian-dark-shared-defense-20261113.md",
+        "analysis/class-skills/guardian-dark-shared-defense-model-20261113.json"
+      ],
+      "full_class_acceptance": false,
+      "remaining": "Shared block binding reconstructed; ENG/Korean growth conflict remains",
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142105,
+      "code_name": "Guardian_Stance_05_StartSkill02_Finish_02_realdata",
+      "english_name": "Charge",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142106,
+      "code_name": "Guardian_Stance_05_StartSkill02_Finish_03_realdata",
+      "english_name": "Shield Counter",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142200,
+      "code_name": "Guardian_Stance_05_StartSkill03_realdata",
+      "english_name": "Low Slash",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142201,
+      "code_name": "Guardian_Stance_05_StartSkill03_QTE_01_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142202,
+      "code_name": "Guardian_Stance_05_StartSkill03_QTE_02_realdata",
+      "english_name": "Draw Sword",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142203,
+      "code_name": "Guardian_Stance_05_StartSkill03_QTE_03_realdata",
+      "english_name": "Dauntless Strike",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142204,
+      "code_name": "Guardian_Stance_05_StartSkill03_QTE_04_realdata",
+      "english_name": "Continuous Slash",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142205,
+      "code_name": "Guardian_Stance_05_StartSkill03_Finish_01_realdata",
+      "english_name": "Destroy",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142206,
+      "code_name": "Guardian_Stance_05_StartSkill03_Finish_02_realdata",
+      "english_name": "Overpower",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 142207,
+      "code_name": "Guardian_Stance_05_StartSkill03_Finish_03_realdata",
+      "english_name": "Defend the Line",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160001,
+      "code_name": "Guardian_NonStance_Skill_basic01",
+      "english_name": "Guardian's Faith",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160002,
+      "code_name": "Guardian_NonStance_Skill_basic02",
+      "english_name": "Leap",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160003,
+      "code_name": "Guardian_NonStance_Skill_basic03",
+      "english_name": "Bravery Boost",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160004,
+      "code_name": "Guardian_NonStance_Skill_basic04",
+      "english_name": "Iron Will",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160005,
+      "code_name": "Guardian_NonStance_Skill_basic05",
+      "english_name": "Counter",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160006,
+      "code_name": "Guardian_NonStance_Skill_basic06",
+      "english_name": "Solid Will",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160007,
+      "code_name": "Guardian_NonStance_Skill_basic07",
+      "english_name": "Vanguard",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160008,
+      "code_name": "Guardian_NonStance_Skill_basic08",
+      "english_name": "Potential",
+      "catalog_kind": "base",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160009,
+      "code_name": "Guardian_NonStance_Skill_basic01_1st_change",
+      "english_name": "Guardian's Faith: Enhancement РІвЂ¦В ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160010,
+      "code_name": "Guardian_NonStance_Skill_basic01_2nd_change",
+      "english_name": "Guardian's Faith: Enhancement РІвЂ¦РЋ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160011,
+      "code_name": "Guardian_NonStance_Skill_basic01_3rd_change",
+      "english_name": "Guardian's Faith: Enhancement РІвЂ¦Сћ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160012,
+      "code_name": "Guardian_NonStance_Skill_basic02_1st_change",
+      "english_name": "Leap: Enhancement РІвЂ¦В ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160013,
+      "code_name": "Guardian_NonStance_Skill_basic02_2nd_change",
+      "english_name": "Leap: Enhancement РІвЂ¦РЋ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160014,
+      "code_name": "Guardian_NonStance_Skill_basic02_3rd_change",
+      "english_name": "Leap: Enhancement РІвЂ¦Сћ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160015,
+      "code_name": "Guardian_NonStance_Skill_basic03_1st_change",
+      "english_name": "Bravery Boost: Enhancement РІвЂ¦В ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160016,
+      "code_name": "Guardian_NonStance_Skill_basic03_2nd_change",
+      "english_name": "Bravery Boost: Enhancement РІвЂ¦РЋ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160017,
+      "code_name": "Guardian_NonStance_Skill_basic03_3rd_change",
+      "english_name": "Bravery Boost: Enhancement РІвЂ¦Сћ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160018,
+      "code_name": "Guardian_NonStance_Skill_basic04_1st_change",
+      "english_name": "Iron Will: Enhancement РІвЂ¦В ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160019,
+      "code_name": "Guardian_NonStance_Skill_basic04_2nd_change",
+      "english_name": "Iron Will: Enhancement РІвЂ¦РЋ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160020,
+      "code_name": "Guardian_NonStance_Skill_basic04_3rd_change",
+      "english_name": "Iron Will: Enhancement РІвЂ¦Сћ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160021,
+      "code_name": "Guardian_NonStance_Skill_basic05_1st_change",
+      "english_name": "Counter: Enhancement РІвЂ¦В ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160022,
+      "code_name": "Guardian_NonStance_Skill_basic05_2nd_change",
+      "english_name": "Counter: Enhancement РІвЂ¦РЋ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160023,
+      "code_name": "Guardian_NonStance_Skill_basic05_3rd_change",
+      "english_name": "Counter: Enhancement РІвЂ¦Сћ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160024,
+      "code_name": "Guardian_NonStance_Skill_basic06_1st_change",
+      "english_name": "Solid Will: Enhancement РІвЂ¦В ",
+      "catalog_kind": "replacement",
+      "readiness": "disabled",
+      "component_evidence": [
+        "evidence/guardian-solid-will-counter.md"
+      ],
+      "full_class_acceptance": false,
+      "remaining": "Solid Will absorption capacity unknown; replacement gate closed",
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160025,
+      "code_name": "Guardian_NonStance_Skill_basic06_2nd_change",
+      "english_name": "Solid Will: Enhancement РІвЂ¦РЋ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160026,
+      "code_name": "Guardian_NonStance_Skill_basic06_3rd_change",
+      "english_name": "Solid Will: Enhancement РІвЂ¦Сћ",
+      "catalog_kind": "replacement",
+      "readiness": "disabled",
+      "component_evidence": [
+        "evidence/guardian-solid-will-counter.md"
+      ],
+      "full_class_acceptance": false,
+      "remaining": "Solid Will absorption capacity unknown; replacement gate closed",
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160027,
+      "code_name": "Guardian_NonStance_Skill_basic07_1st_change",
+      "english_name": "Vanguard: Enhancement РІвЂ¦В ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160028,
+      "code_name": "Guardian_NonStance_Skill_basic07_2nd_change",
+      "english_name": "Vanguard: Enhancement РІвЂ¦РЋ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160029,
+      "code_name": "Guardian_NonStance_Skill_basic07_3rd_change",
+      "english_name": "Vanguard: Enhancement РІвЂ¦Сћ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160030,
+      "code_name": "Guardian_NonStance_Skill_basic08_1st_change",
+      "english_name": "Potential: Enhancement РІвЂ¦В ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160031,
+      "code_name": "Guardian_NonStance_Skill_basic08_2nd_change",
+      "english_name": "Potential: Enhancement РІвЂ¦РЋ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    },
+    {
+      "cid": 160032,
+      "code_name": "Guardian_NonStance_Skill_basic08_3rd_change",
+      "english_name": "Potential: Enhancement РІвЂ¦Сћ",
+      "catalog_kind": "replacement",
+      "readiness": "not_assessed",
+      "component_evidence": [],
+      "full_class_acceptance": false,
+      "in_current_stance_focus": false
+    }
+  ],
+  "current_milestone": {
+    "user_scope": "Only first two Guardian stances: skill behavior, chains, hits, effects and their nodes. User explicitly deferred quests/rewards/economy/story, other stances/classes and arenas until these two are finished.",
+    "stances": [
+      {
+        "cid": 140001,
+        "name": "Gladiatorial Tactic",
+        "unlock_level": 1,
+        "chain_skills": 23
+      },
+      {
+        "cid": 140002,
+        "name": "Charge Tactic",
+        "unlock_level": 4,
+        "chain_skills": 22
+      }
+    ],
+    "skill_cids": [
+      141001,
+      141002,
+      141003,
+      141004,
+      141005,
+      141006,
+      141007,
+      141008,
+      141009,
+      141010,
+      141011,
+      141012,
+      141013,
+      141014,
+      141015,
+      141016,
+      141017,
+      141018,
+      141019,
+      141020,
+      141021,
+      141022,
+      141023,
+      141024,
+      141025,
+      141026,
+      141027,
+      141028,
+      141029,
+      141030,
+      141031,
+      141032,
+      141033,
+      141034,
+      141035,
+      141036,
+      141037,
+      141038,
+      141039,
+      141040,
+      141041,
+      141042,
+      141043,
+      141044,
+      141045
+    ],
+    "full_verified": 0,
+    "shared_component_evidence": [
+      "evidence/guardian-authored-chain-factors-20261113.md",
+      "analysis/class-skills/guardian-first-two-chain-factors-model-20261113.json",
+      "evidence/guardian-first-two-cast-cycle-20261113.md",
+      "evidence/guardian-first-two-challenge-20261113.md",
+      "evidence/guardian-sever-two-effects-20261113.md",
+      "evidence/guardian-gladiator-build-cycle-20261113.md",
+      "evidence/guardian-first-two-armor-cancel-20261113.md",
+      "evidence/guardian-challenge-direct-range-20261113.md",
+      "evidence/guardian-typed-skill-growth-20261113.md",
+      "evidence/guardian-first-two-critical-node-cycle-20261113.md",
+      "evidence/guardian-critical-minimum-source-review-20261113.md",
+      "evidence/guardian-suppress-bleeding-growth-20261113.md",
+      "evidence/guardian-pve-hit-effects-commit-20261113.md",
+      "analysis/class-skills/guardian-suppress-sever-domain-model-20261113.json",
+      "evidence/guardian-suppress-full-casts-20261113.md",
+      "evidence/guardian-concentrated-strike-root-20261113.md",
+      "evidence/guardian-defend-crush-slows-20261113.md",
+      "evidence/guardian-dominate-desperate-stuns-20261113.md",
+      "evidence/guardian-shield-shoulder-defense-chain-20261113.md",
+      "evidence/guardian-cheer-hp-commit-20261113.md",
+      "evidence/guardian-overpower-retaliation-20261113.md",
+      "evidence/guardian-charge-armor-critical-shout-20261113.md",
+      "analysis/class-skills/guardian-continuous-slash-max-rank-model-20261113.json",
+      "evidence/guardian-current-45-base-cycle-20261113.md",
+      "evidence/guardian-cheer-two-account-cycle-20261113.md",
+      "evidence/guardian-current-45-rank4-cycle-20261113.md",
+      "evidence/guardian-standfast-energy-publication-20261113.md",
+      "evidence/guardian-stance-growth-toughness-20261113.md",
+      "evidence/guardian-armor-wound-player-effects-20261113.md",
+      "evidence/guardian-node-owner-20261113.md",
+      "evidence/guardian-status-routing-20261113.md",
+      "evidence/guardian-shared-debuff-20261113.md",
+      "evidence/guardian-breach.md",
+      "evidence/guardian-physical-defense-field-20261113.md",
+      "evidence/guardian-enhancement.md",
+      "evidence/guardian-first-two-bravery-cycle-20261113.md",
+      "evidence/guardian-level-reward-publication-20261113.md",
+      "evidence/guardian-first-two-completion-package-20261113.md",
+      "evidence/guardian-first-two-windows-threat-movement-20261113.md"
+    ],
+    "limits": "45 authored cast paths checked in RAM; first-two QTE event policy and shared NPC Challenge implemented and installed; native Concentrated Strike/Charge and both Challenge chains observed. Retail numeric formulas, exact original QTE emission, exhaustive collision/navigation and full multicaster native acceptance remain explicitly unverified.",
+    "deferred_stances": [
+      140003,
+      140004,
+      140005
+    ],
+    "deferred_systems": [
+      "remaining classes",
+      "arenas"
+    ],
+    "domain_cast_paths_exercised": [
+      141001,
+      141002,
+      141003,
+      141004,
+      141005,
+      141006,
+      141007,
+      141008,
+      141009,
+      141010,
+      141011,
+      141012,
+      141013,
+      141014,
+      141015,
+      141016,
+      141017,
+      141018,
+      141019,
+      141020,
+      141021,
+      141022,
+      141023,
+      141024,
+      141025,
+      141026,
+      141027,
+      141028,
+      141029,
+      141030,
+      141031,
+      141032,
+      141033,
+      141034,
+      141035,
+      141036,
+      141037,
+      141038,
+      141039,
+      141040,
+      141041,
+      141042,
+      141043,
+      141044,
+      141045
+    ],
+    "source_unlock_caps": {
+      "pc_level": 50,
+      "sp_level": 20,
+      "gladiator_available_max_rank_per_branch": 4,
+      "gladiator_rank5_sp_requirement": 40,
+      "first_two_skill_rank4_min_pc_level": 45,
+      "first_two_skill_rank5_min_pc_level": 50,
+      "first_two_skill_rank5_min_sp_level": 40,
+      "source_rank4_branch_records": 90,
+      "source_rank5_branch_records": 90
+    },
+    "source_research": [
+      "evidence/guardian-first-two-july-source-comparison-20261113.md",
+      "evidence/guardian-approach-distance-contract-20261113.md",
+      "evidence/guardian-critical-minimum-source-review-20261113.md",
+      "evidence/guardian-abnormal-hit-wire-20261113.md",
+      "evidence/guardian-low-slash-area-source-review-20261113.md",
+      "evidence/guardian-first-two-rank-caps-20261113.md",
+      "evidence/guardian-armor-native-source-review-20261113.md",
+      "analysis/class-skills/original-defense-source-records-20261113.json",
+      "analysis/class-skills/guardian-approved-video-20180621.json",
+      "analysis/class-skills/original-low-slash-skill-asset-20261113.json",
+      "analysis/class-skills/original-low-slash-angle-binding-20261113.json",
+      "analysis/class-skills/original-shred-bleeding-records-20261113.json",
+      "analysis/class-skills/guardian-approved-official-video-20180430.json",
+      "analysis/class-skills/guardian-historical-low-slash-reference-20261113.json",
+      "analysis/class-skills/july-guardian-parsed-source-bindings-20261113.json",
+      "analysis/class-skills/guardian-three-missing-skill-visual-lineage-20261113.json",
+      "analysis/class-skills/july-guardian-legacy-lineage-records-20261113.json",
+      "analysis/class-skills/guardian-critical-denominator-source-20261113.json",
+      "analysis/class-skills/guardian-original-qte-display-modes-20261113.json",
+      "analysis/class-skills/guardian-qte-native-contract-20261113.json",
+      "evidence/guardian-gem-exchange-source-20261113.md",
+      "analysis/class-skills/guardian-gem-piece-use-native-contract-20261113.json",
+      "analysis/class-skills/guardian-gem-acquisition-scope-20261113.json",
+      "analysis/class-skills/guardian-all-gem-source-items-20261113.json",
+      "analysis/class-skills/guardian-direct-gem-quest-rewards-20261113.json",
+      "evidence/guardian-direct-gem-use-20261113.md"
+    ],
+    "critical_minimum": {
+      "value": 1.3,
+      "status": "source-grounded donor reconstruction, not verified original3910747 formula",
+      "scenarios_run_for_change": false
+    },
+    "approved_video_references": [
+      "https://www.youtube.com/watch?v=8whT9c8uGQ8",
+      "https://www.youtube.com/watch?v=ou2U4ajaPCk",
+      "https://www.youtube.com/watch?v=v0LWGhX9v24"
+    ],
+    "proposed_video_reference": {
+      "url": "https://www.youtube.com/watch?v=v0LWGhX9v24",
+      "source": "Official Dev Talk04 class combat preview,2018-04-30",
+      "source_url": "https://store.steampowered.com/news/posts/?appids=681660&enddate=1526530251&feed=steam_community_announcements",
+      "status": "approved; selected paused frames inspected through Chrome extension, no Low Slash identification",
+      "limits": "Neither Low Slash presence nor target build compatibility established"
+    },
+    "last_authorized_manual_model": {
+      "status": "passed",
+      "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+      "scope": "First-two stances only; full implementation plan remains incomplete",
+      "authorization": "Explicit PLEASE IMPLEMENT THIS PLAN, including targeted RAM runs and retries"
+    },
+    "last_installation": {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-hieron-story-route-candidate-20261113-190556",
+      "runtime": {
+        "pid": 7180,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-160557-d05dd87c",
+        "started_utc": "2026-11-13T16:05:57.292908+00:00"
+      },
+      "installation_evidence": "analysis/class-skills/guardian-hieron-story-route-cycle-20261113.json",
+      "changes": [
+        {
+          "change": "Previously installed story metadata; recovered installation bookkeeping from actual runtime/package after user interrupted that work",
+          "status": "deferred by user; no further story work authorized in current milestone"
+        }
+      ]
+    },
+    "current_base_cycle": {
+      "status": "completed",
+      "casts": 57,
+      "unique_cids": 45,
+      "routes": 18,
+      "frames": 660,
+      "artifact": "analysis/class-skills/guardian-current-45-base-cycle-20261113.json",
+      "evidence": "evidence/guardian-current-45-base-cycle-20261113.md",
+      "source_package": "J:/Relocated/Artifacts/BlessOnlineResurrection/guardian-balance-haste-candidate-20261113-163500",
+      "limits": "one immortal training target/base skills, no learned ranks/native/party or full original-rule proof"
+    },
+    "current_cancellation_cycle": {
+      "status": "completed",
+      "cases": 4,
+      "frames": 48,
+      "artifact": "analysis/class-skills/guardian-first-two-cancel-cycle-20261113.json",
+      "evidence": "evidence/guardian-current-45-base-cycle-20261113.md",
+      "scope": "141001/141024 before-impact and after-accepted-result barriers; trusted cancellation, no native input or mortal HP proof"
+    },
+    "current_rank4_cycle": {
+      "status": "completed",
+      "nodes": 360,
+      "branches": 90,
+      "max_rank": 4,
+      "casts": 57,
+      "unique_cids": 45,
+      "frames": 699,
+      "artifact": "analysis/class-skills/guardian-current-45-rank4-cycle-20261113.json",
+      "evidence": "evidence/guardian-current-45-rank4-cycle-20261113.md",
+      "source_package": "J:/Relocated/Artifacts/BlessOnlineResurrection/guardian-cheer-context-candidate-20261113-164709",
+      "limits": "inflated RAM5400-gem wallet, not natural simultaneous build; selected effect integration, not every rank/condition/native/party/original formula proof"
+    },
+    "current_skill_budget_cycle": {
+      "status": "completed",
+      "cases": 4,
+      "frames": 27,
+      "artifact": "analysis/class-skills/guardian-skill-build-budget-cycle-20261113.json",
+      "evidence": "evidence/guardian-current-45-rank4-cycle-20261113.md",
+      "scope": "CS767 underfunded learn/withdrawal rollback, funded removal, rank5 unavailable at50SP20"
+    },
+    "standfast_energy_and_party_cycle": {
+      "status": "completed",
+      "component_observations": 4,
+      "owner_observations": 2,
+      "artifacts": [
+        "analysis/class-skills/guardian-standfast-two-account-cycle-20261113.json",
+        "analysis/class-skills/guardian-standfast-action-owner-model-20261113.json"
+      ],
+      "evidence": "evidence/guardian-standfast-energy-publication-20261113.md",
+      "limits": "RAM energy/party/hits and explicit send barriers; no native/range/recipientCID/cap/replay/all scheduling proof"
+    },
+    "stance_growth_and_toughness_cycle": {
+      "status": "completed",
+      "stance_growth_observations": 8,
+      "player_hitup_observations": 3,
+      "artifacts": [
+        "analysis/class-skills/guardian-first-two-stance-growth-cycle-20261113.json",
+        "analysis/class-skills/guardian-toughness-player-hitup-model-20261113.json"
+      ],
+      "evidence": "evidence/guardian-stance-growth-toughness-20261113.md",
+      "limits": "16 stance nodes/rank4, local stack cap and uncalibrated Toughness conversion; bounded actual casts on distinct accounts, no native/full class acceptance"
+    },
+    "armor_wound_player_cycles": {
+      "status": "completed",
+      "artifacts": [
+        "analysis/class-skills/guardian-armor-break-player-cycle-20261113.json",
+        "analysis/class-skills/guardian-sever-player-healing-cycle-20261113.json"
+      ],
+      "observations": 6,
+      "frames": 136,
+      "evidence": "evidence/guardian-armor-wound-player-effects-20261113.md",
+      "limits": "selected player effect ranks, trusted damage/healing probes; no original NPC armor/native/full acceptance"
+    },
+    "challenge_actual_player_cycle": {
+      "status": "completed",
+      "casts": 6,
+      "observations": 5,
+      "frames": 123,
+      "artifact": "analysis/class-skills/guardian-challenge-actual-player-cycle-20261113.json",
+      "evidence": "evidence/guardian-first-two-challenge-20261113.md",
+      "limits": "rank4/24m accepted, actual player on-hit/short expiry; no third-enemy/native auto-fire/shared NPC threat"
+    },
+    "node_owner_cycle": {
+      "status": "completed",
+      "observations": 8,
+      "frames": 43,
+      "valid_nodes": 376,
+      "artifact": "analysis/class-skills/guardian-node-owner-cycle-20261113.json",
+      "before_artifact": "analysis/class-skills/guardian-node-owner-before-20261113.json",
+      "evidence": "evidence/guardian-node-owner-20261113.md",
+      "limits": "first-two build request/transaction/legacy metadata only; inflated RAM wallet, no full skill/native acceptance"
+    },
+    "critical_power_source": {
+      "status": "donor denominator identified; target curve and final damage consumer still unverified",
+      "donor_denominator": "PCLevelInfo.item_lv at+0x130",
+      "evidence": "analysis/class-skills/guardian-critical-denominator-source-20261113.json",
+      "server_change": false
+    },
+    "status_routing_cycle": {
+      "status": "completed",
+      "observations": 7,
+      "frames": 110,
+      "casts": 4,
+      "artifact": "analysis/class-skills/guardian-status-routing-cycle-20261113.json",
+      "before_artifact": "analysis/class-skills/guardian-status-routing-before-20261113.json",
+      "evidence": "evidence/guardian-status-routing-20261113.md",
+      "limits": "real status owner/FIFO with explicit known-observer RAM journal; no actual775/native/network/full skill acceptance"
+    },
+    "shared_debuff_cycle": {
+      "status": "completed",
+      "component_observations": 10,
+      "publication_observations_including_setup": 3,
+      "artifacts": [
+        "analysis/class-skills/guardian-shared-debuff-cycle-20261113.json",
+        "analysis/class-skills/guardian-shared-debuff-publication-20261113.json"
+      ],
+      "evidence": "evidence/guardian-shared-debuff-20261113.md",
+      "limits": "trusted target status owner, no actual hostile cast/admission; last-accepted cross-caster policy local, no original/native/full class proof"
+    },
+    "shared_debuff_actual_cycles": {
+      "status": "completed",
+      "casts": 21,
+      "artifacts": [
+        "analysis/class-skills/guardian-shared-debuff-actual-casts-20261113.json",
+        "analysis/class-skills/guardian-shared-three-families-actual-casts-20261113.json"
+      ],
+      "evidence": "evidence/guardian-shared-debuff-20261113.md",
+      "scope": "actual CS767/CS630 different-caster Armor Break/slow/power/wound, expiry and HP persistence",
+      "limits": "four distinct RAM accounts and existing2v2 fixture; selected ranks/local policy, no native/full class acceptance"
+    },
+    "breach_defense_cycle": {
+      "status": "completed",
+      "casts": 3,
+      "observations": 4,
+      "frames": 100,
+      "artifact": "analysis/class-skills/guardian-breach-defense-cycle-20261113.json",
+      "evidence": "evidence/guardian-breach.md",
+      "scope": "base/rank4/withdrawal actual casts, physical-long-only mitigation/speed/expiry, RAM session cooldown persistence and trusted HP commit",
+      "limits": "raw incoming helper, selected ranks/local defense formula; no native sprint/terrain/full acceptance"
+    },
+    "physical_defense_field_cycle": {
+      "status": "completed",
+      "observations": 7,
+      "frames": 43,
+      "casts": 2,
+      "artifact": "analysis/class-skills/guardian-physical-defense-field-cycle-20261113.json",
+      "before_artifact": "analysis/class-skills/guardian-physical-defense-field-before-20261113.json",
+      "evidence": "evidence/guardian-physical-defense-field-20261113.md",
+      "limits": "own-level reference/local formula, actual Shield Attack statuses but trusted incoming raw/numeric getter fixtures; no native/full class proof"
+    },
+    "enhancement_lifecycle_cycle": {
+      "status": "completed",
+      "observations": 6,
+      "frames": 78,
+      "artifact": "analysis/class-skills/guardian-first-two-enhancement-lifecycle-20261113.json",
+      "evidence": "evidence/guardian-enhancement.md",
+      "scope": "first-two full-Bravery swaps, live window/bonus RAM reload, actual Charge boost/one consumption, offline failure/Enervation natural expiry, rejected/preimpact-cancelled requests",
+      "limits": "one eligible damaging skill, resource/stat fixtures, no process restart/native/all order/full class proof"
+    },
+    "qte_display_modes": {
+      "status": "native semantics not yet recovered; unverified timing candidate withdrawn before installation",
+      "source_modes": {
+        "show_qte_by_apply": 19,
+        "show_qte_by_after_apply": 26
+      },
+      "evidence": "analysis/class-skills/guardian-original-qte-display-modes-20261113.json",
+      "limits": "Exact original server emission moment and full native input/animation consumers not recovered; no timing/buffering change installed",
+      "native_contract": "analysis/class-skills/guardian-qte-native-contract-20261113.json",
+      "verified_components": [
+        "enum0/1 and parser raw+534",
+        "reflected PCSkillInfoData excludes separate display mode; FastInvokableSkillList present but source entries absent for45 skills",
+        "SC744 Count/PreCid/InputTick/Break/StateTick dispatch to HUD, current wire order retained"
+      ]
+    },
+    "real_shred_suppress_cycles": {
+      "status": "completed",
+      "casts": 20,
+      "frames": 275,
+      "artifacts": [
+        "analysis/class-skills/guardian-shred-suppress31-cycle-20261113.json",
+        "analysis/class-skills/guardian-shred-suppress34-cycle-20261113.json"
+      ],
+      "evidence": "evidence/guardian-suppress-full-casts-20261113.md",
+      "scope": "actual Shred producer/swap/right4 Suppress141031 and141034, actual conditional raw/damage versus expired bleed",
+      "limits": "training target/PC45 grant fixtures, selected ranks/routes/local formulas; no mortal HP/native/full class proof"
+    },
+    "bravery_launch_and_earned_cycle": {
+      "status": "completed",
+      "component_observations": 5,
+      "earned_cycle_observations": 11,
+      "earned_cycle_casts": 10,
+      "artifacts": [
+        "analysis/class-skills/guardian-first-two-launch-resource-cycle-20261113.json",
+        "analysis/class-skills/guardian-earned-Bravery-enhancement-cycle-20261113.json"
+      ],
+      "evidence": "evidence/guardian-first-two-bravery-cycle-20261113.md",
+      "scope": "launch grant on MISS, one grant per AoE cast, cap/cancel/duplicate gates, natural0->10->swap->Enhance Charge",
+      "limits": "PC45/prerequisite/training/RNG fixtures, some resource values explicit in component model only; no natural XP/native/full class proof"
+    },
+    "level_reward_publication_cycle": {
+      "status": "completed",
+      "observations": 5,
+      "frames": 144,
+      "artifact": "analysis/class-skills/guardian-level-reward-publication-cycle-20261113.json",
+      "evidence": "evidence/guardian-level-reward-publication-20261113.md",
+      "scope": "fresh level1/source XP-money/trusted quest rewards ->level4 auto skills/PC XP publication/replay/rollback and actual Charge chain",
+      "limits": "forced quest completion in RAM; no real NPC/objective/quest eligibility/gem acquisition/native/full class acceptance"
+    },
+    "gem_exchange_source": {
+      "contract": "analysis/class-skills/guardian-gem-exchange-native-contract-20261113.json",
+      "status": "installed piece exchange and direct/source item use; early direct gems found in original31019, quest route still pending",
+      "remaining": [
+        "connect original Hieron story route and31019 objective/dialogue/reward",
+        "native item-use/upgrade UI acceptance",
+        "original level-up gem quantity table remains unknown",
+        "token spending delta/popup interpretation",
+        "bag expansion ownership; current initial48 only"
+      ],
+      "model": "analysis/class-skills/guardian-gem-rules-wire-cycle-20261113.json",
+      "piece_items": "analysis/class-skills/guardian-gem-piece-source-items-20261113.json",
+      "code": [
+        "server/gem_exchange.py",
+        "server/bless_protocol/gem_exchange.py",
+        "server/starter_data.py",
+        "server/gem_store.py"
+      ],
+      "transaction_model": "analysis/class-skills/guardian-gem-transaction-cycle-20261113.json",
+      "session_model": "analysis/class-skills/guardian-gem-session-cycle-20261113.json",
+      "item_use_model": "analysis/class-skills/guardian-gem-piece-use-cycle-20261113.json",
+      "direct_gem_model": "analysis/class-skills/guardian-direct-gem-use-cycle-20261113.json"
+    },
+    "quest_reward_bag_cycle": {
+      "evidence": "analysis/class-skills/guardian-quest-reward-bag-cycle-20261113.json",
+      "status": "passed",
+      "scope": "source opening quest reward; trusted completed quest and RAM bag fixtures"
+    },
+    "direct_gem_earned_node_cycle": {
+      "evidence": "analysis/class-skills/guardian-direct-gem-use-cycle-20261113.json",
+      "quest": 31019,
+      "source_items": {
+        "94111121": 200,
+        "94111124": 8
+      },
+      "earned_budget_node": 100061,
+      "status": "passed in RAM; completion row trusted, native world objective not played"
+    },
+    "idle_chain_control": {
+      "status": "Included in current source and reviewed package; earlier open-client installation note is historical and superseded",
+      "before": "analysis/class-skills/guardian-idle-chain-control-before-20261113.json",
+      "model": "analysis/class-skills/guardian-idle-chain-control-cycle-20261113.json",
+      "evidence": "evidence/guardian-idle-chain-control-20261113.md",
+      "scope": "first-two idle incapacitating control clears QTE/chain synchronously; ordinary snare preserves it",
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-idle-chain-control-prepared-20261113-191309"
+    },
+    "pending_installation": null,
+    "completion_plan_20261113": {
+      "status": "superseded by installed 2026-11-14 working release and changed acceptance method",
+      "evidence": "evidence/guardian-first-two-completion-package-20261113.md",
+      "installed": false,
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-two-stance-reviewed-20261113-195010",
+      "closed": [
+        "previous invalid-continuation timeout",
+        "idle/pre-impact/post-impact control and cooldown barriers",
+        "360 isolated node variants and authored cast paths",
+        "Low Slash cardinal numerical boundaries",
+        "Cheer target-wide refresh and delayed old publication"
+      ],
+      "remaining": [
+        "Exact QTE mode emission timing",
+        "Shared NPC state/target/threat required by both Challenge skills",
+        "Native Charge/Concentrated Strike collision and movement acceptance",
+        "Full conditional lifecycle and client acceptance; original geometry/formulas remain reconstruction"
+      ]
+    },
+    "isolated_branch_cycle": {
+      "status": "passed",
+      "cases": 360,
+      "branches": 90,
+      "ranks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "actual_casts": 864,
+      "invalid_requests_rejected": 540,
+      "artifacts": [
+        "analysis/class-skills/guardian-isolated-360-node-cycle-20261113.json",
+        "analysis/class-skills/guardian-isolated-cast-stance1-20261113.json",
+        "analysis/class-skills/guardian-isolated-cast-stance2-20261113.json"
+      ],
+      "limits": "RAM only; up to60 gems per isolated branch; artificial withdrawal funds, Bravery5, scenario cooldown reset/RNG/positions. Compiled effects and cast integration, not independent full effects/retail/native proof."
+    },
+    "observed_runtime": {
+      "runtime": {
+        "pid": 40508,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-201922-f0cb9a14",
+        "started_utc": "2026-11-13T20:19:22.628390+00:00"
+      },
+      "evidence": "evidence/guardian-first-two-windows-threat-movement-20261113.md",
+      "source_manifest": "runtime/guardian-first-two-continuation-source.json",
+      "limits": "Source hashes matched after native verification; no full retail-original completeness claim"
+    },
+    "superseded_pending_installation": {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-idle-chain-control-prepared-20261113-191309",
+      "reason": "Bless client open; guard rejected stop/start before mutation",
+      "change": "Guardian first-two idle chain control fix",
+      "evidence": "evidence/guardian-idle-chain-control-20261113.md"
+    },
+    "windows_threat_movement_package": {
+      "status": "installed_and_checked_local_model",
+      "runtime": {
+        "pid": 40508,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-201922-f0cb9a14",
+        "started_utc": "2026-11-13T20:19:22.628390+00:00"
+      },
+      "evidence": "evidence/guardian-first-two-windows-threat-movement-20261113.md",
+      "model_assertions": 93,
+      "skills": 45,
+      "routes": 18,
+      "native_skill_cids": [
+        141009,
+        141010,
+        141013,
+        141017,
+        141020,
+        141023,
+        141024,
+        141039,
+        141042,
+        141045
+      ],
+      "native_movement_rejections": 0,
+      "native_unflagged_rush_reports": 2,
+      "original_fidelity": "partial; exact limits in evidence"
+    },
+    "current_release": {
+      "status": "installed; accepted by under-the-hood verification",
+      "working_ready_skills": 45,
+      "required_skills": 45,
+      "working_ready_improvements": 360,
+      "required_improvements": 360,
+      "routes": 18,
+      "compatible_maximum_pairs": 45,
+      "mandatory_blockers": [],
+      "pc_level": 50,
+      "sp_level": 20,
+      "unavailable_rank5": "Correctly refused: requires SP40",
+      "rules_version": "guardian-first-two-working-v3",
+      "acceptance_change": "2026-11-14: user explicitly replaced remaining computer-use acceptance with under-the-hood verification and authorized installation on success",
+      "native_full_360_completed": false,
+      "original_fidelity": "Mixed original source values and explicit tested reconstructions; no claim of exact original-server identity",
+      "report": "evidence/guardian-first-two-release-20261114.md",
+      "manifest": "evidence/guardian-first-two-installed-manifest.json"
+    }
+  },
+  "installation_history": [
+    {
+      "change": "temporary HP commit before movement/parameter awaits",
+      "source": "server/starter_campaign.py",
+      "evidence": "evidence/guardian-cheer-hp-commit-20261113.md",
+      "status": "installed by ordinary guarded restart; not class/native acceptance",
+      "constraint": "Do not stop/restart user server while original working-copy client is open; coordinating chat handles current login. Do not bypass its local_control guard.",
+      "additional_changes": [
+        {
+          "change": "Guardian incoming physical damage uses equipment/status Armor through local K/(K+Armor), K=100+65*attacker_level",
+          "sources": [
+            "server/combat_parameters.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-armor-native-source-review-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged only; retail conversion unproven; not installed"
+        },
+        {
+          "change": "Break141015 five learned Stun tiers, guarded exact states and local10% hit proc shared by NPC/player effects",
+          "sources": [
+            "server/guardian_chain_effects.py",
+            "server/starter_campaign.py",
+            "server/arena_impacts.py"
+          ],
+          "evidence": "evidence/guardian-break-stun-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged; named base/rank4, learning/withdrawal/RAM reload observed in completed scoped model; original coefficients/probability and native acceptance unproven; not installed"
+        },
+        {
+          "change": "Dauntless141008 local missing-HP curve and five guarded right-node bindings; live target health supplied to shared impact calculation",
+          "sources": [
+            "server/guardian_chain_effects.py",
+            "server/skill_upgrades.py",
+            "server/starter_campaign.py",
+            "server/arena_impacts.py"
+          ],
+          "evidence": "evidence/guardian-dauntless-missing-hp-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged; named base/rank4, learning/withdrawal/RAM reload observed in completed scoped model; original coefficients/probability and native acceptance unproven; not installed"
+        },
+        {
+          "change": "Latch Stun/magical Silence at synchronous status commit, mark exact player/stance/NPC task identities so expired controls cannot be lost during delayed publication/cancellation; identity-safe NPC cancellation",
+          "evidence": "evidence/guardian-control-publication-order-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "sources": [
+            "server/combat_status.py",
+            "server/starter_campaign.py"
+          ],
+          "validation_before_install": "staged only; later than both authorized RAM runs; interruption race not exercised or installed"
+        },
+        {
+          "change": "bind cancellation to captured task; serialize new casts with cleanup; commit chain interruption before publication and on pre-impact self-abort; recheck control before stance commit",
+          "source": "server/starter_campaign.py",
+          "evidence": "evidence/guardian-cancel-action-owner-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged, not installed or exercised"
+        },
+        {
+          "change": "apply Cheer to eligible recipients independently of each recipient transport, with shared lifetime and fresh ownership checks",
+          "source": "server/starter_campaign.py",
+          "evidence": "evidence/guardian-cheer-hp-commit-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged, not installed or exercised"
+        },
+        {
+          "change": "Low Slash141037 local forward half-disc, radius from exact invocation limit; effective CID forwarded through shared admission/impact targeting",
+          "sources": [
+            "server/combat_targeting.py",
+            "server/starter_campaign.py",
+            "server/arena_world.py",
+            "server/arena_impacts.py"
+          ],
+          "evidence": "evidence/guardian-low-slash-area-source-review-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged; one front/rear RAM configuration exercised; original shape, learned ranks/native transport unproven; not installed"
+        },
+        {
+          "change": "Shred NPC periodic ticks with explicit local10% raw snapshot, original five right tiers, shared status clock and NPC HP/quest commit; player-target admission remains closed",
+          "sources": [
+            "server/combat_status.py",
+            "server/guardian_chain_effects.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-shred-npc-periodic-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged; five rank4 NPC ticks/HP/expiry observed; local damage/flag/routing assumptions remain; not installed"
+        },
+        {
+          "change": "Shred player periodic uses target status clock, original attachment/session/round identity, shared CAS HP/death owner and epoch-checked SC232 FIFO without new cast tickets; removes previous closed admission",
+          "sources": [
+            "server/combat_status.py",
+            "server/starter_campaign.py",
+            "server/arena_impacts.py",
+            "server/player_visibility.py",
+            "server/player_skill_events.py",
+            "server/bless_protocol/abnormal_results.py"
+          ],
+          "evidence": "evidence/guardian-shred-player-periodic-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged; two-account RAM player ticks/fatal HP+one round result/private SC232 observed; public FIFO/real3v3/auth/native unproven; not installed"
+        },
+        {
+          "change": "Connect normalized BlockReduce45 to successful BLOCK HP reduction, parameter updates and public snapshots; preserve zero base, no invented rating conversion",
+          "sources": [
+            "server/combat_parameters.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-block-reduce-channel-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged only; original baseline/rating curve unknown; not exercised or installed"
+        },
+        {
+          "change": "Standfast90% frontal party protection plus shared one-Bravery landed-hit commit for NPC/player primary impacts; no extra grant for periodic ticks or reused application",
+          "sources": [
+            "server/guardian_faith.py",
+            "server/starter_campaign.py",
+            "server/arena_impacts.py"
+          ],
+          "evidence": "evidence/guardian-standfast-party-protection-20261113.md",
+          "status": "installed in runtime 35584; validation scope retained separately, no new native proof",
+          "validation_before_install": "staged only; local geometry/no recovered radius; no runtime execution or installation"
+        }
+      ],
+      "runtime": {
+        "pid": 35584,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-125917-a9f45263",
+        "started_utc": "2026-11-13T12:59:17.619899+00:00"
+      },
+      "package": "J:/Relocated/Artifacts/BlessOnlineResurrection/guardian-first-two-candidate-20261113-155905",
+      "prior_statuses_are_historical": true,
+      "installation_evidence": "evidence/guardian-first-two-installation-20261113.md"
+    },
+    {
+      "changes": [
+        {
+          "change": "Bind every private primary/reflected/periodic impact publication to its committed round, context and caster owner; recheck after transport awaits and recipient ownership before HP/death follow-ups",
+          "source": "server/arena_impacts.py",
+          "evidence": "evidence/guardian-impact-round-delivery-20261113.md",
+          "status": "installed in runtime 36620; dedicated delayed-publication/control execution not performed",
+          "validation_before_install": "source change only; not installed or exercised; no new test authorization used"
+        },
+        {
+          "change": "Recheck committed interruption, current control and cast ownership after self-effect publication, immediately before NPC/player HP-impact owner; destructively abort chain without rolling back previously accepted effects",
+          "source": "server/starter_campaign.py",
+          "evidence": "evidence/guardian-control-publication-order-20261113.md",
+          "status": "installed in runtime 36620; dedicated delayed-publication/control execution not performed",
+          "validation_before_install": "source only; no dedicated new execution"
+        }
+      ],
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-control-candidate-20261113-161009",
+      "runtime": {
+        "pid": 36620,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-131020-6686fa55",
+        "started_utc": "2026-11-13T13:10:20.876763+00:00"
+      },
+      "installation_evidence": "evidence/guardian-impact-round-delivery-20261113.md"
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-block-rating-candidate-20261113-161809",
+      "changes": [
+        {
+          "change": "Guardian-only local diminishing-return block/absorption rating curve; real own-level propagated through entry/reported/live parameters; effective chance log label",
+          "sources": [
+            "server/combat_parameters.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-block-rating-reconstruction-20261113.md",
+          "validation": "authorized RAM block HP commit/rating modifier/direct chance composition passed; original numerical balance and full progression not verified",
+          "status": "installed in runtime28676; authorized bounded RAM scenario completed; original numerical balance not recovered"
+        }
+      ],
+      "runtime": {
+        "pid": 28676,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-131820-88de8372",
+        "started_utc": "2026-11-13T13:18:20.132560+00:00"
+      },
+      "installation_evidence": "evidence/guardian-block-control-round-model-20261113.md"
+    },
+    {
+      "changes": [
+        {
+          "change": "Guardian magical incoming damage uses separate normalized SpellArmorReduce52; local own-level curve from live SpellArmor, direct modifiers/clamp and existing entry/update path; physical Armor path retained",
+          "sources": [
+            "server/combat_parameters.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-magical-defense-reconstruction-20261113.md",
+          "status": "installed in runtime35312; bounded authorized RAM primary/magic/growth cycle completed; full class and original balance not verified",
+          "validation_before_install": "source only, not installed or exercised; original curve and stronger NPC factor unknown"
+        },
+        {
+          "change": "Compile supported Guardian flat parameterGrowthInfo separately; apply selected-tree base growth before percentage/rating conversion at entry/live/reported paths; sync flat-only build updates without requiring a status change",
+          "sources": [
+            "server/skill_upgrades.py",
+            "server/combat_parameters.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-flat-parameter-growth-20261113.md",
+          "status": "installed in runtime35312; bounded authorized RAM primary/magic/growth cycle completed; full class and original balance not verified",
+          "validation_before_install": "source only, not installed or exercised; primary-stat/other prerequisite effects and full branch reachability remain unsupported"
+        },
+        {
+          "change": "Local Guardian Strength -> AttackPower/BlockRating and Vitality -> MaxHP; existing primary-stat wire fields, current modifiers and flat selected-tree growth; preserve Life owner/death/nonlethal clamp policy",
+          "sources": [
+            "server/combat_parameters.py",
+            "server/starter_campaign.py",
+            "server/skill_upgrades.py"
+          ],
+          "evidence": "evidence/guardian-primary-stats-reconstruction-20261113.md",
+          "status": "installed in runtime35312; bounded authorized RAM primary/magic/growth cycle completed; full class and original balance not verified",
+          "validation_before_install": "staged only, not installed or exercised; original coefficients/base stat curves and Balance/haste/critical conversions remain unknown"
+        }
+      ],
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-primary-magic-candidate-20261113-162805",
+      "runtime": {
+        "pid": 35312,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-132817-8fa35d50",
+        "started_utc": "2026-11-13T13:28:17.447827+00:00"
+      },
+      "installation_evidence": "evidence/guardian-primary-magic-growth-model-20261113.md"
+    },
+    {
+      "changes": [
+        {
+          "change": "Local Guardian Balance -> CriticalRating/HasteRating and normalized derived values; affected-by-haste launch snapshot for45 first-two-stance skills scales action/impact/recovery, preserving already-started timers and status/QTE durations",
+          "sources": [
+            "server/combat_parameters.py",
+            "server/starter_campaign.py",
+            "server/skill_upgrades.py"
+          ],
+          "evidence": "evidence/guardian-balance-haste-reconstruction-20261113.md",
+          "status": "installed in runtime30324; bounded authorized Balance/haste RAM cycle passed, not full45/native/formula proof",
+          "validation_before_install": "staged only, not installed or exercised; retail curves/timing/native animation unverified; non-stance channels excluded"
+        }
+      ],
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-balance-haste-candidate-20261113-163500",
+      "runtime": {
+        "pid": 30324,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-133513-c31b353f",
+        "started_utc": "2026-11-13T13:35:13.465487+00:00"
+      },
+      "installation_evidence": "evidence/guardian-balance-haste-model-20261113.md"
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-cheer-context-candidate-20261113-164709",
+      "changes": [
+        {
+          "change": "Require identical world_type in shared party-effect recipient context, alongside map/instance/current session ownership",
+          "source": "server/party_effects.py",
+          "evidence": "evidence/guardian-cheer-two-account-cycle-20261113.md",
+          "validation": "pre-fix different-world-type Cheer reproduced; corrected complete ten-observation two-account RAM cycle passed",
+          "status": "installed in runtime39592; reproduced pre-fix and passed complete ten-observation two-account Cheer cycle after fix"
+        }
+      ],
+      "runtime": {
+        "pid": 39592,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-134720-fa5e4241",
+        "started_utc": "2026-11-13T13:47:20.186377+00:00"
+      },
+      "installation_evidence": "evidence/guardian-cheer-two-account-cycle-20261113.md"
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-standfast-energy-candidate-20261113-170021",
+      "changes": [
+        {
+          "change": "Start Standfast energy clock before status/transport awaits; own each hold with an identity, stop stale startup continuation and prevent old end from ending a new hold",
+          "source": "server/starter_campaign.py",
+          "evidence": "evidence/guardian-standfast-energy-publication-20261113.md",
+          "validation": "blocked-start free protection reproduced before fix; two-account energy/self/party cycle and overlapping release/start owner probes passed after fix",
+          "status": "installed in runtime8540; blocked-start energy failure reproduced before fix, full two-account component and concurrent-owner RAM probes passed"
+        }
+      ],
+      "runtime": {
+        "pid": 8540,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-140033-2c8826e8",
+        "started_utc": "2026-11-13T14:00:33.307471+00:00"
+      },
+      "installation_evidence": "evidence/guardian-standfast-energy-publication-20261113.md"
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-toughness-candidate-20261113-171404",
+      "runtime": {
+        "pid": 30096,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-141406-316c7cf6",
+        "started_utc": "2026-11-13T14:14:06.731365+00:00"
+      },
+      "installation_evidence": "evidence/guardian-stance-growth-toughness-20261113.md",
+      "changes": [
+        {
+          "change": "Guardian Toughness derives from local Vitality/current Armor and bounded rating curve; authoritative own-player position control consumes effective chance exactly once, retaining AllRC immunity",
+          "sources": [
+            "server/combat_parameters.py",
+            "server/combat_status.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-stance-growth-toughness-20261113.md",
+          "validation": "16-node stance growth/passive/exit RAM cycle and four actual player casts on two different accounts passed",
+          "status": "installed in runtime30096; retail coefficients/native/full class acceptance remain unknown"
+        }
+      ]
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-node-owner-candidate-20261113-172413",
+      "runtime": {
+        "pid": 33020,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-142415-b4ff9ba6",
+        "started_utc": "2026-11-13T14:24:15.502683+00:00"
+      },
+      "installation_evidence": "evidence/guardian-node-owner-20261113.md",
+      "changes": [
+        {
+          "change": "Derive reviewed Guardian node stance/QTE binding from client graph; reject explicit foreign request owners, canonicalize neutral fields and repair legacy metadata on next valid save",
+          "source": "server/combat_builds.py",
+          "evidence": "evidence/guardian-node-owner-20261113.md",
+          "validation": "pre-fix real CS767 bad binding reproduced; eight-observation RAM owner/atomicity/376-node model passed",
+          "status": "installed in runtime33020; no native/full skill acceptance"
+        }
+      ]
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-status-routing-candidate-20261113-173115",
+      "runtime": {
+        "pid": 37060,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-143117-34800a76",
+        "started_utc": "2026-11-13T14:31:17.441751+00:00"
+      },
+      "installation_evidence": "evidence/guardian-status-routing-20261113.md",
+      "changes": [
+        {
+          "change": "Connect real StarterSession CombatStatuses sender to existing own-player public status FIFO while preserving private delivery/NPC filtering",
+          "source": "server/starter_campaign.py",
+          "evidence": "evidence/guardian-status-routing-20261113.md",
+          "validation": "actual Draw Sword private1/observer0 failure reproduced, seven-observation RAM actual stack/Sever attach-detach/queue/filter cycle passed",
+          "status": "installed in runtime37060; known-view RAM, no native/full class acceptance"
+        }
+      ]
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-shared-debuff-candidate-20261113-173603",
+      "runtime": {
+        "pid": 36116,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-143605-207951b1",
+        "started_utc": "2026-11-13T14:36:05.307499+00:00"
+      },
+      "installation_evidence": "evidence/guardian-shared-debuff-20261113.md",
+      "changes": [
+        {
+          "change": "Explicit local target-wide last-accepted refresh for four reviewed Guardian hit families across casters; preserve caster-owned cleanup, independent bleed/CC and immunity-before-replacement",
+          "sources": [
+            "server/combat_status.py",
+            "server/guardian_chain_effects.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-shared-debuff-20261113.md",
+          "validation": "three-account ten-observation status-owner model and bounded same-CID observer replacement cases passed; no actual hostile cast/native proof",
+          "status": "installed in runtime36116; cross-caster policy is local reconstruction",
+          "validation_after_install": "Four-account actual CS767/CS630 overlap cycles completed:21 casts across all four configured families, selected rank pairs and natural expiry; source/native rules still unproven"
+        }
+      ]
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-physical-defense-field-candidate-20261113-174629",
+      "runtime": {
+        "pid": 19012,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-144631-21c3619a",
+        "started_utc": "2026-11-13T14:46:31.409185+00:00"
+      },
+      "installation_evidence": "evidence/guardian-physical-defense-field-20261113.md",
+      "changes": [
+        {
+          "change": "Publish existing ArmorReduce field as local equal-level reference; compose direct physical reduction once using actual incoming attacker level, preserving old unmodified multiplier arithmetic",
+          "sources": [
+            "server/combat_parameters.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-physical-defense-field-20261113.md",
+          "validation": "missing field observed; seven-observation RAM entry/live/SC329/actual Shield Attack/HP model passed",
+          "status": "installed in runtime19012; local defense reference, no original curve/native/full class acceptance"
+        }
+      ]
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-level-reward-candidate-20261113-181705",
+      "runtime": {
+        "pid": 35300,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-151708-4207512e",
+        "started_utc": "2026-11-13T15:17:08.405481+00:00"
+      },
+      "installation_evidence": "evidence/guardian-level-reward-publication-20261113.md",
+      "changes": [
+        {
+          "change": "Reject negative/noninteger/overflow quest gold transactionally; publish committed partial PC XP via existing882/Exp4 when no level748 snapshot",
+          "sources": [
+            "server/starter_store.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-level-reward-publication-20261113.md",
+          "validation": "Both failures reproduced in RAM; five-observation fresh level1->4/source reward/rollback/replay and newly acquired Charge actual chain passed",
+          "status": "installed in runtime35300; trusted quest completion, no native/story/full class acceptance"
+        }
+      ]
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-gem-exchange-candidate-20261113-183852",
+      "runtime": {
+        "pid": 32764,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-153854-f7b07df5",
+        "started_utc": "2026-11-13T15:38:54.035899+00:00"
+      },
+      "installation_evidence": "evidence/guardian-gem-exchange-source-20261113.md",
+      "changes": [
+        {
+          "change": "Add atomic gem-piece economy schema18, source exchange rules and original304/511/643 codecs; connect CS304 and committed wallet/item publication, restore gem balances and daily count at selection",
+          "sources": [
+            "server/gem_store.py",
+            "server/gem_exchange.py",
+            "server/bless_protocol/gem_exchange.py",
+            "server/starter_data.py",
+            "server/starter_campaign.py",
+            "server/auth_session.py"
+          ],
+          "evidence": "evidence/guardian-gem-exchange-source-20261113.md",
+          "validation": "rules/wire and SQLite transaction models passed; five-observation actual CS304 publication/failure/reselection RAM model passed; live startup schema18 confirmed readonly",
+          "status": "installed runtime32764; item-use acquisition not connected, no native/full class acceptance"
+        }
+      ]
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-gem-piece-use-candidate-20261113-184807",
+      "runtime": {
+        "pid": 29228,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-154809-28d38887",
+        "started_utc": "2026-11-13T15:48:09.551743+00:00"
+      },
+      "installation_evidence": "evidence/guardian-gem-piece-use-20261113.md",
+      "changes": [
+        {
+          "change": "Connect exact item-use426/402 to transactional source addGempiece consumption, level guards and committed704/815/15/295 publication",
+          "sources": [
+            "server/bless_protocol/item_use.py",
+            "server/gem_store.py",
+            "server/gem_exchange.py",
+            "server/bless_protocol/gem_exchange.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-gem-piece-use-20261113.md",
+          "validation": "seven-observation authorized RAM actual request/owner/publication/reconnect/exchange model passed after source-level guard correction",
+          "status": "installed runtime29228, source natural acquisition and native UI not verified"
+        }
+      ]
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-quest-reward-bag-candidate-20261113-185458",
+      "runtime": {
+        "pid": 23544,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-155459-804e700c",
+        "started_utc": "2026-11-13T15:54:59.980770+00:00"
+      },
+      "installation_evidence": "evidence/guardian-quest-reward-bag-20261113.md",
+      "changes": [
+        {
+          "change": "Honor original stackable and initial bag capacity for quest item grants; atomically reject full-bag rewards with exact376/error11 while preserving retry",
+          "sources": [
+            "server/starter_store.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-quest-reward-bag-20261113.md",
+          "validation": "source reward overflow reproduced; six-observation real reward/rollback/retry/replay RAM model passed",
+          "status": "installed runtime23544; source initial48 bag, legacy overfull stacks preserved, no native/full-class acceptance"
+        }
+      ]
+    },
+    {
+      "package": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-direct-gem-use-candidate-20261113-190033",
+      "runtime": {
+        "pid": 39944,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-160035-11299c29",
+        "started_utc": "2026-11-13T16:00:35.746805+00:00"
+      },
+      "installation_evidence": "evidence/guardian-direct-gem-use-20261113.md",
+      "changes": [
+        {
+          "change": "Load original18 direct addgem items, consume into source-selected owned gem balance atomically, publish643/295; preserve piece path and use exact per-family cap errors",
+          "sources": [
+            "server/starter_data.py",
+            "server/gem_exchange.py",
+            "server/gem_store.py",
+            "server/starter_campaign.py"
+          ],
+          "evidence": "evidence/guardian-direct-gem-use-20261113.md",
+          "validation": "eight-observation RAM source31019 grant/use/actual767 earned-budget model passed; cap/rollback/reselection and piece branch covered",
+          "status": "installed runtime39944; trusted quest completion, natural31019 path and native UI not proven"
+        }
+      ]
+    },
+    {
+      "runtime": {
+        "pid": 40508,
+        "directory": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\runtime\\20261113-201922-f0cb9a14",
+        "started_utc": "2026-11-13T20:19:22.628390+00:00"
+      },
+      "installation_evidence": "evidence/guardian-first-two-windows-threat-movement-20261113.md",
+      "changes": [
+        {
+          "change": "First-two Guardian QTE event windows and buffered continuation; shared NPC threat/HP/effects/action ownership for Challenge; native unflagged Charge movement",
+          "sources": [
+            "server/starter_campaign.py",
+            "server/skill_chain.py",
+            "server/world_npcs.py",
+            "server/combat_status.py",
+            "server/world_movement.py",
+            "server/auth_session.py"
+          ],
+          "evidence": "evidence/guardian-first-two-windows-threat-movement-20261113.md",
+          "status": "installed; RAM and bounded ordinary-client verification completed"
+        }
+      ]
+    },
+    {
+      "utc": "2026-11-14T11:23:36.771709+00:00",
+      "scope": "first two Guardian stances",
+      "skills": 45,
+      "improvements": 360,
+      "manifest": "evidence/guardian-first-two-installed-manifest.json",
+      "previous": "J:\\Relocated\\Artifacts\\BlessOnlineResurrection\\guardian-installed-previous-20261114-112318"
+    }
+  ],
+  "manual_model_authorization": {
+    "user_quote": "Р В±Р С•Р В»РЎРЉРЎв‚¬Р Вµ Р Р…Р Вµ РЎРѓР С—РЎР‚Р В°РЎв‚¬Р С‘Р Р†Р В°Р в„–, Р С—РЎР‚Р С•Р Р†Р С•Р Т‘Р С‘ Р С—РЎР‚Р С•Р С–Р С•Р Р…РЎвЂ№!",
+    "status": "ongoing direct user authorization for necessary manual RAM models, without repeated permission prompts",
+    "boundaries": "no clients, live DB writes or new test files; not a blanket client/load/appearance/download approval",
+    "evidence": "evidence/manual-model-authorization-20261113.md"
+  },
+  "first_two_stances_working_readiness": {
+    "status": "installed; accepted by under-the-hood verification",
+    "working_ready_skills": 45,
+    "required_skills": 45,
+    "working_ready_improvements": 360,
+    "required_improvements": 360,
+    "routes": 18,
+    "compatible_maximum_pairs": 45,
+    "mandatory_blockers": [],
+    "pc_level": 50,
+    "sp_level": 20,
+    "unavailable_rank5": "Correctly refused: requires SP40",
+    "rules_version": "guardian-first-two-working-v3",
+    "acceptance_change": "2026-11-14: user explicitly replaced remaining computer-use acceptance with under-the-hood verification and authorized installation on success",
+    "native_full_360_completed": false,
+    "original_fidelity": "Mixed original source values and explicit tested reconstructions; no claim of exact original-server identity",
+    "report": "evidence/guardian-first-two-release-20261114.md",
+    "manifest": "evidence/guardian-first-two-installed-manifest.json"
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "target_build": 3910747,
+  "installed_commit": "d99b7526b5f037c7f18b8bbb617ff14cd98c8595",
+  "source_sha256": {
+    "J:\\Relocated\\Artifacts\\Bless-Rapid-Fire-948-20261122\\release-d99b7526\\installed-receipt.json": "750f951732a12984e6fac567f19d3db8286e713897392725014b4773092038c3",
+    "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\release-state.json": "5dc9d5408b00091a0b3c81d8dfc7861f11599d61b3d1773947a24f00ab4181e0",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\AbnormalStatusInfo.xml": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+  },
+  "verified_unchanged_since_c8fc7b1a": {
+    "files": [
+      "arena_impacts",
+      "combat_parameters",
+      "equipment_parameters"
+    ],
+    "starter_functions": [
+      "resolve_incoming_hit",
+      "effective_parameters",
+      "apply_berserker_mark",
+      "outgoing_skill_damage"
+    ]
+  },
+  "weapon_range_assumption": "All authored weapon rolls allowed. All other factors held fixed. Local ordinary direct rounding.",
+  "magical_controls": {
+    "Verdict": {
+      "skill_cid": 751170,
+      "attacker_archived": "Paladin",
+      "stats": {
+        "main_weapon_min_damage": 372,
+        "main_weapon_max_damage": 504,
+        "weapon_spell_damage_min": 276,
+        "weapon_spell_damage_max": 337,
+        "attack_power": 494,
+        "spell_power": 548
+      },
+      "coefficients": {
+        "N_sw": "0.73",
+        "N_sws": "0",
+        "N_sa": "0.44",
+        "N_sps": "0",
+        "N_lv": "0.99",
+        "dealingAmount": "1"
+      },
+      "raw_bounds": [
+        "539.42",
+        "635.78"
+      ],
+      "no_spell_armor": [
+        539,
+        636
+      ],
+      "at_305": [
+        494,
+        583
+      ],
+      "minimum_separating_spell_armor": 606,
+      "at_threshold": [
+        457,
+        538
+      ],
+      "one_below_threshold": [
+        457,
+        539
+      ]
+    },
+    "Magic Bolt": {
+      "skill_cid": 541010,
+      "attacker_archived": "MagePedik",
+      "stats": {
+        "main_weapon_min_damage": 372,
+        "main_weapon_max_damage": 504,
+        "weapon_spell_damage_min": 455,
+        "weapon_spell_damage_max": 683,
+        "attack_power": 0,
+        "spell_power": 579
+      },
+      "coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.1908",
+        "N_sa": "0",
+        "N_sps": "0.1299",
+        "N_lv": "0.6043",
+        "dealingAmount": "9"
+      },
+      "raw_bounds": [
+        "201.2411",
+        "244.7435"
+      ],
+      "no_spell_armor": [
+        201,
+        245
+      ],
+      "at_305": [
+        184,
+        224
+      ],
+      "minimum_separating_spell_armor": 740,
+      "at_threshold": [
+        165,
+        200
+      ],
+      "one_below_threshold": [
+        165,
+        201
+      ]
+    }
+  },
+  "physical_control": {
+    "attacker": "Rrr",
+    "defender": "Hierionguard",
+    "inputs_archived": {
+      "main_weapon_min_damage": 427,
+      "main_weapon_max_damage": 712,
+      "weapon_spell_damage_min": 0,
+      "weapon_spell_damage_max": 0,
+      "attack_power": 708,
+      "spell_power": 0
+    },
+    "skill": 210220,
+    "coefficients": {
+      "N_sw": "0.56",
+      "N_sws": "0",
+      "N_sa": "0.44",
+      "N_sps": "0",
+      "N_lv": "0.23",
+      "dealingAmount": "8"
+    },
+    "base_armor": 6338,
+    "mark_rank5_armor": 3169,
+    "mark_skill": 220071,
+    "mark_rank5_node": 230715,
+    "mark_status": 261088,
+    "raw_range": [
+      "570.14",
+      "729.74"
+    ],
+    "no_mark_hp_range": [
+      197,
+      252
+    ],
+    "with_mark_rating_hp_range": [
+      293,
+      375
+    ],
+    "v3_penetration_only_50_percent_hp_range": [
+      384,
+      491
+    ],
+    "same_raw_damage_level_discriminators": [
+      {
+        "hp_pair": [
+          225,
+          334
+        ],
+        "ratio_bounds": [
+          "1.478935698447893569844789357",
+          "1.489977728285077951002227171"
+        ],
+        "k_bounds": [
+          "3298.640909090909090909090915",
+          "3447.754629629629629629629630"
+        ],
+        "conditional_K": 3350,
+        "exact_ratio": "1.486117502684460806872219666"
+      },
+      {
+        "hp_pair": [
+          210,
+          317
+        ],
+        "ratio_bounds": [
+          "1.503562945368171021377672209",
+          "1.515513126491646778042959427"
+        ],
+        "k_bounds": [
+          "2978.273148148148148148148151",
+          "3124.155660377358490566037737"
+        ],
+        "conditional_K": 3025,
+        "exact_ratio": "1.511624152405553761704875686"
+      }
+    ],
+    "base_and_enhancement_i_armor_percent_decreases": [
+      20,
+      30,
+      35,
+      40,
+      40,
+      50
+    ]
+  },
+  "weapon_free_physical_screen": [
+    {
+      "cid": 121021,
+      "code": "Berserker_passiveskill_new017",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 210960,
+      "code": "berserker_stance_04_startskill03_qte03_realdata_change",
+      "applying_type": "self",
+      "flat_amount": "8",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 132010,
+      "code": "guardian_passiveskill_new011",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 132020,
+      "code": "guardian_passiveskill_new001",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 422013,
+      "code": "Ra_NormalShot3",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 422230,
+      "code": "Ra_FireWall",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 422240,
+      "code": "Ra_noname01",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 432010,
+      "code": "Ra_ComplacencyAttack",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 432020,
+      "code": "Ra_AccuratelySight",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 432030,
+      "code": "Ra_PoisonStrengthen",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 432040,
+      "code": "Ra_PushAndExhaust",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 432050,
+      "code": "Ra_CriticalAmplification",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "cid": 432060,
+      "code": "Ra_DancingTapDance",
+      "applying_type": "object",
+      "flat_amount": "1",
+      "power_and_level": [
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "boundary": "Analytic numerical discriminators. No original player HP pair or PvP armor curve confirmed."
+}

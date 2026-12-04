@@ -1,0 +1,58 @@
+{
+  "issue": 1777,
+  "build": 3910747,
+  "method": "Bounded static inspection. No code modifications, game or tests.",
+  "exe_sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284",
+  "scope": "Native wrapper exact; candidate speed getter bodies at corresponding virtual slots. Current player class/vtable identity remains unproved.",
+  "wrappers": {
+    "GetCurrentForwardSpeed": {
+      "native_name": "ABLPawnexecGetCurrentForwardSpeed",
+      "registration_pair_rva": "0x59203d0",
+      "wrapper_rva": "0x231b300",
+      "virtual_slot": "0xdf8"
+    },
+    "GetCurrentBackwardSpeed": {
+      "native_name": "ABLPawnexecGetCurrentBackwardSpeed",
+      "registration_pair_rva": "0x59203c0",
+      "wrapper_rva": "0x231b350",
+      "virtual_slot": "0xe00"
+    }
+  },
+  "candidate_vtables": [
+    "0x49f4c00",
+    "0x49f5b70",
+    "0x4c92890",
+    "0x4e82120"
+  ],
+  "candidate_bodies": {
+    "forward_rva": "0x237f730",
+    "backward_rva": "0x237f7b0",
+    "behavior": "Reads a byte at pawn+0xc0 (physics candidate) and MoveSpeedType at +0x690, then returns one float from object at pawn+0x604. No scalar multiply, charge-state read or skill CID branch in these bounded bodies.",
+    "fields_relative_to_object": {
+      "forward": [
+        "0x104",
+        "0xfc",
+        "0xf0",
+        "0xf8",
+        "0xe8"
+      ],
+      "backward": [
+        "0x108",
+        "0x100",
+        "0xf4",
+        "0xf8",
+        "0xec"
+      ]
+    },
+    "limit": "Does not establish class identity, all native movement paths, or absence of a charge scalar elsewhere."
+  },
+  "script_charge_class": {
+    "file": "J:/Relocated/Temp/blgame-unrealscript/Exported-BLGame/Classes/BSM_Skill_Charging.uc",
+    "content": "Empty subclass of BSM_Skill_Casting. Parent methods inspected: Broadway/rotation/sound and animation time setup; no speed numeric formula in these script methods."
+  },
+  "known_authority_boundary": "PawnRepInfo.UpdateParam lines 295..318 takes server ParamData.Value through SetSingleParamData; bindings lines 416..424 route movement speed values. Charge payload lacks a scalar. This does not prove which server messages accompany original charge or exact server operation order.",
+  "next_needed": "Prove the current player vtable and effective speed update path during the charge, or obtain retained original parameter updates / controlled archive movement intervals. Do not infer a runtime multiplier from UI text alone.",
+  "assembly": "steam-3910747-charge-current-speed-getter-candidates.asm",
+  "assembly_sha256": "ea0bc64875a990758152c6548c5c593c3f6ee587636c22182c8ccd691e51076a",
+  "existing_numeric_source": "steam-3910747-charge-movement-and-hold-611068db.json"
+}

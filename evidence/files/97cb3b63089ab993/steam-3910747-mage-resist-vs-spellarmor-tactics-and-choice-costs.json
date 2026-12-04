@@ -1,0 +1,435 @@
+{
+  "issues": [
+    975,
+    1013
+  ],
+  "build_under_reconstruction": 3910747,
+  "sources": {
+    "PCSkillInfo.xml": {
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2",
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml"
+    },
+    "AbnormalStatusInfo.xml": {
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2",
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml"
+    },
+    "steam-3910747-mage-hit-pc16-archive-and-six-class-prerequisites.json": {
+      "sha256": "8f1f49148e2e519cda3f621f2a3045a0f7407fa1ea527cd2bf19dc67db296a1d",
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase19-original-baseline-evidence/steam-3910747-mage-hit-pc16-archive-and-six-class-prerequisites.json"
+    }
+  },
+  "observations": {
+    "record": {
+      "author": "Ser Medieval",
+      "title_version": "1.0.0.8, North America Steam",
+      "published": "2018-06-06",
+      "scope": "Two separate visible Ability tabs. This is a record of displayed allocated bonuses, not a before-and-after live cast or simultaneous application."
+    },
+    "tactic_1_display": {
+      "time_s": 1014.962177,
+      "url": "https://www.youtube.com/watch?v=ZjcFwjtqBCM&t=1015s",
+      "physical_defense": 60,
+      "magic_defense": 50,
+      "hit": 10,
+      "dodge": 40
+    },
+    "tactic_2_display": {
+      "time_s": 1009.362177,
+      "url": "https://www.youtube.com/watch?v=ZjcFwjtqBCM&t=1009s",
+      "physical_defense": 60,
+      "resistance": 200,
+      "hit": 10,
+      "toughness": 40,
+      "hovered_node": {
+        "caption": "Increases Toughness",
+        "cost": 420,
+        "minimum_pc": 40,
+        "value": 40
+      }
+    }
+  },
+  "final_mage_node_rows": {
+    "541020": {
+      "cid": 541020,
+      "line": 56476,
+      "growth_line": 25745,
+      "growth_cid": 510020,
+      "pc": 13,
+      "beryls": 72,
+      "direct": [
+        {
+          "parameter": "armor",
+          "value": 60.0,
+          "line": 25746
+        }
+      ],
+      "attached": null
+    },
+    "541030": {
+      "cid": 541030,
+      "line": 56477,
+      "growth_line": 25749,
+      "growth_cid": 510030,
+      "pc": 16,
+      "beryls": 106,
+      "direct": [
+        {
+          "parameter": "spell_armor",
+          "value": 50.0,
+          "line": 25750
+        }
+      ],
+      "attached": null
+    },
+    "542030": {
+      "cid": 542030,
+      "line": 56496,
+      "growth_line": 25807,
+      "growth_cid": 520030,
+      "pc": 16,
+      "beryls": 106,
+      "direct": [
+        {
+          "parameter": "hit_rating",
+          "value": 10.0,
+          "line": 25808
+        }
+      ],
+      "attached": null
+    },
+    "542050": {
+      "cid": 542050,
+      "line": 56498,
+      "growth_line": 25814,
+      "growth_cid": 520050,
+      "pc": 23,
+      "beryls": 175,
+      "direct": [
+        {
+          "parameter": "resist_rating",
+          "value": 40.0,
+          "line": 25815
+        }
+      ],
+      "attached": {
+        "cid": 472020,
+        "line": 3030,
+        "modifiers": [
+          {
+            "parameter": "smith_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "handiwork_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "smelt_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "cook_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "alchemy_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          }
+        ]
+      }
+    },
+    "542070": {
+      "cid": 542070,
+      "line": 56500,
+      "growth_line": 25821,
+      "growth_cid": 520070,
+      "pc": 30,
+      "beryls": 0,
+      "direct": [],
+      "attached": {
+        "cid": 472040,
+        "line": 3045,
+        "modifiers": [
+          {
+            "parameter": "smith_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "handiwork_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "smelt_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "cook_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "alchemy_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "pvp_exp_coefficient",
+            "operation": "percent_inc",
+            "value": 10.0
+          }
+        ]
+      }
+    },
+    "542071": {
+      "cid": 542071,
+      "line": 56501,
+      "growth_line": 25822,
+      "growth_cid": 520071,
+      "pc": 30,
+      "beryls": 350,
+      "direct": [
+        {
+          "parameter": "resist_rating",
+          "value": 160.0,
+          "line": 25823
+        }
+      ],
+      "attached": null
+    },
+    "542072": {
+      "cid": 542072,
+      "line": 56502,
+      "growth_line": 25826,
+      "growth_cid": 520072,
+      "pc": 30,
+      "beryls": 350,
+      "direct": [
+        {
+          "parameter": "dodge_rating",
+          "value": 160.0,
+          "line": 25827
+        }
+      ],
+      "attached": null
+    },
+    "542090": {
+      "cid": 542090,
+      "line": 56504,
+      "growth_line": 25833,
+      "growth_cid": 520090,
+      "pc": 40,
+      "beryls": 420,
+      "direct": [
+        {
+          "parameter": "rc_resist_rating",
+          "value": 40.0,
+          "line": 25834
+        }
+      ],
+      "attached": {
+        "cid": 472060,
+        "line": 3062,
+        "modifiers": [
+          {
+            "parameter": "smith_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "handiwork_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "smelt_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "cook_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "alchemy_exp_modifier",
+            "operation": "percent_inc",
+            "value": 5.0
+          },
+          {
+            "parameter": "pvp_exp_coefficient",
+            "operation": "percent_inc",
+            "value": 10.0
+          },
+          {
+            "parameter": "critical_power",
+            "operation": "percent_inc",
+            "value": 10.0
+          }
+        ]
+      }
+    },
+    "544040": {
+      "cid": 544040,
+      "line": 56535,
+      "growth_line": 25938,
+      "growth_cid": 540040,
+      "pc": 20,
+      "beryls": 140,
+      "direct": [
+        {
+          "parameter": "dodge_rating",
+          "value": 40.0,
+          "line": 25939
+        }
+      ],
+      "attached": {
+        "cid": 474030,
+        "line": 3302,
+        "modifiers": [
+          {
+            "parameter": "hp_regen",
+            "operation": "percent_inc",
+            "value": 5.0
+          }
+        ]
+      }
+    }
+  },
+  "field_equivalence": {
+    "magic_defense": 16,
+    "resistance": 36,
+    "toughness": 37,
+    "hit_rating": 29,
+    "dodge_rating": 30
+  },
+  "pc30_mage_selection": {
+    "line": 61736,
+    "parent": 542070,
+    "resist_option": 542071,
+    "dodge_option": 542072
+  },
+  "mage_resist_build_breakdown": {
+    "resist_rating": "542050 +40, 542071 +160",
+    "rc_resist_rating": "542090 +40",
+    "provisional_boundary": "Displayed historical total agrees with the authored 3910747 route. Original final-server application, percent conversion and transfer when committing a preset remain unobserved."
+  },
+  "high_hit_path_costs": {
+    "guardian": {
+      "high_hit_node": 103050,
+      "pc30_selection": 103045,
+      "selection_line": 61746,
+      "options": [
+        {
+          "cid": 103046,
+          "cost": 350
+        },
+        {
+          "cid": 103047,
+          "cost": 350
+        }
+      ],
+      "direct_prerequisites_plus_node": 2000,
+      "with_one_selected_option": 2350,
+      "both_hit_branches_with_one_selected_option": 2565
+    },
+    "berserker": {
+      "high_hit_node": 243100,
+      "pc30_selection": 243070,
+      "selection_line": 61762,
+      "options": [
+        {
+          "cid": 243071,
+          "cost": 350
+        },
+        {
+          "cid": 243072,
+          "cost": 350
+        }
+      ],
+      "direct_prerequisites_plus_node": 2000,
+      "with_one_selected_option": 2350,
+      "both_hit_branches_with_one_selected_option": 2565
+    },
+    "ranger": {
+      "high_hit_node": 452100,
+      "pc30_selection": 452070,
+      "selection_line": 61730,
+      "options": [
+        {
+          "cid": 452071,
+          "cost": 350
+        },
+        {
+          "cid": 452072,
+          "cost": 350
+        }
+      ],
+      "direct_prerequisites_plus_node": 2000,
+      "with_one_selected_option": 2350,
+      "both_hit_branches_with_one_selected_option": 2565
+    },
+    "paladin": {
+      "high_hit_node": 743100,
+      "pc30_selection": 743070,
+      "selection_line": 61754,
+      "options": [
+        {
+          "cid": 743071,
+          "cost": 350
+        },
+        {
+          "cid": 743072,
+          "cost": 350
+        }
+      ],
+      "direct_prerequisites_plus_node": 2000,
+      "with_one_selected_option": 2350,
+      "both_hit_branches_with_one_selected_option": 2565
+    },
+    "mage": {
+      "high_hit_node": 543100,
+      "pc30_selection": 543070,
+      "selection_line": 61738,
+      "options": [
+        {
+          "cid": 543071,
+          "cost": 350
+        },
+        {
+          "cid": 543072,
+          "cost": 350
+        }
+      ],
+      "direct_prerequisites_plus_node": 2000,
+      "with_one_selected_option": 2350,
+      "both_hit_branches_with_one_selected_option": 2565
+    },
+    "assassin": {
+      "high_hit_node": 343100,
+      "pc30_selection": 343070,
+      "selection_line": 61770,
+      "options": [
+        {
+          "cid": 343071,
+          "cost": 350
+        },
+        {
+          "cid": 343072,
+          "cost": 350
+        }
+      ],
+      "direct_prerequisites_plus_node": 2000,
+      "with_one_selected_option": 2350,
+      "both_hit_branches_with_one_selected_option": 2565
+    }
+  },
+  "cost_scope": "2000 is the literal sum over precede_node_for_learn. 2350 includes one option in the PC30 selection parent. Source graph declares both options as priced separate nodes. Native enforcement of purchase of an option before continuing was not observed."
+}

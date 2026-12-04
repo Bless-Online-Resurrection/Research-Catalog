@@ -1,0 +1,62 @@
+{
+  "issue": 1013,
+  "target_build": 3910747,
+  "historical_source": {
+    "url": "https://bless-source.com/thread/19007-basic-paladin-guide/",
+    "author": "Kaisinel",
+    "posted": "2018-05-30",
+    "last_edit_visible": "2018-06-03",
+    "post": 1,
+    "server_profile": "Lilyanthes",
+    "reported": "Individual periodic damage ticks can miss; periodic damage and healing can crit. No counted sample or complete HP/MP combat log.",
+    "scope": "Western Steam Early Access, exact build unknown; not a final-build measurement."
+  },
+  "final_ui": {
+    "enum_space": "Flash BattleMessageType, NOT CEAttackChanceType and NOT packet wire values",
+    "constants": {
+      "CRITICAL_DOT_HIT": 8,
+      "ORDINARY_DOT_HIT": 9,
+      "MISS_DOT": 14,
+      "RESIST_DOT": 15
+    },
+    "rendering": {
+      "critical_lines": [
+        334,
+        335
+      ],
+      "critical": "Direct and periodic critical results select the same critical damage/heal rendering frame.",
+      "miss_and_resist_lines": [
+        298,
+        299
+      ],
+      "miss_and_resist": "Periodic failed results render status text rather than numerical damage.",
+      "ordinary_lines": [
+        362,
+        363
+      ]
+    },
+    "limits": "Display support does not prove a particular skill can produce each outcome or that retail rerolls at every tick. A yellow popup alone does not distinguish a direct critical from a periodic critical."
+  },
+  "local_static_comparison": {
+    "reference_commit": "393af6b9bb0e4ad6cf797eb8fb69e1a7180a9dcd",
+    "file": "server/arena_impacts.py",
+    "function": "commit_periodic_tick",
+    "line": 948,
+    "git_blob_matching_installed_file": "0b656cb62656a2a253d45bb7626dcc328939c377",
+    "rule": "No new critical/block roll for handled periodic ticks. Successful nonimmune branches commit ORDINARY_HIT.",
+    "scope": "Static code comparison only. Paladin periodic damage is not implied to be implemented by these branches."
+  },
+  "confidence": "Final UI cases confirmed. Early first-person description supports a research hypothesis, not a recovered final-server probability rule.",
+  "next_control": {
+    "scene": "One unrefreshed final-build status on one PvP target, no additional attacks, visible HP and timed outcomes for every expected tick.",
+    "observables": [
+      "Successful initial application followed by MISS/RESIST on a later scheduled tick.",
+      "Both ordinary and critical periodic results within the same unrefreshed status."
+    ],
+    "distinguishes": "Mixed outcomes refute copying one fixed outcome from attachment to every tick. They do not by themselves prove which ratings or multipliers were snapshotted."
+  },
+  "source_hashes": {
+    "J:\\Relocated\\Temp\\Bless-Archived-Resist-20261120\\flash\\scripts\\__Packages\\bless\\constants\\BattleMessageType.as": "5d43c06f71cd2e09262a610cce3805d329c3cfd5749eb2e4b6ad1257e7f83121",
+    "J:\\Relocated\\Temp\\Bless-Archived-Resist-20261120\\flash\\scripts\\__Packages\\bless\\ui\\BattleMessageView.as": "c0786bfabac2ce62d3840aa5dce654a6337cb1188d3e23341b68b1ea87165222"
+  }
+}

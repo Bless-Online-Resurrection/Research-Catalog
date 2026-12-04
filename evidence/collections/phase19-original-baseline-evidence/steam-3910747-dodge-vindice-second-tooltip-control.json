@@ -1,0 +1,307 @@
+{
+  "issues": [
+    87,
+    975,
+    1013
+  ],
+  "target_build": 3910747,
+  "observations": [
+    {
+      "character": "InFeRNo",
+      "class": "Ranger",
+      "level": 45,
+      "date": "2018-06-12",
+      "rating": 192,
+      "displayed_percent": 5.31,
+      "fraction_bounds": [
+        0.053050003945827484,
+        0.0531499981880188
+      ],
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=1409972049",
+      "detail": "ranger-level45-june2018-steam-info-hp-conversion.json"
+    },
+    {
+      "character": "Vindice",
+      "class": "Assassin",
+      "level": 45,
+      "date_published": "2018-08-13",
+      "gear_score": 16187,
+      "agility": 711,
+      "rating": 522,
+      "displayed_percent": 11.19,
+      "fraction_bounds": [
+        0.11185000091791153,
+        0.11194999516010284
+      ],
+      "seek_s": 707.597373,
+      "source": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=707s",
+      "detail": "assassin-level45-aug2018-vindice-character-info-20261119.json",
+      "visible_earlier_rating_without_tooltip": {
+        "seek_s": 705.471095,
+        "dodge_rating": 522
+      },
+      "scope": "Historical Original Steam. Dodge tooltip and visible gear, no explicit audit of every permanent or temporary effect. There is no verified passive sample at a second rating for this character."
+    }
+  ],
+  "model_discrimination_if_same_rating_only_formula_and_no_direct_modifiers": {
+    "linear_through_zero_at_522_percent_bounds": [
+      14.422969822771847,
+      14.450155757367611
+    ],
+    "full_cap_saturation_R_over_R_plus_K_at_522_percent_bounds": [
+      13.217776960433316,
+      13.240605772810625
+    ],
+    "minimum_model_excess_pp": {
+      "linear": 3.227970306761563,
+      "saturating": 2.0227774444230313
+    },
+    "K_bounds_from_InFeRNo": [
+      3420.4178089488832,
+      3427.2268750076364
+    ],
+    "K_bounds_from_Vindice": [
+      4140.796092607893,
+      4144.9646465457245
+    ],
+    "limits": "Different class and month. This compares simple common rating-only models. It does not establish a class coefficient or the same formula with all direct bonuses removed."
+  },
+  "vindice_direct_bonuses_discussion": {
+    "food": {
+      "name": "Sweet Saffron Pudding",
+      "item_cid": 9910269,
+      "status_cid": 640091,
+      "dodge_inc": 0.241,
+      "block_inc": 0.241,
+      "duration_seconds": 1800,
+      "video_url": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=207s",
+      "raw_item_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:18333",
+      "raw_status_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:4210"
+    },
+    "skill": {
+      "name": "Acrobat: Enhancement III",
+      "skill_id": 1320083,
+      "video_url": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=710s",
+      "raw_skill_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:13955",
+      "raw_status_file": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "final_status_controls": [
+        {
+          "cid": 321190,
+          "dodge_chance_increment": 0.5,
+          "duration_s": 4,
+          "line": 43325
+        },
+        {
+          "cid": 321191,
+          "dodge_chance_increment": 0.5,
+          "duration_s": 4,
+          "line": 43329
+        },
+        {
+          "cid": 321192,
+          "dodge_chance_increment": 0.5,
+          "duration_s": 4,
+          "line": 43333
+        },
+        {
+          "cid": 321193,
+          "dodge_chance_increment": 0.5,
+          "duration_s": 4,
+          "line": 43337
+        },
+        {
+          "cid": 321194,
+          "dodge_chance_increment": 0.5,
+          "duration_s": 7,
+          "line": 43341
+        }
+      ]
+    },
+    "simultaneous_additive_forecast": {
+      "percent_from_same_visible_start_if_both_not_already_active": 85.28999999999999,
+      "scope": "Author estimates about 85–86%. The expected additive value is arithmetic, without a displayed activated state."
+    }
+  },
+  "vindice_raid_tactic_and_weight_normalization": {
+    "historical_controls": {
+      "unchanged_level_gear_score_agi_vit_dodge_rating": [
+        45,
+        16187,
+        711,
+        581,
+        522
+      ],
+      "envenom_frame": {
+        "source": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=197s",
+        "hud_stance_glyph": "green",
+        "toughness": 1223
+      },
+      "raid_frame": {
+        "source": "https://www.youtube.com/watch?v=YHoCvHlpnxc&t=707s",
+        "hud_stance_glyph": "purple",
+        "toughness": 1176
+      },
+      "candidate_armor_values_using_floor_Armor_over_4_plus_Vitality_over_2_and_5_percent_armor_reduction": [
+        3730,
+        3731,
+        3732
+      ],
+      "scope": "The stance attribution uses the visible HUD glyph rather than the selected edit tab. The Toughness calculation is an independent consistency check for the armor penalty."
+    },
+    "final_raid_tactic": {
+      "stance": 300030,
+      "icon": 5663,
+      "status_cids": [
+        1350100,
+        1350101,
+        1350102,
+        1350103,
+        1350104,
+        1350105
+      ],
+      "dodge_chance_flat_decrease": 0.05,
+      "armor_and_spell_armor_percent_decrease": 5,
+      "skills": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml:23590",
+      "statuses": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:42088"
+    },
+    "seven_medium": {
+      "status_cid": 350170,
+      "hud_icon_index": 230144,
+      "class_effect_picker": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCInfo.xml:4019",
+      "authored_dodge_chance_increase": 0.03,
+      "status": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml:2267",
+      "verified_items": [
+        {
+          "cid": 21540141,
+          "line": 54967
+        },
+        {
+          "cid": 21540142,
+          "line": 54983
+        },
+        {
+          "cid": 21540143,
+          "line": 54999
+        },
+        {
+          "cid": 21540144,
+          "line": 55015
+        },
+        {
+          "cid": 21540145,
+          "line": 55031
+        },
+        {
+          "cid": 21540146,
+          "line": 55047
+        },
+        {
+          "cid": 21540147,
+          "line": 55063
+        }
+      ],
+      "helm_through_boots_source": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/ItemInfo.xml:54967",
+      "older_hud_icon_control": "installed-681d4c7a-critical-rating-floor-and-skill-order.json"
+    },
+    "matching_status_icon_audit_from_final_client": [
+      {
+        "icon": 230144,
+        "final_statuses_using_icon": 7,
+        "relevant_modifiers": [
+          {
+            "cid": 350170,
+            "matches": [
+              [
+                "dodge_chance",
+                "inc",
+                "0.03"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "icon": 360024,
+        "final_statuses_using_icon": 1,
+        "relevant_modifiers": []
+      },
+      {
+        "icon": 230238,
+        "final_statuses_using_icon": 170,
+        "relevant_modifiers": []
+      },
+      {
+        "icon": 230202,
+        "final_statuses_using_icon": 1,
+        "relevant_modifiers": []
+      },
+      {
+        "icon": 360101,
+        "final_statuses_using_icon": 1,
+        "relevant_modifiers": []
+      }
+    ],
+    "conditional_before_raid_and_weight": {
+      "displayed_after_pp_change": 11.19,
+      "signed_net_direct_change_pp": -2,
+      "normalized_percent": 13.19,
+      "fraction_bounds": [
+        0.13185000091791152,
+        0.13194999516010283
+      ],
+      "assumption": "The historical stance and armor used the same flat increments as final Steam and there is no other change to the baseline."
+    }
+  },
+  "conditional_same_level_shared_saturation_check": {
+    "formula": "R/(R+K)",
+    "K_ranges": {
+      "Vindice_corrected": [
+        3434.044101150789,
+        3437.044341038662
+      ],
+      "Aari_after_reopen": [
+        3435.5986660533113,
+        3438.350164732963
+      ],
+      "intersection": [
+        3435.5986660533113,
+        3437.044341038662
+      ],
+      "InFeRNo_when_raw_input_is_displayed_integer_192": [
+        3420.4178089488832,
+        3427.2268750076364
+      ]
+    },
+    "InFeRNo_required_pre_wire_rating_range_if_same_K": [
+      192.46900422393713,
+      192.93330532687713
+    ],
+    "compatible_example": {
+      "K": 3436,
+      "rows": [
+        {
+          "character": "InFeRNo",
+          "hypothetical_formula_input": 192.66,
+          "published_rating": 192,
+          "direct_change_pp": 0,
+          "model_percent": 5.309397959577365
+        },
+        {
+          "character": "Vindice",
+          "hypothetical_formula_input": 522,
+          "published_rating": 522,
+          "direct_change_pp": -2,
+          "model_percent": 11.188479029813035
+        },
+        {
+          "character": "Aari",
+          "hypothetical_formula_input": 589,
+          "published_rating": 589,
+          "direct_change_pp": 0,
+          "model_percent": 14.633540372670808
+        }
+      ]
+    },
+    "limits": "The example relies on an unobserved fractional Dodge Rating for the Ranger plus no further chance modifiers. It does not identify native pre-wire arithmetic, a level scale, or a final Steam formula."
+  }
+}

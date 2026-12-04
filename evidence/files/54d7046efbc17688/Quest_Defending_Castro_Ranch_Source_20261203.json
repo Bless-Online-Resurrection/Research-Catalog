@@ -1,0 +1,931 @@
+{
+  "story_block": "G08_S01_P02",
+  "client_story_list": [
+    "G08S020",
+    "G08S021",
+    "G08S022",
+    "G08S030"
+  ],
+  "quest_records": [
+    {
+      "quest_id": "11008",
+      "quest_code": "G08S020",
+      "name_en": "Defending Castro's Ranch",
+      "name_rus_file": "Линия обороны Кастры",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "11",
+      "level_recommended": "13",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "0",
+      "reward_money_client": "0",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "You got the <font color='#01b6b8'><itemName:G08_Operation_Letter></font> after defeating the<font color='#ffd200'><npcName:G08_Bandits_Boss></font>. You must talk to <font color='#8ff21a'><npcName:G08_Chico_02></font> at the Horsehair Wind Inn to learn more about it.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Chico_02\",\"summary\":\"$*questInfo-G08S020-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11008\",\"name\":\"G08S020\",\"local_name\":\"$*questInfo-G08S020-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S020-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Chico_02\",\"summary\":\"$*questInfo-G08S020-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    },
+    {
+      "quest_id": "11009",
+      "quest_code": "G08S021",
+      "name_en": "Defending Castro's Ranch",
+      "name_rus_file": "Линия обороны Кастры",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "11",
+      "level_recommended": "13",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "0",
+      "reward_money_client": "0",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "<font color='#8ff21a'><npcName:G08_MarcoMorte_02></font> told you the Red Masks' mission is to attack Castro's Ranch, one of the biggest ranches in the Prairie, and also the supplier of warhorses to the Amistad Federation. <font color='#8ff21a'><npcName:G08_Chico_02></font> said Castro's Ranch must never fall into the hands of the Red Masks and ordered you to go there immediately. You must go to the farm and warn them about the Red Masks so that preparations can be made.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"enterTerritory\",\"attributes\":{\"territory\":\"G08_BarrLanWesC_INS01\",\"summary\":\"$*questInfo-G08S021-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11009\",\"name\":\"G08S021\",\"local_name\":\"$*questInfo-G08S021-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S021-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"enterTerritory\",\"attributes\":{\"territory\":\"G08_BarrLanWesC_INS01\",\"summary\":\"$*questInfo-G08S021-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    },
+    {
+      "quest_id": "11010",
+      "quest_code": "G08S022",
+      "name_en": "Defending Castro's Ranch",
+      "name_rus_file": "Линия обороны Кастры",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "11",
+      "level_recommended": "13",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "0",
+      "reward_money_client": "0",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "You went to Castro's Ranch to warn them about the imminent attack by the Red Masks, but they were already under fire when you got there. To save the ranchers, you must defeat the <font color='#ffd200'><npcName:G08_Prairie_Plunderer>s</font>.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"kill\",\"attributes\":{\"npc\":\"G08_Prairie_Plunderer\",\"count\":\"8\",\"summary\":\"$*questInfo-G08S022-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11010\",\"name\":\"G08S022\",\"local_name\":\"$*questInfo-G08S022-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S022-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"kill\",\"attributes\":{\"npc\":\"G08_Prairie_Plunderer\",\"count\":\"8\",\"summary\":\"$*questInfo-G08S022-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    },
+    {
+      "quest_id": "11011",
+      "quest_code": "G08S030",
+      "name_en": "Defending Castro's Ranch",
+      "name_rus_file": "Линия обороны Кастры",
+      "quest_type": "story",
+      "location": "G08_Narbarra",
+      "level_min": "11",
+      "level_recommended": "13",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "4070",
+      "reward_money_client": "2068",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "You headed to Castro's Ranch to warn them about the imminent attack by the Red Masks, but the ranch was already under fire when you got there. You must speak to the Ranch Owner <font color='#8ff21a'><npcName:G08_Discharged_Soldier_Jilberto_Castro></font> to tell him who was behind the attack.",
+      "reward_nodes_json": "[{\"tag\":\"reward_fix\",\"attributes\":{\"item\":\"LumenaShop_Item_InventorySlotOpen\",\"count\":\"1\",\"pcclass\":\"none\"},\"children\":[]}]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"summary\":\"$*questInfo-G08S030-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Discharged_Soldier_Jilberto_Castro\"},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"11011\",\"name\":\"G08S030\",\"local_name\":\"$*questInfo-G08S030-local_name\",\"level_min\":\"11\",\"level_recommended\":\"13\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"G08_Narbarra\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-G08S030-text_objective_summary\",\"reward_money\":\"2068\",\"reward_experience\":\"4070\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"G08_Discharged_Soldier_Jilberto_Castro\"},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"summary\":\"$*questInfo-G08S030-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]},{\"tag\":\"reward_fix\",\"attributes\":{\"item\":\"LumenaShop_Item_InventorySlotOpen\",\"count\":\"1\",\"pcclass\":\"none\"},\"children\":[]}]"
+    }
+  ],
+  "reward_items": [
+    {
+      "type": "quest",
+      "id": "11011",
+      "quest_code": "G08S030",
+      "quest_name_en": "Defending Castro's Ranch",
+      "stage": "",
+      "reward_type": "reward_fix",
+      "item_code": "LumenaShop_Item_InventorySlotOpen",
+      "item_id": "51000026",
+      "item_name_en": "Inventory Expansion Ticket",
+      "item_name_rus_file": "Расширения инвентаря",
+      "item_matches_json": "[{\"item_id\":\"51000026\",\"item_code\":\"LumenaShop_Item_InventorySlotOpen\",\"item_name_en\":\"Inventory Expansion Ticket\",\"item_name_rus_file\":\"Расширения инвентаря\"}]",
+      "quantity": "1",
+      "class_condition": "none",
+      "token_type": "",
+      "reward_source_attributes_json": "{\"item\":\"LumenaShop_Item_InventorySlotOpen\",\"count\":\"1\",\"pcclass\":\"none\"}"
+    }
+  ],
+  "dialogue_links": [
+    {
+      "dialog_id": "111009",
+      "dialog_code": "G08_Chico_02_S020_QP",
+      "npc_code": "G08_Chico_02",
+      "npc_candidates_json": "[{\"id\":\"111102\",\"code\":\"G08_Chico_02\",\"steam\":\"true\"}]",
+      "quest_code": "G08S020",
+      "quest_id": "11008",
+      "quest_matches_json": "[{\"id\":\"11008\",\"code\":\"G08S020\",\"name_en\":\"Defending Castro's Ranch\",\"steam\":\"true\"}]",
+      "link_function": "talkSelection",
+      "link_attributes_json": "{\"quest\":\"G08S020\"}",
+      "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP-text-G08_Chico_02\",\"english\":\"By the way, the letter you brought me...\",\"rus_file\":\"Поговорим о письме.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP-text-G08_Chico_02-0\",\"english\":\"I put it together with what Marco found and I think I've uncovered their plan.\",\"rus_file\":\"Если сопоставить с тем, что выяснил Марко, цель негодяев очевидна...\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP-text-G08_Chico_02-1\",\"english\":\"They're going to attack Castro's Ranch in the southern Prairie!\",\"rus_file\":\"Они пытаются проникнуть на ферму Кастро в Западной степи.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP-selection_text-G08_Chico_02\",\"english\":\"What should we do?\",\"rus_file\":\"Тогда что же делать?\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP-selection_text-G08_Chico_02-0\",\"english\":\"Castro's Ranch?\",\"rus_file\":\"Ферма Кастро?\"}]",
+      "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"111009\",\"code_name\":\"G08_Chico_02_S020_QP\",\"npc_codename\":\"G08_Chico_02\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP-text-G08_Chico_02\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP-text-G08_Chico_02-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP-text-G08_Chico_02-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Chico_02_S020_QP-selection_text-G08_Chico_02\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"G08S020\"},\"children\":[]}]}]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Chico_02_S020_QP-selection_text-G08_Chico_02-0\"},\"children\":[]}]}"
+    },
+    {
+      "dialog_id": "111010",
+      "dialog_code": "G08_Chico_02_S020_QP1",
+      "npc_code": "G08_Chico_02",
+      "npc_candidates_json": "[{\"id\":\"111102\",\"code\":\"G08_Chico_02\",\"steam\":\"true\"}]",
+      "quest_code": "G08S020",
+      "quest_id": "11008",
+      "quest_matches_json": "[{\"id\":\"11008\",\"code\":\"G08S020\",\"name_en\":\"Defending Castro's Ranch\",\"steam\":\"true\"}]",
+      "link_function": "talkSelection",
+      "link_attributes_json": "{\"quest\":\"G08S020\"}",
+      "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP1-text-G08_Chico_02\",\"english\":\"It's one of the largest ranches in the Prairie.\",\"rus_file\":\"М-м, это самая крупная ферма в степи.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP1-text-G08_Chico_02-0\",\"english\":\"House Castro supplies war Horses to the Amistad Federation.\",\"rus_file\":\"Также род Кастро снабжает армию Амистада кавалерийскими лошадьми.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP1-text-G08_Chico_02-1\",\"english\":\"It's a crucial tactical facility. We can't let it fall to the Red Masks!\",\"rus_file\":\"Безусловно, такой стратегически важный ресурс не должен попасть в чужие руки!\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP1-selection_text-G08_Chico_02\",\"english\":\"What should we do?\",\"rus_file\":\"Тогда что же делать?\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP1-selection_text-G08_Chico_02-0\",\"english\":\"Why are they attacking there?\",\"rus_file\":\"Что там притягивает негодяев?\"}]",
+      "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"111010\",\"code_name\":\"G08_Chico_02_S020_QP1\",\"npc_codename\":\"G08_Chico_02\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP1-text-G08_Chico_02\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP1-text-G08_Chico_02-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP1-text-G08_Chico_02-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Chico_02_S020_QP1-selection_text-G08_Chico_02\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"G08S020\"},\"children\":[]}]}]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Chico_02_S020_QP1-selection_text-G08_Chico_02-0\"},\"children\":[]}]}"
+    },
+    {
+      "dialog_id": "111011",
+      "dialog_code": "G08_Chico_02_S020_QP2",
+      "npc_code": "G08_Chico_02",
+      "npc_candidates_json": "[{\"id\":\"111102\",\"code\":\"G08_Chico_02\",\"steam\":\"true\"}]",
+      "quest_code": "G08S020",
+      "quest_id": "11008",
+      "quest_matches_json": "[{\"id\":\"11008\",\"code\":\"G08S020\",\"name_en\":\"Defending Castro's Ranch\",\"steam\":\"true\"}]",
+      "link_function": "talkSelection",
+      "link_attributes_json": "{\"quest\":\"G08S020\"}",
+      "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP2-text-G08_Chico_02\",\"english\":\"I don't know if they are trying to weaken Navarra and the Amistad Federation...\",\"rus_file\":\"Не знаю, возможно, они хотят ослабить войско Амистада и Нарбарры...\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP2-text-G08_Chico_02-0\",\"english\":\"Or if they are concealing their true purpose, just like they did in Campagna.\",\"rus_file\":\"Или, может, как и тогда в Кампане, настоящая цель не столь очевидна.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP2-text-G08_Chico_02-1\",\"english\":\"The only thing we can be sure of is that we need to stop them!\",\"rus_file\":\"Но очевидно, что мы должны помешать негодяям.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP2-selection_text-G08_Chico_02\",\"english\":\"What should we do?\",\"rus_file\":\"Тогда что же делать?\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP2-selection_text-G08_Chico_02-0\",\"english\":\"Should we inform the army?\",\"rus_file\":\"Не стоит ли сообщить армии?\"}]",
+      "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"111011\",\"code_name\":\"G08_Chico_02_S020_QP2\",\"npc_codename\":\"G08_Chico_02\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP2-text-G08_Chico_02\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP2-text-G08_Chico_02-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP2-text-G08_Chico_02-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Chico_02_S020_QP2-selection_text-G08_Chico_02\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"G08S020\"},\"children\":[]}]}]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Chico_02_S020_QP2-selection_text-G08_Chico_02-0\"},\"children\":[]}]}"
+    },
+    {
+      "dialog_id": "111012",
+      "dialog_code": "G08_Chico_02_S020_QP3",
+      "npc_code": "G08_Chico_02",
+      "npc_candidates_json": "[{\"id\":\"111102\",\"code\":\"G08_Chico_02\",\"steam\":\"true\"}]",
+      "quest_code": "G08S020",
+      "quest_id": "11008",
+      "quest_matches_json": "[{\"id\":\"11008\",\"code\":\"G08S020\",\"name_en\":\"Defending Castro's Ranch\",\"steam\":\"true\"}]",
+      "link_function": "talkSelection",
+      "link_attributes_json": "{\"quest\":\"G08S020\"}",
+      "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP3-text-G08_Chico_02\",\"english\":\"I know, but there aren't enough troops in Navarra.\",\"rus_file\":\"Да, но сейчас у Нарбарры нет лишних войск.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP3-text-G08_Chico_02-0\",\"english\":\"The main force of the Navarran army went south to stop the Gnoll Tribe.\",\"rus_file\":\"Основные силы войск Нарбарры ушли на юг, чтобы остановить гноллов.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Chico_02\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP3-text-G08_Chico_02-1\",\"english\":\"We have to help House Castro protect itself!\",\"rus_file\":\"Нам ничего не остается, кроме как помочь клану Кастро защитить себя!..\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Chico_02_S020_QP3-selection_text-G08_Chico_02\",\"english\":\"What's our next move?\",\"rus_file\":\"Тогда что же делать?\"}]",
+      "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"111012\",\"code_name\":\"G08_Chico_02_S020_QP3\",\"npc_codename\":\"G08_Chico_02\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP3-text-G08_Chico_02\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP3-text-G08_Chico_02-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Chico_02\",\"text\":\"$*dialogInfo-G08_Chico_02_S020_QP3-text-G08_Chico_02-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Chico_02_S020_QP3-selection_text-G08_Chico_02\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"G08S020\"},\"children\":[]}]}]}]}"
+    },
+    {
+      "dialog_id": "111041",
+      "dialog_code": "G08_Discharged_Soldier_Jilberto_Castro_S030_QP",
+      "npc_code": "G08_Discharged_Soldier_Jilberto_Castro",
+      "npc_candidates_json": "[{\"id\":\"111083\",\"code\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"steam\":\"true\"}]",
+      "quest_code": "G08S030",
+      "quest_id": "11011",
+      "quest_matches_json": "[{\"id\":\"11011\",\"code\":\"G08S030\",\"name_en\":\"Defending Castro's Ranch\",\"steam\":\"true\"}]",
+      "link_function": "talkSelection",
+      "link_attributes_json": "{\"quest\":\"G08S030\"}",
+      "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"key\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP-text-G08_Discharged_Soldier_Jilberto_Castro\",\"english\":\"Thank you so much! We defeated him much more easily with your aid.\",\"rus_file\":\"Огромное спасибо! Благодаря тебе у нас получилось легко отбиться от врагов.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"key\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP-text-G08_Discharged_Soldier_Jilberto_Castro-0\",\"english\":\"I thank you in the name of House Castro of the Prairie, savior.\",\"rus_file\":\"От имени дома Кастро выражаю благодарность спасителю!\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP-selection_text-G08_Discharged_Soldier_Jilberto_Castro\",\"english\":\"Do you know who they were?\",\"rus_file\":\"Кто эти разбойники?\"}]",
+      "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"111041\",\"code_name\":\"G08_Discharged_Soldier_Jilberto_Castro_S030_QP\",\"npc_codename\":\"G08_Discharged_Soldier_Jilberto_Castro\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"text\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP-text-G08_Discharged_Soldier_Jilberto_Castro\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"text\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP-text-G08_Discharged_Soldier_Jilberto_Castro-0\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP-selection_text-G08_Discharged_Soldier_Jilberto_Castro\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"quest\":\"G08S030\"},\"children\":[]}]}]}]}"
+    },
+    {
+      "dialog_id": "111043",
+      "dialog_code": "G08_Discharged_Soldier_Jilberto_Castro_S030_QP2",
+      "npc_code": "G08_Discharged_Soldier_Jilberto_Castro",
+      "npc_candidates_json": "[{\"id\":\"111083\",\"code\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"steam\":\"true\"}]",
+      "quest_code": "G08S030",
+      "quest_id": "11011",
+      "quest_matches_json": "[{\"id\":\"11011\",\"code\":\"G08S030\",\"name_en\":\"Defending Castro's Ranch\",\"steam\":\"true\"}]",
+      "link_function": "questReward",
+      "link_attributes_json": "{\"quest\":\"G08S030\"}",
+      "localized_text_json": "[{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"key\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP2-text-G08_Discharged_Soldier_Jilberto_Castro\",\"english\":\"Well, all I know is that the enemy were after our lives and our property...\",\"rus_file\":\"Не знаю, кроме того, что они хотели нас убить и отнять добро, других мыслей нет...\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"key\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP2-text-G08_Discharged_Soldier_Jilberto_Castro-0\",\"english\":\"We will find out soon. Castro hears everything in the Prairie.\",\"rus_file\":\"В любом случае, скоро мы все узнаем. В степях нет того, о чем бы не знал Кастро.\"},{\"node\":\"dialog_text\",\"field\":\"text\",\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"key\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP2-text-G08_Discharged_Soldier_Jilberto_Castro-1\",\"english\":\"I will let you know if we find anything about them, savior.\",\"rus_file\":\"Когда я схвачу негодяев за хвост, сообщу благодетелю.\"},{\"node\":\"selection\",\"field\":\"selection_text\",\"talker\":\"\",\"key\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP2-selection_text-G08_Discharged_Soldier_Jilberto_Castro\",\"english\":\"All right.\",\"rus_file\":\"Хорошо.\"}]",
+      "full_dialog_json": "{\"tag\":\"dialogInfo\",\"attributes\":{\"dialog_id\":\"111043\",\"code_name\":\"G08_Discharged_Soldier_Jilberto_Castro_S030_QP2\",\"npc_codename\":\"G08_Discharged_Soldier_Jilberto_Castro\"},\"children\":[{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"text\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP2-text-G08_Discharged_Soldier_Jilberto_Castro\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"text\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP2-text-G08_Discharged_Soldier_Jilberto_Castro-0\"},\"children\":[]},{\"tag\":\"dialog_text\",\"attributes\":{\"talker\":\"G08_Discharged_Soldier_Jilberto_Castro\",\"text\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP2-text-G08_Discharged_Soldier_Jilberto_Castro-1\"},\"children\":[]},{\"tag\":\"selection\",\"attributes\":{\"selection_text\":\"$*dialogInfo-G08_Discharged_Soldier_Jilberto_Castro_S030_QP2-selection_text-G08_Discharged_Soldier_Jilberto_Castro\"},\"children\":[{\"tag\":\"function\",\"attributes\":{},\"children\":[{\"tag\":\"questReward\",\"attributes\":{\"quest\":\"G08S030\"},\"children\":[]}]}]}]}"
+    }
+  ],
+  "sources_sha256": {
+    "BlessOnline_Quests_Summary_Expanded_20261202.csv": "fbe086c27774836d48989413cce7460722360490bad0a4c81244f876b9270586",
+    "BlessOnline_Quest_Objectives_20261202.csv": "f45ed785dae68a8454c9f6fa345cb10be8df9b37c982ea80995065e7d8bc0d9e",
+    "BlessOnline_Quest_Client_Reference_20261202.csv": "d8cabbd068914b1c0568db52353fbb084d57f58d0336b4009a77ce823d4e84b6",
+    "BlessOnline_Quest_Reward_Items_20261202.csv": "6b088f4423fdeb2750468fad86077b1ae613f4e51ddd266a904e12539458cf77",
+    "BlessOnline_Quest_Dialogue_Links_20261202.csv": "38f18eca9eb0ed114355ed467e88f52592d0738ee9ff3ffef5f54e2d4a8cad1b"
+  },
+  "limits": "Порядок клиентского сюжетного списка не доказывает условия серверного перехода. Награда, поведение предмета, зачёт убийств, размещение и видеонаблюдение не подтверждены.",
+  "inventory_ticket_effect": {
+    "item_id": 51000026,
+    "code": "LumenaShop_Item_InventorySlotOpen",
+    "iteminfo_xml": [
+      "<ns0:itemInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:item_id=\"51000026\" ns0:name=\"LumenaShop_Item_InventorySlotOpen\" ns0:name_k=\"$*itemInfo-LumenaShop_Item_InventorySlotOpen-name_k\" ns0:description_k=\"$*itemInfo-LumenaShop_Item_InventorySlotOpen-description_k\" ns0:item_category=\"Inventory_Expansion\" ns0:tablet_material_category=\"nil\" ns0:icon_index=\"300172\" ns0:grade=\"rare\" ns0:onuse_skill=\"nil\" ns0:enable_sale=\"false\" ns0:buy_price=\"0\" ns0:sell_price=\"0\" ns0:cinis_bonus_modifier=\"0\" ns0:gold_bonus_modifier=\"0\" ns0:destroyable=\"true\" ns0:bondingType=\"OnGet\" ns0:stackable=\"1\" ns0:max_holding_count=\"0\" ns0:equip_category=\"none\" ns0:usable_realm=\"none\" ns0:usable_minlv=\"1\" ns0:usable_maxlv=\"0\" ns0:legend_optpool=\"nil\" ns0:max_potential_lv=\"0\" ns0:item_set_name=\"nil\" ns0:exchange_auto_fill=\"false\" ns0:socketset_link=\"nil\" ns0:rune_link=\"nil\" ns0:rune_type=\"nil\" ns0:rune_level=\"0\" ns0:exchange_limit_price_preset=\"nil\" ns0:repair_cost=\"0\" ns0:desynthesizable=\"false\" ns0:desynthesis_slot_min=\"0\" ns0:desynthesis_great_success_chance=\"0\" ns0:max_equip_evolution=\"0\" ns0:gear_score=\"0\">\n    <ns0:onUseEffect>\n      <ns0:openinventoryslot ns0:ExpansionSlotCount=\"8\" />\n    </ns0:onUseEffect>\n  </ns0:itemInfo>\n  "
+    ],
+    "source": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml",
+    "sha256": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "interpretation": "В onUseEffect указан openinventoryslot ExpansionSlotCount=8. Это действие клиента, не доказательство фактической выдачи, использования или изменения сохранения сервером."
+  },
+  "ranch_phase_and_plunderers": {
+    "phase_id": 11000,
+    "phase_code": "Bless_Field_G08_PH1",
+    "phase_xml": [
+      "<ns0:phaseFieldInfo xmlns:ns0=\"http://bless-comm/BLGame\" ns0:phase_field_id=\"11000\" ns0:code_name=\"Bless_Field_G08_PH1\" ns0:name_k=\"$*phaseFieldInfo-Bless_Field_G08_PH1-name_k\" ns0:description_k=\"$*phaseFieldInfo-Bless_Field_G08_PH1-description_k\" ns0:worldMap_id=\"Bless_P\" ns0:volume=\"G08_BarrLanWesC_INS01\">\n    <ns0:transition_FX ns0:inoutType=\"in\" ns0:TransitionFX=\"2\" />\n    <ns0:transition_FX ns0:inoutType=\"out\" ns0:TransitionFX=\"2\" />\n  </ns0:phaseFieldInfo>\n  "
+    ],
+    "npc_id": 110004,
+    "npc_records": [
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270023",
+              "name": "Bless_Field_G08_IN1_mob",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_003_35"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "12",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270023",
+              "name": "Bless_Field_G08_IN1_mob",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_003_44"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "3",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_01"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_02"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_03"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_04"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_05"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_06"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_07"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_08"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_09"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_10"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_11"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_17"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_18"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_19"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_20"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      },
+      {
+        "npc_id": "110004",
+        "ancestors": [
+          {
+            "tag": "levelInfo",
+            "attributes": {
+              "level_id": "11270042",
+              "name": "G08_BarrLanWesC_mob_004",
+              "worldMap_type": "phaseField",
+              "phase_field_code_name": "Bless_Field_G08_PH1",
+              "volume_field_code_name": "G08_Narbarra",
+              "allspawn": "true",
+              "respawn": "true",
+              "hide_all_in_instance_field": "false",
+              "hide_all_in_phase_field": "false"
+            }
+          },
+          {
+            "tag": "territorySpawnDataInfo",
+            "attributes": {
+              "territory": "G08_BarrLanWesC_mob_004_21"
+            }
+          }
+        ],
+        "spawn": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "G08_Prairie_Plunderer",
+          "except_from_allspawn": "false",
+          "pos_type": "random",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        }
+      }
+    ],
+    "source_sha256": {
+      "J:\\Relocated\\Artifacts\\Bless-M08-Mob-Balance-20261201\\NPC-LEVELINFO-REFERENCES-20261202.json": "1f32039337b7fb1cb390e2e282f515b72e40c69713a22d8ba065e3206a15c8b9",
+      "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\WorldInfo.xml": "68db1bc41a1db3da6c549104fa9c88501644a26e59108db2c3e97ed7a415fdaa"
+    },
+    "limits": "18 записей размещения относятся к фазе; числа count внутри записей и повторные территории не означают реальное количество одновременно живых существ. Связь цели enterTerritory с областью подтверждена именем, но вход, фаза и активация сервером не доказаны."
+  }
+}

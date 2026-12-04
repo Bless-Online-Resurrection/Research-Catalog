@@ -1,0 +1,43 @@
+{
+  "source": {
+    "url": "https://www.youtube.com/watch?v=lXdahIvVIHY&t=772s",
+    "uploader": "Lyneaor",
+    "upload_date": "2019-08-27"
+  },
+  "character": {
+    "class": "Paladin",
+    "race": "Mascu",
+    "level": 6,
+    "gear_score": 212,
+    "maximum_hp": 2125
+  },
+  "direct_numeric_cross_checks": [
+    {
+      "seconds_approx": [
+        772.8,
+        773.18
+      ],
+      "hp": [
+        1357,
+        1211
+      ],
+      "red_damage": 146
+    },
+    {
+      "seconds_approx": [
+        774.6,
+        775.03
+      ],
+      "hp": [
+        1065,
+        946
+      ],
+      "red_damage": 119
+    }
+  ],
+  "conclusion": "In two selected level-six HUD states the red text with a minus sign exactly agrees with numeric current HP loss. No separate shield number was seen in these pairs. Match does not automatically cover unsigned critical or blocked cases.",
+  "hud_script_evidence": "original-3910747-hud-hp-and-battletext.json",
+  "image_sha256": {
+    "paladin-august-popup-hud-calibration.jpg": "4dd683e5236f044df1bec3db7bd0c99e2a999c1b8025e90703cec1a2ce7a245a"
+  }
+}

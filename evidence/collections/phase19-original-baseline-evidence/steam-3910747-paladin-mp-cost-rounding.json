@@ -1,0 +1,315 @@
+{
+  "steam_build_context": "Recorded gameplay in final Steam window. Exact executable build not visible in footage. Skill rows from extracted Steam build 3910747.",
+  "xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCSkillInfo.xml",
+  "sources": {
+    "pc18": "https://www.youtube.com/watch?v=FI503O7wcvs&t=4500s",
+    "pc10": "https://www.youtube.com/watch?v=uSUQJ2j6DNg&t=1294s",
+    "release": "https://github.com/Bless-Online-Resurrection/Bless-Online-Resurrection/blob/925ee55e518be92a5d6d36c5385498bbb0234720/server/skill_resources.py#L168-L175"
+  },
+  "protection_slots": {
+    "stance_cid": 700010,
+    "starter_slot": 721001,
+    "verdict_slot": 721102,
+    "conviction_slot": 721112,
+    "rapid_strike_slot": 721101,
+    "punishment_slot": 721111
+  },
+  "pc18_verdict": {
+    "skill_id": 751170,
+    "name": "Verdict",
+    "max_mp": 574,
+    "before_rounding": "38.70",
+    "floor": 38,
+    "nearest_half_up": 39,
+    "ceil_release": 39,
+    "video": "FI503O7wcvs",
+    "clip": "paladin-effect130-4500.ts",
+    "clip_sha256": "aebac90a83a16011c9708467de2df11a037284b47abed31e168490fc310d6ecb",
+    "clip_start": 4499.199408000039,
+    "archive_window": [
+      4500.179,
+      4500.649
+    ],
+    "before_after_mana": [
+      574,
+      536
+    ],
+    "observed_delta": 38
+  },
+  "pc18_conviction": {
+    "skill_id": 751190,
+    "name": "Conviction",
+    "max_mp": 574,
+    "before_rounding": "31.96",
+    "floor": 31,
+    "nearest_half_up": 32,
+    "ceil_release": 32,
+    "video": "FI503O7wcvs",
+    "clip": "paladin-effect130-4500.ts",
+    "clip_sha256": "aebac90a83a16011c9708467de2df11a037284b47abed31e168490fc310d6ecb",
+    "clip_start": 4499.199408000039,
+    "archive_window": [
+      4501.139,
+      4501.339
+    ],
+    "before_after_mana": [
+      536,
+      505
+    ],
+    "observed_delta": 31
+  },
+  "pc18_other_31_mp_spend": {
+    "archive_window": [
+      4503.439,
+      4503.639
+    ],
+    "before_after_mana": [
+      545,
+      514
+    ],
+    "reason_not_counted_as_link": "The R/T branch was not isolated for this repetition."
+  },
+  "pc10_punishment": {
+    "skill_id": 751180,
+    "name": "Punishment",
+    "max_mp": 392,
+    "before_rounding": "24.68",
+    "floor": 24,
+    "nearest_half_up": 25,
+    "ceil_release": 25,
+    "video": "uSUQJ2j6DNg",
+    "clip": "paladin-mp-next-1292.ts",
+    "clip_sha256": "6b1f91c4bf253b7954006df84562e5f30b3cc241dff643d6d9e4d5a46dd4e79f",
+    "clip_start": 1291.9998300000022,
+    "archive_window": [
+      1294.18,
+      1294.32
+    ],
+    "before_after_mana": [
+      334,
+      310
+    ],
+    "observed_delta": 24
+  },
+  "published_source_cost_rules": {
+    "751150": [],
+    "751160": [],
+    "751170": [
+      {
+        "param_type": "cost",
+        "value": "10",
+        "percent": "0.05"
+      }
+    ],
+    "751180": [
+      {
+        "param_type": "cost",
+        "value": "9",
+        "percent": "0.04"
+      }
+    ],
+    "751190": [
+      {
+        "param_type": "cost",
+        "value": "9",
+        "percent": "0.04"
+      }
+    ]
+  },
+  "cost_growth_rows": {
+    "paladin_stance_02_startskill01_qte02_realdata": [
+      {
+        "growth_id": 712061,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712061,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712062,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712062,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712063,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712063,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712064,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712064,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712065,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712065,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      }
+    ],
+    "paladin_stance_02_startskill01_finish01_realdata": [
+      {
+        "growth_id": 712081,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712081,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712082,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712082,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712083,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712083,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712084,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712084,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712085,
+        "param_type": "invokableCost",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      },
+      {
+        "growth_id": 712085,
+        "param_type": "invokableCostInPercent",
+        "param_change_type": "percent_dec",
+        "value": "5"
+      }
+    ]
+  },
+  "qualifications": [
+    "At PC18, the 38-MP spend after Strike identifies Verdict; the alternative follow-up Rapid Strike has no mana cost. The only next action after Verdict is Conviction.",
+    "Conviction has no cost-reduction modifier in its PCSkill growth rows. Verdict and Punishment each have a right talent reducing both listed cost inputs by five percent per rank. The PC10 Punishment observation alone cannot exclude a discounted ceiling.",
+    "Two PC18 controls and one consistent PC10 control support truncation for this sequence. Other Paladin skills, Mage, modifiers, choice of applying floor to base plus fraction versus fraction alone with integral fixed cost, and minimum costs are outside observed scope.",
+    "Both video clips have their own nearby positive mana ticks, separate from the recorded downward changes."
+  ],
+  "snapshot_cap_projection": {
+    "742": [
+      {
+        "skill_id": 751170,
+        "name": "Verdict",
+        "max_mp": 742,
+        "before_rounding": "47.10",
+        "floor": 47,
+        "nearest_half_up": 47,
+        "ceil_release": 48
+      },
+      {
+        "skill_id": 751180,
+        "name": "Punishment",
+        "max_mp": 742,
+        "before_rounding": "38.68",
+        "floor": 38,
+        "nearest_half_up": 39,
+        "ceil_release": 39
+      },
+      {
+        "skill_id": 751190,
+        "name": "Conviction",
+        "max_mp": 742,
+        "before_rounding": "38.68",
+        "floor": 38,
+        "nearest_half_up": 39,
+        "ceil_release": 39
+      }
+    ],
+    "5000": [
+      {
+        "skill_id": 751170,
+        "name": "Verdict",
+        "max_mp": 5000,
+        "before_rounding": "260.00",
+        "floor": 260,
+        "nearest_half_up": 260,
+        "ceil_release": 260
+      },
+      {
+        "skill_id": 751180,
+        "name": "Punishment",
+        "max_mp": 5000,
+        "before_rounding": "209.00",
+        "floor": 209,
+        "nearest_half_up": 209,
+        "ceil_release": 209
+      },
+      {
+        "skill_id": 751190,
+        "name": "Conviction",
+        "max_mp": 5000,
+        "before_rounding": "209.00",
+        "floor": 209,
+        "nearest_half_up": 209,
+        "ceil_release": 209
+      }
+    ]
+  },
+  "montage": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\steam-3910747-paladin-mp-cost-control.png",
+    "sha256": "2c4a42f5db0dbd938c799c190a7120d76c29b088e3a07abc99b5e79aa7ca1864"
+  }
+}

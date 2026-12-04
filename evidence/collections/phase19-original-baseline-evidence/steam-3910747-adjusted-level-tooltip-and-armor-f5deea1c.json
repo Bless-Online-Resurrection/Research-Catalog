@@ -1,0 +1,1007 @@
+{
+  "scope": "Combat level versus progression level. Native wire 245 and tooltip check, independent arithmetic scenarios, no original server HP measurement.",
+  "sources": [
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-native/Bless.exe",
+      "sha256": "ad9695b40473bf4f462999f6d9dadb2e6fc129abd24e2a5800e606bc69dba284"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/CookedContent/Script/BLGame.u",
+      "sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e"
+    },
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCParam.ENG",
+      "sha256": "a388b0f00acdda36604663aca78bb51d75fee09fb2328421e205f2cb1af8b49e"
+    }
+  ],
+  "named_fields": {
+    "Level": {
+      "ref": 4926,
+      "offset": "0xc0"
+    },
+    "AdjustLevel": {
+      "ref": 4927,
+      "offset": "0xc4"
+    }
+  },
+  "network_adjust_level": {
+    "opcode": 245,
+    "name": "SC_CHANGE_ADJUST_LEVEL_REP",
+    "reader_rva": "0x1e25060",
+    "sid_then_event": "0x28865d0 dispatches PawnRepInfo.UpdateAdjustLevel for local or other SID",
+    "update_adjust_level_name_rva": "0x4ba0a18",
+    "event_name_init_store_rva": "0x23726d0",
+    "event_name_slot_rva": "0x5cf7278",
+    "net_event_dispatch_rva": "0x215b890",
+    "party_data_writer_rva": "0x25b412f",
+    "script_property_write_ref": 4927,
+    "script_ui_flag_ref": 11659
+  },
+  "progression_level": {
+    "opcode": 748,
+    "name": "SC_UPDATE_LEVEL_REP",
+    "handler_path": "BLNetHandler.SC_UPDATE_LEVEL_REP",
+    "set_param_data_ref": 19871,
+    "native_level_write": "0x25f9f43",
+    "native_adjust_level_write": "0x25f9f4c"
+  },
+  "tooltip": {
+    "selector": "PCParam-Default-LEVEL reads ParamData.AdjustLevel",
+    "ADJUST_LEVEL_ui_units": "level",
+    "raw_read_rva": "0x2606b38",
+    "level_multiply_rva": "0x2606bd2",
+    "final_conversion": "cvttss2si 0x2606be7",
+    "critical_limit": "Local tooltip side only. AP/FP read published params and can be separately changed on normalization."
+  },
+  "selected_bytecode": [
+    {
+      "ref": 19979,
+      "path": "PawnRepInfo.UpdateAdjustLevel",
+      "file_offset": 7481579,
+      "stored_script_size": 69,
+      "hex_sample": "0f 35 3f 13 00 00 45 13 00 00 00 01 01 8b 4d 00 00 00 0a 4e 00 00 14 19 01 90 4d 00 00 0a 00 8b 2d 00 00 00 2d 01 8b 2d 00 00 27 1b 90 02 00 00 00 00 00 00 43 6e 70 00 00 00 00 00 00 00 00 00 00 16 04 0b 53",
+      "script_sha256": "00ca8bc9cedab82def50902f532a6880340c587999e8e7d9b0530c2edc3d1f18"
+    },
+    {
+      "ref": 20205,
+      "path": "PlayerRepInfo.GetLevel",
+      "file_offset": 7498934,
+      "stored_script_size": 24,
+      "hex_sample": "04 35 3f 13 00 00 45 13 00 00 00 00 01 8b 4d 00 00 04 3a ec 4e 00 00 53",
+      "script_sha256": "dca5e491eeb2a1c2ec3559ef2af4e9cbe58236f9eb364f39ddba38f9c47ed871"
+    },
+    {
+      "ref": 26946,
+      "path": "NETHandler.SC_CHANGE_ADJUST_LEVEL_REP",
+      "file_offset": 8007050,
+      "stored_script_size": 3,
+      "hex_sample": "04 0b 53",
+      "script_sha256": "10941dedc1b7fd60933ac0dba3e874553eabd6afa293a147e89244bcd2f966f1"
+    },
+    {
+      "ref": 28887,
+      "path": "BLNetHandler.SC_UPDATE_LEVEL_REP",
+      "file_offset": 8118779,
+      "stored_script_size": 1777,
+      "hex_sample": "1c 71 6e 00 00 00 d6 70 00 00 48 d5 70 00 00 48 d4 70 00 00 16 0f 00 d3 70 00 00 2e 1b 7b 00 00 12 20 a3 73 00 00 13 00 3a 72 00 00 00 1c 3c 72 00 00 00 d6 70 00 00 16 07 32 0b 77 00 d3 70 00 00 2a 16 0f 00 cd 70 00 00 35 3e 13 00 00 45 13 00 00 00 00 19 19 00 d3 70 00 00 09 00 79 2d 00 00 00 01 79 2d 00 00 09 00 8b 4d 00 00 00 01 8b 4d 00 00 19 00 d3 70 00 00 26 00 00 00 00 00 00 1c 63 79 00 00 35 ee 16 00 00 ef 16 00 00 00 00 48 d4 70 00 00 16 19 19 01 a3 fb ff ff 09 00 d2 5d 00 00 00 01 d2 5d 00 00 26 00 00 00 00 00 00 1c 9f 4d 00 00 35 ee 16 00 00 ef 16 00 00 00 01 48 d4 70 00 00 16 19 19 01 a3 fb ff ff 09 00 d2 5d 00 00 00 01 d2 5d 00 00 26 00 00 00 00",
+      "script_sha256": "553e580a51c3efb978ab9ae7f57da126a91ace7372e76e13fcebf1eed70e311e"
+    }
+  ],
+  "native_instructions": {
+    "packet_reader": [
+      {
+        "rva": "0x1e25060",
+        "mnemonic": "push",
+        "op_str": "rbx"
+      },
+      {
+        "rva": "0x1e25062",
+        "mnemonic": "sub",
+        "op_str": "rsp, 0x20"
+      },
+      {
+        "rva": "0x1e25066",
+        "mnemonic": "mov",
+        "op_str": "rcx, qword ptr [rdx]"
+      },
+      {
+        "rva": "0x1e25069",
+        "mnemonic": "mov",
+        "op_str": "rbx, rdx"
+      },
+      {
+        "rva": "0x1e2506c",
+        "mnemonic": "test",
+        "op_str": "rcx, rcx"
+      },
+      {
+        "rva": "0x1e2506f",
+        "mnemonic": "je",
+        "op_str": "0x141e2508f"
+      },
+      {
+        "rva": "0x1e25071",
+        "mnemonic": "mov",
+        "op_str": "rax, qword ptr [rcx]"
+      },
+      {
+        "rva": "0x1e25074",
+        "mnemonic": "lea",
+        "op_str": "rdx, [rsp + 0x38]"
+      },
+      {
+        "rva": "0x1e25079",
+        "mnemonic": "call",
+        "op_str": "qword ptr [rax + 0x48]"
+      },
+      {
+        "rva": "0x1e2507c",
+        "mnemonic": "mov",
+        "op_str": "rcx, qword ptr [rbx]"
+      },
+      {
+        "rva": "0x1e2507f",
+        "mnemonic": "test",
+        "op_str": "rcx, rcx"
+      },
+      {
+        "rva": "0x1e25082",
+        "mnemonic": "je",
+        "op_str": "0x141e2508f"
+      },
+      {
+        "rva": "0x1e25084",
+        "mnemonic": "mov",
+        "op_str": "rax, qword ptr [rcx]"
+      },
+      {
+        "rva": "0x1e25087",
+        "mnemonic": "lea",
+        "op_str": "rdx, [rsp + 0x40]"
+      },
+      {
+        "rva": "0x1e2508c",
+        "mnemonic": "call",
+        "op_str": "qword ptr [rax + 0x28]"
+      },
+      {
+        "rva": "0x1e2508f",
+        "mnemonic": "mov",
+        "op_str": "rcx, qword ptr [rbx]"
+      },
+      {
+        "rva": "0x1e25092",
+        "mnemonic": "mov",
+        "op_str": "rax, qword ptr [rcx]"
+      },
+      {
+        "rva": "0x1e25095",
+        "mnemonic": "call",
+        "op_str": "qword ptr [rax + 0x80]"
+      },
+      {
+        "rva": "0x1e2509b",
+        "mnemonic": "test",
+        "op_str": "eax, eax"
+      },
+      {
+        "rva": "0x1e2509d",
+        "mnemonic": "je",
+        "op_str": "0x141e2511a"
+      },
+      {
+        "rva": "0x1e2509f",
+        "mnemonic": "mov",
+        "op_str": "rcx, qword ptr [rip + 0x3c873ea]"
+      },
+      {
+        "rva": "0x1e250a6",
+        "mnemonic": "call",
+        "op_str": "0x141bc4ed0"
+      },
+      {
+        "rva": "0x1e250ab",
+        "mnemonic": "test",
+        "op_str": "rax, rax"
+      },
+      {
+        "rva": "0x1e250ae",
+        "mnemonic": "je",
+        "op_str": "0x141e2511a"
+      },
+      {
+        "rva": "0x1e250b0",
+        "mnemonic": "mov",
+        "op_str": "rcx, rax"
+      },
+      {
+        "rva": "0x1e250b3",
+        "mnemonic": "call",
+        "op_str": "0x1425e8290"
+      },
+      {
+        "rva": "0x1e250b8",
+        "mnemonic": "test",
+        "op_str": "rax, rax"
+      },
+      {
+        "rva": "0x1e250bb",
+        "mnemonic": "je",
+        "op_str": "0x141e2511a"
+      },
+      {
+        "rva": "0x1e250bd",
+        "mnemonic": "mov",
+        "op_str": "r8d, dword ptr [rsp + 0x38]"
+      },
+      {
+        "rva": "0x1e250c2",
+        "mnemonic": "lea",
+        "op_str": "rdx, [rsp + 0x40]"
+      },
+      {
+        "rva": "0x1e250c7",
+        "mnemonic": "mov",
+        "op_str": "rcx, rax"
+      },
+      {
+        "rva": "0x1e250ca",
+        "mnemonic": "call",
+        "op_str": "0x1428865d0"
+      },
+      {
+        "rva": "0x1e250cf",
+        "mnemonic": "mov",
+        "op_str": "rcx, qword ptr [rbx]"
+      },
+      {
+        "rva": "0x1e250d2",
+        "mnemonic": "mov",
+        "op_str": "rax, qword ptr [rcx]"
+      },
+      {
+        "rva": "0x1e250d5",
+        "mnemonic": "call",
+        "op_str": "qword ptr [rax + 0x80]"
+      },
+      {
+        "rva": "0x1e250db",
+        "mnemonic": "test",
+        "op_str": "eax, eax"
+      },
+      {
+        "rva": "0x1e250dd",
+        "mnemonic": "je",
+        "op_str": "0x141e2511a"
+      },
+      {
+        "rva": "0x1e250df",
+        "mnemonic": "mov",
+        "op_str": "rcx, qword ptr [rip + 0x3c873aa]"
+      },
+      {
+        "rva": "0x1e250e6",
+        "mnemonic": "call",
+        "op_str": "0x141bc4ed0"
+      },
+      {
+        "rva": "0x1e250eb",
+        "mnemonic": "test",
+        "op_str": "rax, rax"
+      },
+      {
+        "rva": "0x1e250ee",
+        "mnemonic": "je",
+        "op_str": "0x141e2510f"
+      },
+      {
+        "rva": "0x1e250f0",
+        "mnemonic": "mov",
+        "op_str": "rcx, rax"
+      },
+      {
+        "rva": "0x1e250f3",
+        "mnemonic": "call",
+        "op_str": "0x1425e8290"
+      },
+      {
+        "rva": "0x1e250f8",
+        "mnemonic": "test",
+        "op_str": "rax, rax"
+      },
+      {
+        "rva": "0x1e250fb",
+        "mnemonic": "je",
+        "op_str": "0x141e2510f"
+      },
+      {
+        "rva": "0x1e250fd",
+        "mnemonic": "mov",
+        "op_str": "r8d, dword ptr [rsp + 0x38]"
+      },
+      {
+        "rva": "0x1e25102",
+        "mnemonic": "lea",
+        "op_str": "rdx, [rsp + 0x40]"
+      },
+      {
+        "rva": "0x1e25107",
+        "mnemonic": "mov",
+        "op_str": "rcx, rax"
+      },
+      {
+        "rva": "0x1e2510a",
+        "mnemonic": "call",
+        "op_str": "0x14215b890"
+      },
+      {
+        "rva": "0x1e2510f",
+        "mnemonic": "mov",
+        "op_str": "eax, 1"
+      },
+      {
+        "rva": "0x1e25114",
+        "mnemonic": "add",
+        "op_str": "rsp, 0x20"
+      },
+      {
+        "rva": "0x1e25118",
+        "mnemonic": "pop",
+        "op_str": "rbx"
+      },
+      {
+        "rva": "0x1e25119",
+        "mnemonic": "ret",
+        "op_str": ""
+      },
+      {
+        "rva": "0x1e2511a",
+        "mnemonic": "xor",
+        "op_str": "eax, eax"
+      },
+      {
+        "rva": "0x1e2511c",
+        "mnemonic": "add",
+        "op_str": "rsp, 0x20"
+      },
+      {
+        "rva": "0x1e25120",
+        "mnemonic": "pop",
+        "op_str": "rbx"
+      },
+      {
+        "rva": "0x1e25121",
+        "mnemonic": "ret",
+        "op_str": ""
+      }
+    ],
+    "dispatch": [
+      {
+        "rva": "0x28865d0",
+        "mnemonic": "mov",
+        "op_str": "qword ptr [rsp + 0x10], rbx"
+      },
+      {
+        "rva": "0x28865d5",
+        "mnemonic": "push",
+        "op_str": "rbp"
+      },
+      {
+        "rva": "0x28865d6",
+        "mnemonic": "push",
+        "op_str": "rsi"
+      },
+      {
+        "rva": "0x28865d7",
+        "mnemonic": "push",
+        "op_str": "r12"
+      },
+      {
+        "rva": "0x28865d9",
+        "mnemonic": "sub",
+        "op_str": "rsp, 0x20"
+      },
+      {
+        "rva": "0x28865dd",
+        "mnemonic": "mov",
+        "op_str": "r12d, r8d"
+      },
+      {
+        "rva": "0x28865e0",
+        "mnemonic": "mov",
+        "op_str": "rbp, rdx"
+      },
+      {
+        "rva": "0x28865e3",
+        "mnemonic": "mov",
+        "op_str": "rbx, rcx"
+      },
+      {
+        "rva": "0x28865e6",
+        "mnemonic": "call",
+        "op_str": "0x14264dc60"
+      },
+      {
+        "rva": "0x28865eb",
+        "mnemonic": "mov",
+        "op_str": "rsi, rax"
+      },
+      {
+        "rva": "0x28865ee",
+        "mnemonic": "test",
+        "op_str": "rax, rax"
+      },
+      {
+        "rva": "0x28865f1",
+        "mnemonic": "je",
+        "op_str": "0x142886680"
+      },
+      {
+        "rva": "0x28865f7",
+        "mnemonic": "mov",
+        "op_str": "qword ptr [rsp + 0x40], rdi"
+      },
+      {
+        "rva": "0x28865fc",
+        "mnemonic": "mov",
+        "op_str": "rdi, qword ptr [rax + 0x76c]"
+      },
+      {
+        "rva": "0x2886603",
+        "mnemonic": "test",
+        "op_str": "rdi, rdi"
+      },
+      {
+        "rva": "0x2886606",
+        "mnemonic": "je",
+        "op_str": "0x142886612"
+      },
+      {
+        "rva": "0x2886608",
+        "mnemonic": "mov",
+        "op_str": "r9d, dword ptr [rbp]"
+      },
+      {
+        "rva": "0x288660c",
+        "mnemonic": "cmp",
+        "op_str": "dword ptr [rdi + 0x78], r9d"
+      },
+      {
+        "rva": "0x2886610",
+        "mnemonic": "je",
+        "op_str": "0x142886636"
+      },
+      {
+        "rva": "0x2886612",
+        "mnemonic": "mov",
+        "op_str": "edx, dword ptr [rbp]"
+      },
+      {
+        "rva": "0x2886615",
+        "mnemonic": "mov",
+        "op_str": "rcx, rbx"
+      },
+      {
+        "rva": "0x2886618",
+        "mnemonic": "call",
+        "op_str": "0x142686060"
+      },
+      {
+        "rva": "0x288661d",
+        "mnemonic": "mov",
+        "op_str": "rcx, rax"
+      },
+      {
+        "rva": "0x2886620",
+        "mnemonic": "call",
+        "op_str": "0x141bc5330"
+      },
+      {
+        "rva": "0x2886625",
+        "mnemonic": "test",
+        "op_str": "rax, rax"
+      },
+      {
+        "rva": "0x2886628",
+        "mnemonic": "je",
+        "op_str": "0x142886664"
+      },
+      {
+        "rva": "0x288662a",
+        "mnemonic": "mov",
+        "op_str": "rdi, qword ptr [rax + 0xd98]"
+      },
+      {
+        "rva": "0x2886631",
+        "mnemonic": "test",
+        "op_str": "rdi, rdi"
+      },
+      {
+        "rva": "0x2886634",
+        "mnemonic": "je",
+        "op_str": "0x142886664"
+      },
+      {
+        "rva": "0x2886636",
+        "mnemonic": "mov",
+        "op_str": "rdx, qword ptr [rip + 0x3470c3b]"
+      },
+      {
+        "rva": "0x288663d",
+        "mnemonic": "mov",
+        "op_str": "rbx, qword ptr [rdi]"
+      },
+      {
+        "rva": "0x2886640",
+        "mnemonic": "xor",
+        "op_str": "r8d, r8d"
+      },
+      {
+        "rva": "0x2886643",
+        "mnemonic": "mov",
+        "op_str": "rcx, rdi"
+      },
+      {
+        "rva": "0x2886646",
+        "mnemonic": "mov",
+        "op_str": "dword ptr [rsp + 0x58], r12d"
+      },
+      {
+        "rva": "0x288664b",
+        "mnemonic": "call",
+        "op_str": "0x140594300"
+      },
+      {
+        "rva": "0x2886650",
+        "mnemonic": "lea",
+        "op_str": "r8, [rsp + 0x58]"
+      },
+      {
+        "rva": "0x2886655",
+        "mnemonic": "xor",
+        "op_str": "r9d, r9d"
+      },
+      {
+        "rva": "0x2886658",
+        "mnemonic": "mov",
+        "op_str": "rdx, rax"
+      },
+      {
+        "rva": "0x288665b",
+        "mnemonic": "mov",
+        "op_str": "rcx, rdi"
+      },
+      {
+        "rva": "0x288665e",
+        "mnemonic": "call",
+        "op_str": "qword ptr [rbx + 0x218]"
+      },
+      {
+        "rva": "0x2886664",
+        "mnemonic": "mov",
+        "op_str": "rcx, qword ptr [rsi + 0x798]"
+      },
+      {
+        "rva": "0x288666b",
+        "mnemonic": "mov",
+        "op_str": "rdi, qword ptr [rsp + 0x40]"
+      },
+      {
+        "rva": "0x2886670",
+        "mnemonic": "test",
+        "op_str": "rcx, rcx"
+      },
+      {
+        "rva": "0x2886673",
+        "mnemonic": "je",
+        "op_str": "0x142886680"
+      },
+      {
+        "rva": "0x2886675",
+        "mnemonic": "mov",
+        "op_str": "edx, dword ptr [rbp]"
+      },
+      {
+        "rva": "0x2886678",
+        "mnemonic": "mov",
+        "op_str": "r8d, r12d"
+      },
+      {
+        "rva": "0x288667b",
+        "mnemonic": "call",
+        "op_str": "0x1425b4080"
+      },
+      {
+        "rva": "0x2886680",
+        "mnemonic": "mov",
+        "op_str": "rbx, qword ptr [rsp + 0x48]"
+      },
+      {
+        "rva": "0x2886685",
+        "mnemonic": "add",
+        "op_str": "rsp, 0x20"
+      },
+      {
+        "rva": "0x2886689",
+        "mnemonic": "pop",
+        "op_str": "r12"
+      },
+      {
+        "rva": "0x288668b",
+        "mnemonic": "pop",
+        "op_str": "rsi"
+      },
+      {
+        "rva": "0x288668c",
+        "mnemonic": "pop",
+        "op_str": "rbp"
+      },
+      {
+        "rva": "0x288668d",
+        "mnemonic": "ret",
+        "op_str": ""
+      }
+    ],
+    "fn_registration": [
+      {
+        "rva": "0x237269d",
+        "mnemonic": "lea",
+        "op_str": "rdx, [rip + 0x282e374]"
+      },
+      {
+        "rva": "0x23726a4",
+        "mnemonic": "mov",
+        "op_str": "rcx, qword ptr [rax]"
+      },
+      {
+        "rva": "0x23726a7",
+        "mnemonic": "mov",
+        "op_str": "r8d, r9d"
+      },
+      {
+        "rva": "0x23726aa",
+        "mnemonic": "mov",
+        "op_str": "qword ptr [rip + 0x3984bbf], rcx"
+      },
+      {
+        "rva": "0x23726b1",
+        "mnemonic": "lea",
+        "op_str": "rcx, [rbp + 0xcb8]"
+      },
+      {
+        "rva": "0x23726b8",
+        "mnemonic": "call",
+        "op_str": "0x140591470"
+      },
+      {
+        "rva": "0x23726bd",
+        "mnemonic": "mov",
+        "op_str": "r9d, 1"
+      },
+      {
+        "rva": "0x23726c3",
+        "mnemonic": "lea",
+        "op_str": "rdx, [rip + 0x282e83e]"
+      },
+      {
+        "rva": "0x23726ca",
+        "mnemonic": "mov",
+        "op_str": "rcx, qword ptr [rax]"
+      },
+      {
+        "rva": "0x23726cd",
+        "mnemonic": "mov",
+        "op_str": "r8d, r9d"
+      },
+      {
+        "rva": "0x23726d0",
+        "mnemonic": "mov",
+        "op_str": "qword ptr [rip + 0x3984ba1], rcx"
+      }
+    ],
+    "level_fields_setter": [
+      {
+        "rva": "0x25f9f40",
+        "mnemonic": "mov",
+        "op_str": "eax, dword ptr [rbx + 0x20]"
+      },
+      {
+        "rva": "0x25f9f43",
+        "mnemonic": "mov",
+        "op_str": "dword ptr [rdi + 0xc0], eax"
+      },
+      {
+        "rva": "0x25f9f49",
+        "mnemonic": "mov",
+        "op_str": "eax, dword ptr [rbx + 0x24]"
+      },
+      {
+        "rva": "0x25f9f4c",
+        "mnemonic": "mov",
+        "op_str": "dword ptr [rdi + 0xc4], eax"
+      }
+    ],
+    "tooltip_level_read": [
+      {
+        "rva": "0x2606b1b",
+        "mnemonic": "movss",
+        "op_str": "xmm10, dword ptr [r13 + 0xb4]"
+      },
+      {
+        "rva": "0x2606b24",
+        "mnemonic": "mov",
+        "op_str": "ecx, dword ptr [r13 + 0xa0]"
+      },
+      {
+        "rva": "0x2606b2b",
+        "mnemonic": "mov",
+        "op_str": "dword ptr [rbp - 0x50], ecx"
+      },
+      {
+        "rva": "0x2606b2e",
+        "mnemonic": "mov",
+        "op_str": "ecx, dword ptr [r13 + 0x9c]"
+      },
+      {
+        "rva": "0x2606b35",
+        "mnemonic": "mov",
+        "op_str": "dword ptr [rbp - 0x80], ecx"
+      },
+      {
+        "rva": "0x2606b38",
+        "mnemonic": "mov",
+        "op_str": "eax, dword ptr [rax + 0xc0]"
+      },
+      {
+        "rva": "0x2606b3e",
+        "mnemonic": "mov",
+        "op_str": "dword ptr [rsp + 0x78], eax"
+      }
+    ],
+    "tooltip_final": [
+      {
+        "rva": "0x2606bc9",
+        "mnemonic": "movd",
+        "op_str": "xmm1, dword ptr [rsp + 0x78]"
+      },
+      {
+        "rva": "0x2606bcf",
+        "mnemonic": "cvtdq2ps",
+        "op_str": "xmm1, xmm1"
+      },
+      {
+        "rva": "0x2606bd2",
+        "mnemonic": "mulss",
+        "op_str": "xmm1, xmm10"
+      },
+      {
+        "rva": "0x2606bd7",
+        "mnemonic": "addss",
+        "op_str": "xmm2, xmm1"
+      },
+      {
+        "rva": "0x2606bdb",
+        "mnemonic": "movd",
+        "op_str": "xmm0, dword ptr [rbp - 0x50]"
+      },
+      {
+        "rva": "0x2606be0",
+        "mnemonic": "cvtdq2ps",
+        "op_str": "xmm0, xmm0"
+      },
+      {
+        "rva": "0x2606be3",
+        "mnemonic": "addss",
+        "op_str": "xmm2, xmm0"
+      },
+      {
+        "rva": "0x2606be7",
+        "mnemonic": "cvttss2si",
+        "op_str": "r8d, xmm2"
+      }
+    ]
+  },
+  "installed": {
+    "commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+    "skill_level_source_line": 8961,
+    "armor_level_source_line": 283,
+    "spell_armor_level_source_line": 308
+  },
+  "example_cases": [
+    {
+      "cid": 751150,
+      "name": "Strike",
+      "rating": 2838,
+      "physical_weapon": 34,
+      "magical_weapon": 0,
+      "FightingPower": 400,
+      "AbilityPower": 0,
+      "coefficients": {
+        "N_sw": "0.2",
+        "N_sws": "0",
+        "N_sa": "0.16",
+        "N_sps": "0",
+        "N_lv": "0.41",
+        "dealingAmount": "1"
+      },
+      "tests": {
+        "25": [
+          {
+            "input_level": 25,
+            "armor_level": 25,
+            "K": "1725",
+            "raw": "82.05",
+            "damage": "31.01824457593688362919132150",
+            "round_nearest": 31,
+            "truncate": 31
+          },
+          {
+            "input_level": 50,
+            "armor_level": 25,
+            "K": "1725",
+            "raw": "92.30",
+            "damage": "34.89316239316239316239316239",
+            "round_nearest": 35,
+            "truncate": 34
+          },
+          {
+            "input_level": 25,
+            "armor_level": 50,
+            "K": "3350",
+            "raw": "82.05",
+            "damage": "44.41944085326438267614738203",
+            "round_nearest": 44,
+            "truncate": 44
+          },
+          {
+            "input_level": 50,
+            "armor_level": 50,
+            "K": "3350",
+            "raw": "92.30",
+            "damage": "49.96848739495798319327731092",
+            "round_nearest": 50,
+            "truncate": 49
+          }
+        ],
+        "45": [
+          {
+            "input_level": 45,
+            "armor_level": 45,
+            "K": "3025",
+            "raw": "90.25",
+            "damage": "46.56425891181988742964352720",
+            "round_nearest": 47,
+            "truncate": 46
+          },
+          {
+            "input_level": 50,
+            "armor_level": 45,
+            "K": "3025",
+            "raw": "92.30",
+            "damage": "47.62195121951219512195121951",
+            "round_nearest": 48,
+            "truncate": 47
+          },
+          {
+            "input_level": 45,
+            "armor_level": 50,
+            "K": "3350",
+            "raw": "90.25",
+            "damage": "48.85867808661926308985132515",
+            "round_nearest": 49,
+            "truncate": 48
+          },
+          {
+            "input_level": 50,
+            "armor_level": 50,
+            "K": "3350",
+            "raw": "92.30",
+            "damage": "49.96848739495798319327731092",
+            "round_nearest": 50,
+            "truncate": 49
+          }
+        ]
+      }
+    },
+    {
+      "cid": 541010,
+      "name": "Magic Bolt",
+      "rating": 1400,
+      "physical_weapon": 0,
+      "magical_weapon": 44,
+      "FightingPower": 0,
+      "AbilityPower": 850,
+      "coefficients": {
+        "N_sw": "0",
+        "N_sws": "0.1908",
+        "N_sa": "0",
+        "N_sps": "0.1299",
+        "N_lv": "0.6043",
+        "dealingAmount": "9"
+      },
+      "tests": {
+        "25": [
+          {
+            "input_level": 25,
+            "armor_level": 25,
+            "K": "1725",
+            "raw": "142.9177",
+            "damage": "78.8905704",
+            "round_nearest": 79,
+            "truncate": 78
+          },
+          {
+            "input_level": 50,
+            "armor_level": 25,
+            "K": "1725",
+            "raw": "158.0252",
+            "damage": "87.2299104",
+            "round_nearest": 87,
+            "truncate": 87
+          },
+          {
+            "input_level": 25,
+            "armor_level": 50,
+            "K": "3350",
+            "raw": "142.9177",
+            "damage": "100.7945884210526315789473684",
+            "round_nearest": 101,
+            "truncate": 100
+          },
+          {
+            "input_level": 50,
+            "armor_level": 50,
+            "K": "3350",
+            "raw": "158.0252",
+            "damage": "111.4493515789473684210526316",
+            "round_nearest": 111,
+            "truncate": 111
+          }
+        ],
+        "45": [
+          {
+            "input_level": 45,
+            "armor_level": 45,
+            "K": "3025",
+            "raw": "155.0037",
+            "damage": "105.9629813559322033898305085",
+            "round_nearest": 106,
+            "truncate": 105
+          },
+          {
+            "input_level": 50,
+            "armor_level": 45,
+            "K": "3025",
+            "raw": "158.0252",
+            "damage": "108.0285265536723163841807910",
+            "round_nearest": 108,
+            "truncate": 108
+          },
+          {
+            "input_level": 45,
+            "armor_level": 50,
+            "K": "3350",
+            "raw": "155.0037",
+            "damage": "109.3183989473684210526315789",
+            "round_nearest": 109,
+            "truncate": 109
+          },
+          {
+            "input_level": 50,
+            "armor_level": 50,
+            "K": "3350",
+            "raw": "158.0252",
+            "damage": "111.4493515789473684210526316",
+            "round_nearest": 111,
+            "truncate": 111
+          }
+        ]
+      }
+    }
+  ],
+  "server_boundary": "245 standalone updates display/adjusted level. A separate snapshot or progression message can also update raw Level/AP/FP; neither the original battlefield packet series nor the original damage level inputs are established by this client evidence."
+}

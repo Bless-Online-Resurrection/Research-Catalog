@@ -1,0 +1,176 @@
+{
+  "issues": [
+    1013,
+    975
+  ],
+  "steam_build_target": 3910747,
+  "archive": [
+    {
+      "url": "https://www.youtube.com/watch?v=fJhIiENODO0&t=2542s",
+      "published": "2019-09-09",
+      "clip": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\jony-mp-clip-2526.ts",
+      "clip_sha256": "acb094f8a68c99a373a4161c59ce2b13806f0eb450345712bfb4a8be9b3221ee",
+      "scope": "Late Western Steam. Exact build and NA/EU region not shown."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gMZBkrylj9s&t=816s",
+      "published": "2019-09-10",
+      "clip": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\mage-l7-final-785.ts",
+      "clip_sha256": "e70881c4f3d47068d900b7d2df17b40da942d88edbc7d80c65cbff7a845d8ff4",
+      "scope": "Late Western Steam. Exact build and NA/EU region not shown."
+    }
+  ],
+  "proof": {
+    "image": "mage-kindle-early-damage-two-scenes.jpg",
+    "sha256": "50b399174b9cf2983a37b34c69db50eb1e9696e0f2df9de6138c154b3f4b934d"
+  },
+  "observations": [
+    {
+      "archive": 0,
+      "actor": "Masterbaiter",
+      "pc": 2,
+      "gear_score": 156,
+      "event": "Kindle direct",
+      "cid": 541080,
+      "displayed": 31,
+      "hp": [
+        45,
+        14
+      ],
+      "pts_before_after_60hz": [
+        152533,
+        152534
+      ],
+      "pts_before_after_seconds": [
+        2542.216667,
+        2542.233333
+      ]
+    },
+    {
+      "archive": 0,
+      "actor": "Masterbaiter",
+      "pc": 2,
+      "gear_score": 156,
+      "event": "Early secondary damage",
+      "cid": null,
+      "displayed": 11,
+      "hp": [
+        14,
+        3
+      ],
+      "pts_before_after_60hz": [
+        152544,
+        152545
+      ],
+      "pts_before_after_seconds": [
+        2542.4,
+        2542.416667
+      ]
+    },
+    {
+      "archive": 1,
+      "actor": "Masterbaiter",
+      "pc": 7,
+      "gear_score": 215,
+      "event": "Fire cast with Kindle visuals and a second number over the same left target",
+      "cid_candidate": 541080,
+      "displayed": [
+        38,
+        14
+      ],
+      "hp": null,
+      "readable_number_pts_s": [
+        816.783333,
+        816.883333
+      ]
+    }
+  ],
+  "exact_HP_updates_interval_s": 0.18333333333333332,
+  "prior_control": "steam-3910747-mage-pc2-magic-bolt-kindle-hp-d33d7eb9.json",
+  "candidate_source": "Burn 420010, Kindle 541080 applies Burn according to 3910747 ENG; exact event not visible.",
+  "ratio_model": {
+    "model": "secondary unrounded damage = fixed fraction * direct unrounded damage, otherwise same factors within each pair",
+    "early_pairs": [
+      [
+        31,
+        11
+      ],
+      [
+        32,
+        11
+      ],
+      [
+        38,
+        14
+      ]
+    ],
+    "later_pair": [
+      32,
+      10
+    ],
+    "rounding": {
+      "nearest": {
+        "early_by_observation": [
+          [
+            0.3333333333333333,
+            0.3770491803278688
+          ],
+          [
+            0.3230769230769231,
+            0.36507936507936506
+          ],
+          [
+            0.35064935064935066,
+            0.38666666666666666
+          ]
+        ],
+        "early_common_fraction": [
+          0.35064935064935066,
+          0.36507936507936506
+        ],
+        "later_fraction": [
+          0.2923076923076923,
+          0.3333333333333333
+        ]
+      },
+      "floor": {
+        "early_by_observation": [
+          [
+            0.34375,
+            0.3870967741935484
+          ],
+          [
+            0.3333333333333333,
+            0.375
+          ],
+          [
+            0.358974358974359,
+            0.39473684210526316
+          ]
+        ],
+        "early_common_fraction": [
+          0.358974358974359,
+          0.375
+        ],
+        "later_fraction": [
+          0.30303030303030304,
+          0.34375
+        ]
+      }
+    }
+  },
+  "current_release": {
+    "commit": "d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f",
+    "first_tick_after_s": 2,
+    "raw_tick_ratio": 0.02,
+    "same_factor_control": 1,
+    "difference_HP_at_early_observation": 11,
+    "difference_HP_at_scheduled_tick_if_compared_to_early_amount": 10
+  },
+  "limitations": [
+    "Exact Steam server opcode and status owner for the early damage are unobserved.",
+    "The PC7 witness is a separate combat scene from the same uploader and character, so it does not provide independent player inputs. It has floating numbers only.",
+    "Equipment and AP are not readable in either moment. Other participants are present in the PC2 scene. No NPC stats were inferred.",
+    "The early paired ratio and later interval are constraints under assumptions, not recovered retail coefficients."
+  ]
+}

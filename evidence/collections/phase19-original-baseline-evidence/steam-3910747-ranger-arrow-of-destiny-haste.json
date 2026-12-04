@@ -1,0 +1,147 @@
+{
+  "target_steam_build": 3910747,
+  "promotion_target": {
+    "hero": "Bobby",
+    "stance_id": 400010,
+    "restore_snapshot": "later tester confirmed 400010/400020 on 925ee55e"
+  },
+  "ranged_arrow_of_destiny": {
+    "skill_cid": 401170,
+    "min_pc_level": 16,
+    "ranged_chain_cids": [
+      401110,
+      401140,
+      401170
+    ],
+    "names": [
+      "Focused Shot",
+      "Fire",
+      "Arrow of Destiny"
+    ],
+    "input_keys_after_root": [
+      "Y",
+      "Y"
+    ],
+    "concentration_cost_at_default": 20,
+    "concentration_cost_decrease_per_right_node_rank": 2,
+    "physical_attack_base_times_ms": {
+      "firing": 730,
+      "impact": 425
+    },
+    "cases": {
+      "ordinary_successful_hit": {
+        "status_cid": 4102001,
+        "codename": "Stance_A_StanceSkill_02_QTESkill_06_FortuneCookie_Haste_Normal",
+        "duration_seconds": 5.0,
+        "haste_delta_fraction": 0.05,
+        "operation": "inc"
+      },
+      "critical_hit": {
+        "status_cid": 4102002,
+        "codename": "Stance_A_StanceSkill_02_QTESkill_06_FortuneCookie_Haste_Critical",
+        "duration_seconds": 5.0,
+        "haste_delta_fraction": 0.1,
+        "operation": "inc"
+      }
+    },
+    "scope_open": [
+      "covered defensive outcomes",
+      "replacement or overlap while a previous buff is active"
+    ],
+    "installed_reference": {
+      "commit": "925ee55e518be92a5d6d36c5385498bbb0234720",
+      "right_node_cost_binding": "server/skill_upgrades.py:2081",
+      "status_bindings_with_cid_or_codename_found": [],
+      "shared_launch_haste_applied_to_ranger": false
+    }
+  },
+  "worked_example_next_skill": {
+    "cid": 401010,
+    "name": "Fire",
+    "timing": [
+      {
+        "haste_fraction": 0,
+        "adapted_snapshot_milliseconds": {
+          "cooldown": 1600,
+          "firing": 700,
+          "impact": 300
+        },
+        "donor_firing_ms_with_same_input": 700
+      },
+      {
+        "haste_fraction": 0.05,
+        "adapted_snapshot_milliseconds": {
+          "cooldown": 1524,
+          "firing": 667,
+          "impact": 286
+        },
+        "donor_firing_ms_with_same_input": 666
+      },
+      {
+        "haste_fraction": 0.1,
+        "adapted_snapshot_milliseconds": {
+          "cooldown": 1455,
+          "firing": 636,
+          "impact": 273
+        },
+        "donor_firing_ms_with_same_input": 636
+      }
+    ],
+    "scope": "Use existing Mage/Assassin launch snapshot as a proposed control. V3 verifies division for firing, not the cooldown and impact columns. No Steam execution claimed."
+  },
+  "authorized_donor_CL63683": {
+    "param_id": 115,
+    "neutral_intrinsic_speed": 1,
+    "vtable_rva": "0x1d63850",
+    "intrinsic_getter_rva": "0x2d0d90",
+    "intrinsic_rating_dependencies": [],
+    "final_range": [
+      0,
+      2
+    ],
+    "final_clamp_rva": "0xcb8670",
+    "authored_status_operations": {
+      "inc": 190,
+      "dec": 20
+    },
+    "observed_amount_method": "flat fractions",
+    "linked_firing_formula": "trunc_i32(f32(f32(base_ms)/effective_speed)) on affected_by_attack_speed",
+    "matches_steam_haste_rating_conversion": null,
+    "archive": "J:/Relocated/Artifacts/BlessOnlineResurrection/Unleashed-July/Bl_Server_July.zip",
+    "member_sha256": {
+      "Binaries/Win64/BLServer.exe": "553d835063b8c9ea1dc38b6a04879a67194c5d400bdc49ce9db39e55bb11a609",
+      "Server/Content/ServerData/AbnormalStatusInfo.xml": "2c743f5061eabffc79eafc66d22a3cb59a26d8ebcdce5ecbff733ad0435f7092",
+      "Server/Schema/TypeEnum.xsd": "4acb237b94d51486ba3c1aad1af10969959d1c626042bd903205cceaf5d45814"
+    }
+  },
+  "sources": [
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/KOR/PCSkillInfo.KOR",
+      "sha256": "3cd89f61f8a304e411d20299704c305887fbe4bf055cef9f2c01e13c087a66ca"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Full-Build-20261116/combined-925ee55e/server-source.zip",
+      "sha256": "f73d7ede920a5c9c22f81b58f9dfd2a53f2f2c979dbcc88cae053510c1d2f288"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/phase5-donor-intrinsic-map/intrinsic-parameter-map.json",
+      "sha256": "b2afcd02cd6771f49a78b954e3085e7d87c878fdfb4b2b7b2af99cc44ac4507a"
+    },
+    {
+      "path": "J:/Relocated/Artifacts/Bless-Progression-Research-20261118/donor-conversions/attack-speed-duration-contract.json",
+      "sha256": "6e5fb590e4f44b3003e9c8eb0f7301ba4dddd121444c746f1d08a727d8e85513"
+    }
+  ]
+}

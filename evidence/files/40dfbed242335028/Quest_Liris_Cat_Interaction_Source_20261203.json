@@ -1,0 +1,399 @@
+{
+  "dialogues": [
+    {
+      "tag": "dialogInfo",
+      "attributes": {
+        "dialog_id": "205122",
+        "code_name": "Cat01_R1",
+        "npc_codename": "L10_Cat01"
+      },
+      "children": [
+        {
+          "tag": "dialog_text",
+          "attributes": {
+            "talker": "L10_Cat01",
+            "text": "$*dialogInfo-Cat01_R1-text-L10_Cat01"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-Cat01_R1-selection_text-L10_Cat01"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "dialogInfo",
+      "attributes": {
+        "dialog_id": "205123",
+        "code_name": "Cat01_R2",
+        "npc_codename": "L10_Cat01"
+      },
+      "children": [
+        {
+          "tag": "dialog_text",
+          "attributes": {
+            "talker": "L10_Cat01",
+            "text": "$*dialogInfo-Cat01_R2-text-L10_Cat01"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-Cat01_R2-selection_text-L10_Cat01"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-Cat01_R2-selection_text-L10_Cat01-0"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-Cat01_R2-selection_text-L10_Cat01-1"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "dialogInfo",
+      "attributes": {
+        "dialog_id": "205127",
+        "code_name": "Cat01_N002_QP",
+        "npc_codename": "L10_Cat01"
+      },
+      "children": [
+        {
+          "tag": "dialog_text",
+          "attributes": {
+            "talker": "L10_Cat01",
+            "text": "$*dialogInfo-Cat01_N002_QP-text-L10_Cat01"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-Cat01_N002_QP-selection_text-L10_Cat01"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "dialogInfo",
+      "attributes": {
+        "dialog_id": "205130",
+        "code_name": "Cat01_N002_QP1",
+        "npc_codename": "L10_Cat01"
+      },
+      "children": [
+        {
+          "tag": "dialog_text",
+          "attributes": {
+            "talker": "L10_Cat01",
+            "text": "$*dialogInfo-Cat01_N002_QP1-text-L10_Cat01"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-Cat01_N002_QP1-selection_text-L10_Cat01"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "dialogInfo",
+      "attributes": {
+        "dialog_id": "205133",
+        "code_name": "Cat01_N002_QC",
+        "npc_codename": "L10_Cat01"
+      },
+      "children": [
+        {
+          "tag": "dialog_text",
+          "attributes": {
+            "talker": "L10_Cat01",
+            "text": "$*dialogInfo-Cat01_N002_QC-text-L10_Cat01"
+          },
+          "children": []
+        },
+        {
+          "tag": "selection",
+          "attributes": {
+            "selection_text": "$*dialogInfo-Cat01_N002_QC-selection_text-L10_Cat01"
+          },
+          "children": [
+            {
+              "tag": "function",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "additem",
+                  "attributes": {
+                    "item": "L10_cat",
+                    "count": "1"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "item": [
+    {
+      "tag": "itemInfo",
+      "attributes": {
+        "item_id": "50314",
+        "name": "L10_cat",
+        "name_k": "$*itemInfo-L10_cat-name_k",
+        "description_k": "$*itemInfo-L10_cat-description_k",
+        "item_category": "Quest_collect",
+        "tablet_material_category": "nil",
+        "icon_index": "250295",
+        "grade": "common",
+        "onuse_skill": "nil",
+        "enable_sale": "false",
+        "buy_price": "20",
+        "sell_price": "0",
+        "cinis_bonus_modifier": "0",
+        "gold_bonus_modifier": "0",
+        "destroyable": "false",
+        "bondingType": "OnGet",
+        "stackable": "1000",
+        "max_holding_count": "1000",
+        "equip_category": "none",
+        "usable_realm": "none",
+        "usable_minlv": "0",
+        "usable_maxlv": "0",
+        "legend_optpool": "nil",
+        "max_potential_lv": "0",
+        "item_set_name": "nil",
+        "exchange_auto_fill": "false",
+        "socketset_link": "nil",
+        "rune_link": "nil",
+        "rune_type": "nil",
+        "rune_level": "0",
+        "exchange_limit_price_preset": "nil",
+        "repair_cost": "0",
+        "desynthesizable": "false",
+        "desynthesis_slot_min": "0",
+        "desynthesis_great_success_chance": "0",
+        "max_equip_evolution": "0",
+        "gear_score": "0"
+      },
+      "children": []
+    }
+  ],
+  "npc": [
+    {
+      "tag": "npcInfo",
+      "attributes": {
+        "npc_id": "201039",
+        "code_name": "L10_Cat01",
+        "local_name": "$*npcInfo-L10_Cat01-local_name",
+        "npc_category": "mute",
+        "merchant_category": "etc",
+        "hate_pvp": "false",
+        "npc_grade": "Normal",
+        "npc_production_category": "Mob_NC",
+        "faction": "General_NPC",
+        "lego_npc_race": "none",
+        "lego_npc_gender": "none",
+        "collision_cylinder_radius": "5",
+        "collision_cylinder_height": "5",
+        "show_condition_phase": "all",
+        "audible_range": "6",
+        "require_lumena_add_looting": "0",
+        "aggressive_type": "defensive",
+        "level": "27",
+        "validation_check": "true",
+        "hide_category": "0",
+        "taming_chance_in_HP": "nil",
+        "apply_build": "true",
+        "apply_build_RB": "true",
+        "apply_build_RUS": "true",
+        "apply_build_CHN": "true",
+        "apply_build_JPN": "true",
+        "apply_build_ENG": "true",
+        "apply_build_STEAM": "true",
+        "occupation_aggrolist": "false",
+        "mesh_loading": "default",
+        "attack_message": "true"
+      },
+      "children": [
+        {
+          "tag": "npcMovePhysicsInfo",
+          "attributes": {
+            "base_run_forward_speed": "6.3",
+            "run_forward_speed": "7",
+            "base_run_backward_speed": "0",
+            "base_walk_forward_speed": "1.575",
+            "walk_forward_speed": "1.575",
+            "max_step_height": "10"
+          },
+          "children": []
+        },
+        {
+          "tag": "hide_condition",
+          "attributes": {
+            "quest_condition_type": "havingCompleted",
+            "quest_cid": "L10N002",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "hide_condition",
+          "attributes": {
+            "quest_condition_type": "resolved",
+            "quest_cid": "L10N002",
+            "objective_index": "-1"
+          },
+          "children": []
+        },
+        {
+          "tag": "paramInfo",
+          "attributes": {
+            "weapon_attackperiod": "2"
+          },
+          "children": []
+        }
+      ]
+    }
+  ],
+  "placement": [
+    {
+      "ancestors": [
+        {
+          "tag": "FLevelInfoDB",
+          "attributes": {
+            "schemaLocation": "http://bless-comm/BLGame ..\\..\\Schema\\LevelInfo.xsd",
+            "version": "1"
+          }
+        },
+        {
+          "tag": "levelInfo",
+          "attributes": {
+            "level_id": "12290001",
+            "name": "L10_field_01",
+            "worldMap_type": "field",
+            "field_code_name": "Bless_Field_Default",
+            "volume_field_code_name": "L10_Hieracon_Castle",
+            "allspawn": "true",
+            "respawn": "true",
+            "hide_all_in_instance_field": "true",
+            "hide_all_in_phase_field": "true"
+          }
+        },
+        {
+          "tag": "territorySpawnDataInfo",
+          "attributes": {
+            "territory": "LV_L10_LD_40"
+          }
+        }
+      ],
+      "element": {
+        "tag": "spawnDataInfo",
+        "attributes": {
+          "objectType": "npc",
+          "name": "",
+          "spawnNpcType": "L10_Cat01",
+          "except_from_allspawn": "false",
+          "pos_type": "fixed",
+          "pos": "L10_Cat01",
+          "count": "1",
+          "respawn_time": "30",
+          "hide_in_instance_field_spawn": "false",
+          "hide_in_phase_field_spawn": "false",
+          "share_HP": "false",
+          "HP_sharing_group_name": ""
+        },
+        "children": []
+      }
+    }
+  ],
+  "sources_sha256": {
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\DialogInfo.xml": "c5c49369adda71702166122788afc86c22d34c15ad34a12cebbd6dac99c689f5",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\NPCInfo.xml": "7619f90da9fef4f2aaf40e02da20c28bc15c05b4db453e9f844da8ca2de3f161",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml": "88dc77d9420820ea82728ff0894dc001f5c002e1c8e3d49bb835b706f9784805",
+    "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\LevelInfo.xml": "924a03be19b28e149a1ab3934d7f9c8f1dc8399593c64b09f4da19d792d65df2"
+  },
+  "finding": "Выбор в диалоге Cat01_N002_QC (205133) содержит additem L10_cat count 1. Цель getitem ссылается на тот же предмет.",
+  "limits": "Условие доступности реплики и серверное исполнение не доказаны; показ взаимодействия в видео не доказывает, что это был именно этот ID реплики или что предмет добавлен. QuestInfo содержит sequential_Objective=true и accept_condition resolved L10S401; смысл состояния и исполнение на сервере не проверены.",
+  "questinfo_and_prerequisite": [
+    {
+      "quest_id": "20501",
+      "quest_code": "L10N002",
+      "name_en": "Liris' Cat",
+      "name_rus_file": "Кошка знатной дамы",
+      "quest_type": "episode",
+      "location": "L10_Hieracon",
+      "level_min": "25",
+      "level_recommended": "27",
+      "level_max": "60",
+      "acceptable_races": "habichts sylvanElf lupus fedayin mascu_H",
+      "repeatable": "false",
+      "reward_experience_client": "970",
+      "reward_money_client": "490",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "<font color='#8ff21a'><npcName:L10_Noble_02></font> was sad because she lost her beloved <font color='#8ff21a'><npcName:L10_Cat01></font>. <font color='#8ff21a'><npcName:L10_Noble_02></font> asked you to search for her <font color='#8ff21a'><npcName:L10_Cat01></font> in the Commercial District, and said it extends its paw when given the command “Hand!”.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"L10S401\",\"objective_index\":\"-1\"},\"children\":[]}]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L10_cat\",\"count\":\"1\",\"summary\":\"$*questInfo-L10N002-summary\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]},{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L10_Gelda\",\"summary\":\"$*questInfo-L10N002-summary-0\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L10_Noble_02\"},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L10_Noble_02\"},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"20501\",\"name\":\"L10N002\",\"local_name\":\"$*questInfo-L10N002-local_name\",\"level_min\":\"25\",\"level_recommended\":\"27\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"episode\",\"location_type\":\"L10_Hieracon\",\"time_limit\":\"0\",\"sequential_Objective\":\"true\",\"selective_count\":\"0\",\"acceptable_race_list\":\"habichts sylvanElf lupus fedayin mascu_H\",\"text_objective_summary\":\"$*questInfo-L10N002-text_objective_summary\",\"reward_money\":\"490\",\"reward_experience\":\"970\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"true\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L10_Noble_02\"},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"NPC\",\"attributes\":{\"npc_type\":\"L10_Noble_02\"},\"children\":[]}]},{\"tag\":\"accept_condition\",\"attributes\":{\"quest_condition_type\":\"resolved\",\"quest_cid\":\"L10S401\",\"objective_index\":\"-1\"},\"children\":[]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"getitem\",\"attributes\":{\"item\":\"L10_cat\",\"count\":\"1\",\"summary\":\"$*questInfo-L10N002-summary\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]},{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L10_Gelda\",\"summary\":\"$*questInfo-L10N002-summary-0\",\"navi\":\"navi_on\",\"path\":\"path_off\"},\"children\":[]}]}]"
+    },
+    {
+      "quest_id": "20200",
+      "quest_code": "L10S401",
+      "name_en": "Grandezzas and the Emperor",
+      "name_rus_file": "Грандецца и император",
+      "quest_type": "story",
+      "location": "L10_Hieracon",
+      "level_min": "25",
+      "level_recommended": "27",
+      "level_max": "60",
+      "acceptable_races": "",
+      "repeatable": "false",
+      "reward_experience_client": "0",
+      "reward_money_client": "0",
+      "apply_build_STEAM": "true",
+      "apply_build_RUS": "true",
+      "apply_build_KOR": "true",
+      "apply_build_JPN": "true",
+      "summary_en": "You have decided to track down <font color='#8ff21a'><npcName:L10_Leoni_01></font> with Silent Warrior <font color='#8ff21a'><npcName:L10_Melkia_01></font> under the order of the Crown Prince. You have to join <font color='#8ff21a'><npcName:L10_Melkia_01></font> in the Hieracon Plaza.",
+      "reward_nodes_json": "[]",
+      "condition_nodes_json": "[]",
+      "objectives_json": "[{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L10_Melkia_01\",\"summary\":\"$*questInfo-L10S401-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]",
+      "giver_rewarder_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]}]",
+      "all_attributes_json": "{\"quest_id\":\"20200\",\"name\":\"L10S401\",\"local_name\":\"$*questInfo-L10S401-local_name\",\"level_min\":\"25\",\"level_recommended\":\"27\",\"level_max\":\"60\",\"recommended_PC_number\":\"1\",\"quest_type\":\"story\",\"location_type\":\"L10_Hieracon\",\"time_limit\":\"0\",\"sequential_Objective\":\"false\",\"selective_count\":\"0\",\"text_objective_summary\":\"$*questInfo-L10S401-text_objective_summary\",\"reward_money\":\"0\",\"reward_experience\":\"0\",\"repeatable\":\"false\",\"repeatcount\":\"0\",\"max_repeatcount\":\"0\",\"abandon_possible\":\"true\",\"minimum_diameter\":\"0\",\"merge_volume_distance\":\"0\",\"filter_out\":\"false\",\"apply_build\":\"true\",\"apply_build_KOR\":\"true\",\"apply_build_RB\":\"true\",\"apply_build_RUS\":\"true\",\"apply_build_CHN\":\"true\",\"apply_build_JPN\":\"true\",\"apply_build_ENG\":\"true\",\"apply_build_STEAM\":\"true\"}",
+      "all_children_json": "[{\"tag\":\"quest_giver\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"quest_rewarder\",\"attributes\":{},\"children\":[{\"tag\":\"auto\",\"attributes\":{},\"children\":[]}]},{\"tag\":\"essencial_objective\",\"attributes\":{},\"children\":[{\"tag\":\"talkSelection\",\"attributes\":{\"npc\":\"L10_Melkia_01\",\"summary\":\"$*questInfo-L10S401-summary\",\"navi\":\"navi_on\",\"path\":\"path_on\"},\"children\":[]}]}]"
+    }
+  ],
+  "questinfo_reference_source": "J:\\Relocated\\Artifacts\\Bless-Quest-Client-Catalog-20261202\\BlessOnline_Quest_Client_Reference_20261202.csv",
+  "questinfo_reference_sha256": "d8cabbd068914b1c0568db52353fbb084d57f58d0336b4009a77ce823d4e84b6",
+  "selector_search": {
+    "scope": "clientdata-xml, literal Cat01_N002_QC / Cat01_N002_QP / Cat01_N002_QP1",
+    "result": "Точные имена встречаются в DialogInfo.xml; отдельный selector условий этих реплик данным поиском не найден."
+  }
+}

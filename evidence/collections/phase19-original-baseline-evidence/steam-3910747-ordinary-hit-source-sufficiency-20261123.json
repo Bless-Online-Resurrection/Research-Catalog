@@ -1,0 +1,242 @@
+{
+  "issue": 1013,
+  "date": "2026-11-23",
+  "scope": "Evidence sufficiency for the requested complete ordinary-hit and PvP mitigation formulas. Static reading only; no tests, game, VM, server changes or NPC parameter fitting.",
+  "installed_reference": {
+    "release_state_path": "J:\\Relocated\\Artifacts\\Bless-Full-Build-20261116\\release-state.json",
+    "installed_commit": "a7ff1d38dc80fe14ae54e922ad25f0280d920650",
+    "installed_msk": "2026-11-23T10:00:56.854073+03:00",
+    "comparison_combat_commit": "393af6b9bb0e4ad6cf797eb8fb69e1a7180a9dcd",
+    "disk_read": {
+      "server/starter_campaign.py": {
+        "sha256": "50cc2d4ffc7718251bdfbb0d3e9922a51b660dcef68e103d67824019d6063710",
+        "equals_reference_git_blob_bytes": true
+      },
+      "server/arena_impacts.py": {
+        "sha256": "8c9a68efb696afdbb949493b0409f1923590a599983e91e64dbe618d72796cb3",
+        "equals_reference_git_blob_bytes": true
+      },
+      "server/combat_parameters.py": {
+        "sha256": "e09bee0f664cbd481032bf34de6a3cafe1879e92452430b12b20a773c324199d",
+        "equals_reference_git_blob_bytes": true
+      }
+    },
+    "scope_limit": "Receipt and bytes on disk were read. No runtime or gameplay verification is claimed."
+  },
+  "excluded_client_calculation_route": {
+    "path": "J:\\Relocated\\Temp\\blgame-unrealscript\\Exported-BLGame\\Classes\\BLDummyServer.uc",
+    "sha256": "5fb826bfb9a551517f5e69a151d2bb9c23959d2df388e68ac07a9da812df5e42",
+    "function": "BLDummyServer.GenerateSkillResultList",
+    "export_ref": 16517,
+    "export_offset": 7123280,
+    "export_size": 423,
+    "export_payload_sha256": "67e18beb15d3d91e3d7a0d0f782a32d040dee5becbd7368d47f1e2e315139313",
+    "package_sha256": "fde71e608f19ee626f0ba6c891df3793cd1bf7ce0f996fa5fb9dca1cf711468e",
+    "direct_target_damage_line": 244,
+    "list_target_damage_line": 263,
+    "outcome_lines": [
+      246,
+      265
+    ],
+    "observed_rule": "Both result construction branches use HP damage 100 and internal ORDINARY_HIT 7. This function does not derive damage from W/FP/AP, skill coefficients, armor or level.",
+    "conclusion": "Not a retail damage formula source. No claim about other native paths is made."
+  },
+  "best_current_archival_controls": [
+    {
+      "source": "steam-3910747-paladin-protection-physical-roll-d33d7eb9.json",
+      "facts": "PC20 late-window physical chain, exact HP 265→218→153→50→1; four damages 47/65/103/49.",
+      "missing": "Exact build/region, target mitigation and original actual random inputs; W/FP partly reconstructed. Unknown common q prevents proving armor or full order."
+    },
+    {
+      "source": "steam-3910747-mage-magic-bolt-critical-control.json",
+      "facts": "PC7 late-window Magic Bolt ordinary 25/27 and critical 49.",
+      "missing": "Exact target mitigation and original crit power; no complete same-known-input control of armor or multiplier."
+    },
+    {
+      "source": "steam-castra-syao-ordinary-hp-chain-3cd6215f.json",
+      "facts": "Steam April2019 PvP has exact popup-to-HP matches.",
+      "missing": "Unambiguous source CID, original attacker power and target Armor/SpellArmor. Battlefield level50 is not proof of raw level used in damage."
+    },
+    {
+      "source": "steam-3910747-armor-fractions-native-and-archive-a4289470.json",
+      "facts": "ABLove PC45 Armor2982→2222, SpellArmor418 fixed in early Steam panel.",
+      "missing": "ArmorReduce/SpellArmorReduce tooltip and matched received hits. No reduction percentage is visible."
+    }
+  ],
+  "requested_three_differences": {
+    "complete_video_to_local_pairs_with_all_known_equal_inputs": 0,
+    "required": 3,
+    "qualification": "The existing numerical examples are useful discriminators, not three independently verified retail bug deltas."
+  },
+  "blocking_evidence": "No current source above supplies all necessary original inputs and a discriminating result. The exact final damage, armor curve, choice of level and operation/rounding order cannot yet be identified uniquely. This is an evidence gap, not a request to run the current emulator.",
+  "next_source_needed": {
+    "highest_value": "Original Steam player-vs-player Magic Bolt and Verdict against the same player before/after only known SpellArmor changes, with W/FP/AP, levels, HP and modifiers visible.",
+    "physical_curve": "Unequal-level controlled original player attacks plus independent known Armor changes, as detailed in steam-3910747-armor-level-three-series-controls-f5deea1c.json.",
+    "alternate": "Retained original retail packet captures with both parameter snapshots, skill/rank/chain context and hit outcomes; current emulator logs are not original evidence."
+  },
+  "external_source_followup": {
+    "guardian_guide_url": "https://bless-source.com/thread/19444-guardian-guide-pvp-pve-rvr/",
+    "finding": "Archive copies recovered the full Google Doc and Mage video ID. Original earlier truncated-link limitation has been removed; final-build formula/control gaps remain.",
+    "mage_guide_url": "https://bless-source.com/thread/19422-pve-mage-guide-i-found/",
+    "limits": "Early Access sources would still need final3910747 validation if recovered.",
+    "guardian_recovered_document_id": "1Z1WWV5W4seuczqAfONbnbfB5-P7jjH0mH3PD60YN8yU",
+    "mage_recovered_video_id": "NPbCneZCF5c",
+    "recovery_evidence": "steam-early-guardian-and-mage-lost-sources-recovered-20261123.json"
+  },
+  "remaining_requirement_families": [
+    {
+      "requirement": "ТЗ1.1: база, ранги, узлы, заряд, позиция, оружейный разброс",
+      "state": "partial",
+      "available": "Native CT_damage and growth order; original authored coefficients and modifiers; archived spread and exact Paladin HP sequence.",
+      "missing": "Proof that preview rounding/order equals server, original per-impact random input/distribution and combined rank/charge/position pipeline.",
+      "matrix_mechanics": [
+        0,
+        1,
+        2
+      ],
+      "evidence": [
+        "../phase3-original-damage-preview/preview-contract.json",
+        "steam-3910747-base-skill-channel-coverage-393af6b9.json",
+        "steam-3910747-paladin-protection-physical-roll-d33d7eb9.json"
+      ]
+    },
+    {
+      "requirement": "ТЗ1.2–1.3: Armor, уровень, PvP Armor/пробитие и SpellArmor",
+      "state": "not_identified",
+      "available": "Original separate rating/fraction fields, final skill channels and modifier data; donor-only candidate K curve.",
+      "missing": "Original player hits at known unequal levels and independently changed Armor, and same-target Magic Bolt/Verdict with independently changed SpellArmor.",
+      "matrix_mechanics": [
+        3,
+        4,
+        6
+      ],
+      "evidence": [
+        "steam-3910747-armor-level-three-series-controls-f5deea1c.json",
+        "steam-3910747-armor-fractions-native-and-archive-a4289470.json",
+        "steam-3910747-matched-spellarmor-gear-b9701713.json"
+      ]
+    },
+    {
+      "requirement": "ТЗ1.4: порядок, сложение/умножение процентов, плоские прибавки и округление",
+      "state": "not_identified",
+      "available": "Authored flat/percentage modifications and exact local pipeline; original preview arithmetic only.",
+      "missing": "Discriminating original hit with a flat modifier or intermediate rounding/cap and complete context; pure percent reordering cannot discriminate by itself.",
+      "matrix_mechanics": [
+        0,
+        2,
+        5,
+        12
+      ],
+      "evidence": [
+        "steam-3910747-pvp-flat-status-reachability-and-parry-order-a4289470.json",
+        "steam-3910747-pvp-general-mitigation-paired-food-f5deea1c.json"
+      ]
+    },
+    {
+      "requirement": "ТЗ2: крит, попадание/уклонение/сопротивление, блок/парирование, контроль",
+      "state": "partial",
+      "available": "Original distinct result/stat fields, several numeric observations and modifier definitions.",
+      "missing": "Rating→chance and level curves with counted original samples; original Critical Power change controls; same-input shield/parry/armor combinations.",
+      "matrix_mechanics": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "evidence": [
+        "STEAM-3910747-CRITICAL-POWER-AND-MULTIPLIER.md",
+        "STEAM-3910747-HIT-CHANCE.md",
+        "STEAM-3910747-BLOCK-SHIELD-AND-PROTECTION.md"
+      ]
+    },
+    {
+      "requirement": "ТЗ2: Mana Shield, Protective Shield, тики, многократные удары и HP",
+      "state": "partial",
+      "available": "Authored timers/conditions and native consumers of ready server damage/outcome; several exact archive HP transitions.",
+      "missing": "Isolated original shield hit with known HP/MP, capacity/threshold and partial depletion; complete sourced status tick series with original parameter changes; snapshot/reroll proof.",
+      "matrix_mechanics": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "evidence": [
+        "STEAM-3910747-ARENA-PERIODIC-DAMAGE.md",
+        "steam-3910747-periodic-result-active-consumer-trace.json",
+        "STEAM-3910747-PVP-ORDINARY-HIT.md"
+      ]
+    },
+    {
+      "requirement": "Выдача1–4: три подтверждённых расхождения, полная таблица, независимые разборы и первая правка",
+      "state": "incomplete",
+      "available": "Partial formula matrix18, conditional examples, sourced archive evidence and delivered per-impact Paladin roll change.",
+      "missing": "Three complete same-known-input video/local comparisons and independently validated physical and magical HP calculations.",
+      "evidence": [
+        "steam-3910747-combat-formula-matrix-393af6b9.json#requested_deliverables_audit"
+      ]
+    }
+  ],
+  "formula_matrix_confidence_counts": {
+    "Подтверждено для Steam": 1,
+    "Согласуется с наблюдениями": 5,
+    "Известно только по донору": 2,
+    "Не установлено": 10
+  },
+  "count_scope": "18 rows in the agreed formula matrix. The one confirmed Steam row proves client preview/growth only, not the complete retail final damage law; counts are not an overall readiness percentage.",
+  "developer_source_confirmation": {
+    "thread": "codex://threads/01a20052-41e4-7913-9ce1-7c723594ba2d",
+    "turn_id": "01a2075b-b705-7d13-96b4-be7b386bcead",
+    "state": "Completed recipient turn read after handoff. No new original source supplied; recipient confirms need for a retail capture or controlled original duel. Existing approved reconstructions retained."
+  },
+  "continuation_event": "A supplied/recovered original retail control or final-build server arithmetic source that resolves one of the missing inputs/branches above. Additional runs of the current emulator alone cannot establish the original law.",
+  "additional_source_search": {
+    "scope": "Continuation after recovering Grieve/bNatural links. Source search, not formula validation.",
+    "guide_board": {
+      "url": "https://bless-source.com/board/167-guides/",
+      "coverage": "First page retrieved. Pagination requests2/3 returned home-page links in the current mirror, so complete board coverage is not claimed."
+    },
+    "read_guides": [
+      {
+        "url": "https://bless-source.com/thread/19487-healing-paladin-build/",
+        "result": "Early2018 build discussion. No controlled armor/damage measurement in retrieved text."
+      },
+      {
+        "url": "https://bless-source.com/thread/19320-advanced-paladin-guide/",
+        "result": "Early2018 effect/rune advice. No sourced complete known-input damage→HP/Armor dataset in inspected passages; qualitative Hit/Block claims not promoted to final formulas."
+      }
+    ],
+    "failed_indexes": [
+      {
+        "provider": "Internet Archive CDX",
+        "query_scope": "bless-source.com/thread/ prefix, combat-related URL slugs",
+        "outcome": "Read timeout; no usable records returned."
+      },
+      {
+        "provider": "Common Crawl CC-MAIN-2018-26",
+        "query_scope": "bless-source.com/thread/*, combat-related URL slugs",
+        "outcome": "HTTP504; no usable records returned."
+      }
+    ],
+    "negative_result_limit": "Transport failures do not establish archive absence. No new coefficients, independent original controls or full same-input comparisons were obtained.",
+    "next_dependency": "An available archived source index or an individually identified original controlled measurement. Existing exact source gaps and approved reconstructions remain unchanged.",
+    "steam_guide_numeric_witness": {
+      "evidence": "steam-early-paladin-curly-scaling-and-snapshot-20261123.json",
+      "guide": "https://steamcommunity.com/sharedfiles/filedetails/?id=1402839083",
+      "new_scope": "Five early Steam FP/AP slopes and a qualitative dot snapshot/refresh claim. Final coefficients and complete-control counts unchanged."
+    },
+    "mage_erzath_archived_guide": {
+      "original": "https://steamcommunity.com/sharedfiles/filedetails/?id=1411385495",
+      "archive_snapshot": "http://web.archive.org/web/20201109004645/https://steamcommunity.com/sharedfiles/filedetails/?id=1411385495",
+      "archive_timestamp": "20201109004645",
+      "availability_metadata": "J:\\Relocated\\Temp\\Bless-Original-Source-Recovery-20261123\\steam-guide-1411385495-availability.json",
+      "availability_sha256": "88650010c10be8225d68a562745c2488a596ed70aaae6a014699ec1c07e5ab99",
+      "retrieval": "Raw snapshot request ended in connection error. A standard snapshot URL request returnedHTTP429. Web fetch did not retrieve the body.",
+      "content_read": false,
+      "scope_limit": "Snapshot existence and date prove no formula content, last edit date or applicability to3910747. No coefficients are inferred.",
+      "continuation_event": "Successful access to the archived body, or a separate original controlled source supplying missing retail inputs. Repeated unavailable requests are not formula progress."
+    }
+  }
+}

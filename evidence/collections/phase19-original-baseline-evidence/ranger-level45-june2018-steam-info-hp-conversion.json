@@ -1,0 +1,134 @@
+{
+  "scope": "Two independent historical Steam Ranger level 45 observations. Both characters visibly wear equipment.",
+  "observations": [
+    {
+      "source": {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1409972049",
+        "source_image": "https://images.steamusercontent.com/ugc/927060404177126783/8A2B2739C77634106C36983C35A9B0645292BB05/",
+        "date_posted": "2018-06-12",
+        "original_image_sha256": "296b9d796e19f1e22e55fed9bdf93230576a81d4dc44400044e69929b898411d",
+        "archived_image_format": "Decoded from source JPEG, stored as PNG at native size."
+      },
+      "character": {
+        "name": "InFeRNo",
+        "class": "Ranger (Explorador)",
+        "level": 45,
+        "gear_score": 7560
+      },
+      "character_info": {
+        "maximum_health": 9407,
+        "maximum_concentration": 100,
+        "fighting_power": 597,
+        "ability_power": 0,
+        "physical_defense": 2190,
+        "magical_defense": 432
+      },
+      "info": {
+        "Strength": 42,
+        "Agility": 446,
+        "Intelligence": 29,
+        "Vitality": 409,
+        "Wisdom": 29,
+        "Stability": 110,
+        "Weapon Damage": [
+          246,
+          512
+        ],
+        "Weapon Power": [
+          0,
+          0
+        ],
+        "Hit": 10,
+        "Critical Hit": 102,
+        "Acceleration": 82,
+        "Dodge": 192,
+        "Parry": 0,
+        "Block": 0,
+        "Shield Absorption": 0,
+        "Magic Resistance": 83,
+        "Toughness": 752
+      },
+      "tooltip": {
+        "field": "Dodge",
+        "rating": 192,
+        "displayed_rate_percent": 5.31,
+        "dependency": "Agility"
+      },
+      "image": "ranger-level45-june2018-steam-inferno-info.png"
+    },
+    {
+      "source": {
+        "url": "https://www.youtube.com/watch?v=ojkzD2HTHX4&t=528s",
+        "title": "Bless Online 1.2 Ranger Guide English",
+        "author": "Bigfoot Junior",
+        "date_posted": "2018-06-24",
+        "second_approx": 528.5
+      },
+      "character": {
+        "name": "TexasRanger",
+        "class": "Ranger",
+        "level": 45,
+        "gear_score": 10050
+      },
+      "character_info": {
+        "maximum_health": 9545,
+        "maximum_concentration": 100
+      },
+      "info": {
+        "Strength": 42,
+        "Agility": 459,
+        "Intelligence": 29,
+        "Vitality": 415,
+        "Wisdom": 29,
+        "Stability": 114,
+        "Weapon Damage": [
+          246,
+          512
+        ],
+        "Weapon Power": [
+          0,
+          0
+        ],
+        "Hit": 196,
+        "Critical Hit": 105,
+        "Acceleration": 176,
+        "Dodge": 169,
+        "Parry": 0,
+        "Block": 0,
+        "Toughness": 621
+      },
+      "tooltip": {
+        "field": "Hit",
+        "rating": 196,
+        "displayed_accuracy_rate_percent": 100.0
+      },
+      "image": "ranger-level45-june2018-steam-texasranger-info.png"
+    }
+  ],
+  "comparison": {
+    "vitality_delta_between_observed_states": 6,
+    "max_hp_delta_between_observed_states": 138,
+    "observed_exact_relation": "9407 = 23 × 409; 9545 = 23 × 415.",
+    "independent_final_steam_reference": {
+      "artifact": "ranger-level50-june-character-info.json",
+      "url": "https://www.youtube.com/watch?v=yWIsZlbkhpg&t=118s",
+      "vitality": 727,
+      "max_hp": 16721,
+      "observed_exact_relation": "16721 = 23 × 727"
+    }
+  },
+  "limits": [
+    "These are independently recorded effective snapshots on different characters and equipment. There was no controlled single-slot mutation in this pair.",
+    "Three matching positive samples support the Ranger HP relation in those conditions. They do not independently establish starter base attributes, rounding for unobserved inputs, or applicability to other classes.",
+    "Dodge and Hit tooltips are point observations. They do not supply a full conversion curve or caps.",
+    "The historical frames label the sixth displayed field Stability; no alias to later Frenzy is asserted."
+  ],
+  "image_resolution": [
+    1920,
+    1080
+  ],
+  "image_sha256": {
+    "ranger-level45-june2018-steam-inferno-info.png": "fdd64414f7f70b3979bfae4410021e433ab153aa96b8de0f0d4011160e6e8114",
+    "ranger-level45-june2018-steam-texasranger-info.png": "6991f226af22bb4aa5781c70fd06ded5cd32da82b11c5f72a0de3e26d3a174ab"
+  }
+}

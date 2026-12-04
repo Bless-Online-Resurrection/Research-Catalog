@@ -1,0 +1,211 @@
+{
+  "steam_build": 3910747,
+  "local_commit": "f5deea1c8c45b1385f6416c2f9b2ebd0e161872f",
+  "label": "Authored self status and calculated PvP control, no original HP observation",
+  "source_files": [
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+      "sha256": "8945e2e7167819ba5e298e9e1ccd357e376a9733ea50f6f389bc1c4021706cf2"
+    },
+    {
+      "path": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/AbnormalStatusInfo.xml",
+      "sha256": "b4a06eb0a62a00339eaa8e2be2ad8939c50fd3561c8a0dcf8b19c47721c9c7c2"
+    },
+    {
+      "path": "J:/SteamLibrary/steamapps/common/Bless Online/BLGame/Localization/ENG/PCSkillInfo.ENG",
+      "sha256": "1bdecf54fbdfea7da220f7fe17b883e12644a9bc47832d633df068dc610f425f"
+    }
+  ],
+  "self_skill": {
+    "unlearned_upgrades_required": true,
+    "skill_cid": 1320060,
+    "nonstance_cid": 301060,
+    "status_cid": 321156,
+    "unlock_level": 23,
+    "duration_seconds": 6,
+    "rating_multiplier": 0.8,
+    "also_modifies": [
+      "Fighting Power -20%",
+      "movement +40%",
+      "Energy +30 on launch"
+    ]
+  },
+  "controlled_conditions": {
+    "level_attacker": 50,
+    "level_defender": 50,
+    "target_class": "assassin",
+    "stance": "Assassinate, unchanged, stationary",
+    "radius_meters_less_than": 5,
+    "ordinary_direct_hit": true,
+    "disable": [
+      "chain bonus",
+      "armor-changing passives and buffs",
+      "incoming PVP modifiers",
+      "critical",
+      "block",
+      "parry",
+      "shield",
+      "near death damage cap"
+    ],
+    "rating_is_measured_before_each_pair": true,
+    "different combatants/gear allowed for physical and magical control": true,
+    "magic_attacker_comparison": "Against the same Assassin gear and SpellArmor 1400, compare before and after Swift Stride independently for Mage and Paladin."
+  },
+  "local_and_candidate_results": [
+    {
+      "cid": 751150,
+      "name": "Strike",
+      "type": "physical",
+      "weapon_physical": [
+        "29",
+        "39"
+      ],
+      "weapon_magical": [
+        "21",
+        "26"
+      ],
+      "FightingPower": "400",
+      "AbilityPower": "400",
+      "raw": [
+        "91.30",
+        "93.30"
+      ],
+      "raw_at_midpoint": "92.30",
+      "states": {
+        "off": {
+          "rating": "2838",
+          "scale": "0.5413703943115707821590174531",
+          "pvp_if_armor_channel_bounds": [
+            49,
+            51
+          ],
+          "median_current_hp": 50,
+          "median_if_channel_hp": 50,
+          "if_bypass_bounds": [
+            91,
+            93
+          ]
+        },
+        "on": {
+          "rating": "2270.4",
+          "scale": "0.5960429862643228239982919365",
+          "pvp_if_armor_channel_bounds": [
+            54,
+            56
+          ],
+          "median_current_hp": 55,
+          "median_if_channel_hp": 55,
+          "if_bypass_bounds": [
+            91,
+            93
+          ]
+        }
+      },
+      "ratio_on_over_off": "1.100989253433919294000427016"
+    },
+    {
+      "cid": 541010,
+      "name": "Magic Bolt",
+      "type": "magical",
+      "weapon_physical": [
+        "29",
+        "39"
+      ],
+      "weapon_magical": [
+        "35",
+        "53"
+      ],
+      "FightingPower": "400",
+      "AbilityPower": "850",
+      "raw": [
+        "156.3080",
+        "159.7424"
+      ],
+      "raw_at_midpoint": "158.0252",
+      "states": {
+        "off": {
+          "rating": "1400",
+          "scale": "0.7052631578947368421052631579",
+          "pvp_if_armor_channel_bounds": [
+            110,
+            113
+          ],
+          "median_current_hp": 111,
+          "median_if_channel_hp": 111,
+          "if_bypass_bounds": [
+            156,
+            160
+          ]
+        },
+        "on": {
+          "rating": "1120.0",
+          "scale": "0.7494407158836689038031319911",
+          "pvp_if_armor_channel_bounds": [
+            117,
+            120
+          ],
+          "median_current_hp": 118,
+          "median_if_channel_hp": 118,
+          "if_bypass_bounds": [
+            156,
+            160
+          ]
+        }
+      },
+      "ratio_on_over_off": "1.062639821029082774049217002"
+    },
+    {
+      "cid": 760060,
+      "name": "Divine Explosion",
+      "type": "magical",
+      "weapon_physical": [
+        "29",
+        "39"
+      ],
+      "weapon_magical": [
+        "21",
+        "26"
+      ],
+      "FightingPower": "400",
+      "AbilityPower": "400",
+      "raw": [
+        "123.6",
+        "126.6"
+      ],
+      "raw_at_midpoint": "125.10",
+      "states": {
+        "off": {
+          "rating": "1400",
+          "scale": "0.7052631578947368421052631579",
+          "pvp_if_armor_channel_bounds": [
+            87,
+            89
+          ],
+          "median_current_hp": 125,
+          "median_if_channel_hp": 88,
+          "if_bypass_bounds": [
+            123,
+            127
+          ]
+        },
+        "on": {
+          "rating": "1120.0",
+          "scale": "0.7494407158836689038031319911",
+          "pvp_if_armor_channel_bounds": [
+            92,
+            95
+          ],
+          "median_current_hp": 125,
+          "median_if_channel_hp": 94,
+          "if_bypass_bounds": [
+            123,
+            127
+          ]
+        }
+      },
+      "ratio_on_over_off": "1.062639821029082774049217002"
+    }
+  ],
+  "rounding": "Local final ties to even; published intervals combine truncation and nearest over full sourced weapon range.",
+  "scope_limit": "This tests rating vs bypass or changed order under the reconstructed curve. Original rating curve and damage handling are not inferred from authored skill effects."
+}

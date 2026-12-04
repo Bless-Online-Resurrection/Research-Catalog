@@ -1,0 +1,292 @@
+{
+  "scope": "Historical Bless Online mage. Effective health estimate based on damage and screen pixels, no exact naked values.",
+  "source": {
+    "video_path": "J:\\Relocated\\Artifacts\\Bless-Native-Stats\\mage-level10-hd-start.mp4",
+    "video_sha256": "bfc3e9de9dd556c2dd850d27a5afa4ba915dee9b598038c6ac9870ac259666e0",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "sampled_hd_seconds": 1800,
+    "public_candidate": "https://www.youtube.com/watch?v=pexAPdaSBiI",
+    "public_candidate_date": "2018-12-21",
+    "identity": "Matching title and subject only; local MP4 has no attribution metadata. Exact recording build is unverified."
+  },
+  "method": {
+    "full_bar_bright_width_px": 360,
+    "sampling_hz": 10,
+    "selector": {
+      "image_coordinate_origin": "top-left, zero-based",
+      "crop_xywh": [
+        808,
+        974,
+        374,
+        10
+      ],
+      "red_min_exclusive": 205,
+      "red_minus_green_min_exclusive": 39,
+      "red_minus_blue_min_exclusive": 72,
+      "qualifying_rows_per_column": 5,
+      "bright_full_span_x_inclusive": [
+        814,
+        1173
+      ]
+    },
+    "equation": "360 * damage / (pre-impact bright bar boundary minus post-impact bright bar boundary)",
+    "limitations": [
+      "GPU/encoder colour shifts and bar animations produce pixel errors.",
+      "No active-status packet or complete equipment inventory. Same shown gear score and visible robe/staff do not prove all character state stayed identical.",
+      "The high-resolution recording ends at level 4. Later local video resolution 256x144 did not resolve HUD level and health numbers in the sampled minute markers."
+    ]
+  },
+  "samples": [
+    {
+      "level": 3,
+      "gear_score": 163,
+      "damage": 59,
+      "damage_text_time_s": 1308.75,
+      "bar_before": {
+        "t": 1308.6,
+        "x": 1173,
+        "full": true
+      },
+      "bar_after": {
+        "t": 1309.5,
+        "x": 1157
+      },
+      "delta_px": 16,
+      "approximate_effective_max_hp": 1327.5
+    },
+    {
+      "level": 3,
+      "gear_score": 163,
+      "damage": 59,
+      "damage_text_time_s": 1311.65,
+      "bar_before": {
+        "t": 1311.5,
+        "x": 1159,
+        "full": false
+      },
+      "bar_after": {
+        "t": 1312.4,
+        "x": 1143
+      },
+      "delta_px": 16,
+      "approximate_effective_max_hp": 1327.5
+    },
+    {
+      "level": 4,
+      "gear_score": 163,
+      "damage": 52,
+      "damage_text_time_s": 1583.3,
+      "bar_before": {
+        "t": 1582.8,
+        "x": 1173,
+        "full": true
+      },
+      "bar_after": {
+        "t": 1583.6,
+        "x": 1159
+      },
+      "delta_px": 14,
+      "approximate_effective_max_hp": 1337.14
+    },
+    {
+      "level": 4,
+      "gear_score": 163,
+      "damage": 112,
+      "damage_text_time_s": 1600.4,
+      "bar_before": {
+        "t": 1599.8,
+        "x": 1173,
+        "full": true
+      },
+      "bar_after": {
+        "t": 1600.8,
+        "x": 1147
+      },
+      "delta_px": 26,
+      "approximate_effective_max_hp": 1550.77
+    },
+    {
+      "level": 4,
+      "gear_score": 163,
+      "damage": 121,
+      "damage_text_time_s": 1733.9,
+      "bar_before": {
+        "t": 1733.5,
+        "x": 1173,
+        "full": true
+      },
+      "bar_after": {
+        "t": 1733.9,
+        "x": 1145
+      },
+      "delta_px": 28,
+      "approximate_effective_max_hp": 1555.71
+    },
+    {
+      "level": 4,
+      "gear_score": 163,
+      "damage": 112,
+      "damage_text_time_s": 1753.0,
+      "bar_before": {
+        "t": 1752.5,
+        "x": 1173,
+        "full": true
+      },
+      "bar_after": {
+        "t": 1753.5,
+        "x": 1147
+      },
+      "delta_px": 26,
+      "approximate_effective_max_hp": 1550.77
+    },
+    {
+      "level": 4,
+      "gear_score": 163,
+      "damage": 121,
+      "damage_text_time_s": 1774.5,
+      "bar_before": {
+        "t": 1774.1,
+        "x": 1173,
+        "full": true
+      },
+      "bar_after": {
+        "t": 1774.9,
+        "x": 1143
+      },
+      "delta_px": 30,
+      "approximate_effective_max_hp": 1452.0
+    }
+  ],
+  "summary": {
+    "3": {
+      "median_raw_estimate": 1327.5,
+      "raw_estimate_span": [
+        1327.5,
+        1327.5
+      ],
+      "sample_count": 2,
+      "interpretation": "Approximate effective MaxHP under visible equipment and conditions."
+    },
+    "4": {
+      "median_raw_estimate": 1550.77,
+      "raw_estimate_span": [
+        1337.14,
+        1555.71
+      ],
+      "sample_count": 5,
+      "interpretation": "Approximate effective MaxHP under visible equipment and conditions."
+    }
+  },
+  "frames": {
+    "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase19-original-baseline-evidence\\mage-level3-4-historical-hp-frames.jpg",
+    "sha256": "54e3538ac0fea5a72c368195560fed3a870ad176263399ddc7d4636f56ce6e4c"
+  },
+  "conclusion": "Estimates suggest more effective HP at level 4 than 3 under comparable visible equipment. They do not determine the size of the naked class increment or any primary stat conversion in build 3910747.",
+  "equipment_context": {
+    "strength_of_evidence": "Gear attribution is inferred from the Sylvan Elf opening, visible armor change, completed quest label and exact matching gear-score totals. A visible rating alone does not uniquely encode an inventory.",
+    "creation_record": {
+      "race_type": "sylvanElf",
+      "class_type": "mage",
+      "gender_type": "male"
+    },
+    "quest": {
+      "code": "G04H009",
+      "id": 72974,
+      "equip_goal": "M07_heir_uniform",
+      "source_line": 68475,
+      "video_about_s": 988
+    },
+    "source_paths": {
+      "PCInfo.xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\PCInfo.xml",
+      "ItemInfo.xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\ItemInfo.xml",
+      "QuestInfo.xml": "J:\\Relocated\\Workspaces\\BlessOnlineResurrection\\analysis\\original-client\\clientdata-xml\\QuestInfo.xml"
+    },
+    "scalar_profile": {
+      "path": "J:\\Relocated\\Artifacts\\Bless-Progression-Research-20261118\\phase6-original-equipment-bridge\\starting-equipment-scalar-profile.json",
+      "sha256": "71408d43e9e26c0350bfec639d54c7c1fca5a4952fccec88cf6d891e9b63f2d0"
+    },
+    "pieces": {
+      "M07_heir_uniform": {
+        "id": 900007,
+        "gear_score": 21,
+        "line": 11522,
+        "child_tags": [
+          "max_durability"
+        ]
+      },
+      "WP_2h_staff_common_10": {
+        "id": 11171001,
+        "gear_score": 121,
+        "line": 39161,
+        "child_tags": [
+          "max_durability",
+          "desynthesis_great_success_table",
+          "desynthesis_success_table",
+          "equip_evolution_stats0"
+        ],
+        "slot": 0,
+        "scalar_trunc_i32": {
+          "main_weapon_min_damage": 29,
+          "main_weapon_max_damage": 39,
+          "weapon_spell_damage_min": 35,
+          "weapon_spell_damage_max": 53,
+          "main_weapon_attack_period": 1
+        }
+      },
+      "AR_robe_upper_common_10": {
+        "id": 21310013,
+        "gear_score": 14,
+        "line": 42057,
+        "child_tags": [
+          "max_durability",
+          "desynthesis_great_success_table",
+          "desynthesis_success_table",
+          "equip_evolution_stats0"
+        ],
+        "slot": 3,
+        "scalar_trunc_i32": {
+          "spell_armor": 4,
+          "armor": 37
+        }
+      },
+      "AR_robe_lower_common_10": {
+        "id": 21310014,
+        "gear_score": 13,
+        "line": 42063,
+        "child_tags": [
+          "max_durability",
+          "desynthesis_great_success_table",
+          "desynthesis_success_table",
+          "equip_evolution_stats0"
+        ],
+        "slot": 5,
+        "scalar_trunc_i32": {
+          "spell_armor": 4,
+          "armor": 34
+        }
+      },
+      "AR_robe_boots_common_10": {
+        "id": 21310017,
+        "gear_score": 8,
+        "line": 42081,
+        "child_tags": [
+          "max_durability",
+          "desynthesis_great_success_table",
+          "desynthesis_success_table",
+          "equip_evolution_stats0"
+        ],
+        "slot": 6,
+        "scalar_trunc_i32": {
+          "spell_armor": 2,
+          "armor": 20
+        }
+      }
+    },
+    "startup_gear_score": 156,
+    "changed_gear_score": 163,
+    "direct_hp_stat_inputs": "The four original starter scalar profiles supply neither stamina nor MaxHP. The quest robe has no equip-evolution stat link in target ItemInfo.xml. Status, recommended-armor bonuses and actual equipment records in the historical video remain unobserved."
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "scope": "Late Western Steam footage with visible HP. Exact version and server region unknown. Formula coefficients from Steam 3910747. Only player damage is compared.",
+  "archive": {
+    "url": "https://www.youtube.com/watch?v=Oh92JjgjCuY&t=795s",
+    "local_media": "J:\\Relocated\\Temp\\Bless-Final-Source-3910747-20261120\\paladin-mp-ch5-780.ts",
+    "media_sha256": "d3d4867444b013536dcc1128e9f3a25dec34ee603c2bee8f9d1e67da4f482fde",
+    "terminal_strike_prior_HP_pts_s": 797.683333,
+    "terminal_strike_new_HP_pts_s": 797.7,
+    "proof_image": "paladin-protection-strike-49-hp.jpg",
+    "proof_sha256": "2e967d3f8f8aa10482759082fa63b488f88844393288294c49be00c801e7eaa3"
+  },
+  "player": {
+    "character": "Lyneaor",
+    "PC": 20,
+    "visible_gear_score": 2393,
+    "inferred_W": [
+      101,
+      136
+    ],
+    "inferred_FP": 152,
+    "gear_evidence": "paladin-level18-20-final-steam-growth-and-gear-control.json"
+  },
+  "clean_physical_chain": [
+    {
+      "skill": "Strike",
+      "cid": 751150,
+      "hp": [
+        265,
+        218
+      ],
+      "damage": 47,
+      "raw_with_chain_at_W_101_136": [
+        53.72,
+        60.72
+      ],
+      "compatible_integer_W_at_q_0_81": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "installed_d33_rounded_with_same_inputs": 46
+    },
+    {
+      "skill": "Rapid Strike",
+      "cid": 751160,
+      "hp": [
+        218,
+        153
+      ],
+      "damage": 65,
+      "raw_with_chain_at_W_101_136": [
+        71.136,
+        81.216
+      ],
+      "compatible_integer_W_at_q_0_81": [
+        131,
+        132,
+        133,
+        134
+      ],
+      "installed_d33_rounded_with_same_inputs": 62
+    },
+    {
+      "skill": "Punishment",
+      "cid": 751180,
+      "hp": [
+        153,
+        50
+      ],
+      "damage": 103,
+      "raw_with_chain_at_W_101_136": [
+        122.805,
+        143.28
+      ],
+      "compatible_integer_W_at_q_0_81": [
+        108,
+        109
+      ],
+      "installed_d33_rounded_with_same_inputs": 108
+    },
+    {
+      "skill": "Strike",
+      "cid": 751150,
+      "hp": [
+        50,
+        1
+      ],
+      "damage": 49,
+      "raw_with_chain_at_W_101_136": [
+        53.72,
+        60.72
+      ],
+      "compatible_integer_W_at_q_0_81": [
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "installed_d33_rounded_with_same_inputs": 46
+    }
+  ],
+  "formula_sources": {
+    "table": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+    "skill_start_line": 8022,
+    "chain_start_line": 23576,
+    "q_is_common_illustrative_not_a_retail_formula": true
+  },
+  "ratio_if_shared_W_and_shared_q": [
+    0.5668341708542713,
+    0.5792598021253206
+  ],
+  "rounding_sensitivity": {
+    "nearest": {
+      "observed_Rapid_Strike_over_Punishment": [
+        0.6231884057971014,
+        0.6390243902439025
+      ],
+      "minimum_relative_rapid_multiplier_over_punishment_if_shared_W": 0.07583575368186352,
+      "q_independent_W_continuous_clean_series": [
+        0.7987483530961792,
+        0.8427995602784902
+      ],
+      "q_independent_W_if_also_comparing_adjacent_exchanges": [
+        0.7987483530961792,
+        0.8283693224125093
+      ]
+    },
+    "floor": {
+      "observed_Rapid_Strike_over_Punishment": [
+        0.625,
+        0.6407766990291263
+      ],
+      "minimum_relative_rapid_multiplier_over_punishment_if_shared_W": 0.07896318319838057,
+      "q_independent_W_continuous_clean_series": [
+        0.8069828722002635,
+        0.8468710557387729
+      ],
+      "q_independent_W_if_also_comparing_adjacent_exchanges": [
+        0.8069828722002635,
+        0.8376768428890543
+      ]
+    }
+  },
+  "fixed_mean_reference_commit": "d33d7eb9c5b29804bc8a9ad563bdad91eaf34e3f",
+  "limits": [
+    "Constant FP, fixed other physical factors and the original chain values are required for ratio comparison.",
+    "Individual W values are feasible examples, not observed rolls.",
+    "A separate per-hit scalar or skill-specific changes could likewise explain the observations.",
+    "No original random distribution or PvP transfer established."
+  ]
+}

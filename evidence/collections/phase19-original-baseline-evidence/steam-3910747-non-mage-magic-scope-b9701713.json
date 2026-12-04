@@ -1,0 +1,716 @@
+{
+  "steam_build": "3910747",
+  "issues": [
+    1013,
+    975,
+    1716
+  ],
+  "installed_commit": "b9701713e82b4ad1d04cdc3de7ee3565ed18da56",
+  "receipt": "J:/Relocated/Artifacts/Bless-Mana-Shield-20261122/release-b9701713/installed-receipt.json",
+  "source_xml": "J:/Relocated/Workspaces/BlessOnlineResurrection/analysis/original-client/clientdata-xml/PCSkillInfo.xml",
+  "source_filter": "Six classes, positive authored direct damage coefficient or flat value, no base healing, hostile/all relationship, non-self and non-friendly application.",
+  "class_counts": {
+    "guardian/physical": 173,
+    "berserker/physical": 218,
+    "assassin/physical": 143,
+    "mage/magical": 208,
+    "ranger/physical": 219,
+    "paladin/physical": 24,
+    "paladin/magical": 28
+  },
+  "non_mage_magical_rows": [
+    {
+      "cid": 722018,
+      "title": "[Provisional] retribution",
+      "code": "CB1_paladin_skill_new002_1",
+      "line": 7620,
+      "bindings": [],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0,
+        1.5,
+        0,
+        0.45,
+        0,
+        1
+      ]
+    },
+    {
+      "cid": 722060,
+      "title": "Divine Explosion",
+      "code": "CB1_paladin_skill_new008",
+      "line": 7671,
+      "bindings": [],
+      "control": [
+        {
+          "control_type": "push",
+          "param1": "0",
+          "param2": "6",
+          "param3": "30"
+        }
+      ],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        1.2,
+        0,
+        0.4,
+        1.2,
+        1
+      ]
+    },
+    {
+      "cid": 722080,
+      "title": "Penalize",
+      "code": "CB1_paladin_skill_new011",
+      "line": 7683,
+      "bindings": [],
+      "control": [],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.6,
+        0,
+        0.25,
+        0.2277,
+        1
+      ]
+    },
+    {
+      "cid": 722089,
+      "title": "Judgment",
+      "code": "CB1_paladin_skill_new010",
+      "line": 7690,
+      "bindings": [],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0,
+        1.4,
+        0,
+        0.75,
+        0,
+        1
+      ]
+    },
+    {
+      "cid": 722090,
+      "title": "Verdict",
+      "code": "CB1_paladin_skill_new012",
+      "line": 7697,
+      "bindings": [],
+      "control": [
+        {
+          "control_type": "pushDown",
+          "param1": "2",
+          "param2": "6",
+          "param3": "9"
+        }
+      ],
+      "mode": "object",
+      "coefficients": [
+        1.1,
+        0,
+        0.67,
+        0,
+        1.5,
+        1
+      ]
+    },
+    {
+      "cid": 722130,
+      "title": "Hammer of Judgment",
+      "code": "CB1_paladin_skill_new016",
+      "line": 7717,
+      "bindings": [],
+      "control": [],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.572,
+        0,
+        0.572,
+        0.3289,
+        1
+      ]
+    },
+    {
+      "cid": 722200,
+      "title": "Sacred Verdict",
+      "code": "CB1_paladin_skill_new023",
+      "line": 7756,
+      "bindings": [],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0,
+        0.88,
+        0,
+        0.536,
+        1.2,
+        1
+      ]
+    },
+    {
+      "cid": 722280,
+      "title": "Flash of Penitence",
+      "code": "CB1_paladin_skill_new031",
+      "line": 7797,
+      "bindings": [],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0,
+        1.8,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "cid": 722340,
+      "title": "Punitive Strike",
+      "code": "CB1_paladin_skill_new037",
+      "line": 7833,
+      "bindings": [],
+      "control": [],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.75,
+        0,
+        0.32,
+        0,
+        1
+      ]
+    },
+    {
+      "cid": 722351,
+      "title": "[Temporary] Punishment Chain",
+      "code": "CB1_paladin_skill_new038_1",
+      "line": 7844,
+      "bindings": [],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0,
+        0.6,
+        0,
+        0.31,
+        1,
+        1
+      ]
+    },
+    {
+      "cid": 751010,
+      "title": "Verdict",
+      "code": "paladin_stance_01_startskill01_realdata",
+      "line": 7932,
+      "bindings": [
+        24425
+      ],
+      "control": [
+        {
+          "control_type": "pushDown",
+          "param1": "2",
+          "param2": "6",
+          "param3": "9"
+        }
+      ],
+      "mode": "object",
+      "coefficients": [
+        0.73,
+        0,
+        0.44,
+        0,
+        0.99,
+        1
+      ]
+    },
+    {
+      "cid": 751020,
+      "title": "Judgment",
+      "code": "paladin_stance_01_startskill01_qte01_realdata",
+      "line": 7940,
+      "bindings": [
+        24429
+      ],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0,
+        0.9,
+        0,
+        0.49,
+        0,
+        1
+      ]
+    },
+    {
+      "cid": 751040,
+      "title": "Sacred Verdict",
+      "code": "paladin_stance_01_startskill01_finish01_realdata",
+      "line": 7954,
+      "bindings": [
+        24435
+      ],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0,
+        0.57,
+        0,
+        0.36,
+        0.77,
+        1
+      ]
+    },
+    {
+      "cid": 751070,
+      "title": "Judgment",
+      "code": "paladin_stance_01_startskill02_qte01_realdata",
+      "line": 7975,
+      "bindings": [
+        24441
+      ],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0,
+        0.9,
+        0,
+        0.49,
+        0,
+        1
+      ]
+    },
+    {
+      "cid": 751170,
+      "title": "Verdict",
+      "code": "paladin_stance_02_startskill01_qte02_realdata",
+      "line": 8030,
+      "bindings": [
+        24464
+      ],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0.73,
+        0,
+        0.44,
+        0,
+        0.99,
+        1
+      ]
+    },
+    {
+      "cid": 751210,
+      "title": "Verdict",
+      "code": "paladin_stance_02_startskill02_qte01_realdata",
+      "line": 8058,
+      "bindings": [
+        24473
+      ],
+      "control": [
+        {
+          "control_type": "pushDown",
+          "param1": "2",
+          "param2": "6",
+          "param3": "9"
+        }
+      ],
+      "mode": "object",
+      "coefficients": [
+        0.73,
+        0,
+        0.44,
+        0,
+        0.99,
+        1
+      ]
+    },
+    {
+      "cid": 751230,
+      "title": "Sacred Verdict",
+      "code": "paladin_stance_02_startskill02_finish01_realdata",
+      "line": 8073,
+      "bindings": [
+        24479
+      ],
+      "control": [],
+      "mode": "object",
+      "coefficients": [
+        0,
+        0.57,
+        0,
+        0.36,
+        0.77,
+        1
+      ]
+    },
+    {
+      "cid": 751240,
+      "title": "Penalize",
+      "code": "paladin_stance_02_startskill02_finish02_realdata",
+      "line": 8080,
+      "bindings": [
+        24480
+      ],
+      "control": [],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.39,
+        0,
+        0.17,
+        0.14,
+        1
+      ]
+    },
+    {
+      "cid": 751530,
+      "title": "Verdict",
+      "code": "paladin_stance_04_startskill02_finish02_realdata",
+      "line": 8262,
+      "bindings": [
+        24547
+      ],
+      "control": [
+        {
+          "control_type": "pushDown",
+          "param1": "2",
+          "param2": "6",
+          "param3": "9"
+        }
+      ],
+      "mode": "object",
+      "coefficients": [
+        0.73,
+        0,
+        0.44,
+        0,
+        0.99,
+        1
+      ]
+    },
+    {
+      "cid": 751580,
+      "title": "Penalize",
+      "code": "paladin_stance_05_startskill01_realdata",
+      "line": 8286,
+      "bindings": [
+        24556
+      ],
+      "control": [],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.39,
+        0,
+        0.17,
+        0.14,
+        1
+      ]
+    },
+    {
+      "cid": 751610,
+      "title": "Penalize",
+      "code": "paladin_stance_05_startskill01_finish01_realdata",
+      "line": 8307,
+      "bindings": [
+        24566
+      ],
+      "control": [],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.39,
+        0,
+        0.17,
+        0.14,
+        1
+      ]
+    },
+    {
+      "cid": 751620,
+      "title": "Divine Explosion",
+      "code": "paladin_stance_05_startskill01_finish02_realdata",
+      "line": 8314,
+      "bindings": [
+        24567
+      ],
+      "control": [
+        {
+          "control_type": "push",
+          "param1": "0",
+          "param2": "6",
+          "param3": "30"
+        }
+      ],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.6,
+        0,
+        0.2,
+        0.6,
+        1
+      ]
+    },
+    {
+      "cid": 751630,
+      "title": "Punitive Strike ",
+      "code": "paladin_stance_05_startskill02_realdata",
+      "line": 8322,
+      "bindings": [
+        24568
+      ],
+      "control": [],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.75,
+        0,
+        0.32,
+        0,
+        1
+      ]
+    },
+    {
+      "cid": 751660,
+      "title": "Punitive Strike ",
+      "code": "paladin_stance_05_startskill02_finish01_realdata",
+      "line": 8343,
+      "bindings": [
+        24578
+      ],
+      "control": [],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.75,
+        0,
+        0.32,
+        0,
+        1
+      ]
+    },
+    {
+      "cid": 751670,
+      "title": "Hammer of Judgment",
+      "code": "paladin_stance_05_startskill02_finish02_realdata",
+      "line": 8350,
+      "bindings": [
+        24579
+      ],
+      "control": [],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.572,
+        0,
+        0.572,
+        0.3289,
+        1
+      ]
+    },
+    {
+      "cid": 760060,
+      "title": "Divine Explosion",
+      "code": "paladin_nonstanceskill_06_realdata",
+      "line": 8411,
+      "bindings": [
+        25127
+      ],
+      "control": [
+        {
+          "control_type": "push",
+          "param1": "0",
+          "param2": "6",
+          "param3": "30"
+        }
+      ],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0.6,
+        0,
+        0.2,
+        0.6,
+        1
+      ]
+    },
+    {
+      "cid": 760250,
+      "title": "Divine Explosion: Enhancement Ⅱ",
+      "code": "paladin_nonstanceskill_06_node2_realdata",
+      "line": 8543,
+      "bindings": [
+        27172
+      ],
+      "control": [
+        {
+          "control_type": "push",
+          "param1": "0",
+          "param2": "6",
+          "param3": "30"
+        }
+      ],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        1.2,
+        0,
+        0.4,
+        1.2,
+        1
+      ]
+    },
+    {
+      "cid": 901500,
+      "title": "Divine Explosion",
+      "code": "CB2EVENT_item_GM_RCSkill01",
+      "line": 9010,
+      "bindings": [],
+      "control": [
+        {
+          "control_type": "hitUp",
+          "param1": "5",
+          "param2": "0",
+          "param3": "10"
+        }
+      ],
+      "mode": "self_area",
+      "coefficients": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        100
+      ]
+    }
+  ],
+  "coefficient_order": [
+    "N_sw",
+    "N_sws",
+    "N_sa",
+    "N_sps",
+    "N_lv",
+    "dealingAmount"
+  ],
+  "launch_rejected_pushdown": [
+    751010,
+    751210
+  ],
+  "supported_push_by_cid": {
+    "760060": [
+      0,
+      6,
+      30
+    ],
+    "760250": [
+      0,
+      6,
+      30
+    ]
+  },
+  "local_sources": [
+    "server/arena_impacts.py:294",
+    "server/starter_campaign.py:7018",
+    "server/combat_control.py:83"
+  ],
+  "control_input": {
+    "cid": 760060,
+    "source_nonstance": 701106,
+    "attacker_pc": 50,
+    "target_pc": 50,
+    "weapon_spell_power": [
+      276,
+      337
+    ],
+    "ability_power": 548,
+    "all_other_input_fixed": true,
+    "archive": "../1013-DEVELOPER-PACKAGE-2026-11-22.json",
+    "equipped_in_archived_slots": false
+  },
+  "calculation": {
+    "synthetic": true,
+    "rounding": "nearest, ties to even",
+    "raw_low_mean_high": [
+      "306.2",
+      "324.5",
+      "342.8"
+    ],
+    "first_non_overlap_rating": 410,
+    "cases_low_mean_high": [
+      {
+        "spellarmor": 0,
+        "no_spellarmor": [
+          306,
+          324,
+          343
+        ],
+        "with_spellarmor": [
+          306,
+          324,
+          343
+        ]
+      },
+      {
+        "spellarmor": 305,
+        "no_spellarmor": [
+          306,
+          324,
+          343
+        ],
+        "with_spellarmor": [
+          281,
+          297,
+          314
+        ]
+      },
+      {
+        "spellarmor": 409,
+        "no_spellarmor": [
+          306,
+          324,
+          343
+        ],
+        "with_spellarmor": [
+          273,
+          289,
+          306
+        ]
+      },
+      {
+        "spellarmor": 410,
+        "no_spellarmor": [
+          306,
+          324,
+          343
+        ],
+        "with_spellarmor": [
+          273,
+          289,
+          305
+        ]
+      },
+      {
+        "spellarmor": 740,
+        "no_spellarmor": [
+          306,
+          324,
+          343
+        ],
+        "with_spellarmor": [
+          251,
+          266,
+          281
+        ]
+      }
+    ]
+  }
+}
