@@ -1,0 +1,41 @@
+name: Record catalog verification
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: catalog-verifications
+  cancel-in-progress: false
+
+jobs:
+  record:
+    if: startsWith(github.event.issue.title, '[Проверено] ')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: |
+            .github/scripts
+            исследования/Ход восстановления Bless Online.html
+            verification.json
+      - name: Save GitHub author and time
+        run: python .github/scripts/record_verification.py
+      - name: Publish the verification
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add verification.json
+          git commit -m "Record catalog verification #${{ github.event.issue.number }}"
+          git push origin HEAD:main
+      - name: Close the verification request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --comment "Отметка записана в каталог."
