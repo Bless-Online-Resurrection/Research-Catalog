@@ -1,5 +1,18 @@
 [
   {
+    "id": "server-4606225578eff41d41bf4fc9bb5b12391cb4dc1a",
+    "label": "Сервер 46062255",
+    "date": "2026-12-10",
+    "time": "22:26",
+    "kind": "server",
+    "status": "installed",
+    "items": [
+      "Исправлен обрыв соединения при перетаскивании/разделении предметов в инвентаре (#3163): убран лишний вызов item_store.initialize() вне транзакции в server/inventory_runtime.py (move_bag_item/split_item уже сохраняют character_item_parameters атомарно)."
+    ],
+    "managed_by": "build-journal",
+    "scope": "Установка зафиксирована в журнале выпусков (upstream/main 46062255). Игровая приёмка учитывается отдельно."
+  },
+  {
     "id": "server-f8b49a48a6e0ff1d7e8a6215395091066926972e",
     "label": "Сервер f8b49a48",
     "date": "2026-12-10",
