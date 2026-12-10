@@ -202,9 +202,14 @@ def main():
             git('pull', '--ff-only', 'origin', 'main')
         except subprocess.CalledProcessError as error:
             publication_error = error
-            if api('git/ref/heads/main')['object']['sha']==git('rev-parse','HEAD'):
-                api_transport=True
-                publication_error=None
+            try:
+                remote=api('git/ref/heads/main')['object']['sha']
+                if (remote==git('rev-parse','refs/remotes/origin/main')
+                        and git('merge-base',remote,'HEAD')==remote):
+                    api_transport=True
+                    publication_error=None
+            except subprocess.CalledProcessError:
+                pass  # Still update the local ledger when all networking is unavailable.
     path = REPO/'versions.json'
     if path.exists():
         releases = json.loads(path.read_text(encoding='utf-8'))
@@ -287,16 +292,24 @@ def main():
         if staged-set(OWNED): raise RuntimeError('Unrelated staged changes; publication refused')
         git('add','--',*OWNED)
         if git('diff','--cached','--name-only'):
-            base=git('rev-parse','HEAD')
             env=dict(os.environ)
             stamp=datetime.now(timezone.utc).replace(microsecond=0).isoformat()
             env.update(GIT_AUTHOR_DATE=stamp,GIT_COMMITTER_DATE=stamp)
             git('commit','-m','Update Bless version history by date',env=env)
-            head=git('rev-parse','HEAD')
-            if api_transport: api_push(base,head)
-            else:
+        head=git('rev-parse','HEAD')
+        base=git('rev-parse','refs/remotes/origin/main')
+        if head!=base:
+            if git('merge-base',base,head)!=base:
+                raise RuntimeError('Catalog history diverged; no automatic merge')
+            if set(git('diff','--name-only',base,head).splitlines())-set(OWNED):
+                raise RuntimeError('Unrelated unpublished commits; publication refused')
+            if not api_transport:
                 try: git('push','origin','HEAD:main')
-                except subprocess.CalledProcessError: api_push(base,head)
+                except subprocess.CalledProcessError: api_transport=True
+            if api_transport:
+                for commit in git('rev-list','--reverse',base+'..'+head).splitlines():
+                    api_push(base,commit)
+                    base=commit
             print('Published '+git('rev-parse','HEAD'))
         else: print('Version history is already current')
     print(json.dumps(dict(versions=len(releases),latest=releases[0]['label']),ensure_ascii=False))
