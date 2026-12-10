@@ -1,11 +1,13 @@
 """Publish the public version ledger; never copy private receipts or logs."""
 import argparse
+import base64
 from datetime import datetime, timezone, timedelta
 import json
 import os
 from pathlib import Path
 import re
 import subprocess
+import uuid
 
 REPO = Path(__file__).resolve().parents[2]
 CANONICAL = Path('G:/Мой диск/Каталог исследований')
@@ -51,7 +53,7 @@ def journal_rows():
             continue  # Preserve the already curated historical registry.
         time = re.search(r'\b(\d{1,2}:\d{2})(?::\d{2})?', heading)
         time = time[1].zfill(5) if time else ''
-        receipts = re.findall(r'\]\((<?/?[A-Z]:[^\n]*?[^/]*receipt\.json>?)\)', body)
+        receipts = re.findall(r'\]\((<?/?[A-Z]:[^)\n<>]*receipt\.json>?)\)', body)
         if not receipts:
             continue  # Research/drafts are not inferred to be installed.
         receipt_path = Path(receipts[0].strip('<>').lstrip('/'))
@@ -64,15 +66,17 @@ def journal_rows():
         # identity/time only. Its raw content is never published.
         if not re.search(r'установлен|установлено|установлены', body[:1400], re.I):
             continue
-        stamp = receipt.get('installed_utc')
-        if stamp:
-            stamp = datetime.fromisoformat(stamp.replace('Z', '+00:00')).astimezone(MSK)
-            date, time = stamp.strftime('%Y-%m-%d'), stamp.strftime('%H:%M')
         client = re.search(r'клиент\s*`?(\d+)', heading, re.I)
         kind = 'launcher' if re.search(r'лаунчер|launcher', heading, re.I) and not re.search(r'установлен (?:диагностический )?сервер', body[:1800],re.I) else (
             'client' if client and not re.search(r'сервер', heading, re.I) and not re.search(r'`[a-f0-9]{8}`', heading) else 'server')
-        candidates = re.findall(r'\b[a-f0-9]{40}\b', body[:1200])
-        head = receipt.get('head') or receipt.get('commit') or (candidates[0] if candidates else '')
+        candidates = re.findall(r'(?<![a-f0-9])([a-f0-9]{40})(?![a-f0-9])', body[:1200])
+        head = candidates[0] if candidates else receipt.get('head') or receipt.get('commit') or ''
+        # Launcher-Current receipts are mutable: an older journal section
+        # must retain its own version/date rather than the newest receipt's.
+        stamp = receipt.get('installed_utc')
+        if stamp and (not head or head in (receipt.get('head'),receipt.get('commit'))):
+            stamp = datetime.fromisoformat(stamp.replace('Z', '+00:00')).astimezone(MSK)
+            date, time = stamp.strftime('%Y-%m-%d'), stamp.strftime('%H:%M')
         if not isinstance(head, str) or not re.fullmatch(r'[a-f0-9]{8,40}', head):
             short = re.search(r'`([a-f0-9]{8,40})`|сервер\s*([a-f0-9]{8})', heading)
             head = next((v for v in short.groups() if v), '') if short else ''
@@ -127,8 +131,53 @@ def update_page(root, releases):
     return changed
 
 
-def git(*args):
-    return subprocess.check_output(['git', '-c', 'core.quotePath=false', '-c', 'core.hooksPath=J:/Relocated/Temp/Bless-Performance-No-Hooks', *args], cwd=REPO, text=True, encoding='utf-8').strip()
+def git(*args, env=None):
+    return subprocess.check_output(['git', '-c', 'core.quotePath=false', '-c', 'core.hooksPath=J:/Relocated/Temp/Bless-Performance-No-Hooks', *args], cwd=REPO, text=True, encoding='utf-8',env=env).strip()
+
+
+def api(endpoint, payload=None, method=None):
+    command=['gh','api','repos/Bless-Online-Resurrection/Research-Catalog/'+endpoint]
+    temporary=None
+    try:
+        if payload is not None:
+            temporary=Path('J:/Relocated/Temp')/('bless-versions-'+uuid.uuid4().hex+'.json')
+            temporary.write_text(json.dumps(payload,ensure_ascii=False),encoding='utf-8')
+            command+=['--input',str(temporary)]
+        if method: command+=['--method',method]
+        return json.loads(subprocess.check_output(command,cwd=REPO,text=True,encoding='utf-8'))
+    finally:
+        if temporary is not None: temporary.unlink(missing_ok=True)
+
+
+def api_push(base, head):
+    """Git data transport when github.com is down but api.github.com works.
+
+    Publish exactly the locally committed objects, with no force or merge.
+    A changed remote or different Git object identity stops publication.
+    """
+    if api('git/ref/heads/main')['object']['sha']!=base:
+        raise RuntimeError('Catalog changed remotely; no API overwrite')
+    entries=[]
+    changed=git('diff','--name-only',base,head).splitlines()
+    if set(changed)-set(OWNED): raise RuntimeError('Unrelated publication paths')
+    for name in changed:
+        blob=git('rev-parse',head+':'+name)
+        data=subprocess.check_output(['git','show',head+':'+name],cwd=REPO)
+        result=api('git/blobs',dict(content=base64.b64encode(data).decode('ascii'),encoding='base64'))
+        if result['sha']!=blob: raise RuntimeError('GitHub blob differs from committed bytes')
+        entries.append(dict(path=name,mode='100644',type='blob',sha=blob))
+    tree=api('git/trees',dict(base_tree=git('rev-parse',base+'^{tree}'),tree=entries))
+    if tree['sha']!=git('rev-parse',head+'^{tree}'):
+        raise RuntimeError('GitHub tree differs from committed files')
+    fields=git('show','-s','--format=%an%n%ae%n%aI%n%cn%n%ce%n%cI',head).splitlines()
+    commit=api('git/commits',dict(message=git('show','-s','--format=%B',head)+'\n',tree=tree['sha'],parents=[base],
+        author=dict(name=fields[0],email=fields[1],date=fields[2]),
+        committer=dict(name=fields[3],email=fields[4],date=fields[5])))
+    if commit['sha']!=head: raise RuntimeError('GitHub commit differs; remote branch unchanged')
+    api('git/refs/heads/main',dict(sha=head,force=False),method='PATCH')
+    if api('git/ref/heads/main')['object']['sha']!=head:
+        raise RuntimeError('GitHub publication readback differs')
+    git('update-ref','refs/remotes/origin/main',head,base)
 
 
 def main():
@@ -144,10 +193,18 @@ def main():
         raise RuntimeError('J: temporary storage is unavailable')
     for key in ('TEMP','TMP','TMPDIR'): os.environ[key]='J:/Relocated/Temp'
     os.environ['PYTHONDONTWRITEBYTECODE']='1'
+    publication_error = None
+    api_transport = False
     if args.publish:
         if git('branch','--show-current') != 'main':
             raise RuntimeError('Publication requires the dedicated catalog main checkout')
-        git('pull', '--ff-only', 'origin', 'main')
+        try:
+            git('pull', '--ff-only', 'origin', 'main')
+        except subprocess.CalledProcessError as error:
+            publication_error = error
+            if api('git/ref/heads/main')['object']['sha']==git('rev-parse','HEAD'):
+                api_transport=True
+                publication_error=None
     path = REPO/'versions.json'
     if path.exists():
         releases = json.loads(path.read_text(encoding='utf-8'))
@@ -189,6 +246,9 @@ def main():
             row['items']=by_id[prior]['items']
         row['id'] = prior; by_id[prior] = row
     notes=json.loads((REPO/'version-notes.json').read_text(encoding='utf-8'))
+    for key,note in notes.items():
+        if note.get('date') and note.get('kind'):
+            by_id.setdefault(key,dict(note,id=key))
     for row in by_id.values():
         if row.get('managed_by') != 'build-journal': continue
         note=next((value for key,value in notes.items() if (
@@ -213,18 +273,30 @@ def main():
         status = old.get('status',args.status)
         if rank.get(args.status,0)>rank.get(status,0): status=args.status
         stamp = datetime.now(MSK)
+        if args.status == 'installed' and proof.get('installed_utc'):
+            stamp=datetime.fromisoformat(proof['installed_utc'].replace('Z','+00:00')).astimezone(MSK)
         by_id[key] = dict(old, id=key, label={'server':'Сервер ','client':'Клиент ','launcher':'Лаунчер '}[args.kind]+args.record[:8], kind=args.kind, status=status,
                          date=stamp.strftime('%Y-%m-%d'),time=stamp.strftime('%H:%M'),
                          items=list(dict.fromkeys(old.get('items',[])+[clean(v) for v in args.change])))
     releases = sorted(by_id.values(),key=lambda r:(r.get('date',''),r.get('time',''),r['id']),reverse=True)
     update_page(CANONICAL,releases); update_page(REPO,releases)
     if args.publish:
+        if publication_error is not None:
+            raise RuntimeError('Versions updated locally; GitHub synchronization failed, publication withheld') from publication_error
         staged = set(git('diff','--cached','--name-only').splitlines())
         if staged-set(OWNED): raise RuntimeError('Unrelated staged changes; publication refused')
         git('add','--',*OWNED)
         if git('diff','--cached','--name-only'):
-            git('commit','-m','Update Bless version history by date')
-            git('push','origin','HEAD:main')
+            base=git('rev-parse','HEAD')
+            env=dict(os.environ)
+            stamp=datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+            env.update(GIT_AUTHOR_DATE=stamp,GIT_COMMITTER_DATE=stamp)
+            git('commit','-m','Update Bless version history by date',env=env)
+            head=git('rev-parse','HEAD')
+            if api_transport: api_push(base,head)
+            else:
+                try: git('push','origin','HEAD:main')
+                except subprocess.CalledProcessError: api_push(base,head)
             print('Published '+git('rev-parse','HEAD'))
         else: print('Version history is already current')
     print(json.dumps(dict(versions=len(releases),latest=releases[0]['label']),ensure_ascii=False))
