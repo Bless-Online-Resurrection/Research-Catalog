@@ -8,13 +8,29 @@
     "kind": "server",
     "status": "installed",
     "items": [
+      "Обновлены механики Мага: исправлены усиления расхода маны, дальность Windcutter, узел Freeze и выдача цепочных/общих навыков.",
       "Восстановлена работа расходников: еда на скорость навыков, учебники умений, купоны очков чести, предметный опыт и 51 новый рецепт коробок.",
       "Улучшена безопасность предметов: сохранение заточки при выкупе, перепривязка стаков на панели, ограничения зон использования и защита от списания неподдержанных эффектов.",
-      "Обновлены механики Мага: исправлены усиления расхода маны, дальность Windcutter, узел Freeze и выдача цепочных/общих навыков.",
       "Подключены каталоги мобов для оставшихся 23 зон и подземелий, а также логика связанного агра групп в подземельях."
     ],
     "managed_by": "build-journal",
-    "scope": "Установка зафиксирована в журнале выпусков (upstream/main 02956899). Игровая приёмка учитывается отдельно."
+    "scope": "Установка зафиксирована в журнале выпусков (upstream/main 02956899). Игровая приёмка учитывается отдельно.",
+    "author_groups": [
+      {
+        "author": "HumSam",
+        "items": [
+          "Обновлены механики Мага: исправлены усиления расхода маны, дальность Windcutter, узел Freeze и выдача цепочных/общих навыков."
+        ]
+      },
+      {
+        "author": "liardy",
+        "items": [
+          "Восстановлена работа расходников: еда на скорость навыков, учебники умений, купоны очков чести, предметный опыт и 51 новый рецепт коробок.",
+          "Улучшена безопасность предметов: сохранение заточки при выкупе, перепривязка стаков на панели, ограничения зон использования и защита от списания неподдержанных эффектов.",
+          "Подключены каталоги мобов для оставшихся 23 зон и подземелий, а также логика связанного агра групп в подземельях."
+        ]
+      }
+    ]
   },
   {
     "id": "server-bf9a3700b62ccfe6162ed9302b6605092889344f",
@@ -3060,12 +3076,26 @@ function showPanel(isVersions){document.getElementById('tasks-panel').hidden=isV
     if(r===latest)status='Текущая установленная версия'+(r.time?' · '+r.time+' МСК':'');
     meta.append(node('span','release-state'+(r===latest?' release-current':''),status));
     if(r.source){const proof=link(r.source,'Запись о выпуске');proof.className='release-proof';meta.append(proof)}
-    const changes=node('ul','release-changes');
-    for(const title of r.items){
-      const item=node('li','',r.descriptions?.[title]||title);changes.append(item);
+    if(Array.isArray(r.author_groups)&&r.author_groups.length){
+      const groups=node('div','release-author-groups');
+      for(const grp of r.author_groups){
+        const box=node('div','release-author-group');
+        if(grp.author)box.append(node('span','release-author-name',grp.author));
+        const changes=node('ul','release-changes');
+        for(const title of (grp.items||[])){
+          changes.append(node('li','',r.descriptions?.[title]||title));
+        }
+        box.append(changes);groups.append(box);
+      }
+      row.append(meta,groups);list.append(row);
+    }else{
+      const changes=node('ul','release-changes');
+      for(const title of r.items){
+        const item=node('li','',r.descriptions?.[title]||title);changes.append(item);
+      }
+      if(!r.items.length&&r.scope)changes.append(node('li','',r.scope));
+      row.append(meta,changes);list.append(row);
     }
-    if(!r.items.length&&r.scope)changes.append(node('li','',r.scope));
-    row.append(meta,changes);list.append(row);
   }
 }
 renderReleases();fields.forEach(e=>e.addEventListener(e===q?'input':'change',()=>{limit=60;render()}));document.getElementById('reset').addEventListener('click',()=>{fields.forEach(x=>x.value='');exclusions.forEach(x=>x.clear());refreshFilterWidgets();limit=60;render()});more.addEventListener('click',()=>{limit+=60;render()});render();</script><script defer src="../assets/reader-bridge.js"></script></body></html>
