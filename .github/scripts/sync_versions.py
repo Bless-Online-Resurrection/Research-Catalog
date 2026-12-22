@@ -57,7 +57,7 @@ def journal_rows():
         if not receipts:
             continue  # Research/drafts are not inferred to be installed.
         receipt_path = Path(receipts[0].strip('<>').lstrip('/'))
-        if not receipt_path.is_file():
+        if receipt_path.name == 'build-receipt.json' or not receipt_path.is_file():
             continue
         receipt = json.loads(receipt_path.read_text(encoding='utf-8-sig'))
         if receipt.get('installed') is False:
@@ -224,12 +224,23 @@ def main():
     # Older shortened server identities are matched before adding journal rows.
     for row in journal_rows():
         prior = row['id']
+        # A local installation and a production installation can share a
+        # commit. Retain the curated event for this exact date and time.
+        if row['kind'] in ('server', 'launcher'):
+            prefix = row['id'].split('-')[1][:8]
+            if any(old.get('kind') == row['kind'] and old.get('status') == 'installed'
+                   and old.get('date') == row['date'] and old.get('time') == row['time']
+                   and prefix in old['id'].split('-') and ' · ' in old.get('label', '')
+                   for old in by_id.values()):
+                continue
         if row['kind'] in ('server','launcher'):
             head = row['id'].split('-')[1]
             aliases=[]
             for key, old in list(by_id.items()):
                 match = re.match(r'(server|launcher)-([a-f0-9]{8,40})(?:-|$)',key)
                 if match and (head.startswith(match[2]) or match[2].startswith(head)):
+                    if old.get('status') in ('built','implemented') and key != row['id']:
+                        continue  # Preserve separately dated development and build records.
                     if match[1] == row['kind']:
                         aliases.append(key)
                     elif old.get('managed_by') == 'build-journal':
